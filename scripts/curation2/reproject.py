@@ -1,11 +1,12 @@
-"""Ponowna projekcja plikow publicznych z gotowego bundle (gdy zmienil sie tylko kod projekcji). reproject.py <rel>"""
+"""Ponowna projekcja plikow publicznych z gotowego bundle (gdy zmienil sie tylko kod projekcji). reproject.py <rel> [<rel zrodlowy>]
+Z drugim argumentem powstaje nowe wydanie z bundle wydania zrodlowego."""
 import json, sys, shutil
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import release_projection as R
 from validate_labels import S, merged
-rel = sys.argv[1]; out = R.ROOT / 'staging' / rel; L = lambda p: json.loads(p.read_text(encoding='utf-8'))
-man, bundle, ret = L(out / 'release_manifest.json'), L(out / 'audit/bundle.json'), L(out / 'audit/retention.json'); assert R.digest(bundle) == man['bundle_sha256']
+rel = sys.argv[1]; out = R.ROOT / 'staging' / rel; src = R.ROOT / 'staging' / sys.argv[-1]; assert src == out or not out.exists(), out; L = lambda p: json.loads(p.read_text(encoding='utf-8'))
+man, bundle, ret = L(src / 'release_manifest.json'), L(src / 'audit/bundle.json'), L(src / 'audit/retention.json'); assert R.digest(bundle) == man['bundle_sha256']
 info = {}
 for bid in L(S / 'batches/index.json'):
     D = {d['ref']: d for d in L(S / f'batches/{bid}.json')}

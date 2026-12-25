@@ -6,6 +6,8 @@ ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / 'scrip
 from curation.core import digest, file_hash, write, current_public_claims
 PREF = {'ulica': ('{} Street', '{}-Straße'), 'aleja': ('{} Avenue', '{}-Allee'), 'plac': ('{} Square', '{}-Platz'), 'rondo': ('{} Roundabout', 'Kreisverkehr {}'), 'rynek': ('Rynek {}', 'Rynek {}')}
 SPECIAL = {'streets:glowna': ('Main Avenue (aleja główna)', 'Hauptallee (aleja główna)'), 'streets:glowny': ('Main Market Square (Rynek Główny)', 'Hauptmarkt (Rynek Główny)')}
+# obiekty zdjete z mapy decyzja wlasciciela: rekord zostaje w rejestrze, nie trafia do plikow publicznych
+REMOVED = {x['ref']: x for x in json.loads((ROOT / 'data/curation/owner_removals.json').read_text(encoding='utf-8'))['items']}
 def compact(v): return json.dumps(v, ensure_ascii=False, separators=(',', ':')) + '\n'
 BORDER = set(json.loads((ROOT / 'data/curation/evidence/geometry/border_records.json').read_text(encoding='utf-8'))['items']) - {'streets:do_zamku'}  # 1 m geometrii pod Wawelem, nie przy granicy (audyt S08-AUDIT-B008)
 # tytuly hasel: oczywiste bledy OCR (zapis wydrukowany sprawdzony z nazwa ulicy); dawna pisownia monografii zostaje
@@ -113,11 +115,12 @@ def write_release(out, bundle, ret, info, dist, rel, now, disp=(), unplaced=()):
     f = ROOT / 'data/curation/evidence/images.json'; images = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     images = {k: v and {q: w for q, w in v.items() if w and not (q == 'author' and re.match(r'(?i)(unknown|anonymous|anonim|unidentified|nieznan)', w))} for k, v in images.items()}  # brak autora podpisuje interfejs w jezyku strony
     counts = {}; used = {}; objects = {}
+    known = {r['record_ref']: r['entity_key'] for r in bundle['records']}; assert all(known.get(k) == v['entity_key'] for k, v in REMOVED.items()), 'owner_removals: nieznany obiekt'
     for coll in ('streets', 'landmarks'):
         old = json.loads((ROOT / f'data/curation/patches/S03-MIGRATION/entry/frozen_inputs/data/krakow_{coll}.geojson').read_text(encoding='utf-8'))
         order = {x['properties']['id']: i for i, x in enumerate(old['features'])}
-        fs = sorted((feature(r, claims, sources, info[r['record_ref']], images) for r in bundle['records'] if r['collection'] == coll), key=lambda x: order[x['id']])
-        assert len(fs) == len(order)
+        fs = sorted((feature(r, claims, sources, info[r['record_ref']], images) for r in bundle['records'] if r['collection'] == coll and r['record_ref'] not in REMOVED), key=lambda x: order[x['id']])
+        assert len(fs) == len(order) - sum(k.startswith(coll + ':') for k in REMOVED)
         (out / f'data/krakow_{coll}.geojson').write_text(compact({'type': 'FeatureCollection', 'features': fs}), encoding='utf-8', newline='\n')
         counts[coll] = len(fs)
         for x in fs:

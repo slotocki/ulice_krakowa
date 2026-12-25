@@ -21,7 +21,8 @@ def norm(t):
 if __name__ == '__main__':
     FORCE = forced()
     cmd, rel = sys.argv[1:3]; ui = A.J(A.ROOT / f'staging/{rel}/audit/ui_objects.json'); old = A.J(P1 / 'packs/ui_objects_audited.json'); X = A.dossiers(); cov1 = A.J(P1 / 'coverage.json')['objects']
-    feats = {f"{c}:{f['properties']['id']}": f['properties'] for c in ('streets', 'landmarks') for f in A.J(A.ROOT / f'staging/{rel}/data/krakow_{c}.geojson')['features']}; assert set(feats) == set(ui) == set(old) == set(cov1)
+    feats = {f"{c}:{f['properties']['id']}": f['properties'] for c in ('streets', 'landmarks') for f in A.J(A.ROOT / f'staging/{rel}/data/krakow_{c}.geojson')['features']}
+    rem = {x['ref'] for x in A.J(A.ROOT / 'data/curation/owner_removals.json')['items']}; old, cov1 = ({r: v for r, v in t.items() if r not in rem} for t in (old, cov1)); assert set(feats) == set(ui) == set(old) == set(cov1)
     if cmd == 'build':
         ch = [r for r in cov1 if any(norm(ui[r]['text'][l]) != norm(old[r]['text'][l]) for l in ('pl', 'en', 'de')) or r in FORCE]; B = {}
         F = collections.defaultdict(list); [F[f['ref']].append(f) for f in A.J(P1 / 'findings.json')]; (P2 / 'packs').mkdir(parents=True, exist_ok=True)
@@ -37,7 +38,7 @@ if __name__ == '__main__':
             cur.append(r); t.append(s); size += len(s)
         flush(); A.W(P2 / 'scope_manifest.json', {'release_id': rel, 'rule': 'obiekty o zmienionym tekście panelu od poprzedniego cyklu', 'batches': B, 'total': len(ch)}); print('zmienione', len(ch), 'partie', len(B), [len(v) for v in B.values()])
         (P2 / 'packs/ui_objects_audited.json').write_text(json.dumps(ui, ensure_ascii=False), encoding='utf-8'); sys.exit()
-    B = A.J(P2 / 'scope_manifest.json')['batches']; cov, F, errs = json.loads(json.dumps(cov1)), [f for f in A.J(P1 / 'findings.json')], []; redone = {r for v in B.values() for r in v}
+    B = A.J(P2 / 'scope_manifest.json')['batches']; cov, F, errs = json.loads(json.dumps(cov1)), [f for f in A.J(P1 / 'findings.json') if f['ref'] not in rem], []; redone = {r for v in B.values() for r in v}
     F = [dict(f, state='unchanged_object') for f in F if f['ref'] not in redone]
     for r in cov: cov[r]['cycle'] = cov[r].get('cycle', N - 1)
     for b, rs in B.items():

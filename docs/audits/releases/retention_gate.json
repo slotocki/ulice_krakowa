@@ -1,13 +1,22 @@
 {
  "gate": "G-RETENTION",
  "passed": true,
- "release_id": "release-2026-12-25",
- "checked_at": "2026-12-25T19:07:49+0100",
+ "release_id": "release-2026-12-25b",
+ "checked_at": "2026-12-25T23:37:24+0100",
  "rows": 8883,
  "objects_before": 2913,
- "objects_after": 2913,
+ "objects_after": 2907,
  "missing_after": [],
+ "removed_by_owner": [
+  "landmarks:bulwar_dabie",
+  "landmarks:most_dabski",
+  "landmarks:most_ludwinowski",
+  "landmarks:most_niepodleglosci",
+  "landmarks:most_sw_kingi",
+  "landmarks:most_tadeusza_mazowieckiego"
+ ],
+ "owner_decision": "data/curation/owner_removals.json",
  "added": [],
- "evidence": "staging/release-2026-12-25/audit/retention.json",
+ "evidence": "staging/release-2026-12-25b/audit/retention.json",
  "evidence_sha256": "77d34a9e3e6ceef4301eecded330bde6a061566191eb22b3405d00e955889829"
 }

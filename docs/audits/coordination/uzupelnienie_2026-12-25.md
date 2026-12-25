@@ -16,7 +16,7 @@ Sprawdzono 84 z 84 partii na próbie 1000 z 2913 obiektów: 83 partie przyjęto,
 ## Osiem miejsc i Maria Turzyma
 - Wiadukt nad al. 29 Listopada: istnieje, położenie poprawiono. Nazwa jest opisowa.
 - „Bulwar Lotników Wiślanych”: takiej nazwy nie ma. Opis odpowiada Bulwarowi Lotników Alianckich (uchwała CXII/1742/14), rekord poprawiono.
-- Most św. Kingi, Most Ludwinowski, Most Niepodległości, Most Dąbski, Most Tadeusza Mazowieckiego, Bulwar Dąbie: nazw nie zna żadne sprawdzone źródło. Obiekty zostają na mapie z ostrzeżeniem; usunięcie wymaga decyzji właściciela.
+- Most św. Kingi, Most Ludwinowski, Most Niepodległości, Most Dąbski, Most Tadeusza Mazowieckiego, Bulwar Dąbie: nazw nie zna żadne sprawdzone źródło. Właściciel zdecydował 2026-12-25 o ich usunięciu z mapy (niżej: „Usunięcie sześciu nazw”).
 - Maria Turzyma: to plac, nie ulica, około 140 m od poprzedniego miejsca. Poprawiono typ i położenie. Żadne źródło nie mówi wprost, kogo plac upamiętnia.
 - Ulica Krakowiaków leży w Kryspinowie, poza Krakowem.
 
@@ -30,6 +30,14 @@ Cztery pliki w `data/raw_sources/` nie są wypisami z książek, na które się 
 - Podwójne wpisy tego samego źródła usuwa teraz generator, dla całego zbioru.
 - Wszystkie 2913 paneli otwarto w przeglądarce w trzech językach bez problemów. Instalację cofnięto i powtórzono, sumy kontrolne się zgadzają.
 - 276 ustaleń przy obiektach nieaudytowanych ponownie zamknięto po sprawdzeniu aktualnego panelu (`docs/audits/full/cycle_07/closure.json`).
+
+## Usunięcie sześciu nazw: release-2026-12-25b
+Po tym wydaniu właściciel zdecydował: „Usuń wszystkie sześć”. Decyzję zapisuje `data/curation/owner_removals.json`.
+- Mapa ma teraz 2763 ulice i 144 miejsca (razem 2907): 1087 opisów potwierdzonych w źródle, 1717 odczytanych z samej nazwy, 103 nieustalone. Liczby w sekcji „Wynik” dotyczą poprzedniego wydania.
+- Rekordy, `entity_key` i dowody zostają w rejestrze, ale generator pomija je w plikach mapy, także przy następnych przebudowach. Aby przywrócić obiekt, trzeba usunąć jego wpis z tego pliku i przebudować wydanie.
+- Pozostałe 2907 obiektów jest identycznych jak w poprzednim wydaniu, więc nowego audytu treści nie było (cykl 8: 0 zmienionych).
+- Wszystkie 2907 paneli otwarto w trzech językach bez problemów. Pierwszy przebieg testu interfejsu przekroczył limit czasu, dwa następne przeszły bez błędów. Instalację cofnięto i powtórzono.
+- Stary link do usuniętego miejsca otwiera mapę bez zaznaczenia.
 
 ## Czego nie ustalono
 - 15 z 53 patronów, sześć nazw miejsc, patronka placu Marii Turzymy (żadne źródło nie mówi tego wprost).
