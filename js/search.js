@@ -1,5 +1,6 @@
 /**
- * Wyszukiwarka ulic z normalizacją polskich znaków i dopasowaniem przyrostkowym/rozmytym
+ * Wyszukiwarka: nazwy, dosłowne znaczenia, patroni, dawne nazwy, a na końcu opisy pochodzenia.
+ * Znormalizowany indeks powstaje raz dla każdego języka.
  */
 
 class StreetSearch {
@@ -7,35 +8,79 @@ class StreetSearch {
     this.streets = streets;
     this.onSelect = onSelect;
     this.selectedIndex = -1;
-    this.results = [];
+    this.results = []; // [{ street, hint: { key, value } | null }]
+    this.indexes = {};
+    this.selected = null;
 
     this.inputEl = document.getElementById('search-input');
     this.resultsEl = document.getElementById('search-results');
     this.clearBtn = document.getElementById('clear-search-btn');
 
     this.initEvents();
+    (window.requestIdleCallback || setTimeout)(() => this.index());
   }
 
-  // Normalizacja tekstu (usuwanie polskich znaków diakrytycznych i małe litery)
-  static normalize(str) {
-    if (!str) return '';
-    return str
-      .toLowerCase()
-      .trim()
-      .replace(/ą/g, 'a')
-      .replace(/ć/g, 'c')
-      .replace(/ę/g, 'e')
-      .replace(/ł/g, 'l')
-      .replace(/ń/g, 'n')
-      .replace(/ó/g, 'o')
-      .replace(/ś/g, 's')
-      .replace(/ź/g, 'z')
-      .replace(/ż/g, 'z')
-      .replace(/^ul\.\s*|^ulica\s*|^al\.\s*|^aleja\s*|^plac\s*|^pl\.\s*|^osiedle\s*|^os\.\s*|^park\s*|^bulwar\s*|^most\s*|^kładka\s*|^kladka\s*/, '');
+  /** Małe litery bez znaków diakrytycznych; interpunkcja i łączniki jako pojedyncza spacja. */
+  static fold(value) {
+    return window.CracoscopeRender.text(value).toLowerCase()
+      .replace(/ł/g, 'l').replace(/ß/g, 'ss')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
+  /** Jak fold(), ale bez wyrazu rodzajowego na początku („ul.”, „plac”, „os.”…). */
+  static normalize(value) {
+    return StreetSearch.fold(value)
+      .replace(/^(?:ul|ulica|al|aleja|aleje|pl|plac|os|osiedle|park|bulwar|most|kladka|rondo|rynek|skwer) (?=.)/, '');
+  }
+
+  index() {
+    const i18n = window.krakowI18n, lang = i18n.currentLang;
+    return this.indexes[lang] ||= this.streets.map(street => {
+      const p = street.properties, norm = StreetSearch.normalize, fold = StreetSearch.fold;
+      const polish = value => typeof value === 'string' ? value : value?.pl;
+      const name = norm(polish(p.name));
+      const terms = values => [...new Map(values.filter(Boolean).map(raw => [norm(raw), raw]))]
+        .filter(([key]) => key).map(([key, raw]) => ({ key, raw }));
+      const patrons = terms((Array.isArray(p.patrons) ? p.patrons : []).map(x => x?.name));
+      const events = Array.isArray(p.chronology?.events) ? p.chronology.events : [];
+      const names = [...new Set([name, norm(i18n.localize(p.name))])].filter(Boolean);
+      const full = [...new Set([fold(polish(p.full_name)), fold(i18n.localize(p.full_name))])].join(' | ');
+      return {
+        street, names, full, patrons,
+        former: terms(events.filter(e => /^name_/.test(e?.event_type)).map(e => window.CracoscopeRender.text(e.subject_label)))
+          .filter(term => !names.includes(term.key) && !full.split(' | ').includes(term.key)),
+        literal: terms([p.literal_meaning?.[lang]]),
+        words: [names.join(' '), full, ...patrons.map(x => x.key)].join(' '),
+        etymology: p.knowledge === 'unresolved' ? '' : fold(i18n.localize(p.etymology))
+      };
+    });
+  }
+
+  /** Najlepsze dopasowanie rekordu: { score, hint } albo null. */
+  static match(entry, query, rawQuery) {
+    const starts = key => key.startsWith(query), wordStarts = key => (' ' + key).includes(' ' + query);
+    const find = (terms, test) => terms.find(term => test(term.key));
+    const hit = (score, key, term) => ({ score, hint: key ? { key, value: term?.raw } : null });
+    let term;
+    if (entry.names.includes(query) || entry.full.split(' | ').includes(rawQuery)) return hit(200);
+    if (entry.names.some(starts)) return hit(120 - Math.min(20, Math.min(...entry.names.filter(starts).map(n => n.length)) - query.length));
+    if (entry.names.some(wordStarts)) return hit(95);
+    if ((term = find(entry.literal, starts))) return hit(90, 'search_hint_literal', term);
+    if (entry.names.some(name => name.includes(query))) return hit(70);
+    if ((term = find(entry.literal, key => key.includes(query)))) return hit(65, 'search_hint_literal', term);
+    if ((term = find(entry.patrons, wordStarts))) return hit(62, 'search_hint_patron', term);
+    if ((term = find(entry.former, key => key.includes(query)))) return hit(60, 'search_hint_former', term);
+    if (entry.full.includes(rawQuery)) return hit(50);
+    const tokens = query.split(' ');
+    if (tokens.length > 1 && tokens.every(token => entry.words.includes(token))) return hit(40);
+    if (query.length > 2 && entry.etymology.includes(query)) return hit(20, 'search_hint_etymology');
+    return null;
   }
 
   initEvents() {
     this.inputEl.addEventListener('input', (e) => {
+      this.selected = null;
       this.handleSearch(e.target.value);
     });
 
@@ -44,13 +89,14 @@ class StreetSearch {
     });
 
     this.inputEl.addEventListener('focus', () => {
-      if (this.inputEl.value.trim().length > 0) {
+      if (this.results.length > 0) {
         this.resultsEl.classList.remove('hidden');
       }
     });
 
     this.clearBtn.addEventListener('click', () => {
       this.clearSearch();
+      this.inputEl.focus();
     });
 
     // Zamknij podpowiedzi po kliknięciu poza wyszukiwarką
@@ -60,153 +106,63 @@ class StreetSearch {
       }
     });
 
-    // Reagowanie na zmianę języka
+    // Po zmianie języka: przelicz widoczne podpowiedzi albo przetłumacz wybraną nazwę
     window.addEventListener('languagechange', () => {
-      if (this.results.length > 0) {
-        this.renderResults();
+      if (this.selected) {
+        this.inputEl.value = window.CracoscopeDrawer.objectName(this.selected.properties);
+      } else if (this.inputEl.value) {
+        const wasHidden = this.resultsEl.classList.contains('hidden');
+        this.handleSearch(this.inputEl.value);
+        this.resultsEl.classList.toggle('hidden', wasHidden);
       }
     });
   }
 
-  handleSearch(query) {
-    const normQuery = StreetSearch.normalize(query);
-    if (!normQuery) {
+  handleSearch(value) {
+    const query = StreetSearch.normalize(value), rawQuery = StreetSearch.fold(value);
+    this.selectedIndex = -1;
+    this.clearBtn.classList.toggle('hidden', !value);
+    if (!query) {
       this.resultsEl.classList.add('hidden');
-      this.clearBtn.classList.add('hidden');
       this.results = [];
-      this.selectedIndex = -1;
       return;
     }
-
-    this.clearBtn.classList.remove('hidden');
-
-    const i18n = window.krakowI18n;
-
-    // Filtrowanie i punktacja dopasowania (uwzględnia wersję polską, zlokalizowaną i dosłowne znaczenie)
-    this.results = this.streets
-      .map(street => {
-        const p = street.properties;
-        const plName = typeof p.name === 'object' ? (p.name.pl || '') : (p.name || '');
-        const locName = i18n ? i18n.localize(p.name) : plName;
-        const plFullName = typeof p.full_name === 'object' ? (p.full_name.pl || '') : (p.full_name || '');
-        const locFullName = i18n ? i18n.localize(p.full_name) : plFullName;
-        const literalMeaning = p.literal_meaning ? (i18n ? i18n.localize(p.literal_meaning) : (p.literal_meaning.en || '')) : '';
-        const etymology = i18n ? i18n.localize(p.etymology) : (typeof p.etymology === 'object' ? p.etymology.pl : (p.etymology || ''));
-
-        const normPlName = StreetSearch.normalize(plName);
-        const normLocName = StreetSearch.normalize(locName);
-        const normPlFullName = StreetSearch.normalize(plFullName);
-        const normLocFullName = StreetSearch.normalize(locFullName);
-        const decomFormer = p.dekomunizacja_1991?.former_description || '';
-        const prlName = p.prl_1951_1955?.official_name || '';
-        const naziName = p.okupacja_1940_1941?.official_name || '';
-
-        const normDecomFormer = StreetSearch.normalize(decomFormer);
-        const normPrlName = StreetSearch.normalize(prlName);
-        const normNaziName = StreetSearch.normalize(naziName);
-
-        let score = 0;
-        let matchedHistorical = null;
-
-        if (normPlName.startsWith(normQuery) || normLocName.startsWith(normQuery)) {
-          score = 100 - Math.min(normPlName.length, normLocName.length) + normQuery.length;
-        } else if (normLiteral && normLiteral.startsWith(normQuery)) {
-          score = 90;
-        } else if (normPlName.includes(normQuery) || normLocName.includes(normQuery)) {
-          score = 70;
-        } else if (normLiteral && normLiteral.includes(normQuery)) {
-          score = 65;
-        } else if (normDecomFormer && normDecomFormer.includes(normQuery)) {
-          score = 60;
-          matchedHistorical = `d. ${decomFormer}`;
-        } else if (normPrlName && normPrlName.includes(normQuery)) {
-          score = 58;
-          matchedHistorical = `w PRL: ${prlName}`;
-        } else if (normNaziName && normNaziName.includes(normQuery)) {
-          score = 56;
-          matchedHistorical = `1940: ${naziName}`;
-        } else if (normPlFullName.includes(normQuery) || normLocFullName.includes(normQuery)) {
-          score = 50;
-        } else if (normEtymology.includes(normQuery)) {
-          score = 20;
-        }
-
-        return { street, score, matchedHistorical };
-      })
-      .filter(item => item.score > 0)
-      .sort((a, b) => b.score - a.score)
-      .slice(0, 7)
-      .map(item => {
-        item.street._matchedHistorical = item.matchedHistorical;
-        return item.street;
-      });
-
+    const hits = [];
+    for (const entry of this.index()) {
+      const found = StreetSearch.match(entry, query, rawQuery);
+      if (found) hits.push({ street: entry.street, name: entry.names[0] || '', ...found });
+    }
+    this.results = hits.sort((a, b) => b.score - a.score || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0)).slice(0, 12);
     this.renderResults();
   }
 
   renderResults() {
-    const i18n = window.krakowI18n;
-
+    const R = window.CracoscopeRender;
+    this.resultsEl.replaceChildren();
     if (this.results.length === 0) {
-      this.resultsEl.innerHTML = `
-        <div class="px-4 py-3 text-sm text-slate-500 text-center">
-          ${i18n ? i18n.t('no_results') : 'Nie znaleziono ulicy o podanej nazwie'}
-        </div>
-      `;
-      this.resultsEl.classList.remove('hidden');
-      return;
+      this.resultsEl.append(R.node('div', 'px-4 py-3 text-sm text-slate-500 text-center', R.t('no_results')));
     }
-
-    this.resultsEl.innerHTML = this.results.map((street, idx) => {
+    this.results.forEach(({ street, hint }) => {
       const p = street.properties;
-      const isSelected = idx === this.selectedIndex;
-      const rawName = i18n ? i18n.localize(p.name, '') : (p.name?.pl || p.name || '');
-      const displayName = i18n ? i18n.localize(p.full_name, rawName) : (p.full_name?.pl || p.full_name || rawName);
-      const safeName = displayName.replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-
-      let badgeHtml = '';
-      if (p.is_landmark) {
-        if (p.landmark_group === 'estates') {
-          badgeHtml = '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 border border-amber-200">Osiedle</span>';
-        } else if (p.landmark_group === 'parks') {
-          badgeHtml = '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-emerald-200">Park</span>';
-        } else {
-          badgeHtml = '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-cyan-100 text-cyan-800 border border-cyan-200">Most / Kładka</span>';
-        }
+      const item = R.node('div', 'search-item px-4 py-2.5 cursor-pointer border-b border-slate-100');
+      const line = R.node('div', 'flex items-center justify-between gap-2');
+      line.append(R.node('span', 'truncate font-semibold text-slate-800 text-sm', window.CracoscopeDrawer.objectName(p)));
+      if (['estates', 'parks', 'bridges'].includes(p.landmark_group)) {
+        line.append(R.node('span', 'text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-100 whitespace-nowrap', R.t('group_' + p.landmark_group)));
       }
-
-      const historicalHtml = street._matchedHistorical 
-        ? `<div class="text-[11px] text-amber-700 font-medium pl-6 truncate"><span class="italic text-slate-400 font-normal">Historia:</span> ${street._matchedHistorical}</div>` 
-        : '';
-
-      return `
-        <div class="search-item px-4 py-2.5 cursor-pointer border-b border-slate-100 last:border-0 ${isSelected ? 'selected' : ''}" data-idx="${idx}">
-          <div class="flex items-center justify-between gap-2">
-            <div class="font-semibold text-slate-800 text-sm flex items-center gap-2 min-w-0">
-              <svg class="w-4 h-4 text-slate-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-              </svg>
-              <span class="truncate">${safeName}</span>
-            </div>
-            ${badgeHtml}
-          </div>
-          ${historicalHtml}
-        </div>
-      `;
-    }).join('');
-
-    // Dodanie nasłuchiwania na kliknięcie w wiersz
-    this.resultsEl.querySelectorAll('.search-item').forEach(el => {
-      el.addEventListener('click', () => {
-        const idx = parseInt(el.getAttribute('data-idx'), 10);
-        this.selectStreet(this.results[idx]);
-      });
+      item.append(line);
+      if (hint) item.append(R.node('div', 'search-hint text-[11px] text-slate-500 truncate', R.t(hint.key, hint.value)));
+      item.addEventListener('click', () => this.selectStreet(street));
+      this.resultsEl.append(item);
     });
-
     this.resultsEl.classList.remove('hidden');
   }
 
   handleKeydown(e) {
+    if (e.key === 'Escape') {
+      this.resultsEl.classList.add('hidden');
+      return;
+    }
     if (this.results.length === 0) return;
 
     if (e.key === 'ArrowDown') {
@@ -215,47 +171,32 @@ class StreetSearch {
       this.updateSelectionUI();
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
-      this.selectedIndex = (this.selectedIndex - 1 + this.results.length) % this.results.length;
+      this.selectedIndex = (this.selectedIndex <= 0 ? this.results.length : this.selectedIndex) - 1;
       this.updateSelectionUI();
     } else if (e.key === 'Enter') {
       e.preventDefault();
-      if (this.selectedIndex >= 0 && this.selectedIndex < this.results.length) {
-        this.selectStreet(this.results[this.selectedIndex]);
-      } else if (this.results.length > 0) {
-        this.selectStreet(this.results[0]);
-      }
-    } else if (e.key === 'Escape') {
-      this.resultsEl.classList.add('hidden');
+      this.selectStreet(this.results[Math.max(0, this.selectedIndex)].street);
     }
   }
 
   updateSelectionUI() {
-    const items = this.resultsEl.querySelectorAll('.search-item');
-    items.forEach((item, idx) => {
-      if (idx === this.selectedIndex) {
-        item.classList.add('selected');
-        item.scrollIntoView({ block: 'nearest' });
-      } else {
-        item.classList.remove('selected');
-      }
+    this.resultsEl.querySelectorAll('.search-item').forEach((item, idx) => {
+      item.classList.toggle('selected', idx === this.selectedIndex);
+      if (idx === this.selectedIndex) item.scrollIntoView({ block: 'nearest' });
     });
   }
 
   selectStreet(street) {
-    const i18n = window.krakowI18n;
-    const p = street.properties;
-    const rawName = i18n ? i18n.localize(p.name, '') : (p.name?.pl || p.name || '');
-    const fallbackName = p.is_landmark ? rawName : (rawName ? `ulica ${rawName}` : '');
-    this.inputEl.value = i18n ? i18n.localize(p.full_name, fallbackName) : (p.full_name?.pl || p.full_name || fallbackName);
+    this.selected = street;
+    this.inputEl.value = window.CracoscopeDrawer.objectName(street.properties);
     this.resultsEl.classList.add('hidden');
     this.selectedIndex = -1;
-    if (this.onSelect) {
-      this.onSelect(street);
-    }
+    this.onSelect(street);
   }
 
   clearSearch() {
     this.inputEl.value = '';
+    this.selected = null;
     this.clearBtn.classList.add('hidden');
     this.resultsEl.classList.add('hidden');
     this.results = [];

@@ -1,0 +1,956 @@
+{
+ "batch": "D074",
+ "items": [
+  {
+   "ref": "streets:slonecznikowa",
+   "decision": "corrected",
+   "reason": "EN i DE pomijają stulecie („late forties”, „Vierzigerjahre” bez XX w.) podane w PL i w M1, a „the plant sunflower” / „Pflanze Sonnenblume” to nienaturalna kalka.",
+   "fixed": {
+    "ref": "streets:slonecznikowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (od nazwy roślinnej słonecznik) ma podkreślać wiejsko-ogrodowy charakter ulicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od rośliny słonecznik i ma podkreślać wiejsko-ogrodowy charakter ulicy. Ulicę wytyczono pod koniec lat czterdziestych XX w.; do 1952 r. nazywano ją Emaus Boczną.",
+      "en": "The name comes from the sunflower and is meant to emphasise the rural, garden-like character of the street. The street was laid out in the late forties of the 20th century; until 1952 it was called Emaus Boczna.",
+      "de": "Der Name leitet sich von der Sonnenblume ab und soll den ländlichen, gartenartigen Charakter der Straße betonen. Die Straße wurde Ende der vierziger Jahre des 20. Jahrhunderts angelegt; bis 1952 hieß sie Emaus Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (od nazwy roślinnej słonecznik) ma podkreślać wiejsko-ogrodowy charakter ulicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sunflower",
+     "de": "Sonnenblume"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Emaus Boczna",
+      "precision": "range",
+      "start": 1945,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Słonecznikowa",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "do r. 1952 nazywano",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok zmiany nazwy wynika z określenia „do r. 1952”."
+   }
+  },
+  {
+   "ref": "streets:slotna",
+   "decision": "corrected",
+   "reason": "Objaśnienie PL „pochmurna” jest nieścisłe (słotny = deszczowy, mokry) i niezgodne z EN „wet” / DE „nass”; zdanie o nadaniu w 1995 r. nie miało cytatu z B1.",
+   "fixed": {
+    "ref": "streets:slotna",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „słotny” (deszczowy, mokry). Nadano ją w 1995 r. ulicy, która wcześniej nie miała nazwy.",
+      "en": "The name is derived from the adjective “słotny” (rainy, wet). It was given in 1995 to a previously unnamed street.",
+      "de": "Der Name ist vom Adjektiv „słotny“ (regnerisch, nass) abgeleitet. Er wurde 1995 einer bis dahin namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Słotna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rainy",
+     "de": "Regnerisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Słotna",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Słotna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak dokumentu o patronie; etymologia z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "streets:slowianska",
+   "decision": "corrected",
+   "reason": "Nazwa pochodzi od kościoła, więc category to religious, nie people_group; brakowało faktu, że kościół stał w tym miejscu i został rozebrany w 1817 r., oraz XIX-wiecznego powstania ulicy w obecnym kształcie (tekst i zdarzenie).",
+   "fixed": {
+    "ref": "streets:slowianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest związana z kościołem św. Krzyża, który stał w tym miejscu. Ufundowali go królowa Jadwiga i król Władysław Jagiełło dla słowiańskich benedyktynów sprowadzonych z Pragi; rozebrano go w 1817 r. Ulica w swoim późniejszym kształcie powstała w XIX w.; na planie z 1836 r. była jeszcze bezimienna, a nazwę otrzymała w drugiej połowie XIX w.",
+      "en": "The name is linked to the Church of the Holy Cross, which stood on this site. It was founded by Queen Jadwiga and King Władysław Jagiełło for Slavic Benedictines brought from Prague, and was demolished in 1817. The street in its later form dates from the 19th century; it was still unnamed on a plan of 1836 and received its name in the second half of the 19th century.",
+      "de": "Der Name hängt mit der Heilig-Kreuz-Kirche zusammen, die an dieser Stelle stand. Königin Hedwig und König Władysław Jagiełło stifteten sie für slawische Benediktiner, die aus Prag geholt worden waren; 1817 wurde sie abgerissen. Die Straße in ihrer späteren Form stammt aus dem 19. Jahrhundert; auf einem Plan von 1836 war sie noch namenlos, ihren Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "kościół zaś został rozebrany w r. 1817"
+      },
+      {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Slavic",
+     "de": "Slawisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Słowiańska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "XIX-wieczną",
+      "ev": {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Słowiańska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wikipedia (W1) nie została użyta jako źródło nazewnicze."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_boya_zelenskiego",
+   "decision": "corrected",
+   "reason": "Tekst nie podawał, jaka była wcześniejsza pisownia nazwy („Tadeusza Żeleńskiego-Boya”), i brakowało jej poświadczenia z 1966 r., choć B1 zawiera obie informacje.",
+   "fixed": {
+    "ref": "streets:tadeusza_boya_zelenskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Boy-Żeleński",
+       "birth": 1874,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski tłumacz, krytyk literacki i teatralny",
+        "en": "Polish translator and literary and theatre critic",
+        "de": "polnischer Übersetzer, Literatur- und Theaterkritiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Kamil Marcjan Żeleński, pseudonim „Boy”, znany jako Tadeusz Boy-Żeleński (ur. 21 grudnia 1874 w Warszawie, zm. 4 lipca 1941 we Lwowie) – polski tłumacz, krytyk literacki i teatralny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 25. „ul. Tadeusza Żeleńskiego-Boya” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Tadeusza Boya-Żeleńskiego”,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Boya-Żeleńskiego (1874–1941), polskiego tłumacza, krytyka literackiego i teatralnego. W dzienniku urzędowym z 1966 r. ulica figurowała jako „Tadeusza Żeleńskiego-Boya”; uchwałą z 1994 r. zmieniono pisownię na „Tadeusza Boya-Żeleńskiego”.",
+      "en": "The name refers to Tadeusz Boy-Żeleński (1874–1941), a Polish translator and literary and theatre critic. In the official gazette of 1966 the street was listed as “Tadeusza Żeleńskiego-Boya”; a resolution of 1994 changed the spelling to “Tadeusza Boya-Żeleńskiego”.",
+      "de": "Der Name bezieht sich auf Tadeusz Boy-Żeleński (1874–1941), einen polnischen Übersetzer sowie Literatur- und Theaterkritiker. Im Amtsblatt von 1966 war die Straße als „Tadeusza Żeleńskiego-Boya“ aufgeführt; ein Beschluss von 1994 änderte die Schreibweise in „Tadeusza Boya-Żeleńskiego“."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 25. „ul. Tadeusza Żeleńskiego-Boya” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Tadeusza Boya-Żeleńskiego”,"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Tadeusza Żeleńskiego-Boya",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "Dz. Urz. RN m. Krakowa Nr 12 z 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Tadeusza Żeleńskiego-Boya” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Boya-Żeleńskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 25. „ul. Tadeusza Żeleńskiego-Boya” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Tadeusza Boya-Żeleńskiego”,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 1994 r. dotyczy pisowni nazwy."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_czackiego",
+   "decision": "corrected",
+   "reason": "Pominięto motywację dawnej nazwy Szkolna (budynek szkoły powszechnej) i jej poświadczenie sprzed 1912 r., a DE „politischer Aktivist” nie oddaje „działacza politycznego” i kłóci się z rolą „Politiker”.",
+   "fixed": {
+    "ref": "streets:tadeusza_czackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Czacki",
+       "birth": 1765,
+       "death": 1813,
+       "wiki": "W1",
+       "role": {
+        "pl": "działacz polityczny, historyk i reformator szkolnictwa, założyciel Liceum Krzemienieckiego",
+        "en": "political figure, historian and education reformer, founder of the Krzemieniec Lyceum",
+        "de": "Politiker, Historiker und Schulreformer, Gründer des Lyzeums in Krzemieniec"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TADEUSZ CZACKI (1765-1813), działacz polityczny, organizator handlu i przemysłu, historyk, reformator szkolnictwa, założyciel słynnego Liceum Krzemienieckiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Tadeusz Czacki herbu Świnka, krypt.: T. C., (ur. 28 sierpnia 1765 w Porycku na Wołyniu, zm. 8 lutego 1813 w Dubnie na Wołyniu) – polski działacz oświatowy i gospodarczy, pedagog, historyk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ CZACKI (1765-1813), działacz polityczny, organizator handlu i przemysłu, historyk, reformator szkolnictwa, założyciel słynnego Liceum Krzemienieckiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Czackiego (1765–1813), działacza politycznego, historyka i reformatora szkolnictwa, założyciela Liceum Krzemienieckiego. Na początku XX w., przed włączeniem Ludwinowa do Krakowa, ulica nazywała się Szkolna, ponieważ stał przy niej budynek szkoły powszechnej. Obecną nazwę otrzymała w 1912 r.",
+      "en": "The name refers to Tadeusz Czacki (1765–1813), a political figure, historian and education reformer, founder of the Krzemieniec Lyceum. At the beginning of the 20th century, before Ludwinów was incorporated into Kraków, the street was called Szkolna (“School”), as the local elementary school stood on it. It received its present name in 1912.",
+      "de": "Der Name bezieht sich auf Tadeusz Czacki (1765–1813), einen Politiker, Historiker und Schulreformer, den Gründer des Lyzeums in Krzemieniec. Anfang des 20. Jahrhunderts, vor der Eingemeindung von Ludwinów nach Krakau, hieß die Straße Szkolna („Schulstraße“), da dort das Gebäude der Volksschule stand. Ihren heutigen Namen erhielt sie 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przed włączeniem Ludwinowa do Krakowa, na początku XX W., ulica nosiła nazwę ul. Szkolnej (znajdował się przy niej budynek ówczesnej szkoły powszechnej)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 nazwa została zmieniona na obecną (DRK 1912)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Szkolna",
+      "precision": "range",
+      "start": 1901,
+      "end": 1912,
+      "original_label": "na początku XX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Przed włączeniem Ludwinowa do Krakowa, na początku XX W., ulica nosiła nazwę ul. Szkolnej (znajdował się przy niej budynek ówczesnej szkoły powszechnej)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Tadeusza Czackiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 nazwa została zmieniona na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 nazwa została zmieniona na obecną (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_district_adjacent"
+    ],
+    "note": "Hasło M podaje dzielnicę Ludwinów; GIS: XIII Podgórze. Ta sama nazwa i typ."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_kantora",
+   "decision": "accepted",
+   "reason": "Patron, daty, rola i zmiana nazwy z Jana Marchewczyka (uchwała z 14 czerwca 1991 r.) zgodne z B1 i W1; tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:tadeusza_kasprzyckiego",
+   "decision": "accepted",
+   "reason": "Patron i data uchwały zgodne z B1, biogram dosłownie z W1, dzielnica VII zgodna; stopień „generał dywizji” oddany odpowiednikiem stosowanym w całym zbiorze."
+  },
+  {
+   "ref": "streets:tadeusza_kosciuszki",
+   "decision": "corrected",
+   "reason": "Pominięto średniowieczne pochodzenie drogi i przebudowę 1849–1855; motywację oddano niezręcznie („Motywem nazwania była droga”, „motivated by the road”), a rok 1909 opisano jako treść źródła zamiast momentu włączenia Półwsia; dodano zdarzenia przebudowy i nazwy Droga do Bielan.",
+   "fixed": {
+    "ref": "streets:tadeusza_kosciuszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Kościuszko",
+       "birth": 1746,
+       "death": 1817,
+       "wiki": "W1",
+       "role": {
+        "pl": "uczestnik wojny o niepodległość Stanów Zjednoczonych, naczelnik powstania przeciw zaborcom z 1794 r.",
+        "en": "participant in the American War of Independence, leader of the 1794 uprising against the partitioning powers",
+        "de": "Teilnehmer am Unabhängigkeitskrieg der Vereinigten Staaten, Anführer des Aufstands von 1794 gegen die Teilungsmächte"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TADEUSZ ANDRZEJ KOŚCIUSZKO (1746-1817), uczestnik wojny o niepodległość Stanów Zjednoczonych, naczelnik powstania przeciw zaborcom w r. 1 794."
+        },
+        {
+         "id": "W1",
+         "quote": "Andrzej Tadeusz Bonawentura Kościuszko (ur. 4 lutego 1746 w Mereczowszczyźnie, zm. 15 października 1817 w Solurze) – polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W momencie włączania Półwsia do Krakowa nosiła już nazwę ul. T. Kościuszki (DRK 1909), umotywowaną tym, że stanowiła drogę z miasta na kopiec Kościuszki."
+      },
+      {
+       "id": "M1",
+       "quote": "TADEUSZ ANDRZEJ KOŚCIUSZKO (1746-1817), uczestnik wojny o niepodległość Stanów Zjednoczonych, naczelnik powstania przeciw zaborcom w r. 1 794."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Kościuszki (1746–1817), naczelnika powstania z 1794 r., a nadano ją dlatego, że ulica stanowiła drogę z miasta na kopiec Kościuszki. Niegdyś była częścią średniowiecznej drogi do klasztoru Norbertanek; w latach 1849–1855 przebudowano ją jako dojazd do powstających fortyfikacji. Pod koniec XIX i na początku XX w. określano ją jako Drogę do Bielan. Obecną nazwę nosiła już w chwili włączania Półwsia do Krakowa, co poświadcza źródło z 1909 r.",
+      "en": "The name refers to Tadeusz Kościuszko (1746–1817), leader of the 1794 uprising, and was chosen because the street was the route from the city to the Kościuszko Mound. It was once part of a medieval road to the Norbertine convent; in 1849–1855 it was rebuilt as an access road to the fortifications then under construction. In the late 19th and early 20th centuries it was referred to as Droga do Bielan (“Road to Bielany”). It already bore its present name when Półwsie was incorporated into Kraków, as attested by a source from 1909.",
+      "de": "Der Name bezieht sich auf Tadeusz Kościuszko (1746–1817), den Anführer des Aufstands von 1794, und wurde gewählt, weil die Straße der Weg von der Stadt zum Kościuszko-Hügel war. Sie war einst Teil einer mittelalterlichen Straße zum Kloster der Norbertanerinnen; 1849–1855 wurde sie als Zufahrt zu den damals entstehenden Befestigungen ausgebaut. Ende des 19. und Anfang des 20. Jahrhunderts wurde sie als Droga do Bielan („Weg nach Bielany“) bezeichnet. Ihren heutigen Namen trug sie bereits bei der Eingemeindung von Półwsie nach Krakau, wie eine Quelle von 1909 belegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W momencie włączania Półwsia do Krakowa nosiła już nazwę ul. T. Kościuszki (DRK 1909), umotywowaną tym, że stanowiła drogę z miasta na kopiec Kościuszki."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica stanowiła ongiś część średniowiecznej drogi, prowadzącej do klasztoru Norbertanek"
+      },
+      {
+       "id": "M1",
+       "quote": "Pod koniec XIX i na początku XX w. określano ją jako Drogę do Bielan (P 1900)."
+      },
+      {
+       "id": "M1",
+       "quote": "W l. 1849-1855 drogę przebudowano, poniewaz stanowiła dojazd do powstających wówczas fortyfikacji"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Tadeusza Kościuszki",
+      "precision": "range",
+      "start": 1849,
+      "end": 1855,
+      "original_label": "W l. 1849-1855",
+      "ev": {
+       "id": "M1",
+       "quote": "W l. 1849-1855 drogę przebudowano, poniewaz stanowiła dojazd do powstających wówczas fortyfikacji"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Droga do Bielan",
+      "precision": "circa",
+      "start": 1900,
+      "end": null,
+      "original_label": "Pod koniec XIX i na początku XX w. określano ją jako Drogę do Bielan (P 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Pod koniec XIX i na początku XX w. określano ją jako Drogę do Bielan (P 1900)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Tadeusza Kościuszki",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "nosiła już nazwę ul. T. Kościuszki (DRK 1909)",
+      "ev": {
+       "id": "M1",
+       "quote": "W momencie włączania Półwsia do Krakowa nosiła już nazwę ul. T. Kościuszki (DRK 1909), umotywowaną tym, że stanowiła drogę z miasta na kopiec Kościuszki."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacze X1 i X2 dotyczą innych ulic i nie zostały użyte. Rok 1909 to rok źródła (poświadczenie), nie rok aktu."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_lehra_splawinskiego",
+   "decision": "corrected",
+   "reason": "Tekst nie podawał, na czym polegała zmiana pisowni („Lehra Spławińskiego” bez łącznika), i brakowało poświadczenia tej formy z 1977 r., które zawiera B1.",
+   "fixed": {
+    "ref": "streets:tadeusza_lehra_splawinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Lehr-Spławiński",
+       "birth": 1891,
+       "death": 1965,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski językoznawca, slawista, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish linguist and Slavist, professor at the Jagiellonian University",
+        "de": "polnischer Sprachwissenschaftler und Slawist, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Lehr-Spławiński (ur. 20 września 1891 w Krakowie, zm. 17 lutego 1965 tamże) – polski językoznawca, slawista, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 11. „ul. Tadeusza Lehra Spławińskiego” wymienioną w Dz. Urz. RN m. Krakowa nr 22 z 1977 r. zmienia się na „ul. Tadeusza Lehra-Spławińskiego”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Lehra-Spławińskiego (1891–1965), polskiego językoznawcy i slawisty, profesora Uniwersytetu Jagiellońskiego. W dzienniku urzędowym z 1977 r. ulica figurowała jako „Tadeusza Lehra Spławińskiego”; uchwałą z 1994 r. zmieniono pisownię na „Tadeusza Lehra-Spławińskiego”.",
+      "en": "The name refers to Tadeusz Lehr-Spławiński (1891–1965), a Polish linguist and Slavist, professor at the Jagiellonian University. In the official gazette of 1977 the street was listed as “Tadeusza Lehra Spławińskiego”; a resolution of 1994 changed the spelling to “Tadeusza Lehra-Spławińskiego”.",
+      "de": "Der Name bezieht sich auf Tadeusz Lehr-Spławiński (1891–1965), einen polnischen Sprachwissenschaftler und Slawisten, Professor an der Jagiellonen-Universität. Im Amtsblatt von 1977 war die Straße als „Tadeusza Lehra Spławińskiego“ aufgeführt; ein Beschluss von 1994 änderte die Schreibweise in „Tadeusza Lehra-Spławińskiego“."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 11. „ul. Tadeusza Lehra Spławińskiego” wymienioną w Dz. Urz. RN m. Krakowa nr 22 z 1977 r. zmienia się na „ul. Tadeusza Lehra-Spławińskiego”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Tadeusza Lehra Spławińskiego",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "Dz. Urz. RN m. Krakowa nr 22 z 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Tadeusza Lehra Spławińskiego” wymienioną w Dz. Urz. RN m. Krakowa nr 22 z 1977 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Lehra-Spławińskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 11. „ul. Tadeusza Lehra Spławińskiego” wymienioną w Dz. Urz. RN m. Krakowa nr 22 z 1977 r. zmienia się na „ul. Tadeusza Lehra-Spławińskiego”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt dotyczy pisowni nazwy."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_motarskiego",
+   "decision": "corrected",
+   "reason": "Usunięto dopisek redakcyjny „Bliższych danych o patronie brak w materiale”, który nie jest treścią do publikacji (brak biogramu sygnalizuje flaga no_biography).",
+   "fixed": {
+    "ref": "streets:tadeusza_motarskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Motarski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 20/ ul. Tadeusza Motarskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Motarskiego. Nadano ją w 1995 r. ulicy, która wcześniej nie miała nazwy.",
+      "en": "The name refers to Tadeusz Motarski. It was given in 1995 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf Tadeusz Motarski. Er wurde 1995 einer bis dahin namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 20/ ul. Tadeusza Motarskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Motarskiego",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 20/ ul. Tadeusza Motarskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak W i J o tym patronie w pakiecie."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_ochlewskiego",
+   "decision": "corrected",
+   "reason": "Dawną nazwę ulicy podano błędnie jako „C. Wojnarowska”; właściwa nazwa w brzmieniu z B1 to „C. Wojnarowskiej” (dopełniacz jest częścią nazwy).",
+   "fixed": {
+    "ref": "streets:tadeusza_ochlewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Ochlewski",
+       "birth": 1894,
+       "death": 1975,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski skrzypek, pedagog i wydawca muzyczny",
+        "en": "Polish violinist, music educator and music publisher",
+        "de": "polnischer Geiger, Musikpädagoge und Musikverleger"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Ochlewski (ur. 22 marca 1894 w Olszanie, zm. 26 stycznia 1975 w Warszawie) – polski skrzypek, pedagog i wydawca muzyczny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Ochlewskiego (1894–1975), polskiego skrzypka, pedagoga i wydawcy muzycznego. Nadano ją w 1991 r. w miejsce wcześniejszej nazwy „C. Wojnarowskiej”.",
+      "en": "The name refers to Tadeusz Ochlewski (1894–1975), a Polish violinist, music educator and music publisher. It was given in 1991, replacing the earlier name “C. Wojnarowskiej”.",
+      "de": "Der Name bezieht sich auf Tadeusz Ochlewski (1894–1975), einen polnischen Geiger, Musikpädagogen und Musikverleger. Er wurde 1991 anstelle des früheren Namens „C. Wojnarowskiej“ vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Ochlewskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     }
+    ],
+    "flags": [
+     "act_spelling_variant"
+    ],
+    "note": "Akt B1 podaje formę „Ochlawskiego”; przyjęto zapis Ochlewski zgodny z nazwą ulicy i W1. Do weryfikacji."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_pawlikowskiego",
+   "decision": "corrected",
+   "reason": "Dawna nazwa miała błędną formę „A. Grabowski Boczna” (w PL „A. Grabowski Boczną”) zamiast „A. Grabowskiego Boczna” z M1, w tekstach i w zdarzeniu; doprecyzowano też lata dyrekcji teatru.",
+   "fixed": {
+    "ref": "streets:tadeusza_pawlikowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Pawlikowski",
+       "birth": 1861,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "reżyser, krytyk teatralny i muzyczny, dyrektor teatru im. J. Słowackiego",
+        "en": "theatre director, theatre and music critic, director of the J. Słowacki Theatre",
+        "de": "Theaterregisseur, Theater- und Musikkritiker, Direktor des J.-Słowacki-Theaters"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Tadeusz Pawlikowski (ur. 9 listopada 1861 w Medyce, zm. 28 września 1915 w Krakowie) – reżyser i dyrektor teatrów."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Pawlikowskiego (1861–1915), reżysera, krytyka teatralnego i muzycznego, dyrektora teatru im. J. Słowackiego w latach 1893–1899 i 1913–1915. Ulicę wytyczono w latach trzydziestych XX w.; początkowo nosiła nazwę A. Grabowskiego Boczna, a obecną nadano jej w 1951 r.",
+      "en": "The name refers to Tadeusz Pawlikowski (1861–1915), a stage director and theatre and music critic, director of the J. Słowacki Theatre in 1893–1899 and 1913–1915. The street was laid out in the thirties of the 20th century; it was originally called A. Grabowskiego Boczna and was given its present name in 1951.",
+      "de": "Der Name bezieht sich auf Tadeusz Pawlikowski (1861–1915), einen Regisseur, Theater- und Musikkritiker, der 1893–1899 und 1913–1915 Direktor des J.-Słowacki-Theaters war. Die Straße wurde in den dreißiger Jahren des 20. Jahrhunderts angelegt; zunächst hieß sie A. Grabowskiego Boczna, ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      },
+      {
+       "id": "M1",
+       "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "A. Grabowskiego Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "Wytyczona w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Tadeusza Pawlikowskiego",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "Obecną nadano jej w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M o tej samej nazwie i typie, dzielnica Piasek (dziś I)."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_peipera",
+   "decision": "accepted",
+   "reason": "Patron i data uchwały zgodne z B1, daty i rola dosłownie z W1 (jedyny kandydat), dzielnica VI zgodna; tłumaczenia wierne i poprawne."
+  },
+  {
+   "ref": "streets:tadeusza_pilarskiego",
+   "decision": "corrected",
+   "reason": "EN/DE miały powtórzenia i niezręczności („Funktionär des Kanusports und Förderer des Kanusports”, „kayaking activist and promoter of canoeing”, „District IV council, Prądnik Biały”), a rok 2025 i biogram w etymologii nie miały cytatów.",
+   "fixed": {
+    "ref": "streets:tadeusza_pilarskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Pilarski",
+       "birth": 1922,
+       "death": 1984,
+       "wiki": null,
+       "role": {
+        "pl": "działacz i popularyzator kajakarstwa, szef Okręgowego Związku Kajakowego w Krakowie",
+        "en": "canoeing official and promoter of the sport, head of the regional canoe association in Kraków",
+        "de": "Funktionär und Förderer des Kanusports, Leiter des regionalen Kanuverbands in Krakau"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Tadeusz Pilarski (ur. 15 maja 1922 r. w Tarnowie, zm. 11 września 1984 r. w Krakowie). Popularyzował kajakarstwo, organizował wiele imprez sportowych, był działaczem polskich i międzynarodowych organizacji kajakowych."
+        },
+        {
+         "id": "J1",
+         "quote": "Przez całe lata był wzorowym szefem Okręgowego Związku Kajakowego w Krakowie i wiceprezesem Polskiego Związku Kajakowego w Warszawie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXII/518/25 z dnia 2025-03-26, § 1: Nadaje się nazwę ul. Tadeusza Pilarskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Pilarskiego (1922–1984), popularyzatora kajakarstwa, działacza polskich i międzynarodowych organizacji kajakowych. Nadano ją w 2025 r. na wniosek Rady Dzielnicy IV Prądnik Biały.",
+      "en": "The name refers to Tadeusz Pilarski (1922–1984), who popularised kayaking and was active in Polish and international canoeing organisations. It was given in 2025 at the request of the council of District IV Prądnik Biały.",
+      "de": "Der Name bezieht sich auf Tadeusz Pilarski (1922–1984), der den Kanusport bekannt machte und in polnischen und internationalen Kanuverbänden aktiv war. Er wurde 2025 auf Antrag des Rates des Stadtbezirks IV Prądnik Biały vergeben."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o nazwanie ulicy imieniem Tadeusza Pilarskiego wystąpiła Rada Dzielnicy IV Prądnik Biały"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXII/518/25 z dnia 2025-03-26, § 1: Nadaje się nazwę ul. Tadeusza Pilarskiego"
+      },
+      {
+       "id": "J1",
+       "quote": "Tadeusz Pilarski (ur. 15 maja 1922 r. w Tarnowie, zm. 11 września 1984 r. w Krakowie). Popularyzował kajakarstwo, organizował wiele imprez sportowych, był działaczem polskich i międzynarodowych organizacji kajakowych."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Pilarskiego",
+      "precision": "day",
+      "start": "2025-03-26",
+      "end": null,
+      "original_label": "2025-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXII/518/25 z dnia 2025-03-26, § 1: Nadaje się nazwę ul. Tadeusza Pilarskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 dotyczy innego Tadeusza Pilarskiego (aktor, 1866–1940); nie użyto. Biogram z J."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_polomskiego",
+   "decision": "corrected",
+   "reason": "EN „running across Aleksandra Fredry Street” i DE „quer zur” błędnie oddają „przecznicę” (boczną odchodzącą od ulicy); usunięto też dopisek redakcyjny o braku danych w materiale.",
+   "fixed": {
+    "ref": "streets:tadeusza_polomskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Połomski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXX/651/05 z dnia 2005-01-26, § 1: Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących, posiadających nazwy ulic: 2/ ul. Tadeusza Połomskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Połomskiego. Nadano ją w 2005 r. bezimiennej dotąd przecznicy ulicy Aleksandra Fredry.",
+      "en": "The name refers to Tadeusz Połomski. It was given in 2005 to a previously unnamed side street off ulica Aleksandra Fredry.",
+      "de": "Der Name bezieht sich auf Tadeusz Połomski. Er wurde 2005 einer bis dahin namenlosen Seitenstraße der ulica Aleksandra Fredry gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXX/651/05 z dnia 2005-01-26, § 1: Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących, posiadających nazwy ulic: 2/ ul. Tadeusza Połomskiego"
+      },
+      {
+       "id": "B1",
+       "quote": "położonej w Dzielnicy IX przecznicy z ul. Aleksandra Fredry, pierwszej w lewo od ul. Chochołowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Połomskiego",
+      "precision": "day",
+      "start": "2005-01-26",
+      "end": null,
+      "original_label": "2005-01-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXX/651/05 z dnia 2005-01-26, § 1: Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących, posiadających nazwy ulic: 2/ ul. Tadeusza Połomskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Akt podaje też formę „Połomskiego” wg PESEL. Brak W i J o patronie."
+   }
+  }
+ ]
+}

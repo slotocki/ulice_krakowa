@@ -1,0 +1,165 @@
+{
+ "batch": "N054",
+ "items": [
+  {
+   "ref": "streets:zakliki_z_mydlnik",
+   "reason": "Objaśnienie położenia Mydlnik pochodzi z W1, dodano cytat (dotyczy miejsca, nie patrona).",
+   "fixed": {
+    "ref": "streets:zakliki_z_mydlnik",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby zwanej Zaklika z Mydlnik (Mydlniki to dziś obszar Krakowa); nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person known as Zaklika of Mydlniki (now an area of Kraków); it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Zaklika aus Mydlniki (heute ein Gebiet in Krakau); es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Mydlniki – obszar Krakowa wchodzący w skład Dzielnicy VI Bronowice, dawniej wieś służebna."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dokumentu i biogramu; W1 dotyczy wsi Mydlniki, nie patrona."
+   }
+  },
+  {
+   "ref": "streets:zamogile",
+   "reason": "Informacja o dawnej wsi Mogiła pochodzi z W1, dodano cytat.",
+   "fixed": {
+    "ref": "streets:zamogile",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona z przyimkiem „za” od rzeczownika „mogiła” (kopiec grobowy) albo od nazwy Mogiła, dawnej wsi, obecnie części Krakowa; nie ustalono, które odczytanie jest właściwe.",
+      "en": "The name combines the preposition “za” (behind, beyond) with either the noun “mogiła” (grave mound) or the name Mogiła, a former village that is now part of Kraków; it has not been established which reading is correct.",
+      "de": "Der Name verbindet die Präposition „za“ (hinter, jenseits) entweder mit dem Substantiv „mogiła“ (Grabhügel) oder mit dem Namen Mogiła, einem ehemaligen Dorf, das heute zu Krakau gehört; es ist nicht geklärt, welche Deutung zutrifft."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Mogiła – dawna wieś, obecnie część miasta Krakowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zasluzonych",
+   "reason": "Imiesłów w zdaniu PL nie miał orzeczenia; DE dostosowano do nowego brzmienia (bez „grupy”).",
+   "fixed": {
+    "ref": "streets:zasluzonych",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osób zasłużonych; utworzono ją od przymiotnika „zasłużony”.",
+      "en": "The name refers to people of merit; it is formed from the adjective “zasłużony” (distinguished, of merit).",
+      "de": "Der Name bezieht sich auf verdiente Personen und ist vom Adjektiv „zasłużony“ (verdient) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "People of Merit",
+     "de": "Verdiente Personen"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zamknieta",
+   "reason": "Dopisane hasło M1 wyjaśnia nazwę położeniem przy torze kolejowym i podaje rok 1923; podstawa document, dodano zdarzenia.",
+   "fixed": {
+    "ref": "streets:zamknieta",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wynika z usytuowania ulicy: zamykał ją dawny tor kolejowy z Bonarki do Płaszowa, w okresie powojennym przesunięty nieco bliżej miasta. Ulicę wytyczono i nazwano w 1923 r.",
+      "en": "The name reflects the street’s location: it was closed off by the former railway track from Bonarka to Płaszów, which was moved slightly closer to the city in the post-war period. The street was laid out and named in 1923.",
+      "de": "Der Name ergibt sich aus der Lage der Straße: Sie wurde durch das ehemalige Bahngleis von Bonarka nach Płaszów abgeschlossen, das in der Nachkriegszeit etwas näher an die Stadt verlegt wurde. Die Straße wurde 1923 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Closed",
+     "de": "Geschlossen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zamknięta",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zamknięta",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

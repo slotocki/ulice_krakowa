@@ -1,0 +1,1018 @@
+{
+ "pack": "R14",
+ "items": [
+  {
+   "ref": "streets:marcelego_nenckiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: poprawka pisowni z 1994 r. jest osobnym zdarzeniem. Poprawiono tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: poświadczenie z 1966 r. zamiast roku korekty pisowni; zdarzenia bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Uchwała z 1994 r. poprawia tylko pisownię; najstarszy zapis tej nazwy (Nęckiego) jest w dzienniku z 1966 r., rok nadania nieznany."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marcina_borelowskiego_lelewela",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: czas powstania ulicy jest tylko prawdopodobny, więc zastrzeżenie weszło do original_label. Skrócono też zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "NIENAPRAWIONE w widocznym tekście osi: walidator nie dopuszcza circa z zakresem lat, a dowód nie podaje jednego roku. W etykiecie dodano tylko „prawdopodobnie” w original_label (podpowiedź przy dacie); potrzebne circa z polem end w walidatorze."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1950,
+    "end": 1959,
+    "reason": "Nazwę pierwotną przywrócono w latach pięćdziesiątych XX w.; dokładny rok przywrócenia i rok pierwszego nadania nie są znane (1956 to data źródła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marcina_borelowskiego_lelewela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Borelowski",
+       "birth": 1829,
+       "death": 1863,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzemieślnik, pułkownik powstania styczniowego",
+        "en": "craftsman and colonel of the January Uprising",
+        "de": "Handwerker und Oberst des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+        },
+        {
+         "id": "W1",
+         "quote": "Marcin Maciej Borelowski, ps. „Lelewel” (ur. 29 października 1829 w Półwsiu Zwierzynieckim, zm. 6 lub 7 września 1863 w Sowiej Górze k. Batorza) – polski rzemieślnik, działacz społeczny i patriotyczny, pułkownik w powstaniu styczniowym"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza. Pod pseudonimem „Lelewel” brał udział w powstaniu 1863 r. jako pułkownik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Marcina Borelowskiego (1829–1863), pseudonim „Lelewel”, rzemieślnika i pułkownika powstania styczniowego, urodzonego na Półwsiu Zwierzynieckim. Ulica powstała prawdopodobnie pod koniec XIX w. W chwili włączenia Półwsia do Krakowa nosiła już tę nazwę, zapewne związaną z lokalną tradycją. W 1912 r. przemianowano ją na ulicę Joachima Lelewela, historyka; nazwę pierwotną przywrócono w latach pięćdziesiątych XX w., choć potocznie nadal mówiono tylko: ulica Lelewela.",
+      "en": "The name refers to Marcin Borelowski (1829–1863), known by the pseudonym “Lelewel”, a craftsman and colonel in the January Uprising who was born in Półwsie Zwierzynieckie. The street was probably created in the late 19th century. When Półwsie was incorporated into Kraków it already bore this name, presumably linked to local tradition. In 1912 it was renamed after the historian Joachim Lelewel; the original name was restored in the ’50s, although in everyday speech people still said only ulica Lelewela.",
+      "de": "Der Name bezieht sich auf Marcin Borelowski (1829–1863) mit dem Pseudonym „Lelewel“, einen Handwerker und Oberst im Januaraufstand, der in Półwsie Zwierzynieckie geboren wurde. Die Straße entstand wahrscheinlich gegen Ende des 19. Jahrhunderts. Bei der Eingemeindung von Półwsie nach Krakau trug sie bereits diesen Namen, der wohl mit der örtlichen Tradition zusammenhing. 1912 wurde sie nach dem Historiker Joachim Lelewel umbenannt; in den 50er-Jahren des 20. Jahrhunderts erhielt sie den ursprünglichen Namen zurück, obwohl man im Alltag weiterhin nur ulica Lelewela sagte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "w momencie owego włączenia nosiła już swą obecną nazwę, zapewne związaną z lokalną tradycją"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "W języku potocznym funkcjonuje jednak nadal tylko nazwa ul. Lelewela."
+      },
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "prawdopodobnie pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Joachima Lelewela",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "W latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      }
+     }
+    ],
+    "flags": [
+     "pseudonym_patron"
+    ],
+    "note": "Patron: Marcin Borelowski (pseudonim „Lelewel”), nie Joachim Lelewel (nazwa z 1912 r.). Dzielnica M zgodna z GIS. Powstanie ulicy pod koniec XIX w. jest w źródle tylko prawdopodobne (zastrzeżenie w original_label)."
+   }
+  },
+  {
+   "ref": "streets:mariacki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii we wszystkich trzech językach.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1858,
+    "reason": "Plac otrzymał obecną nazwę oficjalnie w 1858 r.; formy z 1880 i 1881 r. to późniejsze zapisy tej nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:mariana_batki",
+   "decision": "fixed",
+   "reason": "Uchwała z 2000 r. opisuje stan istniejący, więc zamiast zmiany przebiegu zapisano poświadczenie nazwy. Akt podaje imię i nazwisko patrona, stąd podstawa document w obu polach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdarzenie geometry_changed zamieniono na name_attested z tego samego aktu; osobnego typu „opis przebiegu” w formacie nie ma."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 2000,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy w dowodach to uchwała z 2000 r. o przebiegu istniejącej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mariana_batki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Batko",
+       "birth": 1901,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski pedagog",
+        "en": "Polish educator",
+        "de": "polnischer Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Marian Batko (ur. 25 marca 1901 w Płaszowie, zm. 27 kwietnia 1941 w KL Auschwitz) – polski pedagog."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Mariana Batki /wg PESEL ul. Batki/ - jako położonej w Dzielnicy XIII przecznicy z ul. Żołnierskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Mariana Batki (1901–1941), polskiego pedagoga urodzonego w Płaszowie, zmarłego w obozie koncentracyjnym Auschwitz.",
+      "en": "The name refers to Marian Batko (1901–1941), a Polish educator born in Płaszów who died in the Auschwitz concentration camp.",
+      "de": "Der Name bezieht sich auf Marian Batko (1901–1941), einen in Płaszów geborenen polnischen Pädagogen, der im Konzentrationslager Auschwitz starb."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Mariana Batki /wg PESEL ul. Batki/ - jako położonej w Dzielnicy XIII przecznicy z ul. Żołnierskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Marian Batko (ur. 25 marca 1901 w Płaszowie, zm. 27 kwietnia 1941 w KL Auschwitz) – polski pedagog."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Mariana Batki",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 5/ ul. Mariana Batki"
+      }
+     }
+    ],
+    "flags": [
+     "route_act_no_naming"
+    ],
+    "note": "Uchwała z 2000 r. tylko opisuje przebieg istniejącej ulicy: poświadcza nazwę z imieniem i nazwiskiem patrona, ale jej nie nadaje i nie zmienia przebiegu. Biogram z W1, jedyny kandydat."
+   }
+  },
+  {
+   "ref": "streets:mariana_hemara",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i biogramem.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. zmieniono nazwę J. Saturna na Mariana Hemara."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:mariana_langiewicza",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "Ulica otrzymała nazwę w 1937 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:mariana_raciborskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z dowodami; ustalenie dotyczyło błędu w kodzie, już naprawionego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data dokładna w dowodach i w etykiecie; fałszywe „ok.” pochodziło z kodu i jest już naprawione."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Do 1951 r. ulica nazywała się J. Brodowicza Boczna, potem nosi nazwę obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:mariana_smoluchowskiego",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1960,
+    "reason": "Nazwę nadano w 1960 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marii_konopnickiej",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: nieoficjalna nazwa Podgórska dotyczy prowizorycznego ciągu z planu z 1916 r., nie przedłużenia za Matecznym po 1929 r. Przestawiono zdanie w PL, EN i DE i dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdanie o nazwie Podgórska przeniesiono przed lata 1922 i 1929, z datą planu 1916."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. postanowiono nadać tę nazwę nowej ulicy w miejscu kolei; wcześniejsza uliczka o tej nazwie nie ma w dowodach daty nadania."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marii_konopnickiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maria Konopnicka",
+       "birth": 1842,
+       "death": 1910,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska poetka i nowelistka okresu pozytywizmu",
+        "en": "Polish poet and short-story writer of the Positivist era",
+        "de": "polnische Dichterin und Novellistin der Epoche des Positivismus"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 23 maja 1842 w Suwałkach, zm. 8 października 1910 we Lwowie) – polska poetka i nowelistka okresu pozytywizmu"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARIA KONOPNICKA (1842-1910), poetka, nowelistka, autorka wielu utworów dla dzieci, działaczka społeczna"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia poetkę i nowelistkę Marię Konopnicką (1842–1910). Najpierw nosiła ją uliczka przy moście Dębnickim. W 1912 r. postanowiono nadać ją nowej ulicy, planowanej w miejscu kolei obwodowej zlikwidowanej w 1911 r. W budowie przeszkodziła I wojna światowa; prowizoryczny dalszy ciąg ulicy nosił pierwotnie (plan z 1916 r.) nieoficjalną nazwę ul. Podgórska. W 1922 r. ulica sięgała dzisiejszego Ronda Grunwaldzkiego, a w 1929 r. okolic Matecznego. W latach siedemdziesiątych XX w. zmieniono nieco przebieg ulicy, zbliżając ją do Wisły.",
+      "en": "The name honours the poet and short-story writer Maria Konopnicka (1842–1910). It was first borne by a small street by the Dębnicki Bridge. In 1912 it was decided to give the name to a new street planned on the site of the circular railway closed in 1911. The First World War hindered construction; the street’s provisional continuation originally bore the unofficial name Podgórska Street (plan of 1916). In 1922 the street reached today’s Rondo Grunwaldzkie, and in 1929 the Mateczny area. In the ’70s the route was altered slightly, bringing the street closer to the Vistula.",
+      "de": "Der Name ehrt die Dichterin und Novellistin Maria Konopnicka (1842–1910). Zunächst trug ihn eine kleine Straße an der Dębnicki-Brücke. 1912 beschloss man, ihn einer neuen Straße zu geben, die auf der Trasse der 1911 stillgelegten Ringbahn geplant war. Der Erste Weltkrieg behinderte den Bau; die provisorische Fortsetzung der Straße trug ursprünglich (Plan von 1916) den inoffiziellen Namen ul. Podgórska. 1922 reichte die Straße bis zum heutigen Rondo Grunwaldzkie, 1929 bis in die Gegend von Mateczny. In den 70er-Jahren des 20. Jahrhunderts wurde der Verlauf leicht geändert und die Straße näher an die Weichsel gerückt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nowo powstającą ulicę postanowiono nazwać ul. Marii Konopnickiej (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1922 sięgała do wysokości dzisiejszego Ronda Grunwaldzkiego, czyli do ówczesnej ul. Barskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "dłuższa ul. M. Konopnickiej (po stronie Rynku Dębnickiego)"
+      },
+      {
+       "id": "M1",
+       "quote": "Linię kolejową zlikwidowano w r. 1911 i Rada Miejska postanowiła utworzyć w jej miejscu ulicę"
+      },
+      {
+       "id": "M1",
+       "quote": "Jej prowizoryczny ciąg dalszy pierwotnie (P 1916) nosił nieoficjalną nazwę ul. Podgórskiej (prowadził w kierunku Podgórza)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1929 ulica dochodziła już w okolicę Matecznego (DRK 1929)"
+      },
+      {
+       "id": "M1",
+       "quote": "zmieniono nieco przebieg ulicy, zbliżając ją do Wisły"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Marii Konopnickiej",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "postanowiono nazwać ul. Marii Konopnickiej (DRK 1912)",
+      "ev": {
+       "id": "M1",
+       "quote": "nowo powstającą ulicę postanowiono nazwać ul. Marii Konopnickiej (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Marii Konopnickiej",
+      "precision": "year",
+      "start": 1922,
+      "end": null,
+      "original_label": "w r. 1922 sięgała do wysokości dzisiejszego Ronda Grunwaldzkiego",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1922 sięgała do wysokości dzisiejszego Ronda Grunwaldzkiego, czyli do ówczesnej ul. Barskiej"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Marii Konopnickiej",
+      "precision": "year",
+      "start": 1929,
+      "end": null,
+      "original_label": "W r. 1929 ulica dochodziła już w okolicę Matecznego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1929 ulica dochodziła już w okolicę Matecznego (DRK 1929)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Marii Konopnickiej",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "W latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych w związku z przebudową węzła drogowego przy nowo powstałym moście Grunwaldzkim zmieniono nieco przebieg ulicy"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Jubileusz 1902 i „20-lecie” z OCR nie są datami ulicy; pominięte."
+   }
+  },
+  {
+   "ref": "streets:marii_orwid",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i uzasadnieniem; ustalenie dotyczyło błędu w kodzie, już naprawionego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data dokładna w dowodach i w etykiecie; fałszywe „ok.” pochodziło z kodu i jest już naprawione."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marii_sklodowskiej_curie",
+   "decision": "kept",
+   "reason": "Etykieta już podaje zmianę nazwy w 1951 r. i korektę pisowni w 1994 r.; poprawiono tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data dokładna w dowodach i w etykiecie; fałszywe „ok.” pochodziło z kodu i jest już naprawione."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Nagłówek: 1951 zamiast roku korekty pisowni; zdarzenie z 1994 r. zostaje."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Imię uczonej nadano ulicy w 1951 r.; uchwała z 1994 r. zmieniła tylko pisownię i szyk nazwiska."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marka_eminowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i uzasadnieniem.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2017,
+    "reason": "Uchwałą z 30 sierpnia 2017 r. zmieniono nazwę Emila Dziedzica na Marka Eminowicza."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marka_nawary",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i uzasadnieniem.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2017,
+    "reason": "Uchwałą z 30 sierpnia 2017 r. zmieniono nazwę Zygmunta Młynarskiego na Marka Nawary."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marszalka_ferdinanda_focha",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z dowodami; ustalenie dotyczyło błędu w kodzie, już naprawionego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data dokładna w dowodach i w etykiecie; fałszywe „ok.” pochodziło z kodu i jest już naprawione."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1932 r. zastąpiono w 1951 r. nazwą A. Puszkina, a w 1990 r. ją przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marszalka_jozefa_pilsudskiego",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii i uchwałą; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1933 r. zastąpiono w 1948 r. nazwą Manifestu Lipcowego, a w 1990 r. ją przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marszalka_mikolaja_wolskiego",
+   "decision": "fixed",
+   "reason": "Akt podaje tylko tytuł, imię i nazwisko, a W1 wymienia kilku Mikołajów Wolskich, więc utożsamienie jest wnioskiem; tekst w trzech językach mówi teraz „najprawdopodobniej”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Pierwsze zdanie w PL, EN i DE zgodne z flagą homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "Uchwałą z 26 marca 2003 r. nadano nazwę bezimiennej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marszalka_mikolaja_wolskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mikołaj Wolski",
+       "birth": 1553,
+       "death": 1630,
+       "wiki": null,
+       "role": {
+        "pl": "marszałek wielki koronny",
+        "en": "Grand Marshal of the Crown of Poland",
+        "de": "Großmarschall der polnischen Krone"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Mikołaj Wolski (1553–1630) z Podhajec, h. Półkozic – marszałek wielki koronny, marszałek nadworny koronny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Mikołaja Wolskiego (1553–1630), marszałka wielkiego koronnego. Nadano ją w 2003 r. bezimiennej dotąd ulicy w Dzielnicy VII, przecznicy z ul. Orlej.",
+      "en": "The name most probably refers to Mikołaj Wolski (1553–1630), Grand Marshal of the Crown of Poland. It was assigned in 2003 to a previously unnamed street in district VII, a side street off Orla Street.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Mikołaj Wolski (1553–1630), Großmarschall der polnischen Krone. Er wurde 2003 einer bis dahin namenlosen Straße im Stadtbezirk VII verliehen, die von der ulica Orla abzweigt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego /wg PESEL ul. Marszałka Wolskiego/ - położonej w Dzielnicy VII, przecznicy z ul. Orlej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Marszałka Mikołaja Wolskiego",
+      "precision": "day",
+      "start": "2003-03-26",
+      "end": null,
+      "original_label": "Uchwała nr IX/77/03 z dnia 2003-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr IX/77/03 z dnia 2003-03-26, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Marszałka Mikołaja Wolskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt nie zawiera biogramu; spośród osób ze strony ujednoznaczniającej W1 tylko Mikołaj Wolski (1553–1630) był marszałkiem."
+   }
+  },
+  {
+   "ref": "streets:masarska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "Nazwę ulica otrzymała około 1920 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:matki_pauli_zofii_tajber",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: angielskie „between … and … and …” nie wskazywało końców odcinka.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „running from … to …”; PL i DE bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Uchwałą z 11 października 2000 r. odcinkowi ul. Zygmunta Glogera nadano obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:matki_pauli_zofii_tajber",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Paula Zofia Tajber",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwę odcinka ul. Zygmunta Glogera /pomiędzy ul. Piaszczystą i Białoprądnicką a wiaduktem PKP/ na ul. Matki Pauli Zofii Tajber /wg PESEL ul. Matki Tajber/."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od imion i nazwiska Matki Pauli Zofii Tajber. Uchwałą Rady Miasta z 11 października 2000 r. nadano ją odcinkowi ulicy Zygmunta Glogera między ulicami Piaszczystą i Białoprądnicką a wiaduktem PKP.",
+      "en": "The name comes from Mother (Matka) Paula Zofia Tajber. By a City Council resolution of 11 October 2000 it was given to the section of ulica Zygmunta Glogera running from ulica Piaszczysta and ulica Białoprądnicka to the PKP railway viaduct.",
+      "de": "Der Name geht auf Mutter (Matka) Paula Zofia Tajber zurück. Mit Beschluss des Stadtrats vom 11. Oktober 2000 erhielt ihn der Abschnitt der ulica Zygmunta Glogera zwischen der ulica Piaszczysta und der ulica Białoprądnicka einerseits und dem PKP-Eisenbahnviadukt andererseits."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 2: 3. Zmienia się nazwę odcinka ul. Zygmunta Glogera /pomiędzy ul. Piaszczystą i Białoprądnicką a wiaduktem PKP/ na ul. Matki Pauli Zofii Tajber"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Matki Pauli Zofii Tajber",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 2: 3. Zmienia się nazwę odcinka ul. Zygmunta Glogera /pomiędzy ul. Piaszczystą i Białoprądnicką a wiaduktem PKP/ na ul. Matki Pauli Zofii Tajber"
+      }
+     }
+    ],
+    "flags": [
+     "segment_act",
+     "no_biography"
+    ],
+    "note": "Ulica powstała przez wydzielenie i przemianowanie odcinka ul. Zygmunta Glogera; uchwała nie zawiera biogramu patronki."
+   }
+  },
+  {
+   "ref": "streets:maurycego_beniowskiego",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Nazwę Włodzimierza Koniecznego zmieniono na obecną w 1952 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:mazowiecka",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: w zdaniu polskim brakowało podmiotu „ulica”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano podmiot w PL; EN i DE bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Obecną nazwę ulica otrzymała w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mazowiecka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "obecną nazwę (od nazwy historycznej dzielnicy Polski Mazowsza) otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Mazowsza, historycznej dzielnicy Polski. Na planach z XVIII w. ulica widoczna jest jako bezimienna droga w kierunku Krowodrzy i Łobzowa. Na początku XX w. określano ją jako Drogę do Łobzowa, nieco później jako ul. Krowoderską, gdyż była przedłużeniem ulicy Krowoderskiej. Obecną nazwę otrzymała w 1912 r.",
+      "en": "The name comes from Mazovia (Mazowsze), a historical region of Poland. On 18th-century plans the street appears as an unnamed road leading towards Krowodrza and Łobzów. In the early 20th century it was referred to as Droga do Łobzowa (Road to Łobzów), and somewhat later as ul. Krowoderska, since it was an extension of that street. It received its present name in 1912.",
+      "de": "Der Name geht auf Masowien (Mazowsze) zurück, eine historische Region Polens. Auf Plänen des 18. Jahrhunderts ist die Straße als namenloser Weg in Richtung Krowodrza und Łobzów zu sehen. Zu Beginn des 20. Jahrhunderts wurde sie als Droga do Łobzowa (Weg nach Łobzów) bezeichnet, etwas später als ul. Krowoderska, da sie deren Verlängerung war. Ihren heutigen Namen erhielt sie 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "obecną nazwę (od nazwy historycznej dzielnicy Polski Mazowsza) otrzymała w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Jako bezimienna droga w kierunku podmiejskich osad Krowodrzy i Łobzowa widoczna jest na XVIII-wiecznych planach (P 1785)."
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XX w. (P 1900) określana jako Droga do Łobzowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Mazovian",
+     "de": "Masowisch"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Droga do Łobzowa",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "Na początku XX w. (P 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. (P 1900) określana jako Droga do Łobzowa"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mazowiecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "obecną nazwę (od nazwy historycznej dzielnicy Polski Mazowsza) otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:mackowa_gora",
+   "decision": "fixed",
+   "reason": "Uchwała tylko opisuje przebieg istniejącej ulicy, więc „zmiana przebiegu” była nieprawdziwa; zapisano poświadczenie nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 2003,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy w dowodach to uchwała z 2003 r. o przebiegu ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mackowa_gora",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z przymiotnika „Maćkowa”, utworzonego od zdrobnienia imienia Maciej (Maciek, Maćko), i rzeczownika „góra”.",
+      "en": "The name combines the possessive adjective “Maćkowa”, formed from a diminutive of the first name Maciej (Maciek, Maćko; English: Matthias), with the noun “góra” (hill, mountain).",
+      "de": "Der Name verbindet das besitzanzeigende Adjektiv „Maćkowa“, gebildet von einer Koseform des Vornamens Maciej (Maciek, Maćko; deutsch: Matthias), mit dem Substantiv „góra“ (Berg)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Maciek’s Hill",
+     "de": "Macieks Berg"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Maćkowa Góra",
+      "precision": "day",
+      "start": "2003-03-26",
+      "end": null,
+      "original_label": "z dnia 2003-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr IX/76/03 z dnia 2003-03-26, § 1: 2. Ustala się ciąg komunikacyjny: 3/ ul. Maćkowa Góra /wg PESEL ul. Maćkowa Góra/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała tylko opisuje przebieg istniejącej ulicy, więc poświadcza nazwę, a nie zmianę przebiegu; dowody nie mówią, o jakiego Macieja chodzi ani kiedy nadano nazwę."
+   }
+  },
+  {
+   "ref": "streets:mala",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem M1; odsyłacz X1 dotyczy innych ulic i placu Mały Rynek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "Obecną nazwę ulica otrzymała w 1881 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:maly_rynek",
+   "decision": "kept",
+   "reason": "Audytor ma rację, ale potrzebne hasło monografii nie należy do dowodów tego obiektu, więc nie wolno go tu cytować. Obecna etykieta jest zgodna z B1; do przepisania po dołączeniu dowodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "Pochodzenie nazwy i dawne nazwy są w D047, streets:mala X1; tekst do przepisania po dołączeniu hasła."
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "Usunięto rok 1994 z nagłówka (na razie poświadczenie 1966 z B1); rok 1836 i zdarzenia 1785 i 1836 wymagają X1."
+    },
+    {
+     "i": 2,
+     "result": "code",
+     "note": "Nazwa pełna i typ obiektu nie są polami etykiety; poprawia je wpis w data/curation/evidence/geometry/display_names.json."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Uchwała z 1994 r. zmienia tylko szyk nazwy; najstarszy zapis w dowodach tego obiektu (Rynek Mały) pochodzi z 1966 r. Po dołączeniu hasła monografii: 1836."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "D047",
+     "from_ref": "streets:mala",
+     "from_id": "X1",
+     "why": "Druga część X1 to sklejone w OCR hasło „Mały Rynek” (s. 98): nazwa w użyciu od pierwszej połowy XIX w. (plan z 1836 r.) w opozycji do Rynku Głównego, dawne nazwy od XVI w., Rynek Rzeźniczy (plan z 1785 r.). Dołączyć tylko część od słów „Mały Rynek - Śródmieście” do odsyłacza „Mały Rynek zob. Bohaterów Getta, plac”."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:melchiora_wankowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; rozbieżna data urodzenia jest podana uczciwie.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. zmieniono nazwę Leona Kruczkowskiego na Melchiora Wańkowicza."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:metalowcow",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii, z zachowanym „zapewne”; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Do 1951 r. ulica nosiła nazwę Wiślisko Boczna, potem nosi nazwę obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:michala_baluckiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Nazwę Polna zmieniono na obecną w 1951 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:michala_ossowskiego",
+   "decision": "kept",
+   "reason": "Poziom sprawdzony: akt podaje imię i nazwisko (etymologia: document), ale W2 wymienia dwie osoby tak się nazywające i nic nie rozstrzyga, o którą chodzi, więc patron pozostaje nieustalony (unknown, none).",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Znana jest tylko korekta wpisu z 2002 r.; skorowidze z 1961 i 1966 r. podawały inne imię (Mieczysława), a roku nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:michala_siedleckiego",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem monografii; do zmiany byłby tylko zapis dekady w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Do 1952 r. ulica nosiła nazwę J. Daszyńskiego Boczna, potem nosi nazwę obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:michala_stachowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; rok urodzenia z W1, bo w OCR jest uszkodzony.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "Nazwę Na Stawach zmieniono na obecną w 1937 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:miechowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem M1; odsyłacz X1 dotyczy innej ulicy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Obecną nazwę ulica otrzymała w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

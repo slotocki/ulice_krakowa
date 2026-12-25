@@ -1,0 +1,143 @@
+{
+ "batch": "N048",
+ "items": [
+  {
+   "ref": "streets:trybuny_ludow",
+   "reason": "Dziennik, miejsce i rok wydawania pochodzą z W1, dodano cytat.",
+   "fixed": {
+    "ref": "streets:trybuny_ludow",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do dziennika „Trybuna Ludów” (fr. La Tribune des Peuples), wydawanego w Paryżu w 1849 r.",
+      "en": "The name refers to the newspaper “Trybuna Ludów” (La Tribune des Peuples), published in Paris in 1849.",
+      "de": "Der Name bezieht sich auf die Zeitung „Trybuna Ludów“ (La Tribune des Peuples), die 1849 in Paris erschien."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "La Tribune des Peuples (fr. Trybuna Ludów) – międzynarodowy dziennik polityczny, głoszący idee Wiosny Ludów, wydawany w języku francuskim od 15 marca do 13 czerwca 1849 i ponownie od 1 października do 10 listopada tego samego roku w Paryżu."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tribune of the Peoples",
+     "de": "Tribüne der Völker"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Dopasowanie po brzmieniu tytułu; W1 dotyczy dziennika, nie dowodzi nadania nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:twardowskiego",
+   "reason": "Poprawiono przypadek: „wytyczono … jako drogę dojazdową”.",
+   "fixed": {
+    "ref": "streets:twardowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Twardowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "legendarny czarnoksiężnik z XVI w.",
+        "en": "legendary 16th-century sorcerer",
+        "de": "legendärer Zauberer des 16. Jahrhunderts"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach 1849–1855 jako drogę dojazdową do fortyfikacji w rejonie Skał Twardowskiego. Nazywano ją Główną Zakrzowiecką, a nazwę Twardowskiego otrzymała oficjalnie w 1912 r. Nazwa pochodzi od Piotra Twardowskiego, legendarnego czarnoksiężnika z XVI w., który ponoć miał pracownię w grocie na Krzemionkach Zakrzowskich.",
+      "en": "The street was laid out in 1849–1855 as an access road to fortifications near the Twardowski Rocks. It was known as Główna Zakrzowiecka and officially received the name Twardowskiego in 1912. The name comes from Piotr Twardowski, a legendary 16th-century sorcerer who reportedly had a workshop in a grotto in the Krzemionki Zakrzowskie hills.",
+      "de": "Die Straße wurde in den Jahren 1849–1855 als Zufahrtsstraße zu Befestigungen in der Nähe der Twardowski-Felsen angelegt. Sie wurde Główna Zakrzowiecka genannt; den Namen Twardowskiego erhielt sie offiziell 1912. Der Name geht auf Piotr Twardowski zurück, einen legendären Zauberer des 16. Jahrhunderts, der angeblich eine Werkstatt in einer Grotte auf den Krzemionki Zakrzowskie hatte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została w l. 1849-1855 jako droga dojazdowa do fortyfikacji umiejscowionych w rejonie tzw. Skał Twardowsklego."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912), nazwę oficjalnie otrzymała w r. 1912."
+      },
+      {
+       "id": "M1",
+       "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Główna Zakrzowiecka",
+      "precision": "range",
+      "start": 1849,
+      "end": 1855,
+      "original_label": "w l. 1849-1855",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została w l. 1849-1855 jako droga dojazdowa do fortyfikacji umiejscowionych w rejonie tzw. Skał Twardowsklego."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Główna Zakrzowiecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "DRK 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Twardowskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912), nazwę oficjalnie otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": [
+     "legendary_figure",
+     "no_biography"
+    ],
+    "note": "Monografia (hasło o Piotrze Twardowskim, dopasowanie po nazwie i patronie zgodne z dzielnicą i datami); postać legendarna, brak biogramu W. Wikipedia o ulicy nie dowodzi nadania nazwy."
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+# S02 — naprawa r02 po niezależnym needs_changes r01
+
+**Status autora: ready_for_review.** Autor nie nadaje accepted. Oceniane uwagi: S02-R01–R08 z zachowanego `data/curation/patches/S02/review.json`. Poprzednia rewizja pozostała nieodebrana; jej raport, recenzja, przykłady, manifest i diff nie zostały zmienione. Naprawa jest pierwszą z maksymalnie dwóch rund przydzielonych przez koordynatora.
+
+Autor/instancja: `/root/repair_s02_r02`. Jawny wymagany dispatch: `model=gpt-6.1-sol`, `reasoning_effort=high`, `fork_turns=none`. Koordynator przekazał te argumenty. Narzędzia nie ujawniają pomiaru rzeczywistego modelu i reasoning runtime; te metadane pozostają **unresolved**, nie przedstawiono ich jako potwierdzonego runtime. Dostęp do odczytu/zapisu przydzielonych plików, lokalnych testów i walidatorów był dostępny. Nie uruchamiano agentów, S03, migracji faktów ani publikacji.
+
+Przeczytano plan, politykę modeli, prompt wykonawcy S02, karty S02/REV-S02, raport autora r01, niezależny review r01, CONTRACT r01, przegląd planu oraz kod/schematy/testy. Nie znaleziono projektowego AGENTS.md. Stan wejścia i hashe są w `r02/entry_state.json`; kopie kodu przed naprawą w `r02/entry_code/` pozwalają odtworzyć diff bez utraty zastanych zmian użytkownika. Nie wykonano resetu, commita ani czyszczenia cudzych plików. Rejestr tasks.json pozostaje własnością koordynatora i nie był edytowany.
+
+## Wynik naprawy i regresje
+
+| Uwaga | Zmiana | Dowód wykonawcy |
+| --- | --- | --- |
+| R01, P1 | Historyczne legacy_refs i scoped mapowania są niezmienne; choices tylko rozszerza się, preferred jest zachowywane w applicatorze i alokatorze. G-RETENTION rozlicza historię map oraz reprezentacje. | Pełny rzeczywisty CLI odrzuca paczkę usuwającą streets:similar, kod 1 i brak stagingu. Odebrana wyłącznie syntetycznie paczka zachowująca dawne refs zmienia reprezentację na streets:renamed, kod 0, stary URL nadal preferuje tę samą ulicę i zawiera alternatywę parku. Test dodania ulicy do starego linku parku także zachowuje preferred. |
+| R02, P1 | Jeden walidator illustration kontroluje verified, encję, rolę i zgodność pliku/atrybucji identity/rights dla każdego publicznego claimu. Katalog zawiera wyłącznie ilustracje dopuszczone przez rekord. | Negatywne unreviewed/rejected/wrong-entity/wrong-role także dla claimu osieroconego; inny plik praw odrzucony. Poprawny osierocony claim nie pojawia się w katalogu. Poprawny linked claim daje ten sam obraz w rekordzie i katalogu. |
+| R03, P1 | Dedykację poświadcza patronage_dedication; tożsamość person_identity; każdą znaną birth/death właściwa verified person_biography. Zależności muszą dotyczyć właściwej encji/osoby. | Kandydacka, odrzucona i cudza biografia, cudza osoba/data oraz object_created zamiast dedykacji odrzucone. Unreviewed patronage zachowuje kandydata bez publikacji. Poprawny patron nie zmienia year ulicy. |
+| R04, P1 | Najwyżej jeden bieżący publiczny patronage po jawnych supersedes; wszystkie kind kontrolowane wspólnie. Patron i patronage pochodzą z tego samego claimu. | Person z none/family/indirect/unknown/collective odrzucone w obu porządkach claim_id. Jawny odebrany none superseding person daje patron=null i patronage.kind=none. |
+| R05, P1 | Pomiar długości oraz każdy udział area/length ma verified claim, podmiot, metodę, układ i zgodną geometrię pomiaru. Point membership wymaga share=null. Historyczna dzielnica ma właściwy typ dowodu. | Point z niepoświadczoną długością/area lub point share odrzucony; EPSG:4326 i błędna historyczna referencja odrzucone. Osobny odebrany polygon/area pozwala zachować Point reprezentacji parku. |
+| R06, P2 wymagane kontraktem | Finding evidence ma jawne path/sha256/record_refs/locator; walidator sprawdza dependencies, plik/hash, scoped rekord i właściwy aspekt. | Nieistniejący, nieprzypięty, błędny hash i obcy scoped dowód odrzucone. Poprawny raport z P1 nadal reports_accepted=true i publication_ready=false. |
+| R07, P1 | Directed part_of/successor_of/split_from są acykliczne; self-reference zabronione. Relacja ma verified identity_relation właściwego podmiotu i dokładnej krawędzi. | A→B→A dla wszystkich trzech kind oraz self-reference odrzucone. Cudzy claim i chronology_event zamiast relacji odrzucone. Właściwa relacja przyjęta syntetycznie. |
+| R08, P1 | Zamknięty stage_receipt rozszerza wspólne pola claim review o task_id/review_task_id, revision, artifact_hashes/input_hashes, gates, model i required_access. Ten sam schemat jest używany przez dependency_check. | Syntetyczny przyjęty receipt S02 jest poprawną zależnością adaptera S03 przez S02 albo REV-S02-R02. Obcy/stary task/review/revision, self-review, evidence_read=false, niespełniona brama, stare hashe i nieznane pola odrzucone. |
+
+Zmieniono wyłącznie `scripts/curation/{core,packages,build,audit,registry,schema_definitions}.py`, `tests/S02/fixtures.py`, nowy `tests/S02/test_repair_r02.py`, wygenerowane schematy, nowy output `data/curation/patches/S02/r02/` oraz ten raport. Pełny wykaz/hash znajduje się w artifact_manifest.json; zmiany względem kodu wejściowego w assigned_diff.patch. Oryginalny test_pipeline.py i 14 wcześniej zablokowanych mutatorów pozostały bez edycji r02. CONTRACT r02 opisuje nowe semantyki i zastępuje sprzeczne fragmenty r01; stary CONTRACT pozostał nienaruszony.
+
+## Kontrole wykonane
+
+Python 3.13.7 / jsonschema 4.26.0. Log końcowy `tests_final.log`: **78 testów, 0 failures, 0 errors, kod 0** (54 poprzednie i 24 nowe). Pierwsze rozszerzone uruchomienie wykryło błąd fixture ze współdzieloną mutable datą oraz podwójne discovery starej klasy; oba poprawiono przed końcowym wykonaniem. Nie zamaskowano niepowodzenia produkcyjnej implementacji.
+
+CLI registry/sources/tasks/bundle/package/stage_receipt: wszystkie kod 0. Dwa rzeczywiste CLI staging buildy: kod 0; wszystkie **9 plików identyczne bajtowo**, odciski w determinism.json. Retention CLI kod 0. Collision removed CLI oczekiwany kod **1**; collision preserved CLI kod **0**. Audit CLI oczekiwany kod **1**, jawnie przyjęty syntetyczny raport z P1 blokuje publikację. Wszystkie polecenia, oczekiwane i rzeczywiste kody oraz logi znajdują się w checks.json.
+
+Kontrola read-only: **176/176** rozmiarów i hashów plików snapshotu S00 zgodnych; from_snapshot(existing=registry) zwraca identyczny rejestr bez zapisu. Wszystkie trzy produkcyjne mastery oraz entities.json zachowują hashe wejściowe. Wszystkie historyczne artefakty r01 w `data/curation/patches/S02/` wskazane przez stary manifest, REPORT.md i review.json pozostały bajtowo zgodne; szczegóły w verification.json. tasks.json walidowano tylko read-only, a jego ewentualne równoległe zmiany koordynatora nie są przypisywane tej naprawie. Wspólnych UI i danych użytkownika nie edytowano. Git diff --check dla przydzielonych katalogów nie zgłasza błędów; ponieważ kod S02 jest nieśledzony w bazowym HEAD, zasadniczy diff r02 jest odtworzony z entry_code.
+
+## Bramy i jawne niewiadome
+
+- **G-SCHEMA:** kontrole wykonawcy przeszły, oczekuje niezależnego odbioru r02.
+- **G-BUILD:** kontrole wykonawcy przeszły, oczekuje niezależnego odbioru r02.
+- **G-RETENTION, mechanizm techniczny S02:** testy historii ID/linków i imiennego rozliczenia przeszły; pełna produkcyjna brama z migracją i UI pozostaje deferred.
+- **Unresolved:** niezależny odbiór S02 r02 oraz rzeczywiste parametry runtime autora/recenzenta.
+- **Poza zakresem/deferred:** S03, prawdziwość ustaleń historycznych i praw do realnych plików, GIS/topologia, rzeczywiste UI, G-AUDIT-ALL i G-RELEASE.
+- **Przekazanie interfejsu R08:** koordynator musi zapisać rzeczywisty reviewer_id oraz dokładny current_revision=`r02` w ocenianej przyjętej karcie. Obecny opisowy current_revision nie jest tokenem rewizji. Karta recenzji używa review_agent_id i hashów zamrożenia. Historyczne wcześniejsze odbiory nie są modyfikowane ani automatycznie promowane do stage_receipt; nowe zależności wymagają zgodnego formalnego receipt lub przydzielonego adaptera. Recenzent r02 zapisuje nowy review zgodny z stage_receipt i CONTRACT r02, nie claim review z r01.
+
+Nie pozostała znana niewykonana naprawa spośród przydzielonych R01–R08; jest to deklaracja wykonawcy do sprawdzenia, nie przyjęcie uwag przez recenzenta. Nie naprawiano innych P2 ani nie osłabiano bram. Każdy syntetyczny accepted w fixture ma wyłącznie znaczenie testu technicznego i nie odbiera S02 ani danych produkcyjnych.
+
+Następne działanie: świeży niezależny REV-S02-R02 czyta r02 CONTRACT, raport, manifest i kod, odtwarza 78 testów oraz reprodukcje CLI, sprawdza wszystkie osiem uwag i zapisuje własny stage_receipt w przydzielonym nowym pliku. S03 pozostaje nieuruchomiony i zależny od rzeczywistych odbiorów.

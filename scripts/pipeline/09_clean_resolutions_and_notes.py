@@ -9,6 +9,10 @@ scripts/pipeline/09_clean_resolutions_and_notes.py
 3. Zapisuje zaktualizowany plik data/krakow_streets.geojson z zachowaniem limitu wagi (<6.5 MB).
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import os
 import re

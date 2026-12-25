@@ -1,0 +1,1345 @@
+{
+ "pack": "R19",
+ "items": [
+  {
+   "ref": "streets:pedzichow",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozdziela formy Pędzichowska (1785) i Pędzichów (1880); błędny był tylko nagłówek, naprawiony polem header. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: poświadczenie obecnej nazwy w 1880 r., nie 1785."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Plan z 1785 r. ma formę Pędzichowska; forma obecna „pojawiła się po raz pierwszy w W 1880”, a roku nadania monografia nie podaje."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:plaszowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: droga ku Płaszowowi, nazwa z 1921 r., w 1980 r. przemianowano tylko część ulicy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1921,
+    "reason": "Monografia: „Nazwę otrzymała w r. 1921”; zmiana z 1980 r. dotyczyła tylko części ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:raclawicka",
+   "decision": "fixed",
+   "reason": "Zdarzenie z 1918 r. to rozciągnięcie istniejącej już nazwy na dalszy odcinek, a nie ponowna zmiana nazwy; dodano cytat dla roku 1918 podanego w tekście.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. ulicę przemianowano na Racławicką; w 1918 r. nazwę tylko rozciągnięto na całość."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:raclawicka",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa pozostawała w związku semantycznym z dawną (stoczona przez T Kościuszkę zwycięska bitwa pod Racławicami)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do zwycięskiej bitwy pod Racławicami, stoczonej przez Tadeusza Kościuszkę, i pozostaje w związku z nazwą wcześniejszą: na początku XX w. była to ul. T. Kościuszki. Około połowy XIX w. istniała tu droga dojazdowa do fortu Krowodrza, zbudowanego w latach 1849–1855. W 1912 r. ulicę przemianowano na Racławicką (na terenie Nowej Wsi) i T. Rejtana (na terenie Krowodrzy), a w 1918 r. nazwą Racławicka objęto całość.",
+      "en": "The name refers to the victorious Battle of Racławice, fought by Tadeusz Kościuszko, and is linked to the earlier name: at the beginning of the 20th century this was ul. T. Kościuszki. Around the middle of the 19th century there was an access road here to Fort Krowodrza, built in 1849–1855. In 1912 the street was renamed Racławicka (in Nowa Wieś) and T. Rejtana (in Krowodrza), and in 1918 the name Racławicka was extended to the whole street.",
+      "de": "Der Name bezieht sich auf die siegreiche Schlacht bei Racławice, die Tadeusz Kościuszko schlug, und knüpft an den früheren Namen an: Zu Beginn des 20. Jahrhunderts hieß die Straße ul. T. Kościuszki. Um die Mitte des 19. Jahrhunderts verlief hier ein Zufahrtsweg zum Fort Krowodrza, das 1849–1855 errichtet wurde. 1912 wurde die Straße in Racławicka (in Nowa Wieś) und T. Rejtana (in Krowodrza) umbenannt, und 1918 wurde der Name Racławicka auf die gesamte Straße ausgedehnt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniała już około połowy XIX w. jako droga dojazdowa do powstałego w l. 1849-1855 fortu Krowodrza. Na początku XX w. była już ulicą i nosiła nazwę ul. T. Kościuszki."
+      },
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa pozostawała w związku semantycznym z dawną (stoczona przez T Kościuszkę zwycięska bitwa pod Racławicami)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) przemianowano ją na ul. Racławicką (na terenie Nowej Wsi) i ul. T. Rejtana (na terenie Krowodrzy)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1918 (DRK 1918) nazwą ul. Racławickiej objęto całość ulicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Racławice",
+     "de": "Racławice"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "T. Kościuszki",
+      "precision": "range",
+      "start": 1901,
+      "end": 1910,
+      "original_label": "Na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. była już ulicą i nosiła nazwę ul. T. Kościuszki."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Racławicka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) przemianowano ją na ul. Racławicką (na terenie Nowej Wsi) i ul. T. Rejtana (na terenie Krowodrzy)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Racławicka",
+      "precision": "year",
+      "start": 1918,
+      "end": null,
+      "original_label": "W r. 1918",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1918 (DRK 1918) nazwą ul. Racławickiej objęto całość ulicy."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1918: objęcie nazwą Racławicka także odcinka na Krowodrzy (od 1912 r. ul. T. Rejtana), dlatego zmiana zasięgu, nie druga zmiana nazwy."
+   }
+  },
+  {
+   "ref": "streets:radosna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Monografia: „Nazwę obecną … otrzymała w r. 1951”; wcześniej była to Parkowa Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:radziwillowska",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia zgodne z hasłem i uchwałą: nazwa z 1892 r., w 1951 r. zastąpiona, w 1990 r. przywrócona.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę nadano w 1892 r., w 1951 r. zmieniono na Mikołaja Reja, a w 1990 r. „przywrócono nazwę pierwotną”, co potwierdza uchwała z 8 września 1990 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rajska",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozdziela nazwę Dolna (1807) i Rajska (połowa XIX w.); błędny był tylko nagłówek, naprawiony polem header.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: ok. 1850 r. zamiast poświadczenia innej nazwy z 1807 r."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1850,
+    "reason": "Monografia: ulica zmieniła nazwę na dzisiejszą „około połowy XIX w.”, czyli ok. 1850 r.; zapis z 1807 r. dotyczy nazwy Dolna."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rakowicka",
+   "decision": "fixed",
+   "reason": "Zdarzenie z 1912 r. to objęcie istniejącą nazwą dalszego odcinka, a nie nadanie nazwy; nagłówek przeniesiony na ok. 1847 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: ok. 1847 r.; zdarzenie z 1912 r. oznaczone jako zmiana zasięgu."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1847,
+    "reason": "Nową ulicę między Lubicz a Topolową wytyczono i nazwano Rakowicką po wybudowaniu dworca w 1847 r.; w 1912 r. nazwę otrzymała tylko dalsza część."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:rakowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica nie prowadzi właściwie w stronę dawniejszej wsi Rakowice (położonej nieco bardziej na wschód)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do dawnej wsi Rakowice, choć ulica prowadzi właściwie nie ku niej, lecz w stronę cmentarza, powszechnie, ale niesłusznie zwanego Rakowickim. Powstała dzięki założeniu tego cmentarza w 1801 r. Po wybudowaniu dworca kolejowego w 1847 r. wytyczono nową ulicę między Lubicz a Topolową i nazwano ją Rakowicką. W 1912 r. nazwę tę oficjalnie otrzymała dalsza część, zwana drogą Rakowicką, a w 1959 r. ulicę przedłużono w kierunku Białuchy.",
+      "en": "The name refers to the former village of Rakowice, although the street does not really lead there but towards the cemetery commonly, though incorrectly, called Rakowicki. It owes its origin to the founding of that cemetery in 1801. After the railway station was built in 1847, a new street was laid out between Lubicz and Topolowa and named Rakowicka. In 1912 the further section, known as droga Rakowicka (Rakowicka Road), officially received the same name, and in 1959 the street was extended towards the Białucha river.",
+      "de": "Der Name knüpft an das frühere Dorf Rakowice an, obwohl die Straße eigentlich nicht dorthin führt, sondern zu dem Friedhof, der allgemein, aber zu Unrecht Rakowicki genannt wird. Sie verdankt ihre Entstehung der Anlage dieses Friedhofs im Jahr 1801. Nach dem Bau des Bahnhofs 1847 wurde zwischen Lubicz und Topolowa eine neue Straße angelegt und Rakowicka genannt. 1912 erhielt auch der weitere Abschnitt, droga Rakowicka (Rakowicka-Weg) genannt, offiziell diesen Namen, und 1959 wurde die Straße in Richtung des Flusses Białucha verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica nie prowadzi właściwie w stronę dawniejszej wsi Rakowice (położonej nieco bardziej na wschód)"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza ulica założeniu w r. 1801 Cmentarza Rakowickiego."
+      },
+      {
+       "id": "M1",
+       "quote": "w stronę cmentarza, nazywanego powszechnie, choć niesłusznie Rakowickim"
+      },
+      {
+       "id": "M1",
+       "quote": "Po wybudowaniu dworca kolejowego w r. 1847 ul. Topolowa uległa przecięciu i straciła bezpośrednią łączność ze śródmieściem. Wytyczono wówczas nową ulicę pomiędzy ulicami Lubicz i Topolową, którą nazwano ul. Rakowicką."
+      },
+      {
+       "id": "M1",
+       "quote": "Część dalsza dzisiejszej ulicy, zwana drogą Rakowicką otrzymała oficjalnie nazwę ul. Rakowickiej w r. 1912 (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1959 ulicę przedłuzono w kierunku Białuchy, znosząc odrębną nazwę ostatniego jej odcinka - ul. W. Orkana."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rakowice",
+     "de": "Rakowice"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Rakowicka",
+      "precision": "year",
+      "start": 1801,
+      "end": null,
+      "original_label": "w r. 1801",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza ulica założeniu w r. 1801 Cmentarza Rakowickiego."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Rakowicka",
+      "precision": "circa",
+      "start": 1847,
+      "end": null,
+      "original_label": "w r. 1847",
+      "ev": {
+       "id": "M1",
+       "quote": "Po wybudowaniu dworca kolejowego w r. 1847 ul. Topolowa uległa przecięciu i straciła bezpośrednią łączność ze śródmieściem. Wytyczono wówczas nową ulicę pomiędzy ulicami Lubicz i Topolową, którą nazwano ul. Rakowicką."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Rakowicka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Część dalsza dzisiejszej ulicy, zwana drogą Rakowicką otrzymała oficjalnie nazwę ul. Rakowickiej w r. 1912 (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Rakowicka",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "W r. 1959",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1959 ulicę przedłuzono w kierunku Białuchy, znosząc odrębną nazwę ostatniego jej odcinka - ul. W. Orkana."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1912: objęcie nazwą Rakowicka dalszej części ulicy (dawnej drogi Rakowickiej), dlatego zmiana zasięgu, nie drugie nadanie nazwy."
+   }
+  },
+  {
+   "ref": "streets:reformacka",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozdziela nazwę Rogacka (1785, 1836) i Reformacka (druga połowa XIX w.); błędny był tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek nie bierze już roku 1785; zamiast samego poświadczenia z 1880 r. podaje znany przybliżony czas przyjęcia nazwy (1851–1880)."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1880,
+    "reason": "Obecną nazwę „ulica przyjęła w drugiej połowie XIX w.”, a najpóźniej w 1880 r. była już w użyciu (W 1880); zapis z 1785 r. dotyczy nazwy Rogacka."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:retoryka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: ulica z 1883 r., nazwa z 1890 r. od jurydyki Retoryka.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "Monografia: „Nazwa ulicy, nadana jej w r. 1890”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:robotnicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1923,
+    "reason": "Monografia: nazwę otrzymała „około r. 1923”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rogatka",
+   "decision": "kept",
+   "reason": "Fakty zgodne z hasłem; w DE czytelniej byłoby „trug bis 1951 den Namen 29 Listopada Boczna“. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Do 1951 r. ulica nosiła nazwę 29 Listopada Boczna, więc obecna obowiązuje od 1951 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rokadowa",
+   "decision": "kept",
+   "reason": "Akt daje tylko zmianę nazwy z 1991 r., znaczenie odczytano z brzmienia; name_only jest właściwe.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. ul. W. Madei zmieniono na Drogę Rokadową."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rolna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem, z zachowanym zastrzeżeniem „prawdopodobnie”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "Monografia: „nazwę otrzymała w r. 1926”; rok 1922 to wytyczenie ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rolnicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; roku nadania źródło nie podaje. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1956,
+    "reason": "Rok nadania nieznany; najstarszy zapis ulicy to źródło z 1956 r. („W 1956”)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:romana_ingardena",
+   "decision": "fixed",
+   "reason": "Z roli usunięto sporną datę 1945 (Wikipedia podaje UJ od 1946 r.), a z osi zdublowaną zmianę nazwy z 1991 r., którą opisuje uchwała.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "M1 i W1 podają różny początek pracy na UJ; rola bez daty w PL, EN i DE."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Usunięto name_changed 1991, zostaje act_adopted z 14 czerwca 1991 r."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. ul. Mieczysława Karasia przemianowano na Romana Ingardena (uchwała z 14 czerwca 1991 r.)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:romana_ingardena",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Roman Ingarden",
+       "birth": 1893,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "filozof i estetyk, fenomenolog, profesor Uniwersytetu Lwowskiego i Uniwersytetu Jagiellońskiego",
+        "en": "philosopher and aesthetician, phenomenologist, professor at the University of Lwów and the Jagiellonian University",
+        "de": "Philosoph und Ästhetiker, Phänomenologe, Professor an der Universität Lemberg und an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ROMAN INGARDEN (1893-1970), filozof i estetyk, reprezentujący kierunek zwany fenomenologią, profesor Uniwersytetu Jana Kazimierza we Lwowie, a od 1945 r. Uniwersytetu Jagiellońskiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Roman Witold Ingarden (ur. 5 lutego 1893 w Krakowie, zm. 14 czerwca 1970 tamże) – polski filozof, profesor Uniwersytetu Lwowskiego (1925–1944)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1991 ulicę przemianowano na ul. Romana Ingardena."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w okresie międzywojennym jako przedłużenie ul. Krupniczej. W 1977 r. otrzymała osobną nazwę ul. Mieczysława Karasia, a w 1991 r. przemianowano ją na ul. Romana Ingardena. Jej patronem jest Roman Ingarden (1893–1970), filozof i estetyk, przedstawiciel fenomenologii, profesor Uniwersytetu Jana Kazimierza we Lwowie i Uniwersytetu Jagiellońskiego.",
+      "en": "The street was laid out in the interwar period as an extension of ulica Krupnicza. In 1977 it was given a separate name, ul. Mieczysława Karasia, and in 1991 it was renamed ul. Romana Ingardena. Its namesake is Roman Ingarden (1893–1970), a philosopher and aesthetician, a representative of phenomenology and professor at the Jan Kazimierz University in Lwów and the Jagiellonian University.",
+      "de": "Die Straße wurde in der Zwischenkriegszeit als Verlängerung der ulica Krupnicza angelegt. 1977 erhielt sie den eigenen Namen ul. Mieczysława Karasia, 1991 wurde sie in ul. Romana Ingardena umbenannt. Namensgeber ist Roman Ingarden (1893–1970), Philosoph und Ästhetiker, Vertreter der Phänomenologie, Professor an der Jan-Kazimierz-Universität in Lemberg und an der Jagiellonen-Universität."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przedłużenie ul. Krupniczej, wytyczone w okresie międzywojennym, w r. 1977 otrzymało osobną nazwę ul. Mieczysława Karasia. W r. 1991 ulicę przemianowano na ul. Romana Ingardena."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 44/ ul. M. Karasia - na ul. Romana Ingardena"
+      },
+      {
+       "id": "M1",
+       "quote": "ROMAN INGARDEN (1893-1970), filozof i estetyk, reprezentujący kierunek zwany fenomenologią, profesor Uniwersytetu Jana Kazimierza we Lwowie, a od 1945 r. Uniwersytetu Jagiellońskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Romana Ingardena",
+      "precision": "range",
+      "start": 1918,
+      "end": 1939,
+      "original_label": "wytyczone w okresie międzywojennym",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie ul. Krupniczej, wytyczone w okresie międzywojennym, w r. 1977 otrzymało osobną nazwę ul. Mieczysława Karasia."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Mieczysława Karasia",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "w r. 1977 otrzymało osobną nazwę ul. Mieczysława Karasia",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie ul. Krupniczej, wytyczone w okresie międzywojennym, w r. 1977 otrzymało osobną nazwę ul. Mieczysława Karasia. W r. 1991 ulicę przemianowano na ul. Romana Ingardena."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Romana Ingardena",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 44/ ul. M. Karasia - na ul. Romana Ingardena"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Mieczysław Karaś jest patronem nazwy z lat 1977–1991, nie obecnej. Hasło (Piasek) zgodne z położeniem w Dzielnicy V. Początek pracy na UJ: 1945 (M1) albo 1946, po roku w Toruniu (W1), dlatego rola bez daty."
+   }
+  },
+  {
+   "ref": "streets:romana_kielkowskiego",
+   "decision": "fixed",
+   "reason": "Uchwała podaje pełne imię i nazwisko patrona, a dowody nie wskazują innej osoby o tym nazwisku, więc patronage.basis = document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.basis: document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. ul. Iwana Kobylańskiego zmieniono na Romana Kiełkowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:romana_kielkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Roman Kiełkowski",
+       "birth": 1901,
+       "death": 1980,
+       "wiki": "W1",
+       "role": {
+        "pl": "pisarz, prawnik i publicysta",
+        "en": "writer, lawyer and journalist",
+        "de": "Schriftsteller, Jurist und Publizist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Roman Kiełkowski (ur. 29 marca 1901 w Gorlicach, zm. 2 stycznia 1980 w Krakowie) – pisarz, prawnik i publicysta, dziennikarz."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "46/ ul. Iwana Kobylańskiego - na ul. Romana Kiełkowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Romana Kiełkowskiego (1901–1980), pisarza, prawnika i publicysty. W 1991 r. zastąpiła dotychczasową nazwę ul. Iwana Kobylańskiego.",
+      "en": "The name refers to Roman Kiełkowski (1901–1980), a writer, lawyer and journalist. In 1991 it replaced the previous name, ul. Iwana Kobylańskiego.",
+      "de": "Der Name bezieht sich auf Roman Kiełkowski (1901–1980), Schriftsteller, Jurist und Publizist. 1991 ersetzte er den bisherigen Namen ul. Iwana Kobylańskiego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Dokonuje się następujących zmian ulic, placów, parków i osiedli: 46/ ul. Iwana Kobylańskiego - na ul. Romana Kiełkowskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Roman Kiełkowski (ur. 29 marca 1901 w Gorlicach, zm. 2 stycznia 1980 w Krakowie) – pisarz, prawnik i publicysta, dziennikarz."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Romana Kiełkowskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 46/ ul. Iwana Kobylańskiego - na ul. Romana Kiełkowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje położenia; obiekt wskazany przez zmianę nazwy z ul. Iwana Kobylańskiego. Imię i nazwisko patrona z aktu, biogram z jedynego artykułu W."
+   }
+  },
+  {
+   "ref": "streets:romualda_traugutta",
+   "decision": "fixed",
+   "reason": "W 1917 r. zmieniono istniejącą nazwę M. Kopernika, więc typ zdarzenia to name_changed.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Typ zdarzenia z 1917 r.: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Nazwę M. Kopernika zmieniono „w r. 1917 na obecną”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:romualda_traugutta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Romuald Traugutt",
+       "birth": 1826,
+       "death": 1864,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał, dyktator powstania styczniowego",
+        "en": "general, dictator of the January Uprising",
+        "de": "General, Diktator des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ROMUALD TRAUGUTT (1826-1864), bohater powstania styczniowego, początkowo dowódca oddziału powstańczego na Polesiu, następnie dyktator powstania."
+        },
+        {
+         "id": "W1",
+         "quote": "Romuald Traugutt ps. „Michał Czarnecki” (ur. 16 stycznia 1826 w Szostakowie, zm. 5 sierpnia 1864 w Warszawie) – polski generał, dyktator powstania styczniowego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ROMUALD TRAUGUTT (1826-1864), bohater powstania styczniowego, początkowo dowódca oddziału powstańczego na Polesiu, następnie dyktator powstania."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul. M. Kopernika. W 1917 r. nadano jej obecną nazwę, upamiętniającą Romualda Traugutta (1826–1864), dyktatora powstania styczniowego.",
+      "en": "The street was built at the end of the 19th century and was at first called ul. M. Kopernika. In 1917 it received its present name, commemorating Romuald Traugutt (1826–1864), dictator of the January Uprising.",
+      "de": "Die Straße entstand am Ende des 19. Jahrhunderts und hieß zunächst ul. M. Kopernika. 1917 erhielt sie ihren heutigen Namen zum Gedenken an Romuald Traugutt (1826–1864), Diktator des Januaraufstands."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul. M. Kopernika (P 1900), zmienioną w r. 1917 na obecną (DRK 1917)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "M. Kopernika",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "nosiła nazwę ul. M. Kopernika (P 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul. M. Kopernika (P 1900), zmienioną w r. 1917 na obecną (DRK 1917)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Romualda Traugutta",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "zmienioną w r. 1917 na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul. M. Kopernika (P 1900), zmienioną w r. 1917 na obecną (DRK 1917)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:rotmistrza_witolda_pileckiego",
+   "decision": "fixed",
+   "reason": "Uchwała podaje stopień, imię i nazwisko patrona, więc patronage.basis = document; rok 1991 trafia do nagłówka.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: rok 1991 podany polem header."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "patronage.basis: document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. ul. J. Machny zmieniono na Rtm. Witolda Pileckiego („Rtm.” to skrót od „Rotmistrza”)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:rotmistrza_witolda_pileckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Witold Pilecki",
+       "birth": 1901,
+       "death": 1948,
+       "wiki": "W1",
+       "role": {
+        "pl": "rotmistrz kawalerii, żołnierz Armii Krajowej, organizator ruchu oporu w KL Auschwitz",
+        "en": "cavalry captain, Home Army soldier, organiser of the resistance movement in KL Auschwitz",
+        "de": "Rittmeister der Kavallerie, Soldat der Heimatarmee, Organisator der Widerstandsbewegung im KL Auschwitz"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 30 kwietnia?/13 maja 1901 w Ołońcu, zm. 25 maja 1948 w Warszawie) – rotmistrz kawalerii Wojska Polskiego, współzałożyciel Tajnej Armii Polskiej"
+        },
+        {
+         "id": "W1",
+         "quote": "żołnierz Armii Krajowej, więzień i organizator ruchu oporu w KL Auschwitz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "71/ ul. J. Machny - na ul. Rtm. Witolda Pileckiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do rotmistrza Witolda Pileckiego (1901–1948), żołnierza Armii Krajowej, więźnia i organizatora ruchu oporu w KL Auschwitz, straconego przez władze komunistyczne. W 1991 r. zastąpiła dotychczasową nazwę ul. J. Machny.",
+      "en": "The name refers to the cavalry captain Witold Pilecki (1901–1948), a Home Army soldier, prisoner and organiser of the resistance movement in KL Auschwitz, who was executed by the communist authorities. In 1991 it replaced the previous name, ul. J. Machny.",
+      "de": "Der Name bezieht sich auf den Rittmeister Witold Pilecki (1901–1948), Soldat der Heimatarmee, Häftling und Organisator der Widerstandsbewegung im KL Auschwitz, der von den kommunistischen Behörden hingerichtet wurde. 1991 ersetzte er den bisherigen Namen ul. J. Machny."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 71/ ul. J. Machny - na ul. Rtm. Witolda Pileckiego"
+      },
+      {
+       "id": "W1",
+       "quote": "żołnierz Armii Krajowej, więzień i organizator ruchu oporu w KL Auschwitz"
+      },
+      {
+       "id": "W1",
+       "quote": "Oskarżony i skazany przez władze komunistyczne Polski Ludowej na karę śmierci, stracony w 1948."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rtm. Witolda Pileckiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 71/ ul. J. Machny - na ul. Rtm. Witolda Pileckiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje położenia; obiekt wskazany przez zmianę nazwy z ul. J. Machny. Stopień, imię i nazwisko patrona z aktu, biogram z artykułu W."
+   }
+  },
+  {
+   "ref": "streets:rotmistrza_zbigniewa_dunin_wasowicza",
+   "decision": "fixed",
+   "reason": "W 1937 r. przemianowano końcową część ul. Smoleńsk, więc typ zdarzenia to name_changed; w EN doprecyzowano stopień (rotmistrz = cavalry captain).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: nazwa przywrócona w 1990 r. (trafniejsze niż „nazwa z 1990 r.”)."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Typ zdarzenia z 1937 r.: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1937 r. zastąpiono w 1952 r. nazwą Smoleńsk, a w 1990 r. „przywrócono” ją uchwałą z 8 września; dodanie stopnia nie czyni jej nową nazwą."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:rotmistrza_zbigniewa_dunin_wasowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zbigniew Dunin-Wąsowicz",
+       "birth": 1882,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "rotmistrz Legionów Polskich, dowódca wojskowy",
+        "en": "cavalry captain in the Polish Legions, military commander",
+        "de": "Rittmeister der Polnischen Legionen, Militärkommandeur"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ZBIGNIEW WĄSOWICZ-DUNIN (t 1915), rotmistrz II pułku ułanów Legionów Polskich, jeden z twórców kawalerii legionowej, poległ pod Rokitną."
+        },
+        {
+         "id": "W1",
+         "quote": "Zbigniew Dymitr Dunin-Wąsowicz (ur. 14 października 1882 w Brzeżanach, zm. 13 czerwca 1915 pod Rokitną) – polski dowódca wojskowy, rotmistrz Legionów Polskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "W r. 1937 ulicę przemianowano na ul. Zbigniewa Dunin- Wqsowicza (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "ZBIGNIEW WĄSOWICZ-DUNIN (t 1915), rotmistrz II pułku ułanów Legionów Polskich, jeden z twórców kawalerii legionowej, poległ pod Rokitną."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica, wytyczona w okresie międzywojennym jako przedłużenie ul. Smoleńsk, otrzymała w 1937 r. nazwę od Zbigniewa Dunin-Wąsowicza (1882–1915), rotmistrza i jednego z twórców kawalerii Legionów Polskich, który poległ pod Rokitną. W 1952 r. przywrócono nazwę Smoleńsk, a w 1990 r. ponownie nadano nazwę Dunin-Wąsowicza.",
+      "en": "The street, laid out in the interwar period as an extension of ulica Smoleńsk, was named in 1937 after Zbigniew Dunin-Wąsowicz (1882–1915), a cavalry captain and one of the founders of the cavalry of the Polish Legions, who fell at Rokitna. In 1952 the name Smoleńsk was restored, and in 1990 the street was again named after Dunin-Wąsowicz.",
+      "de": "Die Straße, in der Zwischenkriegszeit als Verlängerung der ulica Smoleńsk angelegt, wurde 1937 nach Zbigniew Dunin-Wąsowicz (1882–1915) benannt, einem Rittmeister und Mitbegründer der Kavallerie der Polnischen Legionen, der bei Rokitna fiel. 1952 wurde der Name Smoleńsk wiederhergestellt, 1990 wurde die Straße erneut nach Dunin-Wąsowicz benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przemianowana tak w r. 1937 (DRK 1937) końcowa część ul. Smoleńsk (położona za al. Krasińskiego), wytyczona około r. 1926 (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 ulicę nazwano znów ul. Smoleńsk, a w r. 1990 przywrócono nazwę ul. Z. Dunin-Wqsowicza."
+      },
+      {
+       "id": "M2",
+       "quote": "Przedłużenie ul. Smoleńsk, wytyczone w okresie międzywojennym, około r. 1927"
+      },
+      {
+       "id": "W1",
+       "quote": "Zbigniew Dymitr Dunin-Wąsowicz (ur. 14 października 1882 w Brzeżanach, zm. 13 czerwca 1915 pod Rokitną) – polski dowódca wojskowy, rotmistrz Legionów Polskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Zbigniewa Dunin-Wąsowicza",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "Przemianowana tak w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana tak w r. 1937 (DRK 1937) końcowa część ul. Smoleńsk (położona za al. Krasińskiego), wytyczona około r. 1926 (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Smoleńsk",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 ulicę nazwano znów ul. Smoleńsk",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 ulicę nazwano znów ul. Smoleńsk, a w r. 1990 przywrócono nazwę ul. Z. Dunin-Wqsowicza."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Rtm. Zbigniewa Dunin-Wąsowicza",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 16/ odcinek ul. Smoleńsk od skrzyżowania z Al. Krasińskiego na ul. Rtm. Zbigniewa Dunin-Wąsowicza"
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Wytyczenie: ok. 1926 (M1) albo ok. 1927 (M2), dlatego bez osobnego zdarzenia. Odcinek z aktu z 1990 r. (za al. Krasińskiego) to ta ulica."
+   }
+  },
+  {
+   "ref": "streets:ruczaj",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: nazwa terenowa, do 1952 r. część ul. Pychowickiej.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Do 1952 r. ulica była częścią Pychowickiej, więc odrębną nazwę Ruczaj nosi od 1952 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rusznikarska",
+   "decision": "kept",
+   "reason": "Etykieta opisuje akt poprawnie (zdarzenie z B2: nadanie nazwy), a cytat B1 jest potrzebny do zdania o ul. Rusznikarska - Deptak; błędną relację przy uchwale tworzy kod, nie etykieta.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Audytor ma rację, ale to jeszcze NIE jest naprawione: assemble.py bierze relację z pierwszego cytowanego punktu aktu (B1, renames); powinien brać z dowodu zdarzenia act_adopted (B2, names)."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1999,
+    "reason": "Uchwałą z 3 listopada 1999 r. nazwę Rusznikarska nadano tej właśnie przecznicy ul. Józefa Wybickiego; wcześniejszą ulicę o tej nazwie przemianowano na Rusznikarska - Deptak."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rybaki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i poprawnie odróżnia osadę (1552) od ulicy (1906). Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1906,
+    "reason": "Roku nadania brak; nazwa ulicy na obecnym, kazimierskim odcinku jest datowana dopiero planem z 1906 r., a rok 1552 dotyczy osady, nie ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rydlowka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem, z zachowanym zastrzeżeniem „prawdopodobnie”.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; ulica o obecnej nazwie „wymieniona została po raz pierwszy w W 1880”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rymanowska",
+   "decision": "kept",
+   "reason": "Uchwała nadaje nazwę bez motywacji, więc name_only jest właściwe; ustalenie dotyczyło starego napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Napis „bez dokumentu nadania” zmieniono już w interfejsie; etykieta poprawna."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rymarska",
+   "decision": "fixed",
+   "reason": "Poprawiono błędny szyk zdania w DE; ustalenia bez zmian.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "Monografia: nazwę „otrzymała w r. 1928”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:rymarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę typu odzawodowego (od nazwy pospolitej rymarz)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odzawodowa, utworzona od rzeczownika „rymarz” (rzemieślnik wytwarzający uprzęże). Ulicę wytyczono w okresie międzywojennym, a nazwę otrzymała w 1928 r. Motywacja jej nadania nie jest znana.",
+      "en": "The name refers to a trade and is formed from the noun “rymarz” (harness maker). The street was laid out in the interwar period and received its name in 1928. The reason for choosing this name is not known.",
+      "de": "Der Name bezieht sich auf einen Beruf und ist vom Substantiv „rymarz“ (Riemer, Hersteller von Pferdegeschirr) abgeleitet. Die Straße wurde in der Zwischenkriegszeit angelegt und erhielt ihren Namen 1928. Der Grund für die Namenswahl ist nicht bekannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, nazwę typu odzawodowego (od nazwy pospolitej rymarz) otrzymała w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Brak danych dotyczących jej motywacji."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Harness makers’",
+     "de": "Riemer"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Rymarska",
+      "precision": "range",
+      "start": 1918,
+      "end": 1939,
+      "original_label": "wytyczona w okresie międzywojennym",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, nazwę typu odzawodowego (od nazwy pospolitej rymarz) otrzymała w r. 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Rymarska",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "otrzymała w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, nazwę typu odzawodowego (od nazwy pospolitej rymarz) otrzymała w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Motywacja nieznana wg monografii; zakres międzywojenny to 1918–1939."
+   }
+  },
+  {
+   "ref": "streets:rzemieslnicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1930,
+    "end": 1939,
+    "reason": "Monografia: „nazwę otrzymała w latach trzydziestych”; rok 1937 to pierwsza wzmianka, nie data nadania."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rzeszowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: nazwa od kierunku na Rzeszów, nadana w 1926 r.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "Monografia: „Nazwę nadano jej w r. 1926”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rzeznicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; nazwa od rzeźni miejskiej, oficjalnie nadana w 1912 r.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Monografia: „oficjalną nazwę otrzymała w r. 1912”; zapis z 1878 r. („droga do rzezalni”) to określenie opisowe, nie obecna nazwa."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rowna",
+   "decision": "kept",
+   "reason": "Uchwała nadaje nazwę bez motywacji, więc name_only jest właściwe; ustalenie dotyczyło starego napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Napis „bez dokumentu nadania” zmieniono już w interfejsie; etykieta poprawna."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rozana",
+   "decision": "kept",
+   "reason": "Użyto właściwego hasła (Dębniki); dawna Różana na Garbarach słusznie pominięta.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Hasło dla Dębnik: „Nazwę obecną otrzymała w r. 1912”; zapis z 1485 r. dotyczy innej, nieistniejącej ulicy na Garbarach."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rekawka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; źródło nie podaje roku nadania nazwy ulicy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Monografia datuje wytyczenie ulicy i dzieje nazwy wzgórza, ale nie podaje ani roku nadania, ani datowanego zapisu nazwy ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sadowa_2",
+   "decision": "kept",
+   "reason": "Hasło z Krowodrzy dotyczy tego obiektu (położenie przedmiejskie, bezimienna ulica nazwana w 1912 r.); etykieta poprawna.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Monografia: „Nazwa, nadana bezimiennej dotychczas ulicy w r. 1912”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:salezjanska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: wcześniej Pod Górami, obecna nazwa z 1926 r. od salezjanów.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "Monografia: „Nazwę obecną otrzymała w r. 1926”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:salwatorska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. Zapis dekady w EN zmienia zbiorczo fix_en_decades.py (bramka odrzuca „1920s” jako liczbę spoza dowodów), a DE jest poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1927,
+    "reason": "Monografia: „nazwę otrzymała w r. 1927”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:samorzadowa",
+   "decision": "fixed",
+   "reason": "Uchwała nie wyjaśnia pochodzenia nazwy, a znaczenie odczytano z przymiotnika, więc etymology.basis = name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis: name_only; treść, cytat aktu i rok bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 14 maja 1997 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:samorzadowa",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „samorządowa”, odnoszącego się do samorządu. Uchwałą z 14 maja 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “samorządowa”, relating to local government. A resolution of 14 May 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „samorządowa“ abgeleitet, das sich auf die kommunale Selbstverwaltung bezieht. Mit Beschluss vom 14. Mai 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Local government",
+     "de": "Kommunal"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Samorządowa",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Stary opis pominięty."
+   }
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "decision": "fixed",
+   "reason": "Uchwała nie wyjaśnia pochodzenia nazwy, a znaczenie odczytano z przymiotnika, więc etymology.basis = name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis: name_only; treść, cytat aktu i rok bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 19 listopada 1997 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sanatoryjna",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „sanatoryjna”, czyli związana z sanatorium. Uchwałą z 19 listopada 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “sanatoryjna”, meaning related to a sanatorium. A resolution of 19 November 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „sanatoryjna“ abgeleitet, das sich auf ein Sanatorium bezieht. Mit Beschluss vom 19. November 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sanatorium",
+     "de": "Sanatorium"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sanatoryjna",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "z dnia 1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Opis osiedla Swoszowice (W) dotyczy dzielnicy, nie ulicy; pominięty."
+   }
+  },
+  {
+   "ref": "streets:sandomierska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem, z zachowanym zastrzeżeniem „może być związana”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Do 1917 r. ulica nosiła nazwę Adama Mickiewicza (DRK 1917), więc obecna obowiązuje od 1917 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

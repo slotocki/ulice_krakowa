@@ -1,0 +1,9713 @@
+{
+ "items": [
+  {
+   "legacy_ref": "streets:8_pulku_ulanow",
+   "entity_key": "krk:000006",
+   "groups": [
+    {
+     "length_m": 267.1,
+     "distance_m": 0.0,
+     "point": [
+      19.920319,
+      50.025316
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „8 Pułku Ułanów” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%278+Pu%C5%82ku+U%C5%82an%C3%B3w%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 209.4,
+     "distance_m": 533.1,
+     "point": [
+      19.925486,
+      50.029993
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „8 Pułku Ułanów” pokrywa 97% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%278+Pu%C5%82ku+U%C5%82an%C3%B3w%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 167.7,
+     "distance_m": 1654.7,
+     "point": [
+      19.908518,
+      50.009786
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „8 Pułku Ułanów” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%278+Pu%C5%82ku+U%C5%82an%C3%B3w%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:akacjowa",
+   "entity_key": "krk:000029",
+   "groups": [
+    {
+     "length_m": 444.6,
+     "distance_m": 0.0,
+     "point": [
+      19.97947,
+      50.082811
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Akacjowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 7.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Akacjowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 1.4,
+     "distance_m": 12065.8,
+     "point": [
+      20.14413,
+      50.10981
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Akacjowa” z miejscowości Krzysztoforzyce (gmina Kocmyrzów-Luborzyca): z 840 m tej ulicy w OSM 839 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Krzysztoforzyce (17). Krakowska ulica o tej nazwie według osi MSIP jest 12,1 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/177143312"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.97965,
+       50.08497
+      ],
+      [
+       19.97968,
+       50.0852
+      ],
+      [
+       19.97968,
+       50.08526
+      ],
+      [
+       19.97966,
+       50.08552
+      ]
+     ],
+     [
+      [
+       19.97908,
+       50.08185
+      ],
+      [
+       19.97915,
+       50.08189
+      ],
+      [
+       19.97926,
+       50.08197
+      ],
+      [
+       19.97934,
+       50.08205
+      ],
+      [
+       19.97941,
+       50.08214
+      ],
+      [
+       19.97945,
+       50.08226
+      ]
+     ],
+     [
+      [
+       19.97958,
+       50.08413
+      ],
+      [
+       19.97962,
+       50.08446
+      ],
+      [
+       19.97962,
+       50.08455
+      ],
+      [
+       19.97963,
+       50.08465
+      ]
+     ],
+     [
+      [
+       19.97875,
+       50.08172
+      ],
+      [
+       19.97894,
+       50.0818
+      ],
+      [
+       19.97908,
+       50.08185
+      ]
+     ],
+     [
+      [
+       19.97957,
+       50.08395
+      ],
+      [
+       19.97958,
+       50.08413
+      ]
+     ],
+     [
+      [
+       19.97952,
+       50.08336
+      ],
+      [
+       19.97953,
+       50.08344
+      ],
+      [
+       19.97957,
+       50.08395
+      ]
+     ],
+     [
+      [
+       19.97945,
+       50.08226
+      ],
+      [
+       19.97946,
+       50.0826
+      ],
+      [
+       19.97947,
+       50.08274
+      ],
+      [
+       19.97947,
+       50.08282
+      ],
+      [
+       19.97952,
+       50.08336
+      ]
+     ],
+     [
+      [
+       19.97963,
+       50.08465
+      ],
+      [
+       19.97965,
+       50.08497
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 444.581,
+   "new_districts": [
+    {
+     "district_id": "3",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:bielanska",
+   "entity_key": "krk:000159",
+   "groups": [
+    {
+     "length_m": 754.4,
+     "distance_m": 0.0,
+     "point": [
+      19.822865,
+      50.037088
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Bielańska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 24.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Biela%C5%84ska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 77.0,
+     "distance_m": 848.8,
+     "point": [
+      19.811404,
+      50.042751
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Bielańska” z miejscowości Kryspinów (gmina Liszki): z 377 m tej ulicy w OSM 300 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Kryspinów (10). Krakowska ulica o tej nazwie według osi MSIP jest 0,8 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/1078033688"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.82166,
+       50.03841
+      ],
+      [
+       19.8215,
+       50.0382
+      ],
+      [
+       19.82136,
+       50.03804
+      ],
+      [
+       19.82129,
+       50.03795
+      ],
+      [
+       19.82124,
+       50.03789
+      ],
+      [
+       19.82123,
+       50.03778
+      ],
+      [
+       19.82126,
+       50.03767
+      ],
+      [
+       19.82127,
+       50.03764
+      ],
+      [
+       19.82133,
+       50.03752
+      ],
+      [
+       19.82146,
+       50.03743
+      ],
+      [
+       19.82169,
+       50.03733
+      ],
+      [
+       19.82208,
+       50.03716
+      ],
+      [
+       19.82224,
+       50.03712
+      ],
+      [
+       19.82262,
+       50.03708
+      ],
+      [
+       19.82291,
+       50.03709
+      ],
+      [
+       19.82331,
+       50.03717
+      ],
+      [
+       19.82362,
+       50.0372
+      ],
+      [
+       19.82399,
+       50.03723
+      ],
+      [
+       19.82451,
+       50.03732
+      ],
+      [
+       19.82551,
+       50.03753
+      ]
+     ],
+     [
+      [
+       19.82491,
+       50.04038
+      ],
+      [
+       19.82476,
+       50.04037
+      ],
+      [
+       19.82465,
+       50.04035
+      ],
+      [
+       19.82455,
+       50.04032
+      ],
+      [
+       19.82441,
+       50.04023
+      ],
+      [
+       19.82379,
+       50.0397
+      ],
+      [
+       19.8236,
+       50.03954
+      ],
+      [
+       19.82334,
+       50.0393
+      ],
+      [
+       19.82306,
+       50.03911
+      ],
+      [
+       19.82283,
+       50.03903
+      ],
+      [
+       19.82261,
+       50.03893
+      ],
+      [
+       19.82253,
+       50.03889
+      ],
+      [
+       19.82186,
+       50.03855
+      ],
+      [
+       19.82166,
+       50.03841
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 754.424,
+   "new_districts": [
+    {
+     "district_id": "7",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:bukowa",
+   "entity_key": "krk:000263",
+   "groups": [
+    {
+     "length_m": 159.3,
+     "distance_m": 0.0,
+     "point": [
+      20.047772,
+      50.041722
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Bukowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 26.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Bukowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 25.6,
+     "distance_m": 14578.7,
+     "point": [
+      19.886756,
+      50.122272
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Bukowa” z miejscowości Modlnica (gmina Wielka Wieś): z 479 m tej ulicy w OSM 454 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Modlnica (21). Krakowska ulica o tej nazwie według osi MSIP jest 14,6 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/459263066"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       20.04846,
+       50.0423
+      ],
+      [
+       20.04843,
+       50.04227
+      ],
+      [
+       20.04834,
+       50.0422
+      ],
+      [
+       20.0481,
+       50.04202
+      ],
+      [
+       20.04797,
+       50.0419
+      ],
+      [
+       20.04796,
+       50.04189
+      ],
+      [
+       20.04782,
+       50.04176
+      ],
+      [
+       20.04772,
+       50.04168
+      ],
+      [
+       20.04763,
+       50.04161
+      ],
+      [
+       20.04743,
+       50.04147
+      ],
+      [
+       20.0474,
+       50.04145
+      ],
+      [
+       20.04733,
+       50.0414
+      ],
+      [
+       20.04724,
+       50.04134
+      ],
+      [
+       20.04704,
+       50.0412
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 159.275,
+   "new_districts": [
+    {
+     "district_id": "13",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:czarnochowicka",
+   "entity_key": "krk:000327",
+   "groups": [
+    {
+     "length_m": 404.8,
+     "distance_m": 0.0,
+     "point": [
+      20.054398,
+      50.014171
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Czarnochowicka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 24.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Czarnochowicka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 261.9,
+     "distance_m": 614.3,
+     "point": [
+      20.064945,
+      50.009115
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Czarnochowicka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 10.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Czarnochowicka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:czerwone_maki",
+   "entity_key": "krk:000339",
+   "groups": [
+    {
+     "length_m": 1518.2,
+     "distance_m": 0.0,
+     "point": [
+      19.891364,
+      50.020256
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Czerwone Maki” pokrywa 91% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 24.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Czerwone+Maki%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 76.5,
+     "distance_m": 508.2,
+     "point": [
+      19.886932,
+      50.007179
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Czerwone Maki” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 2.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Czerwone+Maki%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:deszczowa",
+   "entity_key": "krk:000372",
+   "groups": [
+    {
+     "length_m": 560.0,
+     "distance_m": 0.0,
+     "point": [
+      20.137875,
+      50.064761
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Deszczowa” pokrywa 92% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 3.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Deszczowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 413.5,
+     "distance_m": 486.8,
+     "point": [
+      20.132418,
+      50.068828
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Deszczowa” pokrywa 75% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 11.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Deszczowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:debowa",
+   "entity_key": "krk:000368",
+   "groups": [
+    {
+     "length_m": 346.2,
+     "distance_m": 0.0,
+     "point": [
+      19.926894,
+      50.047654
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Dębowa” pokrywa 87% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 6.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27D%C4%99bowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 9.6,
+     "distance_m": 9155.5,
+     "point": [
+      19.868875,
+      49.97264
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Dębowa” z miejscowości Brzyczyna (gmina Mogilany): z 1484 m tej ulicy w OSM 1474 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Brzyczyna (33). Krakowska ulica o tej nazwie według osi MSIP jest 9,2 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/277966560"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.92511,
+       50.04715
+      ],
+      [
+       19.92546,
+       50.04723
+      ],
+      [
+       19.92591,
+       50.04734
+      ],
+      [
+       19.92633,
+       50.04747
+      ],
+      [
+       19.92768,
+       50.04791
+      ],
+      [
+       19.92778,
+       50.04794
+      ],
+      [
+       19.92783,
+       50.04794
+      ],
+      [
+       19.92788,
+       50.04795
+      ],
+      [
+       19.92852,
+       50.04803
+      ],
+      [
+       19.92859,
+       50.04805
+      ],
+      [
+       19.92863,
+       50.04806
+      ],
+      [
+       19.92866,
+       50.04807
+      ],
+      [
+       19.92869,
+       50.04808
+      ]
+     ],
+     [
+      [
+       19.92511,
+       50.04715
+      ],
+      [
+       19.92488,
+       50.0471
+      ],
+      [
+       19.92422,
+       50.04693
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 346.232,
+   "new_districts": [
+    {
+     "district_id": "8",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:edwarda_szymanskiego",
+   "entity_key": "krk:000446",
+   "groups": [
+    {
+     "length_m": 1297.1,
+     "distance_m": 0.0,
+     "point": [
+      20.13964,
+      50.072505
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Edwarda Szymańskiego” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 18.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Edwarda+Szyma%C5%84skiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 344.6,
+     "distance_m": 514.1,
+     "point": [
+      20.144777,
+      50.063154
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Edwarda Szymańskiego” pokrywa 45% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 8.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Edwarda+Szyma%C5%84skiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:generala_michala_karaszewicza_tokarzewskiego",
+   "entity_key": "krk:000567",
+   "groups": [
+    {
+     "length_m": 1573.3,
+     "distance_m": 0.0,
+     "point": [
+      20.141378,
+      50.064197
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „gen. Michała Karaszewicza-Tokarzewskiego” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27gen.+Micha%C5%82a+Karaszewicza-Tokarzewskiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 376.5,
+     "distance_m": 930.6,
+     "point": [
+      20.153606,
+      50.048295
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „gen. Michała Karaszewicza-Tokarzewskiego” pokrywa 69% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27gen.+Micha%C5%82a+Karaszewicza-Tokarzewskiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:gorka_narodowa",
+   "entity_key": "krk:000601",
+   "groups": [
+    {
+     "length_m": 338.5,
+     "distance_m": 0.0,
+     "point": [
+      19.957396,
+      50.107697
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Górka Narodowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 24.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27G%C3%B3rka+Narodowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 11.4,
+     "distance_m": 846.5,
+     "point": [
+      19.95067,
+      50.099035
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Górka Narodowa” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27G%C3%B3rka+Narodowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:glogowiec",
+   "entity_key": "krk:000589",
+   "groups": [
+    {
+     "length_m": 279.2,
+     "distance_m": 0.0,
+     "point": [
+      19.828032,
+      50.067401
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Głogowiec” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 18.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27G%C5%82ogowiec%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 188.8,
+     "distance_m": 610.0,
+     "point": [
+      19.828335,
+      50.060079
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Głogowiec” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 11.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27G%C5%82ogowiec%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:insurekcji_kosciuszkowskiej",
+   "entity_key": "krk:000720",
+   "groups": [
+    {
+     "length_m": 143.6,
+     "distance_m": 0.0,
+     "point": [
+      19.828613,
+      50.068778
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Insurekcji Kościuszkowskiej” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 8.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Insurekcji+Ko%C5%9Bciuszkowskiej%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 21.0,
+     "distance_m": 443.7,
+     "point": [
+      19.828065,
+      50.07348
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Insurekcji Kościuszkowskiej” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Insurekcji+Ko%C5%9Bciuszkowskiej%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:jana_pawla_ii",
+   "entity_key": "krk:000796",
+   "groups": [
+    {
+     "length_m": 10230.2,
+     "distance_m": 0.0,
+     "point": [
+      20.024058,
+      50.072858
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Aleja Jana Pawła II” pokrywa 99% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 54.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Aleja+Jana+Paw%C5%82a+II%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 305.3,
+     "distance_m": 7175.0,
+     "point": [
+      19.936657,
+      50.013378
+     ],
+     "decision": "remove",
+     "reason": "Inny obiekt: OSM way 243339590 to „Plac Jana Pawła II” (deptak przy kościele św. Jana Pawła II w Łagiewnikach). MSIP zna tylko „Aleja Jana Pawła II”, której oś jest 7 km dalej, a w promieniu 100 m od fragmentu ma wyłącznie ul. Totus Tuus.",
+     "evidence_url": "https://www.openstreetmap.org/way/243339590"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.98596,
+       50.07322
+      ],
+      [
+       19.98583,
+       50.07318
+      ],
+      [
+       19.98572,
+       50.07314
+      ],
+      [
+       19.98562,
+       50.0731
+      ],
+      [
+       19.98552,
+       50.07306
+      ],
+      [
+       19.98538,
+       50.073
+      ],
+      [
+       19.98527,
+       50.07294
+      ],
+      [
+       19.98515,
+       50.07288
+      ],
+      [
+       19.98502,
+       50.0728
+      ],
+      [
+       19.98487,
+       50.07272
+      ],
+      [
+       19.98476,
+       50.07266
+      ],
+      [
+       19.98472,
+       50.07263
+      ]
+     ],
+     [
+      [
+       19.98454,
+       50.07224
+      ],
+      [
+       19.98461,
+       50.07229
+      ],
+      [
+       19.98469,
+       50.07235
+      ],
+      [
+       19.98474,
+       50.07239
+      ],
+      [
+       19.98489,
+       50.0725
+      ],
+      [
+       19.98494,
+       50.07254
+      ],
+      [
+       19.98501,
+       50.07258
+      ],
+      [
+       19.98506,
+       50.07262
+      ],
+      [
+       19.98512,
+       50.07265
+      ],
+      [
+       19.98521,
+       50.07271
+      ],
+      [
+       19.98531,
+       50.07276
+      ],
+      [
+       19.9854,
+       50.0728
+      ]
+     ],
+     [
+      [
+       19.9834,
+       50.07128
+      ],
+      [
+       19.98352,
+       50.07137
+      ]
+     ],
+     [
+      [
+       19.98472,
+       50.07263
+      ],
+      [
+       19.98468,
+       50.07261
+      ],
+      [
+       19.98456,
+       50.07253
+      ],
+      [
+       19.98442,
+       50.07244
+      ]
+     ],
+     [
+      [
+       19.9843,
+       50.07235
+      ],
+      [
+       19.98421,
+       50.07229
+      ],
+      [
+       19.98381,
+       50.07197
+      ],
+      [
+       19.98344,
+       50.07169
+      ],
+      [
+       19.98338,
+       50.07165
+      ],
+      [
+       19.98323,
+       50.07153
+      ]
+     ],
+     [
+      [
+       19.98371,
+       50.07153
+      ],
+      [
+       19.98385,
+       50.07165
+      ],
+      [
+       19.98409,
+       50.07188
+      ]
+     ],
+     [
+      [
+       19.98352,
+       50.07137
+      ],
+      [
+       19.98368,
+       50.07149
+      ],
+      [
+       19.98371,
+       50.07153
+      ]
+     ],
+     [
+      [
+       19.98409,
+       50.07188
+      ],
+      [
+       19.98417,
+       50.07195
+      ],
+      [
+       19.98423,
+       50.072
+      ],
+      [
+       19.98437,
+       50.07211
+      ],
+      [
+       19.98446,
+       50.07218
+      ],
+      [
+       19.98454,
+       50.07224
+      ]
+     ],
+     [
+      [
+       19.98442,
+       50.07244
+      ],
+      [
+       19.9843,
+       50.07235
+      ]
+     ],
+     [
+      [
+       19.98606,
+       50.07307
+      ],
+      [
+       19.98623,
+       50.07312
+      ],
+      [
+       19.9864,
+       50.07316
+      ],
+      [
+       19.9865,
+       50.07319
+      ],
+      [
+       19.98659,
+       50.0732
+      ],
+      [
+       19.98668,
+       50.07322
+      ],
+      [
+       19.98677,
+       50.07323
+      ],
+      [
+       19.98683,
+       50.07324
+      ],
+      [
+       19.98686,
+       50.07325
+      ],
+      [
+       19.98698,
+       50.07326
+      ],
+      [
+       19.98707,
+       50.07327
+      ],
+      [
+       19.98717,
+       50.07328
+      ]
+     ],
+     [
+      [
+       19.98717,
+       50.07328
+      ],
+      [
+       19.98731,
+       50.07329
+      ],
+      [
+       19.98743,
+       50.07329
+      ],
+      [
+       19.98754,
+       50.07329
+      ],
+      [
+       19.9879,
+       50.0733
+      ],
+      [
+       19.98808,
+       50.07331
+      ],
+      [
+       19.98823,
+       50.07332
+      ],
+      [
+       19.98845,
+       50.07333
+      ]
+     ],
+     [
+      [
+       19.9854,
+       50.0728
+      ],
+      [
+       19.9855,
+       50.07286
+      ],
+      [
+       19.98561,
+       50.07291
+      ],
+      [
+       19.98589,
+       50.07301
+      ],
+      [
+       19.98606,
+       50.07307
+      ]
+     ],
+     [
+      [
+       19.98845,
+       50.07333
+      ],
+      [
+       19.98967,
+       50.07339
+      ],
+      [
+       19.98983,
+       50.0734
+      ]
+     ],
+     [
+      [
+       19.9898,
+       50.07359
+      ],
+      [
+       19.98944,
+       50.07356
+      ],
+      [
+       19.98923,
+       50.07354
+      ],
+      [
+       19.98909,
+       50.07353
+      ],
+      [
+       19.98733,
+       50.07343
+      ],
+      [
+       19.98712,
+       50.07342
+      ],
+      [
+       19.98701,
+       50.07341
+      ],
+      [
+       19.98691,
+       50.0734
+      ],
+      [
+       19.98684,
+       50.07339
+      ],
+      [
+       19.98674,
+       50.07338
+      ],
+      [
+       19.98665,
+       50.07337
+      ],
+      [
+       19.98654,
+       50.07335
+      ],
+      [
+       19.98644,
+       50.07333
+      ],
+      [
+       19.98634,
+       50.07331
+      ],
+      [
+       19.98628,
+       50.0733
+      ],
+      [
+       19.98621,
+       50.07328
+      ],
+      [
+       19.98613,
+       50.07326
+      ],
+      [
+       19.98596,
+       50.07322
+      ]
+     ],
+     [
+      [
+       19.99096,
+       50.07367
+      ],
+      [
+       19.99084,
+       50.07366
+      ],
+      [
+       19.99008,
+       50.07362
+      ],
+      [
+       19.99001,
+       50.07361
+      ],
+      [
+       19.9898,
+       50.07359
+      ]
+     ],
+     [
+      [
+       19.98983,
+       50.0734
+      ],
+      [
+       19.99004,
+       50.07341
+      ],
+      [
+       19.99025,
+       50.07342
+      ],
+      [
+       19.9905,
+       50.07343
+      ],
+      [
+       19.9912,
+       50.0735
+      ],
+      [
+       19.99293,
+       50.07359
+      ],
+      [
+       19.99336,
+       50.0736
+      ]
+     ],
+     [
+      [
+       19.99425,
+       50.07381
+      ],
+      [
+       19.99166,
+       50.07366
+      ],
+      [
+       19.99158,
+       50.07366
+      ],
+      [
+       19.9915,
+       50.07366
+      ],
+      [
+       19.99096,
+       50.07367
+      ]
+     ],
+     [
+      [
+       19.99525,
+       50.07369
+      ],
+      [
+       19.99525,
+       50.07377
+      ],
+      [
+       19.99524,
+       50.07381
+      ],
+      [
+       19.99524,
+       50.07387
+      ]
+     ],
+     [
+      [
+       20.00119,
+       50.0742
+      ],
+      [
+       20.00113,
+       50.0742
+      ],
+      [
+       20.00099,
+       50.07419
+      ],
+      [
+       20.00006,
+       50.07414
+      ],
+      [
+       19.99979,
+       50.07412
+      ]
+     ],
+     [
+      [
+       19.99672,
+       50.07394
+      ],
+      [
+       19.99655,
+       50.07393
+      ],
+      [
+       19.99637,
+       50.07392
+      ],
+      [
+       19.99558,
+       50.07389
+      ],
+      [
+       19.99547,
+       50.07389
+      ],
+      [
+       19.99524,
+       50.07387
+      ]
+     ],
+     [
+      [
+       19.99979,
+       50.07412
+      ],
+      [
+       19.99919,
+       50.07411
+      ],
+      [
+       19.99865,
+       50.07408
+      ],
+      [
+       19.99855,
+       50.07407
+      ],
+      [
+       19.99848,
+       50.07407
+      ],
+      [
+       19.99833,
+       50.07405
+      ]
+     ],
+     [
+      [
+       19.99525,
+       50.07369
+      ],
+      [
+       19.9955,
+       50.0737
+      ]
+     ],
+     [
+      [
+       19.99833,
+       50.07405
+      ],
+      [
+       19.99796,
+       50.07401
+      ],
+      [
+       19.99786,
+       50.074
+      ],
+      [
+       19.99762,
+       50.07399
+      ],
+      [
+       19.99672,
+       50.07394
+      ]
+     ],
+     [
+      [
+       19.9955,
+       50.0737
+      ],
+      [
+       19.99569,
+       50.07371
+      ],
+      [
+       19.99583,
+       50.07373
+      ],
+      [
+       19.99625,
+       50.07377
+      ],
+      [
+       19.99637,
+       50.07378
+      ],
+      [
+       19.997,
+       50.07381
+      ],
+      [
+       19.99724,
+       50.07382
+      ],
+      [
+       19.99805,
+       50.07385
+      ],
+      [
+       19.99821,
+       50.07385
+      ],
+      [
+       19.99847,
+       50.07386
+      ],
+      [
+       19.99857,
+       50.07387
+      ],
+      [
+       19.999,
+       50.07389
+      ],
+      [
+       19.99931,
+       50.07391
+      ],
+      [
+       19.99987,
+       50.07396
+      ],
+      [
+       19.99998,
+       50.07397
+      ],
+      [
+       20.00007,
+       50.07398
+      ],
+      [
+       20.0004,
+       50.07399
+      ],
+      [
+       20.00045,
+       50.074
+      ],
+      [
+       20.00062,
+       50.074
+      ],
+      [
+       20.00083,
+       50.07401
+      ],
+      [
+       20.00092,
+       50.07401
+      ],
+      [
+       20.00119,
+       50.07401
+      ]
+     ],
+     [
+      [
+       19.99524,
+       50.07387
+      ],
+      [
+       19.99459,
+       50.07383
+      ],
+      [
+       19.99425,
+       50.07381
+      ]
+     ],
+     [
+      [
+       19.99336,
+       50.0736
+      ],
+      [
+       19.99499,
+       50.07368
+      ],
+      [
+       19.99518,
+       50.07369
+      ],
+      [
+       19.99525,
+       50.07369
+      ]
+     ],
+     [
+      [
+       20.00119,
+       50.07401
+      ],
+      [
+       20.00174,
+       50.07402
+      ],
+      [
+       20.00218,
+       50.07403
+      ]
+     ],
+     [
+      [
+       20.00189,
+       50.07427
+      ],
+      [
+       20.00133,
+       50.07422
+      ],
+      [
+       20.00119,
+       50.0742
+      ]
+     ],
+     [
+      [
+       20.02791,
+       50.07248
+      ],
+      [
+       20.02775,
+       50.07249
+      ],
+      [
+       20.02667,
+       50.0726
+      ],
+      [
+       20.02531,
+       50.07273
+      ],
+      [
+       20.0213,
+       50.07314
+      ],
+      [
+       20.02084,
+       50.0732
+      ],
+      [
+       20.02077,
+       50.07321
+      ],
+      [
+       20.02046,
+       50.07324
+      ],
+      [
+       20.02021,
+       50.07328
+      ]
+     ],
+     [
+      [
+       20.02041,
+       50.07306
+      ],
+      [
+       20.02047,
+       50.07305
+      ],
+      [
+       20.02065,
+       50.07303
+      ],
+      [
+       20.02072,
+       50.07303
+      ],
+      [
+       20.02524,
+       50.07257
+      ],
+      [
+       20.02747,
+       50.07234
+      ]
+     ],
+     [
+      [
+       20.02747,
+       50.07234
+      ],
+      [
+       20.02827,
+       50.07227
+      ]
+     ],
+     [
+      [
+       20.00287,
+       50.07436
+      ],
+      [
+       20.00268,
+       50.07434
+      ],
+      [
+       20.00224,
+       50.0743
+      ],
+      [
+       20.00189,
+       50.07427
+      ]
+     ],
+     [
+      [
+       20.00609,
+       50.07446
+      ],
+      [
+       20.00535,
+       50.07445
+      ],
+      [
+       20.00511,
+       50.07444
+      ]
+     ],
+     [
+      [
+       20.00657,
+       50.07429
+      ],
+      [
+       20.00675,
+       50.0743
+      ],
+      [
+       20.00692,
+       50.07431
+      ],
+      [
+       20.00709,
+       50.07432
+      ],
+      [
+       20.00724,
+       50.07431
+      ],
+      [
+       20.00738,
+       50.07431
+      ],
+      [
+       20.00755,
+       50.07429
+      ]
+     ],
+     [
+      [
+       20.00497,
+       50.07415
+      ],
+      [
+       20.00528,
+       50.07417
+      ],
+      [
+       20.00585,
+       50.07422
+      ]
+     ],
+     [
+      [
+       20.00424,
+       50.0741
+      ],
+      [
+       20.00445,
+       50.07412
+      ]
+     ],
+     [
+      [
+       20.00585,
+       50.07422
+      ],
+      [
+       20.0061,
+       50.07424
+      ],
+      [
+       20.00657,
+       50.07429
+      ]
+     ],
+     [
+      [
+       20.00218,
+       50.07403
+      ],
+      [
+       20.00279,
+       50.07404
+      ],
+      [
+       20.00291,
+       50.07404
+      ],
+      [
+       20.00313,
+       50.07404
+      ]
+     ],
+     [
+      [
+       20.00482,
+       50.07444
+      ],
+      [
+       20.00432,
+       50.07443
+      ],
+      [
+       20.00422,
+       50.07442
+      ]
+     ],
+     [
+      [
+       20.00422,
+       50.07442
+      ],
+      [
+       20.00401,
+       50.07442
+      ]
+     ],
+     [
+      [
+       20.00445,
+       50.07412
+      ],
+      [
+       20.00497,
+       50.07415
+      ]
+     ],
+     [
+      [
+       20.00401,
+       50.07442
+      ],
+      [
+       20.0034,
+       50.07439
+      ]
+     ],
+     [
+      [
+       20.00313,
+       50.07404
+      ],
+      [
+       20.00373,
+       50.07408
+      ]
+     ],
+     [
+      [
+       20.00511,
+       50.07444
+      ],
+      [
+       20.00482,
+       50.07444
+      ]
+     ],
+     [
+      [
+       20.00373,
+       50.07408
+      ],
+      [
+       20.00411,
+       50.07409
+      ],
+      [
+       20.00424,
+       50.0741
+      ]
+     ],
+     [
+      [
+       20.00373,
+       50.07408
+      ],
+      [
+       20.00402,
+       50.07416
+      ],
+      [
+       20.00405,
+       50.07417
+      ],
+      [
+       20.00407,
+       50.07418
+      ],
+      [
+       20.00409,
+       50.0742
+      ],
+      [
+       20.0041,
+       50.07421
+      ],
+      [
+       20.0041,
+       50.07422
+      ],
+      [
+       20.00411,
+       50.07424
+      ],
+      [
+       20.00411,
+       50.07425
+      ],
+      [
+       20.00411,
+       50.07427
+      ]
+     ],
+     [
+      [
+       20.0034,
+       50.07439
+      ],
+      [
+       20.00301,
+       50.07437
+      ],
+      [
+       20.00287,
+       50.07436
+      ]
+     ],
+     [
+      [
+       20.0034,
+       50.07439
+      ],
+      [
+       20.00311,
+       50.07431
+      ],
+      [
+       20.00308,
+       50.0743
+      ],
+      [
+       20.00306,
+       50.07429
+      ],
+      [
+       20.00303,
+       50.07428
+      ],
+      [
+       20.00302,
+       50.07426
+      ],
+      [
+       20.003,
+       50.07424
+      ],
+      [
+       20.00298,
+       50.07422
+      ]
+     ],
+     [
+      [
+       20.01308,
+       50.07395
+      ],
+      [
+       20.01263,
+       50.07398
+      ],
+      [
+       20.01195,
+       50.07405
+      ]
+     ],
+     [
+      [
+       20.01357,
+       50.0739
+      ],
+      [
+       20.01308,
+       50.07395
+      ]
+     ],
+     [
+      [
+       20.01195,
+       50.07405
+      ],
+      [
+       20.01185,
+       50.07406
+      ],
+      [
+       20.01179,
+       50.07406
+      ],
+      [
+       20.01128,
+       50.07411
+      ],
+      [
+       20.01095,
+       50.07414
+      ]
+     ],
+     [
+      [
+       20.00863,
+       50.07419
+      ],
+      [
+       20.00888,
+       50.07417
+      ],
+      [
+       20.0095,
+       50.07411
+      ],
+      [
+       20.00991,
+       50.07407
+      ],
+      [
+       20.01049,
+       50.07402
+      ],
+      [
+       20.01083,
+       50.07398
+      ],
+      [
+       20.01112,
+       50.07395
+      ],
+      [
+       20.01157,
+       50.07391
+      ],
+      [
+       20.01169,
+       50.0739
+      ],
+      [
+       20.01175,
+       50.07389
+      ],
+      [
+       20.01181,
+       50.07389
+      ]
+     ],
+     [
+      [
+       20.01181,
+       50.07389
+      ],
+      [
+       20.01203,
+       50.07387
+      ],
+      [
+       20.01226,
+       50.07385
+      ]
+     ],
+     [
+      [
+       20.01095,
+       50.07414
+      ],
+      [
+       20.0103,
+       50.07418
+      ],
+      [
+       20.00851,
+       50.07435
+      ],
+      [
+       20.00791,
+       50.07441
+      ],
+      [
+       20.00747,
+       50.07444
+      ],
+      [
+       20.00731,
+       50.07446
+      ],
+      [
+       20.00715,
+       50.07446
+      ],
+      [
+       20.007,
+       50.07447
+      ],
+      [
+       20.00663,
+       50.07447
+      ],
+      [
+       20.0064,
+       50.07447
+      ],
+      [
+       20.00624,
+       50.07447
+      ],
+      [
+       20.00609,
+       50.07446
+      ]
+     ],
+     [
+      [
+       20.01556,
+       50.07372
+      ],
+      [
+       20.01538,
+       50.07372
+      ],
+      [
+       20.01521,
+       50.07373
+      ],
+      [
+       20.01505,
+       50.07374
+      ],
+      [
+       20.01402,
+       50.07384
+      ],
+      [
+       20.01357,
+       50.0739
+      ]
+     ],
+     [
+      [
+       20.01226,
+       50.07385
+      ],
+      [
+       20.01251,
+       50.07383
+      ],
+      [
+       20.01274,
+       50.07381
+      ],
+      [
+       20.01275,
+       50.07381
+      ],
+      [
+       20.01309,
+       50.07378
+      ],
+      [
+       20.01391,
+       50.0737
+      ],
+      [
+       20.01416,
+       50.07368
+      ],
+      [
+       20.01468,
+       50.07363
+      ],
+      [
+       20.01482,
+       50.07362
+      ],
+      [
+       20.01495,
+       50.0736
+      ],
+      [
+       20.01504,
+       50.07359
+      ],
+      [
+       20.01513,
+       50.07358
+      ],
+      [
+       20.01522,
+       50.07357
+      ],
+      [
+       20.01528,
+       50.07356
+      ],
+      [
+       20.01541,
+       50.07354
+      ]
+     ],
+     [
+      [
+       20.00755,
+       50.07429
+      ],
+      [
+       20.00777,
+       50.07427
+      ],
+      [
+       20.00829,
+       50.07422
+      ],
+      [
+       20.00863,
+       50.07419
+      ]
+     ],
+     [
+      [
+       20.01779,
+       50.07312
+      ],
+      [
+       20.01793,
+       50.07312
+      ],
+      [
+       20.01819,
+       50.07311
+      ]
+     ],
+     [
+      [
+       20.01716,
+       50.0738
+      ],
+      [
+       20.01691,
+       50.07379
+      ],
+      [
+       20.01663,
+       50.07377
+      ]
+     ],
+     [
+      [
+       20.01819,
+       50.07311
+      ],
+      [
+       20.0188,
+       50.0731
+      ],
+      [
+       20.0193,
+       50.07309
+      ]
+     ],
+     [
+      [
+       20.01638,
+       50.07332
+      ],
+      [
+       20.01671,
+       50.07326
+      ],
+      [
+       20.01695,
+       50.0732
+      ]
+     ],
+     [
+      [
+       20.01541,
+       50.07354
+      ],
+      [
+       20.01579,
+       50.07345
+      ],
+      [
+       20.01638,
+       50.07332
+      ]
+     ],
+     [
+      [
+       20.02021,
+       50.07328
+      ],
+      [
+       20.02013,
+       50.07329
+      ],
+      [
+       20.02007,
+       50.0733
+      ],
+      [
+       20.01954,
+       50.07341
+      ]
+     ],
+     [
+      [
+       20.01827,
+       50.07368
+      ],
+      [
+       20.01804,
+       50.07373
+      ]
+     ],
+     [
+      [
+       20.01663,
+       50.07377
+      ],
+      [
+       20.01656,
+       50.07377
+      ],
+      [
+       20.01616,
+       50.07375
+      ]
+     ],
+     [
+      [
+       20.01954,
+       50.07341
+      ],
+      [
+       20.01833,
+       50.07367
+      ],
+      [
+       20.01827,
+       50.07368
+      ]
+     ],
+     [
+      [
+       20.0193,
+       50.07309
+      ],
+      [
+       20.01996,
+       50.07308
+      ],
+      [
+       20.02005,
+       50.07308
+      ],
+      [
+       20.02041,
+       50.07306
+      ]
+     ],
+     [
+      [
+       20.01616,
+       50.07375
+      ],
+      [
+       20.01598,
+       50.07373
+      ],
+      [
+       20.01574,
+       50.07372
+      ],
+      [
+       20.01556,
+       50.07372
+      ]
+     ],
+     [
+      [
+       20.03867,
+       50.07116
+      ],
+      [
+       20.03959,
+       50.07093
+      ],
+      [
+       20.04061,
+       50.07067
+      ],
+      [
+       20.04115,
+       50.07053
+      ],
+      [
+       20.04137,
+       50.07048
+      ],
+      [
+       20.04164,
+       50.07043
+      ],
+      [
+       20.04184,
+       50.07039
+      ],
+      [
+       20.04191,
+       50.07038
+      ],
+      [
+       20.04204,
+       50.07035
+      ],
+      [
+       20.04309,
+       50.07016
+      ],
+      [
+       20.04316,
+       50.07015
+      ],
+      [
+       20.0432,
+       50.07014
+      ],
+      [
+       20.04343,
+       50.07011
+      ],
+      [
+       20.04476,
+       50.06987
+      ],
+      [
+       20.04493,
+       50.06983
+      ]
+     ],
+     [
+      [
+       20.04586,
+       50.06984
+      ],
+      [
+       20.04574,
+       50.06986
+      ],
+      [
+       20.04564,
+       50.06988
+      ],
+      [
+       20.04546,
+       50.06991
+      ],
+      [
+       20.04454,
+       50.07007
+      ],
+      [
+       20.04353,
+       50.07026
+      ],
+      [
+       20.04342,
+       50.07028
+      ],
+      [
+       20.0433,
+       50.0703
+      ],
+      [
+       20.04323,
+       50.07031
+      ],
+      [
+       20.04227,
+       50.07049
+      ],
+      [
+       20.04209,
+       50.07052
+      ],
+      [
+       20.04199,
+       50.07054
+      ],
+      [
+       20.0419,
+       50.07055
+      ],
+      [
+       20.04166,
+       50.07059
+      ],
+      [
+       20.04147,
+       50.07063
+      ],
+      [
+       20.04128,
+       50.07067
+      ],
+      [
+       20.03887,
+       50.07129
+      ]
+     ],
+     [
+      [
+       20.03018,
+       50.07208
+      ],
+      [
+       20.03402,
+       50.0717
+      ],
+      [
+       20.03417,
+       50.07169
+      ],
+      [
+       20.03433,
+       50.07168
+      ],
+      [
+       20.03447,
+       50.07167
+      ],
+      [
+       20.03464,
+       50.07166
+      ],
+      [
+       20.03563,
+       50.0716
+      ]
+     ],
+     [
+      [
+       20.03526,
+       50.07179
+      ],
+      [
+       20.03461,
+       50.07183
+      ],
+      [
+       20.03443,
+       50.07184
+      ],
+      [
+       20.03418,
+       50.07186
+      ],
+      [
+       20.03132,
+       50.07214
+      ],
+      [
+       20.03126,
+       50.07215
+      ],
+      [
+       20.0312,
+       50.07215
+      ],
+      [
+       20.03092,
+       50.07219
+      ]
+     ],
+     [
+      [
+       20.02916,
+       50.07217
+      ],
+      [
+       20.02944,
+       50.07215
+      ],
+      [
+       20.02954,
+       50.07214
+      ]
+     ],
+     [
+      [
+       20.02827,
+       50.07227
+      ],
+      [
+       20.0288,
+       50.07221
+      ],
+      [
+       20.02892,
+       50.0722
+      ]
+     ],
+     [
+      [
+       20.0292,
+       50.07237
+      ],
+      [
+       20.02896,
+       50.07239
+      ],
+      [
+       20.02884,
+       50.0724
+      ],
+      [
+       20.02874,
+       50.07241
+      ],
+      [
+       20.02848,
+       50.07243
+      ],
+      [
+       20.02815,
+       50.07246
+      ],
+      [
+       20.02791,
+       50.07248
+      ]
+     ],
+     [
+      [
+       20.03092,
+       50.07219
+      ],
+      [
+       20.03054,
+       50.07224
+      ],
+      [
+       20.02956,
+       50.07234
+      ],
+      [
+       20.02948,
+       50.07234
+      ],
+      [
+       20.0292,
+       50.07237
+      ]
+     ],
+     [
+      [
+       20.02954,
+       50.07214
+      ],
+      [
+       20.02993,
+       50.0721
+      ],
+      [
+       20.03018,
+       50.07208
+      ]
+     ],
+     [
+      [
+       20.02892,
+       50.0722
+      ],
+      [
+       20.02916,
+       50.07217
+      ]
+     ],
+     [
+      [
+       20.03686,
+       50.0715
+      ],
+      [
+       20.0375,
+       50.07142
+      ]
+     ],
+     [
+      [
+       20.0361,
+       50.07175
+      ],
+      [
+       20.03589,
+       50.07176
+      ],
+      [
+       20.03547,
+       50.07178
+      ]
+     ],
+     [
+      [
+       20.03563,
+       50.0716
+      ],
+      [
+       20.036,
+       50.07158
+      ],
+      [
+       20.03608,
+       50.07158
+      ],
+      [
+       20.03623,
+       50.07157
+      ],
+      [
+       20.03635,
+       50.07156
+      ],
+      [
+       20.03647,
+       50.07155
+      ],
+      [
+       20.03658,
+       50.07154
+      ],
+      [
+       20.03671,
+       50.07152
+      ]
+     ],
+     [
+      [
+       20.03786,
+       50.07154
+      ],
+      [
+       20.03779,
+       50.07155
+      ],
+      [
+       20.03763,
+       50.07158
+      ],
+      [
+       20.03739,
+       50.07161
+      ],
+      [
+       20.03685,
+       50.07168
+      ],
+      [
+       20.03676,
+       50.0717
+      ],
+      [
+       20.03663,
+       50.07171
+      ],
+      [
+       20.03653,
+       50.07172
+      ]
+     ],
+     [
+      [
+       20.03887,
+       50.07129
+      ],
+      [
+       20.03817,
+       50.07147
+      ],
+      [
+       20.03811,
+       50.07149
+      ],
+      [
+       20.03804,
+       50.0715
+      ],
+      [
+       20.03798,
+       50.07152
+      ],
+      [
+       20.03789,
+       50.07154
+      ],
+      [
+       20.03786,
+       50.07154
+      ]
+     ],
+     [
+      [
+       20.0375,
+       50.07142
+      ],
+      [
+       20.03764,
+       50.0714
+      ],
+      [
+       20.03777,
+       50.07138
+      ]
+     ],
+     [
+      [
+       20.03777,
+       50.07138
+      ],
+      [
+       20.03789,
+       50.07135
+      ],
+      [
+       20.03801,
+       50.07133
+      ]
+     ],
+     [
+      [
+       20.03671,
+       50.07152
+      ],
+      [
+       20.03686,
+       50.0715
+      ]
+     ],
+     [
+      [
+       20.03653,
+       50.07172
+      ],
+      [
+       20.0364,
+       50.07173
+      ],
+      [
+       20.0361,
+       50.07175
+      ]
+     ],
+     [
+      [
+       20.03547,
+       50.07178
+      ],
+      [
+       20.03526,
+       50.07179
+      ]
+     ],
+     [
+      [
+       20.03801,
+       50.07133
+      ],
+      [
+       20.03843,
+       50.07122
+      ],
+      [
+       20.03867,
+       50.07116
+      ]
+     ],
+     [
+      [
+       20.04838,
+       50.06938
+      ],
+      [
+       20.04726,
+       50.06959
+      ]
+     ],
+     [
+      [
+       20.04636,
+       50.06958
+      ],
+      [
+       20.04943,
+       50.06903
+      ],
+      [
+       20.0496,
+       50.06899
+      ],
+      [
+       20.04968,
+       50.06898
+      ],
+      [
+       20.04982,
+       50.06895
+      ],
+      [
+       20.04996,
+       50.06893
+      ],
+      [
+       20.05002,
+       50.06892
+      ]
+     ],
+     [
+      [
+       20.04578,
+       50.06968
+      ],
+      [
+       20.04591,
+       50.06966
+      ]
+     ],
+     [
+      [
+       20.04726,
+       50.06959
+      ],
+      [
+       20.04693,
+       50.06965
+      ],
+      [
+       20.04671,
+       50.06969
+      ]
+     ],
+     [
+      [
+       20.04671,
+       50.06969
+      ],
+      [
+       20.04605,
+       50.06981
+      ],
+      [
+       20.04599,
+       50.06982
+      ],
+      [
+       20.04586,
+       50.06984
+      ]
+     ],
+     [
+      [
+       20.04591,
+       50.06966
+      ],
+      [
+       20.04601,
+       50.06964
+      ],
+      [
+       20.04621,
+       50.0696
+      ],
+      [
+       20.04636,
+       50.06958
+      ]
+     ],
+     [
+      [
+       20.04493,
+       50.06983
+      ],
+      [
+       20.04559,
+       50.06971
+      ],
+      [
+       20.04566,
+       50.0697
+      ],
+      [
+       20.04578,
+       50.06968
+      ]
+     ],
+     [
+      [
+       20.05262,
+       50.06863
+      ],
+      [
+       20.05247,
+       50.06865
+      ]
+     ],
+     [
+      [
+       20.05159,
+       50.06881
+      ],
+      [
+       20.05024,
+       50.06905
+      ],
+      [
+       20.05012,
+       50.06907
+      ],
+      [
+       20.05004,
+       50.06909
+      ],
+      [
+       20.04989,
+       50.06911
+      ],
+      [
+       20.04976,
+       50.06914
+      ],
+      [
+       20.0497,
+       50.06915
+      ],
+      [
+       20.04955,
+       50.06917
+      ],
+      [
+       20.04889,
+       50.06929
+      ]
+     ],
+     [
+      [
+       20.05247,
+       50.06865
+      ],
+      [
+       20.05221,
+       50.06869
+      ],
+      [
+       20.05213,
+       50.06871
+      ]
+     ],
+     [
+      [
+       20.05053,
+       50.06883
+      ],
+      [
+       20.05233,
+       50.0685
+      ],
+      [
+       20.0524,
+       50.06849
+      ],
+      [
+       20.05259,
+       50.06845
+      ]
+     ],
+     [
+      [
+       20.05002,
+       50.06892
+      ],
+      [
+       20.05016,
+       50.06889
+      ],
+      [
+       20.05033,
+       50.06886
+      ],
+      [
+       20.05053,
+       50.06883
+      ]
+     ],
+     [
+      [
+       20.04889,
+       50.06929
+      ],
+      [
+       20.04864,
+       50.06934
+      ],
+      [
+       20.04852,
+       50.06936
+      ],
+      [
+       20.04838,
+       50.06938
+      ]
+     ],
+     [
+      [
+       20.05213,
+       50.06871
+      ],
+      [
+       20.05184,
+       50.06876
+      ],
+      [
+       20.05159,
+       50.06881
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 10230.244,
+   "new_districts": [
+    {
+     "district_id": "18",
+     "share": 0.5108691423393896
+    },
+    {
+     "district_id": "14",
+     "share": 0.39980172675369324
+    },
+    {
+     "district_id": "3",
+     "share": 0.08932913090691713
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:junacka",
+   "entity_key": "krk:000934",
+   "groups": [
+    {
+     "length_m": 892.3,
+     "distance_m": 0.0,
+     "point": [
+      19.853766,
+      50.068463
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Junacka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 25.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Junacka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 87.2,
+     "distance_m": 519.4,
+     "point": [
+      19.840758,
+      50.061917
+     ],
+     "decision": "unresolved",
+     "reason": "Tylko OSM (way 254854872) nazywa ten sięgacz „Junacka”. Oś MSIP Junackiej jest 493 m dalej, a najbliższe adresy urzędowe to Zakamycze 26 i Chełmska 41B; ten sam numer 41b OSM przypisuje do Junackiej. Brak urzędowej nazwy samego sięgacza, więc bez zmian.",
+     "evidence_url": "https://www.openstreetmap.org/way/254854872"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:jozefa_becka",
+   "entity_key": "krk:000881",
+   "groups": [
+    {
+     "length_m": 1471.2,
+     "distance_m": 0.0,
+     "point": [
+      19.863489,
+      50.073288
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Józefa Becka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 32.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27J%C3%B3zefa+Becka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 366.9,
+     "distance_m": 801.3,
+     "point": [
+      19.842204,
+      50.07015
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Józefa Becka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 7.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27J%C3%B3zefa+Becka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:kamienna",
+   "entity_key": "krk:000961",
+   "groups": [
+    {
+     "length_m": 1065.1,
+     "distance_m": 0.0,
+     "point": [
+      19.939763,
+      50.075005
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Kamienna” pokrywa 98% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 18.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Kamienna%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 240.2,
+     "distance_m": 7226.5,
+     "point": [
+      19.838357,
+      50.090128
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Kamienna” z miejscowości Rząska (gmina Zabierzów): z 322 m tej ulicy w OSM 81 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Rząska (8). Krakowska ulica o tej nazwie według osi MSIP jest 7,3 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/115970778"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.93828,
+       50.074
+      ],
+      [
+       19.93817,
+       50.07395
+      ],
+      [
+       19.93813,
+       50.07392
+      ],
+      [
+       19.9381,
+       50.0739
+      ],
+      [
+       19.93807,
+       50.07387
+      ],
+      [
+       19.93805,
+       50.07384
+      ],
+      [
+       19.93804,
+       50.07381
+      ],
+      [
+       19.93804,
+       50.07378
+      ]
+     ],
+     [
+      [
+       19.93828,
+       50.074
+      ],
+      [
+       19.93812,
+       50.07398
+      ],
+      [
+       19.93796,
+       50.07393
+      ],
+      [
+       19.93783,
+       50.0739
+      ],
+      [
+       19.9377,
+       50.07388
+      ],
+      [
+       19.93753,
+       50.07385
+      ]
+     ],
+     [
+      [
+       19.93865,
+       50.07369
+      ],
+      [
+       19.93854,
+       50.07375
+      ],
+      [
+       19.93851,
+       50.07378
+      ],
+      [
+       19.93847,
+       50.07381
+      ],
+      [
+       19.93846,
+       50.07383
+      ],
+      [
+       19.93844,
+       50.07385
+      ],
+      [
+       19.93843,
+       50.07387
+      ],
+      [
+       19.93843,
+       50.07388
+      ],
+      [
+       19.93843,
+       50.07392
+      ]
+     ],
+     [
+      [
+       19.94086,
+       50.07601
+      ],
+      [
+       19.94079,
+       50.07594
+      ],
+      [
+       19.94077,
+       50.07592
+      ],
+      [
+       19.94073,
+       50.07588
+      ],
+      [
+       19.9407,
+       50.07585
+      ],
+      [
+       19.94053,
+       50.07566
+      ],
+      [
+       19.9405,
+       50.07562
+      ],
+      [
+       19.94046,
+       50.07558
+      ],
+      [
+       19.94029,
+       50.07543
+      ],
+      [
+       19.94021,
+       50.07537
+      ],
+      [
+       19.94004,
+       50.07523
+      ],
+      [
+       19.93996,
+       50.07516
+      ],
+      [
+       19.93959,
+       50.07487
+      ],
+      [
+       19.9395,
+       50.0748
+      ],
+      [
+       19.93934,
+       50.07468
+      ],
+      [
+       19.93876,
+       50.07425
+      ],
+      [
+       19.93857,
+       50.07411
+      ]
+     ],
+     [
+      [
+       19.93824,
+       50.07375
+      ],
+      [
+       19.93832,
+       50.07381
+      ],
+      [
+       19.93835,
+       50.07383
+      ],
+      [
+       19.93838,
+       50.07386
+      ],
+      [
+       19.93843,
+       50.07392
+      ]
+     ],
+     [
+      [
+       19.93809,
+       50.07365
+      ],
+      [
+       19.93824,
+       50.07375
+      ]
+     ],
+     [
+      [
+       19.93843,
+       50.07392
+      ],
+      [
+       19.93847,
+       50.07398
+      ],
+      [
+       19.93853,
+       50.07406
+      ],
+      [
+       19.93857,
+       50.07411
+      ]
+     ],
+     [
+      [
+       19.93804,
+       50.07378
+      ],
+      [
+       19.93805,
+       50.07375
+      ],
+      [
+       19.93806,
+       50.07372
+      ],
+      [
+       19.93809,
+       50.07365
+      ]
+     ],
+     [
+      [
+       19.93857,
+       50.07411
+      ],
+      [
+       19.9385,
+       50.07408
+      ],
+      [
+       19.93835,
+       50.07402
+      ],
+      [
+       19.93828,
+       50.074
+      ]
+     ],
+     [
+      [
+       19.9423,
+       50.07656
+      ],
+      [
+       19.94225,
+       50.07654
+      ],
+      [
+       19.94191,
+       50.07642
+      ],
+      [
+       19.94116,
+       50.07616
+      ]
+     ],
+     [
+      [
+       19.94116,
+       50.07616
+      ],
+      [
+       19.94102,
+       50.07611
+      ],
+      [
+       19.94098,
+       50.0761
+      ],
+      [
+       19.94096,
+       50.07609
+      ],
+      [
+       19.94094,
+       50.07608
+      ],
+      [
+       19.94092,
+       50.07607
+      ],
+      [
+       19.94089,
+       50.07605
+      ],
+      [
+       19.94086,
+       50.07601
+      ]
+     ],
+     [
+      [
+       19.94787,
+       50.07711
+      ],
+      [
+       19.94765,
+       50.07718
+      ],
+      [
+       19.94749,
+       50.07723
+      ],
+      [
+       19.94743,
+       50.07724
+      ],
+      [
+       19.94631,
+       50.07759
+      ],
+      [
+       19.94619,
+       50.07763
+      ],
+      [
+       19.94609,
+       50.07765
+      ],
+      [
+       19.94601,
+       50.07766
+      ],
+      [
+       19.94592,
+       50.07767
+      ],
+      [
+       19.94579,
+       50.07766
+      ],
+      [
+       19.94557,
+       50.07764
+      ]
+     ],
+     [
+      [
+       19.94426,
+       50.07723
+      ],
+      [
+       19.94292,
+       50.07678
+      ]
+     ],
+     [
+      [
+       19.94557,
+       50.07764
+      ],
+      [
+       19.94536,
+       50.07759
+      ],
+      [
+       19.94532,
+       50.07758
+      ],
+      [
+       19.94524,
+       50.07756
+      ],
+      [
+       19.94519,
+       50.07755
+      ],
+      [
+       19.94498,
+       50.07748
+      ],
+      [
+       19.94426,
+       50.07723
+      ]
+     ],
+     [
+      [
+       19.94804,
+       50.07705
+      ],
+      [
+       19.94787,
+       50.07711
+      ]
+     ],
+     [
+      [
+       19.94292,
+       50.07678
+      ],
+      [
+       19.9423,
+       50.07656
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 1065.132,
+   "new_districts": [
+    {
+     "district_id": "5",
+     "share": 0.8012487291327167
+    },
+    {
+     "district_id": "1",
+     "share": 0.19875127086728328
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:karasiowka",
+   "entity_key": "krk:000970",
+   "groups": [
+    {
+     "length_m": 734.8,
+     "distance_m": 0.0,
+     "point": [
+      20.158043,
+      50.051449
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Karasiówka” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Karasi%C3%B3wka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 515.3,
+     "distance_m": 977.6,
+     "point": [
+      20.150416,
+      50.062596
+     ],
+     "decision": "unresolved",
+     "reason": "Oś MSIP Karasiówki jest 977 m dalej i fragment nie ma osi ani adresów Karasiówki, ale OSM (way 29424686) nosi tę nazwę. Uchwała LII/502/04: ulica łączy Rzepakową z Karaszewicza-Tokarzewskiego; fragment styka się z Rzepakową i Szymańskiego. Ani przynależność, ani inna nazwa nie są udowodnione.",
+     "evidence_url": "https://www.openstreetmap.org/way/29424686"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:kolna",
+   "entity_key": "krk:001058",
+   "groups": [
+    {
+     "length_m": 1987.2,
+     "distance_m": 0.0,
+     "point": [
+      19.830674,
+      50.028019
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Kolna” pokrywa 57% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 36.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Kolna%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 261.9,
+     "distance_m": 795.9,
+     "point": [
+      19.846353,
+      50.028518
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Kolna” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 11.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Kolna%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:krakowska",
+   "entity_key": "krk:001111",
+   "groups": [
+    {
+     "length_m": 661.2,
+     "distance_m": 0.0,
+     "point": [
+      19.943042,
+      50.049356
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Krakowska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 51.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Krakowska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 8.7,
+     "distance_m": 7878.1,
+     "point": [
+      20.02783,
+      49.99973
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Krakowska” z miejscowości Wieliczka (gmina Wieliczka): z 2781 m tej ulicy w OSM 2772 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (68). Krakowska ulica o tej nazwie według osi MSIP jest 7,9 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/178942325"
+    },
+    {
+     "length_m": 7.7,
+     "distance_m": 6569.4,
+     "point": [
+      19.962118,
+      50.109315
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Krakowska” z miejscowości Bibice (gmina Zielonki): z 331 m tej ulicy w OSM 324 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Bibice (24). Krakowska ulica o tej nazwie według osi MSIP jest 6,6 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/26536636"
+    },
+    {
+     "length_m": 0.7,
+     "distance_m": 14558.3,
+     "point": [
+      20.118515,
+      50.11674
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Krakowska” z miejscowości Dojazdów (gmina Kocmyrzów-Luborzyca): z 1640 m tej ulicy w OSM 1639 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Dojazdów (51). Krakowska ulica o tej nazwie według osi MSIP jest 14,6 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/42332363"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.94372,
+       50.04738
+      ],
+      [
+       19.94374,
+       50.04729
+      ],
+      [
+       19.94376,
+       50.04723
+      ],
+      [
+       19.94383,
+       50.04705
+      ],
+      [
+       19.94387,
+       50.04691
+      ],
+      [
+       19.9439,
+       50.04684
+      ],
+      [
+       19.94394,
+       50.04673
+      ],
+      [
+       19.94397,
+       50.04665
+      ],
+      [
+       19.944,
+       50.04658
+      ],
+      [
+       19.94401,
+       50.04655
+      ],
+      [
+       19.94409,
+       50.04643
+      ],
+      [
+       19.94417,
+       50.04632
+      ],
+      [
+       19.94425,
+       50.04624
+      ],
+      [
+       19.94435,
+       50.04614
+      ]
+     ],
+     [
+      [
+       19.94435,
+       50.04614
+      ],
+      [
+       19.94446,
+       50.04602
+      ]
+     ],
+     [
+      [
+       19.94181,
+       50.05166
+      ],
+      [
+       19.94193,
+       50.05157
+      ],
+      [
+       19.94195,
+       50.05156
+      ],
+      [
+       19.94197,
+       50.05154
+      ],
+      [
+       19.94199,
+       50.05152
+      ]
+     ],
+     [
+      [
+       19.94199,
+       50.05152
+      ],
+      [
+       19.94201,
+       50.0515
+      ],
+      [
+       19.94203,
+       50.05149
+      ],
+      [
+       19.94204,
+       50.05147
+      ],
+      [
+       19.94206,
+       50.05145
+      ],
+      [
+       19.94207,
+       50.05144
+      ],
+      [
+       19.94208,
+       50.05143
+      ],
+      [
+       19.94208,
+       50.05142
+      ],
+      [
+       19.94209,
+       50.05141
+      ],
+      [
+       19.9421,
+       50.05139
+      ],
+      [
+       19.94216,
+       50.05128
+      ],
+      [
+       19.94224,
+       50.05111
+      ],
+      [
+       19.94226,
+       50.05107
+      ],
+      [
+       19.94231,
+       50.05096
+      ],
+      [
+       19.94234,
+       50.05091
+      ]
+     ],
+     [
+      [
+       19.94243,
+       50.05073
+      ],
+      [
+       19.94248,
+       50.05061
+      ],
+      [
+       19.94254,
+       50.05047
+      ],
+      [
+       19.94258,
+       50.05036
+      ]
+     ],
+     [
+      [
+       19.94234,
+       50.05091
+      ],
+      [
+       19.94237,
+       50.05084
+      ],
+      [
+       19.94243,
+       50.05073
+      ]
+     ],
+     [
+      [
+       19.94356,
+       50.04781
+      ],
+      [
+       19.94359,
+       50.04775
+      ],
+      [
+       19.94363,
+       50.04763
+      ],
+      [
+       19.94372,
+       50.04738
+      ]
+     ],
+     [
+      [
+       19.94334,
+       50.04831
+      ],
+      [
+       19.94342,
+       50.04811
+      ],
+      [
+       19.94349,
+       50.04797
+      ],
+      [
+       19.94356,
+       50.04781
+      ]
+     ],
+     [
+      [
+       19.94258,
+       50.05036
+      ],
+      [
+       19.94264,
+       50.05019
+      ],
+      [
+       19.94269,
+       50.05009
+      ],
+      [
+       19.9428,
+       50.04985
+      ],
+      [
+       19.94295,
+       50.04953
+      ],
+      [
+       19.94298,
+       50.04948
+      ],
+      [
+       19.9431,
+       50.04924
+      ],
+      [
+       19.94311,
+       50.04922
+      ],
+      [
+       19.94311,
+       50.0492
+      ],
+      [
+       19.94312,
+       50.04917
+      ],
+      [
+       19.94313,
+       50.04915
+      ],
+      [
+       19.94315,
+       50.04909
+      ],
+      [
+       19.94316,
+       50.04902
+      ],
+      [
+       19.94316,
+       50.04897
+      ],
+      [
+       19.94316,
+       50.04889
+      ],
+      [
+       19.94317,
+       50.04877
+      ],
+      [
+       19.94318,
+       50.04869
+      ],
+      [
+       19.94319,
+       50.04866
+      ],
+      [
+       19.94319,
+       50.04864
+      ],
+      [
+       19.9432,
+       50.04861
+      ],
+      [
+       19.94324,
+       50.04852
+      ],
+      [
+       19.9433,
+       50.04839
+      ],
+      [
+       19.94331,
+       50.04836
+      ],
+      [
+       19.94334,
+       50.04831
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 661.236,
+   "new_districts": [
+    {
+     "district_id": "1",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:kwiatowa",
+   "entity_key": "krk:001209",
+   "groups": [
+    {
+     "length_m": 178.9,
+     "distance_m": 0.0,
+     "point": [
+      19.90826,
+      49.997964
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Kwiatowa” pokrywa 94% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 20.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Kwiatowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 5.7,
+     "distance_m": 12744.5,
+     "point": [
+      19.96037,
+      50.108435
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Kwiatowa” z miejscowości Bibice (gmina Zielonki): z 145 m tej ulicy w OSM 140 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Bibice (3). Krakowska ulica o tej nazwie według osi MSIP jest 12,7 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/26536633"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.90856,
+       49.99872
+      ],
+      [
+       19.90854,
+       49.99867
+      ],
+      [
+       19.90852,
+       49.99864
+      ],
+      [
+       19.90842,
+       49.99844
+      ],
+      [
+       19.90829,
+       49.99818
+      ],
+      [
+       19.90827,
+       49.99812
+      ],
+      [
+       19.90826,
+       49.99803
+      ],
+      [
+       19.90826,
+       49.99785
+      ],
+      [
+       19.90827,
+       49.99759
+      ],
+      [
+       19.90827,
+       49.99756
+      ],
+      [
+       19.90827,
+       49.99751
+      ],
+      [
+       19.90827,
+       49.99748
+      ],
+      [
+       19.90829,
+       49.99714
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 178.909,
+   "new_districts": [
+    {
+     "district_id": "10",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:lesna",
+   "entity_key": "krk:001261",
+   "groups": [
+    {
+     "length_m": 800.6,
+     "distance_m": 0.0,
+     "point": [
+      19.867981,
+      50.05918
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Leśna” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 24.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Le%C5%9Bna%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 11.5,
+     "distance_m": 3454.4,
+     "point": [
+      19.817331,
+      50.048754
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Leśna” z miejscowości Kryspinów (gmina Liszki): z 782 m tej ulicy w OSM 771 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Kryspinów (10). Krakowska ulica o tej nazwie według osi MSIP jest 3,4 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/260979370"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.86917,
+       50.06003
+      ],
+      [
+       19.86916,
+       50.05996
+      ],
+      [
+       19.86914,
+       50.0599
+      ],
+      [
+       19.86911,
+       50.05982
+      ],
+      [
+       19.86905,
+       50.05973
+      ],
+      [
+       19.86897,
+       50.05962
+      ],
+      [
+       19.86892,
+       50.05954
+      ],
+      [
+       19.86885,
+       50.05945
+      ],
+      [
+       19.86879,
+       50.05938
+      ],
+      [
+       19.86873,
+       50.05933
+      ],
+      [
+       19.86864,
+       50.05928
+      ],
+      [
+       19.86853,
+       50.05924
+      ],
+      [
+       19.86843,
+       50.05921
+      ],
+      [
+       19.86832,
+       50.05919
+      ],
+      [
+       19.86821,
+       50.05918
+      ],
+      [
+       19.8681,
+       50.05918
+      ],
+      [
+       19.86798,
+       50.05918
+      ],
+      [
+       19.86784,
+       50.0592
+      ],
+      [
+       19.86762,
+       50.05924
+      ],
+      [
+       19.86725,
+       50.05931
+      ],
+      [
+       19.86709,
+       50.05934
+      ],
+      [
+       19.86692,
+       50.05936
+      ],
+      [
+       19.8667,
+       50.05937
+      ],
+      [
+       19.8665,
+       50.05939
+      ],
+      [
+       19.86638,
+       50.05939
+      ]
+     ],
+     [
+      [
+       19.86638,
+       50.05939
+      ],
+      [
+       19.86495,
+       50.05945
+      ],
+      [
+       19.86403,
+       50.05949
+      ],
+      [
+       19.86386,
+       50.05949
+      ],
+      [
+       19.86375,
+       50.05949
+      ],
+      [
+       19.86362,
+       50.05947
+      ],
+      [
+       19.86344,
+       50.05944
+      ],
+      [
+       19.86315,
+       50.05937
+      ],
+      [
+       19.86281,
+       50.05928
+      ]
+     ],
+     [
+      [
+       19.87049,
+       50.06143
+      ],
+      [
+       19.87046,
+       50.06139
+      ],
+      [
+       19.87042,
+       50.06128
+      ],
+      [
+       19.87029,
+       50.06109
+      ],
+      [
+       19.87019,
+       50.06101
+      ],
+      [
+       19.8701,
+       50.06098
+      ],
+      [
+       19.87006,
+       50.06097
+      ],
+      [
+       19.86991,
+       50.06096
+      ],
+      [
+       19.86979,
+       50.06097
+      ],
+      [
+       19.86969,
+       50.06097
+      ],
+      [
+       19.86914,
+       50.06103
+      ]
+     ],
+     [
+      [
+       19.86914,
+       50.06103
+      ],
+      [
+       19.86903,
+       50.061
+      ],
+      [
+       19.86892,
+       50.06096
+      ],
+      [
+       19.86887,
+       50.0609
+      ],
+      [
+       19.86884,
+       50.06085
+      ],
+      [
+       19.86881,
+       50.06077
+      ]
+     ],
+     [
+      [
+       19.86881,
+       50.06077
+      ],
+      [
+       19.86883,
+       50.06067
+      ],
+      [
+       19.86887,
+       50.06057
+      ],
+      [
+       19.86895,
+       50.06046
+      ],
+      [
+       19.86906,
+       50.0603
+      ],
+      [
+       19.86913,
+       50.0602
+      ],
+      [
+       19.86917,
+       50.0601
+      ],
+      [
+       19.86917,
+       50.06003
+      ]
+     ],
+     [
+      [
+       19.87077,
+       50.06155
+      ],
+      [
+       19.87068,
+       50.06152
+      ],
+      [
+       19.87059,
+       50.06149
+      ],
+      [
+       19.87049,
+       50.06143
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 800.635,
+   "new_districts": [
+    {
+     "district_id": "7",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:lipowa",
+   "entity_key": "krk:001271",
+   "groups": [
+    {
+     "length_m": 319.8,
+     "distance_m": 0.0,
+     "point": [
+      19.96126,
+      50.047287
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Lipowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 14.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Lipowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 556.0,
+     "distance_m": 8104.6,
+     "point": [
+      20.010533,
+      49.980525
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Lipowa” z miejscowości Wieliczka (gmina Wieliczka): z 1400 m tej ulicy w OSM 680 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (6). Fragment jest dłuższy od pozostałej części, ale częścią główną jest ta zgodna z osią i adresami MSIP (Zabłocie), którą opisuje też rekord. Krakowska ulica o tej nazwie według osi MSIP jest 8,1 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/251019173"
+    },
+    {
+     "length_m": 164.5,
+     "distance_m": 7869.4,
+     "point": [
+      20.017771,
+      49.985446
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Lipowa” z miejscowości Wieliczka (gmina Wieliczka): z 1400 m tej ulicy w OSM 680 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (6). Krakowska ulica o tej nazwie według osi MSIP jest 7,9 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/177920667"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.96016,
+       50.04723
+      ],
+      [
+       19.95995,
+       50.04726
+      ],
+      [
+       19.95986,
+       50.04728
+      ],
+      [
+       19.95973,
+       50.04733
+      ]
+     ],
+     [
+      [
+       19.95969,
+       50.04724
+      ],
+      [
+       19.95976,
+       50.04724
+      ],
+      [
+       19.95984,
+       50.04723
+      ],
+      [
+       19.95995,
+       50.04721
+      ],
+      [
+       19.96002,
+       50.04721
+      ],
+      [
+       19.96008,
+       50.04722
+      ],
+      [
+       19.96016,
+       50.04723
+      ]
+     ],
+     [
+      [
+       19.96236,
+       50.04736
+      ],
+      [
+       19.96217,
+       50.04736
+      ],
+      [
+       19.96201,
+       50.04735
+      ],
+      [
+       19.9617,
+       50.04733
+      ],
+      [
+       19.96098,
+       50.04726
+      ],
+      [
+       19.9607,
+       50.04724
+      ],
+      [
+       19.96031,
+       50.04724
+      ],
+      [
+       19.96023,
+       50.04724
+      ],
+      [
+       19.96016,
+       50.04723
+      ]
+     ],
+     [
+      [
+       19.96365,
+       50.04722
+      ],
+      [
+       19.96352,
+       50.04724
+      ],
+      [
+       19.9635,
+       50.04724
+      ],
+      [
+       19.96325,
+       50.04728
+      ]
+     ],
+     [
+      [
+       19.96325,
+       50.04728
+      ],
+      [
+       19.96303,
+       50.04731
+      ],
+      [
+       19.96283,
+       50.04733
+      ],
+      [
+       19.96267,
+       50.04735
+      ],
+      [
+       19.96251,
+       50.04736
+      ],
+      [
+       19.96236,
+       50.04736
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 319.757,
+   "new_districts": [
+    {
+     "district_id": "13",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:lipska",
+   "entity_key": "krk:001272",
+   "groups": [
+    {
+     "length_m": 3202.0,
+     "distance_m": 0.0,
+     "point": [
+      19.988505,
+      50.040688
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Lipska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 11.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Lipska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 98.4,
+     "distance_m": 466.6,
+     "point": [
+      19.998949,
+      50.044614
+     ],
+     "decision": "keep",
+     "reason": "Adresy MSIP Lipska 63, 61 i 65 leżą 32–90 m od fragmentu, OSM (way 156791127) nosi tę samą nazwę; oś MSIP jest 478 m dalej.",
+     "evidence_url": "https://www.openstreetmap.org/way/156791127"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:malinowa",
+   "entity_key": "krk:001366",
+   "groups": [
+    {
+     "length_m": 185.6,
+     "distance_m": 0.0,
+     "point": [
+      19.925975,
+      50.102786
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Malinowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 17.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Malinowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 2.2,
+     "distance_m": 14390.1,
+     "point": [
+      20.01742,
+      49.98746
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Malinowa” z miejscowości Wieliczka (gmina Wieliczka): z 136 m tej ulicy w OSM 133 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (3). Krakowska ulica o tej nazwie według osi MSIP jest 14,4 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/1160437386"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.92715,
+       50.10314
+      ],
+      [
+       19.92708,
+       50.10312
+      ],
+      [
+       19.92694,
+       50.10308
+      ],
+      [
+       19.92674,
+       50.10302
+      ],
+      [
+       19.92671,
+       50.10301
+      ],
+      [
+       19.92642,
+       50.10292
+      ],
+      [
+       19.92629,
+       50.10288
+      ],
+      [
+       19.92616,
+       50.10284
+      ],
+      [
+       19.92592,
+       50.10277
+      ],
+      [
+       19.92578,
+       50.10273
+      ],
+      [
+       19.92559,
+       50.10267
+      ],
+      [
+       19.92533,
+       50.10259
+      ],
+      [
+       19.9248,
+       50.10243
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 185.644,
+   "new_districts": [
+    {
+     "district_id": "4",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:matematykow_krakowskich",
+   "entity_key": "krk:001412",
+   "groups": [
+    {
+     "length_m": 1516.7,
+     "distance_m": 0.0,
+     "point": [
+      19.957505,
+      49.97274
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Matematyków Krakowskich” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 93.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Matematyk%C3%B3w+Krakowskich%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 520.7,
+     "distance_m": 504.4,
+     "point": [
+      19.962682,
+      49.980464
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Matematyków Krakowskich” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 21.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Matematyk%C3%B3w+Krakowskich%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:miodowa",
+   "entity_key": "krk:001462",
+   "groups": [
+    {
+     "length_m": 723.4,
+     "distance_m": 0.0,
+     "point": [
+      19.944621,
+      50.052748
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Miodowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 46.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Miodowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 4.9,
+     "distance_m": 12663.9,
+     "point": [
+      20.096285,
+      50.119285
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Miodowa” z miejscowości Dojazdów (gmina Kocmyrzów-Luborzyca): z 292 m tej ulicy w OSM 287 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Dojazdów (13). Krakowska ulica o tej nazwie według osi MSIP jest 12,7 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/457884632"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.94225,
+       50.05152
+      ],
+      [
+       19.94264,
+       50.05167
+      ],
+      [
+       19.94272,
+       50.05173
+      ],
+      [
+       19.94309,
+       50.05199
+      ],
+      [
+       19.94316,
+       50.05206
+      ]
+     ],
+     [
+      [
+       19.9484,
+       50.05366
+      ],
+      [
+       19.94842,
+       50.05366
+      ],
+      [
+       19.94853,
+       50.05369
+      ],
+      [
+       19.94872,
+       50.05374
+      ],
+      [
+       19.94896,
+       50.05379
+      ],
+      [
+       19.94904,
+       50.05381
+      ],
+      [
+       19.94908,
+       50.05381
+      ],
+      [
+       19.94931,
+       50.05385
+      ],
+      [
+       19.94936,
+       50.05386
+      ],
+      [
+       19.94942,
+       50.05387
+      ]
+     ],
+     [
+      [
+       19.94622,
+       50.05314
+      ],
+      [
+       19.94488,
+       50.05281
+      ],
+      [
+       19.94475,
+       50.05278
+      ],
+      [
+       19.94426,
+       50.05266
+      ],
+      [
+       19.94405,
+       50.05262
+      ],
+      [
+       19.944,
+       50.0526
+      ],
+      [
+       19.94397,
+       50.05259
+      ],
+      [
+       19.94393,
+       50.05257
+      ],
+      [
+       19.94391,
+       50.05256
+      ],
+      [
+       19.9438,
+       50.05249
+      ],
+      [
+       19.94347,
+       50.0523
+      ],
+      [
+       19.94324,
+       50.05216
+      ],
+      [
+       19.94316,
+       50.05206
+      ]
+     ],
+     [
+      [
+       19.94622,
+       50.05314
+      ],
+      [
+       19.94636,
+       50.05317
+      ],
+      [
+       19.94699,
+       50.05332
+      ],
+      [
+       19.94805,
+       50.05357
+      ],
+      [
+       19.94821,
+       50.05361
+      ],
+      [
+       19.94836,
+       50.05365
+      ],
+      [
+       19.94837,
+       50.05365
+      ],
+      [
+       19.9484,
+       50.05366
+      ]
+     ],
+     [
+      [
+       19.94942,
+       50.05387
+      ],
+      [
+       19.94948,
+       50.05388
+      ],
+      [
+       19.94956,
+       50.05389
+      ],
+      [
+       19.94962,
+       50.0539
+      ]
+     ],
+     [
+      [
+       19.95005,
+       50.05441
+      ],
+      [
+       19.95012,
+       50.05459
+      ],
+      [
+       19.95022,
+       50.05485
+      ]
+     ],
+     [
+      [
+       19.94988,
+       50.054
+      ],
+      [
+       19.94995,
+       50.05414
+      ],
+      [
+       19.94998,
+       50.05423
+      ]
+     ],
+     [
+      [
+       19.9497,
+       50.05392
+      ],
+      [
+       19.94984,
+       50.05397
+      ]
+     ],
+     [
+      [
+       19.94998,
+       50.05423
+      ],
+      [
+       19.94999,
+       50.05425
+      ],
+      [
+       19.95,
+       50.05427
+      ],
+      [
+       19.95005,
+       50.05441
+      ]
+     ],
+     [
+      [
+       19.94962,
+       50.0539
+      ],
+      [
+       19.94964,
+       50.0539
+      ],
+      [
+       19.94967,
+       50.05391
+      ],
+      [
+       19.9497,
+       50.05392
+      ]
+     ],
+     [
+      [
+       19.94984,
+       50.05397
+      ],
+      [
+       19.94986,
+       50.05398
+      ],
+      [
+       19.94988,
+       50.054
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 723.43,
+   "new_districts": [
+    {
+     "district_id": "1",
+     "share": 0.8111215610426618
+    },
+    {
+     "district_id": "2",
+     "share": 0.18887843895733825
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:mokra",
+   "entity_key": "krk:001486",
+   "groups": [
+    {
+     "length_m": 385.3,
+     "distance_m": 0.0,
+     "point": [
+      19.981905,
+      50.011418
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Mokra” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 32.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Mokra%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 75.3,
+     "distance_m": 539.9,
+     "point": [
+      19.991975,
+      50.01032
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Mokra” pokrywa 43% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 4.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Mokra%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 23.2,
+     "distance_m": 15116.3,
+     "point": [
+      20.119878,
+      50.116469
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Mokra” z miejscowości Dojazdów (gmina Kocmyrzów-Luborzyca): z 156 m tej ulicy w OSM 133 m leży poza Krakowem. Krakowska ulica o tej nazwie według osi MSIP jest 14,9 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/457886714"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.97986,
+       50.01015
+      ],
+      [
+       19.97999,
+       50.01026
+      ],
+      [
+       19.98006,
+       50.01031
+      ],
+      [
+       19.98009,
+       50.01034
+      ],
+      [
+       19.98013,
+       50.01036
+      ],
+      [
+       19.98033,
+       50.01046
+      ],
+      [
+       19.98038,
+       50.01049
+      ],
+      [
+       19.98052,
+       50.01057
+      ],
+      [
+       19.98054,
+       50.0106
+      ],
+      [
+       19.98059,
+       50.01065
+      ],
+      [
+       19.98061,
+       50.01067
+      ],
+      [
+       19.98073,
+       50.01076
+      ],
+      [
+       19.98102,
+       50.01096
+      ],
+      [
+       19.9811,
+       50.01102
+      ],
+      [
+       19.98118,
+       50.01107
+      ],
+      [
+       19.98127,
+       50.01111
+      ],
+      [
+       19.98134,
+       50.01115
+      ],
+      [
+       19.98137,
+       50.01117
+      ],
+      [
+       19.98145,
+       50.0112
+      ],
+      [
+       19.9816,
+       50.01128
+      ],
+      [
+       19.98174,
+       50.01135
+      ],
+      [
+       19.98183,
+       50.01139
+      ],
+      [
+       19.98191,
+       50.01142
+      ],
+      [
+       19.982,
+       50.01146
+      ],
+      [
+       19.98214,
+       50.01151
+      ],
+      [
+       19.98221,
+       50.01153
+      ],
+      [
+       19.98231,
+       50.01158
+      ],
+      [
+       19.9825,
+       50.01165
+      ],
+      [
+       19.98256,
+       50.01168
+      ],
+      [
+       19.9826,
+       50.01169
+      ],
+      [
+       19.98266,
+       50.0117
+      ],
+      [
+       19.98276,
+       50.01171
+      ],
+      [
+       19.98281,
+       50.01171
+      ],
+      [
+       19.98292,
+       50.01172
+      ],
+      [
+       19.98307,
+       50.01172
+      ],
+      [
+       19.98328,
+       50.01169
+      ],
+      [
+       19.98343,
+       50.01167
+      ],
+      [
+       19.98353,
+       50.01167
+      ],
+      [
+       19.98375,
+       50.01169
+      ],
+      [
+       19.98409,
+       50.01173
+      ],
+      [
+       19.98419,
+       50.01175
+      ],
+      [
+       19.98426,
+       50.01178
+      ]
+     ],
+     [
+      [
+       19.99242,
+       50.01014
+      ],
+      [
+       19.99153,
+       50.0105
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 460.542,
+   "new_districts": [
+    {
+     "district_id": "11",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:ojca_eugeniusza_krajewskiego",
+   "entity_key": "krk:001649",
+   "groups": [
+    {
+     "length_m": 174.4,
+     "distance_m": 0.0,
+     "point": [
+      19.87887,
+      50.096375
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Ojca Eugeniusza Krajewskiego” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 1.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Ojca+Eugeniusza+Krajewskiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 81.4,
+     "distance_m": 463.3,
+     "point": [
+      19.881132,
+      50.091844
+     ],
+     "decision": "unresolved",
+     "reason": "Oś MSIP jest 463 m dalej, a przy fragmencie są tylko adresy Ojcowskiej. Uchwała LXXIV/957/09 opisuje przecznicę ul. Na Polach, czyli część główną. OSM (way 123727863) nadal nazywa odcinek tak samo i brak urzędowej innej nazwy, więc bez zmian.",
+     "evidence_url": "https://www.openstreetmap.org/way/123727863"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:parkowa",
+   "entity_key": "krk:001709",
+   "groups": [
+    {
+     "length_m": 574.6,
+     "distance_m": 0.0,
+     "point": [
+      19.953064,
+      50.041353
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Parkowa” pokrywa 88% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 26.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Parkowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 7.0,
+     "distance_m": 6480.5,
+     "point": [
+      20.023682,
+      50.002987
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Parkowa” z miejscowości Wieliczka (gmina Wieliczka): z 371 m tej ulicy w OSM 365 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (29). Krakowska ulica o tej nazwie według osi MSIP jest 6,5 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/174537498"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.95313,
+       50.03972
+      ],
+      [
+       19.95319,
+       50.03981
+      ],
+      [
+       19.95324,
+       50.03987
+      ],
+      [
+       19.95338,
+       50.04008
+      ],
+      [
+       19.9535,
+       50.04028
+      ],
+      [
+       19.95353,
+       50.04032
+      ],
+      [
+       19.95359,
+       50.04042
+      ],
+      [
+       19.95364,
+       50.04049
+      ],
+      [
+       19.95378,
+       50.04059
+      ]
+     ],
+     [
+      [
+       19.95044,
+       50.04332
+      ],
+      [
+       19.95047,
+       50.04324
+      ],
+      [
+       19.95052,
+       50.04314
+      ],
+      [
+       19.95072,
+       50.04272
+      ],
+      [
+       19.95079,
+       50.04261
+      ],
+      [
+       19.95086,
+       50.04251
+      ],
+      [
+       19.95091,
+       50.04246
+      ],
+      [
+       19.95097,
+       50.04241
+      ],
+      [
+       19.95106,
+       50.04237
+      ],
+      [
+       19.95117,
+       50.04232
+      ],
+      [
+       19.95129,
+       50.04229
+      ]
+     ],
+     [
+      [
+       19.95245,
+       50.04186
+      ],
+      [
+       19.95255,
+       50.0418
+      ],
+      [
+       19.95269,
+       50.04169
+      ],
+      [
+       19.95297,
+       50.04144
+      ],
+      [
+       19.95325,
+       50.04118
+      ],
+      [
+       19.95329,
+       50.04114
+      ],
+      [
+       19.95363,
+       50.04079
+      ]
+     ],
+     [
+      [
+       19.95129,
+       50.04229
+      ],
+      [
+       19.95137,
+       50.04226
+      ]
+     ],
+     [
+      [
+       19.95363,
+       50.04079
+      ],
+      [
+       19.95378,
+       50.04059
+      ],
+      [
+       19.95402,
+       50.04026
+      ],
+      [
+       19.95402,
+       50.04022
+      ]
+     ],
+     [
+      [
+       19.95039,
+       50.04349
+      ],
+      [
+       19.95042,
+       50.0434
+      ],
+      [
+       19.95044,
+       50.04332
+      ]
+     ],
+     [
+      [
+       19.95137,
+       50.04226
+      ],
+      [
+       19.95151,
+       50.04221
+      ],
+      [
+       19.95214,
+       50.042
+      ],
+      [
+       19.95225,
+       50.04196
+      ],
+      [
+       19.95239,
+       50.04189
+      ],
+      [
+       19.95245,
+       50.04186
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 574.596,
+   "new_districts": [
+    {
+     "district_id": "13",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:pasternik",
+   "entity_key": "krk:001714",
+   "groups": [
+    {
+     "length_m": 3434.2,
+     "distance_m": 0.0,
+     "point": [
+      19.877984,
+      50.092545
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Pasternik” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 57.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Pasternik%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 20.6,
+     "distance_m": 12895.0,
+     "point": [
+      19.861215,
+      49.97562
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Pasternik” z miejscowości Skawina (gmina Skawina): z 353 m tej ulicy w OSM 333 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Skawina (6). Krakowska ulica o tej nazwie według osi MSIP jest 12,9 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/75391379"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.86758,
+       50.09913
+      ],
+      [
+       19.86791,
+       50.09865
+      ]
+     ],
+     [
+      [
+       19.87043,
+       50.09687
+      ],
+      [
+       19.87078,
+       50.09671
+      ],
+      [
+       19.8711,
+       50.09655
+      ],
+      [
+       19.87147,
+       50.09637
+      ],
+      [
+       19.8718,
+       50.09619
+      ]
+     ],
+     [
+      [
+       19.87129,
+       50.09656
+      ],
+      [
+       19.87071,
+       50.09685
+      ],
+      [
+       19.87002,
+       50.09719
+      ],
+      [
+       19.8697,
+       50.09735
+      ]
+     ],
+     [
+      [
+       19.86858,
+       50.09802
+      ],
+      [
+       19.86839,
+       50.09823
+      ],
+      [
+       19.86822,
+       50.09846
+      ],
+      [
+       19.86806,
+       50.09868
+      ],
+      [
+       19.86795,
+       50.09883
+      ],
+      [
+       19.86784,
+       50.09899
+      ],
+      [
+       19.86772,
+       50.09915
+      ]
+     ],
+     [
+      [
+       19.86844,
+       50.09795
+      ],
+      [
+       19.86857,
+       50.09783
+      ],
+      [
+       19.86867,
+       50.09776
+      ],
+      [
+       19.86878,
+       50.09768
+      ],
+      [
+       19.8689,
+       50.09761
+      ],
+      [
+       19.86904,
+       50.09754
+      ],
+      [
+       19.86918,
+       50.09746
+      ],
+      [
+       19.86958,
+       50.09727
+      ],
+      [
+       19.87043,
+       50.09687
+      ]
+     ],
+     [
+      [
+       19.86791,
+       50.09865
+      ],
+      [
+       19.86811,
+       50.09836
+      ],
+      [
+       19.86821,
+       50.09822
+      ],
+      [
+       19.86835,
+       50.09805
+      ],
+      [
+       19.86844,
+       50.09795
+      ]
+     ],
+     [
+      [
+       19.8697,
+       50.09735
+      ],
+      [
+       19.86945,
+       50.09747
+      ],
+      [
+       19.8691,
+       50.09765
+      ],
+      [
+       19.86898,
+       50.09772
+      ],
+      [
+       19.86891,
+       50.09776
+      ],
+      [
+       19.86881,
+       50.09783
+      ],
+      [
+       19.86872,
+       50.0979
+      ],
+      [
+       19.86858,
+       50.09802
+      ]
+     ],
+     [
+      [
+       19.86772,
+       50.09915
+      ],
+      [
+       19.86751,
+       50.09944
+      ]
+     ],
+     [
+      [
+       19.8667,
+       50.10036
+      ],
+      [
+       19.86649,
+       50.10053
+      ]
+     ],
+     [
+      [
+       19.86751,
+       50.09944
+      ],
+      [
+       19.86734,
+       50.09968
+      ],
+      [
+       19.86719,
+       50.09988
+      ]
+     ],
+     [
+      [
+       19.86719,
+       50.09988
+      ],
+      [
+       19.86692,
+       50.10017
+      ],
+      [
+       19.8667,
+       50.10036
+      ]
+     ],
+     [
+      [
+       19.86649,
+       50.10053
+      ],
+      [
+       19.86634,
+       50.10065
+      ],
+      [
+       19.86602,
+       50.10091
+      ],
+      [
+       19.86556,
+       50.10123
+      ]
+     ],
+     [
+      [
+       19.86556,
+       50.10123
+      ],
+      [
+       19.86529,
+       50.10136
+      ],
+      [
+       19.86517,
+       50.10143
+      ],
+      [
+       19.865,
+       50.10152
+      ]
+     ],
+     [
+      [
+       19.86437,
+       50.10164
+      ],
+      [
+       19.86449,
+       50.1016
+      ],
+      [
+       19.86473,
+       50.10152
+      ],
+      [
+       19.86486,
+       50.10146
+      ],
+      [
+       19.86497,
+       50.1014
+      ],
+      [
+       19.8651,
+       50.10133
+      ],
+      [
+       19.86535,
+       50.1012
+      ],
+      [
+       19.86547,
+       50.10113
+      ],
+      [
+       19.86607,
+       50.10069
+      ],
+      [
+       19.86631,
+       50.10049
+      ],
+      [
+       19.86639,
+       50.10043
+      ],
+      [
+       19.86654,
+       50.1003
+      ]
+     ],
+     [
+      [
+       19.86654,
+       50.1003
+      ],
+      [
+       19.86663,
+       50.10022
+      ],
+      [
+       19.86678,
+       50.10007
+      ],
+      [
+       19.86701,
+       50.09985
+      ],
+      [
+       19.86715,
+       50.09969
+      ],
+      [
+       19.86728,
+       50.09954
+      ],
+      [
+       19.86743,
+       50.09934
+      ],
+      [
+       19.86758,
+       50.09913
+      ]
+     ],
+     [
+      [
+       19.865,
+       50.10152
+      ],
+      [
+       19.8648,
+       50.1016
+      ],
+      [
+       19.86461,
+       50.10167
+      ],
+      [
+       19.86443,
+       50.10173
+      ],
+      [
+       19.86433,
+       50.10176
+      ]
+     ],
+     [
+      [
+       19.87939,
+       50.09172
+      ],
+      [
+       19.88091,
+       50.09105
+      ],
+      [
+       19.88115,
+       50.09094
+      ]
+     ],
+     [
+      [
+       19.88123,
+       50.09105
+      ],
+      [
+       19.88102,
+       50.09114
+      ],
+      [
+       19.87899,
+       50.09204
+      ],
+      [
+       19.87861,
+       50.09222
+      ],
+      [
+       19.87825,
+       50.0924
+      ],
+      [
+       19.87792,
+       50.09258
+      ],
+      [
+       19.87762,
+       50.09274
+      ],
+      [
+       19.87728,
+       50.09294
+      ],
+      [
+       19.87709,
+       50.09306
+      ],
+      [
+       19.87677,
+       50.09327
+      ],
+      [
+       19.87649,
+       50.09345
+      ],
+      [
+       19.87613,
+       50.09369
+      ],
+      [
+       19.87512,
+       50.09439
+      ],
+      [
+       19.87498,
+       50.09448
+      ]
+     ],
+     [
+      [
+       19.87341,
+       50.09528
+      ],
+      [
+       19.87362,
+       50.09516
+      ],
+      [
+       19.87383,
+       50.09503
+      ],
+      [
+       19.87424,
+       50.0948
+      ],
+      [
+       19.8745,
+       50.09464
+      ],
+      [
+       19.87475,
+       50.09449
+      ],
+      [
+       19.87478,
+       50.09447
+      ],
+      [
+       19.87519,
+       50.09421
+      ],
+      [
+       19.87656,
+       50.09329
+      ],
+      [
+       19.87697,
+       50.09301
+      ],
+      [
+       19.87752,
+       50.09268
+      ],
+      [
+       19.87763,
+       50.09261
+      ],
+      [
+       19.87777,
+       50.09254
+      ],
+      [
+       19.87803,
+       50.09239
+      ],
+      [
+       19.87828,
+       50.09226
+      ],
+      [
+       19.87892,
+       50.09193
+      ],
+      [
+       19.87939,
+       50.09172
+      ]
+     ],
+     [
+      [
+       19.8718,
+       50.09619
+      ],
+      [
+       19.87251,
+       50.0958
+      ]
+     ],
+     [
+      [
+       19.87224,
+       50.09608
+      ],
+      [
+       19.87129,
+       50.09656
+      ]
+     ],
+     [
+      [
+       19.87374,
+       50.09525
+      ],
+      [
+       19.87353,
+       50.09536
+      ],
+      [
+       19.87309,
+       50.09561
+      ],
+      [
+       19.87224,
+       50.09608
+      ]
+     ],
+     [
+      [
+       19.87251,
+       50.0958
+      ],
+      [
+       19.87341,
+       50.09528
+      ]
+     ],
+     [
+      [
+       19.87465,
+       50.0947
+      ],
+      [
+       19.87383,
+       50.09519
+      ],
+      [
+       19.87374,
+       50.09525
+      ]
+     ],
+     [
+      [
+       19.87498,
+       50.09448
+      ],
+      [
+       19.87465,
+       50.0947
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 3434.218,
+   "new_districts": [
+    {
+     "district_id": "6",
+     "share": 0.7934665864158966
+    },
+    {
+     "district_id": "4",
+     "share": 0.20653341358410335
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:perlowa",
+   "entity_key": "krk:001725",
+   "groups": [
+    {
+     "length_m": 204.7,
+     "distance_m": 0.0,
+     "point": [
+      19.948786,
+      49.991945
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Perłowa” pokrywa 99% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 9.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Per%C5%82owa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 3.1,
+     "distance_m": 17590.7,
+     "point": [
+      20.096875,
+      50.11912
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Perłowa” z miejscowości Dojazdów (gmina Kocmyrzów-Luborzyca): z 272 m tej ulicy w OSM 269 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Dojazdów (7). Krakowska ulica o tej nazwie według osi MSIP jest 17,6 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/1064349992"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.95016,
+       49.99214
+      ],
+      [
+       19.95003,
+       49.9921
+      ],
+      [
+       19.94965,
+       49.99198
+      ],
+      [
+       19.94927,
+       49.99202
+      ],
+      [
+       19.94916,
+       49.992
+      ],
+      [
+       19.94903,
+       49.99198
+      ],
+      [
+       19.94883,
+       49.99195
+      ],
+      [
+       19.94874,
+       49.99194
+      ],
+      [
+       19.94834,
+       49.99194
+      ],
+      [
+       19.94743,
+       49.99194
+      ],
+      [
+       19.94738,
+       49.99194
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 204.725,
+   "new_districts": [
+    {
+     "district_id": "10",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:piotra_michalowskiego",
+   "entity_key": "krk:001746",
+   "groups": [
+    {
+     "length_m": 221.5,
+     "distance_m": 0.0,
+     "point": [
+      19.928551,
+      50.066436
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Piotra Michałowskiego” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 18.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Piotra+Micha%C5%82owskiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 6.6,
+     "distance_m": 14566.1,
+     "point": [
+      20.12059,
+      50.111606
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Piotra Michałowskiego” z miejscowości Krzysztoforzyce (gmina Kocmyrzów-Luborzyca): z 1897 m tej ulicy w OSM 1890 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Krzysztoforzyce (76). Krakowska ulica o tej nazwie według osi MSIP jest 14,6 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/42404072"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.92797,
+       50.06605
+      ],
+      [
+       19.92791,
+       50.066
+      ],
+      [
+       19.92721,
+       50.06534
+      ],
+      [
+       19.92716,
+       50.06529
+      ]
+     ],
+     [
+      [
+       19.92797,
+       50.06605
+      ],
+      [
+       19.9281,
+       50.06615
+      ],
+      [
+       19.92903,
+       50.06674
+      ],
+      [
+       19.92912,
+       50.0668
+      ],
+      [
+       19.92914,
+       50.06681
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 221.471,
+   "new_districts": [
+    {
+     "district_id": "1",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:podgorki_tynieckie",
+   "entity_key": "krk:001784",
+   "groups": [
+    {
+     "length_m": 1201.5,
+     "distance_m": 0.0,
+     "point": [
+      19.841321,
+      50.009021
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Podgórki Tynieckie” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 65.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Podg%C3%B3rki+Tynieckie%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 976.0,
+     "distance_m": 608.9,
+     "point": [
+      19.846613,
+      49.998014
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Podgórki Tynieckie” pokrywa 76% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 40.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Podg%C3%B3rki+Tynieckie%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:powstania_styczniowego",
+   "entity_key": "krk:001849",
+   "groups": [
+    {
+     "length_m": 592.7,
+     "distance_m": 0.0,
+     "point": [
+      19.829274,
+      50.074943
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Powstania Styczniowego” pokrywa 86% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 34.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Powstania+Styczniowego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 360.6,
+     "distance_m": 430.7,
+     "point": [
+      19.823729,
+      50.069166
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Powstania Styczniowego” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 6.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Powstania+Styczniowego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:przemyslowa",
+   "entity_key": "krk:001896",
+   "groups": [
+    {
+     "length_m": 369.4,
+     "distance_m": 0.0,
+     "point": [
+      19.959436,
+      50.049314
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Przemysłowa” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 5.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Przemys%C5%82owa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 1.8,
+     "distance_m": 10339.2,
+     "point": [
+      19.81647,
+      50.033415
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Przemysłowa” z miejscowości Kryspinów (gmina Liszki): z 366 m tej ulicy w OSM 364 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Kryspinów (4). Krakowska ulica o tej nazwie według osi MSIP jest 10,3 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/1305367826"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.96029,
+       50.04853
+      ],
+      [
+       19.96028,
+       50.04848
+      ],
+      [
+       19.96026,
+       50.04842
+      ],
+      [
+       19.96015,
+       50.04827
+      ],
+      [
+       19.95976,
+       50.04781
+      ],
+      [
+       19.95968,
+       50.04767
+      ],
+      [
+       19.95965,
+       50.0476
+      ],
+      [
+       19.95964,
+       50.04751
+      ]
+     ],
+     [
+      [
+       19.95857,
+       50.05009
+      ],
+      [
+       19.95865,
+       50.05003
+      ],
+      [
+       19.95881,
+       50.04988
+      ],
+      [
+       19.95903,
+       50.04968
+      ],
+      [
+       19.95995,
+       50.04885
+      ],
+      [
+       19.96017,
+       50.04866
+      ],
+      [
+       19.96027,
+       50.04857
+      ],
+      [
+       19.96029,
+       50.04853
+      ]
+     ],
+     [
+      [
+       19.9597,
+       50.04737
+      ],
+      [
+       19.95968,
+       50.04742
+      ],
+      [
+       19.95965,
+       50.04748
+      ],
+      [
+       19.95964,
+       50.04751
+      ]
+     ],
+     [
+      [
+       19.95964,
+       50.04751
+      ],
+      [
+       19.95962,
+       50.04748
+      ],
+      [
+       19.95958,
+       50.04744
+      ],
+      [
+       19.95953,
+       50.04738
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 369.378,
+   "new_districts": [
+    {
+     "district_id": "13",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:rusiecka",
+   "entity_key": "krk:001994",
+   "groups": [
+    {
+     "length_m": 358.9,
+     "distance_m": 0.0,
+     "point": [
+      20.14385,
+      50.085442
+     ],
+     "decision": "keep",
+     "reason": "Część główna: adresy MSIP Rusiecka 1–9 leżą 7–41 m od niej (oś MSIP zaczyna się 77 m dalej).",
+     "evidence_url": "https://www.openstreetmap.org/way/1442585548"
+    },
+    {
+     "length_m": 197.1,
+     "distance_m": 946.1,
+     "point": [
+      20.139825,
+      50.075367
+     ],
+     "decision": "keep",
+     "reason": "Ta sama ulica w OSM: odcinki „Rusiecka” (way 1056268009) łączą się z częścią główną łańcuchem o przerwach do 30 m, w całości w Krakowie. MSIP nie ma tu osi, więc dowód jest pomocniczy.",
+     "evidence_url": "https://www.openstreetmap.org/way/1056268009"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:spacerowa",
+   "entity_key": "krk:002125",
+   "groups": [
+    {
+     "length_m": 1955.0,
+     "distance_m": 0.0,
+     "point": [
+      19.884993,
+      49.999081
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Spacerowa” pokrywa 75% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 108.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Spacerowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 139.2,
+     "distance_m": 14548.5,
+     "point": [
+      20.027517,
+      50.10373
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Spacerowa” z miejscowości Batowice (gmina Zielonki): z 1388 m tej ulicy w OSM 1249 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Batowice (6). Krakowska ulica o tej nazwie według osi MSIP jest 14,5 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/1545225442"
+    },
+    {
+     "length_m": 91.2,
+     "distance_m": 659.5,
+     "point": [
+      19.876146,
+      50.005906
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Spacerowa” pokrywa 100% długości (bufor 30 m).",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Spacerowa%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.87579,
+       49.99932
+      ],
+      [
+       19.87556,
+       49.99879
+      ],
+      [
+       19.87556,
+       49.99877
+      ],
+      [
+       19.87559,
+       49.99875
+      ],
+      [
+       19.87562,
+       49.99875
+      ],
+      [
+       19.87602,
+       49.99876
+      ],
+      [
+       19.87606,
+       49.99841
+      ]
+     ],
+     [
+      [
+       19.87661,
+       49.99887
+      ],
+      [
+       19.87602,
+       49.99876
+      ]
+     ],
+     [
+      [
+       19.87661,
+       49.99887
+      ],
+      [
+       19.87681,
+       49.99931
+      ]
+     ],
+     [
+      [
+       19.8753,
+       49.99962
+      ],
+      [
+       19.87592,
+       49.99964
+      ],
+      [
+       19.87623,
+       49.99965
+      ]
+     ],
+     [
+      [
+       19.87592,
+       49.99964
+      ],
+      [
+       19.87581,
+       49.99939
+      ]
+     ],
+     [
+      [
+       19.87581,
+       49.99939
+      ],
+      [
+       19.87579,
+       49.99932
+      ]
+     ],
+     [
+      [
+       19.87892,
+       49.99948
+      ],
+      [
+       19.87891,
+       49.99945
+      ],
+      [
+       19.87861,
+       49.99881
+      ],
+      [
+       19.87847,
+       49.9985
+      ]
+     ],
+     [
+      [
+       19.87892,
+       49.99948
+      ],
+      [
+       19.87889,
+       49.99976
+      ]
+     ],
+     [
+      [
+       19.87954,
+       49.9985
+      ],
+      [
+       19.87959,
+       49.99857
+      ],
+      [
+       19.87969,
+       49.99874
+      ],
+      [
+       19.87981,
+       49.99893
+      ]
+     ],
+     [
+      [
+       19.88891,
+       50.00269
+      ],
+      [
+       19.88887,
+       50.0026
+      ],
+      [
+       19.88884,
+       50.00254
+      ],
+      [
+       19.88879,
+       50.00245
+      ],
+      [
+       19.88874,
+       50.00238
+      ],
+      [
+       19.88869,
+       50.00234
+      ],
+      [
+       19.88861,
+       50.00229
+      ],
+      [
+       19.88851,
+       50.00224
+      ],
+      [
+       19.88823,
+       50.0021
+      ],
+      [
+       19.88807,
+       50.00203
+      ],
+      [
+       19.88767,
+       50.00185
+      ],
+      [
+       19.88756,
+       50.00178
+      ],
+      [
+       19.88749,
+       50.00172
+      ],
+      [
+       19.88743,
+       50.00163
+      ],
+      [
+       19.88734,
+       50.00135
+      ],
+      [
+       19.88692,
+       50.00018
+      ],
+      [
+       19.8869,
+       50.00013
+      ],
+      [
+       19.88689,
+       50.00009
+      ],
+      [
+       19.88685,
+       49.99997
+      ],
+      [
+       19.8868,
+       49.99985
+      ],
+      [
+       19.88678,
+       49.99981
+      ],
+      [
+       19.88673,
+       49.99974
+      ],
+      [
+       19.88665,
+       49.99969
+      ],
+      [
+       19.88657,
+       49.99965
+      ],
+      [
+       19.88547,
+       49.99925
+      ],
+      [
+       19.88431,
+       49.99884
+      ],
+      [
+       19.88412,
+       49.99877
+      ],
+      [
+       19.88379,
+       49.99865
+      ],
+      [
+       19.8835,
+       49.99853
+      ],
+      [
+       19.88332,
+       49.99844
+      ],
+      [
+       19.88303,
+       49.99826
+      ],
+      [
+       19.88295,
+       49.99822
+      ],
+      [
+       19.88276,
+       49.9981
+      ],
+      [
+       19.88264,
+       49.99804
+      ],
+      [
+       19.88253,
+       49.99799
+      ],
+      [
+       19.88242,
+       49.99796
+      ],
+      [
+       19.88232,
+       49.99795
+      ],
+      [
+       19.88219,
+       49.99795
+      ],
+      [
+       19.88208,
+       49.99797
+      ],
+      [
+       19.88145,
+       49.99809
+      ],
+      [
+       19.88134,
+       49.99811
+      ],
+      [
+       19.88106,
+       49.99816
+      ],
+      [
+       19.8808,
+       49.99822
+      ],
+      [
+       19.88073,
+       49.99824
+      ],
+      [
+       19.88064,
+       49.99826
+      ],
+      [
+       19.88015,
+       49.9984
+      ],
+      [
+       19.8801,
+       49.99842
+      ],
+      [
+       19.87984,
+       49.99848
+      ],
+      [
+       19.87972,
+       49.9985
+      ],
+      [
+       19.87954,
+       49.9985
+      ]
+     ],
+     [
+      [
+       19.87579,
+       50.00625
+      ],
+      [
+       19.87582,
+       50.00622
+      ],
+      [
+       19.87588,
+       50.00615
+      ],
+      [
+       19.87592,
+       50.00611
+      ],
+      [
+       19.87594,
+       50.00608
+      ],
+      [
+       19.87601,
+       50.00603
+      ],
+      [
+       19.87613,
+       50.00592
+      ],
+      [
+       19.87628,
+       50.00579
+      ],
+      [
+       19.87633,
+       50.00575
+      ],
+      [
+       19.87644,
+       50.00565
+      ],
+      [
+       19.87652,
+       50.00558
+      ]
+     ],
+     [
+      [
+       19.89001,
+       50.00674
+      ],
+      [
+       19.89002,
+       50.0067
+      ],
+      [
+       19.88991,
+       50.00595
+      ],
+      [
+       19.88985,
+       50.00551
+      ],
+      [
+       19.88972,
+       50.00508
+      ],
+      [
+       19.8897,
+       50.00503
+      ],
+      [
+       19.8896,
+       50.00473
+      ],
+      [
+       19.88949,
+       50.00439
+      ],
+      [
+       19.88933,
+       50.00392
+      ],
+      [
+       19.88928,
+       50.00379
+      ],
+      [
+       19.88904,
+       50.00307
+      ],
+      [
+       19.88897,
+       50.00286
+      ],
+      [
+       19.88891,
+       50.00269
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 2046.205,
+   "new_districts": [
+    {
+     "district_id": "8",
+     "share": 0.7740302338317385
+    },
+    {
+     "district_id": "10",
+     "share": 0.22596976616826142
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:tuchowska",
+   "entity_key": "krk:002411",
+   "groups": [
+    {
+     "length_m": 923.9,
+     "distance_m": 0.0,
+     "point": [
+      19.966881,
+      50.011331
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Tuchowska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 51.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Tuchowska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 621.8,
+     "distance_m": 1158.7,
+     "point": [
+      19.97064,
+      49.992323
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Tuchowska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 28.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Tuchowska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:tyniecka",
+   "entity_key": "krk:002423",
+   "groups": [
+    {
+     "length_m": 6797.5,
+     "distance_m": 0.0,
+     "point": [
+      19.869936,
+      50.032961
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Tyniecka” pokrywa 96% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 258.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Tyniecka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 834.9,
+     "distance_m": 423.1,
+     "point": [
+      19.924214,
+      50.051501
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Tyniecka” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 23.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Tyniecka%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 1.1,
+     "distance_m": 2938.0,
+     "point": [
+      19.8191,
+      49.996925
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Tyniecka” z miejscowości Skawina (gmina Skawina): z 4036 m tej ulicy w OSM 4034 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Skawina (99). Krakowska ulica o tej nazwie według osi MSIP jest 2,8 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/447688641"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.82991,
+       50.02288
+      ],
+      [
+       19.83054,
+       50.02314
+      ]
+     ],
+     [
+      [
+       19.83054,
+       50.02314
+      ],
+      [
+       19.83073,
+       50.02322
+      ],
+      [
+       19.83107,
+       50.02338
+      ]
+     ],
+     [
+      [
+       19.82912,
+       50.02256
+      ],
+      [
+       19.82945,
+       50.02269
+      ],
+      [
+       19.82991,
+       50.02288
+      ]
+     ],
+     [
+      [
+       19.83107,
+       50.02338
+      ],
+      [
+       19.83134,
+       50.0235
+      ],
+      [
+       19.83153,
+       50.02358
+      ],
+      [
+       19.8317,
+       50.02366
+      ],
+      [
+       19.8318,
+       50.02372
+      ]
+     ],
+     [
+      [
+       19.8318,
+       50.02372
+      ],
+      [
+       19.83213,
+       50.0239
+      ],
+      [
+       19.83219,
+       50.02393
+      ],
+      [
+       19.83237,
+       50.02403
+      ],
+      [
+       19.83311,
+       50.02437
+      ]
+     ],
+     [
+      [
+       19.8441,
+       50.02672
+      ],
+      [
+       19.84428,
+       50.02678
+      ],
+      [
+       19.84461,
+       50.02688
+      ],
+      [
+       19.84475,
+       50.02693
+      ],
+      [
+       19.84477,
+       50.02694
+      ],
+      [
+       19.8449,
+       50.02698
+      ]
+     ],
+     [
+      [
+       19.83311,
+       50.02437
+      ],
+      [
+       19.834,
+       50.02474
+      ],
+      [
+       19.83405,
+       50.02476
+      ],
+      [
+       19.83421,
+       50.02482
+      ],
+      [
+       19.8345,
+       50.0249
+      ],
+      [
+       19.83482,
+       50.02497
+      ],
+      [
+       19.83501,
+       50.025
+      ],
+      [
+       19.83592,
+       50.02517
+      ],
+      [
+       19.83626,
+       50.02523
+      ],
+      [
+       19.83765,
+       50.02554
+      ],
+      [
+       19.83814,
+       50.02566
+      ],
+      [
+       19.83895,
+       50.02583
+      ],
+      [
+       19.84015,
+       50.02613
+      ],
+      [
+       19.84082,
+       50.02631
+      ],
+      [
+       19.84101,
+       50.02636
+      ],
+      [
+       19.84118,
+       50.02638
+      ],
+      [
+       19.84154,
+       50.02643
+      ],
+      [
+       19.84205,
+       50.02645
+      ],
+      [
+       19.84268,
+       50.02649
+      ],
+      [
+       19.84334,
+       50.02657
+      ],
+      [
+       19.84341,
+       50.02658
+      ],
+      [
+       19.84357,
+       50.0266
+      ],
+      [
+       19.8436,
+       50.02661
+      ],
+      [
+       19.84375,
+       50.02664
+      ],
+      [
+       19.84393,
+       50.02668
+      ],
+      [
+       19.8441,
+       50.02672
+      ]
+     ],
+     [
+      [
+       19.8449,
+       50.02698
+      ],
+      [
+       19.84511,
+       50.02705
+      ],
+      [
+       19.84524,
+       50.02709
+      ],
+      [
+       19.84561,
+       50.02718
+      ],
+      [
+       19.84599,
+       50.02725
+      ],
+      [
+       19.84646,
+       50.02733
+      ],
+      [
+       19.84664,
+       50.02736
+      ],
+      [
+       19.84692,
+       50.02742
+      ],
+      [
+       19.84715,
+       50.02748
+      ],
+      [
+       19.84717,
+       50.02748
+      ],
+      [
+       19.8472,
+       50.02749
+      ],
+      [
+       19.84727,
+       50.02751
+      ],
+      [
+       19.8473,
+       50.02752
+      ],
+      [
+       19.84737,
+       50.02755
+      ],
+      [
+       19.84757,
+       50.02762
+      ],
+      [
+       19.84813,
+       50.02784
+      ],
+      [
+       19.8485,
+       50.02798
+      ],
+      [
+       19.84871,
+       50.02806
+      ],
+      [
+       19.84887,
+       50.02812
+      ],
+      [
+       19.84918,
+       50.02824
+      ],
+      [
+       19.84961,
+       50.0284
+      ],
+      [
+       19.84984,
+       50.02849
+      ],
+      [
+       19.85,
+       50.02854
+      ],
+      [
+       19.85016,
+       50.02859
+      ],
+      [
+       19.85037,
+       50.02865
+      ],
+      [
+       19.85056,
+       50.02869
+      ],
+      [
+       19.85064,
+       50.0287
+      ],
+      [
+       19.85075,
+       50.02871
+      ],
+      [
+       19.85174,
+       50.02877
+      ]
+     ],
+     [
+      [
+       19.85594,
+       50.02923
+      ],
+      [
+       19.85601,
+       50.02924
+      ],
+      [
+       19.85652,
+       50.0293
+      ],
+      [
+       19.85671,
+       50.02932
+      ],
+      [
+       19.857,
+       50.02934
+      ],
+      [
+       19.8572,
+       50.02934
+      ],
+      [
+       19.85768,
+       50.02931
+      ]
+     ],
+     [
+      [
+       19.85195,
+       50.02878
+      ],
+      [
+       19.85234,
+       50.0288
+      ]
+     ],
+     [
+      [
+       19.85234,
+       50.0288
+      ],
+      [
+       19.85252,
+       50.02881
+      ],
+      [
+       19.85267,
+       50.02882
+      ],
+      [
+       19.85289,
+       50.02884
+      ],
+      [
+       19.85312,
+       50.02886
+      ],
+      [
+       19.85344,
+       50.0289
+      ],
+      [
+       19.85407,
+       50.02898
+      ],
+      [
+       19.85477,
+       50.02907
+      ],
+      [
+       19.85512,
+       50.02912
+      ],
+      [
+       19.85531,
+       50.02914
+      ]
+     ],
+     [
+      [
+       19.85531,
+       50.02914
+      ],
+      [
+       19.85562,
+       50.02918
+      ],
+      [
+       19.85594,
+       50.02923
+      ]
+     ],
+     [
+      [
+       19.86,
+       50.0298
+      ],
+      [
+       19.86055,
+       50.0301
+      ],
+      [
+       19.86091,
+       50.03026
+      ],
+      [
+       19.86131,
+       50.0304
+      ],
+      [
+       19.86238,
+       50.03072
+      ],
+      [
+       19.86295,
+       50.0309
+      ],
+      [
+       19.86418,
+       50.03127
+      ],
+      [
+       19.86475,
+       50.03146
+      ],
+      [
+       19.86492,
+       50.03152
+      ],
+      [
+       19.8651,
+       50.03158
+      ],
+      [
+       19.8655,
+       50.03172
+      ],
+      [
+       19.86562,
+       50.03176
+      ],
+      [
+       19.86588,
+       50.03186
+      ],
+      [
+       19.86763,
+       50.03254
+      ],
+      [
+       19.86797,
+       50.03264
+      ],
+      [
+       19.86839,
+       50.03272
+      ],
+      [
+       19.8698,
+       50.03294
+      ],
+      [
+       19.87171,
+       50.03323
+      ],
+      [
+       19.8723,
+       50.03332
+      ],
+      [
+       19.87267,
+       50.03338
+      ],
+      [
+       19.87282,
+       50.03341
+      ],
+      [
+       19.87379,
+       50.03358
+      ],
+      [
+       19.87456,
+       50.03371
+      ],
+      [
+       19.87551,
+       50.03388
+      ],
+      [
+       19.87566,
+       50.0339
+      ],
+      [
+       19.87572,
+       50.03391
+      ],
+      [
+       19.87599,
+       50.03396
+      ],
+      [
+       19.87699,
+       50.03413
+      ],
+      [
+       19.8776,
+       50.03422
+      ],
+      [
+       19.87854,
+       50.03431
+      ],
+      [
+       19.87902,
+       50.03436
+      ],
+      [
+       19.87922,
+       50.03438
+      ],
+      [
+       19.87955,
+       50.03439
+      ],
+      [
+       19.87981,
+       50.03438
+      ],
+      [
+       19.88029,
+       50.03434
+      ]
+     ],
+     [
+      [
+       19.85768,
+       50.02931
+      ],
+      [
+       19.8581,
+       50.02929
+      ],
+      [
+       19.85877,
+       50.02925
+      ]
+     ],
+     [
+      [
+       19.85877,
+       50.02925
+      ],
+      [
+       19.85898,
+       50.02928
+      ],
+      [
+       19.85913,
+       50.02934
+      ],
+      [
+       19.8593,
+       50.02941
+      ],
+      [
+       19.85939,
+       50.02946
+      ],
+      [
+       19.86,
+       50.0298
+      ]
+     ],
+     [
+      [
+       19.88029,
+       50.03434
+      ],
+      [
+       19.88059,
+       50.03432
+      ],
+      [
+       19.88082,
+       50.03431
+      ],
+      [
+       19.88114,
+       50.03432
+      ],
+      [
+       19.88158,
+       50.03439
+      ],
+      [
+       19.88167,
+       50.03442
+      ],
+      [
+       19.88203,
+       50.03453
+      ],
+      [
+       19.88257,
+       50.03472
+      ],
+      [
+       19.88264,
+       50.03474
+      ],
+      [
+       19.88281,
+       50.0348
+      ],
+      [
+       19.88305,
+       50.03486
+      ],
+      [
+       19.88331,
+       50.03488
+      ],
+      [
+       19.88358,
+       50.03487
+      ]
+     ],
+     [
+      [
+       19.88358,
+       50.03487
+      ],
+      [
+       19.88393,
+       50.03481
+      ],
+      [
+       19.88427,
+       50.03476
+      ],
+      [
+       19.88448,
+       50.03475
+      ],
+      [
+       19.88463,
+       50.03477
+      ],
+      [
+       19.88496,
+       50.03487
+      ],
+      [
+       19.8855,
+       50.03507
+      ],
+      [
+       19.88558,
+       50.03511
+      ],
+      [
+       19.88576,
+       50.03517
+      ],
+      [
+       19.88627,
+       50.03536
+      ],
+      [
+       19.88635,
+       50.03539
+      ],
+      [
+       19.88654,
+       50.03546
+      ],
+      [
+       19.8867,
+       50.0355
+      ]
+     ],
+     [
+      [
+       19.88738,
+       50.03565
+      ],
+      [
+       19.88747,
+       50.03568
+      ],
+      [
+       19.88759,
+       50.03575
+      ],
+      [
+       19.88771,
+       50.03586
+      ],
+      [
+       19.88785,
+       50.036
+      ],
+      [
+       19.88799,
+       50.03614
+      ],
+      [
+       19.88805,
+       50.03619
+      ],
+      [
+       19.8881,
+       50.03623
+      ],
+      [
+       19.88816,
+       50.03628
+      ],
+      [
+       19.88821,
+       50.03632
+      ],
+      [
+       19.88825,
+       50.03634
+      ],
+      [
+       19.88829,
+       50.03636
+      ],
+      [
+       19.88844,
+       50.03644
+      ],
+      [
+       19.88866,
+       50.03651
+      ],
+      [
+       19.88877,
+       50.03654
+      ],
+      [
+       19.88907,
+       50.03659
+      ]
+     ],
+     [
+      [
+       19.88907,
+       50.03659
+      ],
+      [
+       19.88944,
+       50.03662
+      ],
+      [
+       19.88983,
+       50.03662
+      ]
+     ],
+     [
+      [
+       19.8867,
+       50.0355
+      ],
+      [
+       19.88719,
+       50.03561
+      ],
+      [
+       19.88738,
+       50.03565
+      ]
+     ],
+     [
+      [
+       19.88983,
+       50.03662
+      ],
+      [
+       19.89016,
+       50.0366
+      ],
+      [
+       19.89123,
+       50.0365
+      ],
+      [
+       19.89159,
+       50.03649
+      ],
+      [
+       19.89223,
+       50.03651
+      ],
+      [
+       19.89232,
+       50.03651
+      ]
+     ],
+     [
+      [
+       19.89438,
+       50.03671
+      ],
+      [
+       19.89455,
+       50.03674
+      ],
+      [
+       19.89513,
+       50.03684
+      ],
+      [
+       19.89524,
+       50.03686
+      ],
+      [
+       19.89549,
+       50.0369
+      ],
+      [
+       19.89561,
+       50.03692
+      ],
+      [
+       19.89603,
+       50.03698
+      ],
+      [
+       19.89625,
+       50.03703
+      ],
+      [
+       19.89639,
+       50.03706
+      ],
+      [
+       19.89648,
+       50.03709
+      ]
+     ],
+     [
+      [
+       19.89232,
+       50.03651
+      ],
+      [
+       19.89291,
+       50.03653
+      ],
+      [
+       19.89321,
+       50.03654
+      ],
+      [
+       19.89344,
+       50.03656
+      ],
+      [
+       19.89368,
+       50.0366
+      ],
+      [
+       19.89375,
+       50.03661
+      ]
+     ],
+     [
+      [
+       19.89375,
+       50.03661
+      ],
+      [
+       19.89391,
+       50.03664
+      ],
+      [
+       19.89438,
+       50.03671
+      ]
+     ],
+     [
+      [
+       19.89748,
+       50.03747
+      ],
+      [
+       19.8969,
+       50.03724
+      ],
+      [
+       19.89664,
+       50.03714
+      ],
+      [
+       19.89658,
+       50.03712
+      ],
+      [
+       19.89648,
+       50.03709
+      ]
+     ],
+     [
+      [
+       19.89963,
+       50.0385
+      ],
+      [
+       19.8995,
+       50.03836
+      ],
+      [
+       19.89941,
+       50.03829
+      ],
+      [
+       19.8992,
+       50.0382
+      ],
+      [
+       19.89905,
+       50.03813
+      ],
+      [
+       19.89844,
+       50.03787
+      ],
+      [
+       19.89843,
+       50.03786
+      ],
+      [
+       19.89807,
+       50.03771
+      ],
+      [
+       19.89804,
+       50.03769
+      ]
+     ],
+     [
+      [
+       19.89804,
+       50.03769
+      ],
+      [
+       19.89775,
+       50.03758
+      ],
+      [
+       19.89748,
+       50.03747
+      ]
+     ],
+     [
+      [
+       19.89986,
+       50.03893
+      ],
+      [
+       19.89972,
+       50.03868
+      ],
+      [
+       19.89963,
+       50.0385
+      ]
+     ],
+     [
+      [
+       19.90562,
+       50.04492
+      ],
+      [
+       19.90551,
+       50.04485
+      ],
+      [
+       19.90539,
+       50.04476
+      ],
+      [
+       19.90454,
+       50.04415
+      ],
+      [
+       19.90413,
+       50.04385
+      ],
+      [
+       19.90387,
+       50.04366
+      ],
+      [
+       19.90361,
+       50.04347
+      ],
+      [
+       19.90352,
+       50.04341
+      ],
+      [
+       19.90336,
+       50.04326
+      ],
+      [
+       19.90329,
+       50.04318
+      ],
+      [
+       19.90321,
+       50.04309
+      ],
+      [
+       19.90308,
+       50.04291
+      ],
+      [
+       19.90298,
+       50.04273
+      ],
+      [
+       19.9027,
+       50.04217
+      ],
+      [
+       19.90256,
+       50.04189
+      ],
+      [
+       19.9025,
+       50.04175
+      ],
+      [
+       19.90243,
+       50.04161
+      ],
+      [
+       19.90237,
+       50.04149
+      ],
+      [
+       19.9023,
+       50.04138
+      ],
+      [
+       19.90207,
+       50.04108
+      ],
+      [
+       19.90177,
+       50.04081
+      ],
+      [
+       19.90139,
+       50.04051
+      ],
+      [
+       19.90048,
+       50.03983
+      ],
+      [
+       19.90036,
+       50.03972
+      ],
+      [
+       19.90024,
+       50.03961
+      ],
+      [
+       19.90017,
+       50.03952
+      ],
+      [
+       19.90011,
+       50.03942
+      ],
+      [
+       19.90001,
+       50.03923
+      ],
+      [
+       19.89986,
+       50.03893
+      ]
+     ],
+     [
+      [
+       19.90963,
+       50.04679
+      ],
+      [
+       19.90939,
+       50.04674
+      ],
+      [
+       19.90892,
+       50.04664
+      ],
+      [
+       19.90844,
+       50.04654
+      ],
+      [
+       19.90798,
+       50.04644
+      ],
+      [
+       19.90751,
+       50.04634
+      ],
+      [
+       19.90728,
+       50.04629
+      ],
+      [
+       19.90704,
+       50.04624
+      ],
+      [
+       19.90672,
+       50.04618
+      ],
+      [
+       19.90664,
+       50.04615
+      ],
+      [
+       19.90661,
+       50.04612
+      ],
+      [
+       19.90658,
+       50.04609
+      ],
+      [
+       19.90656,
+       50.04605
+      ]
+     ],
+     [
+      [
+       19.90595,
+       50.04507
+      ],
+      [
+       19.90587,
+       50.04505
+      ],
+      [
+       19.90579,
+       50.04502
+      ],
+      [
+       19.9057,
+       50.04497
+      ],
+      [
+       19.90562,
+       50.04492
+      ]
+     ],
+     [
+      [
+       19.90656,
+       50.04605
+      ],
+      [
+       19.90644,
+       50.04578
+      ],
+      [
+       19.90614,
+       50.04531
+      ]
+     ],
+     [
+      [
+       19.90614,
+       50.04531
+      ],
+      [
+       19.90595,
+       50.04512
+      ],
+      [
+       19.90595,
+       50.04507
+      ]
+     ],
+     [
+      [
+       19.90963,
+       50.04679
+      ],
+      [
+       19.90985,
+       50.04684
+      ],
+      [
+       19.91029,
+       50.04694
+      ],
+      [
+       19.91037,
+       50.04694
+      ],
+      [
+       19.91042,
+       50.04692
+      ],
+      [
+       19.91063,
+       50.04672
+      ]
+     ],
+     [
+      [
+       19.91569,
+       50.05057
+      ],
+      [
+       19.91508,
+       50.05053
+      ],
+      [
+       19.91389,
+       50.05054
+      ],
+      [
+       19.91306,
+       50.05057
+      ],
+      [
+       19.91285,
+       50.05058
+      ],
+      [
+       19.91182,
+       50.05063
+      ]
+     ],
+     [
+      [
+       19.9189,
+       50.05089
+      ],
+      [
+       19.91894,
+       50.0509
+      ],
+      [
+       19.91945,
+       50.05092
+      ],
+      [
+       19.91968,
+       50.05092
+      ],
+      [
+       19.91974,
+       50.05091
+      ]
+     ],
+     [
+      [
+       19.91974,
+       50.05091
+      ],
+      [
+       19.91983,
+       50.05091
+      ],
+      [
+       19.92019,
+       50.05093
+      ],
+      [
+       19.92039,
+       50.05091
+      ],
+      [
+       19.92152,
+       50.05098
+      ]
+     ],
+     [
+      [
+       19.92192,
+       50.05086
+      ],
+      [
+       19.92192,
+       50.0509
+      ],
+      [
+       19.92193,
+       50.05093
+      ],
+      [
+       19.92194,
+       50.05096
+      ],
+      [
+       19.92197,
+       50.05098
+      ],
+      [
+       19.922,
+       50.05101
+      ],
+      [
+       19.92205,
+       50.05103
+      ],
+      [
+       19.92211,
+       50.05105
+      ],
+      [
+       19.92251,
+       50.05111
+      ],
+      [
+       19.92265,
+       50.05113
+      ],
+      [
+       19.92277,
+       50.05115
+      ],
+      [
+       19.923,
+       50.05119
+      ],
+      [
+       19.92334,
+       50.05126
+      ],
+      [
+       19.924,
+       50.05143
+      ],
+      [
+       19.92436,
+       50.05155
+      ],
+      [
+       19.9247,
+       50.05166
+      ],
+      [
+       19.92528,
+       50.05183
+      ],
+      [
+       19.92543,
+       50.05188
+      ],
+      [
+       19.92557,
+       50.05192
+      ],
+      [
+       19.92573,
+       50.05195
+      ],
+      [
+       19.92594,
+       50.05197
+      ],
+      [
+       19.9261,
+       50.05198
+      ],
+      [
+       19.92627,
+       50.05198
+      ],
+      [
+       19.92634,
+       50.05198
+      ],
+      [
+       19.9266,
+       50.05197
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 7632.428,
+   "new_districts": [
+    {
+     "district_id": "8",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:wawelska",
+   "entity_key": "krk:002472",
+   "groups": [
+    {
+     "length_m": 1538.3,
+     "distance_m": 0.0,
+     "point": [
+      20.003229,
+      50.096952
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Wawelska” pokrywa 57% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 7.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Wawelska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 877.0,
+     "distance_m": 9704.0,
+     "point": [
+      19.903146,
+      50.026293
+     ],
+     "decision": "remove",
+     "reason": "Inny obiekt: OSM nazywa ten ciąg pieszy „Aleja Wawelska” (Kampus 600-lecia Odnowienia UJ). MSIP ma tylko ulicę „Wawelska” w Nowej Hucie, 9,7 km dalej; przy fragmencie nie ma ani osi, ani adresów Wawelskiej. Uwaga: opis rekordu dotyczy właśnie tego ciągu, nie ulicy.",
+     "evidence_url": "https://www.openstreetmap.org/way/858433456"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       20.00344,
+       50.09406
+      ],
+      [
+       20.00347,
+       50.09419
+      ],
+      [
+       20.00348,
+       50.09423
+      ],
+      [
+       20.00349,
+       50.09429
+      ],
+      [
+       20.00354,
+       50.09448
+      ],
+      [
+       20.00358,
+       50.09461
+      ],
+      [
+       20.00359,
+       50.09464
+      ],
+      [
+       20.00366,
+       50.09477
+      ],
+      [
+       20.00369,
+       50.09481
+      ],
+      [
+       20.00373,
+       50.09484
+      ],
+      [
+       20.00378,
+       50.09488
+      ],
+      [
+       20.00385,
+       50.09492
+      ],
+      [
+       20.00398,
+       50.09498
+      ],
+      [
+       20.00433,
+       50.09516
+      ],
+      [
+       20.00481,
+       50.09541
+      ],
+      [
+       20.00494,
+       50.09552
+      ],
+      [
+       20.00498,
+       50.09557
+      ],
+      [
+       20.00502,
+       50.09563
+      ],
+      [
+       20.00503,
+       50.09571
+      ],
+      [
+       20.00503,
+       50.09578
+      ],
+      [
+       20.00501,
+       50.09586
+      ],
+      [
+       20.00497,
+       50.09592
+      ],
+      [
+       20.00493,
+       50.09597
+      ],
+      [
+       20.00489,
+       50.09601
+      ],
+      [
+       20.00481,
+       50.09607
+      ],
+      [
+       20.00451,
+       50.0963
+      ],
+      [
+       20.00414,
+       50.09658
+      ],
+      [
+       20.00394,
+       50.09672
+      ],
+      [
+       20.00384,
+       50.09678
+      ],
+      [
+       20.00375,
+       50.09683
+      ],
+      [
+       20.00367,
+       50.09686
+      ],
+      [
+       20.00361,
+       50.09687
+      ],
+      [
+       20.00358,
+       50.09688
+      ],
+      [
+       20.00354,
+       50.09689
+      ],
+      [
+       20.00351,
+       50.0969
+      ],
+      [
+       20.00292,
+       50.09701
+      ],
+      [
+       20.00285,
+       50.09702
+      ],
+      [
+       20.00239,
+       50.09711
+      ],
+      [
+       20.00203,
+       50.09718
+      ],
+      [
+       20.00182,
+       50.09722
+      ],
+      [
+       20.00161,
+       50.09728
+      ],
+      [
+       20.00148,
+       50.09733
+      ],
+      [
+       20.00104,
+       50.09752
+      ],
+      [
+       20.00067,
+       50.09767
+      ],
+      [
+       20.00031,
+       50.09782
+      ],
+      [
+       19.99994,
+       50.09797
+      ],
+      [
+       19.99976,
+       50.09803
+      ],
+      [
+       19.99962,
+       50.09805
+      ],
+      [
+       19.99946,
+       50.09806
+      ],
+      [
+       19.99931,
+       50.09805
+      ],
+      [
+       19.99917,
+       50.09802
+      ],
+      [
+       19.999,
+       50.09799
+      ],
+      [
+       19.99868,
+       50.09792
+      ]
+     ],
+     [
+      [
+       19.99564,
+       50.09935
+      ],
+      [
+       19.99567,
+       50.09929
+      ],
+      [
+       19.99571,
+       50.09911
+      ],
+      [
+       19.99573,
+       50.09901
+      ],
+      [
+       19.99578,
+       50.09889
+      ],
+      [
+       19.99584,
+       50.0988
+      ],
+      [
+       19.99598,
+       50.09864
+      ],
+      [
+       19.99604,
+       50.0986
+      ],
+      [
+       19.99608,
+       50.09857
+      ],
+      [
+       19.99614,
+       50.09853
+      ],
+      [
+       19.99627,
+       50.09847
+      ],
+      [
+       19.99641,
+       50.09842
+      ],
+      [
+       19.99696,
+       50.09827
+      ],
+      [
+       19.99711,
+       50.09823
+      ],
+      [
+       19.99737,
+       50.09816
+      ],
+      [
+       19.9976,
+       50.09809
+      ],
+      [
+       19.99775,
+       50.09807
+      ],
+      [
+       19.99793,
+       50.09805
+      ],
+      [
+       19.99801,
+       50.09806
+      ],
+      [
+       19.99808,
+       50.09807
+      ],
+      [
+       19.99832,
+       50.09813
+      ],
+      [
+       19.99872,
+       50.09822
+      ],
+      [
+       19.99887,
+       50.09826
+      ]
+     ],
+     [
+      [
+       19.999,
+       50.09799
+      ],
+      [
+       19.99896,
+       50.09808
+      ],
+      [
+       19.99887,
+       50.09826
+      ],
+      [
+       19.99876,
+       50.09849
+      ],
+      [
+       19.99871,
+       50.09859
+      ],
+      [
+       19.99866,
+       50.09866
+      ],
+      [
+       19.99849,
+       50.09885
+      ],
+      [
+       19.99829,
+       50.09903
+      ],
+      [
+       19.99826,
+       50.09907
+      ],
+      [
+       19.99811,
+       50.09922
+      ],
+      [
+       19.99792,
+       50.09941
+      ],
+      [
+       19.99787,
+       50.09945
+      ],
+      [
+       19.99753,
+       50.09978
+      ],
+      [
+       19.99731,
+       50.09999
+      ],
+      [
+       19.99718,
+       50.10008
+      ],
+      [
+       19.99703,
+       50.10014
+      ]
+     ],
+     [
+      [
+       19.99703,
+       50.10014
+      ],
+      [
+       19.99694,
+       50.10016
+      ],
+      [
+       19.99684,
+       50.10018
+      ],
+      [
+       19.99675,
+       50.10018
+      ],
+      [
+       19.9966,
+       50.10019
+      ],
+      [
+       19.99648,
+       50.10018
+      ],
+      [
+       19.99636,
+       50.10017
+      ],
+      [
+       19.99623,
+       50.10013
+      ],
+      [
+       19.99617,
+       50.10011
+      ],
+      [
+       19.99615,
+       50.1001
+      ],
+      [
+       19.99606,
+       50.10006
+      ],
+      [
+       19.99599,
+       50.1
+      ],
+      [
+       19.99593,
+       50.09994
+      ],
+      [
+       19.99586,
+       50.09988
+      ],
+      [
+       19.99574,
+       50.09978
+      ],
+      [
+       19.99567,
+       50.0997
+      ],
+      [
+       19.99563,
+       50.09964
+      ],
+      [
+       19.99562,
+       50.0996
+      ],
+      [
+       19.99561,
+       50.09956
+      ],
+      [
+       19.99561,
+       50.09948
+      ],
+      [
+       19.99564,
+       50.09935
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 1538.264,
+   "new_districts": [
+    {
+     "district_id": "15",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:wielogorska",
+   "entity_key": "krk:002501",
+   "groups": [
+    {
+     "length_m": 1611.4,
+     "distance_m": 0.0,
+     "point": [
+      19.822311,
+      50.00109
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Wielogórska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 78.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Wielog%C3%B3rska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 352.5,
+     "distance_m": 441.6,
+     "point": [
+      19.842153,
+      49.999244
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Wielogórska” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 2.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Wielog%C3%B3rska%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:wygoda",
+   "entity_key": "krk:002614",
+   "groups": [
+    {
+     "length_m": 96.0,
+     "distance_m": 0.0,
+     "point": [
+      19.927983,
+      50.057173
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Wygoda” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 11.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Wygoda%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 2.2,
+     "distance_m": 10779.3,
+     "point": [
+      20.05525,
+      50.00459
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Wygoda” z miejscowości Wieliczka (gmina Wieliczka): z 1943 m tej ulicy w OSM 1941 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Wieliczka (75). Krakowska ulica o tej nazwie według osi MSIP jest 10,8 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/198987430"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.9286,
+       50.05702
+      ],
+      [
+       19.92851,
+       50.05702
+      ],
+      [
+       19.92796,
+       50.05718
+      ],
+      [
+       19.92794,
+       50.05718
+      ],
+      [
+       19.92737,
+       50.05735
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 96.02,
+   "new_districts": [
+    {
+     "district_id": "1",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:zakamycze",
+   "entity_key": "krk:002649",
+   "groups": [
+    {
+     "length_m": 1078.9,
+     "distance_m": 0.0,
+     "point": [
+      19.83238,
+      50.058052
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Zakamycze” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 70.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Zakamycze%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 58.6,
+     "distance_m": 658.0,
+     "point": [
+      19.847324,
+      50.066017
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Zakamycze” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 3.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Zakamycze%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:zakatek",
+   "entity_key": "krk:002652",
+   "groups": [
+    {
+     "length_m": 312.5,
+     "distance_m": 0.0,
+     "point": [
+      19.915675,
+      50.075617
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Zakątek” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 16.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Zak%C4%85tek%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 5.1,
+     "distance_m": 13704.8,
+     "point": [
+      20.096185,
+      50.119275
+     ],
+     "decision": "remove",
+     "reason": "Skrawek ulicy „Zakątek” z miejscowości Prusy (gmina Kocmyrzów-Luborzyca): z 70 m tej ulicy w OSM 64 m leży poza Krakowem, a adresy OSM przy niej mają addr:city=Prusy (1). Krakowska ulica o tej nazwie według osi MSIP jest 13,7 km dalej, w tym miejscu MSIP nie ma jej osi ani adresów.",
+     "evidence_url": "https://www.openstreetmap.org/way/214820342"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.9147,
+       50.07575
+      ],
+      [
+       19.91435,
+       50.0758
+      ]
+     ],
+     [
+      [
+       19.91435,
+       50.0758
+      ],
+      [
+       19.91434,
+       50.07591
+      ],
+      [
+       19.91433,
+       50.07595
+      ],
+      [
+       19.91433,
+       50.07598
+      ],
+      [
+       19.91432,
+       50.076
+      ],
+      [
+       19.91431,
+       50.07602
+      ],
+      [
+       19.9143,
+       50.07603
+      ],
+      [
+       19.91429,
+       50.07605
+      ],
+      [
+       19.91428,
+       50.07606
+      ],
+      [
+       19.91427,
+       50.07607
+      ],
+      [
+       19.91425,
+       50.07608
+      ],
+      [
+       19.91424,
+       50.07609
+      ],
+      [
+       19.91422,
+       50.0761
+      ],
+      [
+       19.91419,
+       50.07611
+      ],
+      [
+       19.91415,
+       50.07613
+      ],
+      [
+       19.91397,
+       50.0762
+      ],
+      [
+       19.91392,
+       50.07621
+      ],
+      [
+       19.91383,
+       50.07624
+      ],
+      [
+       19.91367,
+       50.0763
+      ],
+      [
+       19.91361,
+       50.07631
+      ],
+      [
+       19.91357,
+       50.07632
+      ],
+      [
+       19.91351,
+       50.07634
+      ],
+      [
+       19.91349,
+       50.07634
+      ],
+      [
+       19.91346,
+       50.07635
+      ],
+      [
+       19.91341,
+       50.07635
+      ],
+      [
+       19.91329,
+       50.07637
+      ],
+      [
+       19.91318,
+       50.07638
+      ]
+     ],
+     [
+      [
+       19.91485,
+       50.07572
+      ],
+      [
+       19.91476,
+       50.07574
+      ],
+      [
+       19.9147,
+       50.07575
+      ]
+     ],
+     [
+      [
+       19.91701,
+       50.07544
+      ],
+      [
+       19.91686,
+       50.07546
+      ],
+      [
+       19.9165,
+       50.07551
+      ]
+     ],
+     [
+      [
+       19.9165,
+       50.07551
+      ],
+      [
+       19.91641,
+       50.07552
+      ],
+      [
+       19.91634,
+       50.07553
+      ],
+      [
+       19.91621,
+       50.07554
+      ],
+      [
+       19.91573,
+       50.07561
+      ],
+      [
+       19.91529,
+       50.07567
+      ],
+      [
+       19.91522,
+       50.07568
+      ],
+      [
+       19.91503,
+       50.0757
+      ],
+      [
+       19.91485,
+       50.07572
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 312.488,
+   "new_districts": [
+    {
+     "district_id": "5",
+     "share": 1.0
+    }
+   ]
+  },
+  {
+   "legacy_ref": "streets:zygmunta_starego",
+   "entity_key": "krk:002755",
+   "groups": [
+    {
+     "length_m": 1115.7,
+     "distance_m": 0.0,
+     "point": [
+      19.859248,
+      50.077561
+     ],
+     "decision": "keep",
+     "reason": "Część główna. Oś MSIP „Zygmunta Starego” pokrywa 100% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 4.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Zygmunta+Starego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    },
+    {
+     "length_m": 194.2,
+     "distance_m": 1052.8,
+     "point": [
+      19.876491,
+      50.076636
+     ],
+     "decision": "keep",
+     "reason": "Naturalna przerwa. Oś MSIP „Zygmunta Starego” pokrywa 37% długości (bufor 30 m); adresów MSIP tej ulicy w promieniu 80 m: 7.",
+     "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Zygmunta+Starego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+    }
+   ],
+   "new_geometry": null,
+   "new_length_m": null,
+   "new_districts": null
+  },
+  {
+   "legacy_ref": "streets:glowna",
+   "entity_key": "krk:000591",
+   "groups": [
+    {
+     "length_m": 448.3,
+     "distance_m": 0.0,
+     "point": [
+      19.960326,
+      50.036323
+     ],
+     "decision": "keep",
+     "reason": "Aleja główna Nowego Cmentarza Podgórskiego (OSM way 183795447 i 187385110) – obiekt opisany w rekordzie. MSIP nie prowadzi alejek cmentarnych.",
+     "evidence_url": "https://www.openstreetmap.org/way/187385110"
+    },
+    {
+     "length_m": 124.8,
+     "distance_m": 3964.7,
+     "point": [
+      19.955143,
+      50.073569
+     ],
+     "decision": "remove",
+     "reason": "Inny obiekt: „Aleja Główna” na Cmentarzu Rakowickim (OSM way 131032482, wewnątrz way 25439265). Rekord opisuje aleję Nowego Cmentarza Podgórskiego, 4 km dalej.",
+     "evidence_url": "https://www.openstreetmap.org/way/131032482"
+    },
+    {
+     "length_m": 111.0,
+     "distance_m": 7158.4,
+     "point": [
+      19.927845,
+      50.09827
+     ],
+     "decision": "remove",
+     "reason": "Inny obiekt: „Aleja główna” na Cmentarzu Białoprądnickim (OSM way 187771909, wewnątrz way 102365220). Rekord opisuje aleję Nowego Cmentarza Podgórskiego, 7 km dalej.",
+     "evidence_url": "https://www.openstreetmap.org/way/187771909"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       19.96223,
+       50.03727
+      ],
+      [
+       19.96208,
+       50.0372
+      ],
+      [
+       19.96159,
+       50.03696
+      ],
+      [
+       19.96123,
+       50.03677
+      ],
+      [
+       19.96113,
+       50.03672
+      ],
+      [
+       19.96105,
+       50.03668
+      ],
+      [
+       19.96066,
+       50.03649
+      ],
+      [
+       19.96006,
+       50.03619
+      ],
+      [
+       19.95978,
+       50.03606
+      ],
+      [
+       19.95932,
+       50.03584
+      ],
+      [
+       19.95888,
+       50.03562
+      ],
+      [
+       19.95845,
+       50.03542
+      ],
+      [
+       19.95841,
+       50.0354
+      ]
+     ],
+     [
+      [
+       19.96318,
+       50.03797
+      ],
+      [
+       19.96298,
+       50.0378
+      ],
+      [
+       19.96292,
+       50.03773
+      ],
+      [
+       19.96281,
+       50.03761
+      ],
+      [
+       19.96277,
+       50.03756
+      ],
+      [
+       19.96257,
+       50.03745
+      ],
+      [
+       19.96235,
+       50.03733
+      ],
+      [
+       19.96223,
+       50.03727
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 448.262,
+   "new_districts": [
+    {
+     "district_id": "13",
+     "share": 1.0
+    }
+   ]
+  }
+ ]
+}

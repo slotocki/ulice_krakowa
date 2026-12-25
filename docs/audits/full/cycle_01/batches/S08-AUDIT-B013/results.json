@@ -1,0 +1,738 @@
+{
+ "batch": "S08-AUDIT-B013",
+ "objects": [
+  {
+   "ref": "streets:grochowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza Grochów, Olszynkę Grochowską, wytyczenie tuż po wojnie i nazwę Olszowa części ulicy do 1951 r.; nie zgadza się rok w nagłówku ani pełny powód nazwy Olszowa.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1951 r.” i zdarzenie „1951 · Zmiana nazwy · Grochowska” przedstawiają 1951 r. jako datę nazwy całej ulicy. Źródło mówi tylko, że wtedy część ulicy przestała nazywać się Olszowa; daty nadania nazwy Grochowska nie podaje (tak też nota recenzenta).",
+     "evidence": "M1: „do r. 1951 część jej, położona na terenie dzielnicy Warszawskie, nazywała się ul. Olszowa”; N1: „Nie ustalono z tego zdania dokładnej daty nadania nazwy całej ulicy.”",
+     "fix": "Usunąć rok 1951 z nagłówka (year/naming_year = null, „Data nadania nieustalona”). Zdarzenie 1951 zostawić jako dotyczące części, z etykietą „Grochowska (część ulicy, wcześniej Olszowa)”; EN: “Grochowska (part of the street, previously Olszowa)”; DE: „Grochowska (Teil der Straße, zuvor Olszowa)“."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "„jej część nosiła nazwę Olszowa, ponieważ prowadziła w kierunku Olszy” pomija, że nazwę przeniesiono z sąsiedniej, zlikwidowanej ulicy, i podaje kierunek jako jedyną przyczynę.",
+     "evidence": "M1: „nazywała się ul. Olszowa (prowadziła w kierunku Olszy), którą to nazwę przeniesiono z sąsiedniej, zlikwidowanej ulicy Olszowej”",
+     "fix": "PL: „Ulicę wytyczono tuż po wojnie; do 1951 r. jej część, prowadząca w kierunku Olszy, nosiła nazwę Olszowa, przeniesioną z sąsiedniej, zlikwidowanej ulicy.” EN: “The street was laid out just after the war; until 1951 part of it, leading towards Olsza, was called Olszowa, a name transferred from a neighbouring street that had been abolished.” DE: „Die Straße wurde kurz nach dem Krieg angelegt; bis 1951 hieß ein Teil von ihr, der in Richtung Olsza führte, Olszowa; dieser Name war von einer benachbarten, aufgehobenen Straße übernommen worden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:grodzisko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst ogranicza się do znaczenia słowa grodzisko; W1 opisuje wzgórze w Tyńcu, ale nie wspomina o ulicy, więc poziom „z brzmienia nazwy” jest uczciwy."
+  },
+  {
+   "ref": "streets:grodzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z pełnym hasłem M1: Burchgassen 1308, platea Castri 1313, odcinek Rynek–Okół, św. Andrzeja/Kazimierska i objęcie całości nazwą w XVI w. zgadzają się; odesłanie X1 do al. Dembowskiego słusznie pominięte."
+  },
+  {
+   "ref": "streets:gromady_grudziaz",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza powstanie Gromady Grudziąż 30 października 1835 r. i jej radykalnie demokratyczny charakter; brak daty nazwy ulicy pokazano jako nieustalony."
+  },
+  {
+   "ref": "streets:gromadzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Samo odczytanie przymiotnika od „gromada”; W1 o Płaszowie nie mówi o nazwie i nie został użyty."
+  },
+  {
+   "ref": "streets:gronostajowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od nazwy zwierzęcia gronostaj; ermine/Hermelin poprawne, W1 o kampusie UJ nie wnosi nic do nazwy."
+  },
+  {
+   "ref": "streets:gronowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie gronowy–grono jest słownikowe, a cluster/Traube oddają znaczenie „grono”."
+  },
+  {
+   "ref": "streets:groszkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od groszek, zdrobnienia słowa groch; literal little pea/Erbschen poprawne, W1 o Bronowicach Wielkich nie dotyczy nazwy."
+  },
+  {
+   "ref": "streets:grunwaldzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 potwierdza wytyczenie w latach dwudziestych, nazwę z 1928 r. i odłączenie w 1963 r. części na południe od Mogilskiej (Francesco Nullo); uwaga dotyczy tylko angielszczyzny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „in the twenties of the 20th century” to kalka z polskiego.",
+     "evidence": "M1: „Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928”",
+     "fix": "EN: “The street was laid out in the 1920s and named in 1928.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:most_grunwaldzki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje właściwy most, lecz nie mówi o pochodzeniu nazwy ani dacie; tekst poprzestaje na przymiotniku od Grunwaldu."
+  },
+  {
+   "ref": "streets:grunwaldzkie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy tego ronda, ale nie objaśnia nazwy; odczytanie od miejscowości Grunwald jest słownikowe i nie dodaje bitwy bez dowodu."
+  },
+  {
+   "ref": "streets:gryczana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od gryki i literal buckwheat/Buchweizen poprawne."
+  },
+  {
+   "ref": "streets:grzegorza_korzeniaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; pokazano tylko imię i nazwisko z nazwy oraz informację o braku biogramu, bez dopisanych dat i roli."
+  },
+  {
+   "ref": "streets:grzegorza_z_sanoka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty ok. 1407–1477 i godność arcybiskupa metropolity lwowskiego zgodne z W1; „ok.” przy urodzeniu ma tu podstawę w źródle."
+  },
+  {
+   "ref": "streets:grzegorzecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza wieś Grzegórzki, plan z 1878 r., Wielopole 1881–1887 i akt z 1912 r. dla części do mostu na Białusze; zawodzi tylko rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1912 r.” przypisuje całej ulicy datę, która dotyczy jedynie części do mostu na Białusze; ta część według źródła w latach sześćdziesiątych XX w. właściwie przestała istnieć, a nazwa ulicy w dzisiejszej postaci jest poświadczona już w 1878 r.",
+     "evidence": "M1: „Położona na ówczesnym przedmieściu część ulicy (do mostu na Białusze) otrzymała oficjalnie nazwę ul. Grzegórzeckiej w r. 1912”; „Określenia ulica użyto w związku z nią po raz pierwszy na P 1878, przy czym nazwa pojawiała się najczęściej już w dzisiejszej postaci”; N1: „nie całość”",
+     "fix": "Nagłówek: „Nazwa poświadczona w 1878 r.” (year/naming_year = null, earliest_attestation_year = 1878). Etykieta zdarzenia 1912: „Grzegórzecka (część do mostu na Białusze)”; EN: “Grzegórzecka (part up to the bridge over the Białucha)”; DE: „Grzegórzecka (Teil bis zur Brücke über die Białucha)“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:grzegorzeckie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza położenie ronda przy ul. Grzegórzeckiej; nazwę odczytano od Grzegórzek, bez daty i bez twierdzeń o nadaniu."
+  },
+  {
+   "ref": "streets:grzybki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Zdrobniała liczba mnoga od „grzyb” to samo odczytanie słowa; W1 o Łagiewnikach nie objaśnia nazwy i nie został użyty."
+  },
+  {
+   "ref": "streets:graby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Nazwa nieprzejrzysta, W1 opisuje tylko Mogiłę; „pochodzenie nieustalone” jest właściwym wynikiem i nie ma tekstu do tłumaczenia."
+  },
+  {
+   "ref": "streets:grebalowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Wyprowadzenie od Grębałowa i opis „dawna wieś, obecnie osiedle” zgodne z W1, ale artykułu nie przytoczono.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji „Źródła”, choć tekst podaje fakt spoza samego brzmienia nazwy: „dawnej wsi, obecnie osiedla w Krakowie”. Przy innych nazwach odczytanych z brzmienia (np. Hamernia, Gromady Grudziąż) artykuł jest przytoczony.",
+     "evidence": "W1: „Dawna wieś, obecnie osiedle mieszkaniowe.”",
+     "fix": "Dodać do źródeł obiektu „Wikipedia: Grębałów” (W1); treść PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:gumniska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „gumnisko” jako miejsce gumna objaśniono słownikowo, bez twierdzenia, że stało tu gumno."
+  },
+  {
+   "ref": "streets:gustawa_danilowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1871–1927 i role pisarza, publicysty oraz działacza zgodne z W1; brak daty nadania pokazano otwarcie."
+  },
+  {
+   "ref": "streets:gustawa_ehrenberga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1818–1895 i działalność w Stowarzyszeniu Ludu Polskiego zgodne z W1; tłumaczenia nazwy organizacji poprawne."
+  },
+  {
+   "ref": "streets:gustawa_herlinga_grudzinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 nadaje nazwę 28 grudnia 2001 r. ulicy w Dzielnicy XIII, a W1 potwierdza osobę; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1919 – ok. 2000”, choć źródło podaje dokładną datę śmierci, a tekst obok ma „1919–2000”.",
+     "evidence": "W1: „zm. 4 lipca 2000 w Neapolu”",
+     "fix": "Ustawić death_circa = false; PL/EN/DE: „1919 – 2000”. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” w nazwach miesięcy „marca/czerwca/lipca”; wzorzec potrzebuje granicy słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:gustawa_morcinka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1891–1963 i określenie „pisarz związany ze Śląskiem” zgodne z W1, a W2 potwierdza przebieg przez dzielnice XV i XVII oraz patrona."
+  },
+  {
+   "ref": "streets:gustawa_pokrzywki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 nadaje nazwę 18 czerwca 1997 r. w Dzielnicy XVI, W1 potwierdza mechanika lotniczego; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1899 – ok. 1987”, choć źródło podaje dokładną datę śmierci, a tekst obok ma „1899–1987”.",
+     "evidence": "W1: „zm. 11 czerwca 1987 w Krakowie”",
+     "fix": "Ustawić death_circa = false; PL/EN/DE: „1899 – 1987”. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” w nazwach miesięcy „marca/czerwca/lipca”; wzorzec potrzebuje granicy słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:gwarna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie przymiotnika „gwarny”; bustling i lebhaft oddają sens, W1 o Kurdwanowie nie dotyczy nazwy."
+  },
+  {
+   "ref": "streets:gwiezdzista",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik „gwieździsty” objaśniony słownikowo, starry/sternenübersät poprawne; W1 o Kobierzynie słusznie niewykorzystany."
+  },
+  {
+   "ref": "streets:gzymsikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza rodzinę Gzymsików z wodewilu Turskiego z 1910 r., nazwę z 1975 r. i powstanie ulicy w latach siedemdziesiątych; fikcyjność postaci zaznaczono."
+  },
+  {
+   "ref": "streets:gorka_narodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Położenie osiedla na północnym skraju Krakowa zgodne z W1, ale artykułu nie przytoczono.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji „Źródła”, choć tekst podaje fakt spoza samego brzmienia nazwy: „osiedla Górka Narodowa, położonego na północnym skraju Krakowa”. Przy innych nazwach odczytanych z brzmienia (np. Hamernia, Gromady Grudziąż) artykuł jest przytoczony.",
+     "evidence": "W1: „osiedle znajdujące się na północnym skraju Krakowa”",
+     "fix": "Dodać do źródeł obiektu „Wikipedia: Górka Narodowa” (W1); treść PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:gorna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik „górny” (położony wyżej) objaśniono bez twierdzeń o terenie; W1 i W2 o Bronowicach Małych nie mówią o nazwie."
+  },
+  {
+   "ref": "streets:gornikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odniesienie zbiorowe do górników wynika z samego słowa, miners/Bergleute poprawne."
+  },
+  {
+   "ref": "streets:gorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik „górski” odczytany słownikowo, bez wniosków o ukształtowaniu terenu; W1 o Woli Duchackiej nie dotyczy nazwy."
+  },
+  {
+   "ref": "streets:gesia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: bezimienna w 1916 r., nazwa powojenna poświadczona w 1956 r.; niepewny związek z polem Gęsie zachowano we wszystkich trzech językach."
+  },
+  {
+   "ref": "streets:glogowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Wyprowadzenie od głogu jako krzewu jest słownikowe; hawthorn/Weißdorn poprawne, W1 nie objaśnia nazwy."
+  },
+  {
+   "ref": "streets:glogowiec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Związek z „głóg” podano z zastrzeżeniem „zapewne”, zachowanym w EN (probably) i DE (wahrscheinlich); W1 o Olszanicy nie wspomina o nazwie."
+  },
+  {
+   "ref": "streets:glogowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Tekst uczciwie zostawia otwarte, o który Głogów chodzi (W2 wymienia też wieś na Mazowszu); brakuje przytoczenia artykułu o mieście.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji „Źródła”, choć tekst podaje fakt spoza samego brzmienia nazwy: „czy chodzi o miasto na Dolnym Śląsku”. Przy innych nazwach odczytanych z brzmienia (np. Hamernia, Gromady Grudziąż) artykuł jest przytoczony.",
+     "evidence": "W1: „miasto w zachodniej Polsce, w województwie dolnośląskim, położone na Dolnym Śląsku”",
+     "fix": "Dodać do źródeł obiektu „Wikipedia: Głogów” (W1); treść PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:glowna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Odesłanie X1 dotyczy ulicy Głównej (dziś Pilotów), więc słusznie odrzucone; tekst jest poprawny, zawodzi obcojęzyczna nazwa w nagłówku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nazwa obiektu w EN to „główna Avenue”, a w DE „główna-Allee”: polski przymiotnik małą literą z doklejonym typem. Jest to zwykłe określenie „aleja główna”, a pole literal ma już naturalne formy.",
+     "evidence": "Dane wydania: full_name.en = „główna Avenue”, full_name.de = „główna-Allee”; literal: „Main Avenue” / „Hauptallee”",
+     "fix": "full_name PL: „Aleja główna” (bez zmian); EN: “Main Avenue”; DE: „Hauptallee“ (jak przy Rynku Głównym, który ma już formy „Main Market Square” / „Hauptmarkt”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:glowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "W1 opisuje właściwy plac, X1 dotyczy placu Matejki i słusznie odpadł; objaśnienie nazwy jest poprawne, zastrzeżenie budzi niemieckie zdanie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE „Der Name bedeutet den Hauptmarktplatz der Stadt.” jest niepoprawne stylistycznie: „bedeuten” z biernikiem nie znaczy tu „oznaczać (jakieś miejsce)”.",
+     "evidence": "PL: „Nazwa oznacza główny plac targowy (rynek) miasta.”",
+     "fix": "DE: „Der Name bezeichnet den Hauptmarktplatz der Stadt.“ PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:glebinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik „głębinowy” objaśniony słownikowo; depths/Tiefe zgodne ze znaczeniem, W1 o Grębałowie nie dotyczy nazwy."
+  },
+  {
+   "ref": "streets:habina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów, a z samego brzmienia nie widać, od czego pochodzi nazwa; „pochodzenie nieustalone” jest właściwe i nie ma tekstu do tłumaczenia."
+  },
+  {
+   "ref": "streets:halicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 potwierdza folwark augustiański, rok 1926, pozorną kierunkowość i przypuszczenie o kolei do Lwowa (1861); uwaga dotyczy tylko angielszczyzny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „in the twenties of the 20th century” to kalka z polskiego.",
+     "evidence": "M1: „Ulica wytyczona w latach dwudziestych naszego wieku”",
+     "fix": "EN: “The street was laid out in the 1920s on the grounds of a former Augustinian manor farm, and its name was given in 1926.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:haliny_cieslinskiej_brzeskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 25 października 2006 r. i przecznica Kantorowickiej zgadzają się, B2 zmienia tylko zapis; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patronki pokazuje „ok. 1923 – 2004”, choć źródło podaje dokładną datę urodzenia, a tekst obok ma „1923–2004”.",
+     "evidence": "W1: „ur. 10 marca 1923 w Augustowie”",
+     "fix": "Ustawić birth_circa = false; PL/EN/DE: „1923 – 2004”. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” w nazwach miesięcy „marca/czerwca/lipca”; wzorzec potrzebuje granicy słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:halki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Bohaterka opery Moniuszki zgodna z W1 i oznaczona jako postać fikcyjna; brakuje przytoczenia artykułu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji „Źródła”, choć tekst podaje fakt spoza samego brzmienia nazwy: „tytułowej bohaterki polskiej opery narodowej Stanisława Moniuszki”. Przy innych nazwach odczytanych z brzmienia (np. Hamernia, Gromady Grudziąż) artykuł jest przytoczony.",
+     "evidence": "W1: „Halka – polska opera narodowa z muzyką Stanisława Moniuszki”",
+     "fix": "Dodać do źródeł obiektu „Wikipedia: Halka (opera)” (W1); treść PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hamernia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza zakład przerobu miedzi z XVII i XVIII w. na terenie Woli Justowskiej i sam wiąże z nim nazwę ulicy; źródło jest przytoczone."
+  },
+  {
+   "ref": "streets:hanny_mortkowicz_olczakowej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1905–1968 i role poetki oraz pisarki zgodne z W1; patronka oznaczona jako odczytana z nazwy."
+  },
+  {
+   "ref": "streets:hansa_christiana_andersena",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Biogram 1805–1875 zgodny z W1, a akt z 2010 r. słusznie nie jest nadaniem nazwy; nazwa zdarzenia mówi jednak więcej niż akt.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "„20 października 2010 · Zmiana geometrii” sugeruje, że zmieniono przebieg ulicy. Akt tylko ustala (opisuje) przebieg istniejącej ulicy; o zmianie nie mówi, co potwierdza nota recenzenta („tylko opis przebiegu istniejącej ulicy”).",
+     "evidence": "B1: „Ustala się ciąg komunikacyjny: ul. Hansa Christiana Andersena … położonej w Dzielnicy XVI Bieńczyce, przecznicy z ul. Bulwarowej”",
+     "fix": "Zmienić etykietę zdarzenia na PL: „Ustalenie przebiegu ulicy”; EN: “Course of the street defined”; DE: „Festlegung des Straßenverlaufs“ albo usunąć zdarzenie i zostawić uchwałę w źródłach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:harcerska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odesłanie X1 dotyczy dawnej nazwy ul. Pietrusińskiego, więc słusznie pominięte; odczytanie od harcerstwa jest słownikowe."
+  },
+  {
+   "ref": "streets:harcerzy_krakowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odniesienie zbiorowe wynika z samej nazwy; W1 o Chorągwi Krakowskiej ZHP nie mówi o ulicy i nie został użyty jako dowód."
+  },
+  {
+   "ref": "streets:harcmistrza_stanislawa_millana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 3 lipca 2002 r. przemianowuje początkowy odcinek ul. Myślenickiej w Dzielnicy IX; panel oddaje to dokładnie i zaznacza brak biogramu."
+  },
+  {
+   "ref": "streets:harcmistrza_stanislawa_orszy_broniewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20 czerwca 2001 r. (ulica bezimienna, Dzielnica VIII) i W1 (1915–2000, naczelnik Szarych Szeregów, harcmistrz) zgadzają się z panelem."
+  }
+ ]
+}

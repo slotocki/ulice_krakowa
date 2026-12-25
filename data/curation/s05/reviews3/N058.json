@@ -1,0 +1,66 @@
+{
+ "batch": "N058",
+ "items": [
+  {
+   "ref": "streets:zywiecka",
+   "reason": "PL miał „nazwa od nazwy” i pomijał, że Żywiec to miejscowość, choć EN i DE to podają.",
+   "fixed": {
+    "ref": "streets:zywiecka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa jest przymiotnikiem utworzonym od nazwy miejscowości Żywiec.",
+      "en": "The name is an adjective formed from the place name “Żywiec”.",
+      "de": "Der Name ist ein Adjektiv, gebildet aus dem Ortsnamen „Żywiec“."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Żywiec",
+     "de": "Żywiec"
+    },
+    "events": [],
+    "flags": [
+     "no_naming_date"
+    ]
+   }
+  },
+  {
+   "ref": "streets:zywiecka_boczna",
+   "reason": "PL pomijał, że Żywiec to miejscowość, choć EN i DE to podają.",
+   "fixed": {
+    "ref": "streets:zywiecka_boczna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „żywiecka” (od nazwy miejscowości Żywiec) z dodanym przymiotnikiem „boczna” (położona z boku).",
+      "en": "The name combines the adjective “żywiecka” (from the place name “Żywiec”) with “boczna” (side, lateral).",
+      "de": "Der Name verbindet das Adjektiv „żywiecka“ (vom Ortsnamen „Żywiec“) mit „boczna“ (seitlich gelegen)."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "no_naming_date"
+    ],
+    "note": "Hasło monografii o „Boczna” w Zakrzówku dotyczy innego obiektu; nie użyto."
+   }
+  }
+ ]
+}

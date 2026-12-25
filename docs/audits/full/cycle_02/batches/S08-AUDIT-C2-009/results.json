@@ -1,0 +1,650 @@
+{
+ "batch": "S08-AUDIT-C2-009",
+ "objects": [
+  {
+   "ref": "streets:marszalka_mikolaja_wolskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 26.03.2003 (B1) nadaje nazwę bezimiennej przecznicy ul. Orlej; etymologia PL/EN/DE mówi teraz „najprawdopodobniej”, zgodnie z kartą „Prawdopodobny patron”, a daty 1553–1630 i urząd zgadzają się z W1. Poprzednia sprzeczność usunięta."
+  },
+  {
+   "ref": "streets:masarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie ok. 1916, nazwa ok. 1920 i rzeźnia 1877–1878 zgodne z M1; nagłówek „Nazwa z ok. 1920 r.” zgadza się już z osią czasu."
+  },
+  {
+   "ref": "streets:matki_pauli_zofii_tajber",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 11.10.2000 i odcinek ul. Glogera od Piaszczystej i Białoprądnickiej do wiaduktu PKP zgodne z B1; EN „running from … to” rozróżnia już początek i koniec odcinka."
+  },
+  {
+   "ref": "streets:maurycego_beniowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata ok. 1746–1786, rola, dawna nazwa Włodzimierza Koniecznego (1937) i zmiana w 1952 r. zgodne z M1; biogramu Koniecznego nie pomylono z biogramem patrona."
+  },
+  {
+   "ref": "streets:mazowiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, Droga do Łobzowa (1900) i późniejsza Krowoderska zgodne z M1; w drugim zdaniu PL jest już podmiot „ulica”, więc błąd gramatyczny usunięto."
+  },
+  {
+   "ref": "streets:mackowa_gora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 ustala tylko przebieg istniejącej ulicy, więc „Data nadania nieustalona” i poświadczenie z 26.03.2003 są właściwe; odczytanie od zdrobnienia imienia Maciej uczciwie oznaczono jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:maly_rynek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel podaje już pierwszą połowę XIX w. i plan z 1836 r., opozycję do Rynku Głównego oraz Tandetę 1527, Wendetę 1632 i Rynek Rzeźniczy zgodnie z M1, a korektę z „Rynek Mały” zgodnie z B1; słowo „ulica” usunięto z nazwy."
+  },
+  {
+   "ref": "streets:metalowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata trzydzieste, Wiślisko Boczna do 1951 r. i „zapewne” przy zakładach Zieleniewskiego zgodne z M1; formę Wiślisko Boczna potwierdza odsyłacz X2 w pakiecie ulicy Wiślisko."
+  },
+  {
+   "ref": "streets:michala_siedleckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1873–1940, rektorat 1919–1922 i rok 1952 zgodne z M1 i W1; inicjał w dawnej nazwie porównano z odsyłaczem monografii o ul. Daszyńskiego Bocznej i jest błędny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Dawna nazwa ma zły inicjał: „nosiła nazwę J. Daszyńskiego Boczna” (tak samo EN i DE). Chodzi o Ignacego Daszyńskiego; „J.” to błąd zapisu przeniesiony z hasła M1.",
+     "evidence": "X1 obiektu streets:ignacego_daszynskiego (data/curation/s05/batches): „Daszyńskiego Ignacego Boczna, ulica :: Siedleckiego Michała, ulica.”; M1: „do r. 1952 nosiła nazwę ul. J. Daszyńskiego Bocznej”",
+     "fix": "PL: „…do 1952 r. nosiła nazwę I. Daszyńskiego Boczna.” EN: “…until 1952 it was called ul. I. Daszyńskiego Boczna.” DE: „…bis 1952 hieß sie ul. I. Daszyńskiego Boczna.“ Jako dowód formy dołączyć odsyłacz „Daszyńskiego Ignacego Boczna, ulica”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mieczyslawa_karlowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Kompozytor 1876–1909, koniec lat trzydziestych i K. Szymanowskiego Boczna do 1951 r. zgodne z M1 (kolarza z W2 nie wzięto); PL i EN poprawne, w DE błąd przypadka.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE, błąd przypadka w dopowiedzeniu: „erinnert an Mieczysław Karłowicz (1876–1909), Komponist und einer der führenden Vertreter”. Po „erinnert an” potrzebny jest biernik („einen der führenden Vertreter”).",
+     "evidence": "M1: „kompozytor, jeden z czołowych przedstawicieli grupy zwanej \"Młodą Polską w muzyce\"”",
+     "fix": "DE: „Die Straße erinnert an Mieczysław Karłowicz (1876–1909), einen Komponisten und einen der führenden Vertreter der als „Junges Polen in der Musik“ bezeichneten Gruppe.“ Dalszy ciąg DE oraz PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:miejscowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 12.07.2000 bezimiennej ulicy w Dzielnicy X zgodne z B1; objaśnienie „tutejsza, lokalna” to samo odczytanie słowa, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:mierzeja_wislana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Tekst odnosi teraz nazwę do Mierzei Wiślanej jako miejsca, zgodnie z literal „Vistula Spit”/„Weichselnehrung”; odsyłacza X1 o ul. Wiślanej słusznie nie użyto."
+  },
+  {
+   "ref": "streets:migdalowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 6.11.1996 i brak wcześniejszej nazwy zgodne z B1; znaczenie „odnoszący się do migdałów” oraz „Almond”/„Mandel” poprawne."
+  },
+  {
+   "ref": "streets:mikolaja_zyblikiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1889, 1890, 1907 i 1953 oraz prezydentura 1874–1880 zgodne z M1, przywrócenie 8.09.1990 z B1; odmianę „do ul. Librowszczyzny” poprawiono, a haseł M2 o innej, zniesionej ulicy nie wmieszano."
+  },
+  {
+   "ref": "streets:mikolajska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek podaje teraz 1358 r. (platea s. Nicolai), a 1326 r. pozostał przy nazwie Rzeźnicza, zgodnie z M1; zapis z 1564 r. też jest w pełnym tekście hasła."
+  },
+  {
+   "ref": "streets:miodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1858, niepewna motywacja (miód pitny), Podbrzeże na planie z 1836 r. i przedłużenie ok. 1884 r. zgodne z M1; EN „on the site of a medieval road” oddaje już miejsce, a nie „wzdłuż drogi”."
+  },
+  {
+   "ref": "streets:mirkowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak jakichkolwiek dowodów; panel PL/EN/DE uczciwie podaje nieustalone pochodzenie i datę oraz ostrzega, że 7-metrowy odcinek może należeć do sąsiedniej gminy."
+  },
+  {
+   "ref": "streets:mokra",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa odczytana tylko ze słowa „mokry”, artykułu W1 o Bieżanowie słusznie nie użyto; DE ma teraz „feucht, sumpfig” zamiast „durchnässt”."
+  },
+  {
+   "ref": "streets:mosieznicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Koniec lat dwudziestych, Piaski Boczna do 1951 r. i „prawdopodobnie nie ma związku z realiami” zgodne z M1; EN i DE zachowują to zastrzeżenie."
+  },
+  {
+   "ref": "streets:murowana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, związek z „Krowodrzą murowaną” i wydzielenie Żabińca zgodne z M1; lata trzydzieste odniesiono poprawnie do linii kolejowej, także w EN i DE."
+  },
+  {
+   "ref": "streets:mydlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata trzydzieste, J. Dekerta Boczna i zmiana w 1951 r. zgodne z M1; „prawdopodobnie” przy fabryce Śmiechowskiego zachowano we wszystkich językach."
+  },
+  {
+   "ref": "streets:mlodziezy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu, więc „odczytane z nazwy” i nieustalona data są właściwe; DE ma teraz „die junge Generation”, a szereg w EN ujęto poprawnie w nawiasie."
+  },
+  {
+   "ref": "streets:mlynska_boczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 18.06.1997 zmienia ul. Żarnową na Młyńską Boczną, i tak jest w tekście oraz na osi; hasła M1 o ul. Bocznej na Zakrzówku nie użyto."
+  },
+  {
+   "ref": "streets:na_bloniach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w latach dwudziestych, nazwa z 1928 r. i położenie na obrzeżu Błoń zgodne z M1; EN i DE podają te same fakty."
+  },
+  {
+   "ref": "streets:na_dolach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata dwudzieste, wzmianka z 1927 r., przedłużenia 1928 i 1966 oraz związek z topografią zgodne z M1; nagłówek podaje zakres, nie rok źródła."
+  },
+  {
+   "ref": "streets:na_groblach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Groble na planie z 1836 r., Portowa i Plac przy Groblach (1880), nazwa z 1881 r. i połączenie z 1895 r. zgodne z M1; drugą połowę XIX w. zapisano już jako 1851–1900."
+  },
+  {
+   "ref": "streets:na_grzadkach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu, tekst jest odczytaniem słowa „grządka”; literal EN „Garden Beds” usuwa dwuznaczność „Beds”."
+  },
+  {
+   "ref": "streets:na_obrydki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 10.01.1996 zgodna z B1, a tekst PL/EN/DE podaje już dawną nazwę Gołkowicka; pochodzenie wyrazu „Obrydki” uczciwie zostawiono jako nieustalone."
+  },
+  {
+   "ref": "streets:na_wyrebe",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 7.07.1999, Dzielnica IV i przecznica ul. Okrężnej zgodne z B1; znaczenie „wyręba” i literal „To the Clearing”/„Zur Rodung” poprawne."
+  },
+  {
+   "ref": "streets:na_zakolu_wisly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 26.03.2003, Dzielnica XIII i przecznica ul. Nowohuckiej zgodne z B1; artykułu W1 o Dąbiu nie użyto, a sens „zakola” oddano poprawnie w EN i DE."
+  },
+  {
+   "ref": "streets:na_zaleczu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Czyżyńska z 1912 r. i zmiana w latach pięćdziesiątych zgodne z M1; nagłówek „Nazwa z lat 1950–1959” zgadza się z osią, a EN ma naturalne „in the 1950s”."
+  },
+  {
+   "ref": "streets:na_zboczu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 10.01.1996, Dzielnica XV i przecznica ul. Wawelskiej zgodne z B1; objaśnienie „zbocze” jest samym odczytaniem słowa."
+  },
+  {
+   "ref": "streets:na_zjezdzie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Budowa i nazwanie w latach trzydziestych, zjazd z wiaduktu Trzeciego Mostu i zniknięcie części składów solnych zgodne z M1; nagłówek 1930–1939 i EN „in the 1930s” poprawione."
+  },
+  {
+   "ref": "streets:na_lakach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Łąkowa z końca lat trzydziestych i zmiana ok. 1952 r. zgodne z M1; nagłówek „z ok. 1952 r.” zgadza się z osią, a EN ma „in the late 1930s”."
+  },
+  {
+   "ref": "streets:nad_fosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. J. Hempla uchwałą z 14.06.1991 zgodna z B1; znaczenie „fosy” to odczytanie słowa, bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:nadwislanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie i nazwa ok. 1830–1840 oraz położenie nad brzegiem Wisły zgodne z M1; nagłówek „z lat 1830–1840” nie przeczy już osi."
+  },
+  {
+   "ref": "streets:napoleona_cybulskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Garncarska Boczna, rok 1951 i daty 1854–1919 zgodne z M1 i W1; dawną nazwę potwierdza odsyłacz przy ul. Garncarskiej, a EN ma „in the late 1930s”."
+  },
+  {
+   "ref": "streets:nasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 8.05.1992 i odgałęzienie ul. Poręba zgodne z B1; odczytanie zaimka „nasza” oraz „Our”/„Unsere” poprawne."
+  },
+  {
+   "ref": "streets:naukowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 29.06.2016 i Dzielnica VI Bronowice zgodne z B1; „odczytane z nazwy” właściwe, bo uchwała nie podaje powodu nazwania."
+  },
+  {
+   "ref": "streets:nawigacyjna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 20.03.1996, Dzielnica IV i przecznica ul. Jordanowskiej zgodne z B1; objaśnienie nawigacji w EN i DE wierne PL."
+  },
+  {
+   "ref": "streets:nawloci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Data 19.03.2026 i wniosek mieszkańców zgodne z B1 i J1, a stopień wiedzy obniżono do „odczytane z nazwy”; w panelach EN i DE opis drugiego źródła pozostał po polsku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W panelach EN i DE opis źródła 2 jest po polsku: „Uzasadnienie do uchwały nr XLVII/1011/26”, choć tuż nad nim uchwałę przetłumaczono („Resolution No. XLVII/1011/26”, „Beschluss Nr. XLVII/1011/26”). Usterka systemowa: ten sam nieprzetłumaczony opis mają w EN 72 obiekty.",
+     "evidence": "J1 (uzasadnienie do uchwały); ui_objects_audited.json, text.en i text.de, sekcja SOURCES/QUELLEN, poz. 2",
+     "fix": "PL bez zmian. EN: “Explanatory statement to Resolution No. XLVII/1011/26”. DE: „Begründung zum Beschluss Nr. XLVII/1011/26“. Poprawić w szablonie opisu źródła, nie tylko w tym obiekcie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:naleczowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 27.09.1995, Dzielnica X i przecznica ul. Leczniczej zgodne z B1; stopień wiedzy zmieniono na „odczytane z samej nazwy”, bo uchwała nie wspomina Nałęczowa."
+  },
+  {
+   "ref": "streets:niedzwiedziny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poprawia zapis z uchwały z 24.10.1977 „Niedźwiedziany” na „Niedźwiedziny”; tekst i oś oddają to jako poświadczenie i korektę, a nie nadanie w 2001 r."
+  },
+  {
+   "ref": "streets:niepokalanej_marii_panny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Zdanie o pośrednim patronie usunięto i jest karta „Prawdopodobny patron” zgodna z W1; w EN i DE imię na karcie pozostało po polsku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Karta patrona w EN i DE pokazuje polskie określenie „Maryja (Maria z Nazaretu)”, choć tekst niżej używa „Virgin Mary” i „Jungfrau Maria”.",
+     "evidence": "W1: „Maria z Nazaretu […] matka Jezusa Chrystusa”; ui_objects_audited.json: „PROBABLY NAMED AFTER … Maryja (Maria z Nazaretu)”",
+     "fix": "PL: „Maryja (Maria z Nazaretu)” bez zmian. EN: “Mary (Mary of Nazareth)”. DE: „Maria (Maria von Nazaret)“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:niepolomska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, kierunek na Niepołomice i forma Niepołomicka z 1928 r. zgodne z M1; błąd OCR w opisie źródła usunięto („hasło: Niepołomska, ulica”)."
+  },
+  {
+   "ref": "streets:niewiernego_tomasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Hasła M1 i W1 o ul. św. Tomasza słusznie nie użyto, a zdanie o pośrednim patronie zniknęło; apostoł zgodny z W2, lecz jego imię w EN i DE pozostało po polsku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Karta patrona w EN i DE pokazuje polskie „Tomasz Apostoł”, choć nagłówek i tekst niżej mają „Doubting Thomas”, „the apostle Thomas” i „den Apostel Thomas”.",
+     "evidence": "W2: „Tomasz Apostoł […] jeden z 12 apostołów Chrystusa”; ui_objects_audited.json: „PROBABLY NAMED AFTER … Tomasz Apostoł”",
+     "fix": "PL: „Tomasz Apostoł” bez zmian. EN: “Thomas the Apostle”. DE: „Apostel Thomas“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:niwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata dwudzieste, nazwa ok. 1928 r. i dawna nazwa terenowa Niwy zgodne z M1; nagłówek „z ok. 1928 r.” zgadza się z osią."
+  },
+  {
+   "ref": "streets:nizinna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Droga rokadowa 1880–1890, Ojcowska w latach dwudziestych, zmiana w 1951 r. i nizinne położenie nad Białym Prądnikiem zgodne z M1; „lateral road” i „Rochadestraße” oddają termin poprawnie."
+  },
+  {
+   "ref": "streets:nowolipki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; kategorię „Miejsce w Krakowie” zmieniono na „Inne”, więc nie przeczy już komunikatowi „Pochodzenie nieustalone” w PL, EN i DE."
+  },
+  {
+   "ref": "streets:nowy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie ok. połowy XIX w., plac Kupa, Libuszhof i nazwa ok. 1880 r. zgodne z M1; nagłówek „z ok. 1880 r.” zgadza się z osią, a zwyczajowy Plac Żydowski podano bez mylenia z nazwą urzędową."
+  }
+ ]
+}

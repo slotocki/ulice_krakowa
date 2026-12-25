@@ -1,6 +1,11 @@
 # Specyfikacja Techniczna i Plan Wykonawczy: Zasilenie Bazy 2 763 Ulic Krakowa
 **Dokumentacja i Instrukcja Realizacji dla Agenta Kodujacego / Inzyniera Danych**
 
+> [!WARNING]
+> **Status archiwalny specyfikacji (przegląd 2026-10-06 / S00):**
+> Niniejsza specyfikacja opisuje historyczny proces i założenia pierwotnego pipeline (w tym cel „100% kompletności” na sztywnej liczbie 2 763 rekordów, wymuszone wypełnianie pól i automatyczne przypisy).
+> Obowiązującym dokumentem kierunkowym dla projektu jest [PLAN_SANITYZACJI_I_MERYTORYKI.md](../PLAN_SANITYZACJI_I_MERYTORYKI.md) (wersja 2.3+). Wszelkie sprzeczne dawne wymagania (m.in. sztywne limity, domyślne źródła Supranowicz, brak obsługi braków danych) zostały uchylone na rzecz rzetelnego modelu dowodowego i niezależnych recenzji.
+
 ---
 
 ## 1. Cel i Zakres Projektu

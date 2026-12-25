@@ -1,0 +1,866 @@
+{
+ "batch": "D038",
+ "items": [
+  {
+   "ref": "streets:krolewska",
+   "decision": "corrected",
+   "reason": "Tekst pomijał jedyny udokumentowany fakt o pochodzeniu nazwy (dawna nazwa sąsiedniej ul. Lea), projekty z 1913 r. i motyw nazwy 18 Stycznia; zmiana istniejącej nazwy w 1946 r. to name_changed, a DE literal „Königliche” był formą odmienioną.",
+   "fixed": {
+    "ref": "streets:krolewska",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1991 przemianowano ją na ul. Królewską (dawna nazwa sąsiedniej ul. Lea)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę Królewska nadano w 1991 r.; wcześniej nosiła ją sąsiednia ulica Lea. Pierwsze projekty ulicy pochodzą z 1913 r., ale zaczęto je realizować dopiero po I wojnie światowej: w 1924 r. nowa ulica, nazwana ul. J. Wybickiego, sięgała do ul. Pomorskiej, a później stopniowo ją przedłużano. W 1946 r. otrzymała nazwę 18 Stycznia, od dnia, w którym w 1945 r. od tej strony weszły do Krakowa wojska radzieckie.",
+      "en": "The street was given the name Królewska in 1991; the name had previously belonged to the neighbouring ulica Lea. The first plans for the street date from 1913, but they were not carried out until after the First World War: in 1924 the new street, named ul. J. Wybickiego, reached as far as ul. Pomorska, and it was gradually extended later. In 1946 it was renamed 18 Stycznia (18 January), after the day in 1945 when Soviet troops entered Kraków from this side.",
+      "de": "Den Namen Królewska erhielt die Straße 1991; zuvor hatte ihn die benachbarte ulica Lea getragen. Die ersten Pläne für die Straße stammen von 1913, wurden aber erst nach dem Ersten Weltkrieg umgesetzt: 1924 reichte die neue Straße, ul. J. Wybickiego genannt, bis zur ul. Pomorska, später wurde sie schrittweise verlängert. 1946 wurde sie in 18 Stycznia (18. Januar) umbenannt, nach dem Tag, an dem 1945 sowjetische Truppen von dieser Seite her in Krakau einrückten."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1991 przemianowano ją na ul. Królewską (dawna nazwa sąsiedniej ul. Lea)."
+      },
+      {
+       "id": "M1",
+       "quote": "pierwsze projekty ulicy pochodzą z r. 1913 (DRK 1913)"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1924 nowa ulica, nazwana ul. J. Wybickiego, sięgała do ul. Pomorskiej (DRK 1924)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1946 otrzymała nazwę ul. 18 Stycznia (18 stycznia 1945 r. od tej strony weszły do Krakowa wojska radzieckie)"
+      },
+      {
+       "id": "B1",
+       "quote": "102/ ul. 18-go Stycznia - na ul. Królewską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Royal",
+     "de": "Königlich"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "J. Wybickiego",
+      "precision": "year",
+      "start": 1924,
+      "end": null,
+      "original_label": "w r. 1924 nowa ulica",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1924 nowa ulica, nazwana ul. J. Wybickiego, sięgała do ul. Pomorskiej (DRK 1924)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "J. Wybickiego",
+      "precision": "year",
+      "start": 1924,
+      "end": null,
+      "original_label": "w r. 1924",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1924 nowa ulica, nazwana ul. J. Wybickiego, sięgała do ul. Pomorskiej (DRK 1924)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "18 Stycznia",
+      "precision": "year",
+      "start": 1946,
+      "end": null,
+      "original_label": "W r. 1946",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1946 otrzymała nazwę ul. 18 Stycznia (18 stycznia 1945 r. od tej strony weszły do Krakowa wojska radzieckie)"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Królewska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 102/ ul. 18-go Stycznia - na ul. Królewską"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:krolowej_bony",
+   "decision": "corrected",
+   "reason": "EN i DE powtarzały tytuł („Queen Bona Sforza …, queen of Poland”, „Königin Bona Sforza …, Königin von Polen”), czego nie ma w PL; usunięto powtórzenie i uzupełniono zdanie PL.",
+   "fixed": {
+    "ref": "streets:krolowej_bony",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bona Sforza",
+       "birth": 1494,
+       "death": 1557,
+       "wiki": "W1",
+       "role": {
+        "pl": "królowa Polski i wielka księżna litewska",
+        "en": "Queen of Poland and Grand Duchess of Lithuania",
+        "de": "Königin von Polen und Großfürstin von Litauen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bona Sforza d’Aragona (ur. 2 lutego 1494 w Vigevano, zm. 19 listopada 1557 w Bari) – od 1518 królowa Polski i wielka księżna litewska"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "4/ ul. Królowej Bony /wg Pesel ul. Królowej Bony/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia królową Polski Bonę Sforzę (1494–1557). Nadano ją uchwałą Rady Miasta w 1997 r. ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Bona Sforza (1494–1557), Queen of Poland. It was given to a previously unnamed street by a city council resolution in 1997.",
+      "de": "Der Name erinnert an Bona Sforza (1494–1557), Königin von Polen. Er wurde 1997 durch einen Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "4/ ul. Królowej Bony /wg Pesel ul. Królowej Bony/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Królowej Bony",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 4/ ul. Królowej Bony"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:krolowej_jadwigi",
+   "decision": "corrected",
+   "reason": "Tekst pomijał fakt z hasła M, że w XVIII w., a zapewne i wcześniej, była to główna ulica wsi Zwierzyniec; brakowało cytatu o przywróceniu nazwy w 1948 r. oraz flagi niepewnej daty urodzenia (W1: 1373/1374).",
+   "fixed": {
+    "ref": "streets:krolowej_jadwigi",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jadwiga Andegaweńska",
+       "birth": 1374,
+       "death": 1399,
+       "wiki": "W1",
+       "role": {
+        "pl": "królowa Polski, żona Władysława Jagiełły",
+        "en": "Queen of Poland, wife of Władysław Jagiełło",
+        "de": "Königin von Polen, Ehefrau von Władysław Jagiełło"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384, żona Władysława Jagiełły, współfundatorka i odnowicielka uniwersytetu krakowskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa pamiątkowa. JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, od królowej Jadwigi Andegaweńskiej (1374–1399), żony Władysława Jagiełły, współfundatorki i odnowicielki uniwersytetu krakowskiego. W XVIII w., a zapewne i dużo wcześniej, była to główna ulica wsi Zwierzyniec. Do początków XX w. bezimienna droga do Woli Justowskiej otrzymała obecną nazwę w 1912 r.; w latach 1933–1948 jej część nosiła nazwę Wolska.",
+      "en": "A commemorative name after Queen Jadwiga of Anjou (1374–1399), wife of Władysław Jagiełło and co-founder and restorer of the University of Kraków. In the 18th century, and probably long before, this was the main street of the village of Zwierzyniec. The road to Wola Justowska, nameless until the early 20th century, received its present name in 1912; from 1933 to 1948 part of it was called Wolska.",
+      "de": "Ein Gedenkname nach Königin Hedwig von Anjou (1374–1399), der Ehefrau von Władysław Jagiełło, Mitstifterin und Erneuerin der Krakauer Universität. Im 18. Jahrhundert und wohl schon viel früher war dies die Hauptstraße des Dorfes Zwierzyniec. Der bis Anfang des 20. Jahrhunderts namenlose Weg nach Wola Justowska erhielt seinen heutigen Namen 1912; von 1933 bis 1948 hieß ein Teil davon Wolska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384, żona Władysława Jagiełły, współfundatorka i odnowicielka uniwersytetu krakowskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "W XVIII w. (P 1785), a zapewne i dużo wcześniej, była to główna ulica wsi Zwierzyniec. Bezimienna do początków XX w. droga do Woli Justowskiej otrzymała obecną Ilazwę w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1933 część jej (od Królowej Jadwigi ul. Piastowskiej w kierunku Woli Justowskiej) przemianowano na ul. Wolską. Poprzednią nazwę przywrócono w r. 1948."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Królowej Jadwigi",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna do początków XX w. droga do Woli Justowskiej otrzymała obecną Ilazwę w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ]
+   }
+  },
+  {
+   "ref": "streets:krolowka",
+   "decision": "accepted",
+   "reason": "Sam akt z 1998 r. nie podaje pochodzenia nazwy, hasła M brak, a mikrotoponimu nie da się uczciwie odczytać; unknown/none i jedno zdarzenie act_adopted są właściwe."
+  },
+  {
+   "ref": "streets:krotka",
+   "decision": "corrected",
+   "reason": "Tekst i zdarzenia pomijały wcześniejsze dzieje z hasła M (hipotetyczny zapis z 1519 r. i przejście „Między budynkami” z 1744 r.); DE literal „Kurze” był formą odmienioną.",
+   "fixed": {
+    "ref": "streets:krotka",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "jej wygląd (uliczka jest rzeczywiście kr6tka) w pełni tej nazwie odpowiada"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odpowiada wyglądowi uliczki, która rzeczywiście jest krótka. Pod tą nazwą po raz pierwszy odnotowano ją w 1880 r. Na planie z 1744 r. istnieje w tym miejscu wąskie przejście oznaczone „Między budynkami”. Być może właśnie tej uliczki dotyczył też zapis z 1519 r. o domu przy miejskiej uliczce na ul. św. Walentego (dzisiejszej św. Filipa).",
+      "en": "The name matches the appearance of the lane, which is indeed short. It was first recorded under this name in 1880. A plan of 1744 shows a narrow passage here marked “Między budynkami” (“between the buildings”). A record of 1519 about a house beside a town lane in ul. św. Walentego (today’s św. Filipa) may also refer to this lane.",
+      "de": "Der Name entspricht dem Aussehen der Gasse, die tatsächlich kurz ist. Unter diesem Namen ist sie erstmals 1880 verzeichnet. Ein Plan von 1744 zeigt an dieser Stelle einen schmalen Durchgang mit der Bezeichnung „Między budynkami“ („zwischen den Gebäuden“). Möglicherweise bezieht sich auch ein Eintrag von 1519 über ein Haus an einer städtischen Gasse in der ul. św. Walentego (der heutigen św. Filipa) auf diese Gasse."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako ulica pod obecną nazwą notowana jest po raz pierwszy w W 1880 i DRK 1881, zaś jej wygląd (uliczka jest rzeczywiście kr6tka) w pełni tej nazwie odpowiada"
+      },
+      {
+       "id": "M1",
+       "quote": "Być może właśnie tej uliczki dotyczył zapis z r. 1519: Domum iuxta viculum civitatis in platea s. Valentini 1519 DKlep 67 (ul. św. Walentego to dzisiejsza ul. św. Filipa)."
+      },
+      {
+       "id": "M1",
+       "quote": "P 1744 istnieje w tym miejscu wąskie przejście oznaczone Między budynkami"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Short",
+     "de": "Kurz"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Między budynkami",
+      "precision": "year",
+      "start": 1744,
+      "end": null,
+      "original_label": "P 1744",
+      "ev": {
+       "id": "M1",
+       "quote": "P 1744 istnieje w tym miejscu wąskie przejście oznaczone Między budynkami"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Krótka",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "po raz pierwszy w W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Jako ulica pod obecną nazwą notowana jest po raz pierwszy w W 1880 i DRK 1881, zaś jej wygląd (uliczka jest rzeczywiście kr6tka) w pełni tej nazwie odpowiada"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiazat_czartoryskich",
+   "decision": "corrected",
+   "reason": "Istnieje akt nadania z 2006 r. z pełną nazwą, więc etymologia ma basis document, a tekst powinien podać rok nadania i położenie z aktu; nazwa rodu to people_group, nie person.",
+   "fixed": {
+    "ref": "streets:ksiazat_czartoryskich",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę zaułek Książąt Czartoryskich /wg PESEL zaułek Książąt Czartoryskich/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do rodu książąt Czartoryskich. Nadano ją uchwałą Rady Miasta w 2006 r. zaułkowi pomiędzy Bramą Floriańską a Arsenałem.",
+      "en": "The name refers to the princely Czartoryski family. It was given by a city council resolution in 2006 to the lane between St. Florian’s Gate and the Arsenal.",
+      "de": "Der Name bezieht sich auf das Fürstengeschlecht Czartoryski. Er wurde 2006 durch einen Beschluss des Stadtrats der Gasse zwischen dem Florianstor und dem Arsenal verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1255/06 z dnia 2006-10-11, § 1: 1. Nadaje się nazwę zaułek Książąt Czartoryskich"
+      },
+      {
+       "id": "B1",
+       "quote": "pomiędzy Bramą Floriańską a Arsenałem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaułek Książąt Czartoryskich",
+      "precision": "day",
+      "start": "2006-10-11",
+      "end": null,
+      "original_label": "2006-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1255/06 z dnia 2006-10-11, § 1: 1. Nadaje się nazwę zaułek Książąt Czartoryskich"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_adolfa_chojnackiego",
+   "decision": "accepted",
+   "reason": "Akt i uzasadnienie z 2018 r. wskazują ks. Adolfa Chojnackiego, a W1 dotyczy duchownego o tym imieniu i nazwisku; daty, rola, zdarzenie i tłumaczenia są zgodne z cytatami."
+  },
+  {
+   "ref": "streets:ksiedza_adolfa_zagrodzkiego",
+   "decision": "accepted",
+   "reason": "Akt z 1998 r. podaje pełną nazwę; brak biogramu w dowodach oznaczono prawidłowo, bez dopisywania faktów ze starego opisu."
+  },
+  {
+   "ref": "streets:ksiedza_biskupa_wladyslawa_bandurskiego",
+   "decision": "corrected",
+   "reason": "Tekst pomijał istotę aktu z 1990 r.: zmianę na tradycyjną, historyczną nazwę ulicy.",
+   "fixed": {
+    "ref": "streets:ksiedza_biskupa_wladyslawa_bandurskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Bandurski",
+       "birth": 1863,
+       "death": 1932,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny rzymskokatolicki, biskup pomocniczy archidiecezji lwowskiej i wileńskiej",
+        "en": "Polish Roman Catholic priest, auxiliary bishop of the archdioceses of Lviv and Vilnius",
+        "de": "polnischer römisch-katholischer Geistlicher, Weihbischof der Erzdiözesen Lemberg und Wilna"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Władysław Bandurski (ur. 25 maja 1863 w Sokalu, zm. 6 marca 1932 w Wilnie) – polski duchowny rzymskokatolicki, doktor, biskup pomocniczy archidiecezji lwowskiej i archidiecezji wileńskiej, honorowy kapelan Legionów Polskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia biskupa Władysława Bandurskiego (1863–1932), duchownego rzymskokatolickiego i honorowego kapelana Legionów Polskich. Obowiązuje na mocy uchwały Rady Miasta z 1990 r., którą zmieniono nazwy ulic na ich tradycyjne, historyczne nazwy; zastąpiła wtedy nazwę Feliksa Kona.",
+      "en": "The name commemorates Bishop Władysław Bandurski (1863–1932), a Roman Catholic clergyman and honorary chaplain of the Polish Legions. It was introduced by a 1990 city council resolution that changed street names to their traditional, historical ones, and replaced the name Feliksa Kona.",
+      "de": "Der Name erinnert an Bischof Władysław Bandurski (1863–1932), einen römisch-katholischen Geistlichen und Ehrenkaplan der Polnischen Legionen. Er geht auf einen Stadtratsbeschluss von 1990 zurück, mit dem Straßen ihre traditionellen, historischen Namen erhielten, und löste den Namen Feliksa Kona ab."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Bpa Władysława Bandurskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_ferdynanda_machaya",
+   "decision": "corrected",
+   "reason": "DE „Pfarrer” dodaje urząd proboszcza, którego nie ma w dowodach, a EN pomijał określenie duchownego katolickiego; tytuł W1 z datami w nawiasie wskazuje na istnienie homonimu, więc potrzebna flaga homonym_risk.",
+   "fixed": {
+    "ref": "streets:ksiedza_ferdynanda_machaya",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ferdynand Machay",
+       "birth": 1889,
+       "death": 1967,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny katolicki, infułat, teolog i polityk okresu II RP",
+        "en": "Polish Catholic priest, prelate, theologian and politician of the Second Polish Republic",
+        "de": "polnischer katholischer Geistlicher, Infulat, Theologe und Politiker der Zweiten Polnischen Republik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ferdynand Machay (ur. 4 maja 1889 w Jabłonce na Orawie, zm. 31 lipca 1967 w Krakowie) – polski duchowny katolicki, infułat, teolog i polityk okresu II RP"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Ferdynanda Machaya (1889–1967), duchownego katolickiego, infułata, teologa i polityka okresu II RP. W 1991 r. zastąpiła dotychczasową nazwę ul. Róży Luksemburg.",
+      "en": "The name commemorates Father Ferdynand Machay (1889–1967), a Catholic priest, prelate, theologian and politician of the Second Polish Republic. In 1991 it replaced the previous name, ul. Róży Luksemburg.",
+      "de": "Der Name erinnert an Ferdynand Machay (1889–1967), einen katholischen Geistlichen, Infulaten, Theologen und Politiker der Zweiten Polnischen Republik. 1991 ersetzte er den bisherigen Namen ul. Róży Luksemburg."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Ferdynanda Machaya",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Tytuł artykułu W1 zawiera daty życia, co sugeruje istnienie innej osoby o tym imieniu i nazwisku; przyjęto jedynego kandydata z dowodów."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_blachnickiego",
+   "decision": "corrected",
+   "reason": "DE „Pfarrer” to nieudokumentowany urząd proboszcza, skróty PPR i PPS zostały nierozwinięte, a w EN i DE zabrakło wieku („XX w.”); tekst pomijał też uwięzienie patrona w Oświęcimiu.",
+   "fixed": {
+    "ref": "streets:ksiedza_franciszka_blachnickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Blachnicki",
+       "birth": 1921,
+       "death": 1987,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny rzymskokatolicki, wykładowca KUL, założyciel Ruchu Światło-Życie",
+        "en": "Polish Roman Catholic priest, lecturer at the Catholic University of Lublin, founder of the Light-Life Movement",
+        "de": "polnischer römisch-katholischer Priester, Dozent an der Katholischen Universität Lublin, Gründer der Bewegung Licht-Leben"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika."
+        },
+        {
+         "id": "W1",
+         "quote": "polski duchowny rzymskokatolicki, wykładowca Katolickiego Uniwersytetu Lubelskiego, organizator Krucjaty Wstrzemięźliwości, założyciel Ruchu Światło-Życie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika."
+      },
+      {
+       "id": "B1",
+       "quote": "36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Franciszka Blachnickiego (1921–1987), pochodzącego z Rybnika więźnia Oświęcimia, wykładowcę KUL i inicjatora ruchu oazowego w Polsce. Ulica, wytyczona pod koniec lat czterdziestych XX w. w związku z budową osiedla, nosiła wspólną z nim nazwę 15 Grudnia, od daty kongresu zjednoczeniowego PPR i PPS w 1948 r. Obecną nazwę otrzymała w 1991 r.",
+      "en": "The name commemorates Father Franciszek Blachnicki (1921–1987) from Rybnik, a prisoner of Auschwitz, lecturer at the Catholic University of Lublin and initiator of the oasis movement in Poland. The street, laid out in the late forties of the 20th century in connection with the building of a housing estate, shared with it the name 15 Grudnia (15 December), after the date of the 1948 unification congress of the Polish Workers’ Party and the Polish Socialist Party. It received its present name in 1991.",
+      "de": "Der Name erinnert an den Priester Franciszek Blachnicki (1921–1987) aus Rybnik, Häftling in Auschwitz, Dozent an der Katholischen Universität Lublin und Initiator der Oasenbewegung in Polen. Die Straße wurde Ende der Vierzigerjahre des 20. Jahrhunderts im Zusammenhang mit dem Bau einer Wohnsiedlung angelegt und trug wie diese den Namen 15 Grudnia (15. Dezember), nach dem Datum des Vereinigungskongresses der Polnischen Arbeiterpartei und der Polnischen Sozialistischen Partei im Jahr 1948. Ihren heutigen Namen erhielt sie 1991."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po II wojnie światowej, pod koniec lat czterdziestych, w związku z budową nowego osiedla mieszkaniowego, z którym nosiła wspólną nazwę ul. 15 Grudnia (data kongresu zjednoczeniowego PPR i PPS w 1948 r.)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1991. Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika. W czasie wojny więzień Oświęcimia"
+      },
+      {
+       "id": "M1",
+       "quote": "Pracownik KUL, inicjator ruchu oazowego w Polsce"
+      },
+      {
+       "id": "B1",
+       "quote": "36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "15 Grudnia",
+      "precision": "range",
+      "start": 1947,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po II wojnie światowej, pod koniec lat czterdziestych, w związku z budową nowego osiedla mieszkaniowego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Ks. Franciszka Blachnickiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_maja",
+   "decision": "accepted",
+   "reason": "Akt z 2000 r. wskazuje księdza Franciszka Maja; artykuł W1 o rolniku i pośle słusznie odrzucono, a brak biogramu oznaczono flagą."
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_trockiego",
+   "decision": "corrected",
+   "reason": "Określenie „dotychczasowa/former/bisherige ul. Franciszka Sapalskiego” sugeruje zniknięcie całej ulicy, a akt przemianował tylko jej początkowy odcinek od ul. Skotnickiej.",
+   "fixed": {
+    "ref": "streets:ksiedza_franciszka_trockiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Trocki",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na nazwę ul. Księdza Franciszka Trockiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia księdza Franciszka Trockiego. Nadano ją uchwałą Rady Miasta w 2008 r. początkowemu odcinkowi ul. Franciszka Sapalskiego, biegnącemu od ul. Skotnickiej.",
+      "en": "The name commemorates the priest Franciszek Trocki. It was given by a city council resolution in 2008 to the initial section of ul. Franciszka Sapalskiego, starting from ul. Skotnicka.",
+      "de": "Der Name erinnert an den Priester Franciszek Trocki. Er wurde 2008 durch einen Beschluss des Stadtrats dem Anfangsabschnitt der ul. Franciszka Sapalskiego verliehen, der von der ul. Skotnicka ausgeht."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nazwę początkowego odcinka ul. Franciszka Sapalskiego biegnącego od ul. Skotnickiej"
+      },
+      {
+       "id": "B1",
+       "quote": "na nazwę ul. Księdza Franciszka Trockiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Franciszka Trockiego",
+      "precision": "day",
+      "start": "2008-10-08",
+      "end": null,
+      "original_label": "2008-10-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LIII/680/08 z dnia 2008-10-08, § 1: 2. Zmienia się, w Dzielnicy VIII Dębniki nazwę początkowego odcinka ul. Franciszka Sapalskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Akt dotyczy tylko początkowego odcinka ul. Franciszka Sapalskiego; cytat zdarzenia nie zawiera nowej nazwy z powodu limitu długości, nazwa jest w cytacie patrona."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+   "decision": "corrected",
+   "reason": "DE „Pfarrer” dodaje urząd proboszcza, którego nie ma w dowodach, a EN „the IV Prądnik Biały district council” i „the nameless roundabout” są nienaturalne.",
+   "fixed": {
+    "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Grzegorz Gerwazy Gorczycki",
+       "birth": 1665,
+       "death": 1734,
+       "wiki": "W1",
+       "role": {
+        "pl": "duchowny katolicki, kompozytor i kapelmistrz",
+        "en": "Catholic priest, composer and music director (Kapellmeister)",
+        "de": "katholischer Geistlicher, Komponist und Kapellmeister"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ks. Grzegorz Gerwazy Gorczycki, właściwie Grzegorz Gorczyca (ur. ok. 1665–1667 w Rozbarku k. Bytomia, zm. 30 kwietnia 1734 w Krakowie) – duchowny katolicki, kompozytor i kapelmistrz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Księdza Grzegorza Gerwazego Gorczyckiego dla bezimiennego ronda"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Grzegorza Gerwazego Gorczyckiego (ur. ok. 1665–1667, zm. 1734), kompozytora i kapelmistrza. Nazwę nadano w 2024 r. bezimiennemu rondu na wniosek Rady Dzielnicy IV Prądnik Biały.",
+      "en": "The name commemorates Father Grzegorz Gerwazy Gorczycki (born c. 1665–1667, died 1734), a composer and music director. It was given in 2024 to a previously unnamed roundabout at the request of the council of District IV Prądnik Biały.",
+      "de": "Der Name erinnert an den Priester Grzegorz Gerwazy Gorczycki (geboren um 1665–1667, gestorben 1734), einen Komponisten und Kapellmeister. Er wurde 2024 auf Antrag des Rates des Stadtbezirks IV Prądnik Biały einem bis dahin namenlosen Kreisverkehr verliehen."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o nazwanie bezimiennego ronda imieniem Księdza Grzegorza Gerwazego Gorczyckiego wystąpiła Rada Dzielnicy IV Prądnik Biały"
+      },
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Księdza Grzegorza Gerwazego Gorczyckiego dla bezimiennego ronda"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Księdza Grzegorza Gerwazego Gorczyckiego",
+      "precision": "day",
+      "start": "2024-03-06",
+      "end": null,
+      "original_label": "2024-03-06",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXXIX/3573/24 z dnia 2024-03-06, § 1: Nadaje się nazwę Rondo Księdza Grzegorza Gerwazego Gorczyckiego"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ]
+   }
+  },
+  {
+   "ref": "streets:ksiedza_ignacego_jana_skorupki",
+   "decision": "corrected",
+   "reason": "Tekst pomijał poprzednią nazwę (Klaudiusza Łazowskiego) i to, że akt z 1990 r. zmieniał nazwy na tradycyjne, historyczne; DE „Pfarrer” to nieudokumentowany urząd proboszcza.",
+   "fixed": {
+    "ref": "streets:ksiedza_ignacego_jana_skorupki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ignacy Jan Skorupka",
+       "birth": 1893,
+       "death": 1920,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski ksiądz katolicki, kapelan Wojska Polskiego",
+        "en": "Polish Catholic priest, chaplain of the Polish Army",
+        "de": "polnischer katholischer Priester, Feldkaplan der polnischen Armee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ignacy Jan Skorupka herbu Ślepowron (ur. 31 lipca 1893 w Warszawie, zm. 14 sierpnia 1920 pod Ossowem) – polski ksiądz katolicki, kapelan Wojska Polskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B2",
+       "quote": "zapis „na ul. ks. Ignacego Jana Skorupki.”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Ignacego Jana Skorupkę (1893–1920), kapelana Wojska Polskiego. Uchwałą z 1990 r., którą zmieniono nazwy ulic na ich tradycyjne, historyczne nazwy, ul. Klaudiusza Łazowskiego przemianowano na Ks. Józefa Ignacego Skorupki; w 2002 r. poprawiono brzmienie na ks. Ignacego Jana Skorupki.",
+      "en": "The name commemorates Father Ignacy Jan Skorupka (1893–1920), a chaplain of the Polish Army. A 1990 resolution that changed street names to their traditional, historical ones renamed ul. Klaudiusza Łazowskiego as Ks. Józefa Ignacego Skorupki; in 2002 the wording was corrected to ks. Ignacego Jana Skorupki.",
+      "de": "Der Name erinnert an den Priester Ignacy Jan Skorupka (1893–1920), Feldkaplan der polnischen Armee. Durch einen Beschluss von 1990, mit dem Straßen ihre traditionellen, historischen Namen erhielten, wurde die ul. Klaudiusza Łazowskiego in Ks. Józefa Ignacego Skorupki umbenannt; 2002 wurde der Wortlaut zu ks. Ignacego Jana Skorupki berichtigt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 20/ ul. Klaudiusza Łazowskiego na ul. Ks. Józefa Ignacego Skorupki."
+      },
+      {
+       "id": "B2",
+       "quote": "2002-10-09, § 1: 3. Dokonuje się następujących zmian: 3/ w uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. w sprawie zmiany nazw ulic, placów i mostów, wprowadza się § 1 ust.1 pkt 20, w miejsce zapisu „na ul. Ks. Józefa Ignacego Skorupki.” – zapis „na ul. ks. Ignacego Jana Skorupki"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Józefa Ignacego Skorupki",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 20/ ul. Klaudiusza Łazowskiego na ul. Ks. Józefa Ignacego Skorupki."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ks. Ignacego Jana Skorupki",
+      "precision": "day",
+      "start": "2002-10-09",
+      "end": null,
+      "original_label": "2002-10-09",
+      "ev": {
+       "id": "B2",
+       "quote": "2002-10-09, § 1: 3. Dokonuje się następujących zmian: 3/ w uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. w sprawie zmiany nazw ulic, placów i mostów, wprowadza się § 1 ust.1 pkt 20, w miejsce zapisu „na ul. Ks. Józefa Ignacego Skorupki.” – zapis „na ul. ks. Ignacego Jana Skorupki"
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

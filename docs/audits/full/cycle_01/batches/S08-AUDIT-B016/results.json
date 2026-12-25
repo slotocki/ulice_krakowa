@@ -1,0 +1,788 @@
+{
+ "batch": "S08-AUDIT-B016",
+ "objects": [
+  {
+   "ref": "streets:jana_aleksandra_gorczyna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano uchwałę z 18.09.1996 (nadanie nazwy ulicy bez nazwy, Dz. X) i biogram W1: „ok. 1618” i „po 1695” oddane w PL/EN/DE jako przybliżone, zawody zgodne."
+  },
+  {
+   "ref": "streets:jana_anioly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 27.08.2020 i jej uzasadnienie wprost wskazują Jana Aniołę (1908–1997), rektora AGH; przecznica Krzyżańskiego, daty i rola zgodne we wszystkich językach."
+  },
+  {
+   "ref": "streets:jana_brozka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, więc name_only uczciwe; lata 1585–1652, matematyk, astronom i rektor Akademii Krakowskiej zgodne z W1, a W2 potwierdza jedynie położenie ulicy."
+  },
+  {
+   "ref": "streets:jana_brzechwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola poety i adwokata oraz lata w tekście zgodne z W1; na karcie rok śmierci błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1898 – ok. 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 2 lipca 1966 w Warszawie”",
+     "fix": "Daty na karcie (PL/EN/DE): „1898 – 1966”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_buszka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 18.09.1996 (przecznica Piastowskiej) i W1, które samo wspomina ulicę na terenie Miasteczka AGH, zgadzają się z datami 1906–1985, funkcją w „Żaczku” i przydomkiem."
+  },
+  {
+   "ref": "streets:jana_bulhaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok urodzenia 1876 jest w W1 pewny (niepewny tylko dzień), śmierć 1950; określenie „filozof i teoretyk fotografii” przeniesione wiernie, status name_only właściwy."
+  },
+  {
+   "ref": "streets:jana_chryzostoma_paska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Ok. 1636” ma oparcie w W1 („ur. ok. 1636”), śmierć 1701 pewna; marszałek sejmiku, komornik i pamiętnikarz zgodne z biogramem."
+  },
+  {
+   "ref": "streets:jana_dekerta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z hasłem M1: początek XX w., pierwotna nazwa Kraszewskiego, zmiana ok. 1920 i zapis DRK 1921 oddane poprawnie; nagłówek mówi o poświadczeniu w 1921 r., a nie o nadaniu, co jest prawdą."
+  },
+  {
+   "ref": "streets:jana_dlugosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga wzdłuż fortyfikacji z ok. 1824 r., „prawdopodobnie” bezimienna ulica w 1880 r. i nazwa poświadczona w 1900 r. zachowane z zastrzeżeniem; biogram 1415–1480 zgodny z M1 i W1."
+  },
+  {
+   "ref": "streets:jana_gajocha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14.06.1991, poz. 125 (Związku Młodzieży Polskiej na Jana Gajocha) i W1 (1900–1968, Bataliony Chłopskie) zgodne z tekstem; błędna data śmierci ze starego opisu nie przeszła."
+  },
+  {
+   "ref": "streets:jana_grzecha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie zawiera żadnego dowodu; tekst ogranicza się do odczytania imienia i nazwiska, a panel otwarcie mówi o braku biogramu."
+  },
+  {
+   "ref": "streets:jana_gutenberga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14.05.1997 (przecznica Drukarskiej, Dz. VIII) i W1 („ur. ok. 1400”, zm. 1468) zgodne; w EN i DE użyto właściwej formy Johannes."
+  },
+  {
+   "ref": "streets:jana_hallera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1467–1525 oraz niemiecki kupiec, drukarz i wydawca z drukarnią w Krakowie zgodne z W1; brak aktu pokazany jako name_only."
+  },
+  {
+   "ref": "streets:jana_heweliusza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1611–1687, Gdańsk i konstruowanie urządzeń badawczych zgodne z W1; nie przypisano mu narodowości, której cytat nie rozstrzyga."
+  },
+  {
+   "ref": "streets:jana_i_jozefa_kotlarczykow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pokrewieństwo braci i gra Jana w Wiśle wynikają z W1, a brak biogramu Józefa jest jawny; na karcie Jana błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona Jana Kotlarczyka pokazuje „1903 – ok. 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 18 lipca 1966 tamże”",
+     "fix": "Daty na karcie (PL/EN/DE): „1903 – 1966”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_i_jedrzeja_sniadeckich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Wesoła, nazwa z 1909 r.) dotyczy tej samej ulicy; role i daty braci zgodne, a sporny rok śmierci Jędrzeja (M1 drukuje 1858) świadomie pominięto."
+  },
+  {
+   "ref": "streets:jana_izydora_sztaudyngera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne imiona z nazwy ulicy odpowiadają W1 (1904–1970, poeta i fraszkopisarz); tłumaczenie „writer of epigrams / Verfasser von Epigrammen” wierne."
+  },
+  {
+   "ref": "streets:jana_janowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wybór rektora AGH spośród osób z W2 pokazano jako najbardziej prawdopodobny, z ostrzeżeniem o homonimach; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1928 – 1998”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 20 czerwca 1928 w Kielcach”",
+     "fix": "Daty na karcie (PL/EN/DE): „1928 – 1998”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_kaczary",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 27.09.2000 zmienia nazwę odcinka Brogi między Lublańską a Olszecką, co tekst oddaje dokładnie; dorożkarz 1907–1980 i „Zaczarowana dorożka” zgodne z W1."
+  },
+  {
+   "ref": "streets:jana_kantego_andrusikiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 23.04.2008 zastępuje w skorowidzu z 1966 r. zapis Józefa zapisem Jana Kantego; tekst mówi o poprawieniu zapisu, a nie o nowej ulicy, biogram 1815–1850 zgodny z W1."
+  },
+  {
+   "ref": "streets:jana_kantego_federowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 9.07.2014 (łącznik Bunscha i Mochnaniec) oraz funkcja prezydenta Krakowa zgodne; na karcie rok śmierci błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1858 – ok. 1924”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 13 lipca 1924 tamże”",
+     "fix": "Daty na karcie (PL/EN/DE): „1858 – 1924”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_kantego_przyzby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 21.11.2007 (odcinek Sąsiedzka–Zalesie) potwierdza nazwę, lecz nie tożsamość; związku z pseudonimem Lasoty z W2 słusznie nie podano jako faktu."
+  },
+  {
+   "ref": "streets:jana_kasprowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie i nazwanie w 1928 r. na Osiedlu Oficerskim, wśród ulic pisarzy i kompozytorów, oraz lata 1860–1926 przeniesione bez zmian do trzech wersji."
+  },
+  {
+   "ref": "streets:jana_kazimierza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie nazwy jako króla Jana II Kazimierza Wazy i lata panowania 1648–1668 zgodne z W1; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1609 – 1672”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 22 marca 1609 w Krakowie”",
+     "fix": "Daty na karcie (PL/EN/DE): „1609 – 1672”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_kiepury",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tenor i aktor 1902–1966 zgodny z W1, a istnienie Jana Marcina Kiepury z W2 zaznaczono słowem „najprawdopodobniej” i ostrzeżeniem."
+  },
+  {
+   "ref": "streets:jana_kilinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: tekst poprawnie mówi, że nazwa istniała od końca XIX w., a w 1912 r. ją tylko zatwierdzono, lecz nagłówek i oś dziejów przedstawiają 1912 r. jako nadanie nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1912 r.” i zdarzenie „1912 · Nadanie nazwy” przeczą tekstowi tego samego panelu („od początku nosiła obecną nazwę; Rada Miejska oficjalnie zaakceptowała ją w 1912 r.”): w 1912 r. zatwierdzono nazwę istniejącą od XIX w.",
+     "evidence": "M1: „Ulica istniała już pod koniec XIX w. […] i nosiła od początku obecną nazwę. Została ona oficjalnie zaakceptowana przez Radę Miejską w r. 1912 (DRK 1912).”",
+     "fix": "Zdarzenie z 1912 r. nie powinno mieć typu name_assigned; zapisać je jako name_attested (Jana Kilińskiego, 1912), a nagłówek zmienić na: PL „Nazwa poświadczona pod koniec XIX w.”, EN “Name attested in the late 19th century”, DE „Name Ende des 19. Jahrhunderts belegt“. Tekst etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_kochanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga na gruntach Stachowskiego, nazwa zwyczajowa z DRK 1897 i zmiana w 1912 r. oddane poprawnie; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1530 – 1584”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 23 czerwca 1530 w Sycynie”",
+     "fix": "Daty na karcie (PL/EN/DE): „1530 – 1584”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_korepty",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak jakiegokolwiek dowodu w pakiecie; podano wyłącznie osobę odczytaną z nazwy i jawny brak biogramu."
+  },
+  {
+   "ref": "streets:jana_kozietulskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje dwa warianty roku urodzenia (1778 lub 1781), dlatego karta podaje tylko pewne „zm. 1821”; stopień pułkownika i Warszawa zgodne."
+  },
+  {
+   "ref": "streets:jana_kremskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1914–1941 i służba pilota Polskich Sił Powietrznych w Wielkiej Brytanii zgodne z W1; błędnego roku 1943 ze starego opisu nie powtórzono."
+  },
+  {
+   "ref": "streets:jana_krzysztofa_kluka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przyrodnik, rysownik i ksiądz zgodnie z W1; na karcie rok śmierci błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1739 – ok. 1796”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 2 lipca 1796 tamże”",
+     "fix": "Daty na karcie (PL/EN/DE): „1739 – 1796”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_kurczaba",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1907–1969 oraz pisarz, reżyser i dramaturg zgodne z W1; „publicysta” oddany jako journalist/Publizist mieści się w znaczeniu."
+  },
+  {
+   "ref": "streets:jana_lechonia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 8.04.1994 (równoległa do Górnickiego) i współtworzenie Skamandra zgodne; na karcie obie daty życia błędnie oznaczono jako przybliżone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1899 – ok. 1956”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 13 marca 1899 w Warszawie, zm. 8 czerwca 1956 w Nowym Jorku”",
+     "fix": "Daty na karcie (PL/EN/DE): „1899 – 1956”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_maklakiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kompozytor, dyrygent i pedagog 1899–1954 zgodny z W1; brak dokumentu nadania pokazano jako odczytanie z nazwy."
+  },
+  {
+   "ref": "streets:jana_matejki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kolejność nazw z M1 (Targowisko 1744, Targ Zbożowy 1807, Plac Główny 1880, Matejki 1882, nieoficjalnie 1878) oddana poprawnie; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1838 – 1893”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 24 czerwca 1838 w Krakowie”",
+     "fix": "Daty na karcie (PL/EN/DE): „1838 – 1893”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_miodonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 8.05.1996 (przecznica Rutkowskiego, Dz. X) i specjalizacja otolaryngologa zgodne; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1902 – 1963”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 6 marca 1902 w Tarnobrzegu”",
+     "fix": "Daty na karcie (PL/EN/DE): „1902 – 1963”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_mosdorfa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14.05.1997 (przecznica ks. Kurzei, Dz. XV) i W1 zgodne co do lat 1904–1943, OWP, ONR i śmierci w Auschwitz; nazwy organizacji przełożone poprawnie."
+  },
+  {
+   "ref": "streets:jana_muszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia sześciu Janów Muszyńskich, a dokumentu brak, więc pozostawienie patrona nieustalonego i wyraźne „nie ustalono” jest właściwe."
+  },
+  {
+   "ref": "streets:jana_olbrachta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Król panujący 1492–1501 zgodny z W1, niemiecka forma Johann I. Albrecht poprawna; na karcie rok śmierci błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1459 – ok. 1501”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 17 czerwca 1501 w Toruniu”",
+     "fix": "Daty na karcie (PL/EN/DE): „1459 – 1501”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_ostroroga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 podaje czterech Janów Ostrorogów, dlatego nieprzypisanie nazwy pisarzowi politycznemu z W1 i komunikat „nie ustalono” są uczciwe."
+  },
+  {
+   "ref": "streets:jana_palacha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14.06.1991, poz. 104 (L. Swobody na Jana Palacha) i protest przeciw agresji wojsk Układu Warszawskiego z W1 zgodne w trzech językach; lata 1948–1969 poprawne."
+  },
+  {
+   "ref": "streets:jana_pawla_ii",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W pakiecie jest tylko biogram, więc aleję słusznie oznaczono jako name_only; lata 1920–2005 i urząd papieża zgodne z W1."
+  },
+  {
+   "ref": "streets:jana_pietrusinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: bezimienna uliczka, Harcerska od 1926 r., obecna nazwa od 1951 r. i stracenie w Cytadeli oddane poprawnie; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1864 – 1886”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 22 czerwca 1864 w Tomaszowie Mazowieckim”",
+     "fix": "Daty na karcie (PL/EN/DE): „1864 – 1886”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_piwnika_ponurego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14.06.1991, poz. 13 (W. Buczyńskiego na Jana Piwnika „Ponurego”) i biogram cichociemnego zgodne; na karcie rok śmierci błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1912 – ok. 1944”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 16 czerwca 1944 pod Jewłaszami”",
+     "fix": "Daty na karcie (PL/EN/DE): „1912 – 1944”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_sabaly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Imię Jan i przydomek Sabała wskazują Jana Krzeptowskiego z W1 (1809–1894); przewodnik honorowy, muzykant i gawędziarz przełożeni wiernie."
+  },
+  {
+   "ref": "streets:jana_sas_zubrzyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana nazwy w 1991 r. (F. Zubrzyckiego) i korekta przebiegu w 2001 r. rozdzielone prawidłowo; na karcie rok urodzenia błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1860 – 1935”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 25 czerwca 1860 w Tłustem”",
+     "fix": "Daty na karcie (PL/EN/DE): „1860 – 1935”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_sawickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "M1 wskazuje prawnika (1859–1940), a nie taternika z W1, i nadanie nazwy w latach 50. XX w.; usterki dotyczą nagłówka z datą, nazwy trybunału, literówki w haśle i angielskiej frazy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy tekstowi („Ulicę wytyczono i nazwano w latach pięćdziesiątych XX w.”) i osi „1950–1959 · Nadanie nazwy”; dokument podaje dekadę nadania.",
+     "evidence": "M1: „Ulicę wytyczono i nadano jej nazwę w latach pięćdziesiątych XX w. (W 1961).”",
+     "fix": "Nagłówek: PL „Nazwa z lat 50. XX w.”, EN “Name from the 1950s”, DE „Name aus den 1950er-Jahren“. Nagłówek powinien uwzględniać zdarzenia name_assigned o precyzji „range”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Rola i tekst podają „Naczelnego Trybunału Administracyjnego”, powtarzając niedokładność monografii; właściwa nazwa urzędu to Najwyższy Trybunał Administracyjny. Wersje EN i DE („Supreme”, „Oberstes”) są już poprawne.",
+     "evidence": "M1: „prezes Naczelnego Trybunału Administracyjnego”; W2: „Jan Sawicki (1859–1940) – polski prawnik, prezes Najwyższego Trybunału Administracyjnego”",
+     "fix": "Rola PL: „prawnik, prezes Sądu Najwyższego (1919–1922) i Najwyższego Trybunału Administracyjnego (1922–1928)”; w tekście PL: „…i prezesa Najwyższego Trybunału Administracyjnego w latach 1922–1928.” EN i DE roli bez zmian (“Supreme Administrative Tribunal”, „Oberstes Verwaltungstribunal“)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "W wykazie źródeł widoczna literówka OCR w haśle: „s. 145 (hasło: Sawiekiego Jana, ulica)”.",
+     "evidence": "M1, tytuł hasła „Sawiekiego Jana, ulica”; w treści tego samego hasła „JAN SAWICKI (1859-1940)”",
+     "fix": "„s. 145 (hasło: Sawickiego Jana, ulica)” we wszystkich wersjach językowych."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna kalka w EN: “in the fifties of the 20th century”.",
+     "evidence": "M1: „w latach pięćdziesiątych XX w.”",
+     "fix": "EN: “The street was laid out and named in the 1950s.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_smolenia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pedagog z W1 podany jako prawdopodobny patron odczytany z nazwy, bez dokumentu; na karcie obie daty życia błędnie oznaczono jako przybliżone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1945”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „ur. 24 czerwca 1901 w Łysej Górze, zm. 28 czerwca 1945 w Bytomiu”",
+     "fix": "Daty na karcie (PL/EN/DE): „1901 – 1945”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_sobieskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1887, nazwa 1890 i wpływ imienia nadanego II Gimnazjum w 1883 r. przeniesione poprawnie; na karcie rok śmierci króla błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1629 – ok. 1696”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W1: „zm. 17 czerwca 1696 w Wilanowie”",
+     "fix": "Daty na karcie (PL/EN/DE): „1629 – 1696”, bez oznaczenia „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa łapie końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”) tuż przed rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_stanislawa_bystronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Etnograf i socjolog 1892–1964 zgodny z W1, pełne imiona z nazwy wykluczają pomyłkę; brak aktu oznaczony jako name_only."
+  }
+ ]
+}

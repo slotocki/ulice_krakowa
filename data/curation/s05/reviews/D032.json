@@ -1,0 +1,704 @@
+{
+ "batch": "D032",
+ "items": [
+  {
+   "ref": "streets:jozefinska",
+   "decision": "corrected",
+   "reason": "Drugie zdanie PL było niegramatyczne („nazywana… nazwą na cześć”), a rola DE „römischer Kaiser” sugerowała cesarza starożytnego Rzymu.",
+   "fixed": {
+    "ref": "streets:jozefinska",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef II Habsburg",
+       "birth": 1741,
+       "death": 1790,
+       "wiki": "W1",
+       "role": {
+        "pl": "cesarz rzymski",
+        "en": "Holy Roman Emperor",
+        "de": "römisch-deutscher Kaiser"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef II Habsburg (ur. 13 marca 1741 w Wiedniu, zm. 20 lutego 1790 tamże) – cesarz rzymski w latach 1765–1790"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Początkowo określana tylko jako alte post strasse otrzymała - podobnie jak sąsiedni placyk - nazwę ku czci cesarza Józefa II."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono pod koniec XVIII w., w pierwszym okresie rozwoju Podgórza. Początkowo określano ją tylko jako „alte post strasse”, a później – podobnie jak sąsiedni placyk – otrzymała nazwę ku czci cesarza Józefa II.",
+      "en": "The street was laid out at the end of the 18th century, in the first period of Podgórze's development. Initially it was referred to only as “alte post strasse”; later, like the small square next to it, it was named in honour of Emperor Joseph II.",
+      "de": "Die Straße wurde Ende des 18. Jahrhunderts in der ersten Entwicklungsphase von Podgórze angelegt. Anfangs wurde sie nur als „alte post strasse“ bezeichnet; später erhielt sie, wie der kleine Platz daneben, ihren Namen zu Ehren von Kaiser Joseph II."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona pod koniec XVIII w. w pierwszym okresie rozwoju Podgórza."
+      },
+      {
+       "id": "M1",
+       "quote": "Początkowo określana tylko jako alte post strasse otrzymała - podobnie jak sąsiedni placyk - nazwę ku czci cesarza Józefa II."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Józefińska",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona pod koniec XVIII w. w pierwszym okresie rozwoju Podgórza."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie podaje roku nadania nazwy; data wytyczenia tylko w przybliżeniu (koniec XVIII w.)."
+   }
+  },
+  {
+   "ref": "streets:kadecka",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. dotyczy tej ulicy (Dzielnica V), etymologia ostrożnie ograniczona do brzmienia nazwy; W1 słusznie nie użyto jako dowodu patrona."
+  },
+  {
+   "ref": "streets:kadrowki",
+   "decision": "corrected",
+   "reason": "Brak literal dla nazwy znaczącej oraz pominięte wytyczenie ok. 1931 r. i sens dawnej nazwy 6 Sierpnia (data wymarszu), niezrozumiałej w EN/DE.",
+   "fixed": {
+    "ref": "streets:kadrowki",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "I Kompanii Kadrowej Legionów Polskich pod dowództwem J. Piłsudskiego). W r. 1932 Rada Miejska uchwaliła dla niej nazwę ul. Kadrówki."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa Kadrówki nawiązuje do I Kompanii Kadrowej Legionów Polskich, która w 1914 r. wyruszyła na front z sąsiednich Oleandrów. Ulicę wytyczono około 1931 r. i początkowo nazwano 6 Sierpnia, od daty tego wymarszu. W 1932 r. Rada Miejska uchwaliła dla niej nazwę Kadrówki. W 1952 r. przemianowano ją na Biblioteczną, a w 1991 r. przywrócono nazwę Kadrówki.",
+      "en": "The name Kadrówki refers to the 1st Cadre Company of the Polish Legions, which set out for the front from the neighbouring Oleandry in 1914. The street was laid out around 1931 and initially named 6 Sierpnia (6 August), after the date of that departure. In 1932 the city council adopted the name Kadrówki for it. In 1952 it was renamed Biblioteczna, and in 1991 the name Kadrówki was restored.",
+      "de": "Der Name Kadrówki bezieht sich auf die 1. Kaderkompanie der Polnischen Legionen, die 1914 aus dem benachbarten Oleandry an die Front aufbrach. Die Straße wurde um 1931 angelegt und zunächst nach dem Datum dieses Ausmarsches 6 Sierpnia (6. August) genannt. 1932 beschloss der Stadtrat für sie den Namen Kadrówki. 1952 wurde sie in Biblioteczna umbenannt, 1991 wurde der Name Kadrówki wiederhergestellt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "początkowo nazwana ul. 6 Sierpnia (data wymarszu na front w r. 1914 z sąsiednich Oleandrów I Kompanii Kadrowej Legionów Polskich pod dowództwem J. Piłsudskiego)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1932 Rada Miejska uchwaliła dla niej nazwę ul. Kadrówki."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cadre Company",
+     "de": "Kaderkompanie"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "6 Sierpnia",
+      "precision": "circa",
+      "start": 1931,
+      "end": null,
+      "original_label": "Wytyczona około r. 1931",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona około r. 1931 na dawnym terenie istniejącego w l. 1866-1911 bastionu ziemnego"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kadrówki",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "W r. 1932 Rada Miejska uchwaliła dla niej nazwę ul. Kadrówki",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1932 Rada Miejska uchwaliła dla niej nazwę ul. Kadrówki."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Biblioteczna",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 zmieniono nazwę na ul. Biblioteczną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 zmieniono nazwę na ul. Biblioteczną (ulica graniczy z budynkiem Biblioteki Jagiellońskiej), zaś w r. 1991 przywrócono nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Kadrówki",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 7/ ul. Biblioteczną - na ul. Kadrówki."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron: 1. Kompania Kadrowa (grupa), wnioskuje się z dowodu M; nazwa przywrócona w 1991 r."
+   }
+  },
+  {
+   "ref": "streets:kajetana_kozmiana",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. nadaje nazwę tej ulicy w Dzielnicy X, a biogram, daty i rola zgadzają się z W1."
+  },
+  {
+   "ref": "streets:kajetana_stefanowicza",
+   "decision": "corrected",
+   "reason": "Błędy gramatyczne w PL („od imienia i nazwiska Kajetan Stefanowicz”) i DE („geht auf Vor- und Nachname… zurück”); nierozstrzygnięty homonim oceniono prawidłowo.",
+   "fixed": {
+    "ref": "streets:kajetana_stefanowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana w 2012 r., odnosi się do Kajetana Stefanowicza. Nie ustalono, o którą z osób noszących to imię i nazwisko chodzi.",
+      "en": "The name, given in 2012, refers to Kajetan Stefanowicz. It has not been established which of the people bearing this name is meant.",
+      "de": "Der 2012 vergebene Name bezieht sich auf Kajetan Stefanowicz. Es ist nicht geklärt, welche der Personen dieses Namens gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 2. Nadaje się następujące nazwy: - ul. Kajetana Stefanowicza /wg. PESEL ul. Stefanowicza/ położonej w Dzielnicy IV Prądnik Biały"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Kajetana Stefanowicza",
+      "precision": "day",
+      "start": "2012-03-21",
+      "end": null,
+      "original_label": "Uchwała nr XL/530/12 z dnia 2012-03-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 2. Nadaje się następujące nazwy: - ul. Kajetana Stefanowicza /wg. PESEL ul. Stefanowicza/ położonej w Dzielnicy IV Prądnik Biały"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "W Wikipedii są dwie osoby o tym imieniu i nazwisku (strona ujednoznaczniająca); patrona nie ustalono."
+   }
+  },
+  {
+   "ref": "streets:kalwaryjska",
+   "decision": "corrected",
+   "reason": "DE zawierało niepoprawną hybrydę „Izdebnicka-Trakt”, original_label zdarzenia z 1950 r. nie zawierał daty, a tekst nie mówił o przywróceniu nazwy w 1990 r.",
+   "fixed": {
+    "ref": "streets:kalwaryjska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wkrótce uzyskała nazwę ul. Kalwaryjskiej (stanowiła trasę wylotową na południe w kierunku Izdebnika, Kalwarii, Myślenic - i w zamyśle - aż do Wiednia)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Kalwarii, w której kierunku ulica prowadziła jako trasa wylotowa na południe. Ulicę wytyczono w latach 1787–1788; początkowo nazywano ją traktem izdebnickim, a wkrótce Kalwaryjską. W 1950 r. przemianowano ją na ul. Wincentego Pstrowskiego, a w 1990 r. przywrócono dawną nazwę.",
+      "en": "The name comes from Kalwaria, towards which the street led as an exit route to the south. The street was laid out in 1787–1788; at first it was called the Izdebnik road, and soon afterwards Kalwaryjska. In 1950 it was renamed after Wincenty Pstrowski, and in 1990 the former name was restored.",
+      "de": "Der Name geht auf Kalwaria zurück, in dessen Richtung die Straße als Ausfallstraße nach Süden führte. Die Straße wurde 1787–1788 angelegt; anfangs hieß sie Izdebniker Trakt, bald darauf Kalwaryjska. 1950 wurde sie nach Wincenty Pstrowski umbenannt, 1990 erhielt sie ihren früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wkrótce uzyskała nazwę ul. Kalwaryjskiej (stanowiła trasę wylotową na południe w kierunku Izdebnika, Kalwarii, Myślenic - i w zamyśle - aż do Wiednia)."
+      },
+      {
+       "id": "M1",
+       "quote": "Początkowo nazywana tylko traktem izdebnickim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kalwaria",
+     "de": "Kalwaria"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kalwaryjska",
+      "precision": "range",
+      "start": 1787,
+      "end": 1788,
+      "original_label": "w l. 1787-1788",
+      "ev": {
+       "id": "M1",
+       "quote": "Należy do najstarszych ulic Podgórza, wytyczonych we wczesnym okresie powstawania miasta, w l. 1787-1788."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wincentego Pstrowskiego",
+      "precision": "year",
+      "start": 1950,
+      "end": null,
+      "original_label": "do r. 1950",
+      "ev": {
+       "id": "M1",
+       "quote": "Historyczną nazwę ulica zachowała do r. 1950, kiedy to przemianowana została na ul. Wincentego Pstrowskiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Kalwaryjska",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "Uchwała nr VI/50/90 z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 15/ Wincentego Pstrowskiego na ul. Kalwaryjską,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron Wincenty Pstrowski dotyczy tylko dawnej nazwy z lat 1950–1990, nie obecnej."
+   }
+  },
+  {
+   "ref": "streets:kalwinska",
+   "decision": "corrected",
+   "reason": "Nazwę wyprowadzono od niej samej („od przymiotnika kalwińska”) zamiast od formy podstawowej „kalwiński”; akt i zdarzenie są poprawne.",
+   "fixed": {
+    "ref": "streets:kalwinska",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kalwiński” (związany z kalwinizmem).",
+      "en": "The name is derived from the adjective “kalwiński” (Calvinist, relating to Calvinism).",
+      "de": "Der Name ist vom Adjektiv „kalwiński“ (calvinistisch, den Calvinismus betreffend) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Calvinist",
+     "de": "calvinistisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Kalwińska",
+      "precision": "day",
+      "start": "2001-07-11",
+      "end": null,
+      "original_label": "Uchwała nr LXXXIII/742/01 z dnia 2001-07-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/742/01 z dnia 2001-07-11, § 1: 3. Wprowadza się korektę przebiegu ul. Aleksandra Orłowskiego w ramach której: 2/ zmienia się nazwę środkowego odcinka"
+      }
+     }
+    ],
+    "flags": [
+     "segment_of_other_street"
+    ],
+    "note": "Akt zmienia nazwę środkowego odcinka ul. Aleksandra Orłowskiego na Kalwińska; pochodzenie nazwy nie wynika z dowodów."
+   }
+  },
+  {
+   "ref": "streets:kameliowa",
+   "decision": "accepted",
+   "reason": "Akt z 1995 r. dotyczy tej ulicy w Dzielnicy XII, a pochodzenie od kamelii wynika jednoznacznie z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:kameralna",
+   "decision": "corrected",
+   "reason": "Literal „Intimate/Intim” wprowadza w błąd co do sensu słowa „kameralny”, nazwę wyprowadzono od niej samej, a notatka błędnie mówiła o numeracji działek.",
+   "fixed": {
+    "ref": "streets:kameralna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kameralny” (niewielki, zaciszny).",
+      "en": "The name is derived from the adjective “kameralny” (small-scale, cosy).",
+      "de": "Der Name ist vom Adjektiv „kameralny“ (klein, behaglich) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Small and cosy",
+     "de": "Klein und behaglich"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Kameralna",
+      "precision": "day",
+      "start": "2021-11-03",
+      "end": null,
+      "original_label": "Uchwała nr LXXI/1998/21 z dnia 2021-11-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXI/1998/21 z dnia 2021-11-03, § 1: Nadaje się nazwę ul. Kameralna - dla ulicy położonej w Dzielnicy VIII Dębniki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uzasadnienie aktu (J1) mówi o potrzebie numeracji budynków, nie wyjaśnia wyboru nazwy."
+   }
+  },
+  {
+   "ref": "streets:kamieniecka",
+   "decision": "corrected",
+   "reason": "Akt błędnie odrzucono: geometria ulicy w całości leży w Dzielnicy VIII i styka się z ul. Michała Korpala, jak w uchwale, więc brakowało zdarzenia nadania nazwy z 1997 r.",
+   "fixed": {
+    "ref": "streets:kamieniecka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowości Kamieniec.",
+      "en": "The name is derived from the place name Kamieniec.",
+      "de": "Der Name ist vom Ortsnamen Kamieniec abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Kamieniec",
+     "de": "Kamieniec"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Kamieniecka",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5/ ul. Kamieniecka /wg Pesel ul. Kamieniecka/ - położonej w Dzielnicy VIII, przecznicy z ul. Michała Korpala"
+      }
+     }
+    ],
+    "flags": [
+     "gis_district_mismatch"
+    ],
+    "note": "Akt dotyczy tej ulicy: jej geometria leży w granicach Dzielnicy VIII i styka się z ul. Michała Korpala, zgodnie z opisem w akcie; przypisanie do Dzielnicy X w danych GIS jest błędne. Nie wskazano, o którą miejscowość Kamieniec chodzi."
+   }
+  },
+  {
+   "ref": "streets:kamienna",
+   "decision": "accepted",
+   "reason": "Nadanie w 1912 r., wytyczenie 1888–1890, pochodzenie od nawierzchni i zastrzeżenie „być może” przy Fortecznej zgodne z M1."
+  },
+  {
+   "ref": "streets:kanonicza",
+   "decision": "corrected",
+   "reason": "Pominięto najważniejsze średniowieczne poświadczenia nazwy (1401, 1469) oraz oboczne formy Kanonna, Kanonia i Kanowna; zdarzenia zaczynały się dopiero od 1858 r.",
+   "fixed": {
+    "ref": "streets:kanonicza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ponieważ pod koniec XIV w. przenieśli się w ten rejon kanonicy kapituły krakowskiej, dotychczas zamieszkujący na Wawelu, ulicę zaczęto nazywać przecznicą lub ulicą Kanoniczą"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kanoników kapituły krakowskiej, którzy pod koniec XIV w. przenieśli się w ten rejon z Wawelu. W źródłach łacińskich ulica występuje w 1401 r. jako „contrata Canonicorum”, a w 1469 r. pod podwójną nazwą „platea Canonicali seu Castrensi”. Aż do XIX w. używano obocznych form polskich, m.in. Kanonna, Kanonia i Kanowna. Od 1858 r. ulica urzędowo nosiła nazwę Kanonicza.",
+      "en": "The name comes from the canons of the Kraków cathedral chapter, who moved to this area from Wawel at the end of the 14th century. In Latin sources the street appears in 1401 as “contrata Canonicorum” and in 1469 under the double name “platea Canonicali seu Castrensi”. Until the 19th century various Polish forms were in use, including Kanonna, Kanonia and Kanowna. From 1858 the street officially bore the name Kanonicza.",
+      "de": "Der Name geht auf die Domherren des Krakauer Domkapitels zurück, die Ende des 14. Jahrhunderts vom Wawel in diese Gegend zogen. In lateinischen Quellen erscheint die Straße 1401 als „contrata Canonicorum“ und 1469 unter dem Doppelnamen „platea Canonicali seu Castrensi“. Bis ins 19. Jahrhundert waren verschiedene polnische Formen gebräuchlich, darunter Kanonna, Kanonia und Kanowna. Ab 1858 trug die Straße amtlich den Namen Kanonicza."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ponieważ pod koniec XIV w. przenieśli się w ten rejon kanonicy kapituły krakowskiej, dotychczas zamieszkujący na Wawelu, ulicę zaczęto nazywać przecznicą lub ulicą Kanoniczą"
+      },
+      {
+       "id": "M1",
+       "quote": "Urzędowo od r. 1858 ulica nosiła nazwę Kanoniczej"
+      },
+      {
+       "id": "M1",
+       "quote": "In contrata Canonicorum 1401 CdUC I, 22, In platea Canonicali seu Castrensi 1469 CdUC II, 224"
+      },
+      {
+       "id": "M1",
+       "quote": "N azwa nie miała ustalonej polskiej postaci i aż do XIX w. występowała w licznych formach obocznych"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Canons'",
+     "de": "Domherren"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "contrata Canonicorum",
+      "precision": "year",
+      "start": 1401,
+      "end": null,
+      "original_label": "1401",
+      "ev": {
+       "id": "M1",
+       "quote": "początkowo określano ją czasem jeszcze podwójną nazwą: In contrata Canonicorum 1401 CdUC I, 22"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea Canonicali seu Castrensi",
+      "precision": "year",
+      "start": 1469,
+      "end": null,
+      "original_label": "1469",
+      "ev": {
+       "id": "M1",
+       "quote": "In platea Canonicali seu Castrensi 1469 CdUC II, 224"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea Canonicali",
+      "precision": "year",
+      "start": 1529,
+      "end": null,
+      "original_label": "1529",
+      "ev": {
+       "id": "M1",
+       "quote": "in platea Canonicali 1529 LRet 212"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kanonicza",
+      "precision": "year",
+      "start": 1719,
+      "end": null,
+      "original_label": "(1719)",
+      "ev": {
+       "id": "M1",
+       "quote": "ul. Kanonicza (Kanonicza ulica do połowy... wygorzała (1719) RKrak XII, 54)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kanowna",
+      "precision": "year",
+      "start": 1787,
+      "end": null,
+      "original_label": "1787",
+      "ev": {
+       "id": "M1",
+       "quote": "Kanowna (W... ulicy Kanownej 1787 Tomk 155"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kanonna",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "P 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "Kanonna (Ulica przecznia, z Grodzkiej na Kanonną prowadząca XVIII RKrak XXX 103, P 1836)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kanonicza",
+      "precision": "year",
+      "start": 1858,
+      "end": null,
+      "original_label": "Urzędowo od r. 1858 ulica nosiła nazwę Kanoniczej",
+      "ev": {
+       "id": "M1",
+       "quote": "Urzędowo od r. 1858 ulica nosiła nazwę Kanoniczej"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kanonicza",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "i tak oficjalnie jest nazwana w spisie ulic z r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "i tak oficjalnie jest nazwana w spisie ulic z r. 1881 (DRK 1881)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W źródle obok oficjalnej formy występowały warianty Kanoniczna i Kanonna; nie wyrównano rozbieżności."
+   }
+  },
+  {
+   "ref": "streets:kapelanka",
+   "decision": "corrected",
+   "reason": "Literal „Chaplaincy/Kaplanei” oznacza urząd, a nie osadę będącą uposażeniem kapelanów; kategoria powinna być local_place, brakowało też przebudowy i zmiany przebiegu z lat 70. XX w.",
+   "fixed": {
+    "ref": "streets:kapelanka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem istniejącej w tym miejscu osady, będącej ongiś uposażeniem kapelanów katedralnych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia istniejącą tu niegdyś osadę, będącą uposażeniem kapelanów katedralnych. Ulica powstała w latach 1849–1855 z inicjatywy austriackich władz wojskowych jako droga dojazdowa do fortyfikacji budowanych w tym rejonie; nazwę Kapelanka otrzymała w 1912 r. W latach siedemdziesiątych XX w. została przebudowana i nieco zmieniono jej przebieg.",
+      "en": "The name commemorates a settlement that once existed here and was an endowment of the cathedral chaplains. The street was created in 1849–1855 on the initiative of the Austrian military authorities as an access road to fortifications being built in the area; it was given the name Kapelanka in 1912. In the seventies of the 20th century it was rebuilt and its course was slightly altered.",
+      "de": "Der Name erinnert an eine Siedlung, die hier einst bestand und zur Ausstattung der Domkapläne gehörte. Die Straße entstand 1849–1855 auf Veranlassung der österreichischen Militärbehörden als Zufahrtsweg zu den in dieser Gegend errichteten Befestigungen; den Namen Kapelanka erhielt sie 1912. In den siebziger Jahren des 20. Jahrhunderts wurde sie umgebaut und ihr Verlauf leicht verändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem istniejącej w tym miejscu osady, będącej ongiś uposażeniem kapelanów katedralnych"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała za sprawą wojskowych władz austriackich w l. 1849-1855 jako droga dojazdowa do budowanych w tym rejonie fortyfikacji (tzw. szaniec FS 25 nad Wilgą)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych ulica została przebudowana i zmieniono nieco jej przebieg."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chaplains' estate",
+     "de": "Kaplansgut"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kapelanka",
+      "precision": "range",
+      "start": 1849,
+      "end": 1855,
+      "original_label": "w l. 1849-1855",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała za sprawą wojskowych władz austriackich w l. 1849-1855 jako droga dojazdowa do budowanych w tym rejonie fortyfikacji (tzw. szaniec FS 25 nad Wilgą)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kapelanka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Nazwę Kapelanka otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę Kapelanka otrzymała w r. 1912 (Droga przed koszarami konnicy DRK 1912)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Kapelanka",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "W latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych ulica została przebudowana i zmieniono nieco jej przebieg."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od osady, nie od osoby."
+   }
+  },
+  {
+   "ref": "streets:kapucynska",
+   "decision": "accepted",
+   "reason": "Nadanie w 1881 r. i związek z klasztorem i kościołem Kapucynów zgodne z M1; dawna nazwa części Podwala słusznie nie przypisana tej ulicy."
+  },
+  {
+   "ref": "streets:karasiowka",
+   "decision": "accepted",
+   "reason": "Akt z 2004 r. dotyczy tej ulicy w Dzielnicy XVIII, a pochodzenie mikrotoponimu słusznie pozostawiono nieustalone."
+  }
+ ]
+}

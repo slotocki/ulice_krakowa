@@ -1,0 +1,119 @@
+{
+ "batch": "N056",
+ "items": [
+  {
+   "ref": "streets:generala_jana_skrzyneckiego",
+   "reason": "Zgłoszona wielka litera w tytule jest już w kodzie. Przy okazji zamiast „później” podano dekadę z M1 (lata siedemdziesiąte XX w.).",
+   "fixed": {
+    "ref": "streets:generala_jana_skrzyneckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Zygmunt Skrzynecki",
+       "birth": null,
+       "death": 1860,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski wojskowy, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego",
+        "en": "Polish military officer, general of the Polish and Belgian armies, commander-in-chief of the November Uprising",
+        "de": "polnischer Offizier, General der polnischen und belgischen Armee, Oberbefehlshaber des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego"
+        },
+        {
+         "id": "M1",
+         "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jana Zygmunta Skrzyneckiego (ur. 1786 lub 1787, zm. 1860), generała, uczestnika kampanii napoleońskiej i wodza naczelnego powstania listopadowego; po jego upadku przebywał we Francji i Belgii, a ostatnie lata życia spędził w Krakowie. Ulica powstała i otrzymała nazwę około 1920 r. W latach siedemdziesiątych XX w., przy przebudowie węzła drogowego na Matecznym, zlikwidowano jej początkowy odcinek.",
+      "en": "The name commemorates Jan Zygmunt Skrzynecki (born 1786 or 1787, died 1860), a general who took part in the Napoleonic campaign and was commander-in-chief of the November Uprising; after its defeat he lived in France and Belgium, and he spent the last years of his life in Kraków. The street was created and named around 1920. Its initial section was removed in the 1970s during the reconstruction of the Mateczny road junction.",
+      "de": "Der Name erinnert an Jan Zygmunt Skrzynecki (geb. 1786 oder 1787, gest. 1860), einen General, der am napoleonischen Feldzug teilnahm und Oberbefehlshaber des Novemberaufstands war; nach dessen Niederlage lebte er in Frankreich und Belgien, seine letzten Lebensjahre verbrachte er in Krakau. Die Straße entstand um 1920 und erhielt damals ihren Namen. In den 1970er-Jahren wurde beim Umbau des Verkehrsknotens Mateczny ihr Anfangsabschnitt beseitigt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      },
+      {
+       "id": "M1",
+       "quote": "uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym. Po upadku powstania przebywał na emigracji we Francji i w Belgii. Końcowy okres życia spędził w Krakowie."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jana Skrzyneckiego",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "W latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Rok urodzenia: W1 1787, M1 1786; birth puste, obie daty podaje tekst."
+   }
+  }
+ ]
+}

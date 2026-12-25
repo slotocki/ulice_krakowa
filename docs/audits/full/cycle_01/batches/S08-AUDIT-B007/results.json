@@ -1,0 +1,782 @@
+{
+ "batch": "S08-AUDIT-B007",
+ "objects": [
+  {
+   "ref": "streets:chlodna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do odczytania przymiotnika „chłodny”, a Cool/Kühl i oba tłumaczenia mu odpowiadają."
+  },
+  {
+   "ref": "streets:chlopska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Wolę Duchacką i nie dotyczy nazwy, słusznie nieużyte; sprawdzono odczytanie „chłopski” oraz Peasant/Bäuerlich."
+  },
+  {
+   "ref": "streets:ciasna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Bieżanowie nie mówi o ulicy i nie zostało użyte; „wąska” = narrow/eng, bez twierdzeń o terenie."
+  },
+  {
+   "ref": "streets:cicha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie „cicha” zgodne z quiet/ruhig, data uczciwie nieustalona."
+  },
+  {
+   "ref": "streets:cichociemnych_ak",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 § 3 (17.03.1999) zmienia nazwę odcinka ul. Na Załęczu, co zgadza się z tekstem i rokiem 1999; opis cichociemnych (szkolenie w Wielkiej Brytanii i Włoszech, przerzut) zgodny z W1."
+  },
+  {
+   "ref": "streets:cichy_kacik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Czarna Wieś): lata pięćdziesiąte, nazwa w 1956, osiedle i restauracja – wszystko w tekście; hasło „Kącik” z Podgórza słusznie pominięte."
+  },
+  {
+   "ref": "streets:ciechocinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "Nazwa od Ciechocinka zgodna z W1 (woj. kujawsko-pomorskie); akty wspominają ulicę tylko jako punkt odniesienia, więc brak daty jest uczciwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje szczegół „w województwie kujawsko-pomorskim” wzięty z hasła Wikipedii, ale panel nie wymienia żadnego źródła (streets:czorsztynska w analogicznym przypadku je podaje).",
+     "evidence": "W1: „Ciechocinek – miasto w Polsce położone w województwie kujawsko-pomorskim”",
+     "fix": "Dodać do źródeł: „Wikipedia: Ciechocinek”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „The name is formed from the town of Ciechocinek” – kalka; nazwa nie jest „utworzona z miejscowości”, lecz od jej nazwy.",
+     "evidence": "Tekst PL: „Nazwa utworzona od…”; dla porównania poprawnie w streets:czorsztynska: „derived from the name of the village”.",
+     "fix": "EN: “The name is derived from the name of the town of Ciechocinek in the Kuyavian-Pomeranian Voivodeship.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ciekowiec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów; status „pochodzenie nieustalone” jest właściwy, nic nie dopisano."
+  },
+  {
+   "ref": "streets:ciemna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano z pełnym hasłem M1 (Kazimierz): ok. 1533 z zastrzeżeniem historyków, zapis 1807, Pod Kierkowem, Kącik 1912, powrót 1915, Lewkowa od lat dwudziestych – zgodne i odniesione do środkowego odcinka.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „From the twenties of the 20th century” – nienaturalna kalka.",
+     "evidence": "Tekst PL: „Od lat dwudziestych XX w.”",
+     "fix": "EN: “From the 1920s it was called Lewkowa, in memory of Lewko, a Jewish banker to four rulers of Poland.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:cienista",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Bieńczycach nie mówi o nazwie, nieużyte; odczytanie „zacieniona” = shady/schattig poprawne."
+  },
+  {
+   "ref": "streets:ciepla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „ciepła” = warm/warm, bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:cieplownicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona w latach siedemdziesiątych, nazwa 1978, kierunek elektrociepłownia w Łęgu – treść, zdarzenia i nagłówek 1978 zgodne."
+  },
+  {
+   "ref": "streets:ciesielska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów o ulicy; w aktach jest tylko inna ulica (Romana Ciesielskiego), słusznie niepowiązana; odczytanie od „cieśla” poprawne."
+  },
+  {
+   "ref": "streets:cieszynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Krowodrza): nazwa 1912 od Cieszyna, nie kierunkowa, ulica z początku XX w. przy dawnych fortyfikacjach – zgodne z tekstem i osią."
+  },
+  {
+   "ref": "streets:cisowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „cis” zgodne z W1 (iglaste drzewo); yew/Eibe poprawne."
+  },
+  {
+   "ref": "streets:combrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Dwuznaczność „comber” (mięso / zabawa zapustna) pokazana jako nierozstrzygnięta, znaczenie zapustne zgodne z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: „ein Rückenstück vom Fleisch” jest niepoprawne (dosłownie „kawałek grzbietu mięsa”).",
+     "evidence": "Tekst PL: „część tuszy zwierzęcej (mięso z grzbietu)”.",
+     "fix": "DE: „Der Name ist vom Substantiv „comber“ abgeleitet, das entweder das Rückenstück eines geschlachteten Tieres oder ein früheres volkstümliches Fastnachtsvergnügen bezeichnet; es ist nicht geklärt, welche Bedeutung gemeint ist.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:cuplowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, aktach i monografii; „nieustalone” to uczciwy wynik."
+  },
+  {
+   "ref": "streets:cyganska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Podgórzu nie dotyczy tej ulicy (Zwierzyniec) i nie zostało użyte; sens Romani/Roma właściwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Niezgodność rodzaju: przymiotnik „cygańska” objaśniono formą męską „(odnoszący się do Cyganów…)”.",
+     "evidence": "Tekst PL panelu: „przymiotnika „cygańska” (odnoszący się do Cyganów, czyli Romów)”.",
+     "fix": "PL: Nazwa utworzona od przymiotnika „cygańska” (odnosząca się do Cyganów, czyli Romów). EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:cypriana_godebskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia pisarza (1765–1809) i rzeźbiarza (1835–1909); panel nie wybiera żadnego i mówi o tym wprost, akty z 1996–2001 tylko wspominają ulicę."
+  },
+  {
+   "ref": "streets:cypriana_kamila_norwida",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1821–1883 i role zgodne z W1, patron oznaczony jako prawdopodobny z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:cyryla_ratajskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, pkt 13, Dzielnica X) i biogram W1 zgodne z tekstem, rok 1995 poprawny; wadliwy jest tylko znacznik „ok.” na karcie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1875 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+     "evidence": "W1: „ur. 3 marca 1875 w Zalesiu Wielkim, zm. 19 października 1942”",
+     "fix": "Usunąć birth_circa dla tego patrona, aby karta pokazywała: PL/EN/DE „1875 – …” bez „ok.”; w projekcji dodać granicę słowa (\\bca\\.?)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:cystersow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Fabryczna 1912, Cystersów 1926, własność cystersów z Mogiły i nadanie Dąbia w 1348 – zgodne; patronat pośredni właściwy."
+  },
+  {
+   "ref": "streets:czajek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dopełniacz l. mn. od „czajka”, ptak wędrowny według W1; Lapwings/Kiebitze poprawne."
+  },
+  {
+   "ref": "streets:czajna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Akty (2000, 2007) wymieniają ulicę tylko w opisach położenia, bez motywacji; „nieustalone” uczciwe."
+  },
+  {
+   "ref": "streets:czapskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 (Piasek): Zgoda 1890, zmiana 1912, związek z muzeum Hutten-Czapskich i testament Emeryka – zgodne, bez przypisania nazwy jednej osobie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „at the end of the eighties of the 19th century” – nienaturalna kalka.",
+     "evidence": "Tekst PL: „pod koniec lat osiemdziesiątych XIX w.”",
+     "fix": "EN: “The street was laid out in the late 1880s; it was named Zgoda in 1890 and renamed Czapskich in 1912.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czarnochowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "Czarnochowice w gminie Wieliczka zgodne z W1; akt z 2015 r. tylko wspomina ulicę przy Ochoczej, więc brak daty jest prawidłowy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje szczegół „w gminie Wieliczka” wzięty z hasła Wikipedii, ale panel nie wymienia żadnego źródła (streets:czorsztynska w analogicznym przypadku je podaje).",
+     "evidence": "W1: „wieś … w powiecie wielickim, w gminie Wieliczka”",
+     "fix": "Dodać do źródeł: „Wikipedia: Czarnochowice”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „The name is formed from the village of Czarnochowice” – kalka; nazwa nie jest „utworzona z miejscowości”, lecz od jej nazwy.",
+     "evidence": "Tekst PL: „Nazwa utworzona od…”; dla porównania poprawnie w streets:czorsztynska: „derived from the name of the village”.",
+     "fix": "EN: “The name is derived from the name of the village of Czarnochowice in the Wieliczka commune.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czarnogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (28.03.2001, § 2) to korekta przebiegu i słusznie nie jest pokazana jako nadanie nazwy; odczytanie od Czarnogóry zgodne z W1."
+  },
+  {
+   "ref": "streets:czarnolaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "Czarnolas w powiecie zwoleńskim i woj. mazowieckim zgodny z W1; brak dokumentu nadania pokazany uczciwie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje szczegół „w powiecie zwoleńskim (województwo mazowieckie)” wzięty z hasła Wikipedii, ale panel nie wymienia żadnego źródła (streets:czorsztynska w analogicznym przypadku je podaje).",
+     "evidence": "W1: „wieś w Polsce położona w województwie mazowieckim, w powiecie zwoleńskim”",
+     "fix": "Dodać do źródeł: „Wikipedia: Czarnolas (powiat zwoleński)”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „The name is formed from the village of Czarnolas in the Zwoleń county” – kalka; nazwa nie jest „utworzona z miejscowości”, lecz od jej nazwy.",
+     "evidence": "Tekst PL: „Nazwa utworzona od…”; dla porównania poprawnie w streets:czorsztynska: „derived from the name of the village”.",
+     "fix": "EN: “The name is derived from the name of the village of Czarnolas in Zwoleń County (Masovian Voivodeship).”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czarnowiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano z pełnym M1: zapisy 1535 i 1632, Dolna, ok. 1890 dla części miejskiej i 1912 dla dalszej – zgodne; nagłówek 1912 oznacza rok objęcia nazwą dalszej części, co tekst wyjaśnia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Użytkownik widzi w źródle zniekształcony przez OCR tytuł hasła: „s. 39 (hasło: C zarnowiej ska, ulica)”.",
+     "evidence": "M1, tytuł hasła po korekcie OCR: „Czarnowiejska, ulica”.",
+     "fix": "„s. 39 (hasło: Czarnowiejska, ulica)” – we wszystkich językach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:czarodziejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Dębniki): nieoficjalna nazwa Twardowskiego do 1917, zmiana z powodu ulicy na Zakrzówku od 1912 – zgodne; związek z Twardowskim nie jest podany jako motywacja."
+  },
+  {
+   "ref": "streets:czechoslowacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1: wytyczona w latach pięćdziesiątych, najpierw Tyniecka Boczna (1961), skojarzenie z Praską z „być może” – tekst zgodny, zastrzeżenie zachowane; błędny jest nagłówek.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1961 r.” przy ulicy Czechosłowackiej jest fałszywy: w 1961 r. poświadczono dawną nazwę Tyniecka Boczna, a nie obecną. drawer.js bierze earliest_attestation_year bez sprawdzenia, czy poświadczenie dotyczy obecnej nazwy.",
+     "evidence": "M1: „początkowo nosiła nazwę ul. TYnieckiej Bocznej (W 1961)”; N1: „Data zmiany na obecną nie została podana.”",
+     "fix": "Nagłówek: PL „Data nadania nieustalona” (EN/DE: odpowiednik klucza naming_date_unknown); zdarzenie z 1961 r. pozostawić w dziejach nazwy pod dawną nazwą."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „in the fifties of the 20th century” – nienaturalna kalka.",
+     "evidence": "Tekst PL: „w latach pięćdziesiątych XX w.”",
+     "fix": "EN: “The street was laid out in the 1950s and was initially called Tyniecka Boczna, the name under which it was recorded in 1961.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeczenska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, pkt 21, Dzielnica XVIII, przecznica Igołomskiej) nadaje nazwę bez motywacji; rok 1995 i odczytanie od Czeczenii zgodne z B1 i W1."
+  },
+  {
+   "ref": "streets:czeladnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 (Łobzów): lata pięćdziesiąte, Halczyna Boczna (1961), przyczyny nazwy nieustalone – tekst zgodny, inicjał W. z N1; błędny jest nagłówek.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1961 r.” przy ulicy Czeladniczej jest fałszywy: w 1961 r. poświadczono dawną nazwę W. Halczyna Boczna, a nie obecną. drawer.js bierze earliest_attestation_year bez sprawdzenia, czy poświadczenie dotyczy obecnej nazwy.",
+     "evidence": "M1: „zrazu nazywała się ul. Halczyna Boczna (W 1961)”; N1: „Nie podaje daty zmiany nazwy.”",
+     "fix": "Nagłówek: PL „Data nadania nieustalona” (EN/DE: odpowiednik klucza naming_date_unknown); zdarzenie z 1961 r. pozostawić w dziejach nazwy pod dawną nazwą."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „in the fifties of the 20th century” – nienaturalna kalka.",
+     "evidence": "Tekst PL: „w latach pięćdziesiątych XX w.”",
+     "fix": "EN: “The street was created in the 1950s and was initially called ulica W. Halczyna Boczna; it was recorded under that name in 1961.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeremchowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „czeremcha” i rodzina różowatych zgodne z W1; bird cherry/Traubenkirsche to właściwe nazwy Prunus padus."
+  },
+  {
+   "ref": "streets:czeresniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Czereśnia” jako drzewo owocowe zgodne z W1; miejscowość z ujednoznacznienia słusznie pominięta, sweet cherry/Süßkirsche poprawne."
+  },
+  {
+   "ref": "streets:czerska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1996, § 3 pkt 5, Dzielnica X) nadaje nazwę bez motywacji; rok 1996 właściwy, a tekst ogranicza się do miejscowości Czersk (W1)."
+  },
+  {
+   "ref": "streets:czerwona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1912 dla bezimiennej ulicy od położenia w Czerwonym Prądniku – zgodne; kategoria miejsca, a nie koloru, właściwa."
+  },
+  {
+   "ref": "streets:czerwone_maki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy pieśni i nie dowodzi motywacji nazwy, więc słusznie podano tylko odczytanie „czerwone maki”; akty wspominają ulicę wyłącznie w opisach położenia."
+  },
+  {
+   "ref": "streets:czerwonego_kapturka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Postać baśniowa zgodna z W1, oznaczona jako fikcyjna; Little Red Riding Hood i Rotkäppchen to ustalone nazwy."
+  },
+  {
+   "ref": "streets:czerwonego_pradnika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "Dawna wieś i jednostka urbanistyczna Prądnik Czerwony zgodne z W1, położenie w Dzielnicy III; akt z 2000 r. tylko wspomina ulicę.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje szczegół „dawnej podkrakowskiej wsi … obecnie jednostki urbanistycznej” wzięty z hasła Wikipedii, ale panel nie wymienia żadnego źródła (streets:czorsztynska w analogicznym przypadku je podaje).",
+     "evidence": "W1: „dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie”",
+     "fix": "Dodać do źródeł: „Wikipedia: Prądnik Czerwony”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „formed from the former village … now an urban unit of Kraków” i DE „heute eine städtische Einheit Krakaus” to kalki; „städtische Einheit” nie oddaje jednostki urbanistycznej.",
+     "evidence": "Tekst PL: „obecnie jednostki urbanistycznej w Krakowie”.",
+     "fix": "EN: “The name is derived from Prądnik Czerwony, a former village near Kraków and now one of the city’s planning units.” DE: „Der Name ist von Prądnik Czerwony abgeleitet, einem früheren Dorf bei Krakau und heutigen Stadtplanungsgebiet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeslawa_boratynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Architekt 1901–1953 zgodny z W1, pokazany jako prawdopodobny patron; jeden kandydat o tym nazwisku."
+  },
+  {
+   "ref": "streets:czeslawa_janczarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pisarz i poeta 1911–1971 zgodny z W1, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:czeslawa_marchewczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (13.03.2013) nadaje nazwę placowi przy ul. Grzegórzeckiej w Dzielnicy II; daty 1912–2003 i trzykrotny olimpijczyk zgodne z W1."
+  },
+  {
+   "ref": "streets:czeslawa_milosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (22.09.2004) – przedłużenie ul. Wita Stwosza – oraz Nobel 1980 z W1 zgodne z tekstem; wadliwy jest tylko znacznik „ok.” na karcie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1911 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+     "evidence": "W1: „ur. 30 czerwca 1911 w Szetejniach, zm. 14 sierpnia 2004 w Krakowie”",
+     "fix": "Usunąć birth_circa dla tego patrona, aby karta pokazywała: PL/EN/DE „1911 – …” bez „ok.”; w projekcji dodać granicę słowa (\\bca\\.?)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeslawa_niemena",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (25.01.2006) – przecznica ul. Księcia Józefa w Dzielnicy VII – oraz daty 1939–2004 z W1 zgodne z panelem."
+  },
+  {
+   "ref": "streets:czeslawa_tanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarz i pionier szybownictwa zgodny z W1, patron oznaczony jako prawdopodobny; wadliwy jest znacznik „ok.” na karcie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1862 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+     "evidence": "W1: „ur. 17 lipca 1862 w Pieczyskach, zm. 24 lutego 1942 w Olszance”",
+     "fix": "Usunąć birth_circa dla tego patrona, aby karta pokazywała: PL/EN/DE „1862 – …” bez „ok.”; w projekcji dodać granicę słowa (\\bca\\.?)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:czorsztynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wieś Czorsztyn zgodna z W1, źródło podane, tłumaczenia mówią o nazwie wsi."
+  },
+  {
+   "ref": "streets:czolgistow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „czołgista” w dopełniaczu l. mn. poprawne, Tank Crewmen/Panzerfahrer właściwe."
+  },
+  {
+   "ref": "streets:czwartakow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (§ 2 pkt 17) wymienia „Czwartaków – na Czwartaków”; W1 nie dowodzi, o który pułk chodzi, i tekst uczciwie mówi tylko o żołnierzach czwartego pułku; błędny jest rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1991 r.” jest fałszywy: akt wymienia tę samą nazwę po obu stronach zmiany, więc nazwa istniała przed 14.06.1991, a rok jej nadania nie jest znany. Sam akt na osi i relacja „zmienia nazwę” też sugerują zmianę, której w brzmieniu nie było.",
+     "evidence": "B1: „Dokonuje się następujących zmian ulic, placów, parków i osiedli: 17/ ul. Czwartaków - na ul. Czwartaków”",
+     "fix": "Nagłówek: PL „Data nadania nieustalona” (EN/DE: klucz naming_date_unknown), year = null; relacja dokumentu „wspomina nazwę”. Do etymologii dodać: PL „Uchwała z 14 czerwca 1991 r. wymienia ulicę w wykazie zmian, ale z nazwą w niezmienionym brzmieniu.” EN “A resolution of 14 June 1991 lists the street among the changes, but with its name unchanged.” DE „Ein Beschluss vom 14. Juni 1991 führt die Straße unter den Änderungen auf, jedoch mit unverändertem Namen.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czysta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Piasek): wytyczona 1891, nazwa „życząca” 1892, trzy odrzucone propozycje – zgodne z tekstem i osią."
+  }
+ ]
+}

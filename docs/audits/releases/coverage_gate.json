@@ -1,0 +1,44 @@
+{
+ "gate": "G-AUDIT-ALL",
+ "passed": true,
+ "release_id": "release-2026-12-24",
+ "checked_at": "2026-12-24T23:31:10+0100",
+ "streets": 2763,
+ "landmarks": 150,
+ "audited": 2913,
+ "not_audited": [],
+ "text_changed_after_audit": [],
+ "objects_by_last_cycle": {
+  "1": 2137,
+  "2": 513,
+  "3": 244,
+  "4": 19
+ },
+ "aspects": {
+  "pass": 16524,
+  "not_applicable": 3324,
+  "fail": 287,
+  "unresolved": 256
+ },
+ "open_findings": {
+  "P2": 1
+ },
+ "open_list": [
+  {
+   "ref": "streets:zaulek",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-C4-001",
+   "state": "current",
+   "problem": "Oś podaje „1940–1949 · Powstanie obiektu”, a tekst zaczyna się od „Do 1951 r. ulica nosiła nazwę Dekerta Boczna” i nigdzie nie mówi, kiedy ulica powstała. Źródło wskazuje koniec dekady. Przyjęta reguła dopuszcza całą dekadę na osi tylko dlatego, że precyzyjne określenie jest w tekście; tu go brakuje (ten sam brak poprawiono po cyklu 3 przy ul. Mitery).",
+   "resolution": null
+  }
+ ],
+ "closed_without_reaudit": 287,
+ "coverage": "docs/audits/full/cycle_04/coverage.json",
+ "deviations_from_plan": [
+  "Audytorem był Claude Opus zamiast wskazanego w planie GPT-6 Luna.",
+  "Raporty partii nie mają osobnej recenzji (karty REV-S08-AUDIT-*); zamiast niej poprawione obiekty audytował ponownie inny przebieg modelu w kolejnych cyklach.",
+  "Wyniki partii mają uproszczony format, którego nie sprawdza zamrożony scripts/validate_curation.py audit."
+ ]
+}

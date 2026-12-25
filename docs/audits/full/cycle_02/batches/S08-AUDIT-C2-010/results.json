@@ -1,0 +1,659 @@
+{
+ "batch": "S08-AUDIT-C2-010",
+ "objects": [
+  {
+   "ref": "streets:obopolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Usunięto pewną datę otwarcia: tekst mówi teraz „w aktach miejskich z 1927 r. odnotowano otwarcie i uregulowanie”, zgodnie z M1; zachowano „prawdopodobnie”, „niepewna” i „podobno”."
+  },
+  {
+   "ref": "streets:obroncow_krzyza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nota i tekst mówią już, że nie ustalono wydarzenia, a stopień obniżono do odczytania z nazwy; odcinek od Żeromskiego do Broniewskiego i data 26 IV 1991 zgodne z B1, hasła M1/M2 o ul. Św. Krzyża słusznie pominięte."
+  },
+  {
+   "ref": "streets:estakada_obroncow_lwowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z § 1 pkt 2 uchwały z 26 VI 2002: przebieg nad Wielicką i data zgodne, ale akt podaje samą nazwę, a panel ogłasza jej pochodzenie jako potwierdzone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Zawyżony stopień wiedzy: „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a „Nazwa odnosi się do obrońców Lwowa” jest samym odczytaniem nazwy; nie pokazano, że nie wiadomo, o jakich obrońców i jakie walki chodzi. W tej samej sytuacji ul. Obrońców Krzyża i ul. Poległych w Krzesławicach mają „Odczytane z samej nazwy”.",
+     "evidence": "B1: „Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką”; akt nie wymienia ani osób, ani wydarzenia.",
+     "fix": "knowledge/basis: name_only; pierwsze zdanie: PL „Nazwa odnosi się do obrońców Lwowa; nie ustalono, o jakie walki chodzi.” EN “The name refers to the defenders of Lwów; it has not been established which fighting is meant.” DE „Der Name bezieht sich auf die Verteidiger von Lwów; es ist nicht geklärt, welche Kämpfe gemeint sind.“ (drugie zdanie bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:obroncow_poczty_gdanskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Źródło dodano: panel wymienia artykuł W1 o Obronie Poczty Polskiej w Gdańsku; pocztowcy i data 1 września 1939 r. zgodne z W1."
+  },
+  {
+   "ref": "streets:obroncow_warszawy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano „najprawdopodobniej” (EN most probably, DE höchstwahrscheinlich), więc wrzesień 1939 r. z W1 nie jest już podany jako pewny."
+  },
+  {
+   "ref": "streets:ochota",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "DE oddaje już oba znaczenia („Lust oder Bereitschaft zu etwas”), literal „Bereitwilligkeit” nie myli się z dyżurem; zastrzeżenie o 14-metrowym odcinku przy granicy miasta pozostaje."
+  },
+  {
+   "ref": "streets:odmogile",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Kategorię „Miejsce w Krakowie” usunięto we wszystkich językach; W1 dotyczy Krzesławic i nie wyjaśnia nazwy, więc „Pochodzenie nieustalone” jest uczciwe."
+  },
+  {
+   "ref": "streets:odona_bujwida",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1857–1942, role, dawna nazwa św. Łazarza Boczna i zmiana w 1951 r. zgodne z M1; zakres powstania ulicy na osi jest dokładniejszy niż źródło.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1935–1939 · Powstanie obiektu”; rok 1935 nie występuje w żadnym dowodzie i daje fałszywą dokładność (ten sam błąd usunięto już przy al. Pokoju, gdzie „1955–1959” zmieniono na całą dekadę).",
+     "evidence": "M1: „Ulicę wytyczono pod koniec lat trzydziestych XX w. i początkowo nazwano ul. św. Łazarza Boczną.”",
+     "fix": "Zdarzenie object_created: 1930–1939 (PL „1930–1939 · Powstanie obiektu”, EN “1930–1939 · Object created”, DE „1930–1939 · Entstehung des Objekts“); tekst z „pod koniec lat trzydziestych” bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ogrodniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Usunięto „Upamiętnienie zbiorowe”; tekst w trzech językach mówi wprost, że nie ustalono, czy chodzi o ogrodników, czy o nazwę miejsca."
+  },
+  {
+   "ref": "streets:ogrodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek to teraz „Nazwa przywrócona w 1893 r.”, a poświadczenie z 1792 r. i epizod Pawia 1881–1893 zgadzają się z M1; mur ogrodu opisano na koniec XX w., nie na dziś."
+  },
+  {
+   "ref": "streets:ogleczyzna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Usunięto kategorię „Miejsce w Krakowie”; W1 opisuje Łęg i nie wspomina nazwy Ogłęczyzna, więc brak wyjaśnienia jest prawidłowy."
+  },
+  {
+   "ref": "streets:oleandry",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Teatr „Pod Oleandrami”, rok 1932, wystawa z 1912 r., I Kompania Kadrowa oraz obie odrzucone hipotezy (Olędry, wiklina) porównane z M1: zgodne, z zachowaną wątpliwością."
+  },
+  {
+   "ref": "streets:olimpijska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w latach pięćdziesiątych, nadanie w 1956 r. i motyw (obiekty Cracovii i Wisły, igrzyska) zgodne z M1 we wszystkich językach."
+  },
+  {
+   "ref": "streets:olszanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kierunek ku Olszy, ówczesnemu przedmieściu, i rok 1928 zgodne z M1; dekadę 1920–1929 źródło podaje dosłownie."
+  },
+  {
+   "ref": "streets:olszyny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z ok. 1935 r.” zgadza się już z tekstem i osią; las na Olszy wycięty ok. 1850 r., droga wojskowa 1880–1890 i skrócenie w 1951 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:orawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytuł hasła w źródłach poprawiono na „Orawska, ulica”; powstanie i nadanie w 1926 r. oraz „nazwa konwencjonalna” od Orawy zgodne z M1."
+  },
+  {
+   "ref": "streets:orlat_lwowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa przywrócona w 1993 r.” odpowiada § 2 uchwały („Przywraca się ulicy Orląt pełną nazwę”); lata 1918–1920 zgodne z W1."
+  },
+  {
+   "ref": "streets:pana_tadeusza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano źródło W1; tytuł poematu, autor i rok wydania 1834 zgodne, a brak dokumentu nadania pokazano."
+  },
+  {
+   "ref": "streets:panienskich_skal",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano źródło W1; wapienne skały w Lesie Wolskim i rezerwat zgodne z artykułem, a związek z aleją oznaczono jako odczytany z nazwy."
+  },
+  {
+   "ref": "streets:pastelowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy obniżono do odczytania z nazwy; dawna nazwa Pastwisko i rok 1995 zgodne z § 4 uchwały XXI/213/95."
+  },
+  {
+   "ref": "streets:pasterska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy obniżono do odczytania z nazwy; zbieg ulic Skoczylasa i Jasełkowej oraz 17 VII 1996 zgodne z B1, odsyłacz X1 o ul. Bobrowskiego pominięty."
+  },
+  {
+   "ref": "streets:pawia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek to teraz „Nazwa poświadczona w 1878 r.”, a 1836 r. dotyczy tylko przecznicy Mogilskiej, jak w M1; nieznana motywacja i przedłużenie z 2002 r. (B1) oddane poprawnie."
+  },
+  {
+   "ref": "streets:pawla_wlodkowica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z karty zniknął pewny rok śmierci 1435; tekst podaje granice „między 1370 a 1373” i „po 9 października 1435”, dokładnie jak W1."
+  },
+  {
+   "ref": "streets:panska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Literal DE ma już wielką literę („Herrschaftlich”); hasła M1 o nieistniejącej ulicy na Garbarach słusznie nie użyto dla ulicy w Podgórzu."
+  },
+  {
+   "ref": "streets:pejzazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy obniżono do odczytania z nazwy; nadanie 7 VII 1999 r. bezimiennej ulicy w Dzielnicy IV zgodne z B1."
+  },
+  {
+   "ref": "streets:perlowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy obniżono do odczytania z nazwy; akt z 8 V 2002 r. dotyczy ulicy w Dzielnicy X, a hasło M1 o ulicy z ok. 1965 r. pominięto."
+  },
+  {
+   "ref": "streets:piastowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zamiast „Potwierdzone w źródle” jest odczytanie z nazwy; zwyczajowe użycie, wniosek mieszkańca i trzy zbiegające się ulice zgodne z B1 i J1."
+  },
+  {
+   "ref": "streets:pieninska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Literal DE poprawiono na „Pieninen”, zgodnie z tekstem DE; objaśnienie ogranicza się do odczytania nazwy pasma górskiego."
+  },
+  {
+   "ref": "streets:pierzchowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Usunięto nieudowodnioną kategorię „Miejsce w Krakowie”; brak dowodów i „Pochodzenie nieustalone” są ze sobą zgodne."
+  },
+  {
+   "ref": "streets:pijarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z lat 1850–1880” zgadza się już z osią i z M1 (druga połowa XIX w., wykaz z 1880 r.); nazwa Psia odniesiona tylko do odcinka i do przekazu Grabowskiego."
+  },
+  {
+   "ref": "streets:pilotow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie 1880–1890, nazwa Główna z lat trzydziestych, zmiana w 1951 r. i sąsiedztwo dawnego lotniska w Czyżynach zgodne z M1."
+  },
+  {
+   "ref": "streets:piotra_borowego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1858–1932, Orawa, konferencja wersalska 1919, nadanie w 1933 r. i włączenie ul. Złotej w 1977 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Główny fakt uzupełniono: panel podaje wójta Piotra Kluzeka i cytuje uzasadnienie J1; brak dat i biogramu przyznano, a piłkarza z W2 nie użyto."
+  },
+  {
+   "ref": "streets:piotra_michalowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1800–1855, rola malarza, Graniczna od 1895 r. i zmiana w 1913 r. zgodne z M1; zakres powstania ulicy wykracza poza rok jej pierwszej nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1880–1899 · Powstanie obiektu”, a zaraz pod nią „1895 · Nadanie nazwy: Graniczna”; ulica nazwana w 1895 r. nie mogła powstać w latach 1896–1899. Przy innych ulicach zakres kończy się na roku nadania (Oleandry 1930–1932, Borowego 1930–1933).",
+     "evidence": "M1: „Ulica, wytyczona pod koniec XIX W., od r. 1895 nosiła nazwę ul. Granicznej (DRK 1895)”.",
+     "fix": "Zdarzenie object_created: 1880–1895 (PL „1880–1895 · Powstanie obiektu”, EN “1880–1895 · Object created”, DE „1880–1895 · Entstehung des Objekts“)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pleszowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Składnię poprawiono: „od Pleszowa, dawnej wsi, która od 1951 r. jest częścią Krakowa”; rok i status zgodne z W1, a odczytanie z nazwy oznaczone."
+  },
+  {
+   "ref": "streets:pocieszka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Usunięto kategorię „Miejsce w Krakowie”; brak dowodów, więc przyznanie niewiedzy jest prawidłowe."
+  },
+  {
+   "ref": "streets:pod_fortem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fort Krowodrza (1863–1865, rozebrany 1958), nadanie w 1928 r. i skrócenie po powstaniu ul. Wybickiego w 1981 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:pod_kopcem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z lat 1920–1923” zgadza się już z osią i z M1 („na początku lat dwudziestych”, DRK 1923); fortyfikacja kopca 1849–1855 i serpentyny oddane poprawnie."
+  },
+  {
+   "ref": "streets:pod_sikornikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Położenie na obrzeżu Sikornika, pierwotna nazwa Wolska Boczna i obecna nazwa z 1937 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:pod_sulnikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 22 IV 1998 r. dotyczy tej ulicy w Dzielnicy VII i nie wyjaśnia słowa Sulnik; data nadania i nieustalone pochodzenie pokazane osobno."
+  },
+  {
+   "ref": "streets:podbrzezie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano poświadczenie z 1880 r. w tekście i na osi; przedmieście Pobrzeże/Podbrzeże, mylne skojarzenie z brzozami i dawna nazwa ul. Miodowej zgodne z M1."
+  },
+  {
+   "ref": "streets:podchorazych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uzupełniono określenie „Droga przed CK Szkołą Kadecką” z 1912 r. wraz z przekładami; rezydencja w Łobzowie i przebudowa po 1858 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:podgorski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wykorzystano hasło M1: dawne nazwy Rynek i Rynek Główny, obecna nazwa z 1915 r. i monografia w źródłach; wszystkie trzy poprzednie braki usunięte."
+  },
+  {
+   "ref": "streets:podporucznik_pilot_janiny_lewandowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Nagłówek „Nazwa z 2006 r.” odpowiada już uchwale z 24 V 2006 r.; daty i role zgodne z W1, ale panel DE podaje dwa różne stopnie wojskowe.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: nazwa obiektu brzmi „Leutnant-Janina-Lewandowska-Kreisverkehr”, a opis mówi „nach Unterleutnant Janina Lewandowska”; to dwa różne stopnie dla tej samej osoby w jednym panelu.",
+     "evidence": "B1: „rondo ppor. pil. Janiny Lewandowskiej” – jeden stopień, podporucznik (EN w obu miejscach konsekwentnie Second Lieutenant, DE: Leutnant).",
+     "fix": "DE: „Der Kreisverkehr wurde 2006 nach Leutnant Janina Lewandowska (1908–1940) benannt, einer polnischen Segelfliegerin und Fallschirmspringerin, der einzigen Frau, die im Rahmen des Massakers von Katyn in Katyn getötet wurde.“ PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:podwale",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wallgasse opisano już jako zapis w źródle z 1807 r., a rozciągnięcie nazwy w 1881 r. i wydzielenie Dunajewskiego w 1907 r. zgadza się z M1; zakres nazwy Kapucyńska na osi jest za długi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1850–1899 · Poświadczenie nazwy: Kapucyńska”, choć zaraz pod nią „1881 · Zmiana nazwy: Podwale”; po 1881 r. ulica nie nosiła już nazwy Kapucyńska.",
+     "evidence": "M1: „W drugiej połowie XIX w. dzisiejsza ul. Podwale nosiła nazwę ul. Kapucyńskiej […] W r. 1881 Rada Miejska postanowiła rozciągnąć nazwę Podwale także i na ówczesną ul. Kapucyńską”.",
+     "fix": "Zdarzenie name_attested Kapucyńska: 1850–1881 (PL „1850–1881 · Poświadczenie nazwy”, EN i DE ten sam zakres przy tej samej etykiecie zdarzenia)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pogodna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Literal EN zmieniono z „Fair” na „Bright”, co nie sugeruje już „sprawiedliwa”; objaśnienie przymiotnika zgodne w trzech językach."
+  },
+  {
+   "ref": "streets:pokoju",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fałszywy początek 1955 zastąpiono dekadą 1950–1959; „około 1959 r.” pochodzi z W1, które jest w źródłach, a nowomowa i odciążenie Mogilskiej z M1."
+  },
+  {
+   "ref": "streets:poleglych_w_krzeslawicach",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Budowlanych 14 XII 1993 r. zgodna z § 3 uchwały; akt nie mówi, o kogo chodzi, i panel nie dodaje niepotwierdzonych wydarzeń."
+  },
+  {
+   "ref": "streets:pomorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwy Pomorska i Ruska z 1925 r., Wybickiego od 1946 r., przywrócenie w 1981 r. i siedziba gestapo zgodne z M1; nagłówek „przywrócona w 1981 r.” właściwy."
+  },
+  {
+   "ref": "streets:popielidow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano źródło W1, a „rzekoma dynastia przed Piastami” jest z nim zgodna; etykieta pod etymologią błędnie określa rodzaj patrona.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Pod opisem dynastii panel dodaje „Postać fikcyjna” (EN „Fictional character”, DE „Fiktive Figur”); Popielidzi to nie postać, lecz rzekoma dynastia, a W1 nie nazywa ich postacią literacką.",
+     "evidence": "W1: „określenie rzekomej dynastii, panującej przed Piastami”.",
+     "fix": "patronage.kind: family, jak przy Rondzie Piastowskim (PL „Upamiętnienie rodziny”, EN “Family dedication”, DE „Widmung an eine Familie“); tekst etymologii ze słowem „rzekomej” bez zmian."
+    }
+   ]
+  }
+ ]
+}

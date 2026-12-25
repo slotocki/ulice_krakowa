@@ -1,0 +1,931 @@
+{
+ "batch": "D050",
+ "items": [
+  {
+   "ref": "streets:murowana",
+   "decision": "corrected",
+   "reason": "Zdanie „Ulica otrzymała ją w 1912 r. i miała związek z tą nazwą dzielnicy” ma błędny podmiot (tak samo EN, a DE „Die Straße erhielt ihn 1912 und stand … in Verbindung”), a przy linii kolejowej brakowało stulecia.",
+   "fixed": {
+    "ref": "streets:murowana",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa ta miała związek z nieoficjalną nazwą dzielnicy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa ma związek z nieoficjalną nazwą dzielnicy: „Krowodrza murowana”. Bezimienna wcześniej główna droga otrzymała ją w 1912 r. Pierwotnie ulica była znacznie dłuższa; część odcięta al. 29 Listopada i linią kolejową przeprowadzoną w latach trzydziestych XX w. otrzymała osobną nazwę Żabiniec.",
+      "en": "The name is connected with the unofficial name of the district, “Krowodrza murowana” (brick-built Krowodrza). The main road there, previously unnamed, received it in 1912. The street was originally much longer; the part cut off by al. 29 Listopada and by a railway line built in the thirties of the 20th century was given a separate name, Żabiniec.",
+      "de": "Der Name hängt mit der inoffiziellen Bezeichnung des Stadtteils zusammen: „Krowodrza murowana“ (gemauertes Krowodrza). Die zuvor namenlose Hauptstraße erhielt ihn 1912. Ursprünglich war die Straße viel länger; der Teil, der durch die al. 29 Listopada und eine in den dreißiger Jahren des 20. Jahrhunderts angelegte Bahnlinie abgetrennt wurde, erhielt den eigenen Namen Żabiniec."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna główna droga na tzw. Krowodrzy murowanej (DRK 1912) nazwę otrzymała w r. 1912."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Brick-built",
+     "de": "Gemauert"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Murowana",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna główna droga na tzw. Krowodrzy murowanej (DRK 1912) nazwę otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:mydlarska",
+   "decision": "corrected",
+   "reason": "Tekst pomijał powstanie ulicy w latach trzydziestych XX w. (podawał tylko, że nosiła wtedy inną nazwę), a „auf dem Zabłocie” i „at Zabłocie” to błędne przyimki w DE i EN.",
+   "fixed": {
+    "ref": "streets:mydlarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie wiąże się z fabryką mydła i świec C. Śmiechowskiego, istniejącą na Zabłociu od początku XX w. (późniejsze Miraculum). Ulica powstała w latach trzydziestych XX w. i początkowo nazywała się J. Dekerta Boczna; obecną nazwę nadano jej w 1951 r.",
+      "en": "The name is probably connected with C. Śmiechowski’s soap and candle factory, which had existed in Zabłocie since the beginning of the 20th century (later Miraculum). The street was created in the thirties of the 20th century and was initially called J. Dekerta Boczna; it was given its present name in 1951.",
+      "de": "Der Name hängt wahrscheinlich mit der Seifen- und Kerzenfabrik von C. Śmiechowski zusammen, die seit Beginn des 20. Jahrhunderts in Zabłocie bestand (später Miraculum). Die Straße entstand in den dreißiger Jahren des 20. Jahrhunderts und hieß zunächst J. Dekerta Boczna; ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego (późniejsze Miraculum)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Soapmakers’",
+     "de": "Seifensieder"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "J. Dekerta Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach trzydziestych naszego wieku ulica początkowo nazywała się ul. J. Dekerta Boczna."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mydlarska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 nadano jej nazwę obecną - prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego (późniejsze Miraculum)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:mydlnicka",
+   "decision": "corrected",
+   "reason": "DE „Die bereits zuvor bestehende Straße wurde zur Straße” jest bez sensu (droga to „Weg”), a Mydlniki to część Krakowa, więc kategoria local_place, jak przy Bronowickiej i Skotnickiej.",
+   "fixed": {
+    "ref": "streets:mydlnicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca już wcześniej droga w kierunku Mydlnik stała się ulicą"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Mydlnik, w których kierunku prowadziła istniejąca już wcześniej droga. W 1930 r. stała się ona ulicą i otrzymała nazwę.",
+      "en": "The name comes from Mydlniki, the place towards which an already existing road led. In 1930 the road became a street and received its name.",
+      "de": "Der Name geht auf Mydlniki zurück, wohin ein bereits früher bestehender Weg führte. 1930 wurde dieser Weg zur Straße und erhielt seinen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca już wcześniej droga w kierunku Mydlnik stała się ulicą i nazwę otrzymała w r. 1930 (DRK 1930)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Mydlniki",
+     "de": "Mydlniki"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Mydlnicka",
+      "precision": "year",
+      "start": 1930,
+      "end": null,
+      "original_label": "w r. 1930",
+      "ev": {
+       "id": "M1",
+       "quote": "Istniejąca już wcześniej droga w kierunku Mydlnik stała się ulicą i nazwę otrzymała w r. 1930 (DRK 1930)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:mlodej_polski",
+   "decision": "corrected",
+   "reason": "Tekst odwracał relację: to cała ulica była do 1959 r. końcowym odcinkiem ul. L. Rydla, a nie jej końcowy odcinek należał do Rydla; EN i DE dodawały też objaśnienie epoki (nurt literacko-artystyczny przełomu XIX i XX w.), którego nie ma w PL ani w dowodzie.",
+   "fixed": {
+    "ref": "streets:mlodej_polski",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "związane były tematycznie z okresem Młodej Polski i jej twórcami"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do okresu Młodej Polski; z tą epoką i jej twórcami związane były nazwy wielu ulic w tym rejonie. Pewną rolę odegrało tu zapewne sąsiedztwo Bronowic, siedziby W. Tetmajera, będącej jednym z ognisk życia kulturalnego tej epoki. Do 1959 r. ulica była końcowym odcinkiem ul. L. Rydla.",
+      "en": "The name refers to the Young Poland (Młoda Polska) period; many street names in this area were connected with that era and its artists. The proximity of Bronowice, the home of W. Tetmajer and one of the centres of the cultural life of the era, probably played some part in this. Until 1959 the street was the final section of ul. L. Rydla.",
+      "de": "Der Name bezieht sich auf die Epoche des Jungen Polen (Młoda Polska); viele Straßennamen in dieser Gegend hatten mit dieser Epoche und ihren Künstlern zu tun. Eine gewisse Rolle spielte dabei wohl die Nähe zu Bronowice, dem Wohnsitz von W. Tetmajer und einem der Zentren des kulturellen Lebens jener Zeit. Bis 1959 war die Straße der letzte Abschnitt der ul. L. Rydla."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "azwy wielu ulic w tym rejonie związane były tematycznie z okresem Młodej Polski i jej twórcami"
+      },
+      {
+       "id": "M1",
+       "quote": "pewną rolę musiało tu odegrać sąsiedztwo Bronowic - siedziby W. Tetmajera, będącej jednym z ognisk życia kulturalnego tej epoki"
+      },
+      {
+       "id": "M1",
+       "quote": "Do r. 1959 końcowy odcinek ul. L. Rydla."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Young Poland",
+     "de": "Junges Polen"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Młodej Polski",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "Do r. 1959",
+      "ev": {
+       "id": "M1",
+       "quote": "Do r. 1959 końcowy odcinek ul. L. Rydla."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1959 wynika z określenia „do r. 1959”, a nie z podania konkretnej daty nadania."
+   }
+  },
+  {
+   "ref": "streets:mlynska_boczna",
+   "decision": "corrected",
+   "reason": "Fakty i odrzucenie hasła M z Zakrzówka są poprawne, ale objaśnienie „Nazwa oznacza boczną ulicę względem…”, „means a side street in relation to” i „bedeutet eine Nebenstraße zur” jest niepoprawne językowo w każdej wersji.",
+   "fixed": {
+    "ref": "streets:mlynska_boczna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy ulicy Młyńskiej z dodanym określeniem „Boczna”, czyli odchodząca w bok. Uchwałą Rady Miasta z 1997 r. zastąpiła wcześniejszą nazwę ulicy: Żarnowa.",
+      "en": "The name is formed from that of ul. Młyńska with the addition of the word “Boczna”, meaning a side street. By a City Council resolution of 1997 it replaced the street’s earlier name, Żarnowa.",
+      "de": "Der Name ist aus dem der ul. Młyńska und dem Zusatz „Boczna“ (Seitenstraße) gebildet. Durch einen Beschluss des Stadtrats von 1997 löste er den früheren Straßennamen Żarnowa ab."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 1: W Dzielnicy III zmienia się nazwę „ul. Żarnowa” na - „ul. Młyńska Boczna”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Młyńska Boczna",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 1: W Dzielnicy III zmienia się nazwę „ul. Żarnowa” na - „ul. Młyńska Boczna”"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło monografii „Boczna, ulica” dotyczy innego obiektu (Zakrzówek) i nie zostało użyte."
+   }
+  },
+  {
+   "ref": "streets:na_bloniach",
+   "decision": "corrected",
+   "reason": "EN i DE podają błędną formę „Błonie” zamiast mianownika „Błonia” (w dowodzie „na obrzeżu Błoń”), więc nazwa miejsca jest przekręcona.",
+   "fixed": {
+    "ref": "streets:na_bloniach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na obrzeżu Błoń."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do położenia ulicy na obrzeżu Błoń. Ulica została wytyczona w latach dwudziestych XX w. i nazwę otrzymała w 1928 r.",
+      "en": "The name refers to the location of the street on the edge of the Błonia meadows. The street was laid out in the twenties of the 20th century and received its name in 1928.",
+      "de": "Der Name bezieht sich auf die Lage der Straße am Rand der Błonia-Wiesen. Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und erhielt 1928 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928). Znajduje się na obrzeżu Błoń."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Meadows",
+     "de": "Auf den Wiesen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Błoniach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Błoniach",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_dolach",
+   "decision": "corrected",
+   "reason": "Tekst nie podawał słowa, od którego pochodzi nazwa („doły”), i pomijał pierwszą wzmiankę z 1927 r. (brakowało jej też w zdarzeniach).",
+   "fixed": {
+    "ref": "streets:na_dolach",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej ma związek z topografią okolicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, utworzona od słowa „doły”, ma związek z topografią okolicy. Powstanie ulicy i jej nazwę datuje się na lata dwudzieste XX w.; po raz pierwszy wymieniono ją w 1927 r. Ulicę dwukrotnie przedłużano w kierunku Zabłocia: w 1928 i 1966 r.",
+      "en": "The name, formed from the word doły (hollows), is connected with the local topography. The street and its name date from the twenties of the 20th century; it was first mentioned in 1927. The street was extended twice towards Zabłocie, in 1928 and 1966.",
+      "de": "Der Name, gebildet vom Wort doły (Senken), hängt mit der Topografie der Umgebung zusammen. Die Straße und ihr Name stammen aus den zwanziger Jahren des 20. Jahrhunderts; erstmals erwähnt wurde sie 1927. Die Straße wurde zweimal in Richtung Zabłocie verlängert, 1928 und 1966."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      },
+      {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia. Nazwa jej ma związek z topografią okolicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "In the Hollows",
+     "de": "In den Senken"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Dołach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "na lata dwudzieste",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Dołach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "na lata dwudzieste",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1927,
+      "end": null,
+      "original_label": "po raz pierwszy wymieniona w DRK 1927",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w l. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "1966",
+      "ev": {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_groblach",
+   "decision": "corrected",
+   "reason": "Nazwę ul. Portowa błędnie umieszczono w pierwszej połowie XIX w., choć zachodnia część powstała dopiero po zasypaniu stawu w drugiej połowie wieku; pominięto nazwę Plac przy Groblach (na Groblach) poświadczoną w 1880 r., a cytat powstania placu urywał się przed słowem „placu”.",
+   "fixed": {
+    "ref": "streets:na_groblach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od grobli, którymi prawdopodobnie w XIV w. odcięto boczne koryto Wisły i które z czasem dały nazwę przedmieściu. W pierwszej połowie XIX w. we wschodniej części obecnego placu powstała ul. Groble, zwana później Placem przy Groblach lub na Groblach. Część zachodnią, powstałą w drugiej połowie XIX w. po zasypaniu stawu, dawnego portu wiślanego, zwano początkowo ul. Portową. W 1881 r. ustalono dla całości nazwę Plac Na Groblach, a w 1895 r. połączono plac z ul. Straszewskiego.",
+      "en": "The name comes from the embankments (groble) which, probably in the 14th century, cut off a side channel of the Vistula and in time gave their name to the suburb. In the first half of the 19th century a street called ul. Groble took shape in the eastern part of the present square; it was later known as Plac przy Groblach or Plac na Groblach. The western part, created in the second half of the 19th century after a pond, once a Vistula port, had been filled in, was initially called ul. Portowa. In 1881 the name Plac Na Groblach was officially adopted for the whole, and in 1895 the square was connected with ul. Straszewskiego.",
+      "de": "Der Name stammt von den Dämmen (groble), die vermutlich im 14. Jahrhundert einen Seitenarm der Weichsel abtrennten und mit der Zeit der Vorstadt ihren Namen gaben. In der ersten Hälfte des 19. Jahrhunderts entstand im östlichen Teil des heutigen Platzes die ul. Groble, die später Plac przy Groblach oder Plac na Groblach hieß. Der westliche Teil, der in der zweiten Hälfte des 19. Jahrhunderts nach dem Zuschütten eines Teichs, eines einstigen Weichselhafens, entstand, hieß zunächst ul. Portowa. 1881 wurde für das Ganze offiziell der Name Plac Na Groblach festgelegt, und 1895 wurde der Platz mit der ul. Straszewskiego verbunden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bieg Wisły wyprostowano prawdopodobnie w XIV w., odcinając owo boczne koryto groblami (które z czasem dały nazwę przedmieściu"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Embankments",
+     "de": "Auf den Dämmen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Groblach",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX. w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Zachodnią część powstałego w drugiej połowie XIX. w. po zasypaniu stawu placu zwano początkowo"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Groble",
+      "precision": "range",
+      "start": 1801,
+      "end": 1850,
+      "original_label": "W pierwszej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W pierwszej połowie XIX w. we wschodniej (bliższej Wawelu) części obecnego placu ukształtowała się ulica, nazywana ul. Groble (P 1836)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Portowa",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "ul. Portową przy Placu na Groblach, zaś istniejącą wcześniej część wschodnią - Placem przy Groblach lub na Groblach (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac przy Groblach",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "ul. Portową przy Placu na Groblach, zaś istniejącą wcześniej część wschodnią - Placem przy Groblach lub na Groblach (W 1880)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Groblach",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Groblach",
+      "precision": "year",
+      "start": 1895,
+      "end": null,
+      "original_label": "w r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Połączenie placu z ul. Straszewskiego powstało w r. 1895 (DRK 1895)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_grodku",
+   "decision": "corrected",
+   "reason": "Rok ok. 1620 dotyczy założenia klasztoru, a nie zamknięcia ulicy („wkrótce po”), a tekst i zdarzenia pomijały nazwę św. Rocha z XIX w. oraz (w zdarzeniach) nazwę Krowia z XVIII w.",
+   "fixed": {
+    "ref": "streets:na_grodku",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest śladem dawnej, nie istniejącej uliczki przymurnej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Gródka, miejsca przy murach miejskich wzmiankowanego w 1517 r.; ulica jest śladem uliczki przymurnej między bramą Nową a ul. Mikołajską. Wkrótce po założeniu klasztoru dominikanek (ok. 1620 r.) zamknięto ją kamieniczką, przez którą jeszcze w XIX w. prowadził przejazd. W XVIII w., według A. Grabowskiego, zwała się Krowia, prawdopodobnie od sąsiedztwa rzeźni, a w XIX w. miała nosić słabo potwierdzoną nazwę św. Rocha, patrona pobliskiego przytułku. Pod koniec XIX w. określano ją jako Uliczka miejska na Grodku, a obecną nazwę nadano w 1910 r.",
+      "en": "The name comes from Gródek, a place by the city walls mentioned in 1517; the street is a remnant of the lane that ran along the walls between the New Gate and ul. Mikołajska. Soon after the Dominican nuns’ convent was founded (c. 1620), it was closed off by a small tenement house, through which a passage still led in the 19th century. In the 18th century, according to A. Grabowski, it was called Krowia, probably because of a nearby slaughterhouse, and in the 19th century it is said, on weak evidence, to have borne the name św. Rocha, after St Roch, patron of a nearby almshouse. At the end of the 19th century it was referred to as Uliczka miejska na Grodku, and the present name was given in 1910.",
+      "de": "Der Name stammt von Gródek, einem 1517 erwähnten Ort an der Stadtmauer; die Straße ist der Rest einer Gasse, die an der Mauer zwischen dem Neuen Tor und der ul. Mikołajska verlief. Bald nach der Gründung des Dominikanerinnenklosters (um 1620) wurde sie durch ein kleines Wohnhaus verschlossen, durch das noch im 19. Jahrhundert eine Durchfahrt führte. Im 18. Jahrhundert hieß sie laut A. Grabowski Krowia, wahrscheinlich wegen eines nahen Schlachthauses, und im 19. Jahrhundert soll sie, nur schwach belegt, den Namen św. Rocha getragen haben, nach dem heiligen Rochus, dem Patron eines nahen Armenhauses. Ende des 19. Jahrhunderts wurde sie als Uliczka miejska na Grodku bezeichnet; den heutigen Namen erhielt sie 1910."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zostawiając przy murach miejskich Gródek"
+      },
+      {
+       "id": "M1",
+       "quote": "w XVIII w. według świadectwa A. Grabowskiego (Tomk 57) zwała się ul. Krowią (prawdopodobnie z powodu sąsiedztwa rzeźni)"
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. (W 1880) natomiast miała nosić nazwę ul. św. Rocha"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w r. 1910 (DRK 1910)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Na Gródku",
+      "precision": "circa",
+      "start": 1620,
+      "end": null,
+      "original_label": "ok. 1620 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wkrótce po założeniu w tym miejscu klasztoru ss. Dominikanek (ok. 1620 r.) ulicę zamknięto kamieniczką"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Krowia",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "w XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "w XVIII w. według świadectwa A. Grabowskiego (Tomk 57) zwała się ul. Krowią"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "św. Rocha",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. (W 1880) natomiast miała nosić nazwę ul. św. Rocha"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Uliczka miejska na Grodku",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W aktach miejskich jeszcze pod koniec XIX w. ulica określana jest tylko jako Uliczka miejska na Grodku (DRK 1896)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Gródku",
+      "precision": "year",
+      "start": 1910,
+      "end": null,
+      "original_label": "w r. 1910",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w r. 1910 (DRK 1910)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa św. Rocha (1880) jest w monografii opatrzona zastrzeżeniem: „Brak innych potwierdzeń tej nazwy”."
+   }
+  },
+  {
+   "ref": "streets:na_leszczu",
+   "decision": "accepted",
+   "reason": "Akt z 1994 r. dotyczy tej ulicy w Dębnikach, a jedyny czytelny związek ze słowem „leszcz” podano jako name_only z zastrzeżeniem „zapewne” i bez przejęcia niepotwierdzonej wersji o rybakach."
+  },
+  {
+   "ref": "streets:na_obrydki",
+   "decision": "corrected",
+   "reason": "Skoro pochodzenia nazwy nie da się ustalić (etymology none), nie wolno twierdzić na podstawie brzmienia, że nikogo nie upamiętnia; patronage to unknown/none zamiast none/name_only.",
+   "fixed": {
+    "ref": "streets:na_obrydki",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Na Obrydki",
+      "precision": "day",
+      "start": "1996-01-10",
+      "end": null,
+      "original_label": "1996-01-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 4: Zmienia się następujące nazwy ulic: 2/ ul. Gołkowickiej położonej w Dzielnicy X na - ul. Na Obrydki,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Mikrotoponim; pochodzenie nazwy nie wynika z dowodów."
+   }
+  },
+  {
+   "ref": "streets:na_przejsciu",
+   "decision": "corrected",
+   "reason": "Motywację i brak patrona dokumentuje hasło M, więc patronage.basis to document z cytatem, a nie name_only; PL pomijała, że zaułek kończył się ślepo (było to tylko w EN i DE), a „Sackgässchen” poprawiono na „Sackgasse”.",
+   "fixed": {
+    "ref": "streets:na_przejsciu",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Po rozebraniu murów stała się przejściem pomiędzy ul. Szeroką a późniejszą ul. Dajwór"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „przejście”. Na planie z 1785 r. był to bezimienny zaułek, kończący się ślepo przy murze miejskim. Po rozebraniu murów stał się przejściem między ul. Szeroką a późniejszą ul. Dajwór. Nazwę otrzymał dopiero w 1928 r.",
+      "en": "The name is derived from the noun przejście (passage). On a plan of 1785 it was an unnamed lane ending blindly at the city wall. After the walls were demolished it became a passage between ul. Szeroka and what later became ul. Dajwór. It did not receive its name until 1928.",
+      "de": "Der Name ist vom Substantiv przejście (Durchgang) abgeleitet. Auf einem Plan von 1785 war dies eine namenlose Sackgasse, die an der Stadtmauer endete. Nach dem Abriss der Mauern wurde sie zum Durchgang zwischen der ul. Szeroka und der späteren ul. Dajwór. Ihren Namen erhielt sie erst 1928."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako bezimienny zaułek, kończący się ślepo przy murze miejskim, widoczna jest na P 1785. Po rozebraniu murów stała się przejściem pomiędzy ul. Szeroką a późniejszą ul. Dajwór"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała dopiero w r. 1928 (DRK 1928)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "At the Passage",
+     "de": "Am Durchgang"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Na Przejściu",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała dopiero w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_stawach",
+   "decision": "corrected",
+   "reason": "Zdarzenie object_created 1850–1899 przypisywało placowi datę zasypywania stawów, a dowód nie podaje, kiedy ukształtował się sam plac; zdarzenie usunięto, a do etymologii dodano cytat z nazwą.",
+   "fixed": {
+    "ref": "streets:na_stawach",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "otrzymały w r. 1912 nazwę Na Stawach"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do stawów, które dawniej znajdowały się w tym miejscu. W średniowieczu płynęła tędy prawdopodobnie odnoga Wisły, odcięta w XIV w. groblami; później powstał z niej szereg stawów zasilanych przez Rudawę. W XVIII w. na tym terenie był folwark norbertanek. Stawy zasypywano w drugiej połowie XIX w.; plac i sąsiednia ulica ukształtowały się na ich miejscu i w 1912 r. otrzymały nazwę Na Stawach.",
+      "en": "The name refers to ponds that once existed here. In the Middle Ages an arm of the Vistula probably flowed through here; it was cut off from the main channel by embankments in the 14th century and later turned into a series of ponds fed by the Rudawa river. In the 18th century there was a Norbertine nuns’ estate here. The ponds were filled in during the second half of the 19th century. The square and the neighbouring street formed on their site and received the name Na Stawach in 1912.",
+      "de": "Der Name bezieht sich auf die Teiche, die hier einst bestanden. Im Mittelalter floss hier wahrscheinlich ein Arm der Weichsel, der im 14. Jahrhundert durch Dämme vom Hauptstrom abgetrennt wurde und sich später in eine Reihe von Teichen verwandelte, die von der Rudawa gespeist wurden. Im 18. Jahrhundert gab es hier ein Gut der Norbertinerinnen. Die Teiche wurden in der zweiten Hälfte des 19. Jahrhunderts zugeschüttet. Der Platz und die benachbarte Straße entstanden auf ihrem Gelände und erhielten 1912 den Namen Na Stawach."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu płynęła tędy prawdopodobnie jedna z odnóg Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "Stawy stopniowo zasypywano w drugiej połowie XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "otrzymały w r. 1912 nazwę Na Stawach (DRK 1912: Od zasypanego stawu do ul. Borelowskiego)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "At the Ponds",
+     "de": "An den Teichen"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Na Stawach",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "otrzymały w r. 1912 nazwę Na Stawach (DRK 1912: Od zasypanego stawu do ul. Borelowskiego)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz „Na Stawach, ulica” dotyczy sąsiedniej ulicy (dziś Stachowicza Michała) i nie został użyty."
+   }
+  },
+  {
+   "ref": "streets:na_szaniec",
+   "decision": "corrected",
+   "reason": "Tekst nie mówił, że to ta ulica była końcową częścią ul. Grzegórzeckiej przemianowaną w 1977 r., a literal oddawał miejsce („On the”, „Auf der”) zamiast kierunku wyrażonego biernikiem „Na Szaniec”.",
+   "fixed": {
+    "ref": "streets:na_szaniec",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ze względu na jej położenie w sąsiedztwie dawnych fortyfikacji"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do położenia ulicy w sąsiedztwie dawnych fortyfikacji: szańca FS 16 z lat 1850–1855. Była to końcowa część ul. Grzegórzeckiej, którą w 1977 r. przemianowano na ul. Nadieżdy Krupskiej. Obecną nazwę wprowadzono w 1991 r.",
+      "en": "The name refers to the street’s location near former fortifications: the FS 16 redoubt of 1850–1855. It was originally the final part of ul. Grzegórzecka, which was renamed ul. Nadieżdy Krupskiej in 1977. The present name was introduced in 1991.",
+      "de": "Der Name bezieht sich auf die Lage der Straße in der Nähe ehemaliger Befestigungen: der Schanze FS 16 aus den Jahren 1850–1855. Ursprünglich war sie der letzte Abschnitt der ul. Grzegórzecka, der 1977 in ul. Nadieżdy Krupskiej umbenannt wurde. Der heutige Name wurde 1991 eingeführt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1991 zmieniono nazwę na ul. Na Szaniec, ze względu na jej położenie w sąsiedztwie dawnych fortyfikacji (tzw szańca FS 16 z lat 1850-1855)"
+      },
+      {
+       "id": "M1",
+       "quote": "którą w r. 1977 przemianowano na ul. Nadieżdy Krupskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "To the Redoubt",
+     "de": "Zur Schanze"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Nadieżdy Krupskiej",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "w r. 1977",
+      "ev": {
+       "id": "M1",
+       "quote": "którą w r. 1977 przemianowano na ul. Nadieżdy Krupskiej."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Na Szaniec",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 58/ ul. N. Krupskiej - na ul. Na Szaniec"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Szaniec",
+      "precision": "day",
+      "start": "2000-05-17",
+      "end": null,
+      "original_label": "2000-05-17",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr LI/395/00 z dnia 2000-05-17, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 2) ul. Na Szaniec /wg PESEL ul. Na Szaniec/"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_wirach",
+   "decision": "accepted",
+   "reason": "Akt z 2003 r. słusznie potraktowano tylko jako opis przebiegu, a odczytanie od słowa „wiry” jest name_only z zastrzeżeniem i bez twierdzeń o Wiśle z niepotwierdzonego opisu."
+  }
+ ]
+}

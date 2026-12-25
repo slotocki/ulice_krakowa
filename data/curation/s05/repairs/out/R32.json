@@ -1,0 +1,1108 @@
+{
+ "pack": "R32",
+ "items": [
+  {
+   "ref": "streets:juliana_konstantego_ordona",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 wprost podaje patrona oraz rok wytyczenia i nazwania ulicy (1965); podstawa podniesiona do document, dodano zdarzenia.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "M1: ulicę wytyczono i nadano jej nazwę w 1965 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:juliana_konstantego_ordona",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Konstanty Julian Ordon",
+       "birth": 1810,
+       "death": 1887,
+       "wiki": "W1",
+       "role": {
+        "pl": "oficer Wojska Polskiego, powstaniec listopadowy",
+        "en": "officer of the Polish Army, November Uprising insurgent",
+        "de": "Offizier der polnischen Armee, Teilnehmer des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Konstanty Julian Ordon (ur. 15 października 1810 w Warszawie, zm. 4 maja 1887 we Florencji) – oficer Wojska Polskiego, powstaniec listopadowy, kawaler Orderu Virtuti Militari."
+        },
+        {
+         "id": "M1",
+         "quote": "JULIUSZ KONSTANTYORDON (1810-1887), oficer Wojska Polskiego, uczestnik walk powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966). JULIUSZ KONSTANTYORDON (1810-1887), oficer Wojska Polskiego, uczestnik walk powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nazwano w 1965 r. Nazwa upamiętnia Juliana Konstantego Ordona (1810–1887), oficera Wojska Polskiego i uczestnika powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej. Zasłynął obroną i wysadzeniem w powietrze reduty na Woli w 1831 r., opisanymi przez Adama Mickiewicza w „Reducie Ordona”. Wbrew rozpowszechnionej legendzie wówczas nie zginął.",
+      "en": "The street was laid out and named in 1965. The name commemorates Julian Konstanty Ordon (1810–1887), an officer of the Polish Army who fought in the November Uprising and was later in Piedmontese, Turkish and Italian service. He became famous for defending and blowing up a redoubt in Wola in 1831, as described by Adam Mickiewicz in “Reduta Ordona” (Ordon’s Redoubt). Contrary to a widespread legend, he did not die on that occasion.",
+      "de": "Die Straße wurde 1965 angelegt und benannt. Der Name erinnert an Julian Konstanty Ordon (1810–1887), einen Offizier der polnischen Armee und Teilnehmer des Novemberaufstands, der später in piemontesischen, türkischen und italienischen Diensten stand. Berühmt wurde er durch die Verteidigung und Sprengung einer Schanze in Wola im Jahr 1831, die Adam Mickiewicz in „Reduta Ordona“ (Ordons Schanze) schilderte. Entgegen einer verbreiteten Legende kam er dabei nicht ums Leben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwisko jego stało się sławne dzięki obronie i wysadzeniu w powietrze reduty na Woli w r. 1831 (\"Reduta Ordona\" A. Mickiewicza). Wbrew rozpowszechnionej legendzie nie poniósł on wówczas śmierci."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ordona",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ordona",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 podaje imiona „Juliusz Konstanty”, W1 „Konstanty Julian”; daty życia i biogram są zgodne, więc to ta sama osoba. W tekście kolejność imion jak w nazwie ulicy."
+   }
+  },
+  {
+   "ref": "streets:krowoderskich_zuchow",
+   "decision": "fixed",
+   "reason": "Opis uzupełniono o tytuł wodewilu Turskiego z M1. Hasło dotyczy ul. Gzymsików, więc nie dowodzi motywu ani roku nadania i podstawa pozostaje name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano tytuł wodewilu z zastrzeżeniem, że związku z nazwą ulicy nie potwierdzono."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Dowody nie datują nazwy tej ulicy; lata 1910 i 1975 dotyczą wodewilu i ul. Gzymsików."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:krowoderskich_zuchow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z przymiotnika „krowoderski” (od Krowodrzy) i rzeczownika „zuch” (śmiały, dzielny człowiek). „Krowoderskie zuchy” to także tytuł popularnego w Krakowie wodewilu Stefana Turskiego, napisanego w 1910 r. Nie znaleziono dokumentu, który potwierdzałby związek nazwy ulicy z tą sztuką.",
+      "en": "The name combines the adjective “krowoderski” (of Krowodrza) with the noun “zuch” (a bold, plucky person). “Krowoderskie zuchy” is also the title of a vaudeville by Stefan Turski, written in 1910 and popular in Kraków. No document has been found to confirm a link between the street name and this play.",
+      "de": "Der Name verbindet das Adjektiv „krowoderski“ (zu Krowodrza) mit dem Substantiv „zuch“ (kühner, tapferer Mensch). „Krowoderskie zuchy“ ist auch der Titel eines in Krakau beliebten Vaudevilles von Stefan Turski, das 1910 geschrieben wurde. Ein Dokument, das einen Zusammenhang zwischen dem Straßennamen und diesem Stück bestätigt, wurde nicht gefunden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "bohaterów wodewilu Stefana Turskiego \"Krowoderskie zuchy\", napisanego w r. 1910 i bardzo w Krakowie popularnego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "ambiguous_name"
+    ],
+    "note": "M1 to hasło innej ulicy (Gzymsików): dowodzi istnienia wodewilu, nie motywu ani daty nadania tej nazwy (rok 1975 dotyczy ul. Gzymsików). Stąd nadal name_only."
+   }
+  },
+  {
+   "ref": "streets:ksiecia_jozefa",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M2 podaje patrona, dawne nazwy i rok 1912; podstawa document, dodano zdarzenia, usunięto no_document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Patron z M2, podstawa document; no_document usunięto, first_name_only już nie było."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst uzupełniono o dawne nazwy, bieg drogi i rok 1912."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Dodano Drogę do Bielan (1900) i zmianę nazwy w 1912 r. (name_changed, bo ulica miała już nazwę); nagłówek 1912."
+    },
+    {
+     "i": 3,
+     "result": "fixed",
+     "note": "Etykieta cytuje M2 i W1, więc źródła pojawią się w panelu."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M2: obecną nazwę nadano w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiecia_jozefa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "Książę JÓZEF PONIATOWSKI (17€3-1813), bratanek króla Stanisława Augusta Poniatowskiego, wódz annii Księstwa Warszawskiego, marszałek Francji."
+      }
+     ],
+     "people": [
+      {
+       "name": "Józef Poniatowski",
+       "birth": 1763,
+       "death": 1813,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę, bratanek króla Stanisława Augusta, naczelny wódz wojsk polskich Księstwa Warszawskiego, marszałek Francji",
+        "en": "prince, nephew of King Stanisław August, commander-in-chief of the Polish forces of the Duchy of Warsaw, Marshal of France",
+        "de": "Fürst, Neffe des Königs Stanisław August, Oberbefehlshaber der polnischen Truppen des Herzogtums Warschau, Marschall von Frankreich"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef Antoni Poniatowski zwany Pepi książę herbu Ciołek (ur. 7 maja 1763 w Wiedniu, zm. 19 października 1813 k. Lipska) – polski generał, dowódca armii koronnej Rzeczypospolitej, minister wojny i naczelny wódz wojsk polskich Księstwa Warszawskiego, członek Rady Stanu, marszałek Francji"
+        },
+        {
+         "id": "W1",
+         "quote": "bratanek króla Stanisława Augusta Poniatowskiego"
+        },
+        {
+         "id": "M2",
+         "quote": "Książę JÓZEF PONIATOWSKI (17€3-1813), bratanek króla Stanisława Augusta Poniatowskiego, wódz annii Księstwa Warszawskiego, marszałek Francji."
+        }
+       ]
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia księcia Józefa Poniatowskiego (1763–1813), bratanka króla Stanisława Augusta, wodza armii Księstwa Warszawskiego i marszałka Francji. W średniowieczu biegła tędy droga przez Zwierzyniec i dalej wzdłuż Wisły na zachód, do Tyńca i Skawiny. Na początku XX w. nazywano ją Drogą do Bielan lub ul. Tadeusza Kościuszki, której była przedłużeniem. Obecną nazwę nadano w 1912 r.",
+      "en": "The name commemorates Prince Józef Poniatowski (1763–1813), nephew of King Stanisław August, commander of the army of the Duchy of Warsaw and Marshal of France. In the Middle Ages a road ran here through Zwierzyniec and on westwards along the Vistula to Tyniec and Skawina. In the early 20th century it was called Droga do Bielan (Road to Bielany) or ulica Tadeusza Kościuszki, of which it was an extension. The present name was given in 1912.",
+      "de": "Der Name erinnert an Fürst Józef Poniatowski (1763–1813), den Neffen des Königs Stanisław August, Befehlshaber der Armee des Herzogtums Warschau und Marschall von Frankreich. Im Mittelalter verlief hier ein Weg durch Zwierzyniec und weiter die Weichsel entlang nach Westen bis Tyniec und Skawina. Zu Beginn des 20. Jahrhunderts hieß er Droga do Bielan (Weg nach Bielany) oder ulica Tadeusza Kościuszki, deren Verlängerung er war. Der heutige Name wurde 1912 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "Książę JÓZEF PONIATOWSKI (17€3-1813), bratanek króla Stanisława Augusta Poniatowskiego, wódz annii Księstwa Warszawskiego, marszałek Francji."
+      },
+      {
+       "id": "M2",
+       "quote": "Na początku XX w. nazywano ją Drogą do Bielan (P 1900) bądź ul. Tadeusza Kościuszki (była wszak przedłużeniem tej ulicy). Nazwę obecną nadano jej w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Droga do Bielan",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "P 1900",
+      "ev": {
+       "id": "M2",
+       "quote": "Na początku XX w. nazywano ją Drogą do Bielan (P 1900)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Księcia Józefa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M2",
+       "quote": "Nazwę obecną nadano jej w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Podstawą jest M2; M1 dotyczy ul. Józefa na Kazimierzu i jest pominięte. Rok urodzenia w M2 uszkodził OCR („17€3”), dlatego 1763 z W1."
+   }
+  },
+  {
+   "ref": "streets:lewkowa",
+   "decision": "fixed",
+   "reason": "Nota N1 potwierdza śmierć Lewka około 1395 r.: uzupełniono datę i flagę daty przybliżonej. Zapis Pod Kierkowem datowano najstarszym źródłem (1880) i oczyszczono cytat; tekst był już zgodny z M1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Podstawa document obowiązuje; dodano rok śmierci (ok. 1395) z N1."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst zawiera motywację, czas i dawne nazwy odcinka; sprawdzony z M1."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Cztery zdarzenia są w etykiecie; Pod Kierkowem z datą najstarszego zapisu (1880) zamiast półwiecza."
+    },
+    {
+     "i": 3,
+     "result": "fixed",
+     "note": "Etykieta cytuje M1 (hasło Ciemna) i N1."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1929,
+    "reason": "M1: ul. Lewkową nazywano ją od lat dwudziestych XX w.; dokładnego roku brak."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lewkowa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Lewko",
+       "birth": null,
+       "death": 1395,
+       "wiki": "W1",
+       "role": {
+        "pl": "żydowski bankier czterech kolejnych władców Polski, żupnik bocheński i wielicki",
+        "en": "Jewish banker to four successive rulers of Poland, administrator of the Bochnia and Wieliczka salt mines",
+        "de": "jüdischer Bankier von vier aufeinanderfolgenden Herrschern Polens, Verwalter der Salzbergwerke in Bochnia und Wieliczka"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski"
+        },
+        {
+         "id": "N1",
+         "quote": "Lewko zmarł około 1395."
+        },
+        {
+         "id": "M1",
+         "quote": "Król Kazimierz Wielki mianował go żupnikiem bocheńskim i wielickim"
+        },
+        {
+         "id": "W1",
+         "quote": "Lewko (XIV w.) – żydowski bankier i osobisty faktor królów Polski."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową. Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Lewka (zm. ok. 1395), żydowskiego bankiera czterech kolejnych władców Polski, którego Kazimierz Wielki mianował żupnikiem bocheńskim i wielickim. Od lat dwudziestych XX w. nazywano tak najdłuższą, środkową część ul. Ciemnej. W drugiej połowie XIX w. odcinek ten nosił nazwę Pod Kierkowem (od cmentarza żydowskiego); w 1912 r. przemianowano go na Kącik, a w 1915 r. przywrócono poprzednią nazwę.",
+      "en": "The name commemorates Lewko (died c. 1395), a Jewish banker to four successive rulers of Poland, whom Casimir the Great appointed administrator of the Bochnia and Wieliczka salt mines. From the 1920s it was used for the longest, middle part of ulica Ciemna. In the second half of the 19th century this section was called Pod Kierkowem (after the Jewish cemetery); in 1912 it was renamed Kącik, and in 1915 the previous name was restored.",
+      "de": "Der Name erinnert an Lewko (gest. um 1395), einen jüdischen Bankier von vier aufeinanderfolgenden Herrschern Polens, den Kasimir der Große zum Verwalter der Salzbergwerke in Bochnia und Wieliczka ernannte. Seit den 1920er-Jahren hieß so der längste, mittlere Teil der ulica Ciemna. In der zweiten Hälfte des 19. Jahrhunderts trug dieser Abschnitt den Namen Pod Kierkowem (nach dem jüdischen Friedhof); 1912 wurde er in Kącik umbenannt, und 1915 erhielt er seinen früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Pod Kierkowem",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Pod Kierkowem (W 1880, P 1885; por. kierkut a. kirkut, kierkof 'cmentarz żydowski'"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Kącik",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Pod Kierkowem",
+      "precision": "year",
+      "start": 1915,
+      "end": null,
+      "original_label": "w r. 1915",
+      "ev": {
+       "id": "M1",
+       "quote": "przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lewkowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Od lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "M1 to hasło „Ciemna” (cel odsyłacza X1); nazwa Lewkowa dotyczyła środkowego odcinka i figurowała jeszcze na planach z 1977 i 1987 r. „tok. 1395” to OCR znaku śmierci i „ok. 1395” (nota N1). W cytacie o Pod Kierkowem pominięto wtręt żywej paginy „Cybulskiego Napoleona”."
+   }
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "decision": "fixed",
+   "reason": "J1 wprost mówi, że ulicę nazwano imieniem wójta Piotra Kluzeka; podstawa document, dodano rolę, usunięto homonym_risk.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Podstawa document, rola wójta, bez homonym_risk; no_biography zostaje, bo biogramu nadal brak."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst podaje, że patron był wójtem."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Etykieta cytuje J1."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "J1 nie podaje roku nadania, a współczesne uzasadnienie z 2024 r. nie jest dawnym poświadczeniem nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:piotra_kluzeka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Kluzek",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "wójt",
+        "en": "wójt (head of a rural commune)",
+        "de": "Wójt (Gemeindevorsteher)"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia wójta Piotra Kluzeka. Dat jego życia nie ustalono.",
+      "en": "The name commemorates Piotr Kluzek, a wójt (head of a rural commune). The dates of his life have not been established.",
+      "de": "Der Name erinnert an den Wójt (Gemeindevorsteher) Piotr Kluzek. Seine Lebensdaten sind nicht ermittelt."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "J1 to uzasadnienie uchwały o rondzie Piekarza Ochwata; o tej ulicy mówi jedno zdanie, bez daty nadania i bez nazwy gminy wójta. W2 dotyczy piłkarza ur. w 1975 r.; pominięty."
+   }
+  },
+  {
+   "ref": "streets:urzednicza",
+   "decision": "fixed",
+   "reason": "Dodano z M1 rok 1912, budowę domów przez Towarzystwo Urzędników i nieoficjalną nazwę Lea. Źródło nie podaje wprost motywu nazwy, więc podstawa pozostaje name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: ulicę wytyczono i nadano jej nazwę Urzędnicza w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:urzednicza",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „urzędniczy” (związany z urzędnikami). Ulicę wytyczono i nazwano w 1912 r.; prowadziła wtedy od ulicy Czarnowiejskiej do pól, a domy budowało przy niej Towarzystwo Urzędników, rodzaj ówczesnej spółdzielni mieszkaniowej. Początkowo nieoficjalnie nazywano ją ul. Lea, ponieważ wytyczono ją z inicjatywy ówczesnego prezydenta miasta J. Lea.",
+      "en": "The name is formed from the adjective “urzędniczy” (relating to officials). The street was laid out and named in 1912; it then ran from ulica Czarnowiejska to the fields, and houses along it were built by the Towarzystwo Urzędników (Officials’ Society), a kind of housing cooperative of the time. At first it was unofficially called ulica Lea, because it was laid out on the initiative of the then mayor, J. Leo.",
+      "de": "Der Name ist vom Adjektiv „urzędniczy“ (die Beamten betreffend) abgeleitet. Die Straße wurde 1912 angelegt und benannt; sie führte damals von der ulica Czarnowiejska zu den Feldern, und die Häuser an ihr baute das Towarzystwo Urzędników (Beamtengesellschaft), eine Art damaliger Wohnungsgenossenschaft. Anfangs nannte man sie inoffiziell ulica Lea, weil sie auf Initiative des damaligen Stadtpräsidenten J. Leo angelegt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912; prowadziła wtedy od ulicy Czarnowiejskiej do pól (DRK 1912), a budowało przy niej domy tzw. Towarzystwo Urzędników (rodzaj ówczesnej spółdzielni mieszkaniowej)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ponieważ inicjatywa wytyczenia ulicy w tym miejscu wyszła od ówczesnego prezydenta miasta J. Lea, początkowo nieoficjalnie nazywano ją ul. Lea."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Officials’",
+     "de": "Beamte"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Urzędnicza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Urzędnicza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 datuje nazwę i wspomina Towarzystwo Urzędników, ale nie mówi wprost, że od niego pochodzi nazwa; dlatego podstawa name_only. „J. Leo” w EN/DE to mianownik od „J. Lea”."
+   }
+  },
+  {
+   "ref": "streets:wadowicka",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 wyjaśnia nazwę kierunkiem na Wadowice i podaje dzieje traktu; podstawa document, dodano zdarzenia.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; M1 podaje pierwszy zapis z 1880 r. w dawnej postaci tej samej nazwy (Wadowska)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wadowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "trasą wylotową z miasta na południe i południowy zachód, m.in. w kierunku Wadowic (przymiotnik \"wadowski\" od nazwy miejscowej Wadowice"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Wadowic: ulica jest trasą wylotową z miasta na południe i południowy zachód, między innymi w ich kierunku. W średniowieczu był to trakt na Orawę i Węgry. W postaci zbliżonej do dzisiejszej wytyczono go w latach 1787–1788, w związku z lokacją Podgórza; nazywano go wtedy traktem izdebnickim, a później gościńcem wiedeńskim. Najstarszy zapis nazwy ulicy, z 1880 r., ma nieco inną formę: Wadowska.",
+      "en": "The name comes from the town of Wadowice: the street is a route out of the city to the south and south-west, leading towards Wadowice among other places. In the Middle Ages it was a road to Orava and Hungary. It was laid out in roughly its present form in 1787–1788, in connection with the founding of Podgórze; it was then called trakt izdebnicki (Izdebnik road) and later gościniec wiedeński (Vienna highway). The oldest record of the street name, from 1880, has a slightly different form: Wadowska.",
+      "de": "Der Name geht auf die Stadt Wadowice zurück: Die Straße ist eine Ausfallstraße nach Süden und Südwesten, unter anderem in Richtung Wadowice. Im Mittelalter war sie ein Weg in die Arwa und nach Ungarn. In annähernd heutiger Form wurde sie 1787–1788 im Zusammenhang mit der Gründung von Podgórze angelegt; damals hieß sie trakt izdebnicki (Izdebniker Weg), später gościniec wiedeński (Wiener Landstraße). Der älteste Beleg des Straßennamens von 1880 hat eine etwas andere Form: Wadowska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "trasą wylotową z miasta na południe i południowy zachód, m.in. w kierunku Wadowic (przymiotnik \"wadowski\" od nazwy miejscowej Wadowice"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy została wymieniona po raz pierwszy w W 1880, w formie nieco odmiennej od dzisiejszej: ulica Wadowska."
+      },
+      {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza. Nazywano go wtedy traktem izdebnickim, później gościńcem wiedeńskim."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wadowice",
+     "de": "Wadowice"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wadowicka",
+      "precision": "range",
+      "start": 1787,
+      "end": 1788,
+      "original_label": "w l. 1787-1788",
+      "ev": {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "trakt izdebnicki",
+      "precision": "range",
+      "start": 1787,
+      "end": 1788,
+      "original_label": "w l. 1787-1788",
+      "ev": {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza. Nazywano go wtedy traktem izdebnickim, później gościńcem wiedeńskim."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Wadowska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ulicy została wymieniona po raz pierwszy w W 1880, w formie nieco odmiennej od dzisiejszej: ulica Wadowska."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa gościniec wiedeński bez daty w M1, dlatego tylko w tekście. Rok nadania formy „Wadowicka” nieznany."
+   }
+  },
+  {
+   "ref": "streets:szymborskiej",
+   "decision": "fixed",
+   "reason": "Uchwała B1 nadaje parkowi nazwę, a W2 daje biogram patronki; podstawa document, dodano zdarzenie, daty i rolę.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano B1, obie podstawy document, nowy tekst."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Dodano act_adopted 2023-06-28 i nagłówek 2023."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Biogram z W2 (1923–2012, rola); usunięto no_biography."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2023,
+    "reason": "B1: nazwę nadano uchwałą z 28 czerwca 2023 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szymborskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wisława Szymborska",
+       "birth": 1923,
+       "death": 2012,
+       "wiki": "W2",
+       "role": {
+        "pl": "polska poetka, eseistka i tłumaczka, laureatka Nagrody Nobla w dziedzinie literatury",
+        "en": "Polish poet, essayist and translator, winner of the Nobel Prize in Literature",
+        "de": "polnische Dichterin, Essayistin und Übersetzerin, Trägerin des Nobelpreises für Literatur"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Wisława Maria Szymborska-Włodek (ur. 2 lipca 1923 w Prowencie, obecnie część Kórnika, zm. 1 lutego 2012 w Krakowie) – polska poetka, eseistka, krytyczka, tłumaczka, felietonistka; laureatka Nagrody Nobla w dziedzinie literatury (1996)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nadaje się nazwę Park im. Wisławy Szymborskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano parkowi uchwałą Rady Miasta Krakowa z 28 czerwca 2023 r. Upamiętnia Wisławę Szymborską (1923–2012), poetkę, eseistkę i tłumaczkę, laureatkę Nagrody Nobla w dziedzinie literatury z 1996 r. Od 1929 r. mieszkała ona w Krakowie, gdzie w 1945 r. debiutowała na łamach „Dziennika Polskiego”.",
+      "en": "The park was given its name by a resolution of the Kraków City Council of 28 June 2023. It commemorates Wisława Szymborska (1923–2012), a poet, essayist and translator who won the 1996 Nobel Prize in Literature. She lived in Kraków from 1929 and made her debut there in 1945 in the newspaper “Dziennik Polski”.",
+      "de": "Der Park erhielt seinen Namen durch einen Beschluss des Krakauer Stadtrats vom 28. Juni 2023. Der Name erinnert an Wisława Szymborska (1923–2012), Dichterin, Essayistin und Übersetzerin, die 1996 den Nobelpreis für Literatur erhielt. Sie lebte seit 1929 in Krakau, wo sie 1945 in der Zeitung „Dziennik Polski“ debütierte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nadaje się nazwę Park im. Wisławy Szymborskiej"
+      },
+      {
+       "id": "W2",
+       "quote": "Od 1929 Wisława Szymborska mieszkała w Krakowie, gdzie debiutowała w 1945 na łamach „Dziennika Polskiego” wierszem Szukam słowa."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park im. Wisławy Szymborskiej",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/3060/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto w rejonie ul. Dolnych Młynów, ul. Rajskiej i ul. Karmelickiej, w sąsiedztwie Wojewódzkiej Biblioteki Publicznej w Krakowie z adresem przy ul. Rajskiej 1, zwanemu dalej Parkiem, nadaje się nazwę Park im. Wisławy Szymborskiej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obiekt to park; B1 dotyczy tego samego parku (ul. Dolnych Młynów, Rajska, Karmelicka), co potwierdza W1."
+   }
+  },
+  {
+   "ref": "streets:zajecza",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 podaje pochodzenie nazwy i rok 1912; podstawa document, dodano zdarzenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Tekst z motywacją z M1, podstawa document."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Dodano name_assigned 1912 i nagłówek."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Etykieta cytuje M1; wykazu DRK z 1912 r. nie ma w dowodach jako osobnej pozycji, a rok potwierdza M1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: ulica otrzymała nazwę w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zajecza",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę, pochodzącą od zajęcy, nadano w 1912 r. Ulica była wcześniej drogą do pól i leżała na peryferiach, a na tych polach żyły jeszcze wtedy zające.",
+      "en": "The name, which comes from hares, was given in 1912. The street had previously been a road to the fields and lay on the outskirts, and hares still lived in those fields at the time.",
+      "de": "Der Name, der auf Hasen zurückgeht, wurde 1912 vergeben. Die Straße war zuvor ein Weg zu den Feldern und lag am Stadtrand; auf diesen Feldern lebten damals noch Hasen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912). Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hare",
+     "de": "Hasen"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zajęcza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 drukuje dawną dzielnicę Dąbie, sąsiednią wobec dzisiejszej XIV; ten sam obiekt."
+   }
+  },
+  {
+   "ref": "streets:zamknieta",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 wyjaśnia nazwę położeniem przy torze kolejowym i podaje rok 1923; podstawa document, dodano zdarzenia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Tekst z motywacją z M1, podstawa document."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Dodano object_created i name_assigned 1923 oraz nagłówek."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Etykieta cytuje M1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1923,
+    "reason": "M1: ulicę wytyczono i nadano jej nazwę w 1923 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zamknieta",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wynika z usytuowania ulicy: zamykał ją dawny tor kolejowy z Bonarki do Płaszowa, w okresie powojennym przesunięty nieco bliżej miasta. Ulicę wytyczono i nazwano w 1923 r.",
+      "en": "The name reflects the street’s location: it was closed off by the former railway track from Bonarka to Płaszów, which was moved slightly closer to the city in the post-war period. The street was laid out and named in 1923.",
+      "de": "Der Name ergibt sich aus der Lage der Straße: Sie wurde durch das ehemalige Bahngleis von Bonarka nach Płaszów abgeschlossen, das in der Nachkriegszeit etwas näher an die Stadt verlegt wurde. Die Straße wurde 1923 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Closed",
+     "de": "Geschlossen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zamknięta",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zamknięta",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zbozowa",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 podaje motywację (magazyny zbożowe) i rok 1912; podstawa document, dodano zdarzenia, poprawiono kategorię.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: ulica otrzymała nazwę w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zbozowa",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. od magazynów zbożowych Syndykatu Rolniczego w Krakowie, które znajdowały się przy ulicy. Pierwotnie była to część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odcięta około 1911 r., gdy budowano przejazd pod torami kolejowymi.",
+      "en": "The name was given in 1912 after the grain warehouses of the Syndykat Rolniczy (Agricultural Syndicate) in Kraków, which stood on the street. It was originally part of the road to Prądnik Biały (later ulica Prądnicka), cut off around 1911 when an underpass was built beneath the railway tracks.",
+      "de": "Der Name wurde 1912 nach den Getreidespeichern des Syndykat Rolniczy (Landwirtschaftssyndikat) in Krakau vergeben, die an der Straße lagen. Ursprünglich war sie ein Teil des Weges nach Prądnik Biały (der späteren ulica Prądnicka), der um 1911 beim Bau einer Unterführung unter den Bahngleisen abgetrennt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica stanowiła pierwotnie część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odciętą, gdy około r. 1911 budowano przejazd pod torami kolejowymi."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grain",
+     "de": "Getreide"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Zbożowa",
+      "precision": "circa",
+      "start": 1911,
+      "end": null,
+      "original_label": "około r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica stanowiła pierwotnie część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odciętą, gdy około r. 1911 budowano przejazd pod torami kolejowymi."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zbożowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Kategoria zmieniona z nature na building, bo nazwa pochodzi od magazynów."
+   }
+  },
+  {
+   "ref": "streets:swietego_ducha",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 opisuje szpital i kościół Św. Ducha na miejscu placu oraz datuje nazwę; podstawa document, patronat pośredni, dodano zdarzenia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Tekst o szpitalu i kościele Św. Ducha, podstawa document, patronat indirect."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Zdarzenia i nagłówek jako lata 1880–1889, bo M1 mówi o nadaniu „od lat osiemdziesiątych”; period ma pierwszeństwo przed attested 1880."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Etykieta cytuje M1."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1880,
+    "end": 1889,
+    "reason": "M1: plac istnieje i nosi tę nazwę od lat osiemdziesiątych XIX w.; okres ma pierwszeństwo przed samym poświadczeniem z 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_ducha",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Plac istnieje i nosi powyższą nazwę od lat osiemdziesiątych XIX w. (W 1880, DRK 1881). Do tego czasu znajdowały się tu budynki jednego z naj starszych szpitali w Polsce, prowadzonego przez zakon szpitalnikow Św. Ducha (zwanych powszechnie duchakami)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do szpitala i kościoła Świętego Ducha, które stały w tym miejscu. Był to jeden z najstarszych szpitali w Polsce, prowadzony przez zakon szpitalników Świętego Ducha, zwanych duchakami, przeniesiony do miasta w 1244 r. Plac istnieje i nosi tę nazwę od lat osiemdziesiątych XIX w. Na pół zrujnowane gotyckie budynki kościoła i szpitala rozebrano około 1886 r. mimo oporu społeczeństwa, a w ich miejscu powstał teatr miejski (1893).",
+      "en": "The name refers to the hospital and church of the Holy Spirit that stood on this site. The hospital, one of the oldest in Poland, was run by the Hospitallers of the Holy Spirit, known as “duchacy”, and was moved into the city in 1244. The square has existed and borne this name since the 1880s. The half-ruined Gothic church and hospital buildings were demolished around 1886 despite public opposition, and the municipal theatre (1893) was built in their place.",
+      "de": "Der Name bezieht sich auf das Spital und die Kirche zum Heiligen Geist, die an dieser Stelle standen. Das Spital, eines der ältesten in Polen, wurde vom Hospitalorden vom Heiligen Geist geführt, dessen Brüder „duchacy“ genannt wurden, und 1244 in die Stadt verlegt. Der Platz besteht seit den 1880er-Jahren und trägt seither diesen Namen. Die halb verfallenen gotischen Kirchen- und Spitalgebäude wurden um 1886 trotz des Widerstands der Bevölkerung abgerissen; an ihrer Stelle entstand das Stadttheater (1893)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Plac istnieje i nosi powyższą nazwę od lat osiemdziesiątych XIX w. (W 1880, DRK 1881). Do tego czasu znajdowały się tu budynki jednego z naj starszych szpitali w Polsce, prowadzonego przez zakon szpitalnikow Św. Ducha (zwanych powszechnie duchakami)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1244 biskup Prandota przeniosł klasztor. i szpital do miasta. Kościół klasztorny pod wezwaniem Św. Ducha"
+      },
+      {
+       "id": "M1",
+       "quote": "gotyckie budynki kościoła i szpitala Św. Ducha, na pół zrujnowane, zostały rozebrane - pomimo oporu społeczenstwa - około r. 1886"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Holy Spirit",
+     "de": "Heiliger Geist"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Św. Ducha",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "od lat osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Plac istnieje i nosi powyższą nazwę od lat osiemdziesiątych XIX w. (W 1880, DRK 1881)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Św. Ducha",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "od lat osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Plac istnieje i nosi powyższą nazwę od lat osiemdziesiątych XIX w. (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 to właściwe hasło placu (dzielnica „Zwierzyniec” pochodzi z sąsiedniego hasła, w tekście jest Śródmieście). Odsyłacz X1 dotyczy ul. Św. Ducha (Lubelska), nie placu."
+   }
+  }
+ ]
+}

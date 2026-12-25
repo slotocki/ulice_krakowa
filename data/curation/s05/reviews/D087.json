@@ -1,0 +1,825 @@
+{
+ "batch": "D087",
+ "items": [
+  {
+   "ref": "streets:sliska",
+   "decision": "accepted",
+   "reason": "Położenie na stromym stoku Krzemionek i powstanie na początku XX w. wynikają z hasła dla Podgórza, a rok nadania słusznie pominięto, bo hasło go nie podaje."
+  },
+  {
+   "ref": "streets:slusarska",
+   "decision": "corrected",
+   "reason": "Brakowało zdarzenia zmiany nazwy Zabłocie Boczna na Ślusarska (1951), nazwa przy wytyczeniu ok. 1933 r. brzmiała Zabłocie Boczna, a cytat etymologii nie obejmował zdania o pochodzeniu nazwy.",
+   "fixed": {
+    "ref": "streets:slusarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa obecna prawdopodobnie miała związek ze wzmiankowaną wyżej fabryką"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie miała związek z Krakowską Fabryką Drutu i Wyrobów Żelaznych, na której gruntach otwarto ulicę około 1933 r. Do 1951 r. ulica nazywała się Zabłocie Boczna; potem nadano jej obecną nazwę.",
+      "en": "The name was probably connected with the Kraków Wire and Iron Goods Factory, on whose land the street was opened around 1933. Until 1951 the street was called Zabłocie Boczna; it was then given its present name.",
+      "de": "Der Name hing wahrscheinlich mit der Krakauer Draht- und Eisenwarenfabrik zusammen, auf deren Gelände die Straße um 1933 eröffnet wurde. Bis 1951 hieß die Straße Zabłocie Boczna; danach erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono około r. 1933 (Otwarcie ulicy na gruntach Krakowskiej Fabryki Drutu i Wyrobów Żelaznych DRK 1933); do r. 1951 nazywała się ul. Zabłocie Boczna"
+      },
+      {
+       "id": "M1",
+       "quote": "do r. 1951 nazywała się ul. Zabłocie Boczna N adana jej następnie nazwa obecna prawdopodobnie miała związek ze wzmiankowaną wyżej fabryką"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Locksmiths’",
+     "de": "Schlosser"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zabłocie Boczna",
+      "precision": "circa",
+      "start": 1933,
+      "end": null,
+      "original_label": "Ulicę wytyczono około r. 1933",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono około r. 1933 (Otwarcie ulicy na gruntach Krakowskiej Fabryki Drutu i Wyrobów Żelaznych DRK 1933)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Ślusarska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "do r. 1951 nazywała się ul. Zabłocie Boczna",
+      "ev": {
+       "id": "M1",
+       "quote": "do r. 1951 nazywała się ul. Zabłocie Boczna N adana jej następnie nazwa obecna prawdopodobnie miała związek ze wzmiankowaną wyżej fabryką"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:slaska",
+   "decision": "corrected",
+   "reason": "W tekście pominięto wytyczenie ulicy w latach dwudziestych XX w. i przebieg traktu, a DE „Schlesischer Trakt” to kalka, zaś literal „Schlesische” jest formą odmienioną bez rzeczownika.",
+   "fixed": {
+    "ref": "streets:slaska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "otrzymała nazwę, która wiąże się z przechodzącym tędy (poprzez ulice Długą, dzisiejszą Śląską, Wrocławską i Łokietka) średniowiecznym jeszcze traktem śląskim"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z przechodzącym tędy średniowiecznym traktem śląskim, który biegł ulicami Długą, dzisiejszą Śląską, Wrocławską i Łokietka. Ulicę wytyczono w latach dwudziestych XX w., a nazwę otrzymała w 1926 r.",
+      "en": "The name refers to the medieval Silesian road that passed this way, along the streets Długa, today’s Śląska, Wrocławska and Łokietka. The street was laid out in the twenties of the 20th century and received its name in 1926.",
+      "de": "Der Name bezieht sich auf die mittelalterliche schlesische Landstraße, die hier entlangführte, und zwar über die Straßen Długa, die heutige Śląska, Wrocławska und Łokietka. Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und erhielt ihren Namen 1926."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w r. 1926 (DRK 1926) otrzymała nazwę, która wiąże się z przechodzącym tędy (poprzez ulice Długą, dzisiejszą Śląską, Wrocławską i Łokietka) średniowiecznym jeszcze traktem śląskim."
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejsza ulica wytyczona została w latach dwudziestych naszego wieku"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Silesian",
+     "de": "Schlesisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Śląska",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona została w latach dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejsza ulica wytyczona została w latach dwudziestych naszego wieku"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Śląska",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926 (DRK 1926) otrzymała nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1926 (DRK 1926) otrzymała nazwę, która wiąże się z przechodzącym tędy (poprzez ulice Długą, dzisiejszą Śląską, Wrocławską i Łokietka) średniowiecznym jeszcze traktem śląskim."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_benedykta",
+   "decision": "accepted",
+   "reason": "Nazwa od kościoła (indirect), dawna nazwa Batorego, poświadczenie 1900 i zmiana w 1917 r. są zgodne z hasłem, a niepotwierdzona data 1912 nie została użyta."
+  },
+  {
+   "ref": "streets:swietego_brata_alberta",
+   "decision": "corrected",
+   "reason": "Cytat biogramu urywał się przed rolą, w tekście pominięto założenie zgromadzeń albertynów i albertynek, a DE „Querstraße von der Zbigniewa Herberta Straße” jest niegramatyczne.",
+   "fixed": {
+    "ref": "streets:swietego_brata_alberta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Chmielowski",
+       "birth": 1845,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski zakonnik franciszkański, założyciel zgromadzeń albertynów i albertynek, malarz, powstaniec styczniowy, święty",
+        "en": "Polish Franciscan friar, founder of the Albertine Brothers and Sisters, painter, January Uprising insurgent, saint",
+        "de": "polnischer Franziskaner, Gründer der Albertinerbrüder und Albertinerinnen, Maler, Teilnehmer des Januaraufstands, Heiliger"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "święty Brat Albert; herbu Jastrzębiec; ur. 20 sierpnia 1845 w Igołomi, zm. 25 grudnia 1916 w Krakowie) – polski zakonnik franciszkański, założyciel zgromadzenia albertynów i albertynek, powstaniec styczniowy, malarz, święty Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIV/1102/13 z dnia 2013-05-22, § 1: Nadaje się następujące nazwy: 2. ul. św. Brata Alberta /wg PESEL ul. Świętego Brata Alberta/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 2013 r. bezimiennej przecznicy ul. Zbigniewa Herberta w Dzielnicy IX. Patronem jest święty Brat Albert, czyli Adam Chmielowski (1845–1916), zakonnik franciszkański, założyciel zgromadzeń albertynów i albertynek, powstaniec styczniowy i malarz.",
+      "en": "The name was given in 2013 to an unnamed side street off Zbigniewa Herberta Street in District IX. The patron is Saint Brother Albert, that is Adam Chmielowski (1845–1916), a Franciscan friar, founder of the Albertine Brothers and Sisters, January Uprising insurgent and painter.",
+      "de": "Der Name wurde 2013 einer namenlosen Querstraße der Straße Zbigniewa Herberta im Stadtbezirk IX gegeben. Namenspatron ist der heilige Bruder Albert, also Adam Chmielowski (1845–1916), Franziskaner, Gründer der Albertinerbrüder und Albertinerinnen, Teilnehmer des Januaraufstands und Maler."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIV/1102/13 z dnia 2013-05-22, § 1: Nadaje się następujące nazwy: 2. ul. św. Brata Alberta /wg PESEL ul. Świętego Brata Alberta/ - bezimiennej przecznicy z ul. Zbigniewa Herberta"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "św. Brata Alberta",
+      "precision": "day",
+      "start": "2013-05-22",
+      "end": null,
+      "original_label": "Uchwała nr LXXIV/1102/13 z dnia 2013-05-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIV/1102/13 z dnia 2013-05-22, § 1: Nadaje się następujące nazwy: 2. ul. św. Brata Alberta /wg PESEL ul. Świętego Brata Alberta/"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_filipa",
+   "decision": "corrected",
+   "reason": "W DE pozostało polskie imię „heiligen Walenty” i niezręczne „hieß die Straße Gasse”, w PL był błędny imiesłów („ulica przybrała, przenosząc ją”), a tekst pomijał pochodzenie nazwy św. Walentego od kościoła; cytat dla Krowiej nie zawierał tej nazwy.",
+   "fixed": {
+    "ref": "streets:swietego_filipa",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nosiła nazwę ul. św. św. Filipa i Jakuba"
+      },
+      {
+       "id": "M1",
+       "quote": "stał kościół św. św. Filipa i Jakuba (rozebrany w 1801 r.)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Obecną nazwę ulica przybrała na początku XIX w.; przeniesiono ją z nieistniejącej uliczki, która prowadziła do kościoła św. św. Filipa i Jakuba, rozebranego w 1801 r. Pod koniec XV w. ulicę zaczęto nazywać ulicą św. Walentego, od sąsiedniego kościoła, a później Krowią, prawdopodobnie dlatego, że pędzono nią bydło na pastwiska miejskie.",
+      "en": "The street took its present name in the early 19th century; it was transferred from a vanished lane that had led to the church of Saints Philip and James, demolished in 1801. In the late 15th century the street began to be called St Valentine’s Street, after the neighbouring church, and later Krowia (“Cow Street”), probably because cattle were driven along it to the municipal pastures.",
+      "de": "Den heutigen Namen erhielt die Straße Anfang des 19. Jahrhunderts; er wurde von einer verschwundenen Gasse übernommen, die zur 1801 abgetragenen Kirche der Heiligen Philippus und Jakobus geführt hatte. Ende des 15. Jahrhunderts nannte man die Straße nach der benachbarten Kirche zunächst St.-Valentin-Straße, später Krowia („Kuhstraße“), wahrscheinlich weil über sie das Vieh auf die städtischen Weiden getrieben wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica przybrała na początku XIX w.; wcześniej istniała w tym rejonie inna ulica o tej samej nazwie"
+      },
+      {
+       "id": "M1",
+       "quote": "N azwę tę przeniesiono na ówczesną ul. Krowią (po raz pierwszy w W 1807 - Filipsgasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa pochodziła prawdopodobnie stąd, że ulica służyła między innymi mieszkańcom Kleparza jako droga dla bydła"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "św. Walentego",
+      "precision": "year",
+      "start": 1499,
+      "end": null,
+      "original_label": "In platea s. Valentini 1499",
+      "ev": {
+       "id": "M1",
+       "quote": "pod koniec XV w. zaczęła być nazywana - ze względu na sąsiedztwo kościoła - ulicą św. Walentego: In platea s. Valentini 1499 DKlep 67"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Krowia",
+      "precision": "year",
+      "start": 1521,
+      "end": null,
+      "original_label": "Domum in platea Vaccarum 1521",
+      "ev": {
+       "id": "M1",
+       "quote": "Następna, nieco późniejsza nazwa to ulica Krowia: Domum in platea Vaccarum 1521 DKlep 67"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "św. Filipa",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "po raz pierwszy w W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "N azwę tę przeniesiono na ówczesną ul. Krowią (po raz pierwszy w W 1807 - Filipsgasse)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "św. Filipa",
+      "precision": "range",
+      "start": 1800,
+      "end": 1809,
+      "original_label": "Obecną nazwę ulica przybrała na początku XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica przybrała na początku XIX w.; wcześniej istniała w tym rejonie inna ulica o tej samej nazwie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_idziego",
+   "decision": "corrected",
+   "reason": "W tekście pominięto pierwsze poświadczenie obecnej nazwy (1892) i istnienie bezimiennego zaułka pod koniec XVIII w., a DE „hieß die Straße Querstraße Zamkowa” i EN „Zamkowa cross street” są niezręcznymi kalkami.",
+   "fixed": {
+    "ref": "streets:swietego_idziego",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "pod nazwą obecną (związaną ze wspomnianym kościołem) występuje po raz pierwszy w W 1892"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kościoła św. Idziego, który według legendy zbudowano około 1080 r., a w istocie pochodzi z XIV w. Pod koniec XVIII w. ulica istniała jako bezimienny zaułek przy tym kościele. W XIX w. nazywano ją przecznicą Zamkową, od sąsiedztwa zamku na Wawelu; obecna nazwa występuje po raz pierwszy w 1892 r.",
+      "en": "The name comes from the church of St Giles, which according to legend was built around 1080 but in fact dates from the 14th century. At the end of the 18th century the street existed as an unnamed lane beside the church. In the 19th century it was called przecznica Zamkowa (“Castle Side Street”), because it lay near Wawel Castle; the present name first appears in 1892.",
+      "de": "Der Name geht auf die Kirche des heiligen Ägidius zurück, die der Legende nach um 1080 erbaut wurde, tatsächlich aber aus dem 14. Jahrhundert stammt. Ende des 18. Jahrhunderts bestand die Straße als namenlose Gasse bei dieser Kirche. Im 19. Jahrhundert nannte man sie wegen der Nähe zum Wawelschloss przecznica Zamkowa („Schlossquergasse“); der heutige Name ist erstmals 1892 belegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W XIX w. nazywano ją (ponieważ znajdowała się w sąsiedztwie zamku na Wawelu) przecznicą Zamkową (P 1836, P 1885)"
+      },
+      {
+       "id": "M1",
+       "quote": "pod nazwą obecną (związaną ze wspomnianym kościołem) występuje po raz pierwszy w W 1892"
+      },
+      {
+       "id": "M1",
+       "quote": "Jako bezimienny zaułek koło kościoła św. Idziego (zbudowanego wedle legendy około r. 1080, w istocie pochodzącego z XIV w.) istniała na pewno pod koniec XVIII w."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "przecznica Zamkowa",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "przecznicą Zamkową (P 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. nazywano ją (ponieważ znajdowała się w sąsiedztwie zamku na Wawelu) przecznicą Zamkową (P 1836, P 1885)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "św. Idziego",
+      "precision": "year",
+      "start": 1892,
+      "end": null,
+      "original_label": "występuje po raz pierwszy w W 1892",
+      "ev": {
+       "id": "M1",
+       "quote": "pod nazwą obecną (związaną ze wspomnianym kościołem) występuje po raz pierwszy w W 1892"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "św. Idziego",
+      "precision": "day",
+      "start": "2004-07-07",
+      "end": null,
+      "original_label": "Uchwała nr LIII/510/04 z dnia 2004-07-07",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LIII/510/04 z dnia 2004-07-07, § 1: 2. Ustala się ciąg komunikacyjny ul. św. Idziego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_jacka",
+   "decision": "corrected",
+   "reason": "Lata 1849–1855 dotyczą budowy fortyfikacji, a nie ulicy, która stała się nią w latach dwudziestych XX w.; w tekście pominięto genezę jako drogi dojazdowej, a cytat biogramu urywał się przed rolą.",
+   "fixed": {
+    "ref": "streets:swietego_jacka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Odrowąż",
+       "birth": 1183,
+       "death": 1257,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski dominikanin, misjonarz, kaznodzieja, święty",
+        "en": "Polish Dominican friar, missionary and preacher, saint",
+        "de": "polnischer Dominikaner, Missionar und Prediger, Heiliger"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ŚW. JACEK ODROWĄŻ (przed 1200-1257). Przebywał wraz ze swym krewnym, biskupem krakowskim Iwonem Odrowążem"
+        },
+        {
+         "id": "W1",
+         "quote": "Jacek Odrowąż (herbu Odrowąż, ur. 1183 w Kamieniu Śląskim, zm. 15 sierpnia 1257 w Krakowie) – polski duchowny katolicki, dominikanin, misjonarz, kaznodzieja, święty Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywacją jej nadania była prawdopodobnie związana z tym terenem legenda o wskrzeszeniu przez św. Jacka utopionego w Wiśle młodzieńca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1926 r., prawdopodobnie z powodu związanej z tym terenem legendy o wskrzeszeniu przez św. Jacka młodzieńca utopionego w Wiśle. Patronem jest Jacek Odrowąż (1183–1257), dominikanin, który współdziałał przy założeniu klasztoru dominikańskiego w Krakowie. Ulica była początkowo drogą dojazdową do fortyfikacji zbudowanych w l. 1849–1855, a ulicą stała się w latach dwudziestych XX w.",
+      "en": "The name was given in 1926, probably because of a local legend in which St Hyacinth (Polish: Jacek) brought back to life a young man drowned in the Vistula. The patron is Jacek Odrowąż (1183–1257), a Dominican friar who helped to found the Dominican friary in Kraków. It was originally an access road to fortifications built in 1849–1855 and became a street in the twenties of the 20th century.",
+      "de": "Der Name wurde 1926 vergeben, wahrscheinlich wegen einer mit dieser Gegend verbundenen Legende, nach der der heilige Hyazinth (polnisch Jacek) einen in der Weichsel ertrunkenen jungen Mann wieder zum Leben erweckte. Namenspatron ist Jacek Odrowąż (1183–1257), ein Dominikaner, der an der Gründung des Dominikanerklosters in Krakau mitwirkte. Ursprünglich war sie eine Zufahrt zu den 1849–1855 errichteten Befestigungen; zur Straße wurde sie in den zwanziger Jahren des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926). Motywacją jej nadania była prawdopodobnie związana z tym terenem legenda o wskrzeszeniu przez św. Jacka utopionego w Wiśle młodzieńca"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstanie swe zawdzięcza zbudowanym w L 1849-1855 fortyfikacjom, do których stanowiła drogę dojazdową."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "św. Jacka",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Ulicą stała się w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "św. Jacka",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1926 (DRK 1926)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_jana",
+   "decision": "corrected",
+   "reason": "Hasło mówi o ciągłości nazwy (od początku XIV w. po niemiecku, potem po łacinie, od połowy XVI w. po polsku), a tekst odnosił to do ulicy i kończył się niezrozumiałym „po niemiecku” / „in German” / „auf Deutsch”.",
+   "fixed": {
+    "ref": "streets:swietego_jana",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta ma związek z kościołem św. Jana, pochodzącym prawdopodobnie z XII w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z kościołem św. Jana, pochodzącym prawdopodobnie z XII w. Notowano ją od początku XIV w.: najpierw po niemiecku (1308), później po łacinie, a od połowy XVI w. po polsku. W okresie przedlokacyjnym przebiegał tędy szlak handlowy prowadzący na północ.",
+      "en": "The name is connected with the church of St John, which probably dates from the 12th century. It has been recorded since the early 14th century: first in German (1308), later in Latin, and from the mid-16th century in Polish. Before the town received its charter, a trade route leading north ran this way.",
+      "de": "Der Name hängt mit der Johanneskirche zusammen, die wahrscheinlich aus dem 12. Jahrhundert stammt. Er ist seit Anfang des 14. Jahrhunderts belegt: zuerst auf Deutsch (1308), später auf Latein und ab der Mitte des 16. Jahrhunderts auf Polnisch. Vor der Verleihung des Stadtrechts verlief hier ein nach Norden führender Handelsweg."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy, zachowana do dziś, notowana była od początku w. XIV, zrazu po niemiecku, później po łacinie: In sente Iohannis Gasse 1308 RmK I, 62"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta ma związek z kościołem św. Jana, pochodzącym prawdopodobnie z XII w."
+      },
+      {
+       "id": "M1",
+       "quote": "W okresie przedlokacyjnym przebiegał tędy szlak handlowy, prowadzący z rejonu dzisiejszego Rynku na północ"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "św. Jana",
+      "precision": "year",
+      "start": 1308,
+      "end": null,
+      "original_label": "In sente Iohannis Gasse 1308",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ulicy, zachowana do dziś, notowana była od początku w. XIV, zrazu po niemiecku, później po łacinie: In sente Iohannis Gasse 1308 RmK I, 62"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_krzyza",
+   "decision": "corrected",
+   "reason": "Nazwę „Rzeźniczy” błędnie wyjaśniono sąsiedztwem rzeźników i targowiska, choć hasło wywodzi ją od ówczesnej nazwy ul. Mikołajskiej, a „zapewne” odnosi się tylko do Świniej; pominięto też nazwy odcinków z XIX w.",
+   "fixed": {
+    "ref": "streets:swietego_krzyza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta wiąże się oczywiście ze wzmiankowanym już kościołem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kościoła Świętego Krzyża u północnego krańca ulicy, według tradycji ufundowanego przez biskupa krakowskiego Pełkę w l. 1186–1207. Średniowieczne nazwy są niepewne: w drugiej połowie XIV w. pojawia się zaułek Rzeźniczy, od ówczesnej nazwy ul. Mikołajskiej. W XVI–XVIII w. ulicę zwano Świnią, zapewne od mieszkających tu rzeźników i bliskości targowiska oraz rzeźni. W XIX w. odcinki miały osobne nazwy, m.in. Różana i św. Rocha; w 1881 r. dla całej ulicy ustalono nazwę Św. Krzyża.",
+      "en": "The name comes from the Church of the Holy Cross at the northern end of the street, according to tradition founded by Bishop Pełka of Kraków in 1186–1207. The medieval names are uncertain: in the second half of the 14th century the name zaułek Rzeźniczy (“Butchers’ Lane”) appears, after the name then used for Mikołajska Street. In the 16th–18th centuries the street was called Świnia (“Pig Street”), probably because of the butchers living here and the nearby market and slaughterhouse. In the 19th century its sections had separate names, including Różana and św. Rocha; in 1881 the name Św. Krzyża was fixed for the whole street.",
+      "de": "Der Name geht auf die Heilig-Kreuz-Kirche am nördlichen Ende der Straße zurück, die der Überlieferung nach der Krakauer Bischof Pełka in den Jahren 1186–1207 stiftete. Die mittelalterlichen Namen sind unsicher: In der zweiten Hälfte des 14. Jahrhunderts erscheint der Name zaułek Rzeźniczy („Fleischergasse“), nach dem damaligen Namen der Straße Mikołajska. Vom 16. bis 18. Jahrhundert hieß die Straße Świnia („Schweinestraße“), wohl wegen der hier wohnenden Fleischer und der Nähe von Markt und Schlachthof. Im 19. Jahrhundert trugen die Abschnitte eigene Namen, darunter Różana und św. Rocha; 1881 wurde für die ganze Straße der Name Św. Krzyża festgelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta wiąże się oczywiście ze wzmiankowanym już kościołem, położonym u jej północnego krańca, według tradycji ufundowanym przez biskupa krakowskiego Pełkę w l. 1186-1207"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę ustalono w r. 1881 (DRK 1881) i od tego czasu cała ulica nazywa się ul. Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XIV w. zaczęto ją nazywać przecznicą lub zaułkiem Rzeźniczym (w związku z ówczesną nazwą ul. Mikołajskiej: ulica Rzeźnicza - platea Carnificum)"
+      },
+      {
+       "id": "M1",
+       "quote": "ulicą Świnią (co wiązało się zapewne z zamieszkującymi tę część miasta rzeźnikami, a także sąsiedztwem targowiska i rzeźni miejskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Holy Cross",
+     "de": "Heiliges Kreuz"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "zaułek Rzeźniczy",
+      "precision": "year",
+      "start": 1371,
+      "end": null,
+      "original_label": "vico platee Carnificum 1371",
+      "ev": {
+       "id": "M1",
+       "quote": "zaułkiem Rzeźniczym (w związku z ówczesną nazwą ul. Mikołajskiej: ulica Rzeźnicza - platea Carnificum): Domum ... [in] vico platee Carnificum 1371 Łk 585"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Świnia",
+      "precision": "year",
+      "start": 1560,
+      "end": null,
+      "original_label": "In platea Scropharum 1560",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą Świnią (co wiązało się zapewne z zamieszkującymi tę część miasta rzeźnikami, a także sąsiedztwem targowiska i rzeźni miejskiej: Targ Świński na Wesołej przed Nową Brama W 1807): In platea Scropharum 1560 PpK I, 1052"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Świętego Krzyża",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "Nazwę ustalono w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę ustalono w r. 1881 (DRK 1881) i od tego czasu cała ulica nazywa się ul. Św. Krzyża"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_marka",
+   "decision": "corrected",
+   "reason": "Pominięto najwcześniejsze poświadczenie nazwy św. Marka (1353) dla części zachodniej, przez co tekst błędnie sugerował, że pierwsza była Rogacka, oraz nazwę Szrotarska części wschodniej.",
+   "fixed": {
+    "ref": "streets:swietego_marka",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "Kościół św. Marka (położony w narożniku obecnych ulic Sławkowskiej i św. Marka)"
+      },
+      {
+       "id": "M2",
+       "quote": "Najwcześniejszym określeniem dla zachodniej, sąsiadującej z kościołem części ulicy był zaułek lub przecznica św. Marka: In vico sancti Marci 1353 RmK I, 1652"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kościoła św. Marka, stojącego na rogu ulicy. Zachodnią część już w 1353 r. nazywano zaułkiem lub przecznicą św. Marka, a nieco później Rogacką, od kanoników zwanych rogaczami ze względu na kształt kapeluszy. Wschodnią część w XV i XVI w. nazywano Szrotarską, od narożnego domu szrotmistrza miejskiego (szrotarz przewoził beczki z piwem). W XIX w. odcinki nosiły różne nazwy; w 1881 r. Rada Miejska nazwała całą ulicę św. Marka.",
+      "en": "The name comes from St Mark’s Church, which stands at the corner of the street. As early as 1353 the western part was called St Mark’s Lane or Side Street, and somewhat later Rogacka, after the canons nicknamed rogacze (“horned ones”) because of the shape of their hats. In the 15th and 16th centuries the eastern part was called Szrotarska, after the corner house of the municipal szrotmistrz (a szrotarz transported beer barrels). In the 19th century the sections bore various names; in 1881 the City Council named the whole street after St Mark.",
+      "de": "Der Name geht auf die Markuskirche zurück, die an der Ecke der Straße steht. Der westliche Teil hieß schon 1353 Markusgasse oder Markusquergasse und etwas später Rogacka, nach den Kanonikern, die wegen der Form ihrer Hüte rogacze („Gehörnte“) genannt wurden. Der östliche Teil hieß im 15. und 16. Jahrhundert Szrotarska, nach dem Eckhaus des städtischen szrotmistrz (ein szrotarz beförderte Bierfässer). Im 19. Jahrhundert trugen die Abschnitte verschiedene Namen; 1881 benannte der Stadtrat die ganze Straße nach dem heiligen Markus."
+     },
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "Kościół św. Marka (położony w narożniku obecnych ulic Sławkowskiej i św. Marka)"
+      },
+      {
+       "id": "M2",
+       "quote": "z powodu kształtu noszonych przez nich kapeluszy zwanych potocznie rogaczami"
+      },
+      {
+       "id": "M2",
+       "quote": "W r. 1881 Rada Miejska, porządkując nazwy ulic, postanowiła całą ulicę nazwać ul. św. Marka (DRK 1881)"
+      },
+      {
+       "id": "M2",
+       "quote": "Najwcześniejszym określeniem dla zachodniej, sąsiadującej z kościołem części ulicy był zaułek lub przecznica św. Marka: In vico sancti Marci 1353 RmK I, 1652"
+      },
+      {
+       "id": "M2",
+       "quote": "ponieważ na rogu ul. Szpitalnej znajdował się dom należący do szrotmistrza miejskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "św. Marka",
+      "precision": "year",
+      "start": 1353,
+      "end": null,
+      "original_label": "In vico sancti Marci 1353",
+      "ev": {
+       "id": "M2",
+       "quote": "Najwcześniejszym określeniem dla zachodniej, sąsiadującej z kościołem części ulicy był zaułek lub przecznica św. Marka: In vico sancti Marci 1353 RmK I, 1652"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rogacka",
+      "precision": "year",
+      "start": 1373,
+      "end": null,
+      "original_label": "In platea Cornutorum 1373",
+      "ev": {
+       "id": "M2",
+       "quote": "nazwa ulicy lub przecznicy Rogackiej: In platea Cornutorum 1373 Łk 906"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "św. Marka",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "postanowiła całą ulicę nazwać ul. św. Marka",
+      "ev": {
+       "id": "M2",
+       "quote": "W r. 1881 Rada Miejska, porządkując nazwy ulic, postanowiła całą ulicę nazwać ul. św. Marka (DRK 1881)"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ]
+   }
+  },
+  {
+   "ref": "streets:swietego_piotra",
+   "decision": "accepted",
+   "reason": "Akt z 1991 r. dowodzi tylko zmiany nazwy z ul. Walerego Bagińskiego i nie mówi, czy chodzi o bezpośredni patronat, czy o nazwę miejscową, więc nieustalony patron jest ostrożnym i poprawnym wynikiem."
+  },
+  {
+   "ref": "streets:swietego_rafala_kalinowskiego",
+   "decision": "accepted",
+   "reason": "Akt z 2002 r. wprost nadaje nazwę ulicy w Dzielnicy I, a daty 1835–1907 i biogram są zgodne z W1."
+  },
+  {
+   "ref": "streets:swietego_sebastiana",
+   "decision": "corrected",
+   "reason": "Zdanie „Wytyczona pod koniec lat…” nie miało podmiotu (urwany równoważnik), DE powtarzało „Den Straßennamen erhielt die Straße”, a pominięto rozebranie kościoła w 1821 r. i wcześniejsze nieoficjalne używanie nazwy.",
+   "fixed": {
+    "ref": "streets:swietego_sebastiana",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związaną z nie istniejącym już kościołem nazwę ul. św. Sebastiana (używaną nieoficjalnie wcześniej) nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od nieistniejącego kościoła św. św. Sebastiana i Rocha, zbudowanego w 1528 r. na wysepce na stawie i rozebranego w 1821 r. Ulicę wytyczono pod koniec lat siedemdziesiątych XIX w. na terenie tzw. Łąki św. Sebastiana. Nazwę, używaną wcześniej nieoficjalnie, nadano oficjalnie w 1880 r. Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w 1893 r.",
+      "en": "The name comes from the former church of Saints Sebastian and Roch, built in 1528 on a small island in a pond and demolished in 1821. The street was laid out in the late seventies of the 19th century on what was known as St Sebastian’s Meadow. The name, previously used unofficially, was officially given in 1880. The extension towards Kazimierz, beyond Dietla Street, was built in 1893.",
+      "de": "Der Name geht auf die nicht mehr bestehende Kirche der Heiligen Sebastian und Rochus zurück, die 1528 auf einer kleinen Insel in einem Teich erbaut und 1821 abgetragen wurde. Die Straße wurde Ende der siebziger Jahre des 19. Jahrhunderts auf der sogenannten Sankt-Sebastians-Wiese angelegt. Der zuvor inoffiziell gebrauchte Name wurde 1880 offiziell vergeben. Die Verlängerung in Richtung Kazimierz, über die Straße Dietla hinaus, entstand 1893."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na wysepce na stawie zbudowano w r. 1528 kościół św. św. Sebastiana i Rocha oraz szpital dla chorych wenerycznie (rozebrany w r. 1821)"
+      },
+      {
+       "id": "M1",
+       "quote": "nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "św. Sebastiana",
+      "precision": "range",
+      "start": 1877,
+      "end": 1879,
+      "original_label": "pod koniec lat siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została pod koniec lat siedemdziesiątych XIX w. (P 1878) na terenie tzw. Łąki św. Sebastiana"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "św. Sebastiana",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "nadano ulicy oficjalnie w r. 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Związaną z nie istniejącym już kościołem nazwę ul. św. Sebastiana (używaną nieoficjalnie wcześniej) nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "św. Sebastiana",
+      "precision": "year",
+      "start": 1893,
+      "end": null,
+      "original_label": "Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w r. 1893",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w r. 1893 (DRK 1893)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_stanislawa",
+   "decision": "accepted",
+   "reason": "Hasło wprost wiąże nazwę z kościołem na Skałce, więc indirect jest właściwe, a wytyczenie na początku XX w. i nadanie nazwy w 1912 r. są zgodne z cytatem."
+  }
+ ]
+}

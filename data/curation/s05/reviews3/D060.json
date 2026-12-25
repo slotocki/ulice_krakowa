@@ -1,0 +1,93 @@
+{
+ "batch": "D060",
+ "items": [
+  {
+   "ref": "streets:profesora_wladyslawa_szafera",
+   "reason": "Ulica miała wcześniej nazwę al. Pokoju Boczna, więc zdarzenie z 1975 r. to zmiana nazwy (name_changed), a nie pierwsze nadanie; tekst bez zmian. Jednolity zapis: 1970–1975 → 1970–1979. Zakres przycięty do pewnego roku: 1970–1979 → 1970–1975.",
+   "fixed": {
+    "ref": "streets:profesora_wladyslawa_szafera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Szafer",
+       "birth": 1886,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "botanik, profesor Uniwersytetu Jagiellońskiego",
+        "en": "botanist, professor at the Jagiellonian University",
+        "de": "Botaniker, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW SZAFER (1886-1970), botanik, członek PAU i PAN, od r. 1917 profesor Uniwersytetu Jagiellońskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 23 lipca 1886 w Sosnowcu, zm. 16 listopada 1970 w Krakowie) – polski botanik, profesor UJ"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SZAFER (1886-1970), botanik, członek PAU i PAN, od r. 1917 profesor Uniwersytetu Jagiellońskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica wytyczona na początku lat siedemdziesiątych XX w. pierwotnie nosiła nazwę al. Pokoju Bocznej. Nazwę obecną nadano w 1975 r. ze względu na sąsiedztwo Ogrodu Botanicznego; upamiętnia ona botanika Władysława Szafera (1886–1970), długoletniego dyrektora krakowskiego Ogrodu Botanicznego.",
+      "en": "The street was laid out in the early 1970s and was originally called al. Pokoju Boczna. The present name was given in 1975 because of its proximity to the Botanical Garden. It honours the botanist Władysław Szafer (1886–1970), long-time director of the Kraków Botanical Garden.",
+      "de": "Die Straße wurde Anfang der 1970er-Jahre angelegt und hieß zunächst al. Pokoju Boczna. Den heutigen Namen erhielt sie 1975 wegen der Nähe zum Botanischen Garten. Der Name ehrt den Botaniker Władysław Szafer (1886–1970), langjährigen Direktor des Krakauer Botanischen Gartens."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat siedemdziesiątych XX w., pierwotnie nosiła nazwę al. Pokoju Bocznej."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w r. 1975 ze względu na sąsiedztwo Ogrodu Botanicznego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "al. Pokoju Boczna",
+      "precision": "range",
+      "start": 1970,
+      "end": 1975,
+      "original_label": "wytyczona na początku lat siedemdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat siedemdziesiątych XX w., pierwotnie nosiła nazwę al. Pokoju Bocznej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Profesora Władysława Szafera",
+      "precision": "year",
+      "start": 1975,
+      "end": null,
+      "original_label": "Nazwę obecną nadano jej w r. 1975",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w r. 1975 ze względu na sąsiedztwo Ogrodu Botanicznego."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Źródło: „na początku lat siedemdziesiątych”; górna granica zakresu to rok nadania obecnej nazwy (1975)."
+   }
+  }
+ ]
+}

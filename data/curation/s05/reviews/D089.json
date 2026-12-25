@@ -1,0 +1,246 @@
+{
+ "batch": "D089",
+ "items": [
+  {
+   "ref": "streets:zelazna",
+   "decision": "corrected",
+   "reason": "Tłumaczenia EN/DE były kalkami („The name was justified by”, „wurde … begründet”), a flaga district_unverified jest bezpodstawna: nazwa i typ są te same, a inna dzielnica w M nie podważa GIS.",
+   "fixed": {
+    "ref": "streets:zelazna",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę (uzasadnioną znajdującym się przy niej składem żelaznym) otrzymała w r. 1912"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę uzasadniał skład żelazny znajdujący się przy ulicy. Na początku XX w. była to bezimienna droga na Morgensternówce; obecną nazwę otrzymała w 1912 r.",
+      "en": "The street was named after an iron depot that stood beside it. In the early 20th century it was an unnamed road in Morgensternówka; it received its present name in 1912.",
+      "de": "Die Straße wurde nach einem Eisenlager benannt, das sich an ihr befand. Anfang des 20. Jahrhunderts war sie ein namenloser Weg in Morgensternówka; ihren heutigen Namen erhielt sie 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca na początku XX w. bezimienna droga na Morgensternówce (DRK 1912) nazwę (uzasadnioną znajdującym się przy niej składem żelaznym) otrzymała w r. 1912."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Iron",
+     "de": "Eisern"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Żelazna",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Istniejąca na początku XX w. bezimienna droga na Morgensternówce (DRK 1912) nazwę (uzasadnioną znajdującym się przy niej składem żelaznym) otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zmujdzka",
+   "decision": "corrected",
+   "reason": "Tekst nie mówił, że nazwa pochodzi od krainy Żmudź, i pomijał jej pamiątkowy charakter oraz wcześniejszą bezimienność ulicy; brakowało literal dla przymiotnika od miejsca.",
+   "fixed": {
+    "ref": "streets:zmujdzka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej peryferyjna ulica nazwę otrzymała w r. 1912 (DRK 1912)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Żmudzi (lit. Żemaite), krainy na Litwie; ma charakter pamiątkowy. Bezimienna wcześniej, peryferyjna ulica otrzymała ją w 1912 r. w dawnej postaci, bliższej oryginalnej: po polsku mówiono najpierw Żmójdź, Żmujdź, a później Żmudź.",
+      "en": "The name comes from Samogitia (Polish: Żmudź, Lithuanian: Żemaite), a region in Lithuania, and is commemorative. The previously unnamed street on the outskirts received it in 1912 in an older form closer to the original: in Polish the region was first called Żmójdź or Żmujdź, and later Żmudź.",
+      "de": "Der Name leitet sich von Schemaitien (polnisch Żmudź, litauisch Żemaite) ab, einer Region in Litauen, und hat Gedenkcharakter. Die zuvor namenlose Straße am Stadtrand erhielt ihn 1912 in einer älteren, dem Original näheren Form: Im Polnischen hieß die Region zunächst Żmójdź oder Żmujdź, später Żmudź."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nadano ją w dawnej, bliższej oryginalnej postaci (litewska forma Żemaite - na polskim gruncie Żmójdź, Żmujdź, później Żmudź, żmudzki, żmujdzki, por. SEB 653, SW VIII, 713)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ma charakter pamiątkow"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Samogitia",
+     "de": "Schemaitien"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Żmujdzka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej peryferyjna ulica nazwę otrzymała w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M urywa się na słowie „pamiątkow[y]”."
+   }
+  },
+  {
+   "ref": "streets:zonkilowa",
+   "decision": "corrected",
+   "reason": "Tekst pomijał datę nadania nazwy znaną z aktu, a EN/DE zostawiały polskie „żonkil” bez przekładu.",
+   "fixed": {
+    "ref": "streets:zonkilowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXXII/256/03 z dnia 2003-11-19, § 1: Nadaje się następujące nazwy: 3/ ul. Żonkilowa"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od żonkila, rośliny cebulowej. Nadano ją uchwałą Rady Miasta z 19 listopada 2003 r.",
+      "en": "The name comes from the jonquil (Polish: żonkil), a bulbous plant. It was given by a City Council resolution of 19 November 2003.",
+      "de": "Der Name leitet sich von der Jonquille (polnisch żonkil), einer Zwiebelpflanze, ab. Er wurde mit Beschluss des Stadtrats vom 19. November 2003 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXXII/256/03 z dnia 2003-11-19, § 1: Nadaje się następujące nazwy: 3/ ul. Żonkilowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Jonquil",
+     "de": "Jonquille"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Żonkilowa",
+      "precision": "day",
+      "start": "2003-11-19",
+      "end": null,
+      "original_label": "Uchwała nr XXXII/256/03 z dnia 2003-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXXII/256/03 z dnia 2003-11-19, § 1: Nadaje się następujące nazwy: 3/ ul. Żonkilowa /wg PESEL ul. Żonkilowa/ - położonej w Dzielnicy XVII"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zytnia",
+   "decision": "accepted",
+   "reason": "Pochodzenie od żyta, zastrzeżenie „prawdopodobnie”, rok 1912 i tłumaczenia zgodne z M1."
+  },
+  {
+   "ref": "streets:zoltej_cizemki",
+   "decision": "corrected",
+   "reason": "Cytaty urywały się przed tytułem powieści, który jest istotą etymologii; label zdarzenia zawierał „ulica”, a znacząca nazwa nie miała literal.",
+   "fixed": {
+    "ref": "streets:zoltej_cizemki",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta, korespondująca tematycznie z nazwami sąsiednich ulic, jest aluzją do tytułu znanej powiesci dla dzieci A. Domańskiej \"Historia żółtej ciżemki\"."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nadano jej nazwę około 1965 r. Nazwa, korespondująca tematycznie z nazwami sąsiednich ulic, jest aluzją do tytułu znanej powieści dla dzieci A. Domańskiej „Historia żółtej ciżemki”.",
+      "en": "The street was laid out and named around 1965. The name, thematically matching the names of neighbouring streets, alludes to the title of a well-known children’s novel by A. Domańska, “Historia żółtej ciżemki”.",
+      "de": "Die Straße wurde um 1965 angelegt und benannt. Der Name, thematisch passend zu den Namen der benachbarten Straßen, spielt auf den Titel eines bekannten Kinderromans von A. Domańska an: „Historia żółtej ciżemki“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta, korespondująca tematycznie z nazwami sąsiednich ulic, jest aluzją do tytułu znanej powiesci dla dzieci A. Domańskiej \"Historia żółtej ciżemki\"."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę około r. 1965 (W 1966)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Yellow Shoe",
+     "de": "Gelber Schuh"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Żółtej Ciżemki",
+      "precision": "circa",
+      "start": 1965,
+      "end": null,
+      "original_label": "około r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę około r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Żółtej Ciżemki",
+      "precision": "circa",
+      "start": 1965,
+      "end": null,
+      "original_label": "około r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę około r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  }
+ ]
+}

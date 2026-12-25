@@ -1,0 +1,349 @@
+{
+ "batch": "D067",
+ "items": [
+  {
+   "ref": "streets:siostry_zygmunty_zimmer",
+   "reason": "Uchwała podaje patronkę z imienia i nazwiska, więc patronat ma podstawę document; poprawiono zdania mówiące, że to ulica zastąpiła nazwę.",
+   "fixed": {
+    "ref": "streets:siostry_zygmunty_zimmer",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunta Zimmer",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "28/ ul. A. Fiderkiewicza - na ul. Siostry Zygmunty Zimmer"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "W 1991 r. zmieniono nazwę ulicy z A. Fiderkiewicza na Siostry Zygmunty Zimmer. Nazwa upamiętnia siostrę Zygmuntę Zimmer.",
+      "en": "In 1991 the street’s name was changed from ul. A. Fiderkiewicza to ul. Siostry Zygmunty Zimmer. The name commemorates Sister Zygmunta Zimmer.",
+      "de": "1991 wurde die Straße von ul. A. Fiderkiewicza in ul. Siostry Zygmunty Zimmer umbenannt. Der Name erinnert an Schwester Zygmunta Zimmer."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Dokonuje się następujących zmian ulic, placów, parków i osiedli: 28/ ul. A. Fiderkiewicza - na ul. Siostry Zygmunty Zimmer"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Siostry Zygmunty Zimmer",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 28/ ul. A. Fiderkiewicza - na ul. Siostry Zygmunty Zimmer"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Wikipedia opisuje zgromadzenie, nie tę osobę; biogramu nie potwierdzono."
+   }
+  },
+  {
+   "ref": "streets:skarbowa",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1926.",
+   "fixed": {
+    "ref": "streets:skarbowa",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę - umotywowaną istnieniem wspomnianego gmachu Dyrekcji Skarbowej - otrzymała w r. 1926"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, umotywowana istnieniem gmachu Dyrekcji Skarbowej, została nadana w 1926 r. Ulicę zaprojektowano w 1912 r., a wytyczono w latach dwudziestych XX w.",
+      "en": "The name, prompted by the presence of the Treasury Directorate (Dyrekcja Skarbowa) building, was given in 1926. The street was planned in 1912 and laid out in the 1920s.",
+      "de": "Der Name, der auf das Gebäude der Finanzdirektion (Dyrekcja Skarbowa) zurückgeht, wurde 1926 vergeben. Die Straße wurde 1912 geplant und in den 1920er-Jahren angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wytyczona w latach dwudziestych, nazwę - umotywowaną istnieniem wspomnianego gmachu Dyrekcji Skarbowej - otrzymała w r. 1926 (DRK 1926)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, zaprojektowana w r. 1912"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Fiscal",
+     "de": "Fiskalisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Skarbowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1926,
+      "original_label": "wytyczona w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach dwudziestych, nazwę - umotywowaną istnieniem wspomnianego gmachu Dyrekcji Skarbowej - otrzymała w r. 1926 (DRK 1926)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Skarbowa",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "otrzymała w r. 1926 (DRK 1926)",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach dwudziestych, nazwę - umotywowaną istnieniem wspomnianego gmachu Dyrekcji Skarbowej - otrzymała w r. 1926 (DRK 1926)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:skwerowa",
+   "reason": "Treść zgodna z hasłem i uchwałą; poprawiono zapis dekady w EN. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1925.",
+   "fixed": {
+    "ref": "streets:skwerowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w r. 1925 otrzymała nazwę ul. Skwerowej (DRK 1925), odpowiadającą jej ówczesnemu charakterowi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w latach dwudziestych XX w. W 1925 r. otrzymała nazwę utworzoną od słowa „skwer”, odpowiadającą jej ówczesnemu charakterowi. W 1959 r. przemianowano ją na ulicę Pawła Sierankiewicza, a w 1991 r. przywrócono poprzednią nazwę.",
+      "en": "The street came into being in the 1920s. In 1925 it received a name derived from the Polish word “skwer” (a small public green), which matched its character at the time. In 1959 it was renamed after Paweł Sierankiewicz, and in 1991 the previous name was restored.",
+      "de": "Die Straße entstand in den 1920er-Jahren. 1925 erhielt sie einen vom polnischen Wort „skwer“ (kleine Grünanlage) abgeleiteten Namen, der ihrem damaligen Charakter entsprach. 1959 wurde sie nach Paweł Sierankiewicz umbenannt, 1991 wurde der frühere Name wiederhergestellt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w r. 1925 otrzymała nazwę ul. Skwerowej (DRK 1925), odpowiadającą jej ówczesnemu charakterowi"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1959 przemianowano ją na ul. Pawła Sierankiewicza, a w r. 1991 przywrócono nazwę poprzednią"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 6/ ul. Pawła Sierankiewicza - na ul. Skwerową"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Small public green",
+     "de": "Kleine Grünanlage"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Skwerowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1925,
+      "original_label": "Ulica powstała w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych; w r. 1925 otrzymała nazwę ul. Skwerowej (DRK 1925)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Skwerowa",
+      "precision": "year",
+      "start": 1925,
+      "end": null,
+      "original_label": "w r. 1925 otrzymała nazwę ul. Skwerowej (DRK 1925)",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1925 otrzymała nazwę ul. Skwerowej (DRK 1925), odpowiadającą jej ówczesnemu charakterowi"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Pawła Sierankiewicza",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "W r. 1959 przemianowano ją na ul. Pawła Sierankiewicza",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1959 przemianowano ją na ul. Pawła Sierankiewicza, a w r. 1991 przywrócono nazwę poprzednią"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Skwerowa",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 6/ ul. Pawła Sierankiewicza - na ul. Skwerową"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W latach 1959–1991 ulica nosiła nazwę Pawła Sierankiewicza; obecna nazwa nie upamiętnia osoby."
+   }
+  },
+  {
+   "ref": "streets:sokolska",
+   "reason": "Zdarzenia miały zakres całego XIX w., choć hasło mówi o samym jego końcu; zawężono je do lat 1893–1900 wynikających z hasła.",
+   "fixed": {
+    "ref": "streets:sokolska",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "otrzymała swą obecną nazwę, mającą związek z wybudowanym w r. 1893 gn1achem Towarzystwa Gimnastycznego Sokół"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica ukształtowała się pod sam koniec XIX w. i wtedy otrzymała obecną nazwę, związaną z gmachem Towarzystwa Gimnastycznego „Sokół”, wybudowanym w 1893 r.",
+      "en": "The street took shape at the very end of the 19th century and received its present name at that time, linked to the building of the “Sokół” (Falcon) Gymnastic Society, erected in 1893.",
+      "de": "Die Straße entstand ganz am Ende des 19. Jahrhunderts und erhielt damals ihren heutigen Namen, der mit dem 1893 errichteten Gebäude des Turnvereins „Sokół“ (Falke) zusammenhängt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica ukształtowała się pod sam koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Wtedy też otrzymała swą obecną nazwę, mającą związek z wybudowanym w r. 1893 gn1achem Towarzystwa Gimnastycznego Sokół"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Falcon",
+     "de": "Falken"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Sokolska",
+      "precision": "range",
+      "start": 1893,
+      "end": 1900,
+      "original_label": "pod sam koniec XIX w. (W 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica ukształtowała się pod sam koniec XIX w. (W 1900) na osuszonym około połowy XIX w. terenie, położonym nad brzegiem Wisły. Wtedy też otrzymała swą obecną nazwę, mającą związek z wybudowanym w r. 1893 gn1achem Towarzystwa Gimnastycznego Sokół"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Sokolska",
+      "precision": "range",
+      "start": 1893,
+      "end": 1900,
+      "original_label": "pod sam koniec XIX w. (W 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica ukształtowała się pod sam koniec XIX w. (W 1900) na osuszonym około połowy XIX w. terenie, położonym nad brzegiem Wisły. Wtedy też otrzymała swą obecną nazwę, mającą związek z wybudowanym w r. 1893 gn1achem Towarzystwa Gimnastycznego Sokół"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres 1893–1900: koniec XIX w., nie wcześniej niż gmach „Sokoła” z 1893 r., od którego pochodzi nazwa, i nie później niż zapis z 1900 r."
+   }
+  },
+  {
+   "ref": "streets:solidarnosci",
+   "reason": "Uchwała dowodzi tylko zmiany nazwy, a znaczenie odczytano ze słowa; podstawa name_only, kategoria other i jawna informacja o braku motywacji.",
+   "fixed": {
+    "ref": "streets:solidarnosci",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "W 1990 r. dotychczasową nazwę Aleja Lenina zmieniono na Aleja Solidarności. Nazwa utworzona od słowa „solidarność”; uchwała nie podaje, do czego się odnosi.",
+      "en": "In 1990 the former name Aleja Lenina was changed to Aleja Solidarności. The name is derived from the Polish word “solidarność” (solidarity); the resolution does not state what it refers to.",
+      "de": "1990 wurde der bisherige Name Aleja Lenina in Aleja Solidarności geändert. Der Name ist vom polnischen Wort „solidarność“ (Solidarität) abgeleitet; worauf er sich bezieht, gibt der Beschluss nicht an."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr V/35/90 z dnia 1990-08-24, § 1: Zmienia się dotychczasową nazwę ulicy: Aleja Lenina na nazwę: Aleja Solidarności."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Solidarity",
+     "de": "Solidarität"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Aleja Solidarności",
+      "precision": "day",
+      "start": "1990-08-24",
+      "end": null,
+      "original_label": "Uchwała nr V/35/90 z dnia 1990-08-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr V/35/90 z dnia 1990-08-24, § 1: Zmienia się dotychczasową nazwę ulicy: Aleja Lenina na nazwę: Aleja Solidarności."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Związek nazwy z NSZZ „Solidarność” jest prawdopodobny, ale uchwała ani inny dowód w pakiecie go nie podaje."
+   }
+  }
+ ]
+}

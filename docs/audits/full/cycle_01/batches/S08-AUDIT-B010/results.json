@@ -1,0 +1,772 @@
+{
+ "batch": "S08-AUDIT-B010",
+ "objects": [
+  {
+   "ref": "streets:emila_godlewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia dwóch Emilów Godlewskich (1847–1930 i 1875–1944); panel uczciwie nie wskazuje osoby ani daty, EN i DE mówią to samo."
+  },
+  {
+   "ref": "streets:emila_serkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1822–1900, rola, staw, Planty Sokolskie i pierwsza wzmianka 1919 zgodne z M1; roku 1908 z W2 słusznie nie podano jako daty nadania."
+  },
+  {
+   "ref": "streets:emila_zegadlowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Lata 30., Felicjanek Boczna 1934 i zmiana 1951 zgodne z M1; daty życia w panelu porównano z M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1888 – 1941”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 20 lipca 1888 w Białej Krakowskiej, zm. 24 lutego 1941”; M1: „(1888-1941)”",
+     "fix": "PL, EN, DE: „1888 – 1941” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „in the thirties of the 20th century” to kalka z polskiego, nienaturalna po angielsku.",
+     "evidence": "M1: „Ulicę wytyczono w latach trzydziestych XX w.”",
+     "fix": "EN: “The street was laid out in the 1930s; in 1934 it was named ul. Felicjanek Boczna, and in 1951 it was given its present name.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:emiliana_czyrnianskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 18.09.1996 bezimiennej ulicy w Dzielnicy X zgodne z B1; daty 1824–1888 i rektorat 1874–1875 zgodne z W1."
+  },
+  {
+   "ref": "streets:emilii_plater",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Około 1930 (wytyczenie) i 1937 (nazwa; OCR „19ą7”, odsyłacz DRK 1937) oraz 1806–1831 i rola zgodne z M1."
+  },
+  {
+   "ref": "streets:emilii_sczanieckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Biogram 1804–1896 zgodny z W1; B1 z 1994 r. zmienia wyłącznie pisownię nazwy ogłoszonej już w 1977 r., co porównano z nagłówkiem panelu.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu „Nazwa z 1994 r.” podaje rok korekty pisowni jako rok nazwy, a źródło opisano „zmienia nazwę”. Nazwa istniała najpóźniej w 1977 r.; tekst tego faktu nie podaje.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 21. „ul. Emilii Szczanieckiej” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Emilii Sczanieckiej””",
+     "fix": "Nagłówek: „Data nadania nieustalona” (year = null), opis źródła: „koryguje pisownię nazwy”. Tekst PL: „Nazwa odnosi się do Emilii Sczanieckiej (1804–1896), polskiej arystokratki i działaczki społecznej. W dzienniku urzędowym z 1977 r. występuje w formie „Emilii Szczanieckiej”; w 1994 r. poprawiono pisownię na „Emilii Sczanieckiej”.” EN: “The name refers to Emilia Sczaniecka (1804–1896), a Polish aristocrat and social activist. It appears in the official gazette of 1977 in the form “Emilii Szczanieckiej”; in 1994 the spelling was corrected to “Emilii Sczanieckiej”.” DE: „Der Name bezieht sich auf Emilia Sczaniecka (1804–1896), eine polnische Aristokratin und Sozialaktivistin. Im Amtsblatt von 1977 erscheint er in der Form „Emilii Szczanieckiej“; 1994 wurde die Schreibweise zu „Emilii Sczanieckiej“ korrigiert.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:erazma_i_stanislawa_fabijanskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa wskazuje dwie osoby; W1 zna dwóch Stanisławów Fabijańskich i żadnego Erazma, więc brak rozstrzygnięcia jest uczciwy we wszystkich językach."
+  },
+  {
+   "ref": "streets:erazma_jerzmanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. K. Winiarskiego 14.06.1991 zgodna z B1; rola i daty życia w panelu porównano z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1844 – 1909”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 2 czerwca 1844 w Tomisławicach, zm. 7 lutego 1909 w Prokocimiu”",
+     "fix": "PL, EN, DE: „1844 – 1909” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ernesta_cieslewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 22.06.2005 projektowanej ulicy w Dzielnicy III zgodne z B1; 1886–1942 i stopień podpułkownika pilota zgodne z W1."
+  },
+  {
+   "ref": "streets:ernesta_solvaya",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 22.04.1998 bezimiennej ulicy w Dzielnicy IX zgodne z B1; 1838–1922 i belgijski chemik, przemysłowiec zgodne z W1."
+  },
+  {
+   "ref": "streets:estery",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Legendarna Esterka z zastrzeżeniem, skojarzenie biblijne, plac Kupa (1880) i ul. Izaaka dla części ulicy (1881) zgodne z M1; nagłówek trafnie mówi o poświadczeniu z 1880 r."
+  },
+  {
+   "ref": "streets:estonska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu; tekst jest tylko odczytaniem przymiotnika od Estonii, a „Estonian/Estnisch” poprawne."
+  },
+  {
+   "ref": "streets:estreicherow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Określenie rodziny naukowców i humanistów związanej z Krakowem porównano z W1; treść zgodna, ale panel nie ma sekcji źródeł.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Opis „rodziny naukowców i humanistów związanej z Krakowem” nie wynika z samego brzmienia nazwy, lecz z Wikipedii, której panel nie wymienia (brak sekcji ŹRÓDŁA).",
+     "evidence": "W1: „Estreicherowie – rodzina naukowców i humanistów osiadła od 1781 w Krakowie”",
+     "fix": "Dodać w źródłach: „Wikipedia: Estreicherowie” (PL/EN/DE tak samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:eugenii_uminskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "1910–1980 i skrzypaczka zgodne z W1; patronka oznaczona jako prawdopodobna, bez daty nadania."
+  },
+  {
+   "ref": "streets:eugeniusza_baziaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 18.06.1997 w Dzielnicy XV zgodne z B1; metropolita lwowski zgodny z W1, daty życia w panelu porównano z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1890 – ok. 1962”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 8 marca 1890 w Tarnopolu, zm. 15 czerwca 1962 w Warszawie”",
+     "fix": "PL, EN, DE: „1890 – 1962” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:eugeniusza_eibischa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarz i pedagog oraz rok 1896 zgodne z W1; rok śmierci w panelu różni się od dowodu dopiskiem „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1896 – ok. 1987”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 30 grudnia 1896 w Lublinie, zm. 7 marca 1987 w Warszawie”",
+     "fix": "PL, EN, DE: „1896 – 1987” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:eugeniusza_kwiatkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "1888–1974, chemik, wicepremier i minister II RP zgodne z W1; brak dokumentu nadania pokazany wprost."
+  },
+  {
+   "ref": "streets:eugeniusza_romera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Druga połowa lat 60., Królowej Jadwigi Boczna, zmiana w 1972 i 1871–1954 zgodne z M1; sprawdzono też oba przekłady.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „in the second half of the sixties of the 20th century” to kalka z polskiego, nienaturalna po angielsku.",
+     "evidence": "M1: „Ulica, wytyczona w 2. połowie lat sześćdziesiątych”",
+     "fix": "EN: “The street was laid out in the second half of the 1960s and was initially called ul. Królowej Jadwigi Boczna; it received its present name in 1972.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:fabryczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Lata 20., rok 1926, przejęcie nazwy od obecnej Cystersów i fabryka L. Zieleniewskiego jako motyw zgodne z M1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „took shape in the twenties of the 20th century” to kalka z polskiego, nienaturalna po angielsku.",
+     "evidence": "M1: „Ulica, ukształtowana w latach dwudziestych naszego wieku”",
+     "fix": "EN: “The street took shape in the 1920s and received its name in 1926, taking it over from a neighbouring street (later ulica Cystersów).” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:facimiech",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Jedyny dowód to W1 z opisem „facimiechów”; Wikipedia nie dowodzi nazwania ulicy, więc „Pochodzenie nieustalone” jest zgodne z regułami."
+  },
+  {
+   "ref": "streets:falista",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Tekst odczytuje wyłącznie przymiotnik „falisty”; W1 o Pychowicach słusznie nie posłużył do twierdzeń o terenie, „Wavy/Wellig” poprawne."
+  },
+  {
+   "ref": "streets:falowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Tekst odczytuje tylko przymiotnik od fali, bez niepotwierdzonego związku z Wilgą; „Wave/Welle” poprawne."
+  },
+  {
+   "ref": "streets:familijna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 1996 r. zmienia opis przebiegu w punkcie 35 uchwały z 1977 r. o nazwach ulic; porównano to z tekstem i zdarzeniem w panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Pominięto jedyny fakt z dowodu o dziejach nazwy: ulica figuruje w uchwale z 24 października 1977 r. w sprawie nazw ulic. Panel podaje tylko „8 maja 1996 · Zmiana geometrii” bez wyjaśnienia.",
+     "evidence": "B1: „w par. 2 uchwały Nr 38 Rady Narodowej Miasta Krakowa z dnia 24 października 1977 r. w sprawie nazw niektórych ulic i placów w Krakowie […] punkt 35 otrzymuje brzmienie: \"35/ Familijna - ulicy położonej w Dzielnicy X”",
+     "fix": "PL: „Nazwa utworzona od przymiotnika „familijny”, czyli rodzinny. W 1996 r. zmieniono opis przebiegu ulicy w uchwale z 24 października 1977 r. w sprawie nazw niektórych ulic i placów w Krakowie.” EN: “The name is formed from the adjective “familijny”, meaning family-related. In 1996 the description of the street’s course was amended in the resolution of 24 October 1977 on the names of certain streets and squares in Kraków.” DE: „Der Name ist vom Adjektiv „familijny“ gebildet, das „familiär, die Familie betreffend“ bedeutet. 1996 wurde die Beschreibung des Straßenverlaufs im Beschluss vom 24. Oktober 1977 über die Namen einiger Straßen und Plätze in Krakau geändert.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:farmaceutow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Patronat zbiorowy zawodu wynika z samego brzmienia nazwy; nie dopisano niepotwierdzonego związku z „Polfą”, „Pharmacists/Apotheker” poprawne."
+  },
+  {
+   "ref": "streets:fatimska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. A. Polewki 14.06.1991 zgodna z B1, Fatima w Portugalii z W1; motywu maryjnego nie przesądzono, bo akt go nie podaje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a równocześnie podaje rok nadania i w źródłach uchwałę, która nazwę nadała. Dokument nadania istnieje; brakuje tylko dokumentu wyjaśniającego znaczenie nazwy.",
+     "evidence": "B1: „Dokonuje się następujących zmian ulic […] 86/ ul. A. Polewki - na ul. Fatimską” (uchwała nr XXV/170/91 z 14.06.1991)",
+     "fix": "PL: „Znaczenie odczytane z nazwy – dokument potwierdza nadanie, nie podaje uzasadnienia”. EN: “Meaning inferred from the name – the document confirms the naming but gives no reason for it”. DE: „Bedeutung aus dem Namen erschlossen – das Dokument belegt die Benennung, nennt aber keine Begründung“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:falecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik odniesiono do Borku Fałęckiego (W1) bez twierdzeń o dacie; położenie w sąsiedniej Dzielnicy X nie przeczy odczytaniu."
+  },
+  {
+   "ref": "streets:falecki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Rynek Fałęcki leży w Dzielnicy IX, tej samej co Borek Fałęcki z W1; tekst ogranicza się do odczytania przymiotnika."
+  },
+  {
+   "ref": "streets:felicjanek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Droga nad Rudawą (1878), Smoleńsk (1880), Nad Rudawą (1881), zmiana w 1903 na prośbę mieszkańców i klasztor 1883–1884 zgodne z M1; patronat pośredni właściwy."
+  },
+  {
+   "ref": "streets:feliksa_jasienskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Krytyk i kolekcjoner sztuki oraz rok 1929 zgodne z W1; rok urodzenia w panelu ma nieuzasadnione „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1861 – 1929”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 8 lipca 1861 w Grzegorzowicach, zm. 6 kwietnia 1929 w Krakowie”",
+     "fix": "PL, EN, DE: „1861 – 1929” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:feliksa_konecznego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 24.05.1995 w Dzielnicy IV zgodne z B1; 1862–1949 i pluralizm cywilizacyjny zgodne z W1, a opis jest neutralny."
+  },
+  {
+   "ref": "streets:feliksa_kopery",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Historyk sztuki i muzeolog oraz rok 1871 zgodne z W1; rok śmierci w panelu ma nieuzasadnione „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1871 – ok. 1952”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 12 maja 1871 w Krakowie, zm. 27 marca 1952 tamże”",
+     "fix": "PL, EN, DE: „1871 – 1952” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:feliksa_ksiezarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 6.11.1996 w Dzielnicy VIII zgodne z B1; 1820–1884 i architekt zgodne z W1."
+  },
+  {
+   "ref": "streets:feliksa_radwanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie i nazwanie w 1977 oraz Radwański 1789–1861, architekt, senator i marszałek sejmu, zgodne z M1; nie pomylono go z Radwańskim starszym."
+  },
+  {
+   "ref": "streets:feliksa_szlachtowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 20., nazwa z 1928, profesor UJ i prezydent 1884–1893 zgodne z M1; daty życia w panelu porównano z M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1820 – ok. 1896”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "M1: „(1820-1896)”; W1: „zm. 11 marca 1896 w Wojsławiu koło Mielca”",
+     "fix": "PL, EN, DE: „1820 – 1896” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:feliksa_wrobela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2000 r. to tylko korekta przebiegu i tak ją pokazano, bez roku nadania; 1894–1954, kompozytor i pedagog zgodne z W1."
+  },
+  {
+   "ref": "streets:ferdynanda_kurasia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "1871–1929, poeta ludowy, pamiętnikarz i publicysta zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:ferdynanda_weigla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Weigla” to dopełniacz od Weigel; prezydentura 1881–1884 i rok 1826 zgodne z W1, rok śmierci w panelu ma nieuzasadnione „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1826 – ok. 1901”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „ur. 31 grudnia 1826 we Lwowie, zm. 28 czerwca 1901 tamże”",
+     "fix": "PL, EN, DE: „1826 – 1901” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pasaz_fi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst jest samym odczytaniem „fi” jako greckiej litery, oznaczonym jako odczytane z nazwy, a „phi/Phi” poprawne."
+  },
+  {
+   "ref": "streets:filarecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawna nazwa A. Mickiewicza, powód zmiany, rok 1912 oraz Filareci (1820, Tomasz Zan, Mickiewicz jako członek) zgodne z M1."
+  },
+  {
+   "ref": "streets:filipa_eisenberga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Koniec lat 30., Grunwaldzka Boczna, 1951, PAU i stacja 1933–1939 zgodne z M1; daty życia w panelu porównano z M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1876 – ok. 1942”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "M1: „(1876-1942)”; W1: „zm. 18 lipca 1942 w Bełżcu”",
+     "fix": "PL, EN, DE: „1876 – 1942” (usunąć birth_circa/death_circa; we wzorcu wymagać granicy słowa przed „ca”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:filipa_kallimacha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "1437–1496, włoski humanista piszący po łacinie zgodny z W1; brak dokumentu nadania pokazany wprost."
+  },
+  {
+   "ref": "streets:filipa_pokutynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 11.10.2000 bezimiennej ulicy w Dzielnicy VIII zgodne z B1; 1829–1879 i architekt zgodne z W1."
+  },
+  {
+   "ref": "streets:filtrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko pochodzenie słowa od „filtr”, bez niepotwierdzonego związku z zakładem wodociągowym."
+  },
+  {
+   "ref": "streets:fiolkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fiołek jako rodzaj Viola zgodny z W1; „Violet/Veilchen” poprawne, daty nadania nie dopisano."
+  },
+  {
+   "ref": "streets:flisacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, „majtek rzeczny, szkutnik”, położenie nad Wisłą i droga średniowieczna z zastrzeżeniem „według niektórych historyków” zgodne z M1; legendy z W1 nie użyto."
+  },
+  {
+   "ref": "streets:floriana_kotowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 8.05.1996 w Dzielnicy X zgodne z B1; brak biogramu Floriana Kotowskiego jawnie zaznaczony."
+  },
+  {
+   "ref": "streets:floriana_straszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podwale (1807), plan z 1837, nazwa z drugiej połowy XIX w. i motyw gruntów rodziny zgodne z M1; nagłówek i datę śmierci porównano z M1 i W1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „ulica Floriana Straszewskiego – Nazwa poświadczona w 1807 r.” jest fałszywy: z 1807 r. pochodzi poświadczenie nazwy Podwale. Obecna nazwa jest poświadczona dopiero od 1880 r.",
+     "evidence": "M1: „nazwą Podwale określano także i drogę, późniejszą ulicę (W 1807)”; „Nazwę obecną nadano ulicy w drugiej połowie XIX w. (W 1880, DRK 1881)”",
+     "fix": "PL: „Nazwa poświadczona w 1880 r.” (EN i DE: ten sam komunikat z rokiem 1880). Rok do nagłówka brać tylko z poświadczeń obecnej nazwy."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „zm. ok. 1847”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+     "evidence": "W1: „zm. 2 marca 1847 w Krakowie”; M1: „(1774-1847)”",
+     "fix": "PL: „zm. 1847”; EN i DE: ten sam rok bez „ok.” (usunąć death_circa; we wzorcu wymagać granicy słowa przed „ca”). Rok urodzenia pozostawić niepodany z powodu sprzeczności 1774/1767."
+    }
+   ]
+  },
+  {
+   "ref": "streets:florianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kościół z 1185 r., wzmianka bezimienna 1284 oraz formy z 1308, 1313, 1564, 1599 i 1634 zgodne z M1; dat Bramy Floriańskiej nie przypisano ulicy."
+  },
+  {
+   "ref": "streets:folwarczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Nadanie 17.07.1996 w Dzielnicy XVII zgodne z B1; objaśnienie folwarku jest słownikowe, bez niepotwierdzonych twierdzeń o Krzesławicach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a równocześnie podaje rok nadania i w źródłach uchwałę, która nazwę nadała. Dokument nadania istnieje; brakuje tylko dokumentu wyjaśniającego znaczenie nazwy.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Folwarczna” (uchwała nr LVI/531/96 z 17.07.1996)",
+     "fix": "PL: „Znaczenie odczytane z nazwy – dokument potwierdza nadanie, nie podaje uzasadnienia”. EN: “Meaning inferred from the name – the document confirms the naming but gives no reason for it”. DE: „Bedeutung aus dem Namen erschlossen – das Dokument belegt die Benennung, nennt aber keine Begründung“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:forteczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 dotyczy ulicy przy Forcie Kleparskim, a obiekt leży w Swoszowicach, więc hasło słusznie pominięto; zostało samo odczytanie przymiotnika."
+  }
+ ]
+}

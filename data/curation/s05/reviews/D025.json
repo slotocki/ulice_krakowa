@@ -1,0 +1,1160 @@
+{
+ "batch": "D025",
+ "items": [
+  {
+   "ref": "streets:iwony_borowickiej",
+   "decision": "accepted",
+   "reason": "Akt z 2008 r. dotyczy tego odcinka w Dzielnicy II, biogram z W1 jest cytowany z datami, a wersje EN/DE są wierne."
+  },
+  {
+   "ref": "streets:izaaka",
+   "decision": "corrected",
+   "reason": "Błąd fleksyjny w PL („jako ulica Izaaka”), nienaturalne „Synagoge Izaaka” w DE i zbyt szeroki zakres powstania (1501–1600 mimo „pod koniec XVI w.” i terenu kupionego po 1583 r.); poprawiono też label i dodano cytat z latami 1880/1881.",
+   "fixed": {
+    "ref": "streets:izaaka",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta pochodziła od znajdującej się przy tej ulicy bóżnicy Izaaka (Ajzyka), ufundowanej w l. 1638-1644 przez Izaaka Jakubowicza, zwanego Bogatym, jednego ze starszych gminy żydowskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od znajdującej się przy ulicy bóżnicy Izaaka (Ajzyka), ufundowanej w latach 1638–1644 przez Izaaka Jakubowicza, zwanego Bogatym, jednego ze starszych gminy żydowskiej. Według opinii historyków ulica powstała pod koniec XVI w. na terenie zakupionym po 1583 r. przez gminę żydowską. W 1880 r. poświadczono ją jako plac Izaaka, a w 1881 r. jako ulicę Izaaka.",
+      "en": "The name comes from the Isaac (Ajzyk) Synagogue on the street, founded in 1638–1644 by Izaak Jakubowicz, called the Rich, one of the elders of the Jewish community. According to historians, the street came into being at the end of the 16th century on land bought by the Jewish community after 1583. It is recorded as plac Izaaka (Isaac Square) in 1880 and as ulica Izaaka (Isaac Street) in 1881.",
+      "de": "Der Name stammt von der an der Straße gelegenen Isaak-Synagoge (Ajzyk-Synagoge), die 1638–1644 von Izaak Jakubowicz, genannt der Reiche, einem der Ältesten der jüdischen Gemeinde, gestiftet wurde. Nach Ansicht von Historikern entstand die Straße Ende des 16. Jahrhunderts auf einem Gelände, das die jüdische Gemeinde nach 1583 erworben hatte. 1880 ist sie als plac Izaaka (Isaak-Platz) belegt, 1881 als ulica Izaaka (Isaak-Straße)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Według opinii historyków (Świszczowski 1981, 195) ulica powstała pod koniec XVI w. na terenie zakupionym po r. 1583 przez gminę żydowską."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta pochodziła od znajdującej się przy tej ulicy bóżnicy Izaaka (Ajzyka), ufundowanej w l. 1638-1644 przez Izaaka Jakubowicza, zwanego Bogatym, jednego ze starszych gminy żydowskiej."
+      },
+      {
+       "id": "M1",
+       "quote": "dopiero w W 1880 znajdujemy ją jako plac Izaaka, a w DRK 1881 ulicę Izaaka."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Izaaka",
+      "precision": "range",
+      "start": 1583,
+      "end": 1600,
+      "original_label": "pod koniec XVI w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Według opinii historyków (Świszczowski 1981, 195) ulica powstała pod koniec XVI w. na terenie zakupionym po r. 1583 przez gminę żydowską."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "plac Izaaka",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "dopiero w W 1880 znajdujemy ją jako plac Izaaka",
+      "ev": {
+       "id": "M1",
+       "quote": "Na XVIII- i XIX-wiecznych planach nie ma nazwy, dopiero w W 1880 znajdujemy ją jako plac Izaaka, a w DRK 1881 ulicę Izaaka."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Izaaka",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "a w DRK 1881 ulicę Izaaka",
+      "ev": {
+       "id": "M1",
+       "quote": "Na XVIII- i XIX-wiecznych planach nie ma nazwy, dopiero w W 1880 znajdujemy ją jako plac Izaaka, a w DRK 1881 ulicę Izaaka."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 kieruje do Estery, nie użyty. Daty 1638–1644 dotyczą bóżnicy, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:jablonowskich",
+   "decision": "corrected",
+   "reason": "Tekst zaciera datę wytyczenia: M mówi „w końcu lat osiemdziesiątych XIX w.”, a etykieta podaje „pod koniec XIX w.” i zakres 1880–1889; zawężono do 1885–1889 i poprawiono trzy wersje językowe.",
+   "fixed": {
+    "ref": "streets:jablonowskich",
+    "category": "person",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z książętami Jabłonowskimi, do których należały tereny, na których wytyczono ulicę w końcu lat osiemdziesiątych XIX w. Nadano ją w 1890 r. W 1952 r. ulicę przemianowano na Stanisława Ziai, a w 1990 r. przywrócono pierwotną nazwę.",
+      "en": "The name is linked to the Jabłonowski princes, who owned the land on which the street was laid out in the late eighteen-eighties. It was given in 1890. In 1952 the street was renamed Stanisława Ziai, and in 1990 the original name was restored.",
+      "de": "Der Name steht im Zusammenhang mit den Fürsten Jabłonowski, denen das Gelände gehörte, auf dem die Straße Ende der achtziger Jahre des 19. Jahrhunderts angelegt wurde. Er wurde 1890 vergeben. 1952 wurde die Straße in Stanisława Ziai umbenannt, 1990 erhielt sie ihren ursprünglichen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jabłonowskich",
+      "precision": "range",
+      "start": 1885,
+      "end": 1889,
+      "original_label": "w końcu lat osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jabłonowskich",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Nazwę nadano jej w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Stanisława Ziai",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 przemianowano ją na ul. Stanisława Ziai",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Jabłonowskich",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 10/ ul. Stanisława Ziai na ul. Jabłonowskich,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patronat rodzinny wynika z własności terenu; M nie podaje jednej osoby. Biogram Ziai dotyczy dawnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:jacka_augustyna_lopackiego",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy, więc nie dowodziły nadania; ponadto „Church of Our Lady” zastąpiono ustaloną angielską nazwą kościoła Mariackiego.",
+   "fixed": {
+    "ref": "streets:jacka_augustyna_lopackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Augustyn Łopacki",
+       "birth": 1690,
+       "death": 1761,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz, ksiądz rzymskokatolicki, archiprezbiter kościoła Najświętszej Panny Marii w Krakowie",
+        "en": "physician and Roman Catholic priest, archpriest of St Mary's Church in Kraków",
+        "de": "Arzt und römisch-katholischer Priester, Erzpriester der Marienkirche in Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jacek Augustyn Łopacki (ur. 28 sierpnia 1690 w Krakowie, zm. 12 lipca 1761 tamże) – lekarz, ksiądz rzymskokatolicki, archiprezbiter kościoła Najświętszej Panny Marii w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "27/ ul. Jacka Augustyna Łopackiego /wg Pesel ul. Łopackiego/ - położonej w Dzielnicy XVI, biegnącej od Ronda Hipokratesa w kierunku północno-wschodnim,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 1998 r. ulicy dotąd bezimiennej. Patronem jest Jacek Augustyn Łopacki (1690–1761), lekarz i ksiądz, archiprezbiter kościoła Najświętszej Panny Marii w Krakowie.",
+      "en": "The name was given by a Kraków City Council resolution of 1998 to a street that had until then been unnamed. The patron is Jacek Augustyn Łopacki (1690–1761), a physician and priest, archpriest of St Mary's Church in Kraków.",
+      "de": "Den Namen vergab der Stadtrat von Krakau 1998 an eine bis dahin namenlose Straße. Patron ist Jacek Augustyn Łopacki (1690–1761), Arzt und Priester, Erzpriester der Marienkirche in Krakau."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 27/ ul. Jacka Augustyna Łopackiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Jacek Augustyn Łopacki (ur. 28 sierpnia 1690 w Krakowie, zm. 12 lipca 1761 tamże) – lekarz, ksiądz rzymskokatolicki, archiprezbiter kościoła Najświętszej Panny Marii w Krakowie."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jacka Augustyna Łopackiego",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "z dnia 1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 27/ ul. Jacka Augustyna Łopackiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:jacka_malczewskiego",
+   "decision": "corrected",
+   "reason": "Dawna nazwa ul. Bystrej (dopełniacz w M) to w mianowniku „Bystra”, a nie „Bystrej”; brakowało jej motywacji (położenie), a EN/DE oddawały drogę rokadową jako zwykłą obwodnicę; dodano cytaty o latach 1912/1926 i o funkcji rektora.",
+   "fixed": {
+    "ref": "streets:jacka_malczewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Malczewski",
+       "birth": 1854,
+       "death": 1929,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz symbolista",
+        "en": "Polish Symbolist painter",
+        "de": "polnischer symbolistischer Maler"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JACEK MALCZEWSKI (1854-1929), słynny malarz symbolista."
+        },
+        {
+         "id": "W1",
+         "quote": "Jacek Michał Malczewski (ur. 14 lipca 1854 w Radomiu, zm. 8 października 1929 w Krakowie) – polski malarz, jeden z głównych przedstawicieli symbolizmu przełomu XIX i XX wieku."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JACEK MALCZEWSKI (1854-1929), słynny malarz symbolista. Kształcił się w Krakowie (był uczniem Matejki), w Paryżu i w Monachium."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Droga ze Zwierzyńca do folwarku norbertańskiego istniała zapewne wcześniej; w latach 1880–1889 Austriacy przebudowali ją, wytyczając drogę rokadową (obwodnicę), która miała łączyć fortyfikacje na przedpolu twierdzy Kraków. W 1912 r. bezimienna dotąd droga otrzymała nazwę Bystra, związaną z jej położeniem, a w 1926 r. nazwę obecną. Upamiętnia ona Jacka Malczewskiego (1854–1929), malarza symbolistę, profesora, a później rektora krakowskiej Akademii Sztuk Pięknych, który przez długie lata mieszkał na Zwierzyńcu.",
+      "en": "The road from Zwierzyniec to the Norbertine manor farm probably existed earlier; in 1880–1889 the Austrians rebuilt it while laying out a lateral military road (a ring road) meant to link the fortifications in the foreground of the Kraków fortress. In 1912 the hitherto unnamed road was given the name Bystra, which referred to its situation, and in 1926 its present name. It commemorates Jacek Malczewski (1854–1929), a Symbolist painter, professor and later rector of the Kraków Academy of Fine Arts, who lived in Zwierzyniec for many years.",
+      "de": "Der Weg von Zwierzyniec zum Vorwerk der Norbertiner bestand vermutlich schon früher; 1880–1889 bauten ihn die Österreicher um, als sie eine Rochadestraße (Ringstraße) anlegten, die die Befestigungen im Vorfeld der Festung Krakau verbinden sollte. 1912 erhielt der bis dahin namenlose Weg den Namen Bystra, der sich auf seine Lage bezog, und 1926 den heutigen Namen. Dieser erinnert an Jacek Malczewski (1854–1929), einen symbolistischen Maler, Professor und später Rektor der Krakauer Akademie der Schönen Künste, der viele Jahre in Zwierzyniec wohnte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejącą zapewne wcześniej drogę ze Zwierzyńca do folwarku norbertańskiego przebudowali w l. 1880-1889 Austriacy podczas wytyczania drogi rokadowej - obwodnicy, mającej łączyć fortyfikacje położone na przedpolu twierdzy Kraków."
+      },
+      {
+       "id": "M1",
+       "quote": "JACEK MALCZEWSKI (1854-1929), słynny malarz symbolista. Kształcił się w Krakowie (był uczniem Matejki), w Paryżu i w Monachium."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 bezimienna dotychczas droga otrzymała nazwę ul. Bystrej (związaną z jej położeniem), zaś w r. 1926 nazwę obecną (DRK 1912, 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Był profesorem, później rektorem (1912-1914) krakowskiej ASP. Przez długie lata mieszkał na Zwierzyńcu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Jacka Malczewskiego",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w l. 1880-1889",
+      "ev": {
+       "id": "M1",
+       "quote": "Istniejącą zapewne wcześniej drogę ze Zwierzyńca do folwarku norbertańskiego przebudowali w l. 1880-1889 Austriacy podczas wytyczania drogi rokadowej - obwodnicy, mającej łączyć fortyfikacje położone na przedpolu twierdzy Kraków."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bystra",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 bezimienna dotychczas droga otrzymała nazwę ul. Bystrej",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 bezimienna dotychczas droga otrzymała nazwę ul. Bystrej (związaną z jej położeniem), zaś w r. 1926 nazwę obecną (DRK 1912, 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Jacka Malczewskiego",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926 nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 bezimienna dotychczas droga otrzymała nazwę ul. Bystrej (związaną z jej położeniem), zaś w r. 1926 nazwę obecną (DRK 1912, 1926)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:jadwigi_z_lobzowa",
+   "decision": "corrected",
+   "reason": "Określenie „pseudonim literacki” nie występuje w M ani W1 (pochodzi z niepotwierdzonego starego opisu); usunięto je i wygładzono angielską datę.",
+   "fixed": {
+    "ref": "streets:jadwigi_z_lobzowa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jadwiga Strokowa",
+       "birth": 1854,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "działaczka społeczna, nauczycielka i poetka",
+        "en": "social activist, teacher and poet",
+        "de": "Sozialaktivistin, Lehrerin und Dichterin"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JADWIGA z ŁOBZOWA, właściwie Jadwiga Strokowa (1854-1916), poetka krakowska, działaczka społeczna i oświatowa, autorka utworów dla dzieci i młodzieży."
+        },
+        {
+         "id": "W1",
+         "quote": "Jadwiga Strokowa z domu Sas Zubrzycka, ps. „Jadwiga z Łobzowa”, „Jan Swierk” (ur. 1854 w Tłustem, zm. 29 sierpnia 1916 w Rabce) – działaczka społeczna, nauczycielka i poetka."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JADWIGA z ŁOBZOWA, właściwie Jadwiga Strokowa (1854-1916), poetka krakowska"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od pseudonimu „Jadwiga z Łobzowa”, którym posługiwała się poetka krakowska Jadwiga Strokowa (1854–1916), działaczka społeczna i oświatowa, autorka utworów dla dzieci i młodzieży. Ulica powstała i otrzymała nazwę w latach trzydziestych XX w.",
+      "en": "The name comes from the pseudonym “Jadwiga z Łobzowa” (Jadwiga of Łobzów) used by the Kraków poet Jadwiga Strokowa (1854–1916), a social and educational activist and author of works for children and young people. The street was built and named in the nineteen-thirties.",
+      "de": "Der Name geht auf das Pseudonym „Jadwiga z Łobzowa“ (Jadwiga aus Łobzów) zurück, das die Krakauer Dichterin Jadwiga Strokowa (1854–1916) verwendete, eine Sozial- und Bildungsaktivistin und Autorin von Werken für Kinder und Jugendliche. Die Straße entstand und erhielt ihren Namen in den dreißiger Jahren des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      },
+      {
+       "id": "W1",
+       "quote": "Jadwiga Strokowa z domu Sas Zubrzycka, ps. „Jadwiga z Łobzowa”, „Jan Swierk” (ur. 1854 w Tłustem, zm. 29 sierpnia 1916 w Rabce) – działaczka społeczna, nauczycielka i poetka."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "Ulica powstała i nazwę otrzymała w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "nazwę otrzymała w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "DRK 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M podaje dzielnicę Łobzów (wg reguł dziś V), GIS: VI Bronowice; potraktowano jako ten sam obiekt."
+   }
+  },
+  {
+   "ref": "streets:jagiellonska",
+   "decision": "corrected",
+   "reason": "Pominięto kluczowy fakt, że nazwę Jagiellońska nosiła najpierw tylko południowa część (dawna przecznica Gołębia), cytat patronatu urywał się przed nazwą ulicy, EN/DE gubiły „pierwszy stały teatr w Krakowie”; dodano też średniowieczne określenie i skrócenie ulicy.",
+   "fixed": {
+    "ref": "streets:jagiellonska",
+    "category": "institution",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Uniwersytetem Jagiellońskim, stąd ta część ulicy, nazywana wcześniej przecznicą Gołębią (P 1836), otrzymała nazwę ul. Jagiellońskie}, którą w r. 1881 (DRK 1881) oficjalnie już nadano całej ulicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Do XIX w. ulica nie miała ustalonej nazwy; w XIV i XV w. określano ją głównie opisowo, m.in. jako zaułek Żydowski. Północną część zaczęto nazywać Teatralną od pierwszego stałego teatru w Krakowie, założonego w 1799 r. na rogu placu Szczepańskiego; nazwę tę przenoszono też na całą ulicę (1850, 1878). Część południowa, wcześniej zwana przecznicą Gołębią, otrzymała nazwę Jagiellońska od Uniwersytetu Jagiellońskiego, którego budynki zajmowały ten kraniec ulicy. W 1881 r. nadano ją oficjalnie całej ulicy.",
+      "en": "Until the 19th century the street had no fixed name; in the 14th and 15th centuries it was mostly just described, for example as zaułek Żydowski (Jewish Lane). The northern part came to be called Teatralna after the first permanent theatre in Kraków, founded in 1799 on the corner of plac Szczepański; this name was also applied to the whole street (1850, 1878). The southern part, previously known as przecznica Gołębia, was named Jagiellońska after the Jagiellonian University, whose buildings occupied that end of the street. In 1881 the name was officially given to the whole street.",
+      "de": "Bis zum 19. Jahrhundert hatte die Straße keinen festen Namen; im 14. und 15. Jahrhundert wurde sie meist nur umschrieben, unter anderem als zaułek Żydowski (Judengasse). Der nördliche Teil wurde Teatralna genannt, nach dem ersten ständigen Theater in Krakau, das 1799 an der Ecke des plac Szczepański gegründet wurde; dieser Name wurde auch auf die ganze Straße übertragen (1850, 1878). Der südliche Teil, zuvor przecznica Gołębia genannt, erhielt den Namen Jagiellońska nach der Jagiellonen-Universität, deren Gebäude dieses Ende der Straße einnahmen. 1881 wurde der Name offiziell der ganzen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jak większość przecznic na terenie Starego Miasta aż do XIX w. nie posiadała ustalonej nazwy."
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1799 założono w przebudowanym z kilku kamienic budynku na rogu pl. Szczepańskiego pierwszy stały teatr w Krakowie"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę tę przenoszono też na całą ulicę (P 1850, P 1878)."
+      },
+      {
+       "id": "M1",
+       "quote": "Uniwersytetem Jagiellońskim, stąd ta część ulicy, nazywana wcześniej przecznicą Gołębią (P 1836), otrzymała nazwę ul. Jagiellońskie}, którą w r. 1881 (DRK 1881) oficjalnie już nadano całej ulicy."
+      },
+      {
+       "id": "M1",
+       "quote": "używano też określeń: zaułek Żydowski, zaułek ulicy Żydowskiej, przecznica ulicy Żydowskiej (In vico Iudeorum 1347 RmK I, 1584"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "zaułek Żydowski",
+      "precision": "year",
+      "start": 1347,
+      "end": null,
+      "original_label": "In vico Iudeorum 1347",
+      "ev": {
+       "id": "M1",
+       "quote": "używano też określeń: zaułek Żydowski, zaułek ulicy Żydowskiej, przecznica ulicy Żydowskiej (In vico Iudeorum 1347 RmK I, 1584"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jagiellońska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "Na początku XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XIX w. ulica - w związku z rozbiórką zabudowan, znajdujących się na obecnym placu Szczepańskim i powstaniem placu - została skrócona o fragment między ul. Szczepańską a ul. św. Tomasza."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Teatralna",
+      "precision": "year",
+      "start": 1850,
+      "end": null,
+      "original_label": "P 1850",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę tę przenoszono też na całą ulicę (P 1850, P 1878)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Teatralna",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę tę przenoszono też na całą ulicę (P 1850, P 1878)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jagiellońska",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "w r. 1881 (DRK 1881) oficjalnie już nadano całej ulicy",
+      "ev": {
+       "id": "M1",
+       "quote": "otrzymała nazwę ul. Jagiellońskie}, którą w r. 1881 (DRK 1881) oficjalnie już nadano całej ulicy."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron pośredni: nazwa od Uniwersytetu Jagiellońskiego. Rok nadania nazwy samej części południowej nie jest podany."
+   }
+  },
+  {
+   "ref": "streets:jakuba",
+   "decision": "corrected",
+   "reason": "Pominięto, że nazwa Jakuba dotyczyła początkowo tylko przedłużenia między Józefa i św. Wawrzyńca, spłaszczono zastrzeżenie źródła o patronie, a EN/DE miały odmienioną nazwę „Sukienniczej” i „Judenviertel” zamiast Miasta Żydowskiego; nazwę „Kierkow” (OCR) poprawiono na „Kierków” wg N1.",
+   "fixed": {
+    "ref": "streets:jakuba",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "mająca związek z biblijnym patriarchą Jakubem lub może także z osobą Izaaka Jakubowicza, fundatora pobliskiej bóżnicy Izaaka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica leżała na terenie Miasta Żydowskiego; od XVI w. notowano ją opisowo jako pierwszą przecznicę ulicy Sukienniczej (późniejszej Józefa). W 1785 r. nazwano ją Małym Placem, a w XIX w. używano nazwy Kierków, od określenia cmentarza żydowskiego, z którym sąsiadowała. Nazwa Jakuba ma związek z biblijnym patriarchą Jakubem lub może także z Izaakiem Jakubowiczem, fundatorem pobliskiej bóżnicy Izaaka. Początkowo dotyczyła tylko nieistniejącego już przedłużenia między ulicami Józefa i św. Wawrzyńca; całej ulicy nadano ją oficjalnie w 1881 r.",
+      "en": "The street lay within the Jewish Town; from the 16th century it was recorded only descriptively, as the first cross street of Sukiennicza Street (later Józefa Street). In 1785 it was called Mały Plac (Little Square), and in the 19th century the name Kierków was used, from a word for the Jewish cemetery which it adjoined. The name Jakuba is connected with the biblical patriarch Jacob or perhaps also with Izaak Jakubowicz, founder of the nearby Isaac Synagogue. At first it applied only to a no longer existing extension between Józefa and św. Wawrzyńca Streets; it was officially given to the whole street in 1881.",
+      "de": "Die Straße lag im Gebiet der Jüdischen Stadt; seit dem 16. Jahrhundert wurde sie nur umschreibend als erste Querstraße der Sukiennicza-Straße (der späteren Józefa-Straße) erwähnt. 1785 hieß sie Mały Plac (Kleiner Platz), im 19. Jahrhundert war der Name Kierków gebräuchlich, nach einer Bezeichnung für den jüdischen Friedhof, an den sie grenzte. Der Name Jakuba hängt mit dem biblischen Patriarchen Jakob oder vielleicht auch mit Izaak Jakubowicz zusammen, dem Stifter der nahen Isaak-Synagoge. Anfangs galt er nur für eine nicht mehr bestehende Verlängerung zwischen der Józefa- und der św.-Wawrzyńca-Straße; 1881 wurde er offiziell der ganzen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w źródłach notowana od XVI w., określana wówczas tylko opisowo, jako ulica przeczna, pierwsza przecznica ul. Sukienniczej (dzisiejszej ul. Józefa)"
+      },
+      {
+       "id": "M1",
+       "quote": "Na P 1785 nazwana jest Małym Placem (jako przeciwstawienie dla sąsiedniego Wielkiego Placu - dziś ul. Szerokiej)."
+      },
+      {
+       "id": "M1",
+       "quote": "była początkowo jedynie nazwą nie istniejącego dziś przedłużenia ulicy pomiędzy ul. Józefa i św. Wawrzyńca (por. P 1885), a całości została oficjalnie nadana w r. 1881 (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "mająca związek z biblijnym patriarchą Jakubem lub może także z osobą Izaaka Jakubowicza, fundatora pobliskiej bóżnicy Izaaka"
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. na określenie jej używano nazwy ulica Kierkow (por. kierkut a. kirkut, kierkof 'cmentarz żydowski'"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Mały Plac",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "Na P 1785 nazwana jest Małym Placem",
+      "ev": {
+       "id": "M1",
+       "quote": "Na P 1785 nazwana jest Małym Placem (jako przeciwstawienie dla sąsiedniego Wielkiego Placu - dziś ul. Szerokiej)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kierków",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "W XIX w. na określenie jej używano nazwy ulica Kierkow",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. na określenie jej używano nazwy ulica Kierkow"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jakuba",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "a całości została oficjalnie nadana w r. 1881 (DRK 1881)",
+      "ev": {
+       "id": "M1",
+       "quote": "była początkowo jedynie nazwą nie istniejącego dziś przedłużenia ulicy pomiędzy ul. Józefa i św. Wawrzyńca (por. P 1885), a całości została oficjalnie nadana w r. 1881 (DRK 1881)."
+      }
+     }
+    ],
+    "flags": [
+     "patron_ambiguous"
+    ],
+    "note": "Odsyłacz X1 (św. Jakuba → Skawińska) nie dotyczy tego hasła. „Jerozolimska” to żywa pagina, nie nazwa tej ulicy; forma „Kierków” wg N1 (OCR M: Kierkow)."
+   }
+  },
+  {
+   "ref": "streets:jakuba_majora",
+   "decision": "accepted",
+   "reason": "Hasło M/X „Jakuba” (Kazimierz) słusznie odrzucono jako inny obiekt; osoba podana z imienia i nazwiska, jeden kandydat W, bez twierdzeń o nadaniu."
+  },
+  {
+   "ref": "streets:jakuba_zachemskiego",
+   "decision": "corrected",
+   "reason": "W EN nazwę ulicy przełożono na „Jakub Zachemski Street”, choć nazwy ulic pozostają po polsku; poprawiono też niezręczne „zmieniono nazwę ulicy M. Nowotki na …” w trzech wersjach.",
+   "fixed": {
+    "ref": "streets:jakuba_zachemskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jakub Zachemski",
+       "birth": 1870,
+       "death": 1958,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski nauczyciel",
+        "en": "Polish teacher",
+        "de": "polnischer Lehrer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jakub Zachemski (ur. 1870 w Odrowążu, zm. 1958 w Wadowicach) – polski nauczyciel."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "82/ ul. M. Nowotki - na ul. Jakuba Zachemskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 1991 r. w miejsce dotychczasowej nazwy M. Nowotki. Patronem jest Jakub Zachemski (1870–1958), polski nauczyciel.",
+      "en": "The name was given by a Kraków City Council resolution of 1991, replacing the previous name, M. Nowotki. The patron is Jakub Zachemski (1870–1958), a Polish teacher.",
+      "de": "Der Name wurde 1991 durch einen Beschluss des Stadtrats von Krakau vergeben und ersetzte den bisherigen Namen M. Nowotki. Namenspatron ist Jakub Zachemski (1870–1958), ein polnischer Lehrer."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 82/ ul. M. Nowotki - na ul. Jakuba Zachemskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Jakub Zachemski (ur. 1870 w Odrowążu, zm. 1958 w Wadowicach) – polski nauczyciel."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jakuba Zachemskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 82/ ul. M. Nowotki - na ul. Jakuba Zachemskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje dzielnicy; powiązanie z obiektem GIS (XVIII) opiera się na pełnej nazwie."
+   }
+  },
+  {
+   "ref": "streets:jana_aleksandra_gorczyna",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy; „krakowski drukarz” nie wynika z dowodu (W1: polski drukarz urodzony w Krakowie).",
+   "fixed": {
+    "ref": "streets:jana_aleksandra_gorczyna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Aleksander Gorczyn",
+       "birth": 1618,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski drukarz, wydawca i rytownik",
+        "en": "Polish printer, publisher and engraver",
+        "de": "polnischer Drucker, Verleger und Kupferstecher"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Aleksander Gorczyn znany także jako Gorczyński (ur. ok. 1618 w Krakowie, zm. po 1695) – polski drukarz, wydawca, rytownik, sztycharz, pisarz dewocyjno-religijny, matematyk, heraldyk i kompozytor."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "8/ ul. Jana Aleksandra Gorczyna - położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 1996 r. ulicy, która dotąd nie miała nazwy. Patronem jest Jan Aleksander Gorczyn (ok. 1618 – po 1695), polski drukarz, wydawca i rytownik.",
+      "en": "A Kraków City Council resolution of 1996 gave the name to a previously unnamed street. The patron is Jan Aleksander Gorczyn (c. 1618 – after 1695), a Polish printer, publisher and engraver.",
+      "de": "Ein Beschluss des Stadtrats von Krakau aus dem Jahr 1996 vergab den Namen an eine bis dahin namenlose Straße. Patron ist Jan Aleksander Gorczyn (um 1618 – nach 1695), ein polnischer Drucker, Verleger und Kupferstecher."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Jana Aleksandra Gorczyna - położonej w Dzielnicy X"
+      },
+      {
+       "id": "W1",
+       "quote": "Jan Aleksander Gorczyn znany także jako Gorczyński (ur. ok. 1618 w Krakowie, zm. po 1695) – polski drukarz, wydawca, rytownik, sztycharz, pisarz dewocyjno-religijny, matematyk, heraldyk i kompozytor."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jana Aleksandra Gorczyna",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Jana Aleksandra Gorczyna - położonej w Dzielnicy X"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W podaje „zm. po 1695”, więc pole death pozostawiono puste; data urodzenia ok. 1618."
+   }
+  },
+  {
+   "ref": "streets:jana_anioly",
+   "decision": "corrected",
+   "reason": "Flaga homonym_risk i uwaga o niepewnej tożsamości są bezzasadne: J1 to uzasadnienie tego aktu z biogramem Jana Anioły zgodnym z W1; poprawiono też sztuczne „machine and device mechanics” i nazwę AGH w DE.",
+   "fixed": {
+    "ref": "streets:jana_anioly",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Anioła",
+       "birth": 1908,
+       "death": 1997,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski profesor mechaniki maszyn i urządzeń, rektor AGH",
+        "en": "Polish professor of the mechanics of machinery and equipment, rector of the AGH University of Science and Technology",
+        "de": "polnischer Professor für Mechanik der Maschinen und Anlagen, Rektor der Akademie für Bergbau und Hüttenwesen (AGH)"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Jan Anioła (ur. 1908 - zm. 1997) – polski profesor zajmujący się mechaniką maszyn i urządzeń, rektor Akademii Górniczo-Hutniczej."
+        },
+        {
+         "id": "W1",
+         "quote": "Jan Anioła (ur. 11 kwietnia 1908 we wsi Lasek k. Poznania, zm. 5 października 1997 w Krakowie) – polski inżynier, naukowiec, profesor zajmujący się mechaniką maszyn i urządzeń, rektor Akademii Górniczo-Hutniczej w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Jana Anioły położonej w Dzielnicy X Swoszowice"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 2020 r. ulicy położonej w Dzielnicy X Swoszowice, przecznicy z ulicy Mirosława Krzyżańskiego. Według uzasadnienia uchwały patronem jest Jan Anioła (1908–1997), polski profesor mechaniki maszyn i urządzeń, rektor Akademii Górniczo-Hutniczej.",
+      "en": "A Kraków City Council resolution of 2020 named the street, a cross street of Mirosława Krzyżańskiego Street in District X Swoszowice. According to the justification of the resolution, the patron is Jan Anioła (1908–1997), a Polish professor of the mechanics of machinery and equipment and rector of the AGH University of Science and Technology.",
+      "de": "Ein Beschluss des Stadtrats von Krakau aus dem Jahr 2020 benannte die Straße, eine Querstraße der Mirosława-Krzyżańskiego-Straße im Stadtbezirk X Swoszowice. Laut Begründung des Beschlusses ist Jan Anioła (1908–1997) der Namenspatron, ein polnischer Professor für Mechanik der Maschinen und Anlagen und Rektor der Akademie für Bergbau und Hüttenwesen (AGH)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/1180/20 z dnia 2020-08-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 3) ul. Jana Anioły"
+      },
+      {
+       "id": "J1",
+       "quote": "Jan Anioła (ur. 1908 - zm. 1997) – polski profesor zajmujący się mechaniką maszyn i urządzeń, rektor Akademii Górniczo-Hutniczej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jana Anioły",
+      "precision": "day",
+      "start": "2020-08-27",
+      "end": null,
+      "original_label": "z dnia 2020-08-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/1180/20 z dnia 2020-08-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 3) ul. Jana Anioły"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Fragment J1 zaczyna się od końcówki biogramu innego patrona z tej samej uchwały; biogram Jana Anioły jest odrębny i zgodny z W1."
+   }
+  },
+  {
+   "ref": "streets:jana_buszka",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy, a przydomek „Król Waletów” podano w EN/DE jako rzekomo ustalony („King of Jacks”, „Bubenkönig”); zostawiono oryginał z dosłownym objaśnieniem.",
+   "fixed": {
+    "ref": "streets:jana_buszka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Buszek",
+       "birth": 1906,
+       "death": 1985,
+       "wiki": "W1",
+       "role": {
+        "pl": "pracownik administracyjny, kierownik Domu Studenckiego „Żaczek” Uniwersytetu Jagiellońskiego",
+        "en": "administrative employee, head of the “Żaczek” student hall of the Jagiellonian University",
+        "de": "Verwaltungsangestellter, Leiter des Studentenwohnheims „Żaczek“ der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Buszek (ur. 20 kwietnia 1906, zm. 6 maja 1985) – polski pracownik administracyjny, kierownik Domu Studenckiego „Żaczek” Uniwersytetu Jagiellońskiego, zwany „Królem Waletów”."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Jana Buszka - położonej w Dzielnicy V, przecznicy z ul. Piastowskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 1996 r. ulicy, która dotąd nie miała nazwy. Patronem jest Jan Buszek (1906–1985), pracownik administracyjny i kierownik Domu Studenckiego „Żaczek” Uniwersytetu Jagiellońskiego, zwany „Królem Waletów”.",
+      "en": "A Kraków City Council resolution of 1996 gave the name to a previously unnamed street. The patron is Jan Buszek (1906–1985), an administrative employee and head of the “Żaczek” student hall of the Jagiellonian University, known as “Król Waletów” (literally “King of the Jacks”).",
+      "de": "Ein Beschluss des Stadtrats von Krakau aus dem Jahr 1996 vergab den Namen an eine bis dahin namenlose Straße. Patron ist Jan Buszek (1906–1985), Verwaltungsangestellter und Leiter des Studentenwohnheims „Żaczek“ der Jagiellonen-Universität, genannt „Król Waletów“ (wörtlich „König der Buben“)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Jana Buszka - położonej w Dzielnicy V"
+      },
+      {
+       "id": "W1",
+       "quote": "Jan Buszek (ur. 20 kwietnia 1906, zm. 6 maja 1985) – polski pracownik administracyjny, kierownik Domu Studenckiego „Żaczek” Uniwersytetu Jagiellońskiego, zwany „Królem Waletów”."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jana Buszka",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Jana Buszka - położonej w Dzielnicy V"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:jana_dekerta",
+   "decision": "corrected",
+   "reason": "Ulica miała już nazwę Kraszewskiego, więc nadanie ok. 1920 r. to name_changed; flaga no_biography jest błędna (biogram jest w M), „President of Old Warsaw” i niemiecki „Präsident” to kalki, pominięto zjazd delegatów miast, a powstanie „na początku XX w.” zawężono do okresu przed nadaniem nazwy.",
+   "fixed": {
+    "ref": "streets:jana_dekerta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Dekert",
+       "birth": 1738,
+       "death": 1790,
+       "wiki": null,
+       "role": {
+        "pl": "prezydent Starej Warszawy, organizator zjazdu delegatów miast",
+        "en": "mayor of Old Warsaw, organiser of a congress of town delegates",
+        "de": "Stadtpräsident von Alt-Warschau, Organisator einer Versammlung von Delegierten der Städte"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JAN DEKERT (1738-1790), prezydent Starej Warszawy, organizator zjazdu delegatów miast i tzw. \"czarnej procesji\" w czasie obrad Sejmu Wielkiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN DEKERT (1738-1790), prezydent Starej Warszawy, organizator zjazdu delegatów miast i tzw. \"czarnej procesji\" w czasie obrad Sejmu Wielkiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała na początku XX w. jako przedłużenie ówczesnej ulicy Kraszewskiego (późniejszej Dąbrowskiego) i początkowo nosiła jej nazwę. Około 1920 r. nadano jej nazwę obecną. Patronem jest Jan Dekert (1738–1790), prezydent Starej Warszawy, organizator zjazdu delegatów miast i tzw. czarnej procesji w czasie obrad Sejmu Wielkiego.",
+      "en": "The street was created at the beginning of the 20th century as an extension of what was then Kraszewskiego Street (later Dąbrowskiego Street) and at first shared its name. Around 1920 it was given its present name. The patron is Jan Dekert (1738–1790), mayor of Old Warsaw, organiser of a congress of town delegates and of the so-called Black Procession during the Great Sejm.",
+      "de": "Die Straße entstand Anfang des 20. Jahrhunderts als Verlängerung der damaligen Kraszewskiego-Straße (der späteren Dąbrowskiego-Straße) und trug zunächst deren Namen. Um 1920 erhielt sie ihren heutigen Namen. Namenspatron ist Jan Dekert (1738–1790), Stadtpräsident von Alt-Warschau, Organisator einer Versammlung von Delegierten der Städte und der sogenannten Schwarzen Prozession während des Großen Sejms."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała na początku XX w.; będąc przedłużeniem ówczesnej ul. J. J. Kraszewskiego (dziś Dąbrowskiego), nosiła początkowo jej nazwę"
+      },
+      {
+       "id": "M1",
+       "quote": "JAN DEKERT (1738-1790), prezydent Starej Warszawy, organizator zjazdu delegatów miast i tzw. \"czarnej procesji\" w czasie obrad Sejmu Wielkiego."
+      },
+      {
+       "id": "M1",
+       "quote": "Około r 1920 nadano jej nazwę obecną (DRK 1921)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kraszewskiego",
+      "precision": "range",
+      "start": 1901,
+      "end": 1920,
+      "original_label": "Ulica powstała na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała na początku XX w.; będąc przedłużeniem ówczesnej ul. J. J. Kraszewskiego (dziś Dąbrowskiego), nosiła początkowo jej nazwę"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Jana Dekerta",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "Około r 1920 nadano jej nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Około r 1920 nadano jej nazwę obecną (DRK 1921)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jana Dekerta",
+      "precision": "year",
+      "start": 1921,
+      "end": null,
+      "original_label": "DRK 1921",
+      "ev": {
+       "id": "M1",
+       "quote": "Około r 1920 nadano jej nazwę obecną (DRK 1921)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 to strona ujednoznaczniająca, nie użyta jako wiki; tożsamość osoby z M (prezydent Starej Warszawy)."
+   }
+  },
+  {
+   "ref": "streets:jana_dlugosza",
+   "decision": "corrected",
+   "reason": "Dopisano nieudokumentowane „data nadania nie jest znana”, w DE „Um 1900” zmieniało pewny rok 1900 na przybliżony, pominięto stan z 1880 r. oraz najważniejsze informacje o patronie (dyplomata, arcybiskup lwowski, autor historii Polski).",
+   "fixed": {
+    "ref": "streets:jana_dlugosza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Długosz",
+       "birth": 1415,
+       "death": 1480,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski historyk i kronikarz, kanonik krakowski",
+        "en": "Polish historian and chronicler, canon of Kraków",
+        "de": "polnischer Historiker und Chronist, Krakauer Domherr"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JAN DŁUGOSZ (1415-1480), historyk, dyplomata, wychowawca synów Kazimierza Jagiellończyka, kanonik krakowski od r. 1436, arcybiskup lwowski od 1480, autor historii Polski"
+        },
+        {
+         "id": "W1",
+         "quote": "Jan Długosz herbu Wieniawa (łac. Ioannes Dlugossius; Longinus; ur. 1415 w Brzeźnicy, zm. 19 maja 1480 w Krakowie) – polski historyk, kronikarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN DŁUGOSZ (1415-1480), historyk, dyplomata, wychowawca synów Kazimierza Jagiellończyka, kanonik krakowski od r. 1436, arcybiskup lwowski od 1480, autor historii Polski"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Pierwotnie była to droga biegnąca wzdłuż fortyfikacji Podgórza, powstałych około 1824 r. W 1880 r. była to prawdopodobnie bezimienna ulica przy granicy Ludwinowa, a w 1900 r. nosiła już obecną nazwę. Patronem jest Jan Długosz (1415–1480), historyk i dyplomata, wychowawca synów Kazimierza Jagiellończyka, kanonik krakowski i arcybiskup lwowski, autor historii Polski.",
+      "en": "Originally it was a road running along the Podgórze fortifications, built around 1824. In 1880 it was probably an unnamed street on the boundary of Ludwinów, and in 1900 it already bore its present name. The patron is Jan Długosz (1415–1480), a historian and diplomat, tutor to the sons of Casimir IV Jagiellon, canon of Kraków and archbishop of Lwów, author of a history of Poland.",
+      "de": "Ursprünglich war es ein Weg entlang der um 1824 errichteten Befestigungen von Podgórze. 1880 war es vermutlich eine namenlose Straße an der Grenze von Ludwinów, 1900 trug sie bereits ihren heutigen Namen. Namenspatron ist Jan Długosz (1415–1480), Historiker und Diplomat, Erzieher der Söhne Kasimirs des Jagiellonen, Krakauer Domherr und Erzbischof von Lemberg, Verfasser einer Geschichte Polens."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Była to pierwotnie droga biegnąca wzdłuż powstałych około r. 1824 fortyfikacji Podgórza"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1880 jest prawdopodobnie bezimienną ulicą przy granicy Ludwinowa (W 1880), w r. 1900 nosi już swą obecną nazwę (W 1900)."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN DŁUGOSZ (1415-1480), historyk, dyplomata, wychowawca synów Kazimierza Jagiellończyka, kanonik krakowski od r. 1436, arcybiskup lwowski od 1480, autor historii Polski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Jana Długosza",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "w r. 1900 nosi już swą obecną nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1880 jest prawdopodobnie bezimienną ulicą przy granicy Ludwinowa (W 1880), w r. 1900 nosi już swą obecną nazwę (W 1900)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1900 to poświadczenie nazwy, nie jej nadanie; identyfikacja z ulicą z 1880 r. jest prawdopodobna."
+   }
+  }
+ ]
+}

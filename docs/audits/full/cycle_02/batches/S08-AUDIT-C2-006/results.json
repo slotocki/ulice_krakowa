@@ -1,0 +1,539 @@
+{
+ "batch": "S08-AUDIT-C2-006",
+ "objects": [
+  {
+   "ref": "streets:jozefitow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata 20. XX w., nazwa z 1926 r., zakład fundacji P. Michałowskiego z 1849 r. i zakonnicy w l. 1857–1867 zgodne w PL/EN/DE; nazwę wywiedziono od zakładu, nie od Michałowskiego."
+  },
+  {
+   "ref": "streets:kadecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: zmiana z „Kazimierza Wielkiego boczna” 20.03.1996 jest już w opisie, podobnie jak znaczenie słowa „kadet” – poprzednie ustalenie usunięte; pozostaje podpis o upamiętnieniu bez podstawy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Pod opisem widnieje „Upamiętnienie zbiorowe”, choć ten sam panel mówi „Odczytane z samej nazwy” i „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy”, a opis wyprowadza nazwę tylko od rzeczownika „kadet”. Podpis twierdzi, że ulica kogoś upamiętnia, czego dowód nie mówi.",
+     "evidence": "B1: „Zmienia się nazwy: 3/ ul. Kazimierza Wielkiego boczna położonej w Dzielnicy V na- ul. Kadecka.” – bez uzasadnienia.",
+     "fix": "Usunąć podpis „Upamiętnienie zbiorowe” i jego odpowiedniki EN/DE (patronage.kind: „none” zamiast „collective”); teksty opisu PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kadrowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: wytyczenie ok. 1931, 6 Sierpnia, Kadrówki 1932, Biblioteczna 1952 i przywrócenie 14.06.1991 zgodne w tekście i nagłówku; niewłaściwy jest tylko typ zdarzenia z 1932 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1932 · Nadanie nazwy: Kadrówki”, choć wiersz wyżej ta sama ulica nosi już nazwę „6 Sierpnia” (ok. 1931), a opis mówi „początkowo nazwano 6 Sierpnia”. To zmiana istniejącej nazwy, nie pierwsze nadanie.",
+     "evidence": "M1: „początkowo nazwana ul. 6 Sierpnia […] W r. 1932 Rada Miejska uchwaliła dla niej nazwę ul. Kadrówki.”",
+     "fix": "Typ zdarzenia z 1932 r.: name_changed, czyli PL „1932 · Zmiana nazwy: Kadrówki” oraz standardowa etykieta zmiany nazwy w EN i DE."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kaktusowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentów; opis ogranicza się do słowa „kaktus”, a DE podaje teraz polskie „kaktus“ z tłumaczeniem – poprzednie ustalenie usunięte."
+  },
+  {
+   "ref": "streets:kalwaryjska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1787–1788, trakt izdebnicki, Pstrowski 1950, powrót 1990; B1 z 8.09.1990 potwierdza przywrócenie, a biogram Pstrowskiego nie trafił na kartę patrona."
+  },
+  {
+   "ref": "streets:kalwinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: opis podaje już, że w 2001 r. nazwę otrzymał środkowy odcinek ul. Orłowskiego – poprzednie ustalenie usunięte; cmentarza z W1 słusznie nie podano jako motywu."
+  },
+  {
+   "ref": "streets:kanonicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: kanonicy z końca XIV w., 1401, 1469, 1529, formy Kanonna/Kanonia/Kanowna i 1858 zgodne; zapisy łacińskie w opisie i na osi są już w mianowniku („platea Canonicalis seu Castrensis”)."
+  },
+  {
+   "ref": "streets:kapelanka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga z l. 1849–1855, nazwa z 1912 r. od osady kapelanów katedralnych, przebudowa w latach 70.; EN ma już „In the 1970s” – poprzednie ustalenie usunięte."
+  },
+  {
+   "ref": "streets:karasiowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 30.06.2004 nadaje nazwę bez wyjaśnienia; kategoria „Miejsce w Krakowie” zniknęła, a „Pochodzenie nieustalone” jest uczciwym wynikiem."
+  },
+  {
+   "ref": "streets:karola_homolacsa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 1993 r. używa już nazwy, B2 z 1999 r. poprawia „Humolacsa”; nagłówek brzmi teraz „Data nadania nieustalona”, a źródło ma opis „poprawia zapis nazwy” – poprzednie P1 usunięte; daty 1874–1962 zgodne z W1."
+  },
+  {
+   "ref": "streets:karola_olszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata 50., dawny Instytut Chemii, skroplenie gazów 1883, Mennica/Miednica do 1814 r.; „1846 – 1915” jak w W1 (M1 ma rozbieżne 1840), nagłówek z dekadą i „in the 1950s” – trzy poprzednie ustalenia usunięte."
+  },
+  {
+   "ref": "streets:karola_popiela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: zmiana z ul. E. Thälmanna 14.06.1991; pisownia „Thälmanna” poprawna i zgodna z EN/DE, karta patrona „1887 – 1977” bez „ok.” jak w W1."
+  },
+  {
+   "ref": "streets:karola_szymanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1937 r., wytyczenie około połowy lat 30. (oś: cała dekada zamiast 1934–1936), „Król Roger” i „Harnasie”; karta „1882 – 1937” bez „ok.”, EN „mid-1930s” – poprzednie ustalenia usunięte."
+  },
+  {
+   "ref": "streets:kaspra_zelechowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: koniec lat 50., sąsiedztwo Bronowic, „Zielony Balonik”, „Sztuka”; oś podaje całą dekadę zamiast 1955–1959, a EN „in the late 1950s” – poprzednie ustalenia usunięte."
+  },
+  {
+   "ref": "streets:kasy_oszczednosci_miasta_krakowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1–B3: zmiana z al. Piłsudskiego 8.09.1990, ograniczenie do odcinka Kukułcza–Żubrowa w 1991 r., przebieg potwierdzony w 2007 r.; nagłówek ma już 1990, a zdarzenie „Zmiana geometrii” usunięto."
+  },
+  {
+   "ref": "streets:kazimierza_czapinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: Bogatka pod koniec lat 50., zmiana 14.06.1991, poseł 1919–1935; sporną datę śmierci (M1 1949, W1 1941) pominięto, oś podaje już całą dekadę, a EN „late 1950s”."
+  },
+  {
+   "ref": "streets:kazimierza_kordylewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: 1903–1981, pyłowe księżyce Ziemi, praca na UJ, do 1985 r. część ul. Przy Rondzie; „Nazwa z ok. 1985 r.” oddaje datę wydzielenia jako przybliżoną."
+  },
+  {
+   "ref": "streets:kazimierza_morawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: projekt 1911, wytyczenie w okresie międzywojennym, nazwa z 1926 r. (nie 1927, rok DRK); biogram filologa 1852–1925 nie pomylony z homonimami z W2."
+  },
+  {
+   "ref": "streets:kazimierza_siemienowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: akt z 2001 r. nadaje nowe brzmienie pkt 20 uchwały z 13.03.1975 i opis mówi o tym wprost; W1 „ok. 1600” i „po 1651” zachowują zastrzeżenia."
+  },
+  {
+   "ref": "streets:kazimierza_wielkiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: szlak do Łobzowa, Trakt Pruski, odcinki Nowowiejska i Kazimierza Wielkiego, całość od 1912 r. zgodne w PL/EN/DE; zastrzeżenie dotyczy tylko sztywnych lat 1890–1910.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w latach 1890–1910” (EN “Name attested between 1890 and 1910”, DE „Name 1890–1910 belegt“) i oś „1890–1910” podają ścisłe lata, których nie ma w źródle; to umowny zakres, a panel nie mówi, że jest umowny.",
+     "evidence": "M1: „Na przełomie XIX i XX w. początkowa część ulicy […] nosiła nazwę ul. Nowowiejskiej, zaś część na terenie Łobzowa - ul. Kazimierza Wielkiego.”",
+     "fix": "Nagłówek: PL „Nazwa poświadczona na przełomie XIX i XX w.”, EN “Name attested at the turn of the 20th century”, DE „Name um die Wende vom 19. zum 20. Jahrhundert belegt“; na osi „przełom XIX i XX w.” / “turn of the 20th century” / „Wende vom 19. zum 20. Jahrhundert“ zamiast „1890–1910”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kiejstuta_zemaitisa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: korekta „Żemajtisa” na „Żemaitisa” z 1994 r. i zapis z 1977 r.; nagłówek brzmi teraz „Nazwa poświadczona w 1977 r.”, źródło „poprawia zapis nazwy”, karta „1906 – 1973” bez „ok.” – poprzednie P1 i P2 usunięte."
+  },
+  {
+   "ref": "streets:kielecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga do szańca FS 14 z l. 1849–1855, Osiedle Oficerskie w latach 20., nazwa z 1928 r. od Kielc i zastrzeżenie „nie jest to nazwa kierunkowa” oddane w trzech językach."
+  },
+  {
+   "ref": "streets:kijowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: pierwotna al. Inwalidów, zmiana w 1980 r. i zachowane „prawdopodobnie” przy kontaktach z Kijowem zgodne; na osi pozostał zakres 1955–1959.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1955–1959 · Powstanie obiektu”: ścisły zakres nieobecny w źródle, a rok 1955 to środek, nie koniec dekady. Taki sam zapis poprawiono w tym cyklu przy ul. Żelechowskiego i ul. Czapińskiego.",
+     "evidence": "M1: „Wytyczona pod koniec lat pięćdziesiątych XX W., początkowo nosiła nazwę al. Inwalidów (W 1961).”",
+     "fix": "Zdarzenie „Powstanie obiektu”: 1950–1959 (PL/EN/DE), tak jak przy ul. Kaspra Żelechowskiego; opis bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:klasztorna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis wyprowadza nazwę tylko od przymiotnika; zdanie o pośrednim patronie zniknęło – poprzednie ustalenie usunięte; roku 1222 z W2 nie podano jako daty nazwy."
+  },
+  {
+   "ref": "streets:kleparski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lokacja 1366, wzmianka 1405, Targ Koński i ul. Piwna na początku XIX w. („zapewne”), podział rynku, nazwa oficjalna od 1880 r. – zgodne w PL/EN/DE."
+  },
+  {
+   "ref": "streets:klonowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 dotyczy nieistniejącej od 1977 r. ulicy w Dębnikach i słusznie go nie użyto; DE cytuje już „klonowy“ i „klon“ małą literą w cudzysłowie."
+  },
+  {
+   "ref": "streets:kluczborska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Kluczbork, nazwa nie kierunkowa, Rusznikarska Boczna, ok. 1952; nagłówek „Nazwa z ok. 1952 r.” usuwa poprzednie ustalenie, ale typ zdarzenia jest niewłaściwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „ok. 1952 · Nadanie nazwy: Kluczborska”, choć opis mówi, że ulicę wcześniej „nazywano ul. Rusznikarską Boczną”. To zmiana istniejącej nazwy, nie pierwsze nadanie, a dawnej nazwy oś w ogóle nie pokazuje.",
+     "evidence": "M1: „przez krotki czas nazywano ul. Rusznikarską Boczną. Obecną nazwę […] otrzymała około r. 1952 (W 1956).”",
+     "fix": "Typ zdarzenia ok. 1952: name_changed, czyli PL „ok. 1952 · Zmiana nazwy: Kluczborska” oraz standardowa etykieta zmiany nazwy w EN i DE."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kocmyrzowskie_ksiedza_jozefa_gorzelanego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: brzmienie z 1.03.2006 i skrzyżowanie Bieńczyckiej, Kocmyrzowskiej i al. Andersa zgodne; karta „1916 – 2005” jest już bez „ok.”, jak w W1."
+  },
+  {
+   "ref": "streets:kokotowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: korekta „Kotowska” na „Kokotowska” z 1994 r.; etykieta „Odczytane z samej nazwy”, dopisek „poprawia zapis nazwy” i nagłówek z 1977 r. usuwają poprzednią sprzeczność."
+  },
+  {
+   "ref": "streets:komandosow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: formacja z II wojny w Wielkiej Brytanii i polskie oddziały z 1942 r. zgodne; nagłówek podaje już okres nadania, lecz jako ścisłe lata 1955–1959.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z lat 1955–1959” (EN “Named between 1955 and 1959”, DE „Name aus den Jahren 1955–1959“) i oba zdarzenia na osi podają ścisły zakres nieobecny w źródle; rok 1955 to środek, nie koniec dekady. Taki sam zapis poprawiono w tym cyklu przy ul. Żelechowskiego i ul. Czapińskiego.",
+     "evidence": "M1: „Ulica wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961).”",
+     "fix": "Oba zdarzenia: 1950–1959. Nagłówek: PL „Nazwa z lat 1950–1959”, EN “Named between 1950 and 1959”, DE „Name aus den Jahren 1950–1959“; opis bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:konopna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentów; opis odczytuje tylko przymiotnik „konopna”, a DE ma już „einer Faserpflanze“ jak PL i EN – poprzednie ustalenie usunięte."
+  },
+  {
+   "ref": "streets:konrada_wallenroda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: opis mówi „najprawdopodobniej” o bohaterze Mickiewicza i wymienia wielkiego mistrza Konrada von Wallenrode – brakujące wcześniej zastrzeżenie o homonimie jest w PL/EN/DE."
+  },
+  {
+   "ref": "streets:kornela_ujejskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata 20. bez zamiany DRK 1928 na rok nadania, teren po fortyfikacjach, Lwów; nagłówek „Nazwa z lat 1920–1929” zgadza się teraz z osią – poprzednie ustalenie usunięte."
+  },
+  {
+   "ref": "streets:kosynierow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga rokadowa z lat 80. XIX w., nazwa pamiątkowa z 1912 r. od chłopskiej piechoty powstania kościuszkowskiego – zgodne w tekście, na osi i w tłumaczeniach."
+  },
+  {
+   "ref": "streets:koszutki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje dzielnicę Katowic i nie dowodzi pochodzenia nazwy; kategoria „Miejsce w Krakowie” zniknęła, pozostało uczciwe „Pochodzenie nieustalone”."
+  },
+  {
+   "ref": "streets:kotlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: 100-lecie fabryki L. Zieleniewskiego, warsztat przy św. Marka, droga rokadowa 1880–1890, ulica od początku lat 30. (DRK 1931), nazwa z 1937 r. – zgodne w trzech językach."
+  },
+  {
+   "ref": "streets:most_kotlarski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2.07.2003: przeprawa łącząca ul. Kotlarską z ul. Herlinga-Grudzińskiego; akt nie objaśnia nazwy, więc „Odczytane z samej nazwy” jest właściwe."
+  },
+  {
+   "ref": "streets:kolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1965, półkolisty kształt utracony po budowie późniejszej ul. Armii Krajowej ok. połowy lat 70.; 1966 pokazano tylko jako poświadczenie w wykazie."
+  },
+  {
+   "ref": "streets:krakowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (pełny tekst z D036): 1335, platea Cracoviensis 1375 dla odcinka środkowego, Szewska i Wielicka na pozostałych, postanowienie Rady z 1881 r. dla całego ciągu – zgodne."
+  },
+  {
+   "ref": "streets:kronikarza_galla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Popiel 1932, obecna nazwa 1952, przełom XI i XII w., „prawdopodobnie benedyktyn”; dat życia nie zmyślono, a biogram Popiela nie trafił na kartę patrona."
+  }
+ ]
+}

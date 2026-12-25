@@ -1,0 +1,497 @@
+{
+ "batch": "D050",
+ "items": [
+  {
+   "ref": "streets:mydlarska",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i ustalono nagłówek. Naturalny zapis dekad w wersji EN/DE.",
+   "fixed": {
+    "ref": "streets:mydlarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie wiąże się z fabryką mydła i świec C. Śmiechowskiego, istniejącą na Zabłociu od początku XX w. (późniejsze Miraculum). Ulica powstała w latach trzydziestych XX w. i początkowo nazywała się J. Dekerta Boczna; obecną nazwę nadano jej w 1951 r.",
+      "en": "The name is probably connected with C. Śmiechowski’s soap and candle factory, which had existed in Zabłocie since the beginning of the 20th century (later Miraculum). The street was created in the 1930s and was initially called J. Dekerta Boczna; it was given its present name in 1951.",
+      "de": "Der Name hängt wahrscheinlich mit der Seifen- und Kerzenfabrik von C. Śmiechowski zusammen, die seit Beginn des 20. Jahrhunderts in Zabłocie bestand (später Miraculum). Die Straße entstand in den dreißiger Jahren des 20. Jahrhunderts und hieß zunächst J. Dekerta Boczna; ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego (późniejsze Miraculum)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Soapmakers’",
+     "de": "Seifensieder"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "J. Dekerta Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach trzydziestych naszego wieku ulica początkowo nazywała się ul. J. Dekerta Boczna."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mydlarska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 nadano jej nazwę obecną - prawdopodobnie w związku z istniejącą na Zabłociu od początku XX w fabryką mydła i świec C. Śmiechowskiego (późniejsze Miraculum)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:mlynska_boczna",
+   "reason": "Uchwała tylko zmienia nazwę Żarnowa na Młyńska Boczna; związek z ul. Młyńską odczytano z brzmienia nazwy.",
+   "fixed": {
+    "ref": "streets:mlynska_boczna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy ulicy Młyńskiej z dodanym określeniem „Boczna”, czyli odchodząca w bok. Uchwałą Rady Miasta z 1997 r. zastąpiła wcześniejszą nazwę ulicy: Żarnowa.",
+      "en": "The name is formed from that of ulica Młyńska with the addition of the word “Boczna”, meaning a side street. By a City Council resolution of 1997 it replaced the street’s earlier name, Żarnowa.",
+      "de": "Der Name ist aus dem der ulica Młyńska und dem Zusatz „Boczna“ (Seitenstraße) gebildet. Durch einen Beschluss des Stadtrats von 1997 löste er den früheren Straßennamen Żarnowa ab."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 1: W Dzielnicy III zmienia się nazwę „ul. Żarnowa” na - „ul. Młyńska Boczna”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Młyńska Boczna",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 1: W Dzielnicy III zmienia się nazwę „ul. Żarnowa” na - „ul. Młyńska Boczna”"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło monografii „Boczna, ulica” dotyczy innego obiektu (Zakrzówek) i nie zostało użyte."
+   }
+  },
+  {
+   "ref": "streets:na_bloniach",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i ustalono nagłówek. Naturalny zapis dekad w wersji EN/DE. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1928.",
+   "fixed": {
+    "ref": "streets:na_bloniach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na obrzeżu Błoń."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do położenia ulicy na obrzeżu Błoń. Ulica została wytyczona w latach dwudziestych XX w. i nazwę otrzymała w 1928 r.",
+      "en": "The name refers to the location of the street on the edge of the Błonia meadows. The street was laid out in the 1920s and received its name in 1928.",
+      "de": "Der Name bezieht sich auf die Lage der Straße am Rand der Błonia-Wiesen. Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und erhielt 1928 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928). Znajduje się na obrzeżu Błoń."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Meadows",
+     "de": "Auf den Wiesen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Błoniach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1928,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Błoniach",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Vytyczona w latach dwudziestych XX w. ulica nazwę otrzymała w r 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_dolach",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i ustalono nagłówek. Naturalny zapis dekad w wersji EN/DE. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1927; 1920–1929 → 1920–1927.",
+   "fixed": {
+    "ref": "streets:na_dolach",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej ma związek z topografią okolicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, utworzona od słowa „doły”, ma związek z topografią okolicy. Powstanie ulicy i jej nazwę datuje się na lata dwudzieste XX w.; po raz pierwszy wymieniono ją w 1927 r. Ulicę dwukrotnie przedłużano w kierunku Zabłocia: w 1928 i 1966 r.",
+      "en": "The name, formed from the word doły (hollows), is connected with the local topography. The street and its name date from the 1920s; it was first mentioned in 1927. The street was extended twice towards Zabłocie, in 1928 and 1966.",
+      "de": "Der Name, gebildet vom Wort doły (Senken), hängt mit der Topografie der Umgebung zusammen. Die Straße und ihr Name stammen aus den zwanziger Jahren des 20. Jahrhunderts; erstmals erwähnt wurde sie 1927. Die Straße wurde zweimal in Richtung Zabłocie verlängert, 1928 und 1966."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      },
+      {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia. Nazwa jej ma związek z topografią okolicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "In the Hollows",
+     "de": "In den Senken"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Dołach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1927,
+      "original_label": "na lata dwudzieste",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Dołach",
+      "precision": "range",
+      "start": 1920,
+      "end": 1927,
+      "original_label": "na lata dwudzieste",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1927,
+      "end": null,
+      "original_label": "po raz pierwszy wymieniona w DRK 1927",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa datowane są na lata dwudzieste (po raz pierwszy wymieniona w DRK 1927)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w l. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Dołach",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "1966",
+      "ev": {
+       "id": "M1",
+       "quote": "Dwukrotnie (w l. 1928 i 1966) przedłużana w kierunku Zabłocia."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_groblach",
+   "reason": "Druga połowa XIX w. to lata 1851–1900, zgodnie z zapisem pierwszej połowy wieku na tej samej osi. Zakres przycięty do pewnego roku: 1851–1900 → 1851–1880. Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:na_groblach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od grobli, którymi prawdopodobnie w XIV w. odcięto boczne koryto Wisły i które z czasem dały nazwę przedmieściu. W pierwszej połowie XIX w. we wschodniej części obecnego placu powstała ul. Groble, zwana później Placem przy Groblach lub na Groblach. Część zachodnią, powstałą w drugiej połowie XIX w. po zasypaniu stawu, dawnego portu wiślanego, zwano początkowo ul. Portową. W 1881 r. ustalono dla całości nazwę Plac Na Groblach, a w 1895 r. połączono plac z ul. Straszewskiego.",
+      "en": "The name comes from the embankments (groble) which, probably in the 14th century, cut off a side channel of the Vistula and in time gave their name to the suburb. In the first half of the 19th century a street called ul. Groble took shape in the eastern part of the present square; it was later known as Plac przy Groblach or Plac na Groblach. The western part, created in the second half of the 19th century after a pond, once a Vistula port, had been filled in, was initially called ul. Portowa. In 1881 the name Plac Na Groblach was officially adopted for the whole, and in 1895 the square was connected with ulica Straszewskiego.",
+      "de": "Der Name stammt von den Dämmen (groble), die vermutlich im 14. Jahrhundert einen Seitenarm der Weichsel abtrennten und mit der Zeit der Vorstadt ihren Namen gaben. In der ersten Hälfte des 19. Jahrhunderts entstand im östlichen Teil des heutigen Platzes die ulica Groble, die später Plac przy Groblach oder Plac na Groblach hieß. Der westliche Teil, der in der zweiten Hälfte des 19. Jahrhunderts nach dem Zuschütten eines Teichs, eines einstigen Weichselhafens, entstand, hieß zunächst ul. Portowa. 1881 wurde für das Ganze offiziell der Name Plac Na Groblach festgelegt, und 1895 wurde der Platz mit der ulica Straszewskiego verbunden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bieg Wisły wyprostowano prawdopodobnie w XIV w., odcinając owo boczne koryto groblami (które z czasem dały nazwę przedmieściu"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Embankments",
+     "de": "Auf den Dämmen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Na Groblach",
+      "precision": "range",
+      "start": 1851,
+      "end": 1880,
+      "original_label": "w drugiej połowie XIX. w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Zachodnią część powstałego w drugiej połowie XIX. w. po zasypaniu stawu placu zwano początkowo"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Groble",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "P 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "W pierwszej połowie XIX w. we wschodniej (bliższej Wawelu) części obecnego placu ukształtowała się ulica, nazywana ul. Groble (P 1836)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Portowa",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "ul. Portową przy Placu na Groblach, zaś istniejącą wcześniej część wschodnią - Placem przy Groblach lub na Groblach (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac przy Groblach",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "ul. Portową przy Placu na Groblach, zaś istniejącą wcześniej część wschodnią - Placem przy Groblach lub na Groblach (W 1880)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Na Groblach",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 ustalono oficjalnie dla całości nazwę Plac Na Groblach (DRK 1881)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Na Groblach",
+      "precision": "year",
+      "start": 1895,
+      "end": null,
+      "original_label": "w r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Połączenie placu z ul. Straszewskiego powstało w r. 1895 (DRK 1895)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_obrydki",
+   "reason": "Dodano udokumentowaną dawną nazwę Gołkowicka i zaznaczono, że pochodzenia wyrazu „Obrydki” nie ustalono.",
+   "fixed": {
+    "ref": "streets:na_obrydki",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z przyimka „na” i wyrazu „Obrydki”, którego pochodzenia nie ustalono. Uchwałą Rady Miasta z 1996 r. zastąpiła wcześniejszą nazwę ulicy: Gołkowicka.",
+      "en": "The name consists of the preposition “na” and the word “Obrydki”, whose origin has not been established. By a City Council resolution of 1996 it replaced the street’s earlier name, Gołkowicka.",
+      "de": "Der Name besteht aus der Präposition „na“ und dem Wort „Obrydki“, dessen Herkunft nicht geklärt ist. Durch einen Beschluss des Stadtrats von 1996 löste er den früheren Straßennamen Gołkowicka ab."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się następujące nazwy ulic: 2/ ul. Gołkowickiej położonej w Dzielnicy X na - ul. Na Obrydki"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Na Obrydki",
+      "precision": "day",
+      "start": "1996-01-10",
+      "end": null,
+      "original_label": "1996-01-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 4: Zmienia się następujące nazwy ulic: 2/ ul. Gołkowickiej położonej w Dzielnicy X na - ul. Na Obrydki,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Mikrotoponim; pochodzenie wyrazu „Obrydki” nie wynika z dowodów. Basis name_only, bo uchwała podaje tylko dawną nazwę, a nie znaczenie obecnej."
+   }
+  },
+  {
+   "ref": "streets:murowana",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:murowana",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa ta miała związek z nieoficjalną nazwą dzielnicy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa ma związek z nieoficjalną nazwą dzielnicy: „Krowodrza murowana”. Bezimienna wcześniej główna droga otrzymała ją w 1912 r. Pierwotnie ulica była znacznie dłuższa; część odcięta al. 29 Listopada i linią kolejową przeprowadzoną w latach trzydziestych XX w. otrzymała osobną nazwę Żabiniec.",
+      "en": "The name is connected with the unofficial name of the district, “Krowodrza murowana” (brick-built Krowodrza). The main road there, previously unnamed, received it in 1912. The street was originally much longer; the part cut off by Aleja 29 Listopada and by a railway line built in the 1930s was given a separate name, Żabiniec.",
+      "de": "Der Name hängt mit der inoffiziellen Bezeichnung des Stadtteils zusammen: „Krowodrza murowana“ (gemauertes Krowodrza). Die zuvor namenlose Hauptstraße erhielt ihn 1912. Ursprünglich war die Straße viel länger; der Teil, der durch die Aleja 29 Listopada und eine in den dreißiger Jahren des 20. Jahrhunderts angelegte Bahnlinie abgetrennt wurde, erhielt den eigenen Namen Żabiniec."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna główna droga na tzw. Krowodrzy murowanej (DRK 1912) nazwę otrzymała w r. 1912."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Brick-built",
+     "de": "Gemauert"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Murowana",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna główna droga na tzw. Krowodrzy murowanej (DRK 1912) nazwę otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

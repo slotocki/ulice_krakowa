@@ -1,0 +1,445 @@
+{
+ "batch": "L002",
+ "items": [
+  {
+   "ref": "landmarks:most_niepodleglosci",
+   "decision": "accepted",
+   "reason": "Name_only od rzeczownika „niepodległość” bez twierdzeń o obiekcie; hasło M o placu słusznie pominięte."
+  },
+  {
+   "ref": "landmarks:estakada_obroncow_lwowa",
+   "decision": "corrected",
+   "reason": "W tekście EN zostało polskie słowo „estakada”, a zdanie o budowie w 2003 r. nie miało cytatu z W1 w dowodach etymologii; cytat aktu urwano przed nazwami łączonych ulic.",
+   "fixed": {
+    "ref": "landmarks:estakada_obroncow_lwowa",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Imię Obrońców Lwowa nadano uchwałą z 26 czerwca 2002 r. projektowanej wówczas estakadzie nad ul. Wielicką, która miała łączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich. Estakadę zbudowano w 2003 r.",
+      "en": "The name Obrońców Lwowa (Defenders of Lwów) was given by resolution of 26 June 2002 to the viaduct then planned over ul. Wielicka, intended to link al. Powstańców Śląskich with ul. Powstańców Wielkopolskich. It was built in 2003.",
+      "de": "Den Namen Obrońców Lwowa (Verteidiger von Lemberg) erhielt durch Beschluss vom 26. Juni 2002 die damals geplante Estakade über der ul. Wielicka, die die al. Powstańców Śląskich mit der ul. Powstańców Wielkopolskich verbinden sollte. Die Estakade wurde 2003 gebaut."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      },
+      {
+       "id": "W1",
+       "quote": "Estakada im. Obrońców Lwowa – estakada w Krakowie zbudowana w 2003 r. nieopodal skrzyżowania ulic Wielickiej, Alei Powstańców Śląskich i Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Lwów",
+     "de": "Verteidiger von Lemberg"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Obrońców Lwowa",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Estakada Obrońców Lwowa",
+      "precision": "year",
+      "start": 2003,
+      "end": null,
+      "original_label": "zbudowana w 2003 r.",
+      "ev": {
+       "id": "W1",
+       "quote": "Estakada im. Obrońców Lwowa – estakada w Krakowie zbudowana w 2003 r. nieopodal skrzyżowania ulic Wielickiej, Alei Powstańców Śląskich i Powstańców Wielkopolskich."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:estakada_kaczmarskiego",
+   "decision": "corrected",
+   "reason": "W tekście EN zostało polskie słowo „estakada”; pominięto lata budowy podane w W2, a daty życia i role w tekście nie miały cytatu z W1 w dowodach etymologii.",
+   "fixed": {
+    "ref": "landmarks:estakada_kaczmarskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Kaczmarski",
+       "birth": 1957,
+       "death": 2004,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski bard, poeta, prozaik, kompozytor i piosenkarz",
+        "en": "Polish bard, poet, prose writer, composer and singer",
+        "de": "polnischer Barde, Lyriker, Prosaiker, Komponist und Sänger"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jacek Marcin Kaczmarski (ur. 22 marca 1957 w Warszawie, zm. 10 kwietnia 2004 w Gdańsku) – polski bard, poeta, prozaik, kompozytor, i piosenkarz."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Estakada otrzymała imię Jacka Kaczmarskiego uchwałą z 24 października 2007 r., gdy była jeszcze w projekcie; budowano ją od marca 2010 do czerwca 2011 r. Nazwa odnosi się do Jacka Kaczmarskiego (1957–2004), polskiego barda, poety i kompozytora.",
+      "en": "The flyover was named after Jacek Kaczmarski by a resolution of 24 October 2007, when it was still at the design stage; it was built between March 2010 and June 2011. The name refers to Jacek Kaczmarski (1957–2004), a Polish bard, poet and composer.",
+      "de": "Die Hochstraße wurde durch Beschluss vom 24. Oktober 2007 nach Jacek Kaczmarski benannt, als sie sich noch in der Planung befand; gebaut wurde sie von März 2010 bis Juni 2011. Der Name bezieht sich auf Jacek Kaczmarski (1957–2004), einen polnischen Barden, Lyriker und Komponisten."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      },
+      {
+       "id": "W1",
+       "quote": "Jacek Marcin Kaczmarski (ur. 22 marca 1957 w Warszawie, zm. 10 kwietnia 2004 w Gdańsku) – polski bard, poeta, prozaik, kompozytor, i piosenkarz."
+      },
+      {
+       "id": "W2",
+       "quote": "Estakada im. Jacka Kaczmarskiego – estakada w Krakowie, w dzielnicy XIII, budowana od marca 2010 do czerwca 2011 roku."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jacka Kaczmarskiego",
+      "precision": "day",
+      "start": "2007-10-24",
+      "end": null,
+      "original_label": "2007-10-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXIV/303/07 z dnia 2007-10-24, § 1: Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Estakada im. Jacka Kaczmarskiego",
+      "precision": "range",
+      "start": 2010,
+      "end": 2011,
+      "original_label": "budowana od marca 2010 do czerwca 2011 roku",
+      "ev": {
+       "id": "W2",
+       "quote": "Estakada im. Jacka Kaczmarskiego – estakada w Krakowie, w dzielnicy XIII, budowana od marca 2010 do czerwca 2011 roku."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:estakada_rozwadowskiego",
+   "decision": "corrected",
+   "reason": "W tekście EN zostało nieprzetłumaczone polskie słowo „estakada”; reszta etykiety zgodna z aktem B1.",
+   "fixed": {
+    "ref": "landmarks:estakada_rozwadowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Rozwadowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Estakada otrzymała imię gen. Tadeusza Rozwadowskiego uchwałą z 28 grudnia 2001 r. Nadano je realizowanej wówczas estakadzie w ciągu ulic Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada.",
+      "en": "The flyover was named after General Tadeusz Rozwadowski by a resolution of 28 December 2001. The name was given to the structure then being built along ul. Opolska and ul. Lublańska, running over al. 29 Listopada.",
+      "de": "Die Estakade erhielt durch Beschluss vom 28. Dezember 2001 den Namen von General Tadeusz Rozwadowski. Der Name wurde der damals im Bau befindlichen Estakade im Zug der ul. Opolska und ul. Lublańska verliehen, die über die al. 29 Listopada führt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "gen. Tadeusza Rozwadowskiego",
+      "precision": "day",
+      "start": "2001-12-28",
+      "end": null,
+      "original_label": "2001-12-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/903/01 z dnia 2001-12-28, § 1: 1. Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada."
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak w pakiecie W o osobie, więc daty i rola nie są podane."
+   }
+  },
+  {
+   "ref": "landmarks:estakada_lipska_wielicka",
+   "decision": "accepted",
+   "reason": "Nazwa poprawnie objaśniona nazwami dwóch ulic; hasło M o ulicy Wielickiej słusznie nieużyte."
+  },
+  {
+   "ref": "landmarks:kladka_ludwinow_kazimierz",
+   "decision": "accepted",
+   "reason": "Człony nazwy odczytane poprawnie, a lata budowy 2024–2026 wynikają z W1 o tym samym obiekcie."
+  },
+  {
+   "ref": "landmarks:kladka_kamieniolom_zakrzowek",
+   "decision": "accepted",
+   "reason": "Brak dokumentu; opis ogranicza się do brzmienia nazwy i nie powtarza niepotwierdzonego opisu."
+  },
+  {
+   "ref": "landmarks:wiadukt_29_listopada",
+   "decision": "accepted",
+   "reason": "Nazwa poprawnie wyprowadzona od nazwy alei; zdarzeń alei z M1 nie przypisano niepotwierdzonemu wiaduktowi."
+  },
+  {
+   "ref": "landmarks:most_dabski",
+   "decision": "corrected",
+   "reason": "Nazwa jest czytelna: „Dąbski” w mianowniku przy „most” to przymiotnik od nazwy Dąbie (nazwisko miałoby formę „Dąbskiego”), więc należy się name_only i kind none, a nie „nieustalone”.",
+   "fixed": {
+    "ref": "landmarks:most_dabski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „dąbski”, pochodzącego od nazwy miejscowej Dąbie.",
+      "en": "The name is formed from the Polish adjective “dąbski”, derived from the place name Dąbie.",
+      "de": "Der Name ist vom polnischen Adjektiv „dąbski“ gebildet, das auf den Ortsnamen Dąbie zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Dąbie",
+     "de": "Dąbie"
+    },
+    "events": [],
+    "flags": [
+     "object_unconfirmed",
+     "no_document"
+    ],
+    "note": "Nie potwierdzono mostu o tej nazwie; brak dokumentu w pakiecie. Opis dotyczy wyłącznie budowy słowotwórczej nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:most_tadeusza_mazowieckiego",
+   "decision": "corrected",
+   "reason": "EN: „publicist” to fałszywy przyjaciel (specjalista od reklamy, nie publicysta), a skrót „PRL” pozostał nieprzetłumaczony w EN i DE.",
+   "fixed": {
+    "ref": "landmarks:most_tadeusza_mazowieckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tadeusz Mazowiecki",
+       "birth": 1927,
+       "death": 2013,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk i publicysta",
+        "en": "Polish politician and journalist",
+        "de": "polnischer Politiker und Publizist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Mazowiecki (ur. 18 kwietnia 1927 w Płocku, zm. 28 października 2013 w Warszawie) – polski polityk i publicysta."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Mazowieckiego (1927–2013), polskiego polityka i publicysty, ostatniego prezesa Rady Ministrów PRL i pierwszego prezesa Rady Ministrów III Rzeczypospolitej.",
+      "en": "The name refers to Tadeusz Mazowiecki (1927–2013), a Polish politician and journalist, the last prime minister of the Polish People’s Republic and the first of the Third Polish Republic.",
+      "de": "Der Name bezieht sich auf Tadeusz Mazowiecki (1927–2013), einen polnischen Politiker und Publizisten, den letzten Ministerpräsidenten der Volksrepublik Polen und den ersten der Dritten Polnischen Republik."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "object_unconfirmed"
+    ],
+    "note": "Nie potwierdzono mostu o tej nazwie. Biogram z W1, jedynego pasującego artykułu (bez ujednoznacznienia)."
+   }
+  },
+  {
+   "ref": "landmarks:os_wandy",
+   "decision": "corrected",
+   "reason": "Nazwę można uczciwie odczytać jako utworzoną od imienia żeńskiego Wanda (name_only); nieustalone pozostaje tylko to, czy chodzi o konkretną postać, więc patronat zostaje unknown.",
+   "fixed": {
+    "ref": "landmarks:os_wandy",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od imienia żeńskiego Wanda.",
+      "en": "The name is formed from the female given name Wanda.",
+      "de": "Der Name ist vom weiblichen Vornamen Wanda gebildet."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Wandy",
+      "precision": "day",
+      "start": "1949-06-23",
+      "end": null,
+      "original_label": "23 czerwca 1949",
+      "ev": {
+       "id": "W1",
+       "quote": "Jest to najstarsze nowohuckie osiedle od którego rozpoczęto 23 czerwca 1949 budowę Nowej Huty."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Wandy",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Wandy (do roku 1959 Osiedle A-1) – osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy zlikwidowanej ulicy Wandy na Grzegórzkach, nie osiedla. Pakiet nie wskazuje, do której Wandy odnosi się nazwa osiedla."
+   }
+  },
+  {
+   "ref": "landmarks:os_willowe",
+   "decision": "corrected",
+   "reason": "Oczywisty przymiotnik „willowy” błędnie uznano za nazwę nieustaloną; pominięto też zmianę z 1959 r. podaną w W2 i błędnie dodano flagę no_document.",
+   "fixed": {
+    "ref": "landmarks:os_willowe",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „willowy” (od rzeczownika „willa”).",
+      "en": "The name is formed from the Polish adjective “willowy”, derived from the noun “willa” (villa).",
+      "de": "Der Name ist vom polnischen Adjektiv „willowy“ gebildet, das vom Substantiv „willa“ (Villa) abgeleitet ist."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Villa",
+     "de": "Villen"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Willowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 część Osiedla A-1",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Willowe (do roku 1959 część Osiedla A-1 od os. A-11) – zabytkowe osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 to strona ujednoznaczniająca, pominięta. W2 dotyczy tego osiedla, ale nie podaje pochodzenia nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_skarpie",
+   "decision": "accepted",
+   "reason": "Pochodzenie nazwy, lata budowy i oznaczenia sprzed 1959 r. wynikają z W2 o tym osiedlu."
+  },
+  {
+   "ref": "landmarks:os_mlodosci",
+   "decision": "accepted",
+   "reason": "Name_only od rzeczownika „młodość”; W1 nie podaje dat, więc brak zdarzeń jest właściwy."
+  },
+  {
+   "ref": "landmarks:os_ogrodowe",
+   "decision": "accepted",
+   "reason": "Name_only od przymiotnika „ogrodowy”; lata budowy i zmiana oznaczenia w 1959 r. wynikają z W1."
+  }
+ ]
+}

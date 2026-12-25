@@ -1,0 +1,93 @@
+{
+  "task_id": "S04-B-SOURCE-METADATA-RECOVERY-001",
+  "review_task_id": "REV-S04-B-SOURCE-METADATA-RECOVERY-001",
+  "revision": "r02",
+  "selection_method": "Same exact two source records as r01; one bounded recovery round for the HTTPS URL finding only.",
+  "source_ids": [
+    "s04b:r02:source:grabowski_1866",
+    "s04b:r02:source:bakowski_dzielnice"
+  ],
+  "scope": "For Grabowski 1866 and Klemens Bąkowski 1903, test only official MBC exact-item HTTPS endpoints/redirects for these item identifiers. Verify the certificate and exact title/identity; do not accept a search snippet as a working endpoint. If the official MBC host has no working valid HTTPS item URL, preserve exact HTTP metadata as plain-HTTP evidence, explicitly mark secure-transport/access as unresolved, and do not claim HTTPS is valid. Keep source metadata, original title-page scans, baseline 171, exact two source-only operations, all five Grabowski historical citation claims unresolved, and Bąkowski public redistribution unresolved. Do not change unrelated S04-B records, claims, entities, masters, integration or publication.",
+  "output_path": "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r02/",
+  "inputs": {
+    "data/curation/patches/S03-MIGRATION-BASE/r01/REPORT.md": "1315f52d9e66c6201204044748d4d8b7f57822a99403547216aa50aa5bb0a982",
+    "data/curation/patches/S03-MIGRATION-BASE/r01/base_review.json": "c5ea15ff2652ad08f460b7af0ee78a7759eb1c9f12c709cf23aa0f4abf6a4e28",
+    "data/curation/patches/S03-MIGRATION/review.json": "4c9e5add67014e42bbfae1ce75f3693600e664bf4388e5b224eb1276faeb7edf",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/REPORT.md": "ef3d440f36ac4cd86e036ebd5fc5ece30abcd1ccf0b4077370b20cc50cdde34b",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/manifest.json": "5fadd21f7ec936c634b39375fe2f973c018d016e70bc16f592f04129b279ca81",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/mbc_regulamin_live_raw.html": "219ffa382bcdf7866ce7ac3c24678d3cbca68c7c69b80296cce497c7c4273d3e",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/rights_receipt.json": "43f322c0f2b799eec449ef4718e7e786e3beca1119673ed33ac8c2d8f0ad383e",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/row_findings.json": "0278f2a36ad3cbfaa1b77c261659458cc4514d833e49b76f4f3f0e93d6ec722f",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/REPORT.md": "465b417de3c5eca58abbce7173c21e9576000df703532adbc1a2f0ec7d88eca4",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_dawne_cechy_1903.djvu": "33ae099837806631d80a8b25b36094397565ae508566d97d932199dc500727b7",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_title_frame1.jpg": "826b347b2aaa1551c23db4ce8c46cad6c6c491159b6cecbd0fbb85861103826f",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_title_frame1.json": "5dab6751bc2d5a48e89c7fd753e18703e8947ceacacc79626d58a512711847d6",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/crosswalk.json": "198fb866fce47474e0bdba88790cf35378df412ef6044349f5e6494972bc08be",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/evidence_ledger.json": "61b4c0af9804181e4277046f58a140d1f1d71b38897f4ce8ed57841a0a349f26",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/grabowski_title_frame1.jpg": "17247ec7e026cfd6e01dbc9c6da95928511397c52e95785fcb803f44fb586ed4",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/grabowski_title_frame1.json": "eb273136d6f761f6c6058e948260c7e5036b8aee804df6096aefecc967c10af1",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/manifest.json": "b8474c2d5f7e8e9071665a45758cf103cd8402f84ae2da5a23fac59f4df7b59d",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/revision_manifest.json": "947fd061379459a038de481aa1344d1caddbd34c3eab50d9e1ae69e1a9d12404",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/source_manifest.json": "26a7b56700afd7fc2fd60b644505390fea707c6899540a6245655adeb0497e83",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/validation.json": "7afaec09db849e5fb95ebb847741576f220add4701c790458c112ba2948f6e60",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/REPORT.md": "0ff5e77fcccc9755d2978765bf6dcccb4c566348d2fc6643962060f43946e9ec",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/evidence.json": "a4e6d376a1b879c4d1b2055dbb573b352b541894f5e896306187840089af48ae",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/input_pin_verification.json": "79a50d989b8f064108b09a1e484f06d075c59323e4da1de72d7434cd0cdea31e",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/manifest.json": "792fd5bc1a65ab99e5748bf322141438d9e475245d12eadb29e15b5676298d7a",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/proposals.json": "bd10534cec62d19c33ded23f9d6b15ad934f6301915783d709dfd8b211e245fc",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/source_evidence.json": "86a8b3e464a59fd5960592d140c771997ec7e15c752b96a272ebb561c29b50d5",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/validation.json": "992df8b094f53eca5804a627f9a0630cceb5dee8ad0160224543e1b000e1b3bb",
+    "data/curation/patches/S04-B/r04/REPORT.md": "9e383f772495d3f45a7883d2e6f12f7e9daf05673525033aee79566cc9be511f",
+    "data/curation/patches/S04-B/r04/evidence.json": "24f7da6fec6af508a4c70a0337eb61df7338756bcfc3f9871fa81dbcf3e3e4bc",
+    "data/curation/patches/S04-B/r04/manifest.json": "ef4561c5384e6416f7c119fa45ac00c39728822988edb6c7ba0e43dbf21d489b",
+    "data/curation/patches/S04-B/r04/proposals.json": "8ced10b15a9014f14c25ec0928461cec4c712014c96949f522fd116b816981dc",
+    "data/curation/patches/S04-B/r04/review.json": "ae3bdc481205de29915cba79fe8a9649a7a6b024cfcb7397f792db1c7200d7b4",
+    "data/curation/patches/S04-B/r04/revision_manifest.json": "76ba6e71913ebe7f4a00fc5e570121f4248993dab70191c4135bee0ba33cf8fb",
+    "data/curation/patches/S04-B/r04/schema_validation.json": "c60da28278e144a2f0632e9cf393877cfc7cb2ae54176ca6edf017aeca3d8856",
+    "data/curation/patches/S04-B/r04/source_identity_and_rights.json": "b65b2464c4259294cbd5cd7d18bb01336257f323dcec41a101437f6743c5ce15",
+    "data/curation/patches/S04-B/r04/source_index.json": "eda13b906a8a635b0f817bb870f92d455b6b446971574f0b83cbc7dc6e3f0a60",
+    "data/curation/schemas/contract.schema.json": "0cd2fd97502fae76a8e2848eac1063f4577df5415dfa3618600f27dc08245366",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r01\\review.json": "3a08d5b00fe057d687a7294930aac3e42406a49d573b221377c8631f55c43989",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r01\\revision_manifest.json": "9e7b50dda530d5882e957d894b5b4744721483a3d64c948ec289e274896f7f0b",
+    "docs/agent_prompts/07_S04B_TOMKOWICZ.md": "707f17115c335abb79626037fc0a71d1cba622d263c1088eae0bb61d5734180f",
+    "docs/agent_prompts/reviews/07_REV_S04B.md": "e939dda962877e341fc683216d8c989fcca0ff56abb48fb2823acb0fb5222613",
+    "docs/audits/coordination/S04-B-SOURCE-METADATA-RECOVERY-001_r01_scope.json": "e5b2d5faa9852e938425eff263f468f8130c8f646dee250dda25d2eb9ed00f1d",
+    "docs/orchestration/model_policy.json": "44bce49222680273ad317fa487c3cc391fb7d3b6f04f8413d5516252e3a6e114",
+    "scripts/curation/packages.py": "f7937ebb4186b351cc9020fd9f216e1046ba2ec7e15e38694bdc746124535c81",
+    "scripts/curation/schema_definitions.py": "2f4d79bd127e2236e79ea442d45dfbd9b076ee01dff20448d3ef9a647fd77043"
+  },
+  "input_count": 45,
+  "accepted_dependencies": [
+    "REV-S03-MIGRATION",
+    "REV-S03-MIGRATION-BASE"
+  ],
+  "allowed_paths": [
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r02/"
+  ],
+  "required_outputs": [
+    "manifest.json",
+    "proposals.json",
+    "evidence.json",
+    "REPORT.md",
+    "revision_manifest.json",
+    "validation.json"
+  ],
+  "review_gate": "Fresh independent GPT-6.1 Sol/high review of exactly the two source operations, TLS/URL evidence, source title scans, rights text, baseline and all pins. If HTTPS remains unresolved, preserve that limitation without converting it to a successful secure URL claim.",
+  "prior_revision": "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/",
+  "prior_revision_manifest_sha256": "9e7b50dda530d5882e957d894b5b4744721483a3d64c948ec289e274896f7f0b",
+  "prior_review": "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/review.json",
+  "prior_review_sha256": "3a08d5b00fe057d687a7294930aac3e42406a49d573b221377c8631f55c43989",
+  "allowed_url_tests": [
+    "https://old.mbc.malopolska.pl/dlibra/docmetadata?id=57527",
+    "https://old.mbc.malopolska.pl/dlibra/publication/10760",
+    "official MBC redirects or current MBC host paths for the same identifiers"
+  ],
+  "prohibitions": [
+    "Do not edit r01 or any main S04-B package.",
+    "Do not assert a working HTTPS endpoint without directly validating TLS and exact item content.",
+    "Do not replace exact item metadata with generic catalog pages or search snippets.",
+    "Do not promote any of the five Grabowski citation claims or Bąkowski composite OCR header.",
+    "Do not alter Bąkowski §7 attribution/rights limits or imply public redistribution is permitted.",
+    "No master/source/claim/entity/task/coverage integration and no publication."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "task_id": "S06-CITY-BOUNDARY-LAW-MATCH",
+  "revision": "r01",
+  "scope": "One bounded legal boundary change: Zastow cadastral area enumerated in Council of Ministers regulation Dz.U. 2012 poz.873, effective 2013-01-01; compare the exact legally described parcels against the official frozen MSIP Krakow city-boundary feature (layer 6, data_aktua 2021-09-03).",
+  "legal_change": {
+    "district": "Zastów cadastral precinct, gmina Kocmyrzów-Luborzyca",
+    "parcel_description": "primary act governs; verify exact parcel identifiers directly from pinned PDF; BIP corroboration conflicts on first parcel identifier and must not supersede primary text",
+    "area_hectares": 4.63,
+    "effective_locator": "§4 PDF/printed page 4",
+    "effective_date": "2013-01-01",
+    "clause": "§1 introductory sentence and point 3",
+    "act": "Dz.U. 2012 poz.873"
+  },
+  "feature_target": {
+    "service": "MSIP MapServer layer 6 Granice miasta",
+    "feature_count": 1,
+    "crs": "EPSG:2178",
+    "data_aktua": "2021-09-03",
+    "snapshot": "data/curation/patches/S06/r02/source/extracted/Granice_miasta_MapServer_6.geojson"
+  },
+  "objectives": [
+    "transcribe exact legal parcel/segment description from original primary act, retaining exact parcel ids and locators",
+    "find suitable official cadastral boundary geometry or other authoritative geospatial artifact for those exact parcels; document source, edition/date, CRS, retrieval, rights, hashes",
+    "test whether the named legal parcel area corresponds to the added portion and the official layer-6 city feature; calculate intersections/area only in declared metric CRS and distinguish diagnostic tolerance from legal identity",
+    "preserve unresolved if cadastral geometry, legal map, or source accuracy is unavailable; absence from search is bounded only",
+    "distinguish legal 2013 change from current 2021 layer and 2025 district zip; this scope cannot establish complete city-boundary lineage or accept all S06"
+  ],
+  "prohibitions": [
+    "do not edit official S06 snapshots, S06 r02 output, any master/shared registry/tasks/coverage, or upstream packages",
+    "do not infer law-feature equivalence from city label, nearby geometry, parcel area total, district membership, OSM or legacy krakow_border",
+    "do not snap, buffer, repair, choose a boundary version, replace or promote geometry",
+    "do not extend to other city-boundary changes or all 18 districts; no integration or publication"
+  ],
+  "output_bundle": "data/curation/patches/S06-CITY-BOUNDARY-LAW-MATCH/r01/",
+  "review_output": "data/curation/patches/S06-CITY-BOUNDARY-LAW-MATCH/r01/review.json",
+  "status": "scope_frozen_not_authorized_as_fact",
+  "authoritative_inputs": [
+    "primary DU/2012/873 PDF and ELI metadata",
+    "official MSIP layer 6 frozen response and acquisition receipt",
+    "S06 r02 boundary_summary, layer_metadata, and review"
+  ],
+  "created_at_utc": "2026-10-26"
+}

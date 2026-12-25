@@ -1,0 +1,129 @@
+{
+ "batch": "N036",
+ "items": [
+  {
+   "ref": "streets:pleszowska",
+   "reason": "W zdaniu PL dopowiedzenie nie zgadzało się przypadkiem z „dawnej wsi”.",
+   "fixed": {
+    "ref": "streets:pleszowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Pleszowa, dawnej wsi, która od 1951 r. jest częścią Krakowa.",
+      "en": "The name is derived from the former village of Pleszów, part of Kraków since 1951.",
+      "de": "Der Name ist vom früheren Dorf Pleszów abgeleitet, das seit 1951 zu Krakau gehört."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Pleszów – dawna wieś, od 1951 część Krakowa obecnie wchodząca w skład Dzielnicy XVIII Nowa Huta."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Pleszów",
+     "de": "Pleszów"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Wikipedia opisuje miejscowość; nie podaje nadania nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:podgorski",
+   "reason": "Dopisane hasło M1 dokumentuje dawne nazwy (Rynek, Rynek Główny), przyjęcie obecnej nazwy w 1915 r. i dzieje placu; etykietę oparto na nim.",
+   "fixed": {
+    "ref": "streets:podgorski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Podgórza. Pierwotnie plac nazywano po prostu Rynkiem, czasem Rynkiem Głównym; obecną nazwę przyjął po przyłączeniu Podgórza do Krakowa w 1915 r. Wytyczono go na skrzyżowaniu średniowiecznych dróg prowadzących od Wisły w kierunku Wieliczki i Skawiny. Trójkątny kształt nadano mu w końcu XVIII w., a ostatecznie uformowano go na początku XX w.",
+      "en": "The name comes from Podgórze. The square was originally called simply Rynek (“Market Square”), sometimes Rynek Główny (“Main Market Square”); it took its present name after Podgórze was incorporated into Kraków in 1915. It was laid out at a crossing of medieval roads leading from the Vistula towards Wieliczka and Skawina. It was given its triangular shape at the end of the 18th century and took its final form at the beginning of the 20th century.",
+      "de": "Der Name geht auf Podgórze zurück. Ursprünglich hieß der Platz einfach Rynek („Marktplatz“), manchmal Rynek Główny („Hauptmarkt“); den heutigen Namen erhielt er nach der Eingemeindung von Podgórze nach Krakau im Jahr 1915. Angelegt wurde er an einer Kreuzung mittelalterlicher Wege, die von der Weichsel in Richtung Wieliczka und Skawina führten. Seine dreieckige Form erhielt er Ende des 18. Jahrhunderts, seine endgültige Gestalt Anfang des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      },
+      {
+       "id": "M1",
+       "quote": "w miejscu skrzyżowania średniowiecznych jeszcze dróg, prowadzących od Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "Trójkątny kształt nadano mu w końcu XVIII w., w pierwszym okresie powstawania Podgórza, zaś ostatecznie uformowany został na początku XX w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Podgórze",
+     "de": "Podgórze"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Rynek",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rynek Główny",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "P 1900",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Podgórski",
+      "precision": "year",
+      "start": 1915,
+      "end": null,
+      "original_label": "w r. 1915",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dopisano hasło monografii M1. Czas uformowania trójkątnego kształtu różni się w W1 (do końca XIX w.) i M1 (koniec XVIII w.); przyjęto M1."
+   }
+  }
+ ]
+}

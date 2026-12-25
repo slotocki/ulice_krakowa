@@ -4,6 +4,10 @@ Rygorystyczne filtrowanie i docinanie ulic do dokładnych granic administracyjny
 z wykorzystaniem silnika geometrycznego GEOS (Shapely) oraz urzędowego rejestru ulic.
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import glob
 import re

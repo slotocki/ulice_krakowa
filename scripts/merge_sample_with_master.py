@@ -4,6 +4,10 @@ Upewnienie się, że wszystkie 10 wzorcowych ulic (w tym Park Szymborskiej, Lema
 są idealnie zintegrowane w master GeoJSON z ich kanonicznymi ID.
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 
 with open('data/streets_sample.json', 'r', encoding='utf-8') as f:

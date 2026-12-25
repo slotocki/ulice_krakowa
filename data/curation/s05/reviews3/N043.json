@@ -1,0 +1,131 @@
+{
+ "batch": "N043",
+ "items": [
+  {
+   "ref": "streets:soltyka",
+   "reason": "Źródła różnią się rokiem urodzenia (W1 1790, M1 1791); rozbieżność podano w tekście zamiast jednego pewnego roku na karcie.",
+   "fixed": {
+    "ref": "streets:soltyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Roman Sołtyk",
+       "birth": null,
+       "death": 1843,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał brygady, poseł na sejmy 1825 i 1830, uczestnik powstania listopadowego",
+        "en": "brigadier general, deputy to the 1825 and 1830 Sejms, participant in the November Uprising",
+        "de": "Brigadegeneral, Abgeordneter der Sejms von 1825 und 1830, Teilnehmer des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej, członek tajnego Towarzystwa Patriotycznego."
+        },
+        {
+         "id": "W1",
+         "quote": "Roman Sołtyk herbu Sołtyk (ur. 28 lutego 1790 w Warszawie, zm. 22 października 1843 w Saint-Germain-en-Laye we Francji) – polski generał brygady, poseł z powiatu koneckiego na sejmy 1825 i 1830 roku, uczestnik powstania listopadowego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej, członek tajnego Towarzystwa Patriotycznego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od generała Romana Sołtyka (ur. 1790 lub 1791, zm. 1843), uczestnika kampanii napoleońskiej i powstania listopadowego. Ulicę wytyczono około 1895 r. na gruntach należących do rodziny Sołtyków; początkowo była częścią ulicy Blich i nosiła jej nazwę, a obecną, odrębną nazwę otrzymała w 1912 r.",
+      "en": "The name comes from General Roman Sołtyk (born 1790 or 1791, died 1843), a participant in the Napoleonic campaign and the November Uprising. The street was laid out around 1895 on land owned by the Sołtyk family; it was initially part of Blich Street and bore that name, and received its present, separate name in 1912.",
+      "de": "Der Name geht auf General Roman Sołtyk (geb. 1790 oder 1791, gest. 1843) zurück, einen Teilnehmer des napoleonischen Feldzugs und des Novemberaufstands. Die Straße wurde um 1895 auf Grundstücken der Familie Sołtyk angelegt; zunächst war sie Teil der Straße Blich und trug deren Namen, 1912 erhielt sie ihren heutigen, eigenen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Początkowo, gdy nie istniał jeszcze dolny odcinek ul. Blich, ulica stanowiła jej część i nosiła nazwę Blich. Obecną, odrębną nazwę otrzymała w r. 1912 (DRR 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Roman Sołtyk herbu Sołtyk (ur. 28 lutego 1790 w Warszawie, zm. 22 października 1843"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Blich",
+      "precision": "circa",
+      "start": 1895,
+      "end": null,
+      "original_label": "wytyczono około r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono około r. 1895."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Sołtyka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną, odrębną nazwę otrzymała w r. 1912 (DRR 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Hasło M ma niski wynik dopasowania, ale tytuł i treść (ul. Blich, 1912) dotyczą tej ulicy. Rok urodzenia: W1 1790, M1 1791; birth puste, obie daty podaje tekst."
+   }
+  },
+  {
+   "ref": "streets:spadochroniarzy",
+   "reason": "Rzeczownik obejmuje także skoczków cywilnych, a dokumentu wskazującego wojsko brak; ujednolicono tekst i znaczenie dosłowne.",
+   "fixed": {
+    "ref": "streets:spadochroniarzy",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „spadochroniarz” (osoba skacząca ze spadochronem, także żołnierz wojsk spadochronowych).",
+      "en": "The name is formed from the noun “spadochroniarz” (a parachutist, also a paratrooper).",
+      "de": "Der Name ist vom Substantiv „spadochroniarz“ (Fallschirmspringer, auch Fallschirmjäger) gebildet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Parachutists",
+     "de": "Fallschirmspringer"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": ""
+   }
+  }
+ ]
+}

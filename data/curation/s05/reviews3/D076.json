@@ -1,0 +1,306 @@
+{
+ "batch": "D076",
+ "items": [
+  {
+   "ref": "streets:topazowa",
+   "reason": "Ustalenie dotyczyło napisu interfejsu. Przy okazji poprawiono EN i DE, które jako źródłosłów podawały wyraz obcy (DE „Topas“), a nie polski.",
+   "fixed": {
+    "ref": "streets:topazowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „topaz” (minerał, kamień szlachetny).",
+      "en": "The name is formed from the Polish noun “topaz” (topaz, a mineral and gemstone).",
+      "de": "Der Name ist vom polnischen Substantiv „topaz“ (Topas, ein Mineral und Schmuckstein) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Topaz",
+     "de": "Topas"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Topazowa",
+      "precision": "day",
+      "start": "1996-10-16",
+      "end": null,
+      "original_label": "z dnia 1996-10-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXI/602/96 z dnia 1996-10-16, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Topazowa"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:torunska",
+   "reason": "Fakty zgodne z M1; uzupełniono nagłówek. Poprawiono zapis dekady w EN i DE. Jednolity zapis: 1945–1949 → 1940–1949.",
+   "fixed": {
+    "ref": "streets:torunska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym (od nazwy miejscowej Toruń; w sąsiedztwie znajdowały także ul. Bydgoska i Elbląska)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, od nazwy miejscowej Toruń. Ulicę wytyczono pod koniec lat czterdziestych XX w.; do 1951 r. nosiła nazwę ul. Kawiory Boczna, po czym otrzymała obecną. W sąsiedztwie znajdowały się także ulice Bydgoska i Elbląska. Podczas budowy dzielnicy akademickiej ulicę znacznie skrócono.",
+      "en": "A commemorative name, taken from the place name Toruń. The street was laid out in the late 1940s; until 1951 it was called ul. Kawiory Boczna, after which it received its present name. The streets Bydgoska and Elbląska were also located nearby. During the construction of the student district the street was considerably shortened.",
+      "de": "Ein Gedenkname, abgeleitet vom Ortsnamen Toruń. Die Straße wurde gegen Ende der 1940er-Jahre angelegt; bis 1951 hieß sie ul. Kawiory Boczna, danach erhielt sie ihren heutigen Namen. In der Nachbarschaft lagen auch die Straßen Bydgoska und Elbląska. Beim Bau des Studentenviertels wurde die Straße erheblich verkürzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym (od nazwy miejscowej Toruń; w sąsiedztwie znajdowały także ul. Bydgoska i Elbląska)."
+      },
+      {
+       "id": "M1",
+       "quote": "Podczas budowy nowej dzielnicy akademickiej ulica została znacznie skrócona."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Toruń",
+     "de": "Toruń"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Toruńska",
+      "precision": "range",
+      "start": 1940,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych XX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Toruńska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 zmieniono nazwę na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:trynitarska",
+   "reason": "Źródło nie podaje roku wytyczenia, a 1335 to data planu lokacyjnego, więc usunięto zdarzenie object_created 1335; opis bez zmian. Jednolity zapis: 1850–1899 → 1851–1900. Zakres przycięty do pewnego roku: 1851–1900 → 1851–1880.",
+   "fixed": {
+    "ref": "streets:trynitarska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od sąsiedniego kościoła i klasztoru trynitarzy, którzy przybyli do Krakowa w 1688 r. Ulicę wytyczono na podstawie pierwotnego planu lokacyjnego Kazimierza z 1335 r. Być może to ją w XVII w. określano jako ul. Różaną. Dzisiejszą nazwę otrzymała w drugiej połowie XIX w. (poświadczona w 1880 r.); obejmowała ona także nieistniejącą już ul. Rybną.",
+      "en": "The name comes from the neighbouring church and monastery of the Trinitarians, who came to Kraków in 1688. The street was laid out according to the original foundation plan of Kazimierz of 1335. It may have been the street referred to in the 17th century as ul. Różana. It received its present name in the second half of the 19th century (attested in 1880); the name also covered ulica Rybna, which no longer exists.",
+      "de": "Der Name geht auf die benachbarte Kirche und das Kloster der Trinitarier zurück, die 1688 nach Krakau kamen. Die Straße wurde nach dem ursprünglichen Gründungsplan von Kazimierz aus dem Jahr 1335 angelegt. Möglicherweise war sie es, die im 17. Jahrhundert als ul. Różana bezeichnet wurde. Ihren heutigen Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts (1880 belegt); er umfasste auch die nicht mehr bestehende ulica Rybna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została jako ulica na podstawie pierwotnego planu lokacyjnego Kazimierza z r. 1335"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      },
+      {
+       "id": "M1",
+       "quote": "Być może właśnie tę ulicę określano w XVII w. jako ul. Różaną, wymienioną w spisie z r 1628 między Psim Rynkiem a Bramą Bocheńską"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta obejmowała także nie istniejącą obecnie ul. Rybną, będącą przedłużeniem ul. Bonifraterskiej w kierunku Wisły (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "Trynitarze przybyli do Krakowa w r. 1688"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Trinitarian",
+     "de": "Trinitarier"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Trynitarska",
+      "precision": "range",
+      "start": 1851,
+      "end": 1880,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Trynitarska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "(W 1880)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1335 to data planu lokacyjnego Kazimierza, nie wytyczenia ulicy, dlatego nie jest zdarzeniem; pozostaje w opisie. Rok 1880 z W1 to rok źródła cytowanego w monografii."
+   }
+  },
+  {
+   "ref": "streets:teofila_lenartowicza",
+   "reason": "Tekst objaśnia rozbieżny rok śmierci (1893 w W1, 1892 w M1).",
+   "fixed": {
+    "ref": "streets:teofila_lenartowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Teofil Lenartowicz",
+       "birth": 1822,
+       "death": 1893,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta romantyczny, etnograf, rzeźbiarz i konspirator",
+        "en": "Polish romantic poet, ethnographer, sculptor and conspirator",
+        "de": "polnischer romantischer Dichter, Ethnograf, Bildhauer und Verschwörer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Teofil Aleksander Lenartowicz herbu Pobóg (ur. 27 lutego 1822 w Warszawie, zm. 3 lutego 1893 we Florencji) – polski poeta romantyczny, etnograf, rzeźbiarz i konspirator."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TEOFIL LENARTOWICZ (1822-1892), poeta i rzeźbiarz."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Teofila Lenartowicza (1822–1893), polskiego poetę romantycznego i rzeźbiarza. Źródła różnią się co do roku jego śmierci: podają 1892 albo 1893. Ulicę wytyczono w 1893 r., a nazwę otrzymała w 1894 r. Pierwotnie biegła od ul. Siemiradzkiego do al. Słowackiego; w latach trzydziestych XX w. przedłużono ją do ul. Sienkiewicza.",
+      "en": "The name commemorates Teofil Lenartowicz (1822–1893), a Polish romantic poet and sculptor. Sources differ on the year of his death, giving either 1892 or 1893. The street was laid out in 1893 and received its name in 1894. Originally it ran from ulica Siemiradzkiego to Aleja Słowackiego; in the 1930s it was extended to ulica Sienkiewicza.",
+      "de": "Der Name erinnert an Teofil Lenartowicz (1822–1893), einen polnischen romantischen Dichter und Bildhauer. Die Quellen nennen unterschiedliche Todesjahre: 1892 oder 1893. Die Straße wurde 1893 angelegt und erhielt 1894 ihren Namen. Ursprünglich verlief sie von der ulica Siemiradzkiego bis zur Aleja Słowackiego; in den 1930er-Jahren wurde sie bis zur ulica Sienkiewicza verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      },
+      {
+       "id": "M1",
+       "quote": "TEOFIL LENARTOWICZ (1822-1892), poeta i rzeźbiarz."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 27 lutego 1822 w Warszawie, zm. 3 lutego 1893 we Florencji)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1893,
+      "end": null,
+      "original_label": "Ulicę wytyczono w r. 1893",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1894,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1894",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Teofila Lenartowicza",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Monografia podaje śmierć w 1892, Wikipedia w 1893; na karcie data z Wikipedii, rozbieżność objaśniona w tekście."
+   }
+  }
+ ]
+}

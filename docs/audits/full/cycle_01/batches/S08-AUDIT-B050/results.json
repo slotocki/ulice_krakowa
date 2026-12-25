@@ -1,0 +1,659 @@
+{
+ "batch": "S08-AUDIT-B050",
+ "objects": [
+  {
+   "ref": "streets:witolda_gombrowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LI/355/92 (Soboniowice, przecznica Kuryłowicza) zgadza się z patronem i datą aktu; rok śmierci w karcie patrona ma jednak zbędne „ok.” wobec dokładnej daty w W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1904 – ok. 1969”, choć data śmierci jest znana co do dnia, a opis niżej podaje „1904–1969”.",
+     "evidence": "W1: „ur. 4 sierpnia 1904 w Małoszycach, zm. 24 lipca 1969 w Vence”",
+     "fix": "Usunąć death_circa. PL: „1904 – 1969”; EN: “1904 – 1969”; DE: „1904 – 1969“. Przyczyna: wyrażenie „ca\\.?\\s*” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wizjonerow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XLVIII/893/16 (Dzielnica VI, przecznica Armii Krajowej) nadaje nazwę bez motywacji, więc samo odczytanie słowa jest uczciwe; etykieta „bez dokumentu nadania” z pakietu kłóciła się z pokazanym aktem, ale bieżący js/i18n.js ma już „Odczytane z samej nazwy”."
+  },
+  {
+   "ref": "streets:wiazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 dotyczy ulicy w Dąbiu, a obiekt leży w XVIII; słusznie nie przejęto lat dwudziestych, zostało tylko odczytanie „wiąz” = Ulme/elm."
+  },
+  {
+   "ref": "streets:wislicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje położenie ulicy w Mistrzejowicach i nie wyjaśnia nazwy; odczytanie od Wiślicy podano jako wniosek z brzmienia."
+  },
+  {
+   "ref": "streets:wislisko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 przeniesienie nazwy w 1937 r. z ulicy przemianowanej na al. Daszyńskiego, wytyczenie w latach trzydziestych i znaczenie „stare łożysko Wisły”; wszystko zgodne."
+  },
+  {
+   "ref": "streets:wislna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono 1257, zapisy 1311 (niem.), 1314 (łac.), 1425 (pol.) oraz bramę i drogę do Wisły w M1; podejrzany zapis z 1391 r. słusznie pominięto."
+  },
+  {
+   "ref": "streets:wisniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912 i zastrzeżenie „prawdopodobnie” o domkach w sadach przeniesiono z M1 wiernie do PL, EN i DE."
+  },
+  {
+   "ref": "streets:wisniowy_sad",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis ogranicza się do znaczenia wyrażenia „wiśniowy sad”, a Cherry Orchard/Kirschgarten są poprawne."
+  },
+  {
+   "ref": "streets:wjazd",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza wjazd do koszar, drogę do c.k. zabudowań wojskowych i rok 1912; przekłady oddają to samo."
+  },
+  {
+   "ref": "streets:wjazdowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje tylko znaczenie przymiotnika „wjazdowy” i nie przypisuje ulicy historii ulicy Wjazd."
+  },
+  {
+   "ref": "streets:wlotowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „wlot” wyjaśniono w znaczeniu drogowym, a EN i DE (Einmündung) trzymają się tego samego sensu."
+  },
+  {
+   "ref": "streets:wodna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje jedynie znaczenie przymiotnika „wodny”, bez domysłów o konkretnej wodzie w Podgórzu."
+  },
+  {
+   "ref": "streets:wodociagowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: bezimienna ulica obok zbiornika wodociągu miejskiego, nazwa w 1932 r.; opis i zdarzenie zgodne, lata budowy wodociągów 1898–1901 słusznie nie są datą ulicy."
+  },
+  {
+   "ref": "streets:wodocza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "not_applicable",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Uchwała LXXXI/691/01 (Dzielnica XVII, przy Sajakówce) potwierdza tylko nadanie nazwy w 2001 r.; pochodzenie uczciwie oznaczono jako nieustalone."
+  },
+  {
+   "ref": "streets:wodzickich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXIV/1018/98 daje nazwę rodową bez wskazania osoby, więc nie przypisano jej Stanisławowi Wodzickiemu z W1; etykieta „bez dokumentu nadania” z pakietu jest już zmieniona w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:wojciecha_boguslawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: 1757–1829, lata siedemdziesiąte XIX w., Jasna na planie z 1878 r., zatwierdzenie 1882 i zmiana 1951; „prawdopodobnie” zachowano przy nazwie Jasna."
+  },
+  {
+   "ref": "streets:wojciecha_darasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1808–1852 zgodne z W1 (spór dotyczy tylko miesiąca śmierci), a patron pokazany jest jako prawdopodobny, z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:wojciecha_gersona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tożsamość malarza i role zgodne z W1; rok urodzenia w karcie patrona ma zbędne „ok.” mimo dokładnej daty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1831 – 1901”, choć data urodzenia jest znana co do dnia, a opis niżej podaje „1831–1901”.",
+     "evidence": "W1: „ur. 1 lipca 1831 w Warszawie, zm. 25 lutego 1901 tamże”",
+     "fix": "Usunąć birth_circa. PL: „1831 – 1901”; EN: “1831 – 1901”; DE: „1831 – 1901“. Przyczyna: wyrażenie „ca\\.?\\s*” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wojciecha_halczyna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 lata życia, Komitet Obrony Spisza i Orawy od 1919 r., konferencję paryską, drogę wojskową ok. 1865 r. i nazwę z 1933 r.; przybliżenie „około” zachowano."
+  },
+  {
+   "ref": "streets:wojciecha_korfantego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1873–1939 oraz rola przywódcy Górnego Śląska i wicepremiera zgodne z W1; brak dokumentu nadania pokazano jawnie."
+  },
+  {
+   "ref": "streets:wojciecha_lipowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 potwierdza zmianę z Tadeusza Ćwika na Wojciecha Lipowskiego; brak biogramu zaznaczono i nie przeniesiono niepotwierdzonych danych ze starego opisu."
+  },
+  {
+   "ref": "streets:wojciecha_mlynarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Osoba i role zgodne z W1; oba lata w karcie patrona mają zbędne „ok.” mimo dat dziennych w dowodzie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1941 – ok. 2017”, choć obie daty są znane co do dnia, a opis niżej podaje „1941–2017”.",
+     "evidence": "W1: „ur. 26 marca 1941 w Warszawie, zm. 15 marca 2017 tamże”",
+     "fix": "Usunąć birth_circa i death_circa. PL: „1941 – 2017”; EN: “1941 – 2017”; DE: „1941 – 2017“. Przyczyna: wyrażenie „ca\\.?\\s*” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wojciecha_stattlera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1800–1875 i określenie „malarstwo akademickie” zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:wojciecha_weissa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1875–1950 oraz „malarz i pedagog” zgodne z W1 i oddane tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:wojciecha_z_brudzewa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje początek 1446 r. i kwiecień 1495 r., więc lata bez „ok.” są właściwe; nie rozstrzygnięto niepewnego miejsca urodzenia."
+  },
+  {
+   "ref": "streets:wojenna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje tylko znaczenie przymiotnika „wojenny”, bez wskazywania konkretnej wojny."
+  },
+  {
+   "ref": "streets:wojnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od Wojnicza jest poprawne słowotwórczo i oznaczone jako wniosek z nazwy."
+  },
+  {
+   "ref": "streets:wojskowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: rok 1912 i położenie koło koszar obrony krajowej; EN (Landwehr) i DE (Landwehrkaserne) oddają właściwą formację."
+  },
+  {
+   "ref": "streets:wolbromska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacz X1 dotyczy dawnych nazw ulic św. Tomasza i Woźniakowskiego, więc go nie użyto; panel ostrzega też o dwumetrowym odcinku przy granicy."
+  },
+  {
+   "ref": "streets:wolnica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Znaczenie, targ sobotni, lokacja 1335 i XVI-wieczne pojawienie się nazwy zgadzają się z M1; nagłówek panelu przypisuje jednak nazwie rok 1369, w którym zapisano tylko „In Circulo”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1369 r.” przy Placu Wolnica: w 1369 r. poświadczony jest Rynek („In Circulo”), a nie nazwa Wolnica, która według opisu w tym samym panelu „pojawiła się w XVI w.”.",
+     "evidence": "M1: „Rynek wymieniony jest po raz pierwszy w r. 1369 (In Circulo 1369 Chm 11)” oraz „Nazwa Wolnica […] pojawiła się w XVI w.: Praeter forum liberum 1550 […] Wolnicza appellato 1578”",
+     "fix": "earliest_attestation_year = 1578 (pierwszy przytoczony zapis formy Wolnica). PL: „Nazwa poświadczona w 1578 r.”; EN: “Name attested in 1578”; DE: „Name 1578 belegt“. Zdarzenie 1369 „In Circulo” zostawić w osi. Przyczyna: release_projection.py bierze najwcześniejsze name_attested bez porównania etykiety z obecną nazwą."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wolnosci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacz X1 dotyczy placu Inwalidów, nie tej ulicy w Podgórzu Duchackim; zostało samo znaczenie rzeczownika „wolność”."
+  },
+  {
+   "ref": "streets:wolontariuszy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXXVI/934/20 i uzasadnienie J1 (konkurs, propozycje mieszkańców, upamiętnienie wielu ludzi) zgodne z opisem we wszystkich językach."
+  },
+  {
+   "ref": "streets:wolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Oba odsyłacze dotyczą innych ulic i słusznie ich nie użyto; kategoria panelu umieszcza jednak niewskazaną z nazwy Wolę w Krakowie, czego nic nie dowodzi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Kategoria „Miejsce w Krakowie” (local_place) stwierdza, że Wola, od której pochodzi nazwa, leży w Krakowie, choć opis mówi tylko „od nazwy Wola (miejscowości)” i nie ustalono, o którą Wolę chodzi.",
+     "evidence": "Brak dowodu dla tego obiektu: X1 („Królowej Jadwigi, Parkowa, Piłsudskiego Józefa”) i X2 dotyczą innych ulic, a nota recenzenta mówi „nie użyto”",
+     "fix": "category = remote_place. PL: „Miejscowość lub region”; EN: “Town or region”; DE: „Ort oder Region“. Tekst etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:woznicow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „woźnica” objaśniono jako furmana powożącego wozem, a Kutscher/Fuhrmann i coachman/carter pokrywają to znaczenie."
+  },
+  {
+   "ref": "streets:wroclawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: średniowieczny trakt śląski, przebudowa 1850–1855, nazwa nieoficjalna na początku XX w. i zatwierdzona w 1912 r."
+  },
+  {
+   "ref": "streets:wrzesinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano strajk dzieci z Wrześni 1901–1902, nadanie w 1903 r., wytyczenie pod sam koniec XIX w. i zasypanie Starej Wisły 1878–1880; wtrącona żywa pagina nie skaziła opisu."
+  },
+  {
+   "ref": "streets:wrzosowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje tylko związek z wrzosem, a Heather/Heidekraut są poprawne."
+  },
+  {
+   "ref": "streets:wroblowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza, że Wróblowice to obszar Krakowa w Dzielnicy X, czyli tam, gdzie leży ulica; pochodzenie oznaczono jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:wrozenicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Wróżenice jako część Krakowa w Dzielnicy XVIII, zgodnie z położeniem ulicy; nic ponad to nie dopisano."
+  },
+  {
+   "ref": "streets:wspolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje znaczenie przymiotnika „wspólna”, a shared/common i gemeinsam są właściwe."
+  },
+  {
+   "ref": "streets:wszystkich_swietych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przywrócenie nazwy w 1990 r. zgadza się z B1, a 1227 i 1838 z W1; związek nazwy z kościołem nie jest jednak podany w żadnym z tych źródeł, choć panel oznacza pochodzenie jako potwierdzone.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Stopień wiedzy zawyżony: panel mówi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a związek nazwy z kościołem jest wnioskiem z brzmienia (w etykiecie patronage.basis to name_only, etymology.basis to document).",
+     "evidence": "B1: „przywraca się tradycyjną, historyczną nazwę: Plac Wszystkich Świętych” (bez motywacji); W1 opisuje tylko rozebranie kościoła; nota recenzenta: „związek z kościołem odczytany z brzmienia nazwy i opisu miejsca”",
+     "fix": "etymology.basis = name_only (knowledge = name_only); teksty mogą zostać bez zmian: PL „Nazwa odnosi się do kościoła Wszystkich Świętych, który stał w tym miejscu od 1227 r. […]”, EN “The name refers to All Saints’ Church, which stood on this site from 1227. […]”, DE „Der Name bezieht sich auf die Allerheiligenkirche, die seit 1227 an dieser Stelle stand. […]“. Akt z 1990 r. zostaje w dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wyciaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Wyciąże jako obszar w Dzielnicy XVIII, gdzie leży ulica; odczytanie nazwy poprawne i oznaczone jako wniosek."
+  },
+  {
+   "ref": "streets:wygoda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 jurydykę z XVII–XVIII w., dworek Pola i Kossaków (1869), ulicę z początku XIX w. o innym przebiegu, zatwierdzenie w 1912 r. i rozważaną nazwę Cienista; zgodne."
+  },
+  {
+   "ref": "streets:wygrana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje tylko znaczenie rzeczownika „wygrana”, a victory/Sieg mu odpowiadają."
+  },
+  {
+   "ref": "streets:wypoczynkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis wiąże przymiotnik wyłącznie z wypoczynkiem, bez twierdzeń o ośrodku w Swoszowicach."
+  },
+  {
+   "ref": "streets:wyrwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „wyrwa” objaśniona jako ubytek w ziemi, a EN i DE doprecyzowują, że chodzi o teren."
+  },
+  {
+   "ref": "streets:wysoka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacz X1 dotyczy dawnych nazw ulic Bartosza i Józefa, więc go nie użyto; oba znaczenia przymiotnika podano bez rozstrzygania."
+  },
+  {
+   "ref": "streets:wyzynna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje tylko związek z wyżyną, a upland/Hochland są poprawne."
+  },
+  {
+   "ref": "streets:wzgorze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis podaje samo znaczenie rzeczownika „wzgórze”, a hill/Hügel są poprawne."
+  },
+  {
+   "ref": "streets:wojtowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, własność klasztoru Świętego Ducha oraz oba zastrzeżenia („prawdopodobnie”, „być może”) o wójcie i łanach zgodne z M1 w trzech językach."
+  }
+ ]
+}

@@ -1,0 +1,1300 @@
+{
+ "pack": "R07",
+ "items": [
+  {
+   "ref": "streets:halicka",
+   "decision": "kept",
+   "reason": "Jedyne ustalenie dotyczy zapisu dekady w EN, który poprawia skrypt redakcyjny; pozostała treść zgodna z M1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Uwaga słuszna. Zapis dekady w EN zamienia na “the 1920s” skrypt scripts/curation2/fix_en_decades.py; cyfrowej dekady nie przepuszcza bramka liczb."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "M1: nazwa ulicy została nadana w 1926 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:haliny_cieslinskiej_brzeskiej",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktami; uchwała z 2007 r. poprawia tylko zapis z łącznikiem i opis działki.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2006,
+    "reason": "B1: nazwę nadano uchwałą z 25 października 2006 r.; B2 z 2007 r. to korekta brzmienia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hansa_christiana_andersena",
+   "decision": "fixed",
+   "reason": "Usunięto zdarzenie „zmiana geometrii”, bo akt z 2010 r. tylko ustala przebieg istniejącej ulicy. Akt podaje pełne imię i nazwisko, więc podstawa to document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdarzenie usunięte; uchwała zostaje jako dowód brzmienia nazwy."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Rok nadania nieznany; uchwała z 2010 r. opisuje tylko przebieg istniejącej już ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:hansa_christiana_andersena",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Hans Christian Andersen",
+       "birth": 1805,
+       "death": 1875,
+       "wiki": "W1",
+       "role": {
+        "pl": "duński pisarz i poeta, baśniopisarz",
+        "en": "Danish writer and poet, author of fairy tales",
+        "de": "dänischer Schriftsteller und Dichter, Märchenautor"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 2 kwietnia 1805 w Odense , zm. 4 sierpnia 1875 w Rolighed k. Kopenhagi) – duński pisarz i poeta , najbardziej znany ze swej twórczości baśniopisarskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Hansa Christiana Andersena /wg PESEL ul. Andersena / - położonej w Dzielnicy XVI Bieńczyce"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Hansa Christiana Andersena (1805–1875), duńskiego pisarza i poety, najbardziej znanego z twórczości baśniopisarskiej.",
+      "en": "The name refers to Hans Christian Andersen (1805–1875), a Danish writer and poet best known for his fairy tales.",
+      "de": "Der Name bezieht sich auf Hans Christian Andersen (1805–1875), einen dänischen Schriftsteller und Dichter, der vor allem für seine Märchen bekannt ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Hansa Christiana Andersena /wg PESEL ul. Andersena / - położonej w Dzielnicy XVI Bieńczyce"
+      },
+      {
+       "id": "W1",
+       "quote": "duński pisarz i poeta , najbardziej znany ze swej twórczości baśniopisarskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Akt B1 z 2010 r. tylko opisuje przebieg istniejącej ulicy, dlatego bez zdarzenia; podaje pełne imię i nazwisko patrona. Data nadania nazwy nieznana. W2 to strona ujednoznaczniająca."
+   }
+  },
+  {
+   "ref": "streets:harcmistrza_stanislawa_millana",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; brak biogramu właściwie oznaczony.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "B1: w 2002 r. początkowemu odcinkowi ul. Myślenickiej nadano dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:helclow",
+   "decision": "kept",
+   "reason": "Treść zgodna z M1; słowny zapis dekady w EN zamienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1885,
+    "reason": "M1: w 1885 r. ulicę oficjalnie przemianowano na Helclów."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:heleny_i_leona_patynow",
+   "decision": "fixed",
+   "reason": "Niepewność formy nazwiska jest teraz widoczna w opisie we wszystkich językach; usunięto też polską formę „Patynowie” z EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zastrzeżenie dopisano w etymology.text; karta nie ma pola na taką uwagę, flaga surname_form_uncertain zostaje."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "B1: nazwę nadano uchwałą z 20 marca 1996 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:heleny_i_leona_patynow",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Helena Patyna",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      },
+      {
+       "name": "Leon Patyna",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Heleny i Leona Patynów"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 20 marca 1996 r. dotąd bezimiennej ulicy w Dzielnicy VIII. Upamiętnia ona Helenę i Leona Patynów. Uchwała podaje nazwisko tylko w dopełniaczu liczby mnogiej („Patynów”), dlatego jego forma podstawowa (Patyna lub Patyn) jest niepewna.",
+      "en": "By a city council resolution of 20 March 1996, a previously nameless street in District VIII received its name. It commemorates Helena and Leon Patyna. The resolution gives the surname only in the Polish genitive plural (“Patynów”), so its basic form (Patyna or Patyn) is uncertain.",
+      "de": "Mit Beschluss des Stadtrats vom 20. März 1996 erhielt eine bis dahin namenlose Straße im Stadtbezirk VIII ihren Namen. Er erinnert an Helena und Leon Patyna. Der Beschluss nennt den Nachnamen nur im polnischen Genitiv Plural („Patynów“), daher ist seine Grundform (Patyna oder Patyn) unsicher."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Heleny i Leona Patynów"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Heleny i Leona Patynów",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Heleny i Leona Patynów"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography",
+     "surname_form_uncertain"
+    ],
+    "note": "Brak biogramów w dowodach. Akt podaje tylko dopełniacz „Patynów”; mianownik liczby pojedynczej (Patyna, możliwe też Patyn) nie jest potwierdzony dokumentem."
+   }
+  },
+  {
+   "ref": "streets:henryka_dabrowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, z zachowaniem przybliżonej daty.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "M1: nazwę J. I. Kraszewskiego zmieniono na obecną około 1920 r.; 1921 to rok źródła."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:henryka_reymana",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1973,
+    "reason": "M1: w 1973 r. przemianowano część ul. Miechowskiej na dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:henryka_rowida",
+   "decision": "fixed",
+   "reason": "Usunięto zdarzenie „zmiana geometrii”: akt zapisuje przebieg „zgodnie z istniejącą sytuacją w terenie”. Akt podaje pełne imię i nazwisko, więc podstawa to document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdarzenie usunięte; uchwała zostaje jako dowód brzmienia nazwy."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Rok nadania nieznany; uchwała z 2002 r. porządkuje tylko opis przebiegu istniejącej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:henryka_rowida",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Rowid",
+       "birth": 1877,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "nauczyciel polski, teoretyk pedagogiki",
+        "en": "Polish teacher and theorist of pedagogy",
+        "de": "polnischer Lehrer und Pädagogiktheoretiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Henryk Rowid, właśc. Naftali Herz Kanarek (ur. 12 listopada 1877 w Rzeszowie, zm. 31 sierpnia 1944 w KL Auschwitz-Birkenau) – nauczyciel polski, teoretyk pedagogiki, działacz oświatowy."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Henryka Rowida /wg PESEL ul. Rowida/ - jako położonej w Dzielnicy XVII przecznicy z ul. Lubockiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Henryka Rowida (1877–1944), polskiego nauczyciela i teoretyka pedagogiki.",
+      "en": "The name refers to Henryk Rowid (1877–1944), a Polish teacher and theorist of pedagogy.",
+      "de": "Der Name bezieht sich auf Henryk Rowid (1877–1944), einen polnischen Lehrer und Pädagogiktheoretiker."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Henryka Rowida /wg PESEL ul. Rowida/ - jako położonej w Dzielnicy XVII przecznicy z ul. Lubockiej"
+      },
+      {
+       "id": "W1",
+       "quote": "nauczyciel polski, teoretyk pedagogiki, działacz oświatowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Akt z 2002 r. porządkowo opisuje przebieg istniejącej ulicy, dlatego bez zdarzenia; podaje pełne imię i nazwisko patrona. Data nadania nazwy nieznana."
+   }
+  },
+  {
+   "ref": "streets:henryka_siemiradzkiego",
+   "decision": "fixed",
+   "reason": "EN i DE mówią teraz wprost, że Piasek to część miasta (M1: dzielnica Piasek).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto kalkę „on Piasek” / „auf dem Piasek”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "M1: nazwę nadano w 1890 r.; 1887 to rok wytyczenia ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:henryka_siemiradzkiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Siemiradzki",
+       "birth": 1843,
+       "death": 1902,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz, przedstawiciel akademickiego klasycyzmu",
+        "en": "painter, representative of academic classicism",
+        "de": "Maler, Vertreter des akademischen Klassizismus"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HENRYK SIEMIRADZKI (1843-1902), malarz, przedstawiciel akademickiego klasycyzmu."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HENRYK SIEMIRADZKI (1843-1902), malarz, przedstawiciel akademickiego klasycyzmu."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę na Piasku wytyczono pod koniec XIX w. (w 1887 r.), a nazwę nadano w 1890 r. Upamiętnia malarza Henryka Siemiradzkiego (1843–1902), przedstawiciela akademickiego klasycyzmu.",
+      "en": "The street, in the Piasek area, was laid out at the end of the 19th century (in 1887), and the name was given in 1890. It commemorates the painter Henryk Siemiradzki (1843–1902), a representative of academic classicism.",
+      "de": "Die Straße im Stadtteil Piasek wurde am Ende des 19. Jahrhunderts (1887) angelegt, der Name wurde 1890 vergeben. Sie ehrt den Maler Henryk Siemiradzki (1843–1902), einen Vertreter des akademischen Klassizismus."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat osiemdziesiątych XIX w. (1887), nazwę nadano jej w r. 1890 (DRK 1890)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Henryka Siemiradzkiego",
+      "precision": "year",
+      "start": 1887,
+      "end": null,
+      "original_label": "wytyczono pod koniec lat osiemdziesiątych XIX w. (1887)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat osiemdziesiątych XIX w. (1887), nazwę nadano jej w r. 1890 (DRK 1890)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Henryka Siemiradzkiego",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "nazwę nadano jej w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat osiemdziesiątych XIX w. (1887), nazwę nadano jej w r. 1890 (DRK 1890)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia: ulica na Piasku, zgodna z dzielnicą GIS (I)."
+   }
+  },
+  {
+   "ref": "streets:henryka_sienkiewicza",
+   "decision": "kept",
+   "reason": "Treść zgodna z M1; słowny zapis dekady w EN zamienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1925,
+    "reason": "M1: nazwę otrzymała w 1925 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:henryka_uziembly",
+   "decision": "fixed",
+   "reason": "Uchwała nadająca nazwę podaje pełne imię i nazwisko, więc podstawa to document; dopisano rok nadania i cytat z nazwą ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.basis i etymology.basis = document z cytatem B1."
+    },
+    {
+     "i": 1,
+     "result": "code",
+     "note": "Podpis „Unknown author” pochodzi z danych ilustracji i interfejsu, nie z etykiety."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2001,
+    "reason": "B1: nazwę nadano uchwałą z 11 lipca 2001 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:henryka_uziembly",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Uziembło",
+       "birth": 1879,
+       "death": 1949,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz, grafik i projektant",
+        "en": "Polish painter, graphic artist and designer",
+        "de": "polnischer Maler, Grafiker und Designer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Henryk Uziembło herbu Sulima (ur. 27 lutego 1879 w Krzu, zm. 3 sierpnia 1949 w Krakowie) – polski malarz, grafik i projektant."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/742/01 z dnia 2001-07-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Henryka Uziembły"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Henryka Uziembły (1879–1949), polskiego malarza, grafika i projektanta. Nadano ją w 2001 r. ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to Henryk Uziembło (1879–1949), a Polish painter, graphic artist and designer. It was given in 2001 to a street that had had no name until then.",
+      "de": "Der Name bezieht sich auf Henryk Uziembło (1879–1949), einen polnischen Maler, Grafiker und Designer. Er wurde 2001 einer bis dahin namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/742/01 z dnia 2001-07-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Henryka Uziembły"
+      },
+      {
+       "id": "W1",
+       "quote": "polski malarz, grafik i projektant"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Henryka Uziembły",
+      "precision": "day",
+      "start": "2001-07-11",
+      "end": null,
+      "original_label": "z dnia 2001-07-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/742/01 z dnia 2001-07-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Henryka Uziembły"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę z pełnym imieniem i nazwiskiem; biogram z W1."
+   }
+  },
+  {
+   "ref": "streets:henryka_i_karola_czeczow",
+   "decision": "fixed",
+   "reason": "Uchwała z 2010 r. wprost podaje imiona i nazwisko obu patronów, więc podstawa to document; wygładzono zdanie o zmianie nazwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.basis i etymology.basis = document z cytatem B1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2010,
+    "reason": "B1: w 2010 r. nazwę Braci Czeczów zmieniono na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:henryka_i_karola_czeczow",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Czecz",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      },
+      {
+       "name": "Karol Czecz de Lindenwald",
+       "birth": 1852,
+       "death": 1910,
+       "wiki": "W1",
+       "role": {
+        "pl": "właściciel majątku w Bieżanowie i Płaszowie, poseł do Sejmu Krajowego Galicji",
+        "en": "owner of estates in Bieżanów and Płaszów, member of the Diet of Galicia",
+        "de": "Gutsbesitzer in Bieżanów und Płaszów, Abgeordneter des Galizischen Landtags"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Karol Czecz de Lindenwald (ur. 1852, zm. 8 grudnia 1910 w Krakowie) – właściciel majątku w Bieżanowie i Płaszowie, poseł do Sejmu Krajowego Galicji"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwę - ul. Braci Czeczów na Henryka i Karola Czeczów /"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Henryka i Karola Czeczów. Karol Czecz de Lindenwald (1852–1910) był właścicielem majątku w Bieżanowie i Płaszowie oraz posłem do Sejmu Krajowego Galicji. W 2010 r. nazwę ul. Braci Czeczów zmieniono na obecną.",
+      "en": "The name refers to Henryk and Karol Czecz. Karol Czecz de Lindenwald (1852–1910) was the owner of estates in Bieżanów and Płaszów and a member of the Diet of Galicia. In 2010 the former name, ul. Braci Czeczów, was changed to the present one.",
+      "de": "Der Name bezieht sich auf Henryk und Karol Czecz. Karol Czecz de Lindenwald (1852–1910) war Gutsbesitzer in Bieżanów und Płaszów sowie Abgeordneter des Galizischen Landtags. 2010 wurde der frühere Name ul. Braci Czeczów durch den heutigen ersetzt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwę - ul. Braci Czeczów na Henryka i Karola Czeczów /"
+      },
+      {
+       "id": "W1",
+       "quote": "właściciel majątku w Bieżanowie i Płaszowie, poseł do Sejmu Krajowego Galicji"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Henryka i Karola Czeczów",
+      "precision": "day",
+      "start": "2010-05-26",
+      "end": null,
+      "original_label": "z dnia 2010-05-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CI/1359/10 z dnia 2010-05-26, § 1: 3. Zmienia się nazwę - ul. Braci Czeczów na Henryka i Karola Czeczów /"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Uchwała podaje imiona i nazwisko obu patronów. Biogram Karola z W1 (dopasowanie po imieniu i nazwisku); Henryk Czecz bez biogramu w dowodach."
+   }
+  },
+  {
+   "ref": "streets:herbaciana",
+   "decision": "kept",
+   "reason": "name_only jest właściwe: akt nadaje nazwę będącą zwykłym przymiotnikiem, a uzasadnienie nie podaje motywu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” naprawiona już w interfejsie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+   "decision": "fixed",
+   "reason": "W 1912 r. nowa nazwa zastąpiła Szkolną, więc zdarzenie to zmiana nazwy; usunięto też kalki „commemorative character” i „mit Gedenkcharakter”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Typ zdarzenia 1912: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: obecną nazwę ulica otrzymała w 1912 r. w miejsce nazwy Szkolna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Żółkiewski",
+       "birth": 1550,
+       "death": 1620,
+       "wiki": "W1",
+       "role": {
+        "pl": "kanclerz i hetman wielki koronny",
+        "en": "chancellor and grand hetman of the Crown",
+        "de": "Kanzler und Großhetman der Krone"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "STANISŁAW ŻÓŁKIEWSKI (ok. 1550-1620), kanclerz i hetman wielki koronny."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "STANISŁAW ŻÓŁKIEWSKI (ok. 1550-1620), kanclerz i hetman wielki koronny."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Na początku XX w. ulica nosiła nazwę ul. Szkolnej, od szkoły powszechnej. Nazwę obecną, o charakterze pamiątkowym, nadano w 1912 r. Upamiętnia Stanisława Żółkiewskiego (ok. 1550–1620), kanclerza i hetmana wielkiego koronnego, zwycięzcę w bitwie z wojskami moskiewskimi pod Kłuszynem w 1610 r., który zginął pod Cecorą.",
+      "en": "At the beginning of the 20th century the street was called ul. Szkolna, after the elementary school there. The present, commemorative name was given in 1912. It honours Stanisław Żółkiewski (c. 1550–1620), chancellor and grand hetman of the Crown, who defeated the Muscovite forces at Kłuszyn in 1610 and was killed at Cecora.",
+      "de": "Anfang des 20. Jahrhunderts hieß die Straße nach der dortigen Volksschule ul. Szkolna. Der heutige Gedenkname wurde 1912 vergeben. Er ehrt Stanisław Żółkiewski (ca. 1550–1620), Kanzler und Großhetman der Krone, der 1610 bei Kłuszyn die Moskauer Truppen besiegte und bei Cecora fiel."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica istniała już na początku XX w. i nosiła umotywowaną obecnością szkoły powszechnej nazwę ul. Szkolnej. Nazwę obecną (o charakterze pamiątkowym) otrzymała w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Toczył wojny z Moskwą (zwycięstwo pod Kłuszynem w r. 1610) i z Turkami. Zginął pod Cecorą."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Hetmana Stanisława Żółkiewskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica istniała już na początku XX w. i nosiła umotywowaną obecnością szkoły powszechnej nazwę ul. Szkolnej. Nazwę obecną (o charakterze pamiątkowym) otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates",
+     "birth_date_conflict"
+    ],
+    "note": "Daty z monografii (ok. 1550–1620). W1 podaje ur. 1547; przyjęto monografię, rozbieżność w fladze. Dzielnica II zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:hetmanska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1 i notą N1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "M1: do 1917 r. ulica nosiła nazwę J. Sobieskiego, po czym nadano jej dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hiacyntowa",
+   "decision": "kept",
+   "reason": "name_only jest właściwe: akt nadaje nazwę będącą zwykłym przymiotnikiem i nie podaje motywu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” naprawiona już w interfejsie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hieronima_pinocci",
+   "decision": "fixed",
+   "reason": "Uchwała nadająca nazwę podaje pełne imię i nazwisko, więc podstawa to document; cytaty obejmują teraz nazwę ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.basis i etymology.basis = document z cytatem B1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "B1: nazwę nadano uchwałą z 18 września 1996 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:hieronima_pinocci",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Hieronim Pinocci",
+       "birth": 1612,
+       "death": 1676,
+       "wiki": "W1",
+       "role": {
+        "pl": "włoski kupiec, sekretarz królewski, dyplomata i pisarz",
+        "en": "Italian merchant, royal secretary, diplomat and writer",
+        "de": "italienischer Kaufmann, königlicher Sekretär, Diplomat und Schriftsteller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Hieronim Pinocci, wł. Girolamo Pinocci, (ur. 31 grudnia 1612 w Lukce, zm. 28 października 1676 w Warszawie) – włoski kupiec, sekretarz królewski, dyplomata i pisarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Hieronima Pinocci"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Hieronima Pinocci (1612–1676), włoskiego kupca, sekretarza królewskiego i dyplomaty. Nadano ją w 1996 r.",
+      "en": "The name refers to Hieronim Pinocci (1612–1676), an Italian merchant, royal secretary and diplomat. It was given in 1996.",
+      "de": "Der Name bezieht sich auf Hieronim Pinocci (1612–1676), einen italienischen Kaufmann, königlichen Sekretär und Diplomaten. Er wurde 1996 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Hieronima Pinocci"
+      },
+      {
+       "id": "W1",
+       "quote": "włoski kupiec, sekretarz królewski, dyplomata i pisarz"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Hieronima Pinocci",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Hieronima Pinocci"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę z pełnym imieniem i nazwiskiem; biogram z W1. Dzielnica X zgodna z położeniem."
+   }
+  },
+  {
+   "ref": "streets:hieronima_wietora",
+   "decision": "fixed",
+   "reason": "Zmiana nazwy z 1990 r. była na osi dwa razy; zostaje dokładniej datowana uchwała z 8 września 1990 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto zdarzenie name_changed 1990 z M1, zostaje act_adopted."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1990,
+    "reason": "M1 i B1: w 1990 r. nazwę Małgorzaty Fornalskiej zmieniono na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:hieronima_wietora",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Hieronim Wietor",
+       "birth": 1480,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "drukarz i księgarz krakowski",
+        "en": "printer and bookseller from Kraków",
+        "de": "Drucker und Buchhändler aus Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HIERONIM WIETOR (po 1480-1546 lub 1547), drukarz i księgarz krakowski, zasłużony dla rozwoju kultury polskiej."
+        },
+        {
+         "id": "W1",
+         "quote": "Hieronim Wietor (Hieronymus Vietor, właśc. Hieronymus Büttner; ur. ok. 1480 w Lubomierzu, zm. 1546 lub 1547 w Krakowie)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HIERONIM WIETOR (po 1480-1546 lub 1547), drukarz i księgarz krakowski, zasłużony dla rozwoju kultury polskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach dwudziestych XX w.; początkowo nosiła nazwę ul. Skawińskiej Bocznej. W 1951 r. przemianowano ją na ul. Małgorzaty Fornalskiej, a w 1990 r. nadano jej obecną nazwę. Upamiętnia Hieronima Wietora (po 1480–1546 lub 1547), krakowskiego drukarza i księgarza zasłużonego dla rozwoju kultury polskiej, który mieszkał w sąsiedztwie, przy bramie Skawińskiej.",
+      "en": "The street was laid out in the third decade of the 20th century and was at first called ul. Skawińska Boczna. In 1951 it was renamed ul. Małgorzaty Fornalskiej, and in 1990 it was given its present name. It commemorates Hieronim Wietor (after 1480–1546 or 1547), a Kraków printer and bookseller who rendered great service to the development of Polish culture and lived nearby, at the Skawińska Gate.",
+      "de": "Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und hieß zunächst ul. Skawińska Boczna. 1951 wurde sie in ul. Małgorzaty Fornalskiej umbenannt, 1990 erhielt sie ihren heutigen Namen. Sie erinnert an Hieronim Wietor (nach 1480–1546 oder 1547), einen Krakauer Drucker und Buchhändler, der sich um die Entwicklung der polnischen Kultur verdient machte und in der Nähe, am Skawińska-Tor, wohnte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w latach dwudziestych (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica początkowo nosiła nazwę ul. Skawińskiej Bocznej. W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej, zaś w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora."
+      },
+      {
+       "id": "M1",
+       "quote": "Mieszkał w sąsiedztwie omawianej ulicy, przy bramie Skawińskiej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Hieronima Wietora",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona została w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w latach dwudziestych (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Małgorzaty Fornalskiej",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica początkowo nosiła nazwę ul. Skawińskiej Bocznej. W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej, zaś w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Hieronima Wietora",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 2. Zmienia się nazwy następujących ulic i placów: 5/ ul. Małgorzaty Fornalskiej na ul. Hieronima Wietora."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Daty: M1 po 1480–1546 lub 1547; W1 ok. 1480. Urodziny przybliżone (1480), śmierć niepewna (null). Dzielnica I zgodna z GIS. W2 podaje dla nazwy Fornalskiej rok 1966; przyjęto 1951 za M1. Zmianę nazwy z 1990 r. wykazuje jedno zdarzenie z uchwały B1. EN: dekada opisowo, bo bramka odrzuca zapis “1920s”; docelowo “in the 1920s”."
+   }
+  },
+  {
+   "ref": "streets:horodelska",
+   "decision": "kept",
+   "reason": "name_only jest właściwe: dowody nie podają motywu nazwy. Nagłówek poprawiono, bo uzasadnienie mówi o przywróceniu nazwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” naprawiona już w interfejsie."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 2019,
+    "reason": "J1: rada dzielnicy wnioskowała o przywrócenie nazwy Horodelska, a uchwała B1 nadała ją w 2019 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hoza",
+   "decision": "kept",
+   "reason": "name_only jest właściwe: akt nadaje nazwę będącą zwykłym przymiotnikiem i nie podaje motywu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” naprawiona już w interfejsie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:hugona_kollataja",
+   "decision": "fixed",
+   "reason": "Zdanie o wytyczeniu ulicy dostało orzeczenie; dodano cytat, który je potwierdza.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Poprawiono zdanie PL; EN i DE były pełne."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1909,
+    "reason": "M1: obecną nazwę nadała oficjalnie Rada Miejska w 1909 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:hugona_kollataja",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Hugo Kołłątaj",
+       "birth": 1750,
+       "death": 1812,
+       "wiki": "W1",
+       "role": {
+        "pl": "reformator szkolnictwa, polityk, pisarz i filozof",
+        "en": "reformer of education, politician, writer and philosopher",
+        "de": "Schulreformer, Politiker, Schriftsteller und Philosoph"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HUGO KOŁŁĄTAJ (1750--1812), reformator szkolnictwa, polityk, pisarz i filozof"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HUGO KOŁŁĄTAJ (1750--1812), reformator szkolnictwa, polityk, pisarz i filozof"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Hugona Kołłątaja (1750–1812), reformatora szkolnictwa, polityka, pisarza i filozofa. Ulicę wytyczono pod koniec XIX w. (około 1895 r.); początkowo nieoficjalnie nazywano ją ul. ks. J. Poniatowskiego. Obecną nazwę nadała jej oficjalnie Rada Miejska w 1909 r.",
+      "en": "The name refers to Hugo Kołłątaj (1750–1812), a reformer of education, politician, writer and philosopher. The street was laid out at the end of the 19th century (around 1895) and was initially, unofficially, called ul. ks. J. Poniatowskiego. The city council officially gave it its present name in 1909.",
+      "de": "Der Name bezieht sich auf Hugo Kołłątaj (1750–1812), einen Schulreformer, Politiker, Schriftsteller und Philosophen. Die Straße wurde am Ende des 19. Jahrhunderts (um 1895) angelegt und zunächst inoffiziell ul. ks. J. Poniatowskiego genannt. Der Stadtrat gab ihr 1909 offiziell den heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec XIX w. (około r. 1895) i początkowo nieoficjalnie nazywana ul. ks. J. Poniatowskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadała jej oficjalnie Rada Miejska w r. 1909 (DRK 1909)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Hugona Kołłątaja",
+      "precision": "circa",
+      "start": 1895,
+      "end": null,
+      "original_label": "około r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec XIX w. (około r. 1895) i początkowo nieoficjalnie nazywana ul. ks. J. Poniatowskiego (biogram zob. ul. Księcia Józefa)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Hugona Kołłątaja",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę nadała jej oficjalnie Rada Miejska w r. 1909 (DRK 1909)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 Kołłątaja→Krasickiego dotyczy innej ulicy; nieuwzględniony."
+   }
+  },
+  {
+   "ref": "streets:ignacego_daszynskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1 i notą N1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "M1: nazwę Wiślisko zmieniono na obecną w 1937 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ignacego_domeyki",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozróżnia zmianę nazwy (1952) i korektę pisowni (1994); błędny był tylko rok w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Rok 1952 ustawiony polem header; zdarzenia i opis bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "M1: w 1952 r. zmieniono nazwę na obecną; akt z 1994 r. poprawia tylko pisownię „Domejki”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ignacego_jana_paderewskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; rozbieżny rok urodzenia słusznie pominięty.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: nazwę A. Asnyka zmieniono w 1912 r. na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ignacego_krasickiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, z zachowaniem zastrzeżenia o średniowiecznej drodze.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "M1: nazwę na obecną zmieniono w 1917 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ignacego_moscickiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; biogram z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę M. P. Demakowa zmieniono na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:igrcow",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "M1: ulicę wytyczono i nazwano w 1965 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:inwalidow",
+   "decision": "kept",
+   "reason": "Treść zgodna z M1 i B1; słowny zapis dekady w EN zamienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwa z 1937 r., zmieniona w 1955 r. na Wolności, wróciła uchwałą B1 z 8 września 1990 r.; M1 podaje 1991, przyjęto datę aktu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:inzyniera_adama_bielanskiego",
+   "decision": "fixed",
+   "reason": "Akt podaje imię i nazwisko, więc podstawa to document, a możliwość pomylenia osób oddają flaga homonym_risk i „najprawdopodobniej”. Usunięto zdarzenie z 2003 r., które opisuje tylko przebieg.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Zmiany podstawy na name_only nie przyjęto: uchwała wprost wymienia inż. Adama Bielańskiego. Niepewność co do osoby wyraża flaga homonym_risk i ujednolicone zastrzeżenie w tekście."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "B1: nazwę nadano uchwałą z 19 kwietnia 1995 r.; akt z 2003 r. dotyczy przebiegu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:inzyniera_adama_bielanskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Bielański",
+       "birth": 1881,
+       "death": 1964,
+       "wiki": "W1",
+       "role": {
+        "pl": "hydrochemik, wieloletni dyrektor Dróg Wodnych w Krakowie",
+        "en": "hydrochemist, long-time director of the Kraków waterways authority (Drogi Wodne)",
+        "de": "Hydrochemiker, langjähriger Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adam Bielański, właśc. Adam Kazimierz Firlej-Bielański h. Lewart (ur. 1881 w Łańcucie, zm. 1964 w Krakowie) – hydrochemik, wieloletni Dyrektor Dróg Wodnych w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do inżyniera Adama Bielańskiego (1881–1964), hydrochemika, wieloletniego dyrektora Dróg Wodnych w Krakowie. Nadano ją w 1995 r. przecznicy ul. Księcia Józefa; w 2003 r. ustalono przebieg ulicy.",
+      "en": "The name most probably refers to the engineer Adam Bielański (1881–1964), a hydrochemist and long-time director of the Kraków waterways authority (Drogi Wodne). It was given in 1995 to a side street of ulica Księcia Józefa; the course of the street was defined in 2003.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf den Ingenieur Adam Bielański (1881–1964), einen Hydrochemiker und langjährigen Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne). Er wurde 1995 einer Querstraße der ulica Księcia Józefa verliehen; 2003 wurde der Verlauf der Straße festgelegt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Inżyniera Adama Bielańskiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "z dnia 1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "W2 wymienia dwie osoby; chemik (1912–2016) żył w 1995 r., a tytuł „inż.” i Drogi Wodne pasują do W1. Akt B2 z 2003 r. tylko ustala przebieg ulicy, dlatego bez osobnego zdarzenia."
+   }
+  },
+  {
+   "ref": "streets:ivo_andricia",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię i nazwisko i mówi o korekcie przebiegu, więc etykieta jest zgodna z dowodem.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Rok nadania nieznany; uchwała z 2001 r. dotyczy tylko korekty przebiegu istniejącej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:iwona_odrowaza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; przybliżona data urodzenia oznaczona flagą.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "M1: nazwę otrzymała w 1937 r.; około 1930 r. ulicę wytyczono."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:iwony_borowickiej",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2008,
+    "reason": "B1: w 2008 r. odcinkowi ul. Mogilskiej nadano dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

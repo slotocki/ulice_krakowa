@@ -1,0 +1,648 @@
+{
+ "batch": "S08-AUDIT-C2-015",
+ "objects": [
+  {
+   "ref": "streets:wygoda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jurydyka z XVII–XVIII w., dworek Pola i Kossaka (1869), inny dawny przebieg, akceptacja nazwy w 1912 r. i propozycja „Cienista” zgodne z M1; nagłówek 1807 odpowiada zapisowi „W 1807”."
+  },
+  {
+   "ref": "streets:wedrownikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2007 r. tylko ustala przebieg istniejącej alei, więc „data nadania nieustalona” i samo poświadczenie są właściwe; objaśnienie ogranicza się do słowa „wędrownik”."
+  },
+  {
+   "ref": "streets:weglowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiono na 1881 (DRK 1881), a „Piekarska” z 1785 r. jest osobnym wpisem; opis zgodny z M1, ale podpis źródła nadal ma formę „Węglowa”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Poprzednie ustalenie nieusunięte: źródło nadal podpisano „s. 190 (hasło: Węglowa, ulica)”, czyli formą zniekształconą przez OCR, którą opis w tym samym panelu nazywa błędną („często zapisywano ją błędnie jako Węglowa”).",
+     "evidence": "M1: „Stosunkowo często zapisywano ją błędnie jako ul. Węglową”; wyprowadzenie: „por. węgieł 'róg, narożnik'”.",
+     "fix": "s. 190 (hasło: Węgłowa, ulica)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_spasowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1877–1941, rola, dawna nazwa Łobzowska Boczna do 1965 r. i wytyczenie w latach 50. zgodne z M1; rok 1966 słusznie nie trafił na oś."
+  },
+  {
+   "ref": "streets:wladyslawa_taklinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 1999 r. podaje pełne imię i nazwisko i jest tylko korektą przebiegu; daty 1875–1940 i specjalność zgodne z W1, data nadania uczciwie nieustalona."
+  },
+  {
+   "ref": "streets:wladyslawa_lokietka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiono na 1912 r. zgodnie z M1; rok 1994 pokazano jako korektę zapisu z B1, a Drogę do Toń jako poświadczenie z 1892 r."
+  },
+  {
+   "ref": "streets:wlodzimierza_puchalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fałszywe „ok.” usunięto: 1909–1979 zgodne z W1; B1 z 2000 r. podaje pełne nazwisko i tylko ustala przebieg, co panel oddaje."
+  },
+  {
+   "ref": "streets:wloczkow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bractwo włóczków, spław drewna, Zwierzyniec i Smoleńsk, legenda o lajkoniku oraz zatwierdzenie nazwy w 1912 r. zgodne z M1; zakres 1901–1912 oddaje „na początku XX w.”."
+  },
+  {
+   "ref": "streets:za_targiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek ma teraz lata 1955–1959, zgodnie z „pod koniec lat pięćdziesiątych” w M1; położenie za placem Nowowiejskim oddane poprawnie w trzech językach."
+  },
+  {
+   "ref": "streets:za_torem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek 1920–1929 odpowiada „w latach dwudziestych XX w.” z M1; linia Bonarka–Płaszów i fort Krakus z 1850 r. zgodne ze źródłem."
+  },
+  {
+   "ref": "streets:zablocie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Nagłówek 1850–1899 zgodny z „w drugiej połowie XIX w.” w M1, wieś od 1357 r. własnością Kazimierza; w DE błędny zaimek w zdaniu o nadaniu nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: „Zur Straße wurde er in der zweiten Hälfte des 19. Jahrhunderts, in der Zeit der raschen Entwicklung von Podgórze; damals erhielt diese auch ihren heutigen Namen.” Podmiotem jest „er” (der Weg), a „diese … ihren” wskazuje gramatycznie na „Entwicklung” lub „Zeit”.",
+     "evidence": "M1: „Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w.”",
+     "fix": "DE: „Zur Straße wurde er in der zweiten Hälfte des 19. Jahrhunderts, in der Zeit der raschen Entwicklung von Podgórze; damals erhielt er auch seinen heutigen Namen.“ PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zacisze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek 1870–1879 zgodny z M1 („w latach siedemdziesiątych XIX w.”); droga z XVIII w. i wcześniejsze użycie nazwy dla ul. Pawiej oddane wiernie."
+  },
+  {
+   "ref": "streets:zagaje",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poświadczenie z 15 marca 1966 r. wynika z przywołanego w B1 skorowidza, a akt z 1996 r. zmienia tylko opis przebiegu; „zapewne” przy słowie „zagaj” zachowane w EN i DE."
+  },
+  {
+   "ref": "streets:zagonow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek 1955–1959 zgodny z „pod koniec lat pięćdziesiątych” w M1; związek z ogrodem działkowym pozostał „prawdopodobny” we wszystkich wersjach."
+  },
+  {
+   "ref": "streets:zagloby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Usunięto błędne „nazwisko – postać literacka”: PL, EN i DE mówią teraz o Zagłobie jako postaci z Trylogii, zgodnie z W1; brak dokumentu nadania pokazano."
+  },
+  {
+   "ref": "streets:zajecza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uzupełniono hasło M1: rok 1912, droga do pól, peryferyjne położenie i zające są w opisie, na osi i w źródle (s. 200)."
+  },
+  {
+   "ref": "streets:zakliki_z_mydlnik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano W1 jako źródło zdania o Mydlnikach; panel jawnie mówi, że nie ustalono, który Zaklika z Mydlnik jest patronem."
+  },
+  {
+   "ref": "streets:zamknieta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uzupełniono hasło M1: zamknięcie dawnym torem Bonarka–Płaszów, przesunięcie toru po wojnie oraz wytyczenie i nazwanie w 1923 r. zgodne ze źródłem."
+  },
+  {
+   "ref": "streets:zamkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Oś podaje teraz „Pocztowa” 1890–1899, a opis „pod koniec XIX w.”, zgodnie z M1; „zapewne” przy zamku na Wawelu zachowane w EN i DE."
+  },
+  {
+   "ref": "streets:zamogile",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano W1 jako źródło zdania o wsi Mogiła; oba odczytania („mogiła” lub Mogiła) podano jako nierozstrzygnięte we wszystkich wersjach."
+  },
+  {
+   "ref": "streets:zaporebie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis podaje teraz, że w 2001 r. nazwę otrzymał końcowy odcinek ul. Kąkolowej, zgodnie z B1; znaczenie „za porębą” oznaczono jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:zaradna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W DE „unternehmerisch” zastąpiono poprawnym „findig, lebenstüchtig”; nadanie 21.10.2015 zgodne z B1."
+  },
+  {
+   "ref": "streets:zaszkolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 11.12.1985 pochodzi z uchwały w sprawie nazw ulic przywołanej w B1, a akt z 1996 r. opisano jako zmieniający wcześniejszy; „za szkołą” to samo odczytanie słowa."
+  },
+  {
+   "ref": "streets:zasluzonych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Błąd składniowy PL usunięto („utworzono ją od przymiotnika”); brak dowodów, więc panel słusznie poprzestaje na odczytaniu nazwy i nie podaje daty."
+  },
+  {
+   "ref": "streets:zbozowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Magazyny Syndykatu Rolniczego, nadanie w 1912 r. i odcięcie od drogi do Prądnika Białego ok. 1911 r. zgodne z M1; „underpass” i „Unterführung” oddają przejazd pod torami."
+  },
+  {
+   "ref": "streets:zbrojow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Grunty rodziny Zbrojów, lata 20., nazwa z 1928 r. i ostrożne „pewien wpływ mogło mieć” przy legendzie o Rokiczanie i Zbroi zgodne z M1; formy nazwiska w liczbie pojedynczej źródło nie podaje."
+  },
+  {
+   "ref": "streets:zbyszka_z_bogdanca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiono na poświadczenie z 1966 r. (forma „Zbyszki z Bogdańca” w B1), a rok 1994 opisano jako poprawkę pisowni; postać i powieść zgodne z W1."
+  },
+  {
+   "ref": "streets:zdrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie w latach 20., nazwa z 1928 r. i sąsiedztwo Miejskiego Szpitala Epidemicznego, później im. Jana Pawła II, zgodne z M1."
+  },
+  {
+   "ref": "streets:zielna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W EN usunięto wadliwe „which” („The name it was given in 1912 was probably meant…”); bezimienna droga, 1912 r., zioła i ul. Monte Cassino z 1973 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:zjazdu_gnieznienskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 nadaje nazwę 24.05.1995, B2 z 1996 r. tylko przedłuża ulicę; marzec 1000 r., Otton III i Bolesław zgodne z W1."
+  },
+  {
+   "ref": "streets:most_zwierzyniecki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 2.07.2003 i łączone ulice Zielińskiego i Księcia Józefa zgodne z B1; brak wyjaśnienia w uchwale pokazano jako odczytanie z nazwy."
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w latach 30., Miedziana Boczna i pamiątkowa nazwa z 1952 r. zgodne z M1, ale oś pokazuje zmianę nazwy jako pierwsze nadanie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1952 · Nadanie nazwy: Zwycięstwa”, choć wiersz wyżej ulica ma już nazwę „Miedziana Boczna”. To zmiana nazwy, nie pierwsze nadanie (ten sam błąd poprawiono przy al. Krasińskiego).",
+     "evidence": "M1: „naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną”.",
+     "fix": "1952 · Zmiana nazwy · Zwycięstwa"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zygmunta_krasinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912 jest teraz zmianą nazwy po Swobodzie z 1890 r.; setna rocznica urodzin i folwark zgodne z M1, a rok śmierci 1859 wzięto z W2, bo M1 ma błędne 1856."
+  },
+  {
+   "ref": "streets:zygmunta_myslakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2000 r. podaje pełne nazwisko i tylko ustala przebieg; daty 1890–1971 i profesura UJ zgodne z W1."
+  },
+  {
+   "ref": "streets:zygmunta_wyrobka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fałszywe „ok.” usunięto: 1872–1939 zgodne z W1, podobnie rola w krakowskim harcerstwie; B1 to tylko ustalenie przebiegu."
+  },
+  {
+   "ref": "streets:lezce",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Usunięto kategorię „Miejsce w Krakowie”; bez dowodów panel uczciwie podaje „pochodzenie nieustalone” w trzech językach."
+  },
+  {
+   "ref": "streets:sliska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie obiektu poprawiono na 1901–1916 zgodnie z „na początku XX w. (P 1916)”; motywacja stromym stokiem Krzemionek zgodna z M1, roku nadania źródło nie podaje."
+  },
+  {
+   "ref": "streets:slaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Średniowieczny trakt śląski z wymienionymi ulicami, wytyczenie w latach 20. i nazwa z 1926 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:swietego_ducha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uzupełniono właściwe hasło M1 o placu: szpital i kościół, rok 1244, rozbiórka ok. 1886 r., teatr z 1893 r. i nazwa z lat 80. XIX w. zgodne ze źródłem."
+  },
+  {
+   "ref": "streets:swietego_filipa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Nagłówek dotyczy już obecnej nazwy (1801–1807), a św. Walentego (1499) i Krowia (1521) są osobno, zgodnie z M1; oś podaje jednak inny zakres niż nagłówek, a w EN zaimek jest dwuznaczny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Ten sam fakt ma w panelu dwa zakresy: nagłówek „Nazwa z lat 1801–1807”, a oś „1800–1809 · Zmiana nazwy”. Oś dopuszcza zmianę po 1807 r., choć następny wiersz podaje już poświadczenie nazwy z 1807 r.",
+     "evidence": "M1: „Obecną nazwę ulica przybrała na początku XIX w.” oraz „po raz pierwszy w W 1807 - Filipsgasse”.",
+     "fix": "1801–1807 · Zmiana nazwy · św. Filipa"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „The street took its present name in the early 19th century; it was transferred from a vanished lane…”: „it” odnosi się gramatycznie do ulicy, a przeniesiono nazwę.",
+     "evidence": "M1: „N azwę tę przeniesiono na ówczesną ul. Krowią”.",
+     "fix": "EN: “The street took its present name in the early 19th century; the name was transferred from a vanished lane that had led to the church of Saints Philip and James, demolished in 1801.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietego_idziego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiono na 1892 r. (pierwszy zapis obecnej nazwy), „przecznica Zamkowa” z 1836 r. jest osobno; legenda o 1080 r. i XIV w. zgodne z M1."
+  },
+  {
+   "ref": "streets:swietego_jacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Rok 1926, legenda o topielcu i forty z lat 1849–1855 zgodne z M1; rok urodzenia 1183 z W1 mieści się w „przed 1200”. Zaimek w DE poprawiono, ale datę powstania ulicy w EN i DE zastąpiono omówieniem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „became a street proper only in the decade in which it was named” i DE „zur eigentlichen Straße wurde sie erst in dem Jahrzehnt, in dem sie ihren Namen erhielt” zastępują podane w PL „w latach dwudziestych XX w.” nienaturalnym omówieniem; czytelnik musi sam wyliczyć dekadę.",
+     "evidence": "M1: „Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926”.",
+     "fix": "EN: “The street was originally an access road to fortifications built in 1849–1855 and became a street in the 1920s.” DE: „Ursprünglich war die Straße eine Zufahrt zu den 1849–1855 errichteten Befestigungen; zur eigentlichen Straße wurde sie in den 1920er-Jahren.“ PL bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietego_sebastiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Kościół z 1528 r. rozebrany w 1821 r., Łąka św. Sebastiana, nazwa z 1880 r. i przedłużenie z 1893 r. zgodne z M1; w EN i DE zabrakło daty wytyczenia ulicy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "PL: „Ulicę wytyczono pod koniec lat siedemdziesiątych XIX w.”; EN i DE pomijają tę datę i mają tylko „shortly after the street had been laid out” oraz „kurz nachdem die Straße … angelegt worden war”.",
+     "evidence": "M1: „Wytyczona została pod koniec lat siedemdziesiątych XIX w. (P 1878) na terenie tzw. Łąki św. Sebastiana”.",
+     "fix": "EN: “The street was laid out in the late 1870s on what was known as St Sebastian’s Meadow. The name, previously used unofficially, was officially given in 1880.” DE: „Die Straße wurde Ende der 1870er-Jahre auf der sogenannten Sankt-Sebastians-Wiese angelegt. Der zuvor inoffiziell gebrauchte Name wurde 1880 offiziell vergeben.“ PL bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietego_tomasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 (D088) potwierdza kościół z 1618 r., scalenie nazw w 1881 r., Solskiego 1955–1990 i przywrócenie nazwy z B1; na osi „Żydowska” ma późny zapis zamiast najstarszego.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1632 · Poświadczenie nazwy: Żydowska”, choć to samo hasło przytacza zapisy o ponad sto lat starsze. Przy Szpiglarskiej na tej samej osi użyto najstarszego zapisu (1357, łac.), więc 1632 sugeruje fałszywie późne pojawienie się nazwy.",
+     "evidence": "M1: „Anno ... 1494 ... ignis devoravit ... plateas ... Iudeorum, Sancti Stephani 1494 MPH V, 908, In platea Iudaica 1551 PtCr III, 106”.",
+     "fix": "1494 · Poświadczenie nazwy · Żydowska"
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietego_wincentego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy poprawiono: B1 z 24.05.1995 wprost nadaje nazwę, a niewiadomą pozostaje tylko to, który święty Wincenty jest patronem."
+  },
+  {
+   "ref": "streets:swietej_agnieszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Zaimki w EN i DE poprawiono („The street began…”, „Die Straße wurde…”); kościół z XV w., klasztor do 1801 r. i zapis z 1836 r. zgodne z M1, ale podpis źródła ma błąd OCR.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Podpis źródła w panelu zawiera błąd OCR: „s. 169 (hasło: sw. Agnieszki, ulica)” zamiast „św.”.",
+     "evidence": "M1: tytuł „sw. Agnieszki, ulica” to błąd odczytu; w treści hasła jest „Ulicą św. Agnieszki zaczęto ją nazywać”.",
+     "fix": "s. 169 (hasło: św. Agnieszki, ulica)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietej_anny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiono na 1391 r. (In platea sancte Anne), a „Żydowska” z 1304 r. jest osobno; wytyczenie w 1257 r. i kościół z drugiej połowy XIV w. zgodne z M1."
+  }
+ ]
+}

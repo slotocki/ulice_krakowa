@@ -1,0 +1,94 @@
+{
+ "batch": "N053",
+ "items": [
+  {
+   "ref": "streets:zagloby",
+   "reason": "Postacią literacką jest Zagłoba, a nie jego nazwisko; poprawiono składnię i dodano W1 jako źródło.",
+   "fixed": {
+    "ref": "streets:zagloby",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "(Jan) Onufry Zagłoba herbu Wczele – postać literacka stworzona przez Henryka Sienkiewicza w Trylogii"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Zagłoby, postaci literackiej z Trylogii Henryka Sienkiewicza.",
+      "en": "The name refers to Zagłoba, a literary character from Henryk Sienkiewicz’s Trilogy.",
+      "de": "Der Name bezieht sich auf Zagłoba, eine literarische Figur aus der Trilogie von Henryk Sienkiewicz."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "(Jan) Onufry Zagłoba herbu Wczele – postać literacka stworzona przez Henryka Sienkiewicza w Trylogii"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zajecza",
+   "reason": "Dopisane hasło M1 podaje pochodzenie nazwy i rok 1912; podstawa document, dodano zdarzenie.",
+   "fixed": {
+    "ref": "streets:zajecza",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę, pochodzącą od zajęcy, nadano w 1912 r. Ulica była wcześniej drogą do pól i leżała na peryferiach, a na tych polach żyły jeszcze wtedy zające.",
+      "en": "The name, which comes from hares, was given in 1912. The street had previously been a road to the fields and lay on the outskirts, and hares still lived in those fields at the time.",
+      "de": "Der Name, der auf Hasen zurückgeht, wurde 1912 vergeben. Die Straße war zuvor ein Weg zu den Feldern und lag am Stadtrand; auf diesen Feldern lebten damals noch Hasen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912). Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hare",
+     "de": "Hasen"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zajęcza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 drukuje dawną dzielnicę Dąbie, sąsiednią wobec dzisiejszej XIV; ten sam obiekt."
+   }
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "batch": "S08-AUDIT-B053",
+ "objects": [
+  {
+   "ref": "streets:zatorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 zgodne: Mickiewicza do 1912, Walgierza 1912 z zachowanym „być może”, Zatorska 1926 od Zatora, wydzielenie Przedwiośnia 1965; EN i DE podają te same fakty."
+  },
+  {
+   "ref": "streets:zaulek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Dekerta Boczna do 1951, potem obecna nazwa od charakteru bocznej uliczki; „pod koniec lat czterdziestych” oddano zakresem 1947–1949."
+  },
+  {
+   "ref": "streets:zawielgusie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „za” + nazwisko Wielgus wynika z brzmienia, a osoby słusznie nie wskazano."
+  },
+  {
+   "ref": "streets:zawiszy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca z kilkoma Zawiszami; opis wprost mówi, że osoby nie ustalono, i nie wybiera Zawiszy Czarnego."
+  },
+  {
+   "ref": "streets:zawila",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie przymiotnika „zawiła” bez twierdzeń o przebiegu ulicy; W1 o Borku Fałęckim słusznie nie użyty."
+  },
+  {
+   "ref": "streets:zawodzie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „za wodą” to samo odczytanie słowa, EN „Beyond the Water” i DE „Jenseits des Wassers” wierne."
+  },
+  {
+   "ref": "streets:zaleze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „za łęgiem” z poprawnym objaśnieniem łęgu, EN i DE oddają znaczenie łąki lub lasu nad rzeką."
+  },
+  {
+   "ref": "streets:zascianek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga ku kopcowi Kościuszki na początku XX w., nazwa z 1912 r. przeniesiona z dworku Zaścianek; tekst i zdarzenie zgodne."
+  },
+  {
+   "ref": "streets:zbaraska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 16.07.1997 nadaje nazwę przecznicy ul. Pod Dębami; motywacji akt nie podaje, więc odczytanie od Zbaraża jest uczciwie oznaczone. Pakiet zawiera mylące „bez dokumentu nadania”, ale bieżący js/i18n.js ma już inne brzmienie."
+  },
+  {
+   "ref": "streets:zbigniewa_herberta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 28.12.2001 i W1 (1924–1998) zgodne z opisem i tłumaczeniami; błędne jest tylko „ok.” przy roku śmierci na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1924 – ok. 1998”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+     "evidence": "W1: „ur. 29 października 1924 we Lwowie, zm. 28 lipca 1998 w Warszawie”",
+     "fix": "PL/EN/DE: „1924 – 1998” (bez „ok.”/„c.”/„um”). Dane etykiety są poprawne; przyczyną jest wzorzec „ca\\.?” w funkcji ca() w scripts/curation2/release_projection.py, który trafia w końcówkę nazwy miesiąca („lipca 1998”). Wzorzec powinien wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie|\\?). Wada systemowa: obejmuje daty z „marca”, „czerwca”, „lipca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zbigniewa_i_andrzeja_pronaszkow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza daty i role Zbigniewa Pronaszki (1885–1958); brak biogramu Andrzeja pokazano wprost."
+  },
+  {
+   "ref": "streets:zbigniewa_malka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Szarych Szeregach nie dotyczy osoby i nie został użyty; podano samo nazwisko z informacją o braku biogramu."
+  },
+  {
+   "ref": "streets:zbigniewa_seiferta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 18.11.2009 (działka między Rydza-Śmigłego a al. Przyjaźni) i W1 (1946–1979) zgodne z opisem; błędne jest tylko „ok.” przy roku urodzenia na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1946 – 1979”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+     "evidence": "W1: „ur. 7 czerwca 1946 w Krakowie, zm. 15 lutego 1979 w Buffalo”",
+     "fix": "PL/EN/DE: „1946 – 1979” (bez „ok.”/„c.”/„um”). Dane etykiety są poprawne; przyczyną jest wzorzec „ca\\.?” w funkcji ca() w scripts/curation2/release_projection.py, który trafia w końcówkę nazwy miesiąca („czerwca 1946”). Wzorzec powinien wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie|\\?). Wada systemowa: obejmuje daty z „marca”, „czerwca”, „lipca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zbozowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie przymiotnika „zbożowy” bez dodatkowych twierdzeń, literal Grain/Getreide poprawny."
+  },
+  {
+   "ref": "streets:zbrojarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba słownikowe znaczenia słowa „zbrojarz” podane we wszystkich trzech językach bez rozstrzygania motywacji."
+  },
+  {
+   "ref": "streets:zbrojow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie w latach 20. XX w. na gruntach rodziny Zbrojów, nazwa z 1928, legenda o Rokiczanie z zachowanym „mogło mieć”; EN i DE zachowują zastrzeżenie."
+  },
+  {
+   "ref": "streets:zbydniowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa od Zbydniowic odczytana z brzmienia; W1 potwierdza taką część Krakowa w dzielnicy X, zgodną z położeniem ulicy."
+  },
+  {
+   "ref": "streets:zbyszka_z_bogdanca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Postać z „Krzyżaków” potwierdza W1; B1 z 1994 r. koryguje wyłącznie pisownię nazwy ogłoszonej już w 1966 r., a nagłówek panelu bierze stamtąd rok nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” (year i naming_year = 1994) podaje rok korekty pisowni „Zbyszki” → „Zbyszka” jako rok nazwy, choć ta sama oś czasu ma poświadczenie nazwy z 1966 r.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 24. „ul. Zbyszki z Bogdańca” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Zbyszka z Bogdańca””",
+     "fix": "Nagłówek: PL „Nazwa poświadczona w 1966 r.” (EN i DE: ten sam szablon year_attested z rokiem 1966). W danych year = null, chronology.naming_year = null, earliest_attestation_year = 1966; zdarzenie z 13 maja 1994 r. pozostawić na osi jako zmianę zapisu nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zdrojowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie przymiotnika „zdrojowy”; W1 o uzdrowisku Swoszowice słusznie nie posłużył do dopisania motywacji."
+  },
+  {
+   "ref": "streets:zdrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie w latach 20. XX w., nazwa z 1928 r. od sąsiedztwa Miejskiego Szpitala Epidemicznego; późniejsza nazwa szpitala oddana bez „dziś”."
+  },
+  {
+   "ref": "streets:zdunow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; definicja zduna poprawna, EN „tiled stoves” i DE „Kachelöfen” wierne."
+  },
+  {
+   "ref": "streets:zdunska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wcześniejsza Kaflarska od fabryki kafli, przemianowanie w 1912 r. na zasadzie skojarzenia kafel–zdun; całość w tekście i tłumaczeniach."
+  },
+  {
+   "ref": "streets:zdzislawa_jachimeckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1882–1953, historyk muzyki, kompozytor) zgodne z opisem; błędne jest tylko „ok.” przy roku urodzenia na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1882 – 1953”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+     "evidence": "W1: „ur. 7 lipca 1882 we Lwowie, zm. 27 października 1953 w Krakowie”",
+     "fix": "PL/EN/DE: „1882 – 1953” (bez „ok.”/„c.”/„um”). Dane etykiety są poprawne; przyczyną jest wzorzec „ca\\.?” w funkcji ca() w scripts/curation2/release_projection.py, który trafia w końcówkę nazwy miesiąca („lipca 1882”). Wzorzec powinien wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie|\\?). Wada systemowa: obejmuje daty z „marca”, „czerwca”, „lipca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zdzislawa_opiala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1930–1974, matematyk, profesor UJ) zgodne z opisem; błędne jest tylko „ok.” przy roku śmierci na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1930 – ok. 1974”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+     "evidence": "W1: „ur. 29 września 1930 w Krakowie, zm. 27 lipca 1974 tamże”",
+     "fix": "PL/EN/DE: „1930 – 1974” (bez „ok.”/„c.”/„um”). Dane etykiety są poprawne; przyczyną jest wzorzec „ca\\.?” w funkcji ca() w scripts/curation2/release_projection.py, który trafia w końcówkę nazwy miesiąca („lipca 1974”). Wzorzec powinien wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie|\\?). Wada systemowa: obejmuje daty z „marca”, „czerwca”, „lipca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zdzislawa_przebindowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20.03.1996 nadaje nazwę przecznicy ul. Wańkowicza w dz. XVII; W1 potwierdza daty 1902–1986 i profesurę ASP."
+  },
+  {
+   "ref": "streets:zefirowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 nadaje nazwę w dz. IV; znaczenie „od zefiru, łagodnego wiatru” to odczytanie słowa, oznaczone jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:zembrzycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa od Zembrzyc odczytana z brzmienia, bez daty i dodatkowych twierdzeń."
+  },
+  {
+   "ref": "streets:zenona_klemensiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i N1: wytyczenie około 1970 jako 29 Listopada Boczna, obecna nazwa z 1975 r., daty 1891–1969; liczby „29” nie pomylono z datą, odsyłacze Kleparza pominięto."
+  },
+  {
+   "ref": "streets:zgody",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 dotyczy placu Zgody (Bohaterów Getta) i słusznie nie został użyty dla ulicy w dz. IV; odczytanie słowa „zgoda” poprawne."
+  },
+  {
+   "ref": "streets:ziarkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; pochodzenie od „ziarko”, zdrobnienia od „ziarno”, wierne w EN i DE."
+  },
+  {
+   "ref": "streets:zielinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; panel otwarcie mówi, że pochodzenia nie ustalono, i nie zgaduje między nazwiskiem a miejscowością."
+  },
+  {
+   "ref": "streets:zielna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1: bezimienna droga, nazwa z 1912 r. z zachowanym „zapewne”, wytyczenie Monte Cassino w 1973 r.; PL i DE poprawne, w EN błędnie podpięte zdanie względne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „It was given its name in 1912, which was probably meant to describe the street’s location…”: „which” odnosi się gramatycznie do roku 1912, a nie do nazwy.",
+     "evidence": "M1: „Nazwa, nadana jej w r. 1912 (DRK 1912), miała zapewne charakteryzować ówczesne położenie ulicy wśród zieleni, m.in. ziół.”",
+     "fix": "EN: “The street already existed at the beginning of the 20th century as a nameless road. The name it was given in 1912 was probably meant to describe the street’s location at the time amid greenery, including herbs. Only a small part of the street has survived; ulica Monte Cassino was laid out in place of the rest in 1973.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zielona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 wskazuje dawną Zieloną, czyli ul. Sarego, inny obiekt niż ulica w dz. XI; nie użyto go, a odczytanie barwy jest poprawne."
+  },
+  {
+   "ref": "streets:zielone_wzgorze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; rozbiór na „zielone” i „wzgórze” wierny w EN i DE."
+  },
+  {
+   "ref": "streets:zielonogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa od miasta Zielona Góra, w EN i DE zachowana polska nazwa."
+  },
+  {
+   "ref": "streets:zielony_dol",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Woli Justowskiej nie wyjaśnia nazwy i nie został użyty; „dół” oddano jako hollow/Mulde, czyli zagłębienie terenu."
+  },
+  {
+   "ref": "streets:zielony_jar",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jar” oddano poprawnie jako ravine/Schlucht."
+  },
+  {
+   "ref": "streets:zielony_most",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 i W2 o Bronowicach Małych nie mówią o moście; opis poprzestaje na słowach i nie twierdzi, że taki most istniał."
+  },
+  {
+   "ref": "streets:ziemska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „ziemski” odczytany jako dotyczący ziemi i gruntu, tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:zimorodkow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie i nazwanie w 1971 r. od rzadkiego gatunku ptaków, na wzór nazw umotywowanych; EN i DE oddają ten sens."
+  },
+  {
+   "ref": "streets:zjazdu_gnieznienskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 24.05.1995 nadaje nazwę, B2 z 10.01.1996 przedłuża ulicę i jest pokazane jako zmiana geometrii; opis zjazdu z marca 1000 r. zgodny z W1."
+  },
+  {
+   "ref": "streets:zmartwychwstania_panskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.09.1990 zmienia ul. Studencką na obecną nazwę; literówkę aktu poprawiono, a związku z parafią z W1 nie dopisano jako faktu."
+  },
+  {
+   "ref": "streets:zofii_kossak_szczuckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 23.10.2024 i J1 potwierdzają patronkę, daty 1889–1968 i bezimienną wcześniej drogę; W1 zgodne z J1."
+  },
+  {
+   "ref": "streets:zofii_kulinowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 23.01.2002 nadaje nazwę bezimiennej ulicy w dz. XVII; braku biogramu nie ukryto, a W1 o dworze Badenich nie użyto."
+  },
+  {
+   "ref": "streets:zofii_nalkowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza 1884–1954 oraz role pisarki, publicystki i dramatopisarki; patronka oznaczona jako prawdopodobna z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:zofii_stryjenskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza 1891–1976 oraz role malarki, graficzki, ilustratorki i scenografki; tłumaczenia ról kompletne."
+  },
+  {
+   "ref": "streets:zuchow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba znaczenia słowa „zuch” (osoba dzielna, najmłodszy harcerz) podane w trzech językach."
+  },
+  {
+   "ref": "streets:zwierzyniecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga do Zwierzyńca po grobli, nazwa ulicy od początku XIX w. (poświadczenie 1807), uporządkowanie w 1842 r.; nagłówek mówi o poświadczeniu, nie o nadaniu."
+  },
+  {
+   "ref": "streets:most_zwierzyniecki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa od przymiotnika „zwierzyniecki” odczytana z brzmienia; W1 dotyczy tego mostu, lecz nie wyjaśnia nazwy, więc jego użycia nie wymagano."
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie w latach 30. XX w. jako Miedziana Boczna, obecna nazwa z 1952 r. o charakterze pamiątkowym; nie dopowiedziano, o które zwycięstwo chodzi."
+  }
+ ]
+}

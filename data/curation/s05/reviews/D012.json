@@ -1,0 +1,634 @@
+{
+ "batch": "D012",
+ "items": [
+  {
+   "ref": "streets:czeladnicza",
+   "decision": "corrected",
+   "reason": "Błędnie odrzucono hasło M1: dotyczy ono tej ulicy, bo dawna nazwa Halczyna Boczna zgadza się z położeniem (ulica styka się z ul. Wojciecha Halczyna, w monografii także zaliczoną do Łobzowa, dziś VI Bronowice); pominięto przez to dawną nazwę i czas powstania.",
+   "fixed": {
+    "ref": "streets:czeladnicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „czeladniczy”; przyczyn jej nadania nie ustalono. Ulica powstała w latach pięćdziesiątych XX w. i początkowo nazywała się ul. Halczyna Boczna; pod tą nazwą odnotowano ją w 1961 r.",
+      "en": "The name comes from the adjective “czeladniczy” (relating to journeymen); the reasons for choosing it have not been established. The street was created in the fifties of the 20th century and was initially called ulica Halczyna Boczna; it was recorded under that name in 1961.",
+      "de": "Der Name geht auf das Adjektiv „czeladniczy“ (Gesellen-) zurück; die Gründe für die Benennung sind nicht geklärt. Die Straße entstand in den Fünfzigerjahren des 20. Jahrhunderts und hieß zunächst ulica Halczyna Boczna; unter diesem Namen ist sie 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Journeymen's",
+     "de": "Gesellen-"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. Halczyna Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Halczyna Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "zrazu nazywała się ul. Halczyna Boczna (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data nadania obecnej nazwy nie jest podana w źródle."
+   }
+  },
+  {
+   "ref": "streets:czerska",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy X, a pochodzenie od Czerska wynika z samego brzmienia nazwy i nie rozstrzyga, o który Czersk chodzi."
+  },
+  {
+   "ref": "streets:czerwona",
+   "decision": "accepted",
+   "reason": "Rok 1912, motywacja położeniem na terenie Czerwonego Prądnika i dzielnica zgadzają się z M1."
+  },
+  {
+   "ref": "streets:czeslawa_marchewczyka",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy placu w Dzielnicy II, a daty życia i rola patrona są dosłownie w W1."
+  },
+  {
+   "ref": "streets:czeslawa_milosza",
+   "decision": "corrected",
+   "reason": "Błąd gramatyczny w DE („von …, eines polnischen Dichters” zamiast celownika) oraz pominięta w biogramie Nagroda Nobla, podana w W1.",
+   "fixed": {
+    "ref": "streets:czeslawa_milosza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Czesław Miłosz",
+       "birth": 1911,
+       "death": 2004,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta, prozaik, eseista i tłumacz, laureat literackiej Nagrody Nobla (1980)",
+        "en": "Polish poet, prose writer, essayist and translator, winner of the Nobel Prize in Literature (1980)",
+        "de": "polnischer Lyriker, Prosaautor, Essayist und Übersetzer, Träger des Nobelpreises für Literatur (1980)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Czesław Miłosz (ur. 30 czerwca 1911 w Szetejniach, zm. 14 sierpnia 2004 w Krakowie) – polski poeta, prozaik, eseista, historyk literatury, tłumacz, dyplomata."
+        },
+        {
+         "id": "W1",
+         "quote": "Laureat Nagrody Nobla w dziedzinie literatury (1980)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwy: 1/ ul. Czesława Miłosza /wg PESEL ul. Miłosza/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię i nazwisko Czesława Miłosza (1911–2004), polskiego poety i eseisty, laureata literackiej Nagrody Nobla (1980). Nazwę nadano w 2004 r. ulicy projektowanej jako przedłużenie ul. Wita Stwosza.",
+      "en": "The street bears the first and last name of Czesław Miłosz (1911–2004), a Polish poet and essayist, winner of the Nobel Prize in Literature (1980). The name was given in 2004 to a planned street extending ulica Wita Stwosza.",
+      "de": "Die Straße trägt Vor- und Nachnamen von Czesław Miłosz (1911–2004), einem polnischen Dichter und Essayisten, Träger des Nobelpreises für Literatur (1980). Der Name wurde 2004 einer geplanten Straße verliehen, die die ulica Wita Stwosza verlängern sollte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwy: 1/ ul. Czesława Miłosza /wg PESEL ul. Miłosza/ - projektowanej w Dzielnicy I i V jako przedłużenie ul. Wita Stwosza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Czesława Miłosza",
+      "precision": "day",
+      "start": "2004-09-22",
+      "end": null,
+      "original_label": "z dnia 2004-09-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/561/04 z dnia 2004-09-22, § 1: Nadaje się nazwy: 1/ ul. Czesława Miłosza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:czeslawa_niemena",
+   "decision": "corrected",
+   "reason": "Błąd gramatyczny w DE („von …, eines polnischen Musikers” zamiast celownika) i niepoprawne „przecznicy od ul.” w PL (w akcie: „przecznicy z”).",
+   "fixed": {
+    "ref": "streets:czeslawa_niemena",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Czesław Niemen",
+       "birth": 1939,
+       "death": 2004,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski muzyk, wokalista i kompozytor",
+        "en": "Polish musician, singer and composer",
+        "de": "polnischer Musiker, Sänger und Komponist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Czesław Niemen, właśc. Czesław Juliusz Niemen-Wydrzycki (ur. 16 lutego 1939 w Starych Wasiliszkach, zm. 17 stycznia 2004 w Warszawie) – polski artysta, muzyk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr C/1019/06 z dnia 2006-01-25, § 1: 1. Nadaje się nazwy: 1/ ul. Czesława Niemena /wg PESEL ul. Niemena/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię i nazwisko Czesława Niemena (1939–2004), polskiego muzyka, wokalisty i kompozytora. Nazwę nadano w 2006 r. położonej w Dzielnicy VII przecznicy ul. Księcia Józefa.",
+      "en": "The street bears the first and last name of Czesław Niemen (1939–2004), a Polish musician, singer and composer. The name was given in 2006 to a side street off ulica Księcia Józefa in District VII.",
+      "de": "Die Straße trägt Vor- und Nachnamen von Czesław Niemen (1939–2004), einem polnischen Musiker, Sänger und Komponisten. Der Name wurde 2006 einer Querstraße der ulica Księcia Józefa im Stadtbezirk VII verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr C/1019/06 z dnia 2006-01-25, § 1: 1. Nadaje się nazwy: 1/ ul. Czesława Niemena /wg PESEL ul. Niemena/ - położonej w Dzielnicy VII przecznicy z ul. Księcia Józefa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Czesława Niemena",
+      "precision": "day",
+      "start": "2006-01-25",
+      "end": null,
+      "original_label": "z dnia 2006-01-25",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr C/1019/06 z dnia 2006-01-25, § 1: 1. Nadaje się nazwy: 1/ ul. Czesława Niemena"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:czwartakow",
+   "decision": "corrected",
+   "reason": "Nazwa jest czytelna słownikowo (czwartacy – żołnierze czwartego pułku), więc „unknown/none” jest błędem; pominięto też uchwałę B1, która wprost wymienia ul. Czwartaków jako nazwę po zmianie.",
+   "fixed": {
+    "ref": "streets:czwartakow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od słowa „czwartacy”, oznaczającego żołnierzy czwartego pułku.",
+      "en": "The name is formed from the word “czwartacy”, meaning soldiers of a fourth regiment.",
+      "de": "Der Name ist vom Wort „czwartacy“ gebildet, das Soldaten eines vierten Regiments bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Soldiers of the Fourth Regiment",
+     "de": "Soldaten des vierten Regiments"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Czwartaków",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 17/ ul. Czwartaków - na ul. Czwartaków"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Dowody nie wskazują, o którą formację chodzi (W1 opisuje pułk z czasów Królestwa Kongresowego, ale nie dowodzi patronatu). Uchwała z 1991 r. wymienia zmianę bez różnicy w brzmieniu nazwy i nie wyjaśnia jej powodu."
+   }
+  },
+  {
+   "ref": "streets:czysta",
+   "decision": "accepted",
+   "reason": "Wytyczenie w 1891 r., nadanie nazwy życzącej w 1892 r. i odrzucone propozycje są wiernie oddane z M1, a dzielnica (Piasek) się zgadza."
+  },
+  {
+   "ref": "streets:czyzynskie",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tego ronda w Dzielnicy XVIII, a pochodzenie od Czyżyn jest oczywiste z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:czyzowka",
+   "decision": "corrected",
+   "reason": "original_label nadania nazwy nie zawierał daty, pominięto też główną formę nazwy wsi (Czyżowa) i to, że wieś i młynówka już nie istnieją.",
+   "fixed": {
+    "ref": "streets:czyzowka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy jest upamiętnieniem nazwy wsi Czyżowej (Czyżów, Czyżówka)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia dawną wieś Czyżową (Czyżów, Czyżówkę), zwaną tak od rzeczki Czyżowej, dawnej młynówki Wilgi. Ulica powstała i otrzymała nazwę na początku XX w.",
+      "en": "The name commemorates the former village of Czyżowa (Czyżów, Czyżówka), named after the stream Czyżowa, a former millrace of the Wilga. The street was created and named at the beginning of the 20th century.",
+      "de": "Der Name erinnert an das ehemalige Dorf Czyżowa (Czyżów, Czyżówka), benannt nach dem Bach Czyżowa, einem ehemaligen Mühlgraben der Wilga. Die Straße entstand und erhielt ihren Namen zu Beginn des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy jest upamiętnieniem nazwy wsi Czyżowej (Czyżów, Czyżówka)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Czyżówka",
+      "precision": "century",
+      "start": 1901,
+      "end": 2000,
+      "original_label": "powstała na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Czyżówka",
+      "precision": "century",
+      "start": 1901,
+      "end": 2000,
+      "original_label": "na początku XX w.; wtedy też nadano jej nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:dajwor",
+   "decision": "corrected",
+   "reason": "Błąd gramatyczny w DE („den Vorwerk” zamiast „das Vorwerk”) oraz pominięte poświadczone w M1 dawne oznaczenie ul. Wałowa (1885).",
+   "fixed": {
+    "ref": "streets:dajwor",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1640 posiadłość została wydzierżawiona niejakiemu Marcinowi Dajworowi - i jego to nazwisko stało się z czasem nazwą folwarku"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od folwarku Dajwór, który w 1640 r. wydzierżawiono Marcinowi Dajworowi; jego nazwisko stało się z czasem nazwą folwarku. Ulicę wytyczono po 1845 r., a nazwa pojawiła się na planach w latach osiemdziesiątych XIX w. Czasem oznaczano ją też jako ul. Wałową (1885).",
+      "en": "The name comes from the Dajwór manor farm, leased in 1640 to Marcin Dajwór, whose surname in time became the name of the farm. The street was laid out after 1845, and the name appeared on plans in the eighties of the 19th century. It was sometimes also marked as ulica Wałowa (1885).",
+      "de": "Der Name geht auf das Vorwerk Dajwór zurück: 1640 wurde das Anwesen an Marcin Dajwór verpachtet, dessen Familienname mit der Zeit zum Namen des Vorwerks wurde. Die Straße wurde nach 1845 angelegt; der Name erschien in den Achtzigerjahren des 19. Jahrhunderts auf Plänen. Gelegentlich wurde sie auch als ulica Wałowa bezeichnet (1885)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1640 posiadłość została wydzierżawiona niejakiemu Marcinowi Dajworowi - i jego to nazwisko stało się z czasem nazwą folwarku"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po r. 1845, nazwa jej pojawiła się na planach w latach osiemdziesiątych"
+      },
+      {
+       "id": "M1",
+       "quote": "Czasem (P 1885) oznaczano ją jako ul. Wałową"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Dajwór",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w latach osiemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwa jej pojawiła się na planach w latach osiemdziesiątych (W 1880, DRK 1881)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Wałowa",
+      "precision": "year",
+      "start": 1885,
+      "end": null,
+      "original_label": "(P 1885) oznaczano ją jako ul. Wałową",
+      "ev": {
+       "id": "M1",
+       "quote": "Czasem (P 1885) oznaczano ją jako ul. Wałową"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 („Daj wór” → Miodowa) nie został użyty jako dowód; hasło M1 opisuje tę ulicę."
+   }
+  },
+  {
+   "ref": "streets:daleka",
+   "decision": "corrected",
+   "reason": "Podana forma przymiotnika „daleka” nie jest formą podstawową; nazwa pochodzi od przymiotnika „daleki”.",
+   "fixed": {
+    "ref": "streets:daleka",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „daleki”.",
+      "en": "The name is derived from the adjective “daleki” (distant).",
+      "de": "Der Name ist vom Adjektiv „daleki“ (fern) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Distant",
+     "de": "Fern"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Daleka",
+      "precision": "day",
+      "start": "2003-03-26",
+      "end": null,
+      "original_label": "z dnia 2003-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr IX/76/03 z dnia 2003-03-26, § 1: 2. Ustala się ciąg komunikacyjny: 2/ ul. Dalekiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2003 r. opisuje przebieg ciągu komunikacyjnego, nie nadanie nazwy."
+   }
+  },
+  {
+   "ref": "streets:daliowa",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy XI, a pochodzenie od dalii wynika jednoznacznie z brzmienia nazwy."
+  },
+  {
+   "ref": "streets:daniela_chodowieckiego",
+   "decision": "corrected",
+   "reason": "Błędy językowe w EN (nieodmienione „after Tadeusza Wyrwy-Furgalskiego”) i DE („von …, eines Malers”), brak zdarzenia wytyczenia w latach trzydziestych podanego w M1.",
+   "fixed": {
+    "ref": "streets:daniela_chodowieckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Daniel Chodowiecki",
+       "birth": 1726,
+       "death": 1801,
+       "wiki": "W1",
+       "role": {
+        "pl": "polsko-niemiecki malarz i rysownik",
+        "en": "Polish-German painter and draughtsman",
+        "de": "polnisch-deutscher Maler und Zeichner"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Daniel Mikołaj Chodowiecki (ur. 16 października 1726 w Gdańsku, zm. 7 lutego 1801 w Berlinie) – polsko-niemiecki malarz i rysownik."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DANIEL CHODOWIECKI (1726-1801), słynny malarz, grafIk i rysownik."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię i nazwisko Daniela Chodowieckiego (1726–1801), malarza, grafika i rysownika. Wytyczona w latach trzydziestych XX w., w 1937 r. otrzymała nazwę Tadeusza Wyrwy-Furgalskiego; w 1952 r. zmieniono ją na obecną.",
+      "en": "The street bears the first and last name of Daniel Chodowiecki (1726–1801), a painter, graphic artist and draughtsman. Laid out in the thirties of the 20th century, it was named after Tadeusz Wyrwa-Furgalski in 1937; in 1952 the name was changed to the present one.",
+      "de": "Die Straße trägt Vor- und Nachnamen von Daniel Chodowiecki (1726–1801), einem Maler, Grafiker und Zeichner. In den Dreißigerjahren des 20. Jahrhunderts angelegt, wurde sie 1937 nach Tadeusz Wyrwa-Furgalski benannt; 1952 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 zmieniono ją na obecną"
+      },
+      {
+       "id": "M1",
+       "quote": "DANIEL CHODOWIECKI (1726-1801), słynny malarz, grafIk i rysownik."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Daniela Chodowieckiego",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Tadeusza Wyrwy-Furgalskiego",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Daniela Chodowieckiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 zmieniono ją na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 zmieniono ją na obecną"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:do_kopca",
+   "decision": "corrected",
+   "reason": "Pominięto kluczowy fakt z B1, że nazwę otrzymał w 1991 r. odcinek dotychczasowej al. Marszałka Józefa Piłsudskiego, a żaden cytat nie zawierał nazwy Do Kopca.",
+   "fixed": {
+    "ref": "streets:do_kopca",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "a na pozostałym odcinku na Al. Do Kopca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „do kopca”, czyli w kierunku kopca. Na mocy uchwały z 1991 r. otrzymał ją odcinek dotychczasowej al. Marszałka Józefa Piłsudskiego.",
+      "en": "The name is formed from the phrase “do kopca”, meaning “to the mound”. Under a 1991 resolution it was given to a section of what had been aleja Marszałka Józefa Piłsudskiego.",
+      "de": "Der Name ist von der Wendung „do kopca“ („zum Hügel“) abgeleitet. Durch einen Beschluss von 1991 erhielt ihn ein Abschnitt der bisherigen aleja Marszałka Józefa Piłsudskiego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego"
+      },
+      {
+       "id": "B1",
+       "quote": "od ul. Kukułczej do Al. Żubrowej na Al. Kasy Oszczędności m. Krakowa a na pozostałym odcinku na Al. Do Kopca"
+      }
+     ]
+    },
+    "literal": {
+     "en": "To the Mound",
+     "de": "Zum Hügel"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Aleja Do Kopca",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dokument nie mówi, o który kopiec chodzi."
+   }
+  }
+ ]
+}

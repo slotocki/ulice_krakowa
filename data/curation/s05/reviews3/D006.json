@@ -1,0 +1,259 @@
+{
+ "batch": "D006",
+ "items": [
+  {
+   "ref": "streets:bialoruska",
+   "reason": "Dodano brakujące źródło W1 dla opisu Białorusi i usunięto zbędne dopowiedzenie o przymiotniku, które w EN i DE objaśniało nazwę nią samą.",
+   "fixed": {
+    "ref": "streets:bialoruska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Białorusi, państwa w Europie Wschodniej.",
+      "en": "The name is derived from Belarus, a country in Eastern Europe.",
+      "de": "Der Name ist von Belarus abgeleitet, einem Staat in Osteuropa."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "państwo w Europie Wschodniej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Belarusian",
+     "de": "Belarussisch"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Białoruska",
+      "precision": "day",
+      "start": "2001-03-28",
+      "end": null,
+      "original_label": "2001-03-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 1. korekty przebiegu niżej wymienionych ulic, ustalając, zgodnie z aktualnie istniejącą sytuacją w terenie, ciąg komunikacyjny: 2/ ul. Białoruskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "B1 koryguje przebieg istniejącej ulicy i nie dowodzi nadania nazwy. Hasło W dotyczy państwa, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:biskupia",
+   "reason": "Poprawiono dosłowne znaczenie DE na formę podstawową przymiotnika; w EN tylko typograficzny apostrof.",
+   "fixed": {
+    "ref": "streets:biskupia",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej jurydyki Biskupie, należącej do posiadłości biskupstwa krakowskiego, na której terenie leży ulica. Do końca XVIII w. ulicą Biskupią nazywano dzisiejszą ulicę Krowoderską, a w miejscu obecnej Biskupiej biegła w drugiej połowie XVIII w. bezimienna droga. Nosi ona nazwę Biskupia od początku XIX w.; nazwa obejmowała wówczas także dzisiejszą ulicę Asnyka.",
+      "en": "The name comes from the former jurydyka (separate jurisdiction) of Biskupie, part of the estates of the Kraków bishopric, on whose land the street lies. Until the end of the 18th century the name ulica Biskupia was used for today’s ulica Krowoderska, while an unnamed road ran along the line of the present Biskupia in the second half of the 18th century. It has been called Biskupia since the beginning of the 19th century; at that time the name also covered today’s ulica Asnyka.",
+      "de": "Der Name stammt von der früheren Jurydyka (eigener Gerichtsbezirk) Biskupie, die zu den Besitzungen des Krakauer Bistums gehörte und auf deren Gebiet die Straße liegt. Bis Ende des 18. Jahrhunderts hieß die heutige ulica Krowoderska ulica Biskupia, während an der Stelle der jetzigen Biskupia in der zweiten Hälfte des 18. Jahrhunderts ein namenloser Weg verlief. Den Namen Biskupia trägt sie seit Anfang des 19. Jahrhunderts; damals umfasste er auch die heutige ulica Asnyka."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "Do końca XVIII w. ul. Biskupią nazywano obecną ul. Krowoderską jako starszą i wcześniej zagospodarowaną"
+      },
+      {
+       "id": "M1",
+       "quote": "w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836). Nazwa ta obejmowała wówczas także obecną ul. Asnyka."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bishop’s",
+     "de": "Bischöflich"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Biskupia",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)",
+      "ev": {
+       "id": "M1",
+       "quote": "Miejsce dzisiejszej ulicy na P 1744 oznaczone jest jako plac goły, w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Biskupia",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "około r. 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Połączenie z ul. Łobzowską powstało około r. 1880"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od jurydyki, nie od osoby. Odsyłacz X1 wskazuje dawne nazwy innej ulicy; nie został użyty jako dowód nadania."
+   }
+  },
+  {
+   "ref": "streets:biskupinska",
+   "reason": "Dodano brakujące źródło W1 dla opisu Biskupina; tekst bez zmian.",
+   "fixed": {
+    "ref": "streets:biskupinska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do wsi Biskupin w województwie kujawsko-pomorskim, gdzie znajduje się znane stanowisko archeologiczne.",
+      "en": "The name refers to the village of Biskupin in the Kuyavian-Pomeranian Voivodeship, the location of a well-known archaeological site.",
+      "de": "Der Name bezieht sich auf das Dorf Biskupin in der Woiwodschaft Kujawien-Pommern, wo sich eine bekannte archäologische Stätte befindet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "stanowisko archeologiczne na Pojezierzu Żnińsko-Mogileńskim we wsi Biskupin w województwie kujawsko-pomorskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Biskupin",
+     "de": "Biskupin"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Biskupińska",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 2: 2. Dokonuje się korekty przebiegu ul. Biskupińskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak w pakiecie aktu nadania nazwy; B1 dotyczy wyłącznie korekty przebiegu. Hasło W dotyczy miejscowości, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:bochenska",
+   "reason": "Zdarzenie z 1907 r. to zmiana nazwy Pusta na Bocheńska, więc typ name_changed; zdarzenia ułożono chronologicznie.",
+   "fixed": {
+    "ref": "streets:bochenska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Bramy Bocheńskiej, przebitej w murach miejskich około 1512 r. w okolicy dzisiejszej ulicy Gazowej i rozebranej na początku XIX w. Nie jest to nazwa kierunkowa: ulica nie prowadziła do Bochni. Oficjalnie nadano ją w 1907 r. Wcześniejsza nazwa, Pusta, odpowiadająca prawdopodobnie ówczesnemu wyglądowi ulicy, po raz pierwszy pojawiła się na planie z 1878 r. i utrzymywała się w obiegu jeszcze dość długo po oficjalnej zmianie.",
+      "en": "The name refers to the Bocheńska Gate (Brama Bocheńska), opened in the city walls around 1512 near today’s ulica Gazowa and demolished at the beginning of the 19th century. It is not a directional name: the street did not lead to Bochnia. It was officially assigned in 1907. The earlier name, Pusta (“empty”), which probably reflected the street’s appearance at the time, first appeared on a plan of 1878 and remained in use for quite a long time after the official change.",
+      "de": "Der Name bezieht sich auf das Bocheńska-Tor (Brama Bocheńska), das um 1512 nahe der heutigen ulica Gazowa in die Stadtmauer gebrochen und Anfang des 19. Jahrhunderts abgetragen wurde. Es handelt sich nicht um eine Richtungsangabe: Die Straße führte nicht nach Bochnia. Offiziell wurde der Name 1907 vergeben. Der frühere Name Pusta („leer“), der wahrscheinlich dem damaligen Aussehen der Straße entsprach, erschien erstmals auf einem Plan von 1878 und blieb nach der offiziellen Änderung noch recht lange in Gebrauch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Około r. 1512 przebito w murach miejskich w okolicy obecnej ul. Gazowej nową bramę, nazwaną bramą Bocheńską"
+      },
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      },
+      {
+       "id": "M1",
+       "quote": "Bramę Bocheńską rozebrano na początku XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Mimo oficjalnej zmiany nazwa poprzednia utrzymywała się jeszcze w obiegu dość długo"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bochnia",
+     "de": "Bochnia"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Pusta",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "po raz pierwszy pojawiła się na P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bocheńska",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "oficjalnie w r. 1907 (DRK 1907)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od nieistniejącej już bramy, nie od osoby."
+   }
+  }
+ ]
+}

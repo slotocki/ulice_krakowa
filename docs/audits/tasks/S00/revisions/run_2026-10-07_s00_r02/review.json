@@ -1,0 +1,734 @@
+{
+  "review_format": "independent_technical_review_v1",
+  "task_id": "S00",
+  "review_task_id": "REV-S00",
+  "run_id": "run_2026-10-07_s00_r02",
+  "reviewed_at": "2026-10-07T13:03:11.5198313+02:00",
+  "timezone": "Europe/Warsaw",
+  "decision": "needs_changes",
+  "acceptance_gate": "G-BASE",
+  "gate_passed": false,
+  "whole_bundle_accepted": false,
+  "partial_integration_authorized": false,
+  "reviewer": {
+    "name": "Codex — niezależny recenzent tej sesji",
+    "independent": true,
+    "basis": "Recenzent nie przygotował ocenianego runu; w tej sesji wykonał wyłącznie odbiór. Osobno zrecenzował poprzedni run."
+  },
+  "canonical_review_path": "docs/audits/tasks/S00/review.json",
+  "report_path": "docs/audits/runs/run_2026-10-07_s00_r02/review_s00.md",
+  "supersedes": {
+    "run_id": "run_2026-10-07_s00",
+    "review_archive": "docs/audits/tasks/S00/revisions/run_2026-10-07_s00/review.json",
+    "review_sha256": "e9574afb45832f708ade29a0f45bf0b935b0f6b8ed6fdcdd17fd59ee988efb39",
+    "original_report": "docs/audits/runs/run_2026-10-07_s00/review_s00.md",
+    "original_run_unchanged": true
+  },
+  "author_task_status_observed": "ready_for_review",
+  "tasks_registry_modified": false,
+  "dependencies": [],
+  "scope": "Wyłącznie odbiór S00 r02 i R01–R08: Git, snapshot, każdy rekord manifestu, bootstrap, inwentaryzacja i rzeczywiste logi. Bez S01/S02, wdrożenia i publikacji.",
+  "entry_git": {
+    "head": "3620119c3bac3f945e0430944da44614a3f14b93",
+    "branch": "main",
+    "status": " M css/style.css\n M data/krakow_additional_landmarks.json\n M data/krakow_landmarks.geojson\n M docs/PIPELINE_AGENT_SPEC.md\n M docs/VERIFIED_PATRONS_SOURCES.md\n M docs/audit_batches/INDEX.md\n M index.html\n M js/app.js\n M js/i18n.js\n M scripts/requirements.txt\n?? DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? data/curation/tasks.json\n?? docs/agent_prompts/01_S00_START.md\n?? docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/agent_prompts/04_S03_PILOT.md\n?? docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/agent_prompts/09_S04D_BIP.md\n?? docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/agent_prompts/11_S06_GIS.md\n?? docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/agent_prompts/13_RECENZENT.md\n?? docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00/REPORT.md\n?? docs/audits/runs/run_2026-10-07_s00/baseline.json\n?? docs/audits/runs/run_2026-10-07_s00/extended_checks.json\n?? docs/audits/runs/run_2026-10-07_s00/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00/git_state.json\n?? docs/audits/runs/run_2026-10-07_s00/retention_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00/review_s00.md\n?? docs/audits/runs/run_2026-10-07_s00/risk_queue.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot.zip\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/.gitignore\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/README.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/assets/patrons/dietla.jpg\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/assets/patrons/florianska.jpg\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/assets/patrons/lema.jpg\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/assets/patrons/slowackiego.png\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/assets/patrons/szymborskiej.jpg\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/cracoscope.png\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/css/drk_reader.css\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/css/style.css\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/cache_bip_full.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/cache_etymologies.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/cache_patrons.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/cache_supranowicz.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/curation/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_additional_landmarks.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_border.geojson\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_boundary.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_districts.geojson\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_expansions.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_landmarks.geojson\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_street_names.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/krakow_streets.geojson\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_0.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_1.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_10.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_11.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_2.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_3.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_4.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_5.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_6.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_7.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_8.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/osm_chunks/chunk_9.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/bakowski_dzielnice/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/estreicher_1873/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/grabowski_1866/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/tomkowicz_1926/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/catalog.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/dekomunizacja_1991.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/drk_1880.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/drk_1912.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/drk_1926_1933.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/okupacja_1940_1941.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/podgorze_1917.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/prl_1951_1955.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/sources/rozszerzenie_1973_1975.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/street_translations_lexicon.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/streets_classified.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/streets_sample.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/uchwaly_bip.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/data/uchwaly_bip_enriched.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/PIPELINE_AGENT_SPEC.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/VERIFIED_PATRONS_SOURCES.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/01_S00_START.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/04_S03_PILOT.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/09_S04D_BIP.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/11_S06_GIS.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/13_RECENZENT.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/INDEX.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_01.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_02.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_03.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_04.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_05.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_06.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_07.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_08.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_09.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_10.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_11.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_12.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_13.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_14.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_15.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_16.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_17.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_18.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_19.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_20.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_21.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_22.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_23.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_24.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_25.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_26.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_27.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_28.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_29.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audit_batches/batch_30.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/drk1912.html\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/index.html\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/app.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/drk_page.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/i18n.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/location.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/search.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/js/sources_hub.js\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/add_multilingual_streets.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/audit_plan_baseline.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/audit_snapshot_and_retention.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/check_images.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/check_szymborska.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/compile_landmarks_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/download_precise_osm.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/enrich_sample_streets.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/enrich_translations.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/extract_pdf_justifications.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_all_krakow_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_krakow_boundary.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_landmarks_osm.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_szewska_kwiatowa.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_szymborska_direct.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fetch_test.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/filter_krakow_official.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/filter_streets_strictly_by_polygon.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/find_osm_names.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/find_rcin_id.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fix_all_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/fix_real_wiki_images.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/generate_batch_19.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/generate_batch_23.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/generate_batches_29_30.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/merge_sample_with_master.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/01_classify_streets.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/02_fetch_wikidata_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/02b_resolve_missing_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/03_generate_etymologies.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/03b_parse_supranowicz_rcin.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/04_scrape_bip_full.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/05_merge_all_data.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/06_validate_dataset.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/07_prepare_publication_tags.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/08_sync_batches_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/09_clean_resolutions_and_notes.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/10_link_drk_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/build_batch_12.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/build_drk_1912_source.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/check_act_mismatches.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/djvubzzdec.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/pipeline/update_historical_acts.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/requirements.txt\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/scrape_bip_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/test_etap4_verification.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/test_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/test_quadrant.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/update_rich_metadata.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/scripts/update_streets_data.py\n?? docs/audits/runs/run_2026-10-07_s00/snapshot/sources.html\n?? docs/audits/runs/run_2026-10-07_s00/snapshot_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00/snapshot_verify.json\n?? docs/audits/runs/run_2026-10-07_s00/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/REPORT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/baseline.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/extended_checks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00_r02/git_state.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/retention_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/risk_queue.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot.zip\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/.gitignore\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/README.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/assets/patrons/dietla.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/assets/patrons/florianska.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/assets/patrons/lema.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/assets/patrons/slowackiego.png\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/assets/patrons/szymborskiej.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/cracoscope.png\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/css/drk_reader.css\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/css/style.css\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/cache_bip_full.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/cache_etymologies.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/cache_patrons.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/cache_supranowicz.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/curation/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_additional_landmarks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_border.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_boundary.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_districts.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_expansions.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_landmarks.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_street_names.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/krakow_streets.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_0.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_1.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_10.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_11.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_2.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_3.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_4.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_5.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_6.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_7.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_8.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/osm_chunks/chunk_9.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/bakowski_dzielnice/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/estreicher_1873/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/grabowski_1866/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/tomkowicz_1926/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/catalog.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/dekomunizacja_1991.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/drk_1880.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/drk_1912.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/drk_1926_1933.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/okupacja_1940_1941.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/podgorze_1917.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/prl_1951_1955.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/sources/rozszerzenie_1973_1975.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/street_translations_lexicon.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/streets_classified.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/streets_sample.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/uchwaly_bip.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/data/uchwaly_bip_enriched.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/PIPELINE_AGENT_SPEC.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/VERIFIED_PATRONS_SOURCES.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/01_S00_START.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/04_S03_PILOT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/09_S04D_BIP.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/11_S06_GIS.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/13_RECENZENT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/INDEX.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_01.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_02.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_03.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_04.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_05.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_07.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_08.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_09.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_10.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_11.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_12.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_13.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_14.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_15.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_16.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_17.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_18.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_19.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_20.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_21.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_22.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_23.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_24.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_25.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_26.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_27.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_28.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_29.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audit_batches/batch_30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/docs/audits/tasks/S00/review.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/drk1912.html\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/index.html\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/app.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/drk_page.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/i18n.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/location.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/search.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/js/sources_hub.js\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/add_multilingual_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/audit_plan_baseline.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/audit_snapshot_and_retention.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/check_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/check_szymborska.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/compile_landmarks_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/download_precise_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/enrich_sample_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/enrich_translations.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/extract_pdf_justifications.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_all_krakow_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_krakow_boundary.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_landmarks_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_szewska_kwiatowa.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_szymborska_direct.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fetch_test.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/filter_krakow_official.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/filter_streets_strictly_by_polygon.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/find_osm_names.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/find_rcin_id.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fix_all_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/fix_real_wiki_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/generate_batch_19.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/generate_batch_23.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/generate_batches_29_30.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/merge_sample_with_master.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/01_classify_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/02_fetch_wikidata_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/02b_resolve_missing_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/03_generate_etymologies.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/03b_parse_supranowicz_rcin.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/04_scrape_bip_full.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/05_merge_all_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/06_validate_dataset.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/07_prepare_publication_tags.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/08_sync_batches_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/09_clean_resolutions_and_notes.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/10_link_drk_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/build_batch_12.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/build_drk_1912_source.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/check_act_mismatches.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/djvubzzdec.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/pipeline/update_historical_acts.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/requirements.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/scrape_bip_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/test_etap4_verification.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/test_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/test_quadrant.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/update_rich_metadata.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/scripts/update_streets_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot/sources.html\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/snapshot_verify.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02/validation_env_check.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/REPORT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/baseline.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/extended_checks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/git_state.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/retention_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/risk_queue.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot.zip\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/.gitignore\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/README.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/assets/patrons/dietla.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/assets/patrons/florianska.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/assets/patrons/lema.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/assets/patrons/slowackiego.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/assets/patrons/szymborskiej.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/cracoscope.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/css/drk_reader.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/css/style.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/cache_bip_full.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/cache_etymologies.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/cache_patrons.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/cache_supranowicz.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/curation/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_additional_landmarks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_border.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_boundary.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_districts.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_expansions.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_landmarks.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_street_names.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/krakow_streets.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_0.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_1.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_10.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_11.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_2.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_3.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_4.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_5.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_6.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_7.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_8.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/osm_chunks/chunk_9.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/bakowski_dzielnice/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/estreicher_1873/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/grabowski_1866/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/tomkowicz_1926/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/catalog.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/dekomunizacja_1991.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/drk_1880.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/drk_1912.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/drk_1926_1933.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/okupacja_1940_1941.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/podgorze_1917.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/prl_1951_1955.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/sources/rozszerzenie_1973_1975.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/street_translations_lexicon.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/streets_classified.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/streets_sample.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/uchwaly_bip.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/data/uchwaly_bip_enriched.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/PIPELINE_AGENT_SPEC.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/VERIFIED_PATRONS_SOURCES.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/01_S00_START.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/04_S03_PILOT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/09_S04D_BIP.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/11_S06_GIS.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/13_RECENZENT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/INDEX.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_01.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_02.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_03.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_04.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_05.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_07.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_08.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_09.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_10.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_11.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_12.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_13.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_14.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_15.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_16.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_17.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_18.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_19.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_20.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_21.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_22.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_23.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_24.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_25.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_26.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_27.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_28.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_29.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audit_batches/batch_30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/docs/audits/tasks/S00/review.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/drk1912.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/index.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/app.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/drk_page.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/i18n.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/location.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/search.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/js/sources_hub.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/add_multilingual_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/audit_plan_baseline.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/audit_snapshot_and_retention.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/check_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/check_szymborska.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/compile_landmarks_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/download_precise_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/enrich_sample_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/enrich_translations.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/extract_pdf_justifications.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_all_krakow_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_krakow_boundary.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_landmarks_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_szewska_kwiatowa.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_szymborska_direct.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fetch_test.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/filter_krakow_official.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/filter_streets_strictly_by_polygon.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/find_osm_names.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/find_rcin_id.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fix_all_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/fix_real_wiki_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/generate_batch_19.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/generate_batch_23.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/generate_batches_29_30.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/merge_sample_with_master.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/01_classify_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/02_fetch_wikidata_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/02b_resolve_missing_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/03_generate_etymologies.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/03b_parse_supranowicz_rcin.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/04_scrape_bip_full.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/05_merge_all_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/06_validate_dataset.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/07_prepare_publication_tags.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/08_sync_batches_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/09_clean_resolutions_and_notes.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/10_link_drk_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/build_batch_12.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/build_drk_1912_source.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/check_act_mismatches.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/djvubzzdec.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/pipeline/update_historical_acts.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/requirements.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/scrape_bip_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/test_etap4_verification.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/test_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/test_quadrant.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/update_rich_metadata.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/scripts/update_streets_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot/sources.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/snapshot_verify.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_completed_draft/validation_env_check.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_failed_attempt/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/REPORT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/baseline.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/extended_checks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/git_state.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/retention_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/risk_queue.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot.zip\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/.gitignore\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/README.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/assets/patrons/dietla.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/assets/patrons/florianska.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/assets/patrons/lema.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/assets/patrons/slowackiego.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/assets/patrons/szymborskiej.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/cracoscope.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/css/drk_reader.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/css/style.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/cache_bip_full.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/cache_etymologies.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/cache_patrons.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/cache_supranowicz.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/curation/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_additional_landmarks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_border.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_boundary.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_districts.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_expansions.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_landmarks.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_street_names.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/krakow_streets.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_0.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_1.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_10.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_11.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_2.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_3.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_4.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_5.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_6.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_7.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_8.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/osm_chunks/chunk_9.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/bakowski_dzielnice/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/estreicher_1873/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/grabowski_1866/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/tomkowicz_1926/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/catalog.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/dekomunizacja_1991.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/drk_1880.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/drk_1912.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/drk_1926_1933.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/okupacja_1940_1941.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/podgorze_1917.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/prl_1951_1955.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/sources/rozszerzenie_1973_1975.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/street_translations_lexicon.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/streets_classified.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/streets_sample.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/uchwaly_bip.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/data/uchwaly_bip_enriched.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/PIPELINE_AGENT_SPEC.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/VERIFIED_PATRONS_SOURCES.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/01_S00_START.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/04_S03_PILOT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/09_S04D_BIP.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/11_S06_GIS.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/13_RECENZENT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/INDEX.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_01.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_02.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_03.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_04.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_05.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_07.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_08.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_09.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_10.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_11.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_12.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_13.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_14.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_15.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_16.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_17.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_18.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_19.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_20.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_21.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_22.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_23.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_24.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_25.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_26.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_27.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_28.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_29.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audit_batches/batch_30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/docs/audits/tasks/S00/review.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/drk1912.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/index.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/app.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/drk_page.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/i18n.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/location.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/search.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/js/sources_hub.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/add_multilingual_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/audit_plan_baseline.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/audit_snapshot_and_retention.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/check_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/check_szymborska.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/compile_landmarks_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/download_precise_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/enrich_sample_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/enrich_translations.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/extract_pdf_justifications.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_all_krakow_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_krakow_boundary.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_landmarks_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_szewska_kwiatowa.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_szymborska_direct.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fetch_test.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/filter_krakow_official.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/filter_streets_strictly_by_polygon.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/find_osm_names.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/find_rcin_id.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fix_all_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/fix_real_wiki_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/generate_batch_19.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/generate_batch_23.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/generate_batches_29_30.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/merge_sample_with_master.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/01_classify_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/02_fetch_wikidata_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/02b_resolve_missing_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/03_generate_etymologies.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/03b_parse_supranowicz_rcin.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/04_scrape_bip_full.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/05_merge_all_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/06_validate_dataset.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/07_prepare_publication_tags.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/08_sync_batches_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/09_clean_resolutions_and_notes.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/10_link_drk_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/build_batch_12.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/build_drk_1912_source.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/check_act_mismatches.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/djvubzzdec.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/pipeline/update_historical_acts.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/requirements.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/scrape_bip_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/test_etap4_verification.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/test_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/test_quadrant.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/update_rich_metadata.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/scripts/update_streets_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot/sources.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/snapshot_verify.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_preexisting_draft/validation_env_check.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/REPORT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/baseline.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/extended_checks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/git_diff.patch\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/git_state.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/retention_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/risk_queue.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot.zip\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/.gitignore\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/PLAN_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/PROMPTY_DO_WKLEJENIA_SANITYZACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/PROMPTY_SANITYZACJI_I_MERYTORYKI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/README.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/assets/patrons/dietla.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/assets/patrons/florianska.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/assets/patrons/lema.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/assets/patrons/slowackiego.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/assets/patrons/szymborskiej.jpg\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/cracoscope.png\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/css/drk_reader.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/css/style.css\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/cache_bip_full.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/cache_etymologies.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/cache_patrons.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/cache_supranowicz.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/curation/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_additional_landmarks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_border.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_boundary.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_districts.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_expansions.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_landmarks.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_street_names.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/krakow_streets.geojson\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_0.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_1.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_10.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_11.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_2.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_3.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_4.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_5.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_6.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_7.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_8.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/osm_chunks/chunk_9.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/bakowski_dzielnice/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/estreicher_1873/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/grabowski_1866/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/tomkowicz_1926/metadata.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/catalog.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/dekomunizacja_1991.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/drk_1880.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/drk_1912.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/drk_1926_1933.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/okupacja_1940_1941.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/podgorze_1917.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/prl_1951_1955.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/sources/rozszerzenie_1973_1975.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/street_translations_lexicon.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/streets_classified.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/streets_sample.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/uchwaly_bip.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/data/uchwaly_bip_enriched.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/PIPELINE_AGENT_SPEC.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/VERIFIED_PATRONS_SOURCES.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/01_S00_START.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/02_S01_FRONTEND.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/03_S02_PIPELINE.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/04_S03_PILOT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/05_S03_MIGRACJA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/06_S04A_KORPUSY.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/07_S04B_TOMKOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/08_S04C_SUPRANOWICZ.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/09_S04D_BIP.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/10_S05_MERYTORYKA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/11_S06_GIS.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/12_S07_TLUMACZENIA.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/13_RECENZENT.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/14_KOORDYNATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/15_S08_INTEGRATOR.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/16_S08_AUDIT30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/agent_prompts/16_S08_AUDYT_CALOSCI.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/INDEX.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_01.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_02.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_03.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_04.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_05.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_07.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_08.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_09.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_10.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_11.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_12.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_13.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_14.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_15.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_16.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_17.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_18.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_19.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_20.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_21.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_22.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_23.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_24.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_25.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_26.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_27.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_28.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_29.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audit_batches/batch_30.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/docs/audits/tasks/S00/review.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/drk1912.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/index.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/app.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/drk_page.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/i18n.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/location.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/search.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/js/sources_hub.js\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/add_multilingual_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/audit_plan_baseline.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/audit_snapshot_and_retention.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/check_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/check_szymborska.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/compile_landmarks_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/download_precise_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/enrich_sample_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/enrich_translations.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/extract_pdf_justifications.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_all_krakow_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_krakow_boundary.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_landmarks_osm.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_szewska_kwiatowa.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_szymborska_direct.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fetch_test.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/filter_krakow_official.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/filter_streets_strictly_by_polygon.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/find_osm_names.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/find_rcin_id.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fix_all_geometries.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/fix_real_wiki_images.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/generate_batch_19.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/generate_batch_23.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/generate_batches_29_30.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/merge_sample_with_master.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/01_classify_streets.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/02_fetch_wikidata_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/02b_resolve_missing_patrons.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/03_generate_etymologies.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/03b_parse_supranowicz_rcin.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/04_scrape_bip_full.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/05_merge_all_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/06_validate_dataset.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/07_prepare_publication_tags.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/08_sync_batches_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/09_clean_resolutions_and_notes.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/10_link_drk_to_geojson.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/build_batch_12.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/build_drk_1912_source.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/check_act_mismatches.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/djvubzzdec.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/pipeline/update_historical_acts.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/requirements.txt\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/scrape_bip_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/test_etap4_verification.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/test_osm_krakow.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/test_quadrant.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/update_rich_metadata.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/scripts/update_streets_data.py\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot/sources.html\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot_manifest.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/snapshot_verify.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/tasks.json\n?? docs/audits/runs/run_2026-10-07_s00_r02_ready_draft/validation_env_check.json\n?? docs/audits/sanityzacja_baseline_2026-10-06.json\n?? docs/audits/tasks/S00/review.json\n?? scripts/audit_plan_baseline.py\n?? scripts/audit_snapshot_and_retention.py\n",
+    "diff_stat": " css/style.css                         |   6 ++\n data/krakow_additional_landmarks.json |  10 --\n data/krakow_landmarks.geojson         |  69 --------------\n docs/PIPELINE_AGENT_SPEC.md           |   5 +\n docs/VERIFIED_PATRONS_SOURCES.md      |   5 +\n docs/audit_batches/INDEX.md           |   5 +\n index.html                            |  62 ++++++++----\n js/app.js                             | 173 ++++++++++++++++++++++++++++++++--\n js/i18n.js                            |  27 ++++--\n scripts/requirements.txt              |   6 ++\n 10 files changed, 257 insertions(+), 111 deletions(-)\n"
+  },
+  "reviewed_artifacts_sha256": {
+    "PLAN_SANITYZACJI_I_MERYTORYKI.md": "d3fd326ff8985b5a96c1bb7079179100abdd47ae150c854885c22eff842e74dd",
+    "data/curation/tasks.json": "2c8c5350f29358e3afa62f1200023143cafc690bc1df0dd58d6c6e2c68ad38c9",
+    "data/krakow_additional_landmarks.json": "0f9a8160322f89583782e456fceabd394e09aa3f78d5000cfdc8902cfbd69e3e",
+    "data/krakow_landmarks.geojson": "d6fdab047f668cfc25e29815a806871d0c43798f953ad86c218f8183c3feeaaf",
+    "data/krakow_streets.geojson": "62a65bb5c3593a7742e818ce8f6e9352db91e1d85660a61f3408a3f36224085c",
+    "docs/agent_prompts/01_S00_START.md": "e384c2267406011960883fdba6e80c6ed80066cc7dbd3876856261ab05899955",
+    "docs/agent_prompts/13_RECENZENT.md": "7eb99f6e6c08f7cf08b0a8a3d018e5d83445f15924f8fc2ff8a3c22c7f302002",
+    "docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md": "b33f575c0beb6ee211647409432e261321530a8b1c79a64e82e9a20bfb734742",
+    "docs/audits/runs/run_2026-10-07_s00_r02/REPORT.md": "6e6ccab80dd0d47c19f48fb9ac79edc10fb05ed8d3f40e46263194dca4847344",
+    "docs/audits/runs/run_2026-10-07_s00_r02/baseline.json": "c8fc0f146feb801fec064d3b0613c6dfbc80a6229f1c3d46faac7d03fae4cb3e",
+    "docs/audits/runs/run_2026-10-07_s00_r02/extended_checks.json": "0e0292c070127d3882bd32f5fd6e5b21093e1e7e919b5ea091561a989815ee14",
+    "docs/audits/runs/run_2026-10-07_s00_r02/git_diff.patch": "eb7294a5ae182c344ae4d3896b40de9e6728fa22dbfbce35556b2de6427acbe9",
+    "docs/audits/runs/run_2026-10-07_s00_r02/git_state.json": "57c76bc24cca4f29ef8f719aa80f7e27f0f67810b1efe01a62bb313dc387eb06",
+    "docs/audits/runs/run_2026-10-07_s00_r02/retention_manifest.json": "bd3a52ca956c085ae569c137eb15bc9602e2c5293917c77ef8e0bd2ce8a3f822",
+    "docs/audits/runs/run_2026-10-07_s00_r02/risk_queue.json": "d664af5d1bd2f06b273e54e929837c7fb2cd3339ddbac040fd0525be48c85858",
+    "docs/audits/runs/run_2026-10-07_s00_r02/snapshot.zip": "873d81702fb8a20f74dcd6c3354bc1986f8d90a004a87c47b2b8aa0aceba3d22",
+    "docs/audits/runs/run_2026-10-07_s00_r02/snapshot_manifest.json": "63485f575f386c04657c4bcaf1b677b48b650701860700768b365fc2028c454e",
+    "docs/audits/runs/run_2026-10-07_s00_r02/snapshot_verify.json": "f2b35c4a309035b39e4db0cd6fc399a60577b3684dced2391837df621cfea7c7",
+    "docs/audits/runs/run_2026-10-07_s00_r02/tasks.json": "2c8c5350f29358e3afa62f1200023143cafc690bc1df0dd58d6c6e2c68ad38c9",
+    "docs/audits/runs/run_2026-10-07_s00_r02/validation_env_check.json": "2988bdcf704b237c1881f40482afdd7779858d3dd8d3023a51ad6cce9e3b9c21",
+    "scripts/add_multilingual_streets.py": "351ba9d4ba5b3e527aef5e89bcc26736e8efeca5589818e03919ccecf2a77c7a",
+    "scripts/audit_plan_baseline.py": "fc1099b56d108481e692ccbf6b2a582c1c83cf13d63538e1c22e401f30c49263",
+    "scripts/audit_snapshot_and_retention.py": "aefe389b3a6c8130925de9d464879f8a5938b05fbe59e7030b615e3decad64fe",
+    "scripts/check_images.py": "c8ebd1df135b1e44d4544c1ee25b64789cba64da0eb90025d4b2613ea019d0a0",
+    "scripts/check_szymborska.py": "3c1e4dff7ebf74322b247a339befd0ba10e7f63dbaf5407d95f71d69a2aebbfa",
+    "scripts/compile_landmarks_geojson.py": "ddf6f6827c2f2e960f137b8bd2ee9856524d03a93c07b45fd280659e4a599fc6",
+    "scripts/download_precise_osm.py": "ef1de4e60b1cfeafe7d695d9db025645e3db3573b2eaf083c0bc7cfc9694ddd1",
+    "scripts/enrich_sample_streets.py": "966b06e466655be7ba6b2a7649998e76b05ee4e048501521fed02e2798b9322a",
+    "scripts/enrich_translations.py": "86055b3d4fd19bab2627c37c9789ea15612f037018e1740de7ea1f07fa252db8",
+    "scripts/extract_pdf_justifications.py": "443eb0281949214849dc75fab64f37636aefb7964c0f5dd8419d461bd363e4ee",
+    "scripts/fetch_all_krakow_geometries.py": "15ce0871c7acff81fa79c41358cad67e5ffa21df3d08520a8a866f929a838a11",
+    "scripts/fetch_krakow_boundary.py": "c593d558b5967b8c720a345ea3bbc0dc356cf99f9abaa43048f3b0801e92ace9",
+    "scripts/fetch_landmarks_osm.py": "0cd2b0de88b5c18a861cc057f47ca2c0dff57e7e4f98618c432a9e172fe08dca",
+    "scripts/fetch_osm_krakow.py": "1022b3ddbb5db66a0e57433af67d1ec8621f2ec9d72eae894001197c35119bdf",
+    "scripts/fetch_szewska_kwiatowa.py": "ea42e89cc5f6ce6694dc3a45d1a74e14eadcdd5858e5dc21086047f0b759342b",
+    "scripts/fetch_szymborska_direct.py": "20b164065e5d282c05d120d76d4fc72f55b8f3fb002b920c515f2ef5504640f3",
+    "scripts/fetch_test.py": "3a81900453fc398cb78ac3dadd3abca0f8159ba0f62addcd4e9be02d8223b64e",
+    "scripts/filter_krakow_official.py": "dddf0109c41fb672f709bb86f08886cba449500a6a4487ab1972e3cef60854cf",
+    "scripts/filter_streets_strictly_by_polygon.py": "a7209e594c30f86de0b00ff8bb47c454a579c28bede47ce1a6cd12c8e9ef5e8f",
+    "scripts/find_osm_names.py": "34c2cc491b612f22a5326d4e5c8c84673f4acc2c925f992e426f21efea879527",
+    "scripts/find_rcin_id.py": "a13c9b2aea381735f828dac2d9cb532c9dc4ffd19c05ca56861d47d9dd6c72b9",
+    "scripts/fix_all_geometries.py": "f12ed6e199fb342c8a3752387ee60059ad7bee65d8ae87fa0af4f94d6a08a4aa",
+    "scripts/fix_real_wiki_images.py": "e24c2941d3847a35f233a1c8d37976f37610ced509a05f451b910b7107ff011f",
+    "scripts/generate_batch_19.py": "f86c96584d9324b76d8b62a3588e1c1507e8de2dda865f563a351ba06352f1aa",
+    "scripts/generate_batch_23.py": "dd31b7e784fafbd8e9070d04baaf82de4c9b76d0af96bbe7c04e96ced889e1f9",
+    "scripts/generate_batches_29_30.py": "f0087ea6f7c522db093d557c64c80b6d0c55bc12a2506f64e583606050d1895c",
+    "scripts/merge_sample_with_master.py": "3e8c2179d44509e25cfa4da44b69e451a94e0177e00f49e9a8df016f484f7721",
+    "scripts/pipeline/01_classify_streets.py": "a1997f74ec0cece89eeb9e15e5ed95ef58e956c5888462accba76e4681afa004",
+    "scripts/pipeline/02_fetch_wikidata_patrons.py": "d44c6aa60fddb8d91724f50ffc3463418089c7f28f1e2b1db1a3810478c2937b",
+    "scripts/pipeline/02b_resolve_missing_patrons.py": "da797bde33df77e843fc30f8631cc155ff733074b546212d1ba38d1122cdd3c8",
+    "scripts/pipeline/03_generate_etymologies.py": "1cbbd2b1d7448204157d931263b56637fbedd6dd98378f6611e411ae2b3dde23",
+    "scripts/pipeline/03b_parse_supranowicz_rcin.py": "5e0d7615ce4d3aa26259cd71f1f4dc0e382d532ee90025afa5fd22c097813e93",
+    "scripts/pipeline/04_scrape_bip_full.py": "bbea84bee8be44631bb2b69cd430897f3a9b5287de2072279e587179b00bc23e",
+    "scripts/pipeline/05_merge_all_data.py": "5844224d9506b3738e91431edcc2ca205d5cb83887f18e1ac168f3e0845ec604",
+    "scripts/pipeline/06_validate_dataset.py": "0e60c326968cdfb8462cfdff35f6eb27f4fbb3106692cc2a0931be4449a5b217",
+    "scripts/pipeline/07_prepare_publication_tags.py": "1960f72e5efefd81bb0136368119862c0583af82072e79939339e8cf32cbe4ac",
+    "scripts/pipeline/08_sync_batches_to_geojson.py": "d84a7d5f8777ea976bedd8170e684d97d386a51300552022d3addb58a26152a6",
+    "scripts/pipeline/09_clean_resolutions_and_notes.py": "c714cb7d5275d1694d0e959e83094a6fe53f8d043ca2055a689bd3dee9f49af8",
+    "scripts/pipeline/10_link_drk_to_geojson.py": "e4769535469cfdc45d403e776c10d214ce95683e55892474fff2a919f452103e",
+    "scripts/pipeline/build_batch_12.py": "497f2ee702a509d1ce40001eef3aade6c69c459348a2ceb1056a5f4f65c528d3",
+    "scripts/pipeline/build_drk_1912_source.py": "a3e2e87c1a6fecb2d2550a2d7e7f7376ca98467d8005eb18d73ef052e06b25cb",
+    "scripts/pipeline/check_act_mismatches.py": "4690280cc74e70cfb39b193e2ac0da4efdaf37c70aaec3589c4a341c17068beb",
+    "scripts/pipeline/djvubzzdec.py": "0ebf84c60b2d1b607d6bb1aeab3b213be489aeee23ac89ac60c78cda564bf610",
+    "scripts/pipeline/update_historical_acts.py": "98d129e7cf8507311aad8b84a005f2336239160d68c841c23b6cf58af2e9e836",
+    "scripts/requirements.txt": "2dfd4821cd8897521ea1b27a404171166ababbe181c68f92514b3c6faf64ee64",
+    "scripts/scrape_bip_krakow.py": "98fbca0c3c395da91b1286b29ad90af34a2c8b8f318b39e1a5a4b9250d29ed07",
+    "scripts/scratch_audit_check.py": "ae9e8b524c400d34cba0d61abff2b62a497830657cb5f0ca96e9e5f44f56b299",
+    "scripts/test_etap4_verification.py": "a725d821e283c65e3e44b46a21bd3d6580883a350e70d3e823db4672da892f07",
+    "scripts/test_osm_krakow.py": "f9103e51f92b0ae503c6704cc6590315c2f2bcd80397ce9d1d1e8abc16fe0418",
+    "scripts/test_quadrant.py": "fb03ec21bdaf4b679f2e4c4bcf0c5dd38e37e85986d75e5ca89b260ba67c7aba",
+    "scripts/update_rich_metadata.py": "baecae5ee693181d439eb6d57d96de152d22febc0441e3c4c5f53ec22444d1b5",
+    "scripts/update_streets_data.py": "056a9c873e8918c0537528ca98bfd05ea93124074d6aba87846dca7dbc311062"
+  },
+  "snapshot_manifest_file_hashes": {
+    ".gitignore": "0fc755887474b29b5566888ab4b0561de9e4cbf63da694fb1e2d09376b66e676",
+    "DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md": "350e386991e2523c2393b2b0074973b5d7ae2c369902ed7dd5d548da2191bb03",
+    "PLAN_SANITYZACJI_I_MERYTORYKI.md": "d3fd326ff8985b5a96c1bb7079179100abdd47ae150c854885c22eff842e74dd",
+    "PROMPTY_DO_WKLEJENIA_SANITYZACJA.md": "f878abdaedffec8f16aefa8fb4805a059fb5b93dfb6dbbc80bcea931659f291a",
+    "PROMPTY_SANITYZACJI_I_MERYTORYKI.md": "472822d56b752b3eabeeedb1dd049197267506f2e000c60f5b64b85b7b29abe7",
+    "README.md": "92efc84efbed28780f3c2b45714c960701e50e7c13dadb068a7257a60a8fdb93",
+    "assets/patrons/dietla.jpg": "1e64e59570e961c0044700c4c079b8a136f14778e07b4eef6b69ded01302e1f3",
+    "assets/patrons/florianska.jpg": "86007c6bf230d1d91fb6e414b5d13a274853eac34261981638181457a01e76d9",
+    "assets/patrons/lema.jpg": "69e59c254cd1d335569b4971c6821f77bc2e7d39f0ffda2847720f97230174d0",
+    "assets/patrons/slowackiego.png": "b27aa0708b40274844f1ac65fa9ae8e86b0aa7e89ec93a799ac48a7e09612926",
+    "assets/patrons/szymborskiej.jpg": "c38641f7d08028708de154a47738b4b3ece2900066c8122f12fd5256ef338cac",
+    "cracoscope.png": "7cb50ef2a67157c04db89690d2ea15d0064388d210584d2c7c476797b820537d",
+    "css/drk_reader.css": "8703d56d9edff5439643a4d98285658b0492bbf2601bfc6c420303c63f5be756",
+    "css/style.css": "36ce1d26fee0bac1c9b76e2b0212596d750ad686765b11f2bbddd997188ec201",
+    "data/cache_bip_full.json": "09e8e1dd5684410b6e03a04f84bb318c24a2ad0d6c90193cac75f02ad58120e1",
+    "data/cache_etymologies.json": "237a3339338df3a231705fbea54f05b1d18392990e2fe893e6511875f4013544",
+    "data/cache_patrons.json": "2f9354f97569b2d4694ca85bf042c09ed43164719416d280df1fcdd8391906e6",
+    "data/cache_supranowicz.json": "6fce5f72d3626c3d16d12db5d52b44c98b08fffbd47380499a6703ec7da73123",
+    "data/curation/tasks.json": "2c8c5350f29358e3afa62f1200023143cafc690bc1df0dd58d6c6e2c68ad38c9",
+    "data/krakow_additional_landmarks.json": "0f9a8160322f89583782e456fceabd394e09aa3f78d5000cfdc8902cfbd69e3e",
+    "data/krakow_border.geojson": "0cb92bde6bee08e6e60d337c74f2070d586c3635e93d3ff408847ba0538d7a50",
+    "data/krakow_boundary.json": "47436f11112ccd1d1576606cdf5f5d794fc9f6971f3c41975794fce27cfc2d6f",
+    "data/krakow_districts.geojson": "5ac8cfe8ff1cdf2fccd9d6b287a191139348f22f65e94b0c2a0c6ab5fa8e6a79",
+    "data/krakow_expansions.json": "df435448a646af2c8688a3ca4149d9659d57a8351f1bf97fc7330819ba315255",
+    "data/krakow_landmarks.geojson": "d6fdab047f668cfc25e29815a806871d0c43798f953ad86c218f8183c3feeaaf",
+    "data/krakow_street_names.json": "7f6ba3e767457cb279e87d61a5ef66bd03ebc7cab5c6e619b5aa43a1d9206c40",
+    "data/krakow_streets.geojson": "62a65bb5c3593a7742e818ce8f6e9352db91e1d85660a61f3408a3f36224085c",
+    "data/osm_chunks/chunk_0.json": "f6f5aa43aa8f250d612476db5000d9ef647db9807f473aa8c8f99535f5009cec",
+    "data/osm_chunks/chunk_1.json": "5f2239a5c2513041ad5401d6ce419f5443d0a7b6ffa43eab2bf6f227a8c5ba7a",
+    "data/osm_chunks/chunk_10.json": "4b67b7d5240269a8d1ad65e72269d70ed14ded8840d842b8bb184430abafe290",
+    "data/osm_chunks/chunk_11.json": "34efcd1d2150900a2d9febddbcf83e3ff153432ce7b1558bfac8bc86722a1c78",
+    "data/osm_chunks/chunk_2.json": "6448382dd6067c031c7b204ce57e055dd7fff4431ff2882807177f8d37439047",
+    "data/osm_chunks/chunk_3.json": "783268b4da0bbaea44fdd9c0429c797575ec333bdd206d1731e0e242d5b4d3c3",
+    "data/osm_chunks/chunk_4.json": "4b4740ac0ea41a577efc7da949d4fb1a9df1d328a406034edc272db8fd1ca268",
+    "data/osm_chunks/chunk_5.json": "4a494719c8588002c97cce51ae2fb412165859f3598320f9caeea5149aa815ef",
+    "data/osm_chunks/chunk_6.json": "2ea2059a8b1bde51c6efb4dd60a91582be036982660f8c1fc346c0f7b7339b36",
+    "data/osm_chunks/chunk_7.json": "3bb4e59ab4a4cdde24d9097e2884a617278dea1930803f6ddb03084820dc56a2",
+    "data/osm_chunks/chunk_8.json": "3182f7bbbc1470deb7f259960461650e48504e4cee7becfeea57186c42b52276",
+    "data/osm_chunks/chunk_9.json": "2022daf983f7fc35fccf0b5883a012d810b589e8a6cf118f8717c2d85079e640",
+    "data/raw_sources/bakowski_dzielnice/dzielnice_i_przedmiescia_raw.txt": "0343f18cfe90f628bd5493a1b63dbbe12a196cac4127ef5ff2ac83473824fd17",
+    "data/raw_sources/bakowski_dzielnice/metadata.json": "5e9f8c2b5eab46e31eddd2d152d4659cabf63d57daececaf09e81b7a69307c0e",
+    "data/raw_sources/estreicher_1873/metadata.json": "c8b31a677a70e6ffc195f2905cb274ce6631160ff50b1320a1effacaaec33af5",
+    "data/raw_sources/estreicher_1873/przewodnik_po_krakowie_raw.txt": "43667f9abf32fdbcf901a92a2fceafd88a9319c1482e237c346c983b6769d30b",
+    "data/raw_sources/grabowski_1866/krakow_i_jego_okolice_raw.txt": "b0814e3da2fb6fc967c0e0365963d6a616243efa675fbff03a64cb559ccc4d0f",
+    "data/raw_sources/grabowski_1866/metadata.json": "848e59b9a79ff3c1525298cbdd2a1ecadf674e08324f41a9fbda11906efee59b",
+    "data/raw_sources/tomkowicz_1926/metadata.json": "57a39fdfd742c11c25b9b8b27ab62da71375ffeceb834c1a800f5585a4040989",
+    "data/raw_sources/tomkowicz_1926/ulice_i_place_krakowa_raw.txt": "9408c313409f439734dae9e22b073fa176ff6c87c5e6e3b4eb1e866bd50efbcd",
+    "data/sources/catalog.json": "b99c2d62c71f47aae580a0a95ac2b0681451bd9ed0a4ad4fc0904c2795f30aa0",
+    "data/sources/dekomunizacja_1991.json": "6a26095a39b11ead4483631e7603fad04de9d9ed46068a0ae93f0b8da58001e2",
+    "data/sources/drk_1880.json": "cc4b9b311ebb5cfdc2fb77685abd787e7cbd57e8e394275bbb709e2362cdc138",
+    "data/sources/drk_1912.json": "1d9c42836458f8f6db9e71522a40f36b3d9665d05dd7394b23e9e7b8e001fc0a",
+    "data/sources/drk_1926_1933.json": "f1d6ac004271acdb9e6f1a5326c1db6f377228f4516e408d05efe1849c12bc57",
+    "data/sources/okupacja_1940_1941.json": "993e7340e0b27114f6ed6f39e95372e51e1b156d3d9dd8c7a50a303971fe0322",
+    "data/sources/podgorze_1917.json": "428a992afe0ba49a58d29ed9c6147bce351bdc5917e9a2d463e35e7739090e56",
+    "data/sources/prl_1951_1955.json": "711c9a7e2da90b53913ad4e0f687819198702a8e7e3ed847bcdcabd697b7ea61",
+    "data/sources/rozszerzenie_1973_1975.json": "ff236383fcdd5c9909dacf7d3cf07756cd27be13ec73a6f80eff0d1b5f5bd6a6",
+    "data/street_translations_lexicon.json": "e36a1382201e863eed6f1b8b5a10dd98b7ff18f56a1cbcbb102459f9ea819042",
+    "data/streets_classified.json": "62e1099213db5790a8a4ce1eb3d7f3a28c7598b9e4a5edceb549f6a1dd6ae0b9",
+    "data/streets_sample.json": "f1422b4f2e5b0f4308c523b252d229dc1e0f992e4019748572ad78fe0260265a",
+    "data/uchwaly_bip.json": "634a54e01aaa19cfe6e6a2623cf3bd707e7ff275772d48479ebbb088372f8d50",
+    "data/uchwaly_bip_enriched.json": "f49c2b5e445237d364f4fa74bfe4a67586d95799c97d07d2ce9176cc4c315253",
+    "docs/PIPELINE_AGENT_SPEC.md": "f12c33f5ca2504238f6f8a64308abd6decdac264058a52e5efd64f449fdd6b74",
+    "docs/VERIFIED_PATRONS_SOURCES.md": "3f49ec827296710c376d3e44cb70776eb724562403d1fbae45c2dc297cf81471",
+    "docs/agent_prompts/01_S00_START.md": "e384c2267406011960883fdba6e80c6ed80066cc7dbd3876856261ab05899955",
+    "docs/agent_prompts/02_S01_FRONTEND.md": "310597aadd95018a1f48e030b22420b5967f1c5f5a4911e48abf82b8baabdb17",
+    "docs/agent_prompts/03_S02_PIPELINE.md": "179001548af0b71ed811a10bc30d45f7622887e84ae7616f75b272af192ec0a8",
+    "docs/agent_prompts/04_S03_PILOT.md": "ab4a7a9d61f79d4ad0be7ef3f80f349d6c91ebb4b40e39b79b8a93121b7126bc",
+    "docs/agent_prompts/05_S03_MIGRACJA.md": "3ada740a956d700b27b9e72c9a43fb07897bbcfe1fed85d0854ef8c5897b82a6",
+    "docs/agent_prompts/06_S04A_KORPUSY.md": "02a6d9474783244ec854d8463c724077e139d1c3421be35701c26fcaddba5f30",
+    "docs/agent_prompts/07_S04B_TOMKOWICZ.md": "707f17115c335abb79626037fc0a71d1cba622d263c1088eae0bb61d5734180f",
+    "docs/agent_prompts/08_S04C_SUPRANOWICZ.md": "6cd7a90d49cb7bfc2c90b75f16f7f8f0f4584fddbbc82cc7c91c8c66128053a6",
+    "docs/agent_prompts/09_S04D_BIP.md": "4e75eb476cc38c90ab3bece7ac5b53b9d92793c97eb08c2702e6656ced547b56",
+    "docs/agent_prompts/10_S05_MERYTORYKA.md": "02ffad0ec80c084b264fffab900417c010ce2806a18807d95e83cbfe0bf0cdfe",
+    "docs/agent_prompts/11_S06_GIS.md": "4d3aa3d5f8b0f656cf09b6569efb00354cda99c508a591d6bf56e46ffee2b686",
+    "docs/agent_prompts/12_S07_TLUMACZENIA.md": "52c43b1a711d530568fb1aea3c0848b8d62059cf28b57c3ee373350eee614b06",
+    "docs/agent_prompts/13_RECENZENT.md": "7eb99f6e6c08f7cf08b0a8a3d018e5d83445f15924f8fc2ff8a3c22c7f302002",
+    "docs/agent_prompts/14_KOORDYNATOR.md": "93cd3bec2bf8559b40ffae0d6874c63b6a769ff0a8652d712e3b456f3a491d23",
+    "docs/agent_prompts/15_S08_INTEGRATOR.md": "29ac3230cc76182a4bd9c4109aa76428c65b60753b6ae5f0dbc78c257fbea612",
+    "docs/agent_prompts/16_S08_AUDIT30.md": "df69dfc37ae782de8f21f0aeef4e6a7f41ccf42febdfc7a2ad1b7906caa63bbf",
+    "docs/agent_prompts/16_S08_AUDYT_CALOSCI.md": "fd05e733ede318d960f6532750851e92e6e9dc8610da9b124ee56f2d6eab2639",
+    "docs/audit_batches/INDEX.md": "830d2ee3e2ea5d53c59a1b38851b788b7b76eee6aaa5a5e20181c8a24e66d7e1",
+    "docs/audit_batches/batch_01.md": "4d4ded98f91615723c89ccacdcbd8d50b3abf4f163c32bb11e695c1dae440a2f",
+    "docs/audit_batches/batch_02.md": "73f26ad8204e1a81fff0c37a2cf841611fc861a1e9577431deff32053dd1f964",
+    "docs/audit_batches/batch_03.md": "4aec8b7227c811fd6cb9a5f1a8fb5466cc23596872e2a2e2fb17c7efda0e1eff",
+    "docs/audit_batches/batch_04.md": "5605aba0e2b5e58d9d22734046cd31d44f2bbcaa47822257c1fda843d625103b",
+    "docs/audit_batches/batch_05.md": "9c3a9e178db6acba04d76cf42e6d337f60c586e12e30cac9c8a26b5a8ea0f6bc",
+    "docs/audit_batches/batch_06.md": "7346b870fe9e9f29a527dfaf3d7a54415b43133051db1ca1be5d4215374c06da",
+    "docs/audit_batches/batch_07.md": "a3a0e30ad6568392bf621ace4d3f9173bbc96d15b5915d838e3f371030b0e710",
+    "docs/audit_batches/batch_08.md": "fa67a9391bd2c2ba58ad1cae0893e0f3dad253df722607cd47382cb0ab1c4156",
+    "docs/audit_batches/batch_09.md": "1e83c293c48f1c0405fec028f24a01d7c6e17f0d3c2fa4786e4f53be0d0fb384",
+    "docs/audit_batches/batch_10.md": "bf05f90bb6201a0fc39261e93ff0fed5eceb6155f4c1e1eedd496e3591053aa1",
+    "docs/audit_batches/batch_11.md": "112aa0a3941fd385d3107742040afad87bb9e1e96df9d00e8a91c0af8086f221",
+    "docs/audit_batches/batch_12.md": "c4bcc09b9c86d61bd21c7d2f543725c05a80f7a045fa03501574a24e4a2bd581",
+    "docs/audit_batches/batch_13.md": "3dcb31d364abe43bc0159612b70a452e133730456ba0735347a465ee34447a8b",
+    "docs/audit_batches/batch_14.md": "4f6dc7cde0e27665e366dfe58d15d6a3c035913825158e89db247fce93d46ca4",
+    "docs/audit_batches/batch_15.md": "872f66505977463e47820c2930fabf5154f20df73bf739625ad66ed70ea58d1d",
+    "docs/audit_batches/batch_16.md": "e1b84b1b55711574b15e78a8204dc22de971828d9d4f7c050c0bca6ca127c477",
+    "docs/audit_batches/batch_17.md": "0b2b2969f2943ee265b4b97bee3275b052ebdbf714097922d88d01f5c86eb2fe",
+    "docs/audit_batches/batch_18.md": "2a93d04256fe947d94ba7675194b70a528510d92ed7514e42f245cbf9c262c19",
+    "docs/audit_batches/batch_19.md": "20b3f5a6046e76d2bc38a3e467f44944988a038da24cc7bada9ca35272fdf359",
+    "docs/audit_batches/batch_20.md": "dfc2a43bc9c18731bb40c2be919846ccc2bc91d59ddf0f72c10ab43292d1eedd",
+    "docs/audit_batches/batch_21.md": "34db53d6445310737c33421613240af7a49dbbfb62d71f30b8ec479a733db65b",
+    "docs/audit_batches/batch_22.md": "b0807e7972e1d1891bf1bc3ef5e99506fdc32c733bfcaa88a91cd1149f6d7d0c",
+    "docs/audit_batches/batch_23.md": "472acfac5aabf2ef93179937f0317538b41ae4b0c981f4ebde753868fb04a7da",
+    "docs/audit_batches/batch_24.md": "4d346c60db2978323000ec53a22b25f163185bfb821a8e780bcd9440a4c4e67e",
+    "docs/audit_batches/batch_25.md": "f2582fb2b72629af8b4479e76a6b428bc362d016043d6399b730d9e298adac2f",
+    "docs/audit_batches/batch_26.md": "482631bc34ecffc35f466f3c60622f4d60111e6635ed9b8622fd6e95a55d3b8e",
+    "docs/audit_batches/batch_27.md": "84ac125886a329de0520b6ffd28f9ce3a9f77bcdb8cede374fed1f57b2544ba2",
+    "docs/audit_batches/batch_28.md": "5680d2377faf66d581812f1a8e6818ca534b4618e0064d4ab44d98f5c5ac156c",
+    "docs/audit_batches/batch_29.md": "53877e92cd8eb3646a735326664782081350e523ff1193c85ee7ac51ad0b0e1e",
+    "docs/audit_batches/batch_30.md": "2e180c981476bace0c578cfa9d266992b0344976ffae193795407e09bfac81d1",
+    "docs/audits/PLAN_SANITYZACJI_I_MERYTORYKI_przed_przegladem.md": "692834b6a0dd605dc7736244978adf292b7b6b187d4e27ca6792daca804bfd69",
+    "docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md": "b33f575c0beb6ee211647409432e261321530a8b1c79a64e82e9a20bfb734742",
+    "docs/audits/sanityzacja_baseline_2026-10-06.json": "c8fc0f146feb801fec064d3b0613c6dfbc80a6229f1c3d46faac7d03fae4cb3e",
+    "docs/audits/tasks/S00/review.json": "e9574afb45832f708ade29a0f45bf0b935b0f6b8ed6fdcdd17fd59ee988efb39",
+    "drk1912.html": "b225f0b9c9a4c4f6a72053d28aff0da82fe56537ffacd649eab4eaa9c3552354",
+    "index.html": "f2d17a75dbaa71ba276f2683ee303f17227f991fe96e92c8883dd5983ed00ca5",
+    "js/app.js": "4985f7c4c395e2ecb54e77dad86629e490641c0cabbf2c2c4170505d2e4e8b16",
+    "js/drk_page.js": "34a8bd83f732ca10d7969d0b9f45c22d0646a22cd028272b00f7eba67215b42b",
+    "js/i18n.js": "d9744dc82c377361bc54596f892dec284dad30439510fa49d4f7649497a245ef",
+    "js/location.js": "8f36bc7ed517ad8e74357e336683f9507ecffb742e93ea0185412c09423026c7",
+    "js/search.js": "f56a491563c72b80bd72186bb6e498c143dfe0b1ec95b04b283a1c9d1d0917d0",
+    "js/sources_hub.js": "dccc58d9a3a38b632c0484a72649dad763e87c0c8e56460942f75f965d76cabe",
+    "scripts/add_multilingual_streets.py": "351ba9d4ba5b3e527aef5e89bcc26736e8efeca5589818e03919ccecf2a77c7a",
+    "scripts/audit_plan_baseline.py": "fc1099b56d108481e692ccbf6b2a582c1c83cf13d63538e1c22e401f30c49263",
+    "scripts/audit_snapshot_and_retention.py": "aefe389b3a6c8130925de9d464879f8a5938b05fbe59e7030b615e3decad64fe",
+    "scripts/check_images.py": "c8ebd1df135b1e44d4544c1ee25b64789cba64da0eb90025d4b2613ea019d0a0",
+    "scripts/check_szymborska.py": "3c1e4dff7ebf74322b247a339befd0ba10e7f63dbaf5407d95f71d69a2aebbfa",
+    "scripts/compile_landmarks_geojson.py": "ddf6f6827c2f2e960f137b8bd2ee9856524d03a93c07b45fd280659e4a599fc6",
+    "scripts/download_precise_osm.py": "ef1de4e60b1cfeafe7d695d9db025645e3db3573b2eaf083c0bc7cfc9694ddd1",
+    "scripts/enrich_sample_streets.py": "966b06e466655be7ba6b2a7649998e76b05ee4e048501521fed02e2798b9322a",
+    "scripts/enrich_translations.py": "86055b3d4fd19bab2627c37c9789ea15612f037018e1740de7ea1f07fa252db8",
+    "scripts/extract_pdf_justifications.py": "443eb0281949214849dc75fab64f37636aefb7964c0f5dd8419d461bd363e4ee",
+    "scripts/fetch_all_krakow_geometries.py": "15ce0871c7acff81fa79c41358cad67e5ffa21df3d08520a8a866f929a838a11",
+    "scripts/fetch_krakow_boundary.py": "c593d558b5967b8c720a345ea3bbc0dc356cf99f9abaa43048f3b0801e92ace9",
+    "scripts/fetch_landmarks_osm.py": "0cd2b0de88b5c18a861cc057f47ca2c0dff57e7e4f98618c432a9e172fe08dca",
+    "scripts/fetch_osm_krakow.py": "1022b3ddbb5db66a0e57433af67d1ec8621f2ec9d72eae894001197c35119bdf",
+    "scripts/fetch_szewska_kwiatowa.py": "ea42e89cc5f6ce6694dc3a45d1a74e14eadcdd5858e5dc21086047f0b759342b",
+    "scripts/fetch_szymborska_direct.py": "20b164065e5d282c05d120d76d4fc72f55b8f3fb002b920c515f2ef5504640f3",
+    "scripts/fetch_test.py": "3a81900453fc398cb78ac3dadd3abca0f8159ba0f62addcd4e9be02d8223b64e",
+    "scripts/filter_krakow_official.py": "dddf0109c41fb672f709bb86f08886cba449500a6a4487ab1972e3cef60854cf",
+    "scripts/filter_streets_strictly_by_polygon.py": "a7209e594c30f86de0b00ff8bb47c454a579c28bede47ce1a6cd12c8e9ef5e8f",
+    "scripts/find_osm_names.py": "34c2cc491b612f22a5326d4e5c8c84673f4acc2c925f992e426f21efea879527",
+    "scripts/find_rcin_id.py": "a13c9b2aea381735f828dac2d9cb532c9dc4ffd19c05ca56861d47d9dd6c72b9",
+    "scripts/fix_all_geometries.py": "f12ed6e199fb342c8a3752387ee60059ad7bee65d8ae87fa0af4f94d6a08a4aa",
+    "scripts/fix_real_wiki_images.py": "e24c2941d3847a35f233a1c8d37976f37610ced509a05f451b910b7107ff011f",
+    "scripts/generate_batch_19.py": "f86c96584d9324b76d8b62a3588e1c1507e8de2dda865f563a351ba06352f1aa",
+    "scripts/generate_batch_23.py": "dd31b7e784fafbd8e9070d04baaf82de4c9b76d0af96bbe7c04e96ced889e1f9",
+    "scripts/generate_batches_29_30.py": "f0087ea6f7c522db093d557c64c80b6d0c55bc12a2506f64e583606050d1895c",
+    "scripts/merge_sample_with_master.py": "3e8c2179d44509e25cfa4da44b69e451a94e0177e00f49e9a8df016f484f7721",
+    "scripts/pipeline/01_classify_streets.py": "a1997f74ec0cece89eeb9e15e5ed95ef58e956c5888462accba76e4681afa004",
+    "scripts/pipeline/02_fetch_wikidata_patrons.py": "d44c6aa60fddb8d91724f50ffc3463418089c7f28f1e2b1db1a3810478c2937b",
+    "scripts/pipeline/02b_resolve_missing_patrons.py": "da797bde33df77e843fc30f8631cc155ff733074b546212d1ba38d1122cdd3c8",
+    "scripts/pipeline/03_generate_etymologies.py": "1cbbd2b1d7448204157d931263b56637fbedd6dd98378f6611e411ae2b3dde23",
+    "scripts/pipeline/03b_parse_supranowicz_rcin.py": "5e0d7615ce4d3aa26259cd71f1f4dc0e382d532ee90025afa5fd22c097813e93",
+    "scripts/pipeline/04_scrape_bip_full.py": "bbea84bee8be44631bb2b69cd430897f3a9b5287de2072279e587179b00bc23e",
+    "scripts/pipeline/05_merge_all_data.py": "5844224d9506b3738e91431edcc2ca205d5cb83887f18e1ac168f3e0845ec604",
+    "scripts/pipeline/06_validate_dataset.py": "0e60c326968cdfb8462cfdff35f6eb27f4fbb3106692cc2a0931be4449a5b217",
+    "scripts/pipeline/07_prepare_publication_tags.py": "1960f72e5efefd81bb0136368119862c0583af82072e79939339e8cf32cbe4ac",
+    "scripts/pipeline/08_sync_batches_to_geojson.py": "d84a7d5f8777ea976bedd8170e684d97d386a51300552022d3addb58a26152a6",
+    "scripts/pipeline/09_clean_resolutions_and_notes.py": "c714cb7d5275d1694d0e959e83094a6fe53f8d043ca2055a689bd3dee9f49af8",
+    "scripts/pipeline/10_link_drk_to_geojson.py": "e4769535469cfdc45d403e776c10d214ce95683e55892474fff2a919f452103e",
+    "scripts/pipeline/build_batch_12.py": "497f2ee702a509d1ce40001eef3aade6c69c459348a2ceb1056a5f4f65c528d3",
+    "scripts/pipeline/build_drk_1912_source.py": "a3e2e87c1a6fecb2d2550a2d7e7f7376ca98467d8005eb18d73ef052e06b25cb",
+    "scripts/pipeline/check_act_mismatches.py": "4690280cc74e70cfb39b193e2ac0da4efdaf37c70aaec3589c4a341c17068beb",
+    "scripts/pipeline/djvubzzdec.py": "0ebf84c60b2d1b607d6bb1aeab3b213be489aeee23ac89ac60c78cda564bf610",
+    "scripts/pipeline/update_historical_acts.py": "98d129e7cf8507311aad8b84a005f2336239160d68c841c23b6cf58af2e9e836",
+    "scripts/requirements.txt": "2dfd4821cd8897521ea1b27a404171166ababbe181c68f92514b3c6faf64ee64",
+    "scripts/scrape_bip_krakow.py": "98fbca0c3c395da91b1286b29ad90af34a2c8b8f318b39e1a5a4b9250d29ed07",
+    "scripts/test_etap4_verification.py": "a725d821e283c65e3e44b46a21bd3d6580883a350e70d3e823db4672da892f07",
+    "scripts/test_osm_krakow.py": "f9103e51f92b0ae503c6704cc6590315c2f2bcd80397ce9d1d1e8abc16fe0418",
+    "scripts/test_quadrant.py": "fb03ec21bdaf4b679f2e4c4bcf0c5dd38e37e85986d75e5ca89b260ba67c7aba",
+    "scripts/update_rich_metadata.py": "baecae5ee693181d439eb6d57d96de152d22febc0441e3c4c5f53ec22444d1b5",
+    "scripts/update_streets_data.py": "056a9c873e8918c0537528ca98bfd05ea93124074d6aba87846dca7dbc311062",
+    "sources.html": "db2fbb050c062aa0de4a69bdb720fbda40360ce58e79bb000e0dffc0ea72dc83"
+  },
+  "snapshot_verification": {
+    "unique_manifest_paths": true,
+    "file_count": 175,
+    "declared_count": 175,
+    "total_bytes": 32842191,
+    "declared_bytes": 32842191,
+    "zip_hash_match": true,
+    "zip_bytes_match": true,
+    "unsafe_paths": [],
+    "duplicate_names": [],
+    "missing": [],
+    "extra": [],
+    "crc_error": null,
+    "snapshot_tree": {
+      "checked": 175,
+      "matched": 175,
+      "mismatches": [],
+      "extra_files": []
+    },
+    "restored_zip": {
+      "checked": 175,
+      "matched": 175,
+      "mismatches": [],
+      "extra_files": []
+    },
+    "working_tree": {
+      "checked": 175,
+      "matched": 175,
+      "mismatches": []
+    }
+  },
+  "omissions": {
+    "tracked_omitted": [],
+    "untracked_omitted_outside_runs": [],
+    "undeclared_omitted_outside_runs": []
+  },
+  "patch_check": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": "<stdin>:208: trailing whitespace.\n        \nwarning: 1 line adds whitespace errors.\n",
+    "matches_current_diff": true
+  },
+  "content_verification": {
+    "streets": {
+      "checked": 2763,
+      "unique_ids": 2763,
+      "input_count": 2763,
+      "missing": [],
+      "extra": [],
+      "mismatches": []
+    },
+    "landmarks": {
+      "checked": 150,
+      "unique_ids": 150,
+      "input_count": 150,
+      "missing": [],
+      "extra": [],
+      "mismatches": []
+    },
+    "additional": {
+      "rows_checked": 150,
+      "unique_ids": 150,
+      "missing_links": [],
+      "mismatches": []
+    },
+    "groups": {
+      "bridges": 25,
+      "estates": 77,
+      "parks": 48
+    },
+    "tasks": {
+      "count": 148,
+      "declared_count": 148,
+      "unique_ids": 148,
+      "unknown_dependencies": [],
+      "cycles": [],
+      "input_hash_mismatches": [],
+      "missing_required_cards": [],
+      "audit_count": 59,
+      "audit_reviews_count": 59,
+      "not_ready_audits": 59,
+      "nonempty_audit_entity_keys": [],
+      "audits_missing_staging_requirements": [],
+      "release_gates": [
+        "G-RETENTION",
+        "G-AUDIT-ALL",
+        "G-RELEASE"
+      ],
+      "release_dependencies": [
+        "G-RETENTION-AUDIT",
+        "G-AUDIT-ALL-CHECK"
+      ],
+      "tasks_copies_equal": true
+    },
+    "extended_matches": true,
+    "extended_different_keys": [],
+    "negative_inventory": {
+      "dangerous_urls": 1,
+      "i18n": {
+        "streets_missing": {},
+        "landmarks_missing": {
+          "full_name_not_dict": 1,
+          "full_name_pl_missing": 1,
+          "full_name_en_missing": 1,
+          "full_name_de_missing": 1,
+          "category_not_dict": 1,
+          "category_pl_missing": 1,
+          "category_en_missing": 1,
+          "category_de_missing": 1,
+          "district_not_dict": 1,
+          "district_pl_missing": 1,
+          "district_en_missing": 1,
+          "district_de_missing": 1,
+          "etymology_de_missing": 1,
+          "summary_not_dict": 1,
+          "summary_pl_missing": 1,
+          "summary_en_missing": 1,
+          "summary_de_missing": 1
+        },
+        "literal_meaning_stats": {
+          "total_streets_with_literal_meaning": 0,
+          "streets_with_literal_missing_de": 0,
+          "non_person_streets_without_de": 0,
+          "first_failing_example": null
+        }
+      }
+    },
+    "existing_run_guard": [
+      {
+        "case": "empty_existing",
+        "refused": true,
+        "error": "Katalog runu C:\\Users\\Slwstr\\AppData\\Local\\Temp\\cracoscope_review_s00_r02_d1f_8i8f\\empty_existing już istnieje. Odmowa nadpisania lub ponownego użycia identyfikatora!",
+        "sentinel_unchanged": true
+      },
+      {
+        "case": "nonempty_existing",
+        "refused": true,
+        "error": "Katalog runu C:\\Users\\Slwstr\\AppData\\Local\\Temp\\cracoscope_review_s00_r02_d1f_8i8f\\nonempty_existing już istnieje. Odmowa nadpisania lub ponownego użycia identyfikatora!",
+        "sentinel_unchanged": true
+      }
+    ],
+    "baseline": {
+      "exit": 0,
+      "matches_run": true,
+      "matches_earlier": true
+    }
+  },
+  "environment_verification": {
+    "imports": {
+      "exit": 0,
+      "stdout": "{\"interpreter\": \"C:\\\\Users\\\\Slwstr\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe\", \"version\": \"3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]\", \"modules\": {\"shapely\": {\"installed\": false, \"error\": \"No module named 'shapely'\"}, \"pypdf\": {\"installed\": true, \"version\": \"6.10.0\", \"file\": \"C:\\\\Users\\\\Slwstr\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\Lib\\\\site-packages\\\\pypdf\\\\__init__.py\"}, \"requests\": {\"installed\": false, \"error\": \"No module named 'requests'\"}, \"bs4\": {\"installed\": false, \"error\": \"No module named 'bs4'\"}, \"tqdm\": {\"installed\": false, \"error\": \"No module named 'tqdm'\"}}}\n",
+      "stderr": ""
+    },
+    "scripts": {
+      "06_validate_dataset": {
+        "exit": 1,
+        "matches_author_exit": true,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\Slwstr\\Desktop\\ulice_krakowa\\scripts\\pipeline\\06_validate_dataset.py\", line 19, in <module>\n    from shapely.geometry import shape\nModuleNotFoundError: No module named 'shapely'\n"
+      },
+      "test_etap4_verification": {
+        "exit": 1,
+        "matches_author_exit": true,
+        "stdout": "\n[GeoJSON Size] 6.23 MB (Limit: 6.50 MB)\n\n[Lexicon Entries] 967 curated entries\n\n[Etymologies Cache] 1848 streets cached\n\n[Zero Hallucinations] Unexpected patron entries on non-sample streets: 0\n\n[Trilingual Etymologies] Features with complete (pl, en, de) etymology: 2763 / 2763\n",
+        "stderr": "...F..\n======================================================================\nFAIL: test_04_master_geojson_literal_meanings_coverage (scripts.test_etap4_verification.TestEtap4Verification.test_04_master_geojson_literal_meanings_coverage)\nMaster GeoJSON must have at least 1,000 non-person streets with literal meanings (spec target).\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Slwstr\\Desktop\\ulice_krakowa\\scripts\\test_etap4_verification.py\", line 76, in test_04_master_geojson_literal_meanings_coverage\n    self.assertIn('de', lit)\nAssertionError: 'de' not found in {'en': 'July 28, 1943 Commemorative Street'}\n\n----------------------------------------------------------------------\nRan 6 tests in 0.541s\n\nFAILED (failures=1)\n"
+      }
+    },
+    "modules_match_author": true,
+    "python_version_match_author": true
+  },
+  "additional_tests": {
+    "missing_master_writer": {
+      "script": "scripts/fetch_osm_krakow.py",
+      "default_output_line": 106,
+      "write_line": 114,
+      "default_target": "data/krakow_streets.geojson",
+      "in_mutator_inventory": false,
+      "in_S02_allowed_paths": false,
+      "default_target_literal_present": true
+    },
+    "negative_snapshot": {
+      "one_changed_byte": {
+        "status": "FAIL",
+        "tree_mismatches": 1,
+        "working_input_mismatches": 1,
+        "zip_matches": 175
+      },
+      "missing_file": {
+        "detected": true,
+        "exception_type": "FileNotFoundError",
+        "note": "Brak pliku przerywa kontrolę bez PASS."
+      },
+      "extra_file": {
+        "status": "FAIL",
+        "tree_extras": [
+          "review_unexpected_file.txt"
+        ]
+      }
+    },
+    "report_hashes": {
+      "data/krakow_streets.geojson": {
+        "matches": true,
+        "actual": "62a65bb5c3593a7742e818ce8f6e9352db91e1d85660a61f3408a3f36224085c"
+      },
+      "data/krakow_landmarks.geojson": {
+        "matches": true,
+        "actual": "d6fdab047f668cfc25e29815a806871d0c43798f953ad86c218f8183c3feeaaf"
+      },
+      "data/krakow_additional_landmarks.json": {
+        "matches": true,
+        "actual": "0f9a8160322f89583782e456fceabd394e09aa3f78d5000cfdc8902cfbd69e3e"
+      },
+      "scripts/audit_snapshot_and_retention.py": {
+        "matches": true,
+        "actual": "aefe389b3a6c8130925de9d464879f8a5938b05fbe59e7030b615e3decad64fe"
+      },
+      "scripts/requirements.txt": {
+        "matches": true,
+        "actual": "2dfd4821cd8897521ea1b27a404171166ababbe181c68f92514b3c6faf64ee64"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/git_diff.patch": {
+        "matches": true,
+        "actual": "eb7294a5ae182c344ae4d3896b40de9e6728fa22dbfbce35556b2de6427acbe9"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/baseline.json": {
+        "matches": true,
+        "actual": "c8fc0f146feb801fec064d3b0613c6dfbc80a6229f1c3d46faac7d03fae4cb3e"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/retention_manifest.json": {
+        "matches": true,
+        "actual": "bd3a52ca956c085ae569c137eb15bc9602e2c5293917c77ef8e0bd2ce8a3f822"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/extended_checks.json": {
+        "matches": true,
+        "actual": "0e0292c070127d3882bd32f5fd6e5b21093e1e7e919b5ea091561a989815ee14"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/risk_queue.json": {
+        "matches": true,
+        "actual": "d664af5d1bd2f06b273e54e929837c7fb2cd3339ddbac040fd0525be48c85858"
+      },
+      "docs/audits/runs/run_2026-10-07_s00_r02/validation_env_check.json": {
+        "matches": true,
+        "actual": "2988bdcf704b237c1881f40482afdd7779858d3dd8d3023a51ad6cce9e3b9c21"
+      }
+    },
+    "negative_retention": {
+      "same_count": true,
+      "missing": [
+        "landmarks:most_debnicki"
+      ],
+      "extra": [
+        "landmarks:review_equal_count_substitution"
+      ]
+    }
+  },
+  "previous_finding_decisions": [
+    {
+      "finding_id": "S00-R01",
+      "decision": "accepted",
+      "resolution": "Binarna łata zgadza się z rzeczywistym git diff; git apply --check na izolowanym HEAD kończy się kodem 0."
+    },
+    {
+      "finding_id": "S00-R02",
+      "decision": "accepted",
+      "resolution": "175/175 plików zgodnych z manifestem w ZIP, drzewie i working tree. Wszystkie trzy tasks.json identyczne. Generator odmawia pracy na istniejącym pustym i niepustym runie. Poprzedni run zachowany."
+    },
+    {
+      "finding_id": "S00-R03",
+      "decision": "accepted",
+      "resolution": "148 unikalnych kart, brak cykli/nieznanych zależności; S05/S07 i recenzje istnieją. 59 partii oraz 59 recenzji; każda partia wymaga odebranych danych/GIS/tłumaczeń tego samego zakresu. RELEASE-FINAL wymaga G-RETENTION, G-AUDIT-ALL i G-RELEASE."
+    },
+    {
+      "finding_id": "S00-R04",
+      "decision": "accepted",
+      "resolution": "Uzgodniono paczki, testy, rejestry i wskazane wcześniejsze mutatory w zakresach S01/S02; hash raportu REV-S00 jest niepusty i poprawny. Pominięcie nowo potwierdzonego fetch_osm_krakow rozliczono jako pozostałą część R06."
+    },
+    {
+      "finding_id": "S00-R05",
+      "decision": "accepted",
+      "resolution": "Importy i oba testy rzeczywiście odtworzono w zapisanym interpreterze; moduły i wersja Pythona zgadzają się z logiem. Brak Shapely oraz failure test_04 są jawnie stanem wejściowym, bez deklaracji PASS. S00 wymaga rozpoznania tych braków; nie zaliczono niewykonanej walidacji GIS."
+    },
+    {
+      "finding_id": "S00-R06",
+      "decision": "needs_changes",
+      "resolution": "Poprawiono URL/i18n i większość inwentaryzacji, lecz brakuje fetch_osm_krakow.py domyślnie zapisującego master i jego przydziału do izolacji w S02. Wymaganie wszystkich mechanizmów zapisu nie jest spełnione."
+    },
+    {
+      "finding_id": "S00-R07",
+      "decision": "accepted",
+      "resolution": "Sprawdzono wszystkie 2763 pełne geometrie ulic, części, punkty, first_point i bbox oraz 150 punktów landmarków. Zero rozbieżności współrzędnych/hashy/nazw/ID/grup/powiązań."
+    },
+    {
+      "finding_id": "S00-R08",
+      "decision": "accepted",
+      "resolution": "Skorygowano lokalizator 1599 braków de w masterze, siedmiu cytatów bez stron w pięciu korpusach i trzech wskazanych odwołań landmarków bez width. Sygnały ID/PDF oddzielono od ustaleń historycznych. Wycofano samodzielne zatwierdzenie G-BASE."
+    }
+  ],
+  "blocking_findings": [
+    {
+      "id": "S00-R06",
+      "revision_finding_id": "S00-R06-R02",
+      "priority": "P1",
+      "blocking": true,
+      "decision": "needs_changes",
+      "title": "Pozostały domyślny zapis mastera poza inwentaryzacją i zakresem S02",
+      "locations": [
+        {
+          "file": "scripts/fetch_osm_krakow.py",
+          "line": 106,
+          "claim": "parser.add_argument(\"--output\""
+        },
+        {
+          "file": "scripts/fetch_osm_krakow.py",
+          "line": 114,
+          "claim": "with open(args.output, \"w\""
+        },
+        {
+          "file": "scripts/audit_snapshot_and_retention.py",
+          "line": 651,
+          "claim": "mutating_scripts = ["
+        },
+        {
+          "file": "data/curation/tasks.json",
+          "line": 168,
+          "claim": "\"task_id\": \"S02\""
+        },
+        {
+          "file": "docs/audits/runs/run_2026-10-07_s00_r02/REPORT.md",
+          "line": 71,
+          "claim": "28 skryptów/punktów zapisu"
+        }
+      ],
+      "observation": "scripts/fetch_osm_krakow.py:106 definiuje domyślne --output=data/krakow_streets.geojson; w :114 otwiera tę ścieżkę w trybie w, a w :115 zapisuje pobrany GeoJSON. Skryptu nie ma w mutating_scripts_audit.scripts (28 pozycji), a karta S02 nie dopuszcza jego zmiany. Występuje co najmniej dziewiąty bezpośredni writer mastera ulic, poza ośmioma deklarowanymi w raporcie i risk_queue. Ponowne uruchomienie tego starego fetchera może nadpisać dane, dlatego nie można uznać pełnej inwentaryzacji wszystkich zapisów za odebraną.",
+      "evidence": {
+        "script": "scripts/fetch_osm_krakow.py",
+        "default_output_line": 106,
+        "write_line": 114,
+        "default_target": "data/krakow_streets.geojson",
+        "in_mutator_inventory": false,
+        "in_S02_allowed_paths": false,
+        "default_target_literal_present": true
+      },
+      "required_change": "W nowym, niezmiennym runie dodać fetch_osm_krakow.py z docelowym plikiem, lokalizatorami i mechanizmem do extended_checks; skorygować liczebności/opis w risk_queue i REPORT; jawnie przydzielić jego późniejszą izolację w karcie S02 (allowed_paths i hash wejścia lub jednoznaczne odwołanie do hasha snapshotu). Sprawdzić pozostałe zapisy, w tym konfigurowalne args.output, aby zamknąć R06 w całości. Nie izolować go teraz, nie uruchamiać fetchera i nie modyfikować mastera/cache/aplikacji.",
+      "acceptance_condition": "Statyczne porównanie wszystkich punktów zapisu master/cache z manifestem mutatorów nie wykazuje dalszych pominięć; karta S02 pokrywa wskazany mechanizm; nowa paczka ma zgodne hashe i niezależny odbiór."
+    }
+  ],
+  "optional_suggestions": [],
+  "checks": [
+    {
+      "gate": "G-BASE",
+      "status": "FAIL",
+      "decision": "needs_changes",
+      "reason": "Jedna pozostała uwaga P1: S00-R06."
+    },
+    {
+      "gate": "SNAPSHOT-RESTORE",
+      "status": "PASS",
+      "checked_files": 175,
+      "reason": "ZIP/tree/working tree zgodne; CRC, zbiór plików i rozmiary poprawne."
+    },
+    {
+      "gate": "GIT-PATCH",
+      "status": "PASS",
+      "reason": "Bajty zgodne z git diff, git apply --check exit 0."
+    },
+    {
+      "gate": "SNAPSHOT-IMMUTABILITY",
+      "status": "PASS",
+      "reason": "Dwa negatywne testy odmowy istniejącego runu; hash starego runu bez zmian."
+    },
+    {
+      "gate": "BASELINE",
+      "status": "PASS",
+      "reason": "Identyczny pełny JSON z runem oraz raportem 2026-10-06."
+    },
+    {
+      "gate": "RETENTION-BASELINE",
+      "status": "PASS",
+      "reason": "Każdy rekord obu GeoJSON i każdy dodatkowy input sprawdzony z geometrią i hashami."
+    },
+    {
+      "gate": "G-RETENTION",
+      "status": "DEFERRED",
+      "reason": "Pełny odbiór po migracji i UI pozostaje zadaniem późniejszego etapu."
+    },
+    {
+      "gate": "TASKS-BOOTSTRAP",
+      "status": "PASS_WITH_SCOPED_FINDING",
+      "reason": "Karty i zależności poprawione; jedyne dodatkowe rozszerzenie izolacji S02 wynika z R06."
+    },
+    {
+      "gate": "ENVIRONMENT-OBSERVATION",
+      "status": "PASS",
+      "reason": "Rzeczywiste importy/logi/kody wyjścia odtworzone, bez fałszywego PASS walidatora."
+    },
+    {
+      "gate": "LEGACY-GIS-VALIDATOR",
+      "status": "NOT_RUN_DEPENDENCY_MISSING",
+      "reason": "Exit 1 na imporcie Shapely; zero asercji. Nazwany stan wejściowy, nie PASS."
+    },
+    {
+      "gate": "LEGACY-ETAP4-TESTS",
+      "status": "FAIL_KNOWN_BASELINE",
+      "reason": "6 testów, 1 failure test_04 w masterze; nie naprawiano danych."
+    },
+    {
+      "gate": "EXTENDED-URL-I18N",
+      "status": "PASS",
+      "reason": "JSON odtwarzalny; syntetyczny javascript: i brak etymology.de landmarku wykryte."
+    },
+    {
+      "gate": "MASTER-CACHE-WRITERS",
+      "status": "FAIL",
+      "reason": "Brak fetch_osm_krakow.py w inwentaryzacji i karcie izolacji."
+    },
+    {
+      "gate": "REPORT-FACTS-HASHES",
+      "status": "PASS_WITH_SCOPED_FINDING",
+      "reason": "Lokalizatory i wpisane hashe poprawne; deklarowana kompletność/count mutatorów wymaga R06."
+    }
+  ],
+  "limitations": [
+    "Walidator GIS nie wykonał asercji z powodu braku Shapely; nie przedstawiono tego jako PASS.",
+    "Nie sprawdzano oryginalnych źródeł historycznych: S00 nie proponuje zmian merytorycznych.",
+    "Pełne G-RETENTION z migracją i UI nie należy do S00.",
+    "Nie uruchamiano mutatorów ani instalacji zależności."
+  ],
+  "required_next_action": "Autor/koordynator przygotowuje nowy run S00 z domknięciem S00-R06. Wcześniejsze siedem uwag pozostaje zamkniętych przy zachowaniu sprawdzonych rozwiązań; po nowym odbiorze koordynator aktualizuje statusy S00/REV-S00. S01/S02 nie są jeszcze przekazane.",
+  "handoff": {
+    "S01_started": false,
+    "S02_started": false,
+    "S00_ready_for_implementation_handoff": false,
+    "integration_performed": false,
+    "publication_performed": false
+  },
+  "preservation": {
+    "preexisting_files_at_entry": 1168,
+    "intentional_existing_file_update": "docs/audits/tasks/S00/review.json",
+    "previous_review_preserved_byte_for_byte_at": "docs/audits/tasks/S00/revisions/run_2026-10-07_s00/review.json",
+    "other_preexisting_files_unchanged": 1167,
+    "written_files": [
+      "docs/audits/tasks/S00/revisions/run_2026-10-07_s00/review.json",
+      "docs/audits/tasks/S00/review.json",
+      "docs/audits/runs/run_2026-10-07_s00_r02/review_s00.md"
+    ]
+  }
+}

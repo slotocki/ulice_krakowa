@@ -1,0 +1,385 @@
+{
+ "batch": "L006",
+ "items": [
+  {
+   "ref": "landmarks:os_ugorek",
+   "decision": "accepted",
+   "reason": "Pakiet nie zawiera żadnego dowodu, a nazwa jest mikrotoponimem nieoczywistym słownikowo, więc none bez tekstu jest właściwe (tak samo rozstrzygnięto ulicę Ugorek)."
+  },
+  {
+   "ref": "landmarks:os_wieczysta",
+   "decision": "accepted",
+   "reason": "Brak dowodów; odczytanie przymiotnika „wieczysta” jest wyłącznie słownikowe, bez twierdzeń o miejscu, a EN/DE i literal są wierne."
+  },
+  {
+   "ref": "landmarks:os_olsza_2",
+   "decision": "corrected",
+   "reason": "Liczebnik „II” wskazuje, że chodzi o powtórzoną nazwę miejsca Olsza, a etykieta pominęła ten człon i sugerowała nazwę wprost od drzewa (category nature, literal bez „II”).",
+   "fixed": {
+    "ref": "landmarks:os_olsza_2",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z nazwy Olsza, zbieżnej z rzeczownikiem „olsza” (olcha, drzewo z rodziny brzozowatych), i liczebnika „II” (drugi).",
+      "en": "The name combines the name Olsza, which matches the noun “olsza” (alder, a tree of the birch family), with the numeral “II” (two).",
+      "de": "Der Name verbindet den Namen Olsza, der mit dem Substantiv „olsza“ (Erle, ein Baum aus der Familie der Birkengewächse) übereinstimmt, mit der Zahl „II“ (zwei)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Alder II",
+     "de": "Erle II"
+    },
+    "events": [],
+    "flags": [
+     "name_only_lexical"
+    ],
+    "note": "Brak dokumentu o pochodzeniu nazwy; odczytano tylko jej brzmienie."
+   }
+  },
+  {
+   "ref": "landmarks:os_oficerskie",
+   "decision": "corrected",
+   "reason": "Literal DE „Offiziers” to urwana forma, która samodzielnie nie istnieje; poprawiono na człon złożenia „Offiziers-”, a apostrof EN na typograficzny; reszta zgodna z dowodem.",
+   "fixed": {
+    "ref": "landmarks:os_oficerskie",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa to przymiotnik „oficerskie” (odnoszący się do oficerów).",
+      "en": "The name is the adjective “oficerskie” (relating to officers).",
+      "de": "Der Name ist das Adjektiv „oficerskie“ (die Offiziere betreffend)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Officers’",
+     "de": "Offiziers-"
+    },
+    "events": [],
+    "flags": [
+     "name_only_lexical",
+     "monograph_xref_not_used"
+    ],
+    "note": "Odsyłacz X1 dotyczy innych ulic (Beliny-Prażmowskiego, Misiołka), nie tego osiedla; nie użyto."
+   }
+  },
+  {
+   "ref": "landmarks:os_krowodrza_gorka",
+   "decision": "accepted",
+   "reason": "Akt z 14 czerwca 1991 r. dotyczy zmiany nazwy tego osiedla, lata 1974–1991 wynikają z W1, jest jedno zdarzenie act_adopted, a tekst nie dopisuje pochodzenia nazwy."
+  },
+  {
+   "ref": "landmarks:os_azory",
+   "decision": "accepted",
+   "reason": "Nazwa jednoznacznie brzmi jak nazwa archipelagu, więc name_only i remote_place są właściwe; EN/DE i literal poprawne."
+  },
+  {
+   "ref": "landmarks:os_witkowice_nowe",
+   "decision": "corrected",
+   "reason": "Tekst pomijał powstanie osiedla (założenie z lat osiemdziesiątych, pierwsze domy z początku lat dziewięćdziesiątych), a odniesienie do Witkowic nie miało cytatu.",
+   "fixed": {
+    "ref": "landmarks:os_witkowice_nowe",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Założenie urbanistyczne osiedla powstało w latach osiemdziesiątych XX w., a pierwsze domy jednorodzinne na początku lat dziewięćdziesiątych. Uchwałą Rady Miasta z 8 kwietnia 1994 r. osiedlu, które dotąd nie miało nazwy, nadano nazwę Osiedle Witkowice Nowe. Nazwa łączy nazwę dzielnicy Witkowice z przymiotnikiem „nowe”.",
+      "en": "The estate was laid out in the eighties of the 20th century, and the first single-family houses followed in the early nineties. By a City Council resolution of 8 April 1994, the estate, which had no name until then, was given the name Osiedle Witkowice Nowe. The name combines the name of the Witkowice district with the adjective “nowe” (new).",
+      "de": "Die städtebauliche Anlage der Siedlung entstand in den achtziger Jahren des 20. Jahrhunderts, die ersten Einfamilienhäuser Anfang der neunziger Jahre. Mit Beschluss des Stadtrats vom 8. April 1994 erhielt die bis dahin namenlose Siedlung den Namen Osiedle Witkowice Nowe. Der Name verbindet den Namen des Stadtteils Witkowice mit dem Adjektiv „nowe“ (neu)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CX/720/94 z dnia 1994-04-08, § 2: Nadaje się następujące nazwy ulicom, osiedlu nie posiadającym dotąd nazw: 1/ Osiedle Witkowice Nowe"
+      },
+      {
+       "id": "W1",
+       "quote": "Założenie urbanistyczne Osiedla powstało w latach osiemdziesiątych, pierwsze domy jednorodzinne powstały na początku lat dziewięćdziesiątych"
+      },
+      {
+       "id": "W1",
+       "quote": "od wschodu ze starą zabudową wiejską dzielnicy Witkowice"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Witkowice Nowe",
+      "precision": "day",
+      "start": "1994-04-08",
+      "end": null,
+      "original_label": "1994-04-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CX/720/94 z dnia 1994-04-08, § 2: Nadaje się następujące nazwy ulicom, osiedlu nie posiadającym dotąd nazw: 1/ Osiedle Witkowice Nowe"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Osiedle Witkowice Nowe",
+      "precision": "range",
+      "start": 1980,
+      "end": 1989,
+      "original_label": "w latach osiemdziesiątych",
+      "ev": {
+       "id": "W1",
+       "quote": "Założenie urbanistyczne Osiedla powstało w latach osiemdziesiątych, pierwsze domy jednorodzinne powstały na początku lat dziewięćdziesiątych"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nadaje nazwę osiedlu bez nazwy; zakres 1980–1989 wynika z opisu W (lata osiemdziesiąte)."
+   }
+  },
+  {
+   "ref": "landmarks:os_gotyk",
+   "decision": "accepted",
+   "reason": "Odczytanie rzeczownika „gotyk” jest słownikowe i poprawne w trzech językach; W2 podaje tylko „po 2000 roku”, czego nie da się uczciwie zapisać jako zdarzenia z rokiem, a W1 dotyczy innego osiedla."
+  },
+  {
+   "ref": "landmarks:os_zabiniec",
+   "decision": "corrected",
+   "reason": "Hasło M1 o ulicy Żabiniec nie dowodzi nazwania osiedla, ale wprost objaśnia sam toponim Żabiniec (dawna nazwa mokrych łąk przy Białusze), więc „nieustalone” było błędne; daty ulicy pozostają pominięte.",
+   "fixed": {
+    "ref": "landmarks:os_zabiniec",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Żabiniec to dawna nazwa mokrych łąk położonych w sąsiedztwie Białuchy.",
+      "en": "Żabiniec is an old name for wet meadows near the Białucha river.",
+      "de": "Żabiniec ist ein alter Name für feuchte Wiesen in der Nähe des Flusses Białucha."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to dawna nazwa mokrych łąk, położonych w sąsiedztwie Białuchy."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "toponym_from_street_entry"
+    ],
+    "note": "M1 to hasło ulicy Żabiniec: użyto tylko objaśnienia toponimu; dat i zdarzeń ulicy nie przeniesiono, brak dokumentu o nazwaniu osiedla."
+   }
+  },
+  {
+   "ref": "landmarks:os_widok",
+   "decision": "corrected",
+   "reason": "Objaśnienie „rozległa perspektywa, otwarty krajobraz” wykraczało poza znaczenie słowa „widok” (echo niepotwierdzonego opisu), a człon Zarzecze z pełnej nazwy pominięto.",
+   "fixed": {
+    "ref": "landmarks:os_widok",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „widok” (to, co widać z danego miejsca). Druga nazwa, Zarzecze, pochodzi od wyrażenia „za rzeką”.",
+      "en": "The name comes from the noun “widok” (view, what can be seen from a given place). The second name, Zarzecze, comes from the phrase “za rzeką” (beyond the river).",
+      "de": "Der Name ist vom Substantiv „widok“ (Aussicht, das, was man von einem Ort aus sieht) abgeleitet. Der zweite Name, Zarzecze, geht auf die Wendung „za rzeką“ (jenseits des Flusses) zurück."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "View",
+     "de": "Aussicht"
+    },
+    "events": [],
+    "flags": [
+     "name_only_lexical",
+     "widok_same_object_possible"
+    ],
+    "note": "Brak dokumentu o nadaniu nazwy; W o osiedlu Bronowice Nowe wspomina roboczą nazwę Widok, może to być ten sam obiekt, ale nie rozstrzygnięto."
+   }
+  },
+  {
+   "ref": "landmarks:os_bronowice_nowe",
+   "decision": "corrected",
+   "reason": "„Roboczo” przetłumaczono na EN jako „informally” (to nazwa robocza, nie potoczna), w DE dodano „zunächst”, a cytat nie obejmował dzielnicy Bronowice.",
+   "fixed": {
+    "ref": "landmarks:os_bronowice_nowe",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa łączy nazwę dzielnicy Bronowice z przymiotnikiem „nowe”. Roboczo osiedle nazwano Widok.",
+      "en": "The name combines the name of the Bronowice district with the adjective “nowe” (new). The working name of the estate was Widok.",
+      "de": "Der Name verbindet den Namen des Stadtteils Bronowice mit dem Adjektiv „nowe“ (neu). Der Arbeitsname der Siedlung lautete Widok."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Bronowice Nowe (nazwane roboczo osiedle Widok) – osiedle w Krakowie wchodzące w skład dzielnicy VI Bronowice, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "widok_same_object_possible"
+    ],
+    "note": "Roboczą nazwę Widok podaje W; nie ustalono daty nadania nazwy Bronowice Nowe."
+   }
+  },
+  {
+   "ref": "landmarks:os_cichy_kacik",
+   "decision": "corrected",
+   "reason": "M1 jest hasłem ulicy, ale wprost mówi o tym osiedlu: powstało w okresie międzywojennym i przejęło nazwę od restauracji Cichy Kącik; autor błędnie odrzucił ten dowód i pominął najważniejszy fakt.",
+   "fixed": {
+    "ref": "landmarks:os_cichy_kacik",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "powstałe w okresie międzywojennym osiedle willowe przejęło tę nazwę od restauracji Cichy Kącik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Osiedle willowe, powstałe w okresie międzywojennym, przejęło nazwę od restauracji Cichy Kącik. Wyrażenie „cichy kącik” oznacza spokojne, ustronne miejsce. W 1956 r. tę samą nazwę otrzymała ulica na terenie osiedla.",
+      "en": "This estate of villas, built in the interwar period, took its name from the restaurant Cichy Kącik. The phrase “cichy kącik” means a quiet, secluded spot. In 1956 a street within the estate was given the same name.",
+      "de": "Die in der Zwischenkriegszeit entstandene Villensiedlung übernahm ihren Namen vom Restaurant Cichy Kącik. Die Wendung „cichy kącik“ bezeichnet einen ruhigen, abgeschiedenen Ort. 1956 erhielt eine Straße auf dem Gebiet der Siedlung denselben Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych, nazwę otrzymała w r. 1956. Jest ona identyczna z nazwą osiedla, na terenie którego się znajduje, zaś powstałe w okresie międzywojennym osiedle willowe przejęło tę nazwę od restauracji Cichy Kącik."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Quiet Corner",
+     "de": "Stille Ecke"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Cichy Kącik",
+      "precision": "range",
+      "start": 1918,
+      "end": 1939,
+      "original_label": "w okresie międzywojennym",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych, nazwę otrzymała w r. 1956. Jest ona identyczna z nazwą osiedla, na terenie którego się znajduje, zaś powstałe w okresie międzywojennym osiedle willowe przejęło tę nazwę od restauracji Cichy Kącik."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "M1 (hasło ulicy) podaje pochodzenie nazwy osiedla; wytyczenie i nazwanie ulicy nie są zdarzeniami osiedla. M2 (ulica Kącik, Podgórze) odrzucono."
+   }
+  },
+  {
+   "ref": "landmarks:os_podwawelskie",
+   "decision": "accepted",
+   "reason": "Przymiotnik jednoznacznie wskazuje na położenie pod Wawelem; tekst jest słownikowy, W1 nie dodaje niczego o nazwie, a EN/DE i literal są poprawne."
+  },
+  {
+   "ref": "landmarks:os_ruczaj_zaborze",
+   "decision": "corrected",
+   "reason": "Nazwa nie jest nieustalona: W1 mówi, że osiedle jest częścią Ruczaju, a oba człony są czytelne słownikowo; brakowało też lat budowy w tekście.",
+   "fixed": {
+    "ref": "landmarks:os_ruczaj_zaborze",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Pierwszy człon nazwy to Ruczaj, nazwa części Krakowa, do której należy osiedle; wyraz „ruczaj” oznacza strumień. Drugi człon, Zaborze, pochodzi od wyrażenia „za borem” (za lasem). Osiedle powstało w latach 1986–1993.",
+      "en": "The first part of the name is Ruczaj, the name of the part of Kraków to which the estate belongs; the word “ruczaj” means a brook. The second part, Zaborze, comes from the phrase “za borem” (beyond the forest). The estate was built in 1986–1993.",
+      "de": "Der erste Namensteil ist Ruczaj, der Name des Teils von Krakau, zu dem die Siedlung gehört; das Wort „ruczaj“ bedeutet Bach. Der zweite Teil, Zaborze, geht auf die Wendung „za borem“ (hinter dem Wald) zurück. Die Siedlung entstand 1986–1993."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Stanowi część Ruczaju administrowaną przez Spółdzielnię Mieszkaniową „Ruczaj-Zaborze”"
+      },
+      {
+       "id": "W1",
+       "quote": "Powstało w latach 1986–1993"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Ruczaj-Zaborze",
+      "precision": "range",
+      "start": 1986,
+      "end": 1993,
+      "original_label": "Powstało w latach 1986–1993",
+      "ev": {
+       "id": "W1",
+       "quote": "Powstało w latach 1986–1993"
+      }
+     }
+    ],
+    "flags": [
+     "name_only_lexical"
+    ],
+    "note": "Związek z Ruczajem z W1; znaczenie członów odczytano z brzmienia, brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_europejskie",
+   "decision": "accepted",
+   "reason": "Przymiotnik od Europy odczytano słownikowo, rok 2002 dotyczy rozpoczęcia budowy tego osiedla według W1, a EN/DE są wierne."
+  }
+ ]
+}

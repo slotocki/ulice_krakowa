@@ -1,0 +1,223 @@
+{
+ "batch": "N005",
+ "items": [
+  {
+   "ref": "streets:boleslawa_smialego",
+   "reason": "Dowody nie mówią o dynastii Piastów; usunięto to i podano lata panowania jako króla z W1.",
+   "fixed": {
+    "ref": "streets:boleslawa_smialego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Bolesław II Szczodry",
+       "birth": 1042,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę, a w latach 1076–1079 król Polski",
+        "en": "Duke, and in 1076–1079 King of Poland",
+        "de": "Herzog, 1076–1079 König von Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław II zwany Szczodrym, bądź Śmiałym (ur. ok. 1042, zm. 2 a. 3 kwietnia 1081 a. 1082) – książę w 1058–1076, następnie król Polski w 1076–1079"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Bolesława II Szczodrego, zwanego także Śmiałym (ok. 1042–1081/1082), księcia, a w latach 1076–1079 króla Polski.",
+      "en": "The name refers to Bolesław II the Generous, also called the Bold (c. 1042–1081/1082), duke and, in 1076–1079, King of Poland.",
+      "de": "Der Name bezieht sich auf Bolesław II. den Freigebigen, auch der Kühne genannt (um 1042–1081/1082), Herzog und 1076–1079 König von Polen."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Zgon w W podany w dwóch wersjach (1081 lub 1082), dlatego death null."
+   }
+  },
+  {
+   "ref": "streets:branicka",
+   "reason": "Informacje o Branicach pochodzą z W1, a etykieta go nie cytowała; dodano cytat.",
+   "fixed": {
+    "ref": "streets:branicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Branic, dawnej wsi, obecnie części Nowej Huty.",
+      "en": "The name is derived from Branice, a former village, now part of Nowa Huta.",
+      "de": "Der Name ist von Branice abgeleitet, einem ehemaligen Dorf, heute Teil von Nowa Huta."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Branice – część Krakowa wchodząca w skład Dzielnicy XVIII Nowa Huta, dawna wieś"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Branice",
+     "de": "Branice"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bronowicka",
+   "reason": "Dopisane hasło „Bronowicka, ulica” podaje kierunek drogi, dawną nazwę Trakt Pruski i nadanie nazwy w 1912 r.; tekst, zdarzenia i basis oparto na nim.",
+   "fixed": {
+    "ref": "streets:bronowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Bronowic Wielkich i Małych, niegdyś wsi, w których kierunku prowadziła ta średniowieczna droga. W XIX w. zwano ją Traktem Pruskim, a pod koniec tego wieku przebudowano na strategiczną drogę forteczną, zamkniętą potem bramą Bronowicką (zbudowaną około 1910 r., zburzoną w okresie międzywojennym). Obecną nazwę ulica otrzymała oficjalnie w 1912 r.",
+      "en": "The name comes from Bronowice Wielkie and Bronowice Małe, once villages, towards which this medieval road led. In the 19th century it was called Trakt Pruski (Prussian Road), and at the end of that century it was rebuilt as a strategic fortress road, later closed off by the Bronowice Gate (built around 1910 and demolished in the interwar period). The street officially received its present name in 1912.",
+      "de": "Der Name geht auf Bronowice Wielkie und Bronowice Małe zurück, einst Dörfer, in deren Richtung diese mittelalterliche Straße führte. Im 19. Jahrhundert hieß sie Trakt Pruski (Preußische Straße); am Ende dieses Jahrhunderts wurde sie zu einer strategischen Festungsstraße ausgebaut, die später das Bronowice-Tor abschloss (um 1910 erbaut, in der Zwischenkriegszeit abgerissen). Ihren heutigen Namen erhielt die Straße offiziell 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi"
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      },
+      {
+       "id": "M1",
+       "quote": "zamknięta została tzw. bramą Bronowicką (zbudowaną ok. r. 1910, zburzoną w okresie międzywojennym)"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bronowice",
+     "de": "Bronowice"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Trakt Pruski",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "W XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Trakt Pruski",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "pod koniec wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bronowicka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Historia i pochodzenie nazwy z M1 (hasło „Bronowicka, ulica”)."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_chrobrego",
+   "reason": "Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:boleslawa_chrobrego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Bolesław I Chrobry",
+       "birth": 967,
+       "death": 1025,
+       "wiki": "W1",
+       "role": {
+        "pl": "pierwszy koronowany król Polski z dynastii Piastów",
+        "en": "first crowned King of Poland of the Piast dynasty",
+        "de": "erster gekrönter König von Polen aus dem Geschlecht der Piasten"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław I Chrobry (ur. 967, zm. 17 czerwca 1025) – władca Polski z dynastii Piastów w latach 992–1025, książę Polski od 992 i pierwszy koronowany król Polski (od 1025)"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Bolesława I Chrobrego (ok. 967–1025), pierwszego koronowanego króla Polski z dynastii Piastów.",
+      "en": "The name refers to Bolesław I Chrobry (c. 967–1025), the first crowned king of Poland from the Piast dynasty.",
+      "de": "Der Name bezieht sich auf Bolesław I. Chrobry (um 967–1025), den ersten gekrönten König Polens aus dem Geschlecht der Piasten."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W zaznacza, że dokładna data urodzenia nie jest znana; rok 967 podano z W."
+   }
+  }
+ ]
+}

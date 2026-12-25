@@ -1,0 +1,793 @@
+{
+ "batch": "S08-AUDIT-B042",
+ "objects": [
+  {
+   "ref": "streets:smolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „smoła” zgodne z brzmieniem nazwy, tar/Teer oraz Tarry/Teerig poprawne, brak daty pokazany uczciwie."
+  },
+  {
+   "ref": "streets:smetna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „smętny” = smutny, przygnębiający to samo odczytanie słowa, sad/dreary i traurig/trist oddają sens."
+  },
+  {
+   "ref": "streets:snozy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 10.10.2001 nadaje nazwę ul. Snozy w Dzielnicy XI, zgodnie z panelem i nagłówkiem „2001”; akt nie wyjaśnia pochodzenia, więc „nieustalone” jest uczciwe."
+  },
+  {
+   "ref": "streets:snycerska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „snycerz” jako rzeźbiarz w drewnie to poprawne odczytanie, woodcarver i Holzbildhauer/Holzschnitzer właściwe."
+  },
+  {
+   "ref": "streets:soboniowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Soboniowice jako obszar w Dzielnicy X, w której leży ulica; panel wyprowadza nazwę tylko od nazwy miejscowej."
+  },
+  {
+   "ref": "streets:sobotka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano jedyne podane odczytanie (święto) z notą recenzenta, która mówi o kilku możliwych znaczeniach; tłumaczenia wiernie oddają obecny tekst PL.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel podaje jedno odczytanie jako rozstrzygnięte: „Nazwa utworzona od rzeczownika „sobótka” (ludowe święto nocy świętojańskiej)”, mimo że recenzent zapisał niejednoznaczność, a użytkownik jej nie widzi. Podobny przypadek (streets:sochy) pokazuje ją wprost.",
+     "evidence": "Brak dowodów w pakiecie; NOTA RECENZENTA: „Ta sama forma może oznaczać też inne obiekty; brak dokumentu wskazującego, którego znaczenia dotyczy ulica.”",
+     "fix": "PL: „Nazwa ma formę rzeczownika „sobótka” (ludowe święto nocy świętojańskiej) albo takiej samej nazwy miejscowej; nie ustalono, które odczytanie jest właściwe.” EN: “The name has the form either of the noun “sobótka” (the folk festival of St John’s Night) or of an identical place name; it has not been established which reading is correct.” DE: „Der Name hat entweder die Form des Substantivs „sobótka“ (Volksfest der Johannisnacht) oder die eines gleichlautenden Ortsnamens; es ist nicht geklärt, welche Deutung zutrifft.“ Literal: usunąć (null). Dodać flagę origin_ambiguous."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sochy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 z 26.05.2010 nadaje ul. Sochy w Dzielnicy XIV; rok 2010 zgodny, dwa możliwe odczytania („socha” albo nazwisko/miejscowość) podane z zastrzeżeniem w trzech językach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 2010 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+     "evidence": "B1: „Uchwała nr CI/1359/10 z dnia 2010-05-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 3) ul. Sochy”",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (To brzmienie jest już w js/i18n.js z 21:56, ale pakiet i ui_objects.json z 21:54 zawierają stare; trzeba przebudować wydanie i potwierdzić.)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:soczyny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; pochodzenie słusznie nieustalone, ale kategoria i rodzaj patronatu twierdzą więcej niż nota „pochodzenia nie da się odczytać”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje temat nazwy „Miejsce w Krakowie”, a rekord ma kind=none (nazwa na pewno nie upamiętnia osoby), choć ten sam panel mówi „Pochodzenie nieustalone”. Równoległe przypadki (snozy, solowki, soroki) mają „Inne” i kind=unknown.",
+     "evidence": "Dowody: (brak); NOTA RECENZENTA: „Mikrotoponim bez dokumentu; pochodzenia nie da się odczytać z samej nazwy.”",
+     "fix": "category: „other” (PL „Inne”, EN “Other”, DE „Sonstiges“), patronage.kind: „unknown”; tekst etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „sodowy” odniesiony do sody lub sodu, w EN soda/sodium i w DE Soda/Natrium bez utraty znaczenia."
+  },
+  {
+   "ref": "streets:sokola",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2003 r. tylko ustala przebieg ul. Sokolej w Dzielnicy VII; panel słusznie nie podaje 2003 jako roku nadania, a źródło opisuje jako „wspomina nazwę”."
+  },
+  {
+   "ref": "streets:sokolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Treść porównano z M1: ukształtowanie i nazwa pod koniec XIX w., gmach „Sokoła” z 1893 r.; Podgórze zgodne z położeniem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek podaje „Data nadania nieustalona”, a oś czasu tylko „XIX w. · Nadanie nazwy”, choć źródło określa czas znacznie dokładniej. Nagłówek przeczy osi i tekstowi etymologii.",
+     "evidence": "M1: „Ulica ukształtowała się pod sam koniec XIX w. (W 1900) […] Wtedy też otrzymała swą obecną nazwę”",
+     "fix": "Nagłówek PL: „Nazwa z końca XIX w.”, EN: “Named in the late 19th century”, DE: „Name vom Ende des 19. Jahrhunderts“; na osi obu zdarzeń: „koniec XIX w.” / “late 19th century” / „Ende des 19. Jahrhunderts“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:solarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „solarz” jako dawny handlarz lub woźnica soli to samo odczytanie słowa, Salters i Salzhändler odpowiadają tej definicji."
+  },
+  {
+   "ref": "streets:solidarnosci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 24.08.1990 potwierdza zmianę Aleja Lenina na Aleja Solidarności i rok w nagłówku; akt nie mówi jednak nic o pochodzeniu nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu”, a zdanie „Nazwa utworzona od słowa „solidarność”” jest tylko odczytaniem słowa. Akt dowodzi wyłącznie zmiany nazwy. Użytkownik nie dowiaduje się, że motywacji (np. związek zawodowy) nie ustalono, co wie recenzent. Także temat „Cecha lub wygląd” nie ma podstawy. Analogiczne akty bez motywacji (Srebrna, Spiżowa) mają name_only.",
+     "evidence": "B1: „Zmienia się dotychczasową nazwę ulicy: Aleja Lenina na nazwę: Aleja Solidarności.”; NOTA RECENZENTA: „Związek nazwy z NSZZ „Solidarność” jest prawdopodobny, ale uchwała ani inny dowód w pakiecie go nie podaje.”",
+     "fix": "knowledge/etymology.basis: name_only; category: other. PL: „W 1990 r. dotychczasową nazwę Aleja Lenina zmieniono na Aleja Solidarności. Nazwa utworzona od słowa „solidarność”; uchwała nie podaje, do czego się odnosi.” EN: “In 1990 the former name Aleja Lenina was changed to Aleja Solidarności. The name is derived from the Polish word “solidarność” (solidarity); the resolution does not state what it refers to.” DE: „1990 wurde der bisherige Name Aleja Lenina in Aleja Solidarności geändert. Der Name ist vom polnischen Wort „solidarność“ (Solidarität) abgeleitet; worauf er sich bezieht, gibt der Beschluss nicht an.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:solna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z M1 zgadzają się port solny od średniowiecza, składy solne w XX w. i wydzielenie z ul. Targowej w latach dwudziestych; rok druku 1928 nie został użyty jako data.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy osi czasu w tym samym panelu („1920–1929 · Zmiana nazwy”) i tekstowi: źródło podaje dekadę nadania.",
+     "evidence": "M1: „Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej.”",
+     "fix": "Nagłówek PL: „Nazwa z lat 1920–1929”, EN: “Named in 1920–1929”, DE: „Name aus den Jahren 1920–1929“; oś czasu bez zmian."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna angielska kalka: “In the twenties of the 20th century”.",
+     "evidence": "M1: „w latach dwudziestych”",
+     "fix": "PL: „Ulicę Solną utworzono w latach dwudziestych XX w. przez przemianowanie części ulicy Targowej.” (bez zmian) EN: “In the 1920s part of ulica Targowa was renamed Solna.” DE: „In den zwanziger Jahren des 20. Jahrhunderts wurde ein Teil der ulica Targowa in Solna umbenannt.“ (bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:solowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów dla nazwy Solówki; panel nie zgaduje pochodzenia i nie podaje daty, co jest prawidłową niewiadomą."
+  },
+  {
+   "ref": "streets:soroki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 12.05.1999 nadaje ul. Soroki przy ul. Kamienieckiej; dawna Dzielnica VIII zamiast dzisiejszej X nie jest błędem, a pochodzenia akt nie podaje."
+  },
+  {
+   "ref": "streets:sosnowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „sosnowy” od sosny odczytany poprawnie, Pine/Kiefern trafne, typ „Aleja” zachowany."
+  },
+  {
+   "ref": "streets:sosnowiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; forma „Sosnowiecka” wskazuje miasto Sosnowiec, nazwa w EN i DE zachowana bez zniekształceń."
+  },
+  {
+   "ref": "streets:sowia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „sowa” jest zgodne z nazwą, Owl/Eulen poprawne."
+  },
+  {
+   "ref": "streets:soltyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (ul. Blich, około 1895, odrębna nazwa 1912, generał Roman Sołtyk) zgadza się z tekstem i osią; W2 potwierdza położenie na Wesołej. Porównano też daty życia w M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta podaje rok urodzenia 1790 bez zastrzeżenia, choć przytoczone źródło 1 (monografia) drukuje 1791. Flaga birth_date_conflict nie jest pokazana użytkownikowi, więc rozbieżność źródeł pozostaje ukryta.",
+     "evidence": "M1: „ROMAN SOŁTYK (1791-1843)”; W1: „ur. 28 lutego 1790 w Warszawie, zm. 22 października 1843”",
+     "fix": "Przy datach na karcie patrona dopisać: PL „Rok urodzenia według Wikipedii; monografia E. Supranowicz podaje 1791.” EN “Year of birth according to Wikipedia; E. Supranowicz’s monograph gives 1791.” DE „Geburtsjahr nach Wikipedia; die Monografie von E. Supranowicz nennt 1791.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:soltysa_dytmara",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 19.02.1997 nadaje ul. Sołtysa Dytmara (przecznica Stańczyka, Dzielnica VI) ulicy bez nazwy; panel nie dodaje niczego o osobie i mówi o braku biogramu."
+  },
+  {
+   "ref": "streets:soltysowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „sołtys” jest zgodne z brzmieniem, village headman i Dorfvorsteher właściwe."
+  },
+  {
+   "ref": "streets:spacerowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „spacerowy” = przeznaczony do spacerów, tłumaczenia i literal Promenade oddają sens przymiotnika."
+  },
+  {
+   "ref": "streets:spadochroniarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów; definicję „spadochroniarza” porównano z zakresem słowa oraz z literal EN i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Bez dokumentu słowo zawężono do wojska: „spadochroniarz” (żołnierz skaczący ze spadochronem)”. Rzeczownik oznacza każdego skaczącego ze spadochronem, w tym sportowca; wybór znaczenia wojskowego nie ma dowodu.",
+     "evidence": "DOWODY: (brak); podstawą jest wyłącznie brzmienie nazwy",
+     "fix": "PL: „Nazwa utworzona od rzeczownika „spadochroniarz” (osoba skacząca ze spadochronem, także żołnierz wojsk spadochronowych).” EN: “Name formed from the noun “spadochroniarz” (a parachutist, also a paratrooper).” DE: „Name vom Substantiv „spadochroniarz“ (Fallschirmspringer, auch Fallschirmjäger) gebildet.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Literal EN i DE znaczą co innego: “Paratroopers” to żołnierze, „Fallschirmspringer“ to ogólnie skoczkowie, a tekst DE mówi o żołnierzu.",
+     "evidence": "literal={\"de\": \"Fallschirmspringer\", \"en\": \"Paratroopers\"}",
+     "fix": "literal PL: bez zmian (null); EN: “Parachutists”; DE: „Fallschirmspringer“ (zgodnie z szerszą definicją powyżej)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:spiska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza Spisz, dawną nazwę T. Kościuszki sprzed włączenia Ludwinowa i nadanie obecnej w 1912 r.; Spiš/Zips to właściwe egzonimy."
+  },
+  {
+   "ref": "streets:spizowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 z 27.09.1995 nadaje ul. Spiżową przy Odlewniczej w Dzielnicy V; rok 1995 zgodny, „spiżowy” oddany jako bronze/Bronze.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 1995 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+     "evidence": "B1: „Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Spiżowa”",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (To brzmienie jest już w js/i18n.js z 21:56, ale pakiet i ui_objects.json z 21:54 zawierają stare; trzeba przebudować wydanie i potwierdzić.)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:spokojna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1: powstanie i nazwa w drugiej połowie lat trzydziestych, zastrzeżenie „prawdopodobnie” zachowane w trzech językach, plan z 1938 r. nie posłużył za datę.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy osi czasu w tym samym panelu („1935–1939 · Nadanie nazwy”): źródło podaje okres nadania.",
+     "evidence": "M1: „Ulica powstała i nazwę […] otrzymała w drugiej połowie lat trzydziestych (P 1938).”",
+     "fix": "Nagłówek PL: „Nazwa z lat 1935–1939”, EN: “Named in 1935–1939”, DE: „Name aus den Jahren 1935–1939“; oś czasu bez zmian."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna angielska kalka: “in the second half of the thirties of the 20th century”.",
+     "evidence": "M1: „w drugiej połowie lat trzydziestych”",
+     "fix": "PL: „Ulica powstała i otrzymała nazwę w drugiej połowie lat trzydziestych XX w.” (bez zmian) EN: “The street was laid out and named in the second half of the 1930s.” DE: „Die Straße entstand in der zweiten Hälfte der dreißiger Jahre des 20. Jahrhunderts und erhielt damals auch ihren Namen.“ (bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:sporna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „sporny” = będący przedmiotem sporu, bez twierdzenia o jakimkolwiek sporze w tym miejscu, disputed/umstritten poprawne."
+  },
+  {
+   "ref": "streets:spytka_z_melsztyna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 nadaje ul. Spytka z Melsztyna w Dzielnicy XVI; akt nie wskazuje, który Spytek, i panel ostrzega o tym bez podawania dat."
+  },
+  {
+   "ref": "streets:spoldzielcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „spółdzielca” = członek spółdzielni, cooperative member i Mitglied einer Genossenschaft wierne."
+  },
+  {
+   "ref": "streets:splawy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwę odczytano jako liczbę mnogą od „spław”, bez twierdzenia, że spław się tu odbywał; EN i DE mówią to samo."
+  },
+  {
+   "ref": "streets:srebrna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "fail"
+   },
+   "note": "B1 z 29.06.2016 nadaje ul. Srebrną w Dzielnicy VIII; uzasadnienie J1 mówi tylko o wniosku mieszkańców, więc brak motywacji jest uczciwy. Starego opisu o Srebrnej Górze nie użyto.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "„Nazwa utworzona od przymiotnika „srebrna”” objaśnia nazwę nią samą, zamiast podać formę podstawową „srebrny” (tak jest w pozostałych hasłach, np. „stalowy”, „spiżowy”).",
+     "evidence": "B1: „3) ul. Srebrna”; reguła LABEL.md: „Nie objaśniaj nazwy nią samą”",
+     "fix": "PL: „Nazwa utworzona od przymiotnika „srebrny” (wykonany ze srebra).” EN: “The name is derived from the adjective “srebrny” (made of silver).” DE: „Der Name ist vom Adjektiv „srebrny“ (silbern, aus Silber) abgeleitet.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W DE objaśnienie stoi w złym miejscu: „vom Adjektiv „srebrna“ abgeleitet (aus Silber, silbern)“ – nawias odnosi się do „abgeleitet“, nie do przymiotnika.",
+     "evidence": "TEKST DE: „Der Name ist vom Adjektiv „srebrna“ abgeleitet (aus Silber, silbern).“",
+     "fix": "PL: „Nazwa utworzona od przymiotnika „srebrny” (wykonany ze srebra).” EN: “The name is derived from the adjective “srebrny” (made of silver).” DE: „Der Name ist vom Adjektiv „srebrny“ (silbern, aus Silber) abgeleitet.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 2016 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+     "evidence": "B1: „Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 3) ul. Srebrna”",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (To brzmienie jest już w js/i18n.js z 21:56, ale pakiet i ui_objects.json z 21:54 zawierają stare; trzeba przebudować wydanie i potwierdzić.)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:srebrnych_orlow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza tylko położenie w Dzielnicy XV; panel rozkłada nazwę na „srebrny” i „orzeł” bez dopisywania symboliki, Silver Eagles/Silberadler trafne."
+  },
+  {
+   "ref": "streets:stacyjna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje stację Kraków Bieżanów, a panel słusznie nie twierdzi, że nazwa pochodzi od niej; „stacyjny” oddany poprawnie w EN i DE."
+  },
+  {
+   "ref": "streets:stadionowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „stadionowy” = związany ze stadionem, bez wskazywania konkretnego stadionu, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:stalowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „stalowy” = wykonany ze stali, panel nie dopisuje związku z hutą, Steel/Stahl poprawne."
+  },
+  {
+   "ref": "streets:stanislawa_augusta_poniatowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza lata życia 1732–1798, panowanie 1764–1795 i określenie „ostatni władca Rzeczypospolitej Obojga Narodów”; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:stanislawa_balickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.06.1991 zmienia Obrońców Pokoju na Stanisława Balickiego; tożsamości nie wskazuje, a panel o tym ostrzega i nie podaje dat ani roli."
+  },
+  {
+   "ref": "streets:stanislawa_barei",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 19.11.2003 nadaje nazwę rondu w Dzielnicy III; rola z W1 zgodna, lata życia na karcie porównano z W1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „1929 – ok. 1987”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1987 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1987”, DE „um 1987“).",
+     "evidence": "W1: „ur. 5 grudnia 1929 w Warszawie, zm. 14 czerwca 1987 w Essen”",
+     "fix": "Karta patrona PL/EN/DE: „1929 – 1987”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…). Usunąć birth_circa/death_circa i sprawdzić pozostałe osoby z datami w tych miesiącach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_ciechanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia trzech Stanisławów Ciechanowskich (zm. 1866, 1927, 1945); bez dokumentu panel słusznie nie wybiera żadnego."
+  },
+  {
+   "ref": "streets:stanislawa_dzialowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola lotnika i konstruktora oraz rok 1900 zgodne z W1, patron oznaczony jako prawdopodobny; rok śmierci na karcie porównano z W1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „1900 – ok. 1942”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1942 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1942”, DE „um 1942“).",
+     "evidence": "W1: „ur. 11 kwietnia 1900 w Mielcu, zm. 19 marca 1942 w Perth w Szkocji”",
+     "fix": "Karta patrona PL/EN/DE: „1900 – 1942”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…). Usunąć birth_circa/death_circa i sprawdzić pozostałe osoby z datami w tych miesiącach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_fiszera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 podaje generała i dwóch architektów o nazwisku Stanisław Fiszer; panel zostawia osobę nieustaloną zamiast domyślnie wskazać generała."
+  },
+  {
+   "ref": "streets:stanislawa_frasia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne J1 potwierdza służbę u gen. Andersa, II Korpus we Włoszech, oba krzyże i pracę w Hucie Lenina; B1 potwierdza nadanie 11.10.2023. Daty życia porównano z J1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „1905 – ok. 1974”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1974 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1974”, DE „um 1974“).",
+     "evidence": "J1: „Stanisław Fraś (ur. 5 maja 1905 r. we wsi Lubocza gmina Mogiła, powiat Kraków, zm. 23 marca 1974 r.)”",
+     "fix": "Karta patrona PL/EN/DE: „1905 – 1974”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…). Usunąć birth_circa/death_circa i sprawdzić pozostałe osoby z datami w tych miesiącach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_golaba",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 podaje nauczyciela, prawnika i matematyka o nazwisku Stanisław Gołąb; bez aktu panel słusznie nie przypisuje ulicy matematykowi z W1."
+  },
+  {
+   "ref": "streets:stanislawa_grochowiaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza lata 1934–1976 oraz rolę poety i dramatopisarza; związek z ulicą oznaczony jako prawdopodobny, nie udokumentowany."
+  },
+  {
+   "ref": "streets:stanislawa_grzepskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza lata 1524–1570 i profesurę; B1 z 1994 r. to zmiana pisowni nazwy ogłoszonej w dzienniku z 1977 r., co tekst opisuje poprawnie, a nagłówek nie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” (EN “Named in 1994”, DE „Name von 1994“) podaje jako rok nadania datę korekty pisowni. Ulica miała tę nazwę, w błędnym zapisie, już w dzienniku urzędowym z 1977 r., co pokazuje oś czasu; data pierwszego nadania jest nieznana. Myli też opis źródła „zmienia nazwę”.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 7. „ul. Stanisława Grzepickiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Stanisława Grzepskiego””",
+     "fix": "year = null, a nagłówek z poświadczenia: PL „Nazwa poświadczona w 1977 r.” EN “Name attested in 1977” DE „Name 1977 belegt“. Opis uchwały w źródłach: PL „poprawia pisownię nazwy”, EN “corrects the spelling of the name”, DE „berichtigt die Schreibweise des Namens“ (relacja inna niż renames)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_jachowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i N1 potwierdzają nadanie w 1912 r. bezimiennej drodze do szkoły, lata 1796–1857 i twórczość dla dzieci; rok 1818 z biogramu nie trafił na oś."
+  },
+  {
+   "ref": "streets:stanislawa_jasiukowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, Jasiukiewicza) i B2 (6.11.1996, zmiana na Jasiukowicza) zgodne z osią i nagłówkiem 1996; lata 1882–1946 i funkcja wiceprezesa SN zgodne z W1."
+  },
+  {
+   "ref": "streets:stanislawa_juchnowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 6.07.2022 nadaje nazwę przecznicy na os. Zgody; J1 i W1 potwierdzają rolę współautora planu Nowej Huty. Rok urodzenia na karcie porównano z oboma.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „ok. 1923 – 2020”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1923 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1923”, DE „um 1923“).",
+     "evidence": "J1 i W1: „ur. 10 czerwca 1923 r. w Lidzie, zm. 31 stycznia 2020 r. w Krakowie”",
+     "fix": "Karta patrona PL/EN/DE: „1923 – 2020”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…). Usunąć birth_circa/death_circa i sprawdzić pozostałe osoby z datami w tych miesiącach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_kasznicy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 z 27.09.1995 nadaje ul. Stanisława Kasznicy w Dzielnicy IV; W2 podaje ojca (1874–1958) i syna (1908–1948), więc nierozstrzygnięcie osoby jest uczciwe.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 1995 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+     "evidence": "B1: „Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Stanisława Kasznicy”",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (To brzmienie jest już w js/i18n.js z 21:56, ale pakiet i ui_objects.json z 21:54 zawierają stare; trzeba przebudować wydanie i potwierdzić.)"
+    }
+   ]
+  }
+ ]
+}

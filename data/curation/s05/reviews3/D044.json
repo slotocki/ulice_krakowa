@@ -1,0 +1,231 @@
+{
+ "batch": "D044",
+ "items": [
+  {
+   "ref": "streets:ludwinowska",
+   "reason": "Tekst wyjaśnia teraz, czym był Ludwinów. Pochodzenie nadal odczytane z nazwy, bo hasło M1 dotyczy nieistniejącej już ulicy.",
+   "fixed": {
+    "ref": "streets:ludwinowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Ludwinowa, dawnej wsi, później części Krakowa.",
+      "en": "The name is derived from Ludwinów, a former village that later became part of Kraków.",
+      "de": "Der Name ist von Ludwinów abgeleitet, einem ehemaligen Dorf, das später ein Teil Krakaus wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "położona była na terenie Ludwinowa, Lutifigulorum ongiś wsi, obecnie dzielnicy Krakowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Ludwinów",
+     "de": "Ludwinów"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M1 opisuje historyczną ulicę, która przestała istnieć w latach siedemdziesiątych XX w. (nota N1: nie utożsamiać z obecną). Użyto z niego tylko objaśnienia, czym był Ludwinów; historii nazwy nie przeniesiono. Brak aktu nadania w dowodach."
+   }
+  },
+  {
+   "ref": "streets:lwowska",
+   "reason": "Rok 1935 to zmiana istniejącej nazwy Salinarna, więc typ name_changed. Zawężono też „początek XX w.” do lat 1901–1917 (kolejna zmiana w 1917 r.) i usunięto „ul.” z etykiet zdarzeń.",
+   "fixed": {
+    "ref": "streets:lwowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczoną pod koniec XVIII w. nazwano Salinarną, bo tędy biegła dawna droga z salin wielickich do portu wiślanego. Na początku XX w. przemianowano ją na ul. J. Słowackiego, a w 1917 r. przywrócono nazwę Salinarna. Nazwę Lwowska nadano w 1935 r., ponieważ ulica stała się jedną z dróg wyjazdowych z miasta na wschód, przez Wieliczkę i Bochnię do Lwowa.",
+      "en": "The street, laid out at the end of the 18th century, was named Salinarna because the old route from the Wieliczka salt works to the Vistula river port ran this way. In the early 20th century it was renamed ul. J. Słowackiego, and in 1917 the name Salinarna was restored. The name Lwowska was given in 1935 because the street had become one of the roads leading out of the city to the east, through Wieliczka and Bochnia to Lwów.",
+      "de": "Die Ende des 18. Jahrhunderts angelegte Straße wurde Salinarna genannt, weil hier der alte Weg von den Salinen in Wieliczka zum Weichselhafen verlief. Anfang des 20. Jahrhunderts wurde sie in ul. J. Słowackiego umbenannt, 1917 erhielt sie den Namen Salinarna zurück. Den Namen Lwowska bekam sie 1935, weil sie zu einer der Ausfallstraßen der Stadt nach Osten geworden war, über Wieliczka und Bochnia nach Lemberg."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lwów",
+     "de": "Lemberg"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "J. Słowackiego",
+      "precision": "range",
+      "start": 1901,
+      "end": 1917,
+      "original_label": "Na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Salinarna",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917 przywrócono",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lwowska",
+      "precision": "year",
+      "start": 1935,
+      "end": null,
+      "original_label": "W r. 1935",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 (Podgórze, s. 96) dotyczy tej ulicy: dawna Salinarna, od 1935 Lwowska. Druga dawna Lwowska (dziś Limanowskiego) to inny obiekt, nie połączono."
+   }
+  },
+  {
+   "ref": "streets:majora_pilota_mariana_pisarka",
+   "reason": "Etykietę zdarzenia rozwinięto do pełnej nazwy ulicy, nagłówek podaje rok uchwały; zdanie PL ma teraz orzeczenie.",
+   "fixed": {
+    "ref": "streets:majora_pilota_mariana_pisarka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Pisarek",
+       "birth": 1912,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "major pilot Polskich Sił Powietrznych, as myśliwski",
+        "en": "major and pilot in the Polish Air Force, fighter ace",
+        "de": "Major und Pilot der polnischen Luftstreitkräfte, Jagdflieger-Ass"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+        },
+        {
+         "id": "W1",
+         "quote": "Marian Pisarek (ur. 3 stycznia 1912 w Łosiu, zm. 29 kwietnia 1942 we Francji) – major pilot Polskich Sił Powietrznych w Wielkiej Brytanii, as myśliwski, dwukrotny kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1) ul. mjr. pil. Mariana Pisarka /wg PESEL ul. Majora Pilota Pisarka/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę w osiedlu Dywizjonu 303 nazwano w 2016 r. uchwałą Rady Miasta imieniem Mariana Pisarka (1912–1942), majora pilota Polskich Sił Powietrznych, uczestnika bitwy o Anglię.",
+      "en": "The street in the Dywizjonu 303 estate was named in 2016 by resolution of the City Council after Marian Pisarek (1912–1942), a major and pilot in the Polish Air Force who took part in the Battle of Britain.",
+      "de": "Die Straße in der Siedlung Dywizjonu 303 wurde 2016 durch Beschluss des Stadtrats nach Marian Pisarek (1912–1942) benannt, einem Major und Piloten der polnischen Luftstreitkräfte und Teilnehmer der Luftschlacht um England."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      },
+      {
+       "id": "J1",
+       "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Majora Pilota Mariana Pisarka",
+      "precision": "day",
+      "start": "2016-06-29",
+      "end": null,
+      "original_label": "z dnia 2016-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwisko w akcie i w nazwie ulicy w formie „Pisarka” (dopełniacz), w J i W „Pisarek”. Położenie w akcie (XIV) zgodne z GIS."
+   }
+  }
+ ]
+}

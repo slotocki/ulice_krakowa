@@ -1,0 +1,254 @@
+{
+ "batch": "D034",
+ "items": [
+  {
+   "ref": "streets:kazimierza_pulaskiego",
+   "reason": "Ulica nosiła wcześniej nazwę Mała, więc nadanie z 1912 r. to zmiana nazwy (name_changed), nie pierwsze nadanie; tekst pomijał, że ulica istniała już przed 1909 r.",
+   "fixed": {
+    "ref": "streets:kazimierza_pulaskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Pułaski",
+       "birth": null,
+       "death": 1779,
+       "wiki": "W1",
+       "role": {
+        "pl": "jeden z dowódców konfederacji barskiej, uczestnik wojny o niepodległość Stanów Zjednoczonych",
+        "en": "one of the commanders of the Bar Confederation, participant in the American War of Independence",
+        "de": "einer der Anführer der Konföderation von Bar, Teilnehmer am Unabhängigkeitskrieg der Vereinigten Staaten"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ PUŁASKI (1746-1779), jeden z dowódcow konfederacji barskiej, w r. 1770 wraz ze swymi oddziałami zdobywał Kraków. W r. 1777 wyemigrował do Ameryki, gdzie w czasie wojny Stanów Zjednoczonych o niepodległość zginął pod Savannah."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ PUŁASKI (1746-1779), jeden z dowódcow konfederacji barskiej, w r. 1770 wraz ze swymi oddziałami zdobywał Kraków. W r. 1777 wyemigrował do Ameryki, gdzie w czasie wojny Stanów Zjednoczonych o niepodległość zginął pod Savannah."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Pułaskiego, jednego z dowódców konfederacji barskiej, który zginął w 1779 r. pod Savannah w czasie wojny o niepodległość Stanów Zjednoczonych. Ulica istniała już przed włączeniem Dębnik do Krakowa w 1909 r. i pierwotnie nazywała się ul. Mała; przedłużono ją w 1910 r., a obecną nazwę otrzymała w 1912 r. Wiele nazw nadanych wówczas ulicom na Dębnikach nawiązywało do działalności konfederatów barskich w Krakowie.",
+      "en": "The name commemorates Kazimierz Pułaski, one of the commanders of the Bar Confederation, who was killed near Savannah in 1779 during the American War of Independence. The street already existed before Dębniki was incorporated into Kraków in 1909 and was originally called ul. Mała (“Small”); it was extended in 1910 and received its present name in 1912. Many of the street names given in Dębniki at that time referred to the activity of the Bar Confederates in Kraków.",
+      "de": "Der Name erinnert an Kazimierz Pułaski, einen der Anführer der Konföderation von Bar, der 1779 während des Unabhängigkeitskriegs der Vereinigten Staaten bei Savannah fiel. Die Straße bestand bereits vor der Eingemeindung von Dębniki nach Krakau im Jahr 1909 und hieß ursprünglich ul. Mała („Kleine“); sie wurde 1910 verlängert und erhielt 1912 ihren heutigen Namen. Viele der damals in Dębniki vergebenen Straßennamen bezogen sich auf das Wirken der Konföderierten von Bar in Krakau."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca już przed włączeniem Dębnik do Krakowa w r. 1909, pierwotnie nazywała się ul. Mała"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      },
+      {
+       "id": "M1",
+       "quote": "teren Dębnik łączono z działalnością konfederatów barskich w Krakowie i wiele nadanych tam wówczas nazw ulic nawiązywało do tego faktu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "ulica Mała",
+      "precision": "year",
+      "start": 1910,
+      "end": null,
+      "original_label": "Przedłużona w r. 1910",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużona w r. 1910, w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Kazimierza Pułaskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      }
+     }
+    ],
+    "flags": [
+     "life_dates_conflict"
+    ],
+    "note": "M podaje ur. 1746, W podaje 1745; data urodzenia pominięta. Śmierć 1779 zgodna w obu źródłach."
+   }
+  },
+  {
+   "ref": "streets:kawiory",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:kawiory",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem nazwy bardzo starej osady, wymienionej w źródłach po raz pierwszy w r. 1318"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej osady Kawiory, wymienionej w źródłach po raz pierwszy w 1318 r. Pochodzenie osady i jej nazwy jest, zdaniem historyków, mocno dyskusyjne. Według jednej z hipotez była to żydowska osada rolnicza, a jej nazwa wiązałaby się z chazarskim szczepem Kawaroi. Inna hipoteza wiąże nazwę ze średniowiecznym cmentarzem żydowskim, którego istnienie jest udokumentowane. Nazwę ulicy nadano w 1912 r., a w 1996 r. objęto nią także odcinek ul. Bydgoskiej od ul. Nawojki.",
+      "en": "The name comes from the former settlement of Kawiory, first mentioned in sources in 1318. The origin of the settlement and its name is, in the view of historians, highly debatable. One hypothesis holds that it was a Jewish farming settlement whose name would be linked to the Khazar tribe of the Kawaroi. Another links the name to a medieval Jewish cemetery whose existence is documented. The street name was given in 1912, and in 1996 it was extended to the section of ulica Bydgoska starting at ulica Nawojki.",
+      "de": "Der Name stammt von der früheren Siedlung Kawiory, die in den Quellen erstmals 1318 erwähnt wird. Die Herkunft der Siedlung und ihres Namens ist nach Ansicht der Historiker stark umstritten. Eine Hypothese sieht darin eine jüdische Ackerbausiedlung, deren Name mit dem chasarischen Stamm der Kawaroi verbunden wäre. Eine andere verbindet den Namen mit einem mittelalterlichen jüdischen Friedhof, dessen Bestehen belegt ist. Der Straßenname wurde 1912 vergeben und 1996 auf den an der ulica Nawojki beginnenden Abschnitt der ulica Bydgoska ausgedehnt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pochodzenie samej osady i jej nazwy jest - zdaniem historyków - mocno dyskusyjne."
+      },
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem nazwy bardzo starej osady, wymienionej w źródłach po raz pierwszy w r. 1318"
+      },
+      {
+       "id": "M1",
+       "quote": "Wedle jednej z hipotez miała to być rolnicza osada żydowska, pochodząca z XI w."
+      },
+      {
+       "id": "M1",
+       "quote": "Ze wspomnianym cmentarzem wiąże zagadkową nazwę K. Nitsch"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano tej drodze w r. 1912"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 2: Zmienia się nazwy: 2/ odcinka ul. Bydgoskiej położonego w Dzielnicy V (pomiędzy ul. Nawojki a ul. Kawiory) na- ul. Kawiory"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ulica Kawiory",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano tej drodze w r. 1912 (Czarna i Nowa Wieś były od r. 1909 dzielnicami Krakowa)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Kawiory",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 2: Zmienia się nazwy: 2/ odcinka ul. Bydgoskiej położonego w Dzielnicy V (pomiędzy ul. Nawojki a ul. Kawiory) na- ul. Kawiory"
+      }
+     }
+    ],
+    "flags": [
+     "historic_identity_uncertain"
+    ],
+    "note": "Nazwa z 1912 r. dotyczy drogi bezimiennej z planów XIX w.; ulica z XVII w. nie jest pewnie identyfikowana. Odsyłacze X1 i X2 pominięte (nie dowodzą nadania). Uchwała z 1996 r. dotyczy tylko odcinka ul. Bydgoskiej włączonego do ul. Kawiory."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_kordylewskiego",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:kazimierza_kordylewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Kordylewski",
+       "birth": 1903,
+       "death": 1981,
+       "wiki": "W1",
+       "role": {
+        "pl": "astronom, odkrywca pyłowych księżyców Ziemi",
+        "en": "astronomer, discoverer of Earth's dust moons",
+        "de": "Astronom, Entdecker der Staubmonde der Erde"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Kordylewskiego (1903–1981), wybitnego astronoma, odkrywcę pyłowych księżyców Ziemi, pracownika Uniwersytetu Jagiellońskiego. Do 1985 r. ten odcinek należał do ul. Przy Rondzie.",
+      "en": "The name commemorates Kazimierz Kordylewski (1903–1981), an eminent astronomer who discovered Earth's dust moons and worked at the Jagiellonian University. Until 1985 this section belonged to Przy Rondzie Street.",
+      "de": "Der Name erinnert an Kazimierz Kordylewski (1903–1981), einen bedeutenden Astronomen, der die Staubmonde der Erde entdeckte und an der Jagiellonen-Universität arbeitete. Bis 1985 gehörte dieser Abschnitt zur ulica Przy Rondzie."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Do r. 1985 część ul. Przy Rondzie (pomiędzy ul. Sądową a al. Pokoju)."
+      },
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "ulica Kazimierza Kordylewskiego",
+      "precision": "year",
+      "start": 1985,
+      "end": null,
+      "original_label": "Do r. 1985 część ul. Przy Rondzie",
+      "ev": {
+       "id": "M1",
+       "quote": "Do r. 1985 część ul. Przy Rondzie (pomiędzy ul. Sądową a al. Pokoju)."
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_date",
+     "segment_history_only"
+    ],
+    "note": "Rok 1985 to granica wydzielenia z ul. Przy Rondzie („do r. 1985”), nie potwierdzona data uchwały o nadaniu nazwy."
+   }
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+ "batch": "S08-AUDIT-B033",
+ "objects": [
+  {
+   "ref": "streets:obwodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z wykazem ulic MSIP, a tekst jest samym odczytaniem przymiotnika od „obwód”; EN „perimeter or ring road” i DE „Umfang bzw. Ringstraße” oddają oba znaczenia."
+  },
+  {
+   "ref": "streets:ochota",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów, a 14-metrowego odcinka przy granicy miasta nie ma w wykazie MSIP (panel uczciwie ostrzega o sąsiedniej gminie); porównano objaśnienie słowa w trzech językach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE pomija pierwsze z dwóch znaczeń podanych w PL („chęć, gotowość do czegoś”) i w EN („willingness or eagerness”): jest tylko „Bereitschaft zu etwas”, a literal „Bereitschaft” czyta się jak „gotowość, dyżur”.",
+     "evidence": "Tekst PL panelu: „ochota” (chęć, gotowość do czegoś); brak dokumentu, więc wiążące jest znaczenie słowa.",
+     "fix": "PL i EN bez zmian. DE: „Der Name leitet sich vom Substantiv „ochota“ ab, das Lust oder Bereitschaft zu etwas bedeutet.“ literal.de: „Lust“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:alejka_ochrony_przyrody",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa pochodzi z OSM i nie ma jej w wykazie MSIP; tekst tylko objaśnia wyrażenie „ochrona przyrody”, a EN i DE znaczą to samo."
+  },
+  {
+   "ref": "streets:odlewnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie i nazwanie w 1965 r., brak danych o motywacji i ostrożna uwaga o ul. Hamernia („być może”) są w tekście PL, EN i DE; rok 1966 to tylko data źródła i nie trafił do panelu."
+  },
+  {
+   "ref": "streets:odmogile",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Nazwa jest w wykazie MSIP; W1 opisuje Krzesławice i nic nie mówi o nazwie, więc „nie wiemy” jest uczciwe, ale kategoria panelu mówi więcej niż opis.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel zalicza nazwę do kategorii „Miejsce w Krakowie”, a jednocześnie stwierdza „Pochodzenie nieustalone”. Kategoria podaje jako ustalone coś, czego nie wspiera żaden dowód; inne nieustalone nazwy z tej partii (Okręglik, Olszecka) mają „Inne”.",
+     "evidence": "W1 dotyczy obszaru Krzesławice i nie wspomina nazwy Odmogile; nota recenzenta: „pochodzenia nazwy nie da się uczciwie odczytać”.",
+     "fix": "category: other (PL „Inne”, EN i DE: istniejące etykiety kategorii „other”); reszta karty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:odmetowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa i długość 1727 m zgodne z MSIP; „odmęt” objaśniono jako wir i głęboką toń, tak samo w EN („whirlpool, deep water”) i DE („Wirbel, tiefes Wasser”)."
+  },
+  {
+   "ref": "streets:odona_bujwida",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Bujwid 1857–1942, lekarz i bakteriolog, profesor UJ; koniec lat 30., dawna nazwa św. Łazarza Boczna, zmiana w 1951 r. i sąsiedztwo klinik zgadzają się w tekście, na osi i w przekładach."
+  },
+  {
+   "ref": "streets:odrzanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; wywód od rzeki Odry to samo odczytanie przymiotnika, a „Oder” jest poprawnym egzonimem w EN i DE."
+  },
+  {
+   "ref": "streets:ofiar_dabia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1977 r. i egzekucja mieszkańców Dąbia 15 stycznia 1945 r.; data dzienna, sprawcy i rok wytyczenia są zgodne w PL, EN i DE."
+  },
+  {
+   "ref": "streets:ofiar_katynia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1996, § 4) nadaje nazwę rondu u zbiegu ul. Radzikowskiego, Conrada, al. Armii Krajowej i Jasnogórskiej; panel powtarza to dokładnie, a rok 1996 w nagłówku jest rokiem nadania."
+  },
+  {
+   "ref": "streets:ognistych_wici",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; wici objaśniono jako znak wzywający do zbrojnego stawienia się, co EN („summoning people to arms”) i DE („zu den Waffen rief”) oddają wiernie."
+  },
+  {
+   "ref": "streets:ogrodnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP (197 m); tekst ogranicza się do związku z ogrodnictwem, EN „horticulture” i DE „Gartenbau” poprawne."
+  },
+  {
+   "ref": "streets:ogrodniczek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie około 1935 r., nazwa Urzędnicza Boczna, zmiana w 1951 r. i przypuszczalne nawiązanie do jurydyki Ogrodniki; zastrzeżenie „prawdopodobnie” zachowano także w EN i DE."
+  },
+  {
+   "ref": "streets:ogrodniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; objaśnienie słowa „ogrodnik” poprawne w trzech językach, sprawdzono jednak dopisek o upamiętnieniu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Przy nazwie odczytanej tylko z brzmienia panel dodaje „Upamiętnienie zbiorowe”. Forma mianownika „Ogrodniki” (nie „Ogrodników”) jest typowa dla nazw miejsc i nie wskazuje, że ulicę poświęcono ogrodnikom; upamiętnienia nie potwierdza żaden dowód.",
+     "evidence": "Dowodów dla obiektu brak; w tej samej partii M1 hasła Ogrodniczek poświadcza „Ogrodniki” jako nazwę miejsca („jurydyki Ogrodniki”; to inne miejsce, więc tylko analogia).",
+     "fix": "patronage.kind: none (znika dopisek „Upamiętnienie zbiorowe”). PL: „Nazwa ma postać liczby mnogiej rzeczownika „ogrodnik”; nie ustalono, czy odnosi się do ogrodników, czy do dawnej nazwy miejsca.” EN: “The name has the form of the plural of the noun “ogrodnik” (gardener); it has not been established whether it refers to gardeners or to an older place name.” DE: „Der Name hat die Form des Plurals des Substantivs „ogrodnik“ (Gärtner); es ist nicht geklärt, ob er sich auf Gärtner oder auf einen älteren Ortsnamen bezieht.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ogrodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: plan 1744, lustracja 1792, zapis Gärtner Gasse 1807, nazwa Pawia 1881–1893 i powrót w 1893 r. są w tekście i na osi; X1 dotyczy dawnych nazw innych ulic (Łączna, Różana) i słusznie go pominięto.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1893 r.” przedstawia przywrócenie nazwy jako jej początek, choć ten sam panel poświadcza nazwę Ogrodowa już w 1792 r.",
+     "evidence": "M1: „O ulicy Ogrodowej na granicy Kleparza i Wesołej mówi lustracja z r. 1792”; „w r. 1893 Rada Miejska zadecydowała o powrocie do nazwy poprzedniej”.",
+     "fix": "Nagłówek PL: „Nazwa poświadczona w 1792 r., przywrócona w 1893 r.” EN: “Name recorded in 1792, restored in 1893” DE: „Name 1792 belegt, 1893 wiederhergestellt“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ogorkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; tekst wyprowadza ją od ogórka, a EN „cucumber” i DE „Gurke” są poprawne."
+  },
+  {
+   "ref": "streets:ogleczyzna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Nazwa i długość 410 m zgodne z MSIP; W1 opisuje obszar Łęg bez słowa o nazwie Ogłęczyzna, więc brak etymologii jest uczciwy, ale kategoria mu przeczy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel zalicza nazwę do kategorii „Miejsce w Krakowie”, a jednocześnie stwierdza „Pochodzenie nieustalone”. Kategoria podaje jako ustalone coś, czego nie wspiera żaden dowód; Okręglik i Olszecka mają w tej samej sytuacji „Inne”.",
+     "evidence": "W1 dotyczy Łęgu i nie wspomina nazwy Ogłęczyzna; nota recenzenta: „pochodzenia nazwy nie da się uczciwie odczytać”.",
+     "fix": "category: other (PL „Inne”, EN i DE: istniejące etykiety kategorii „other”); reszta karty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ojca_eugeniusza_krajewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (3.06.2009) podaje imię, nazwisko i położenie przy ul. Na Polach w Dzielnicy IV; panel nie dodaje dat ani roli i jawnie mówi o braku biogramu; „Father” i „Pater” oddają „ojca”."
+  },
+  {
+   "ref": "streets:ojca_jozefa_bochenskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (16.07.1997, przecznica ul. Jasienicy, Dz. VIII) dowodzi nazwy, a W1 dat 1902–1995 oraz roli dominikanina, logika i filozofa; zakonny tytuł „Ojca” zgadza się z tą osobą."
+  },
+  {
+   "ref": "streets:ojcowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 wskazuje, że „Ojcowska” była dawną nazwą dzisiejszych ulic Friedleina i Nizinnej, więc słusznie nie datuje tej ulicy; wywód od Ojcowa jest odczytaniem nazwy, zgodnym w EN i DE."
+  },
+  {
+   "ref": "streets:okrag",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; „okrąg” objaśniono jako kształt koła, EN „circle” i DE „Kreis” poprawne."
+  },
+  {
+   "ref": "streets:okraglak",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów i brak nazwy w wykazie MSIP; panel podaje dwa znaczenia słowa (kloc drewna, budynek na planie koła) i zaznacza, że nie wiadomo, o które chodzi, także w EN i DE."
+  },
+  {
+   "ref": "streets:okreglik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Nazwa jest w wykazie MSIP, ale nie ma żadnego dowodu; panel pokazuje niewiadomą i neutralną kategorię „Inne”."
+  },
+  {
+   "ref": "streets:okrezna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; „prowadząca naokoło, nie najkrótszą drogą” wiernie oddają EN „roundabout, not taking the shortest route” i DE „auf einem Umweg”."
+  },
+  {
+   "ref": "streets:okrezna_boczna",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 i N1 dotyczą ul. Bocznej na Zakrzówku i słusznie ich nie użyto; 23-metrowego obiektu nie ma w wykazie MSIP; tekst objaśnia tylko oba człony nazwy."
+  },
+  {
+   "ref": "streets:okulistow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa jest w MSIP; dopełniacz liczby mnogiej uzasadnia odniesienie do grupy lekarzy, przekłady poprawne. Poza zakresem aspektów: panel pokazuje 115 m, a oś MSIP ma 793 m."
+  },
+  {
+   "ref": "streets:okolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP (617 m); „okrężna, biegnąca dookoła” odpowiada EN „circular, running around” i DE „ringförmig, rundherum führend”."
+  },
+  {
+   "ref": "streets:olchowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa jest w MSIP; wywód od olchy poprawny, EN „alder” i DE „Erle” właściwe. Poza zakresem aspektów: panel pokazuje 191 m, a oś MSIP ma 681 m."
+  },
+  {
+   "ref": "streets:oleandry",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: teatr „Pod Oleandrami”, wystawa 1912 r., I Kompania Kadrowa w sierpniu 1914 r., nadanie w 1932 r.; obie odrzucane hipotezy (Olędry, wiklina) pokazano z zastrzeżeniami źródła, także w EN i DE."
+  },
+  {
+   "ref": "streets:olgi_boznanskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza daty 1865–1940 i rolę malarki, portrecistki i modernistki; panel mówi o prawdopodobnym patronie, bo nie ma aktu; forma żeńska w EN i DE poprawna."
+  },
+  {
+   "ref": "streets:olimpijska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie w latach 50., nazwa z 1956 r. oraz motywacja (obiekty Cracovii i Wisły, igrzyska) są w komplecie w tekście, na osi i w przekładach."
+  },
+  {
+   "ref": "streets:olkuska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP (203 m); tekst podaje tylko pochodzenie od Olkusza, EN i DE bez dodatków."
+  },
+  {
+   "ref": "streets:olszanicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Olszanicę w Dzielnicy VII, tej samej co ulica; panel słusznie nie traktuje artykułu jako dowodu nadania i podaje jedynie odczytanie nazwy."
+  },
+  {
+   "ref": "streets:olszanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie w latach 20., nazwa z 1928 r. i kierunek ku Olszy, wówczas przedmieściu; tekst odróżnia ówczesny status Olszy, a EN i DE to powtarzają."
+  },
+  {
+   "ref": "streets:olszecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Nazwa jest w wykazie MSIP; brak dowodu, czy pochodzi od Olszy, czy od innego słowa; panel pokazuje niewiadomą i nie zgaduje."
+  },
+  {
+   "ref": "streets:olsztynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa jest w MSIP; pochodzenie od Olsztyna odczytano z nazwy, bez wskazywania dokumentu, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:olszyny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga wojskowa z lat 1880–1890, nazwa około 1935 r., las wycięty około 1850 r. i skrócenie w 1951 r. zgadzają się w tekście i przekładach; X1 (Olszyny Boczna) dotyczy ul. Lesistej.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy tekstowi („nazwę otrzymała około 1935 r.”) i osi czasu („ok. 1935 · Nadanie nazwy”) tego samego panelu.",
+     "evidence": "M1: „Nazwę otrzymała w latach trzydziestych (ok. r. 1935 - DRK 1935).”",
+     "fix": "Nagłówek PL: „Nazwa z ok. 1935 r.” EN: “Named around 1935” DE: „Benannt um 1935“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ondraszka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza przydomek, daty 1680–1715 i zbójnika z Beskidu Morawsko-Śląskiego; panel zaznacza, że patron jest tylko prawdopodobny, a przekłady nie dodają faktów."
+  },
+  {
+   "ref": "streets:opalowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (2.07.2003, przecznica ul. Braci Czeczów, Dz. XII) nadaje nazwę; akt znoszący dawną ul. Opalową w Dz. III i XV dotyczy innego obiektu; wywód od opalu jest odczytaniem słowa.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 2003 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+     "evidence": "B1: „Nadaje się nazwy niżej wymienionym ulicom bezimiennym […] 4/ ul. Opalowa”.",
+     "fix": "PL: „Odczytane z samej nazwy”, opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone”, “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“, „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:opata_salwinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (22.04.1998, os. Lesisko) podaje tylko „Opata Salwińskiego”; panel uczciwie mówi, że nie ustalono osoby, a EN „abbot” i DE „Abt” są poprawne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1998 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom dotąd bezimiennym […] 31/ ul. Opata Salwińskiego”.",
+     "fix": "PL: „Odczytane z samej nazwy”, opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone”, “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“, „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:opatkowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Opatkowice w Dzielnicy X, tej samej co ulica; tekst podaje tylko odczytanie od nazwy miejscowości i nie przypisuje artykułowi roli dowodu nadania."
+  },
+  {
+   "ref": "streets:opolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 17.03.1999 to korekta przebiegu, więc panel słusznie pokazuje zmianę geometrii, a datę nadania jako nieustaloną; pochodzenie od Opola odczytano z nazwy."
+  },
+  {
+   "ref": "streets:opty",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996) nadaje nazwę bez motywacji, a W1 potwierdza jacht Leonida Teligi i samotny rejs 1967–1969; EN i DE zachowują „jako pierwszy Polak samotnie”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1996 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Opty”.",
+     "fix": "PL: „Odczytane z samej nazwy”, opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone”, “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“, „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:oraczy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP (221 m); dopełniacz liczby mnogiej od „oracz” uzasadnia odniesienie do grupy, EN „ploughman” i DE „Pflüger” poprawne."
+  },
+  {
+   "ref": "streets:orawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie i nazwa w 1926 r., nazwa konwencjonalna od krainy Orawa; tekst i oś czasu zgodne, dzielnica wydrukowana w monografii to Ludwinów, dziś Podgórze.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "W wykazie źródeł użytkownik widzi tytuł hasła z błędem OCR: „s. 117 (hasło: O rawska, ulica)”.",
+     "evidence": "M1: tytuł „O rawska, ulica”; nota recenzenta: „Tytuł hasła w OCR: „O rawska”; zgodność nazwy i typu potwierdzona”.",
+     "fix": "„s. 117 (hasło: Orawska, ulica)”; ten sam tytuł hasła w EN i DE."
+    }
+   ]
+  },
+  {
+   "ref": "streets:organki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa jest w MSIP; podano dwa znaczenia słowa (harmonijka ustna, małe organy) i zaznaczono, że powód użycia nie jest znany, także w EN i DE."
+  },
+  {
+   "ref": "streets:orla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zgodna z MSIP; wywód od „orzeł” poprawny, EN „eagle, a large bird of prey” i DE „Adler, ein großer Greifvogel” wierne."
+  },
+  {
+   "ref": "streets:orleanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (19.02.1997) umieszcza ulicę przy Zawiłej w dawnej Dzielnicy VIII, dziś X, co odpowiada zmianie granic; pochodzenie od Orleanu odczytano z nazwy, egzonim w EN i DE poprawny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1997 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 4/ ul. Orleańska”.",
+     "fix": "PL: „Odczytane z samej nazwy”, opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone”, “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“, „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:orlich_gniazd",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (19.04.1995, od ul. Chabrowej do Chabrowej) dowodzi nazwy, a W1 opisuje jurajskie zamki i warownie między Krakowem a Częstochową; EN i DE podają też nazwę polską i sens dosłowny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1995 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1. Ulica Orlich Gniazd”.",
+     "fix": "PL: „Odczytane z samej nazwy”, opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone”, “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“, „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:orlat_lwowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.12.1993, § 2) przywraca pełną nazwę w miejsce „Orląt”, a W1 potwierdza młodych obrońców Lwowa z lat 1918–1920; tekst mówi o przywróceniu poprawnie w trzech językach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1993 r.” przedstawia przywrócenie pełnej nazwy jako jej początek; data pierwszego nadania nie jest znana, a oś czasu ma tylko ogólne „Przyjęcie aktu”.",
+     "evidence": "B1: „Przywraca się ulicy Orląt pełną nazwę - ul. Orląt Lwowskich.”",
+     "fix": "Nagłówek PL: „Pełna nazwa przywrócona w 1993 r.” EN: “Full name restored in 1993” DE: „Voller Name 1993 wiederhergestellt“"
+    }
+   ]
+  }
+ ]
+}

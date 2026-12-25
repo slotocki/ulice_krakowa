@@ -1,0 +1,770 @@
+{
+ "batch": "S08-AUDIT-B017",
+ "objects": [
+  {
+   "ref": "streets:jana_stanislawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia trzech Janów Stanisławskich (malarz 1860–1907, anglista 1893–1973, satyryk 1936–2007), a brak aktu; nieustalony patron i brak dat w panelu są zgodne z dowodem."
+  },
+  {
+   "ref": "streets:jana_strozeckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Daty 1869–1918 i rolę porównano z W1; W1 podaje obie formy nazwiska (Strożecki a. Stróżecki), więc różnica między kartą a nazwą ulicy nie jest błędem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1869 – 1918”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 21 czerwca 1869 w Chmielniku, zm. 3 sierpnia 1918 w Privas”",
+     "fix": "Karta patrona: PL „1869 – 1918”, EN “1869 – 1918”, DE „1869 – 1918“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE „einen sozialistischen und unabhängigkeitspolitischen Aktivisten” (oraz rola „sozialistischer und unabhängigkeitspolitischer Aktivist”) to nienaturalna kalka.",
+     "evidence": "W1: „działacz socjalistyczny i niepodległościowy”",
+     "fix": "PL bez zmian: „Nazwa odnosi się do Jana Stróżeckiego (1869–1918), działacza socjalistycznego i niepodległościowego.” EN bez zmian: “The name refers to Jan Stróżecki (1869–1918), a socialist and independence activist.” DE: „Der Name bezieht sich auf Jan Stróżecki (1869–1918), einen Sozialisten und Aktivisten der polnischen Unabhängigkeitsbewegung.“ Rola DE: „Sozialist und Aktivist der polnischen Unabhängigkeitsbewegung“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_styki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.09.1995) wprost nadaje nazwę ul. Jana Styki w Dzielnicy IV, a W1 potwierdza daty 1858–1925 i rolę malarza oraz ilustratora; rok w nagłówku zgodny."
+  },
+  {
+   "ref": "streets:jana_surzyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia dwóch działaczy o tym nazwisku, W3 opisuje tylko położenie ulicy; „nie ustalono, o którą osobę chodzi” jest uczciwe."
+  },
+  {
+   "ref": "streets:jana_szastera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1741–1793, zawód i profesurę w Szkole Głównej Koronnej porównano z W1; tekst zgodny, rok śmierci na karcie niesłusznie przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1741 – ok. 1793”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 27 listopada 1741 w Krakowie, zm. 9 lipca 1793 tamże”",
+     "fix": "Karta patrona: PL „1741 – 1793”, EN “1741 – 1793”, DE „1741 – 1793“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_tarnowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano kolejno: koniec XIX w., prawdopodobnie Głowackiego, 1909 Potockiego, 1917 nazwa obecna z motywacją po włączeniu Podgórza; hetman (1488–1561) właściwy, W1 (biskup Kraska) słusznie pominięty."
+  },
+  {
+   "ref": "streets:jana_woronicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano W1 z tekstem: daty 1757–1829 zgodne, ale opis nie wspomina o godności biskupa krakowskiego i prymasa.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1757 – 1829”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 28 czerwca 1757 w Tajkurach lub Brodowie pod Ostrogiem, zm. 6/7 grudnia 1829 w Wiedniu” (niepewne są miejsce urodzenia i dzień śmierci, nie lata)",
+     "fix": "Karta patrona: PL „1757 – 1829”, EN “1757 – 1829”, DE „1757 – 1829“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst nazywa patrona tylko „polskim duchownym rzymskokatolickim, kaznodzieją i poetą”; pominięto istotny fakt z dowodu: był biskupem krakowskim, a potem arcybiskupem warszawskim i prymasem.",
+     "evidence": "W1: „biskup diecezjalny krakowski w latach 1816–1829, arcybiskup metropolita warszawski i prymas Królestwa Polskiego w latach 1828–1829”",
+     "fix": "PL: „Nazwa odnosi się do Jana Pawła Woronicza (1757–1829), polskiego duchownego rzymskokatolickiego, kaznodziei i poety, biskupa krakowskiego, a następnie arcybiskupa warszawskiego i prymasa Królestwa Polskiego.” EN: “The name refers to Jan Paweł Woronicz (1757–1829), a Polish Roman Catholic clergyman, preacher and poet, Bishop of Kraków and later Archbishop of Warsaw and Primate of the Kingdom of Poland.” DE: „Der Name bezieht sich auf Jan Paweł Woronicz (1757–1829), einen polnischen römisch-katholischen Geistlichen, Prediger und Dichter, Bischof von Krakau und später Erzbischof von Warschau und Primas des Königreichs Polen.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_xxiii",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Papież Jan XXIII (1881–1963) zgodny z W1, egzonimy John XXIII i Johannes XXIII. poprawne; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1881 – ok. 1963”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 25 listopada 1881 w Sotto il Monte, zm. 3 czerwca 1963 w Watykanie”",
+     "fix": "Karta patrona: PL „1881 – 1963”, EN “1881 – 1963”, DE „1881 – 1963“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_zamoyskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst zgodny z M1 (Krzemionki, ok. 1890 Mickiewicza, 1917 nazwa obecna, przedłużenie w latach 60.) i B1 (pisownia 1994), ale nagłówek bierze rok korekty pisowni za rok nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Nazwa z 1994 r.”, a źródło 1 ma opis „zmienia nazwę”, choć uchwała z 1994 r. poprawiła tylko pisownię (Zamojskiego na Zamoyskiego); imię Zamoyskiego ulica nosi od 1917 r., co mówi też tekst w tym samym panelu.",
+     "evidence": "M1: „po włączeniu Podgórza do Krakowa w r. 1917 (DRK 1917) otrzymała nazwę obecną”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 23. „ul. Jana Zamojskiego” […] zmienia się na „ul. Jana Zamoyskiego””",
+     "fix": "Nagłówek: PL „Nazwa z 1917 r.”, z rokiem 1917 także w EN i DE (year = 1917). Relację uchwały CXII/744/94 zmienić z renames na korektę pisowni (amends), aby nie wyznaczała roku nazwy, a etykietę „Jana Zamojskiego” z 1917 r. uznać za tę samą nazwę. Zdarzenie z 13 maja 1994 r. pozostawić."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1542 – ok. 1605”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "M1: „JAN ZAMOJSKI (1542-1605)”; W1: „ur. 19 marca 1542, zm. 3 czerwca 1605”",
+     "fix": "Karta patrona: PL „1542 – 1605”, EN “1542 – 1605”, DE „1542 – 1605“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_zygmunta_robla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, § 2 pkt 19) potwierdza zmianę z ul. T. Dąbala na Jana Zygmunta Robla, a W1 daty 1886–1962, UJ i zespół badający zbrodnię katyńską."
+  },
+  {
+   "ref": "streets:jana_lazarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza kolarza torowego Jana Łazarskiego (1892–1968), po karierze działacza i trenera; EN i DE wiernie oddają kolejność ról."
+  },
+  {
+   "ref": "streets:janiny_porazinskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1882–1971 i role zgodne z W1, lecz tekst pomija twórczość dla dzieci, którą dowód wyróżnia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst „polskiej prozaiczki, redaktorki i tłumaczki literatury skandynawskiej” pomija istotny fakt z dowodu: twórczość głównie dla dzieci.",
+     "evidence": "W1: „Swoją twórczość szczególnie poświęciła literaturze dziecięcej.”",
+     "fix": "PL: „Nazwa odnosi się do Janiny Porazińskiej (1882–1971), polskiej prozaiczki, autorki przede wszystkim utworów dla dzieci, redaktorki i tłumaczki literatury skandynawskiej.” EN: “The name refers to Janina Porazińska (1882–1971), a Polish prose writer known chiefly for her children’s literature, editor and translator of Scandinavian literature.” DE: „Der Name bezieht sich auf Janina Porazińska (1882–1971), eine polnische Prosaschriftstellerin, die vor allem Kinderliteratur schrieb, Redakteurin und Übersetzerin skandinavischer Literatur.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:janosika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje polską formę Janosik oraz lata 1688 i 1713 (niepewne są tylko dni); opis zbójnika i bohatera słowackiego zgodny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1688 – ok. 1713”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 25 stycznia lub 25 lutego 1688, zm. 17 lub 18 marca 1713” (wahanie dotyczy dnia, nie roku)",
+     "fix": "Karta patrona: PL „1688 – 1713”, EN “1688 – 1713”, DE „1688 – 1713“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:janowa_wola",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano powstanie w latach 20., osadę Czyżowa/Janowa Wola, zasadźcę komesa Jana, błędną lokalizację nazwy i ul. Czyżówka; daty osady nie trafiły do dziejów ulicy."
+  },
+  {
+   "ref": "streets:jantarowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jantar” = bursztyn to samo odczytanie słowa, literal Amber/Bernstein poprawne."
+  },
+  {
+   "ref": "streets:janusza_korczaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 50., Prądnicka Boczna do 1961 r. i biogram (1878–1942, Dom Sierot, śmierć z wychowankami) zgodne z M1; wahanie W1 co do 1878/1879 odnotowane w nocie, wybrano rok z monografii."
+  },
+  {
+   "ref": "streets:janusza_kurtyki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.2021) nadaje nazwę Rondo Janusza Kurtyki w ciągu ul. Wita Stwosza, a pełny tekst J1 zawiera biogram z datami 1960–2010 i prezesurą IPN 2005–2010."
+  },
+  {
+   "ref": "streets:janusza_meissnera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1901–1978 zgodne z W1; brak dokumentu nadania oznaczony prawidłowo, lecz pominięto lotnictwo, które podają W1 i W2.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst podaje tylko „polskiego pisarza i dziennikarza”, pomijając, że był pilotem wojskowym, co dowody wymieniają jako istotną część biogramu.",
+     "evidence": "W1: „kapitan pilot Wojska Polskiego”; W2: „Janusza Meissnera, polskiego lotnika, dziennikarza oraz pisarza”",
+     "fix": "PL: „Nazwa odnosi się do Janusza Meissnera (1901–1978), polskiego pisarza i dziennikarza, kapitana pilota Wojska Polskiego.” EN: “The name refers to Janusz Meissner (1901–1978), a Polish writer and journalist, and a captain and pilot in the Polish Army.” DE: „Der Name bezieht sich auf Janusz Meissner (1901–1978), einen polnischen Schriftsteller und Journalisten, Hauptmann und Piloten der polnischen Armee.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:janusza_supniewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w 1952 r., Szoferska do 1985 r. i podręcznik farmakologii zgodne z M1; tylko rok śmierci na karcie niesłusznie przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1899 – ok. 1964”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "M1: „JANUSZ SUPNIEWSKI (1899-1964)”; W1: „zm. 3 czerwca 1964 w Krakowie”",
+     "fix": "Karta patrona: PL „1899 – 1964”, EN “1899 – 1964”, DE „1899 – 1964“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jar",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (18.09.1996) nadaje nazwę ul. Jar w Dzielnicy X; znaczenie odczytano ze słowa, a EN zaznacza, że „jar” to słowo polskie, więc nie myli się ze słoikiem."
+  },
+  {
+   "ref": "streets:jaroslawa_dolinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje rok urodzenia 1881, śmierć 25.11.1971 oraz „inżynier, doktor nauk technicznych”; panel i tłumaczenia powtarzają dokładnie to."
+  },
+  {
+   "ref": "streets:jaroslawa_iwaszkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 (16.10.1996) nie wskazuje, o którego Iwaszkiewicza chodzi; „najprawdopodobniej” i ostrzeżenie o homonimie (W2: lekarz 1906–1985) są właściwe, błędne jest tylko „ok.” na karcie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1894 – ok. 1980”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 20 lutego 1894 w Kalniku, zm. 2 marca 1980 w Warszawie”",
+     "fix": "Karta patrona: PL „1894 – 1980”, EN “1894 – 1980”, DE „1894 – 1980“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jaroslawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Przymiotnik od miasta Jarosław odczytany poprawnie, bez twierdzeń o motywacji; zastrzeżenie dotyczy tylko zdania EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN “The name is formed from the town of Jarosław.” jest nienaturalne: nazwę tworzy się od nazwy miasta, nie od miasta.",
+     "evidence": "Brak dowodu zewnętrznego; porównanie z tekstem PL „Nazwa utworzona od miasta Jarosław.”",
+     "fix": "PL bez zmian: „Nazwa utworzona od miasta Jarosław.” EN: “The name is derived from the name of the town of Jarosław.” DE bez zmian: „Der Name ist von der Stadt Jarosław abgeleitet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jarzynowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jarzyna” = warzywo, Vegetable i Gemüse to poprawne odczytanie słowa."
+  },
+  {
+   "ref": "streets:jarzebinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dwumetrowy odcinek przy granicy opatrzono ostrzeżeniem o sąsiedniej gminie; jarzębina = rowan/Eberesche poprawnie."
+  },
+  {
+   "ref": "streets:jarzebiny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Osobny obiekt (535 m) od Jarzębinowej; dopełniacz „Jarzębiny” trafnie sprowadzono do rzeczownika „jarzębina”, tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:jaselkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, § 3 pkt 14) nadaje nazwę Jasełkowa w Dzielnicy XVII; jasełka = nativity play/Krippenspiel oddane poprawnie."
+  },
+  {
+   "ref": "streets:jasia_i_malgosi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza baśń o dwojgu dzieci zostawionych w lesie przez macochę; postacie oznaczono jako fikcyjne, tytuły Hansel and Gretel oraz Hänsel und Gretel ustalone."
+  },
+  {
+   "ref": "streets:jasielska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Przymiotnik „jasielska” poprawnie wywiedziono od Jasła, bez dopisanej motywacji; zastrzeżenie dotyczy tylko zdania EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN “The name is formed from the town of Jasło.” jest nienaturalne: nazwę tworzy się od nazwy miasta, nie od miasta.",
+     "evidence": "Brak dowodu zewnętrznego; porównanie z tekstem PL „Nazwa utworzona od miasta Jasło.”",
+     "fix": "PL bez zmian: „Nazwa utworzona od miasta Jasło.” EN: “The name is derived from the name of the town of Jasło.” DE bez zmian: „Der Name ist von der Stadt Jasło abgeleitet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jaskrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jaskier” = buttercup/Hahnenfuß to trafne odczytanie nazwy rośliny."
+  },
+  {
+   "ref": "streets:jaskolcza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano Królowej Jadwigi, zmianę w 1912 r., nieoficjalne Nadwiśle i konwencjonalność nazwy; „prawdopodobnie pod koniec XIX w.” zachowano w PL, EN i DE."
+  },
+  {
+   "ref": "streets:jasna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do ul. Bogusławskiego, czyli innego obiektu, i słusznie go nie użyto; „jasna” jako bright/hell to samo odczytanie słowa."
+  },
+  {
+   "ref": "streets:jasnogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, § 2 pkt 33) potwierdza zmianę z J. Gagarina na Jasnogórską, a W1 położenie Jasnej Góry w Częstochowie."
+  },
+  {
+   "ref": "streets:jastrzebia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik od „jastrząb” odczytany poprawnie, hawk i Habicht właściwe."
+  },
+  {
+   "ref": "streets:jaworowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Koniec lat 40., teren fortu i Praska Boczna do 1956 r. zgodne z M1; nieznany powód wyboru nazwy i „być może” rosnący jawor zachowano we wszystkich językach."
+  },
+  {
+   "ref": "streets:jaworskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Samo nazwisko, a W1 to ujednoznacznienie dwóch Władysławów Leopoldów Jaworskich; nieustalenie patrona jest zgodne z dowodem."
+  },
+  {
+   "ref": "streets:jaxy_gryfity",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje „ur. 1120, zm. ok. 1176”; panel trafnie stawia „ok.” tylko przy roku śmierci, a fundacja w Miechowie i krucjata zgodne."
+  },
+  {
+   "ref": "streets:jazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jaz” jako budowla piętrząca wodę = weir/Wehr, poprawnie."
+  },
+  {
+   "ref": "streets:jalowcowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jałowiec” = juniper/Wacholder, dopisek o iglastym krzewie objaśnia tylko słowo."
+  },
+  {
+   "ref": "streets:jasminowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jaśmin” = jasmine/Jasmin, dopisek o ozdobnym krzewie jednakowy w trzech językach."
+  },
+  {
+   "ref": "streets:jeleniogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik od Jeleniej Góry odczytany poprawnie, w EN i DE zachowano polską nazwę miasta."
+  },
+  {
+   "ref": "streets:jeleniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jeleń” = deer/Hirsch, objaśnienie słownikowe jednakowe w PL, EN i DE."
+  },
+  {
+   "ref": "streets:jemiolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „jemioła” = mistletoe/Mistel jako roślina półpasożytnicza, poprawnie."
+  },
+  {
+   "ref": "streets:jemioluszek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dopełniacz liczby mnogiej od „jemiołuszka” rozpoznany właściwie; waxwings/Seidenschwänze to ptaki, nie pomylono ich z jemiołą."
+  },
+  {
+   "ref": "streets:jeremiego_wisniowieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (16.07.1997, § 2 pkt 20) nadaje pełną nazwę ulicy w Dzielnicy XVIII, a W1 potwierdza lata 1612–1651, tytuł książęcy, dowództwo i województwo ruskie."
+  },
+  {
+   "ref": "streets:jerozolimska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sąsiedztwo cmentarza żydowskiego, ul. Abrahama, droga polna i nadanie ok. 1921 r. zgodne z M1; nagłówek panelu przeczy jednak tej dacie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć tekst mówi „nazwę ulica otrzymała około 1921 r.”, a w dziejach nazwy jest „ok. 1921 · Nadanie nazwy”.",
+     "evidence": "M1: „Wcześniejsza droga polna ulicą stała się i nazwę otrzymała około r. 1921 (DRK 1921).”",
+     "fix": "Nagłówek: PL „Nazwa z ok. 1921 r.”, EN “Named c. 1921”, DE „Name von ca. 1921“ (uwzględnić zdarzenia nadania nazwy z precyzją circa, zachowując oznaczenie przybliżenia)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_bajana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pułkownik pilot Jerzy Bajan (1901–1967) zgodny z W1, stopień name_only właściwy; na karcie oba lata niesłusznie przybliżone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1967”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 4 czerwca 1901 we Lwowie, zm. 27 czerwca 1967 w Londynie”",
+     "fix": "Karta patrona: PL „1901 – 1967”, EN “1901 – 1967”, DE „1901 – 1967“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_dobrzyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (20.03.1996) podaje tylko imię i nazwisko, W2 dwóch Jerzych Dobrzyckich; tekst uczciwie mówi „zapewne”, lecz oznaczenie stopnia wiedzy jest z nim sprzeczne.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel oznacza pochodzenie nazwy jako „Potwierdzone w źródle” (knowledge=documented), a jednocześnie pokazuje „PRAWDOPODOBNY PATRON (Z BRZMIENIA NAZWY)”, ostrzeżenie „nazwa może upamiętniać kogoś innego” i tekst „odnosi się zapewne do…”. Dokument nie potwierdza, o którego Dobrzyckiego chodzi. W tej samej sytuacji ul. Jarosława Iwaszkiewicza ma name_only.",
+     "evidence": "B1: „5/ ul. Jerzego Dobrzyckiego- położonej w Dzielnicy VII” (bez wskazania osoby); W2: „Jerzy Dobrzycki (1900-1972), polski historyk sztuki Jerzy Dobrzycki (1927-2004), polski historyk nauki, astronom”",
+     "fix": "Ustawić etymology.basis = \"name_only\", czyli knowledge = name_only (oznaczenie odczytania z nazwy zamiast „Potwierdzone w źródle”). Teksty PL, EN i DE oraz zdarzenie z 20 marca 1996 r. bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_fedkowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza malarza kolorystę Jerzego Fedkowicza (1891–1959); „colourist painter” i „Maler und Kolorist” wierne."
+  },
+  {
+   "ref": "streets:jerzego_giedroycia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.06.2002) nadaje nazwę ulicy projektowanej w Dzielnicy XVIII, a W1 potwierdza wydawcę i publicystę; wątpliwość w W1 dotyczy dnia, nie roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1906 – 2000”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+     "evidence": "W1: „ur. 14 lipca?/27 lipca 1906 w Mińsku, zm. 14 września 2000 w Maisons-Laffitte” (niepewny dzień, rok pewny)",
+     "fix": "Karta patrona: PL „1906 – 2000”, EN “1906 – 2000”, DE „1906 – 2000“ (usunąć birth_circa/death_circa). W regexie wymagać granicy słowa: `\\bca\\.?` zamiast `ca\\.?`; błąd jest systemowy, więc przebudować projekcję całego wydania."
+    }
+   ]
+  }
+ ]
+}

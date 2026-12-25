@@ -1,0 +1,385 @@
+{
+ "batch": "L004",
+ "items": [
+  {
+   "ref": "landmarks:os_centrum_c",
+   "reason": "W1 podaje dawne oznaczenie (osiedle C-31) i lata budowy, ale nie pochodzenie nazwy; objaśnienie „centrum” + C to odczyt z brzmienia.",
+   "fixed": {
+    "ref": "landmarks:os_centrum_c",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z rzeczownika „centrum” i wyróżniającej litery C. Osiedle powstało w latach 1950–1954 i leży na północny zachód od Placu Centralnego. Do 1959 r. nosiło oznaczenie C-31.",
+      "en": "The name consists of the noun “centrum” (centre) and the distinguishing letter C. The estate was built in 1950–1954 and lies north-west of Plac Centralny. Until 1959 it was designated C-31.",
+      "de": "Der Name besteht aus dem Substantiv „centrum“ (Zentrum) und dem Unterscheidungsbuchstaben C. Die Siedlung entstand in den Jahren 1950–1954 und liegt nordwestlich des Plac Centralny. Bis 1959 trug sie die Bezeichnung C-31."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1954"
+      },
+      {
+       "id": "W1",
+       "quote": "do roku 1959 osiedle C-31"
+      },
+      {
+       "id": "W1",
+       "quote": "Znajduje się na północny zachód od Placu Centralnego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre C",
+     "de": "Zentrum C"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle C-31",
+      "precision": "range",
+      "start": 1950,
+      "end": 1954,
+      "original_label": "Osiedle powstało w latach 1950–1954",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1954"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum C",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle C-31",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum C (do roku 1959 osiedle C-31)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana nazwy z C-31 na Centrum C według W1; rok 1959 wynika z określenia „do roku 1959”."
+   }
+  },
+  {
+   "ref": "landmarks:os_centrum_d",
+   "reason": "W1 podaje dawne oznaczenie (Osiedle D-3) i lata budowy, ale nie pochodzenie nazwy; objaśnienie „centrum” + D to odczyt z brzmienia.",
+   "fixed": {
+    "ref": "landmarks:os_centrum_d",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z rzeczownika „centrum” i wyróżniającej litery D. Osiedle powstało w latach 1950–1956 i leży po zachodniej stronie Placu Centralnego. Do 1959 r. nosiło oznaczenie D-3.",
+      "en": "The name consists of the noun “centrum” (centre) and the distinguishing letter D. The estate was built in 1950–1956 and lies on the western side of Plac Centralny. Until 1959 it was designated D-3.",
+      "de": "Der Name besteht aus dem Substantiv „centrum“ (Zentrum) und dem Unterscheidungsbuchstaben D. Die Siedlung entstand in den Jahren 1950–1956 und liegt auf der Westseite des Plac Centralny. Bis 1959 trug sie die Bezeichnung D-3."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1956"
+      },
+      {
+       "id": "W1",
+       "quote": "do roku 1959 Osiedle D-3"
+      },
+      {
+       "id": "W1",
+       "quote": "Znajduje się po zachodniej stronie Placu Centralnego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre D",
+     "de": "Zentrum D"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle D-3",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "Osiedle powstało w latach 1950–1956",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1956"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum D",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle D-3",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum D (do roku 1959 Osiedle D-3)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana nazwy z D-3 na Centrum D według W1; rok 1959 wynika z określenia „do roku 1959”."
+   }
+  },
+  {
+   "ref": "landmarks:os_akademickie",
+   "reason": "Uchwała tylko nadaje nazwę, a znaczenie „związany z uczelnią” odczytano z przymiotnika; stopień zmieniono na name_only.",
+   "fixed": {
+    "ref": "landmarks:os_akademickie",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę osiedle Akademickie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadała uchwała Rady Miasta Krakowa z 28 kwietnia 2004 r. kompleksowi budynków mieszkalnych w pobliżu ul. Stanisława Skarżyńskiego. Nazwa pochodzi od przymiotnika „akademicki”, czyli związany z uczelnią.",
+      "en": "The name was given by a resolution of the Kraków City Council of 28 April 2004 to a complex of residential buildings near ulica Stanisława Skarżyńskiego. The name derives from the adjective “akademicki”, meaning connected with a university.",
+      "de": "Den Namen verlieh ein Beschluss des Krakauer Stadtrats vom 28. April 2004 einem Komplex von Wohngebäuden in der Nähe der ulica Stanisława Skarżyńskiego. Der Name geht auf das Adjektiv „akademicki“ zurück, das „mit einer Hochschule verbunden“ bedeutet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę osiedle Akademickie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Academic",
+     "de": "Akademisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Akademickie",
+      "precision": "day",
+      "start": "2004-04-28",
+      "end": null,
+      "original_label": "z dnia 2004-04-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLV/432/04 z dnia 2004-04-28, § 1: Nadaje się nazwę osiedle Akademickie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_kosciuszkowskie",
+   "reason": "Nie ustalono, czy przymiotnik odnosi się do samego Kościuszki, czy do insurekcji; usunięto twierdzenie o pośrednim patronie i dopisano to zastrzeżenie.",
+   "fixed": {
+    "ref": "landmarks:os_kosciuszkowskie",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kościuszkowski”, odnoszącego się do Tadeusza Kościuszki (1746–1817), polskiego inżyniera wojskowego i naczelnika insurekcji kościuszkowskiej. Nie ustalono, czy nazwa odnosi się do niego samego, czy do insurekcji.",
+      "en": "The name is derived from the adjective “kościuszkowski”, which refers to Tadeusz Kościuszko (1746–1817), Polish military engineer and commander-in-chief of the Kościuszko Uprising. It has not been established whether the name refers to Kościuszko himself or to the uprising.",
+      "de": "Der Name leitet sich vom Adjektiv „kościuszkowski“ ab, das sich auf Tadeusz Kościuszko (1746–1817) bezieht, einen polnischen Militäringenieur und Oberbefehlshaber des Kościuszko-Aufstands. Es ist nicht geklärt, ob sich der Name auf Kościuszko selbst oder auf den Aufstand bezieht."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Andrzej Tadeusz Bonawentura Kościuszko (ur. 4 lutego 1746 w Mereczowszczyźnie, zm. 15 października 1817 w Solurze) – polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Przymiotnik może odnosić się do samego Kościuszki albo do insurekcji; brak dokumentu nadania nazwy, dlatego patronat nieustalony, a etymologia name_only."
+   }
+  },
+  {
+   "ref": "landmarks:os_albertynskie",
+   "reason": "Uchwała podaje tylko zmianę nazwy; związek z albertynami to odczyt z przymiotnika, więc name_only z „zapewne” i patronat nieustalony.",
+   "fixed": {
+    "ref": "landmarks:os_albertynskie",
+    "category": "religious",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „albertyński”, zapewne od albertynów, zgromadzenia zakonnego. Osiedle powstało jako Bieńczyce E, a następnie do 1991 r. nosiło nazwę Osiedle XX-lecia PRL. Obecną nazwę wprowadziła uchwała Rady Miasta Krakowa z 14 czerwca 1991 r.",
+      "en": "The name is derived from the adjective “albertyński”, probably after the Albertines, a religious congregation. The estate was originally called Bieńczyce E and then, until 1991, Osiedle XX-lecia PRL. The present name was introduced by a resolution of the Kraków City Council of 14 June 1991.",
+      "de": "Der Name leitet sich vom Adjektiv „albertyński“ ab, wahrscheinlich nach den Albertinern, einer Ordensgemeinschaft. Die Siedlung hieß ursprünglich Bieńczyce E und danach bis 1991 Osiedle XX-lecia PRL. Den heutigen Namen führte ein Beschluss des Krakauer Stadtrats vom 14. Juni 1991 ein."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 61/ os. XX-lecia PRL - na os. Albertyńskie"
+      },
+      {
+       "id": "W1",
+       "quote": "powstało jako osiedle Bieńczyce E następnie nosiło nazwę, do roku 1991, osiedle XX-lecia PRL"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Albertyńskie",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 61/ os. XX-lecia PRL - na os. Albertyńskie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Znaczenie nazwy odczytane z przymiotnika; uchwała nie podaje motywacji ani patrona."
+   }
+  },
+  {
+   "ref": "landmarks:os_przy_arce",
+   "reason": "Uchwała tylko zmienia nazwę, a sens „obok Arki” odczytano z brzmienia; stopień zmieniono na name_only.",
+   "fixed": {
+    "ref": "landmarks:os_przy_arce",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa to wyrażenie „przy Arce”, czyli „obok Arki”; nie ustalono, do czego odnosi się słowo „Arka”. W latach 1972–1991 osiedle nosiło nazwę Osiedle Dąbrowszczaków. Obecną nazwę wprowadziła uchwała Rady Miasta Krakowa z 14 czerwca 1991 r.",
+      "en": "The name is the phrase “przy Arce”, meaning “by the Ark”; it has not been established what the word “Ark” refers to. From 1972 to 1991 the estate was called Osiedle Dąbrowszczaków. The present name was introduced by a resolution of the Kraków City Council of 14 June 1991.",
+      "de": "Der Name ist die Wendung „przy Arce“, also „an der Arche“; es ist nicht geklärt, worauf sich das Wort „Arche“ bezieht. Von 1972 bis 1991 hieß die Siedlung Osiedle Dąbrowszczaków. Den heutigen Namen führte ein Beschluss des Krakauer Stadtrats vom 14. Juni 1991 ein."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "20/ os. Dąbrowszczaków - na os. Przy Arce"
+      },
+      {
+       "id": "W1",
+       "quote": "w latach 1972–1991 Osiedle Dąbrowszczaków"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Ark",
+     "de": "An der Arche"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Osiedle Dąbrowszczaków",
+      "precision": "range",
+      "start": 1972,
+      "end": 1991,
+      "original_label": "w latach 1972–1991 Osiedle Dąbrowszczaków",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Przy Arce (w latach 1972–1991 Osiedle Dąbrowszczaków)"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Przy Arce",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 20/ os. Dąbrowszczaków - na os. Przy Arce"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie wskazują, do czego odnosi się „Arka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_zlotej_jesieni",
+   "reason": "EN i DE podają teraz polskie wyrażenie, od którego pochodzi nazwa, a tłumaczenie w nawiasie.",
+   "fixed": {
+    "ref": "landmarks:os_zlotej_jesieni",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadała uchwała Rady Miasta Krakowa z 24 maja 1995 r. Nazwa nawiązuje do wyrażenia „złota jesień”, poetyckiego określenia pory roku.",
+      "en": "The name was given by a resolution of the Kraków City Council of 24 May 1995. The name refers to the Polish phrase “złota jesień” (golden autumn), a poetic term for the season.",
+      "de": "Den Namen verlieh ein Beschluss des Krakauer Stadtrats vom 24. Mai 1995. Der Name bezieht sich auf die polnische Wendung „złota jesień“ (goldener Herbst), eine poetische Bezeichnung für die Jahreszeit."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę 0siedle Złotej Jesieni dla osiedla położonego w Dzielnicy XVI"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Golden Autumn",
+     "de": "Goldener Herbst"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Złotej Jesieni",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 2: Nadaje się nazwę 0siedle Złotej Jesieni"
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

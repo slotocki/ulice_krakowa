@@ -1,0 +1,533 @@
+{
+ "batch": "S08-AUDIT-C2-004",
+ "objects": [
+  {
+   "ref": "streets:golkowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednie usterki usunięte: tekst mówi teraz „od nazwy wsi” i we wszystkich trzech językach podaje zapis „Gołkowicka” z B1; data 24.05.1995 i położenie wsi na Pogórzu Wielickim zgodne z B1 i W1."
+  },
+  {
+   "ref": "streets:golaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Zniknęła myląca etykieta „Miejsce w Krakowie”; W1 opisuje tylko przebieg ulicy, więc „Pochodzenie nieustalone” i brak daty są uczciwe."
+  },
+  {
+   "ref": "streets:golebia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiony na „poświadczona w 1454 r.”; z M1 zgadzają się platea Lutifigulorum 1331, Columbarum 1454, Gołębia 1599, przejście na całą ulicę w II poł. XVIII w. i ujednolicenie w 1881 r. (tylko w tekście); „zapewne” oddaje „widocznie”."
+  },
+  {
+   "ref": "streets:gramatyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano folwark Królowa Wola, dar Piotra Danielowicza z 1517 r. na katedrę gramatyki, bezimienną drogę z lat trzydziestych i nazwę z okresu powojennego (W 1956); EN i DE wierne."
+  },
+  {
+   "ref": "streets:grochowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Usunięto fałszywą datę 1951 z nagłówka i dodano przeniesienie nazwy Olszowa z sąsiedniej ulicy; treść PL zgodna z M1, ale dopisek w zdarzeniu z 1951 r. pozostał po polsku w EN i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Na osi czasu w wersji EN i DE zdarzenie z 1951 r. ma nieprzetłumaczony polski dopisek: „Grochowska (część ulicy, wcześniej Olszowa)”. Bez niego obcojęzyczny czytelnik uzna, że w 1951 r. zmieniono nazwę całej ulicy.",
+     "evidence": "staging/release-2026-12-24/audit/ui_objects.json, streets:grochowska, text.en i text.de: „1951 · Name changed [1] / Grochowska (część ulicy, wcześniej Olszowa)”; M1: „do r. 1951 część jej […] nazywała się ul. Olszowa”",
+     "fix": "PL: „Grochowska (część ulicy, wcześniej Olszowa)” (bez zmian); EN: “Grochowska (part of the street, previously Olszowa)”; DE: „Grochowska (Teil der Straße, zuvor Olszowa)“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:grodzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z M1 zgadzają się gród jako podstawa nazwy, zapisy 1308 i 1313, odcinek Rynek–Okół, nazwy św. Andrzeja i Kazimierska oraz objęcie całości w XVI w.; po polsku w EN i DE został dopisek przy zdarzeniu z XVI w.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Na osi czasu w wersji EN i DE zdarzenie z XVI w. ma nieprzetłumaczony polski dopisek: „Grodzka (cała ulica)”.",
+     "evidence": "staging/release-2026-12-24/audit/ui_objects.json, streets:grodzka, text.en: „16th century · Name assigned [1] / Grodzka (cała ulica)”, tak samo text.de; M1: „Ostatecznie całość ulicy objęto dzisiejszą nazwą w XVI w.”",
+     "fix": "PL: „Grodzka (cała ulica)” (bez zmian); EN: “Grodzka (whole street)”; DE: „Grodzka (gesamte Straße)“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:grunwaldzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kalka „twenties of the 20th century” zastąpiona przez “1920s”; wytyczenie w latach dwudziestych, nadanie 1928 i wydzielenie ul. Francesco Nullo w 1963 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:grzegorzecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Nagłówek poprawiony na „poświadczona w 1878 r.”, a rok 1912 ograniczono do części do mostu na Białusze, zgodnie z M1; Wielopole 1881–1887 też zgodne, lecz dopiski obu zdarzeń są po polsku w EN i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Na osi czasu w wersji EN i DE dwa zdarzenia mają nieprzetłumaczone polskie dopiski: „Wielopole (początkowy odcinek)” i „Grzegórzecka (część do mostu na Białusze)”; to one mówią, że zdarzenia nie dotyczą całej ulicy.",
+     "evidence": "staging/release-2026-12-24/audit/ui_objects.json, streets:grzegorzecka, text.en i text.de; M1: „początkowy odcinek ulicy […] nosił bowiem jej nazwę”, „część ulicy (do mostu na Białusze) otrzymała oficjalnie nazwę ul. Grzegórzeckiej w r. 1912”",
+     "fix": "PL: bez zmian; EN: “Wielopole (initial section)” i “Grzegórzecka (part up to the bridge over the Białucha)”; DE: „Wielopole (Anfangsabschnitt)“ i „Grzegórzecka (Teil bis zur Brücke über die Białucha)“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:grebalowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano brakującą sekcję źródeł z artykułem W1, który potwierdza „Dawna wieś, obecnie osiedle mieszkaniowe”; brak daty nadania i stopień „odczytane z samej nazwy” uczciwe."
+  },
+  {
+   "ref": "streets:gorka_narodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano brakujące źródło W1, które potwierdza osiedle „na północnym skraju Krakowa”; nazwa odczytana z brzmienia, data nieustalona, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:gesia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zachowano zastrzeżenie M1 „według dość niepewnych świadectw” dotyczące pola Gęsie nad Wisłą; bezimienna uliczka na planie z 1916 r. i zakres 1945–1956 z poświadczeniem 1956 zgodne."
+  },
+  {
+   "ref": "streets:glogowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano źródło W1 dla miasta na Dolnym Śląsku; W2 wymienia też wieś Głogów, więc zastrzeżenie „nie ustalono, czy chodzi o miasto” jest zasadne i obecne w EN i DE."
+  },
+  {
+   "ref": "streets:glowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "DE poprawiono na „Der Name bezeichnet…”; lokacja 1257, zapisy 1300 i 1314, sam „Rynek” do końca XIX w., Rynek Główny od 1900 r. oraz targi solny, węglowy i kurzy zgodne z M1."
+  },
+  {
+   "ref": "streets:halicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "EN ma już “1920s”; folwark augustiański, nadanie w 1926 r., pozorna kierunkowość nazwy od Halicza i ostrożny związek z linią kolejową do Lwowa (1861) zgodne z M1."
+  },
+  {
+   "ref": "streets:halki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano źródło W1 (opera narodowa Moniuszki); Halka oznaczona jako postać fikcyjna, a powód nadania i data uczciwie nieustalone."
+  },
+  {
+   "ref": "streets:hansa_christiana_andersena",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Usunięto zdarzenie „Zmiana geometrii” z 2010 r., bo B1 tylko ustala przebieg; pełne imię i nazwisko z B1, daty 1805–1875 i rola z W1 zgodne."
+  },
+  {
+   "ref": "streets:helclow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się oboje fundatorzy z datami 1810–1871 i 1813–1880, Dom Ubogich, nazwy Durchgangstrasse 1807, Przechodowa 1836, Polna 1878 oraz przemianowanie w 1885 r.; role w EN i DE wierne."
+  },
+  {
+   "ref": "streets:heleny_i_leona_patynow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst w trzech językach wyjaśnia teraz, że B1 podaje tylko dopełniacz „Patynów”, a forma Patyna lub Patyn jest niepewna; data 20.03.1996 i brak biogramów zgodne z dowodami."
+  },
+  {
+   "ref": "streets:henryka_dabrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Usunięto „ok. 1818” i dodano nagłówek „z ok. 1920 r.”; daty 1755–1818, dawna nazwa Kraszewskiego i droga ku Płaszowowi zgodne z M1, ale podpis ilustracji jest po angielsku w PL i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Podpis ilustracji w polskim i niemieckim panelu jest po angielsku: „Ilustracja: Unidentified painter”, „Abbildung: Unidentified painter”. W innych panelach ten sam brak autora ma polskie i niemieckie brzmienie.",
+     "evidence": "PANEL PL: „Ilustracja: Unidentified painter · Public domain”; staging/release-2026-12-24/audit/ui_objects.json, streets:henryka_dabrowskiego, text.de: „Abbildung: Unidentified painter”",
+     "fix": "PL: „Ilustracja: malarz nieznany”; EN: “Image: unidentified painter”; DE: „Abbildung: unbekannter Maler“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_i_karola_czeczow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy poprawiony na „Potwierdzone w źródle”, bo B1 podaje oba imiona i nazwisko; zmiana z ul. Braci Czeczów w 2010 r. oraz daty i rola Karola (1852–1910) zgodne z B1 i W1, Henryk uczciwie bez biogramu."
+  },
+  {
+   "ref": "streets:henryka_rowida",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Usunięto zdarzenie „Zmiana geometrii” z 2002 r., bo B1 tylko porządkuje przebieg; imię i nazwisko z B1, daty 1877–1944 i rola pedagoga z W1 zgodne."
+  },
+  {
+   "ref": "streets:henryka_siemiradzkiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "EN “in the Piasek area” i DE „im Stadtteil Piasek“ usuwają poprzednią kalkę; Piasek to dzielnica wydrukowana w haśle M1, a lata 1887, 1890 i 1843–1902 są zgodne."
+  },
+  {
+   "ref": "streets:henryka_sienkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w latach dwudziestych na terenach pofortecznych wykupionych w 1906 r., nadanie w 1925 r., daty 1846–1916 i Nobel 1905 zgodne z M1; EN i DE wierne."
+  },
+  {
+   "ref": "streets:henryka_uziembly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy poprawiony na udokumentowany (B1 nadaje nazwę z pełnym imieniem i nazwiskiem), a podpis ilustracji brzmi już „autor nieznany”; rok 2001 i daty 1879–1949 zgodne z B1 i W1."
+  },
+  {
+   "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zdarzenie 1912 opisano teraz jako zmianę nazwy (wcześniej Szkolna); daty ok. 1550–1620, urzędy, Kłuszyn 1610 i śmierć pod Cecorą zgodne z M1, rozbieżność z W1 (ur. 1547) ujęta we fladze."
+  },
+  {
+   "ref": "streets:hieronima_pinocci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stopień wiedzy poprawiony, bo B1 z 18.09.1996 nadaje nazwę z pełnym imieniem i nazwiskiem; daty 1612–1676 i role z W1 zgodne, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:hieronima_wietora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z 1990 r. jest na osi już tylko raz (B1); Skawińska Boczna, Fornalskiej od 1951 r. i mieszkanie przy bramie Skawińskiej zgodne z M1, a niepewne lata życia podano w tekście jako „po 1480–1546 lub 1547”."
+  },
+  {
+   "ref": "streets:horodelska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Panel mówi teraz „Odczytane z samej nazwy” bez zaprzeczania dokumentowi nadania; przywrócenie w 2019 r. wynika z J1, a data z B1; w EN i DE tytuł źródła 2 pozostał po polsku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W sekcji źródeł wersji EN i DE pozycja 2 ma nieprzetłumaczony polski opis „Uzasadnienie do uchwały nr XV/291/19”, choć pozycja 1 jest przetłumaczona (“Resolution No. XV/291/19”, „Beschluss Nr. XV/291/19“).",
+     "evidence": "staging/release-2026-12-24/audit/ui_objects.json, streets:horodelska, text.en: „2. / Uzasadnienie do uchwały nr XV/291/19 / Open source ↗”, tak samo text.de",
+     "fix": "PL: „Uzasadnienie do uchwały nr XV/291/19” (bez zmian); EN: “Explanatory statement to Resolution No. XV/291/19”; DE: „Begründung zum Beschluss Nr. XV/291/19“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:hugona_kollataja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Zdanie o wytyczeniu ma już orzeczenie; ok. 1895, nieoficjalna nazwa ks. J. Poniatowskiego, nadanie przez Radę w 1909 r. i daty 1750–1812 zgodne z M1, ale podpis ilustracji jest po angielsku w PL i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Podpis ilustracji w polskim i niemieckim panelu jest po angielsku: „Ilustracja: Unknown source”, „Abbildung: Unknown source”. W innych panelach stoi „autor nieznany” / „Urheber unbekannt”.",
+     "evidence": "PANEL PL: „Ilustracja: Unknown source · Public domain”; data/curation/evidence/images.json, „Hugo Kołłątaj”: „author\": \"Unknown source\"",
+     "fix": "PL: „Ilustracja: źródło nieznane”; EN: “Image: unknown source”; DE: „Abbildung: Quelle unbekannt“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ignacego_domeyki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek poprawiony z 1994 na 1952 r. zgodnie z M1; wytyczenie ok. 1936, nazwa Pększyca-Grudzińskiego z 1937 r. i korekta pisowni Domejki→Domeyki z 1994 r. (B1) rozdzielone prawidłowo."
+  },
+  {
+   "ref": "streets:estakada_im_jacka_kaczmarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wykorzystano uchwałę B1 z 24.10.2007: jest nagłówek „z 2007 r.”, zdarzenie, źródło i zdanie o projektowanej estakadzie; lata 1957–2004 podano już bez „ok.”, zgodnie z W1."
+  },
+  {
+   "ref": "streets:inwalidow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie w 1937 r. ku czci inwalidów I wojny światowej i plac Wolności od 1955 r. zgodne z M1; przywrócenie datowano na 1990 r. według B1, a nie na 1991 r. z M1, co potwierdza też W1."
+  },
+  {
+   "ref": "streets:inzyniera_adama_bielanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Niepewność co do osoby jest czytelna (nagłówek, ostrzeżenie o homonimie, „najprawdopodobniej”), a nadanie z 1995 r. zgodne z B1; po usunięciu zdarzenia z 2003 r. zniknęło jednak źródło faktu, który został w tekście.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst nadal podaje „w 2003 r. ustalono przebieg ulicy”, ale na liście źródeł nie ma już uchwały z 2003 r.; są tylko uchwała z 1995 r. i Wikipedia, a żadna z nich tego nie potwierdza.",
+     "evidence": "B2: „Uchwała nr IX/76/03 z dnia 2003-03-26, § 1: 2. Ustala się ciąg komunikacyjny: 1/ ul. inż. Adama Bielańskiego”; w poprzednim cyklu była to pozycja 2 źródeł",
+     "fix": "Przywrócić w źródłach: PL „Uchwała nr IX/76/03 z dnia 26 marca 2003 r. – wspomina nazwę”; EN “Resolution No. IX/76/03 of 26 March 2003 – mentions the name”; DE „Beschluss Nr. IX/76/03 vom 26. März 2003 – erwähnt den Namen“. Inaczej drugie zdanie skrócić: PL „Nadano ją w 1995 r. przecznicy ul. Księcia Józefa.”; EN “It was given in 1995 to a side street of ulica Księcia Józefa.”; DE „Er wurde 1995 einer Querstraße der ulica Księcia Józefa verliehen.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jablonowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Grunty książąt Jabłonowskich, wytyczenie w końcu lat osiemdziesiątych XIX w., nadanie 1890, Stanisława Ziai od 1952 i przywrócenie w 1990 r. zgodne z M1 i B1; słusznie bez patrona indywidualnego."
+  },
+  {
+   "ref": "streets:jadwigi_z_lobzowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pseudonim i osoba Jadwigi Strokowej (1854–1916) zgodne z M1 i W1; lata trzydzieste jako zakres 1930–1939 odpowiadają brzmieniu M1, a rok 1932 pokazano osobno jako poświadczenie."
+  },
+  {
+   "ref": "streets:jakuba_bojki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1857 podano już bez „ok.”, a rola w EN i DE mówi o ruchu chłopskim zamiast “folk writer” / „Volksschriftsteller“; zgodne z W1, patron uczciwie oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:jana_dekerta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie na początku XX w. jako przedłużenie Kraszewskiego (potem Dąbrowskiego), zmiana ok. 1920 r. i biogram 1738–1790 z czarną procesją zgodne z M1; strona ujednoznaczniająca W1 słusznie pominięta."
+  },
+  {
+   "ref": "streets:jana_kantego_andrusikiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Biogram (1815–1850, powstanie chochołowskie) zgodny z W1, a tekst dobrze opisuje korektę z 2008 r.; nagłówek przypisuje jednak dzisiejszej nazwie rok 1966, w którym według B1 zapisano inne imię.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1966 r.” (EN “Name attested in 1966”, DE „Name 1966 belegt“) dotyczy dzisiejszej nazwy, a w 1966 r. zapisano „Józefa Andrusikiewicza”. To nie dawna ani obca forma tej samej nazwy, lecz inne imię patrona. Nagłówek przeczy osi czasu i tekstowi w tym samym panelu; imię Jana Kantego pojawia się w dowodach dopiero w 2008 r., i to jako korekta zapisu.",
+     "evidence": "B1: „wprowadza się w punkcie 10 w miejsce zapisu Andrusikiewicza Józefa - zapis Andrusikiewicza Jana Kantego” (uchwała nr XLI/508/08 z 23.04.2008)",
+     "fix": "Nagłówek: PL „Data nadania nieustalona”; EN “Naming date unknown”; DE „Datum der Namensgebung unbekannt“. Zdarzenia z 1966 i 2008 r. oraz tekst bez zmian."
+    }
+   ]
+  }
+ ]
+}

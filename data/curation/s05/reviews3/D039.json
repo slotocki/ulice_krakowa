@@ -1,0 +1,163 @@
+{
+ "batch": "D039",
+ "items": [
+  {
+   "ref": "streets:ksiedza_jana_kusia",
+   "reason": "Akt nie podaje dat, a W1 wymienia kilka osób o tym nazwisku; tekst wyraża teraz zastrzeżenie zgodne z flagą homonym_risk.",
+   "fixed": {
+    "ref": "streets:ksiedza_jana_kusia",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Kuś",
+       "birth": 1920,
+       "death": 1989,
+       "wiki": null,
+       "role": {
+        "pl": "polski duchowny",
+        "en": "Polish clergyman",
+        "de": "polnischer Geistlicher"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Kuś (1920-1989) – polski duchowny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na ul. Ks. Jana Kusia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię księdza Jana Kusia, najprawdopodobniej duchownego żyjącego w latach 1920–1989. Nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r.; wcześniej była to ulica J. Chmielka.",
+      "en": "The street is named after Father Jan Kuś, most probably the clergyman who lived from 1920 to 1989. The name was given by a resolution of the Kraków City Council of 14 June 1991; before that, the street was called ul. J. Chmielka.",
+      "de": "Die Straße ist nach dem Priester Jan Kuś benannt, höchstwahrscheinlich nach dem Geistlichen dieses Namens, der von 1920 bis 1989 lebte. Der Name wurde mit Beschluss des Krakauer Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. J. Chmielka."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "14/ ul. J. Chmielka - na ul. Ks. Jana Kusia"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Jana Kusia",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 14/ ul. J. Chmielka - na ul. Ks. Jana Kusia"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt mówi „Ks.”, a wśród osób w W1 duchownym jest tylko jedna; strona ujednoznaczniająca, więc bez wiki."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_siemaszki",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1928.",
+   "fixed": {
+    "ref": "streets:ksiedza_kazimierza_siemaszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Siemaszko",
+       "birth": 1847,
+       "death": 1904,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prezbiter katolicki, misjonarz św. Wincentego a Paulo, pedagog",
+        "en": "Polish Catholic priest, Vincentian missionary and educator",
+        "de": "polnischer katholischer Priester, Vinzentiner-Missionar und Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy. Urodzony na Kowieńszczyźnie, działał w Krakowie jako opiekun sierot i nędzarzy."
+        },
+        {
+         "id": "W1",
+         "quote": "Kazimierz Siemaszko CM (ur. 19 grudnia 1847 we wsi Dyskajmie (lit. Dickaimis) na Litwie, zm. 20 maja 1904 w Krakowie) – polski prezbiter katolicki, misjonarz św. Wincentego a Paulo, pedagog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię księdza Kazimierza Siemaszki (1847–1904), kapłana ze zgromadzenia misjonarzy, opiekuna sierot i nędzarzy w Krakowie. Powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez niego zakładu opiekuńczego dla chłopców, a nazwę otrzymała w 1928 r.",
+      "en": "The street is named after Father Kazimierz Siemaszko (1847–1904), a priest of the Congregation of the Mission who cared for orphans and the destitute in Kraków. It was built in the 1920s near the home for boys he had founded, and received its name in 1928.",
+      "de": "Die Straße ist nach Kazimierz Siemaszko (1847–1904) benannt, einem Priester der Kongregation der Mission, der sich in Krakau um Waisen und Notleidende kümmerte. Sie entstand in den 1920er-Jahren in der Nähe des von ihm gegründeten Heims für Jungen und erhielt ihren Namen 1928."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez ks. Siemaszkę zakładu opiekuńczego dla chłopców. Nazwę otrzymała w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy. Urodzony na Kowieńszczyźnie, działał w Krakowie jako opiekun sierot i nędzarzy."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Księdza Kazimierza Siemaszki",
+      "precision": "range",
+      "start": 1920,
+      "end": 1928,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez ks. Siemaszkę zakładu opiekuńczego dla chłopców."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Księdza Kazimierza Siemaszki",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M podaje dzielnicę Krowodrza, dziś IV Prądnik Biały; sąsiednia, więc hasło uwzględniono."
+   }
+  }
+ ]
+}

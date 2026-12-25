@@ -1,0 +1,188 @@
+{
+ "batch": "N049",
+ "items": [
+  {
+   "ref": "streets:uniwersalu_polanieckiego",
+   "reason": "Informacja o akcie wydanym przez Kościuszkę pochodzi z W1, dodano cytat.",
+   "fixed": {
+    "ref": "streets:uniwersalu_polanieckiego",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do uniwersału połanieckiego, aktu prawnego wydanego przez Tadeusza Kościuszkę.",
+      "en": "The name refers to the Połaniec Universal, a legal act issued by Tadeusz Kościuszko.",
+      "de": "Der Name bezieht sich auf das Universal von Połaniec, einen Rechtsakt, der von Tadeusz Kościuszko erlassen wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "akt prawny wydany przez Tadeusza Kościuszkę 7 maja 1794 roku w okolicach miasta Połaniec"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Połaniec Universal",
+     "de": "Universal von Połaniec"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:urzednicza",
+   "reason": "Dodano z M1 rok 1912, budowę domów przez Towarzystwo Urzędników i nieoficjalną nazwę Lea. Źródło nie podaje wprost motywu nazwy, więc podstawa pozostaje name_only.",
+   "fixed": {
+    "ref": "streets:urzednicza",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „urzędniczy” (związany z urzędnikami). Ulicę wytyczono i nazwano w 1912 r.; prowadziła wtedy od ulicy Czarnowiejskiej do pól, a domy budowało przy niej Towarzystwo Urzędników, rodzaj ówczesnej spółdzielni mieszkaniowej. Początkowo nieoficjalnie nazywano ją ul. Lea, ponieważ wytyczono ją z inicjatywy ówczesnego prezydenta miasta J. Lea.",
+      "en": "The name is formed from the adjective “urzędniczy” (relating to officials). The street was laid out and named in 1912; it then ran from ulica Czarnowiejska to the fields, and houses along it were built by the Towarzystwo Urzędników (Officials’ Society), a kind of housing cooperative of the time. At first it was unofficially called ulica Lea, because it was laid out on the initiative of the then mayor, J. Leo.",
+      "de": "Der Name ist vom Adjektiv „urzędniczy“ (die Beamten betreffend) abgeleitet. Die Straße wurde 1912 angelegt und benannt; sie führte damals von der ulica Czarnowiejska zu den Feldern, und die Häuser an ihr baute das Towarzystwo Urzędników (Beamtengesellschaft), eine Art damaliger Wohnungsgenossenschaft. Anfangs nannte man sie inoffiziell ulica Lea, weil sie auf Initiative des damaligen Stadtpräsidenten J. Leo angelegt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912; prowadziła wtedy od ulicy Czarnowiejskiej do pól (DRK 1912), a budowało przy niej domy tzw. Towarzystwo Urzędników (rodzaj ówczesnej spółdzielni mieszkaniowej)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ponieważ inicjatywa wytyczenia ulicy w tym miejscu wyszła od ówczesnego prezydenta miasta J. Lea, początkowo nieoficjalnie nazywano ją ul. Lea."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Officials’",
+     "de": "Beamte"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Urzędnicza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Urzędnicza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Urzędniczej w r. 1912"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 datuje nazwę i wspomina Towarzystwo Urzędników, ale nie mówi wprost, że od niego pochodzi nazwa; dlatego podstawa name_only. „J. Leo” w EN/DE to mianownik od „J. Lea”."
+   }
+  },
+  {
+   "ref": "streets:wadowicka",
+   "reason": "Dopisane hasło M1 wyjaśnia nazwę kierunkiem na Wadowice i podaje dzieje traktu; podstawa document, dodano zdarzenia.",
+   "fixed": {
+    "ref": "streets:wadowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "trasą wylotową z miasta na południe i południowy zachód, m.in. w kierunku Wadowic (przymiotnik \"wadowski\" od nazwy miejscowej Wadowice"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Wadowic: ulica jest trasą wylotową z miasta na południe i południowy zachód, między innymi w ich kierunku. W średniowieczu był to trakt na Orawę i Węgry. W postaci zbliżonej do dzisiejszej wytyczono go w latach 1787–1788, w związku z lokacją Podgórza; nazywano go wtedy traktem izdebnickim, a później gościńcem wiedeńskim. Najstarszy zapis nazwy ulicy, z 1880 r., ma nieco inną formę: Wadowska.",
+      "en": "The name comes from the town of Wadowice: the street is a route out of the city to the south and south-west, leading towards Wadowice among other places. In the Middle Ages it was a road to Orava and Hungary. It was laid out in roughly its present form in 1787–1788, in connection with the founding of Podgórze; it was then called trakt izdebnicki (Izdebnik road) and later gościniec wiedeński (Vienna highway). The oldest record of the street name, from 1880, has a slightly different form: Wadowska.",
+      "de": "Der Name geht auf die Stadt Wadowice zurück: Die Straße ist eine Ausfallstraße nach Süden und Südwesten, unter anderem in Richtung Wadowice. Im Mittelalter war sie ein Weg in die Arwa und nach Ungarn. In annähernd heutiger Form wurde sie 1787–1788 im Zusammenhang mit der Gründung von Podgórze angelegt; damals hieß sie trakt izdebnicki (Izdebniker Weg), später gościniec wiedeński (Wiener Landstraße). Der älteste Beleg des Straßennamens von 1880 hat eine etwas andere Form: Wadowska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "trasą wylotową z miasta na południe i południowy zachód, m.in. w kierunku Wadowic (przymiotnik \"wadowski\" od nazwy miejscowej Wadowice"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy została wymieniona po raz pierwszy w W 1880, w formie nieco odmiennej od dzisiejszej: ulica Wadowska."
+      },
+      {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza. Nazywano go wtedy traktem izdebnickim, później gościńcem wiedeńskim."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wadowice",
+     "de": "Wadowice"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wadowicka",
+      "precision": "range",
+      "start": 1787,
+      "end": 1788,
+      "original_label": "w l. 1787-1788",
+      "ev": {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "trakt izdebnicki",
+      "precision": "range",
+      "start": 1787,
+      "end": 1788,
+      "original_label": "w l. 1787-1788",
+      "ev": {
+       "id": "M1",
+       "quote": "W postaci zbliżonej do dzisiejszej wytyczono go w l. 1787-1788 w związku z lokacją Podgórza. Nazywano go wtedy traktem izdebnickim, później gościńcem wiedeńskim."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Wadowska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ulicy została wymieniona po raz pierwszy w W 1880, w formie nieco odmiennej od dzisiejszej: ulica Wadowska."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa gościniec wiedeński bez daty w M1, dlatego tylko w tekście. Rok nadania formy „Wadowicka” nieznany."
+   }
+  }
+ ]
+}

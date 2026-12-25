@@ -1,0 +1,99 @@
+{
+ "batch": "D077",
+ "items": [
+  {
+   "ref": "streets:waclawa_lipinskiego",
+   "reason": "W1 wymienia czterech Wacławów Lipińskich; osoba nieustalona, więc unknown i homonym_unresolved zamiast person.",
+   "fixed": {
+    "ref": "streets:waclawa_lipinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Wacław Lipiński; nie ustalono, o którą osobę chodzi. Nadano ją w 1991 r. zamiast dotychczasowej nazwy ul. Z. Berlinga.",
+      "en": "The name refers to a person named Wacław Lipiński; it has not been established which person is meant. It was given in 1991, replacing the previous name ul. Z. Berlinga.",
+      "de": "Der Name bezieht sich auf eine Person namens Wacław Lipiński; es ist nicht geklärt, welche Person gemeint ist. Er wurde 1991 anstelle des bisherigen Namens ul. Z. Berlinga vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 7/ ul. Z. Berlinga - na ul. Wacława Lipińskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wacława Lipińskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 7/ ul. Z. Berlinga - na ul. Wacława Lipińskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "W1 wymienia cztery osoby, m.in. ukraińskiego polityka (1882–1931), historyka i podpułkownika (1896–1949) oraz malarza (1898–1974); akt nie wskazuje, o którą chodzi."
+   }
+  },
+  {
+   "ref": "streets:ujastek_mogilski",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:ujastek_mogilski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1998 r. odcinkowi ul. Ujastek między al. Solidarności a ul. Tadeusza Ptaszyckiego. Do dotychczasowej nazwy Ujastek dodano przymiotnik „mogilski”, utworzony od nazwy Mogiła.",
+      "en": "The name was given in 1998 to the section of ulica Ujastek between Aleja Solidarności and ulica Tadeusza Ptaszyckiego. The adjective “mogilski”, derived from the place name Mogiła, was added to the existing name Ujastek.",
+      "de": "Der Name wurde 1998 dem Abschnitt der ulica Ujastek zwischen Aleja Solidarności und ulica Tadeusza Ptaszyckiego gegeben. Der bisherige Name Ujastek wurde um das Adjektiv „mogilski“ ergänzt, das vom Ortsnamen Mogiła abgeleitet ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ujastek Mogilski",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     }
+    ],
+    "flags": [
+     "renamed_section_of_other_street"
+    ],
+    "note": "Akt zmienia nazwę odcinka ul. Ujastek. Wyjaśnienie przymiotnika „mogilski” wynika z brzmienia; pochodzenia samej nazwy Ujastek dowody nie podają."
+   }
+  }
+ ]
+}

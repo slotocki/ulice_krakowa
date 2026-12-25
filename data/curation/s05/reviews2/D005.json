@@ -1,0 +1,157 @@
+{
+ "batch": "D005",
+ "items": [
+  {
+   "ref": "streets:beera_meiselsa",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:beera_meiselsa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Beer Meisels",
+       "birth": 1798,
+       "death": 1870,
+       "wiki": "W1",
+       "role": {
+        "pl": "rabin krakowski, następnie warszawski, przedsiębiorca i polityk",
+        "en": "rabbi of Kraków, later of Warsaw, entrepreneur and politician",
+        "de": "Rabbiner in Krakau, später in Warschau, Unternehmer und Politiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+        },
+        {
+         "id": "W1",
+         "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Beera Meiselsa (1798–1870), rabina krakowskiego, a następnie warszawskiego, zwolennika asymilacji Żydów. Ulica powstała w drugiej połowie XIX w. i pierwotnie nazywała się Miedzuch, co oznaczało uliczkę graniczną; jej część do 1881 r. nosiła nazwę Nowa. W 1881 r. nazwę Miedzuch przyjęto oficjalnie dla całej ulicy, a w 1912 r. zmieniono ją na Rabina Meiselsa. W 1917 r. część za ul. Augustiańską przemianowano na Paulińską.",
+      "en": "The name refers to Beer Meisels (1798–1870), rabbi of Kraków and later of Warsaw, an advocate of the assimilation of Jews. The street came into being in the second half of the 19th century and was originally called Miedzuch, meaning a boundary lane; until 1881 part of it was called Nowa. In 1881 the name Miedzuch was officially adopted for the whole street, and in 1912 it was changed to Rabina Meiselsa. In 1917 the section beyond ulica Augustiańska was renamed Paulińska.",
+      "de": "Der Name bezieht sich auf Beer Meisels (1798–1870), Rabbiner in Krakau und später in Warschau, einen Befürworter der Assimilation der Juden. Die Straße entstand in der zweiten Hälfte des 19. Jh. und hieß ursprünglich Miedzuch, was so viel wie Grenzgasse bedeutete; ein Teil von ihr trug bis 1881 den Namen Nowa. 1881 wurde der Name Miedzuch offiziell für die ganze Straße angenommen, 1912 wurde er in Rabina Meiselsa geändert. 1917 wurde der Abschnitt jenseits der ul. Augustiańska in Paulińska umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta znaczyła więc coś w rodzaju uliczki granicznej"
+      },
+      {
+       "id": "M1",
+       "quote": "nosiła do r. 1881 nazwę ul. Nowej"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      },
+      {
+       "id": "M1",
+       "quote": "Był działaczem żydowskim i polskim - zwolennikiem asymilacji Żydów w polskim społeczeństwie."
+      },
+      {
+       "id": "W1",
+       "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Miedzuch",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obecna forma „Beera Meiselsa” nie występuje w dowodach; ostatni zapis w M to „Rabina Meiselsa” (1912). Daty z M, rola z W."
+   }
+  }
+ ]
+}

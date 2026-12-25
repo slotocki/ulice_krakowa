@@ -1,0 +1,311 @@
+{
+ "type": "FeatureCollection",
+ "note": "UI test data, not research results",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "os_wandy",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.049664,
+     50.070199
+    ]
+   },
+   "properties": {
+    "id": "os_wandy",
+    "entity_key": "krk:000013",
+    "is_landmark": true,
+    "landmark_group": "estates",
+    "name": {
+     "pl": "Osiedle Wandy",
+     "en": "Osiedle Wandy",
+     "de": "Osiedle Wandy"
+    },
+    "prefix": {
+     "pl": "osiedle",
+     "en": "housing estate",
+     "de": "Siedlung"
+    },
+    "full_name": {
+     "pl": "Osiedle Wandy",
+     "en": "Osiedle Wandy",
+     "de": "Osiedle Wandy"
+    },
+    "district": {
+     "pl": "XVIII Nowa Huta",
+     "en": "XVIII Nowa Huta",
+     "de": "XVIII Nowa Huta"
+    },
+    "districts": [
+     {
+      "id": "18",
+      "share": 1
+     }
+    ],
+    "primary_district": "18",
+    "district_status": "assigned",
+    "length_meters": null,
+    "year": null,
+    "patrons": [
+     {
+      "name": "Wanda",
+      "role": {
+       "pl": "postać legendarna",
+       "en": "legendary figure",
+       "de": "Sagengestalt"
+      },
+      "birth_year": null,
+      "death_year": null,
+      "wiki_url": "https://pl.wikipedia.org/wiki/Wanda_(posta%C4%87_legendarna)",
+      "basis": "name_only",
+      "image": null
+     }
+    ],
+    "sources": [],
+    "flags": [],
+    "reviewed": true,
+    "resolution": {
+     "has_resolution": false,
+     "documents": []
+    },
+    "chronology": {
+     "naming_year": null,
+     "earliest_attestation_year": null,
+     "events": []
+    },
+    "knowledge": "name_only",
+    "category_key": "fiction_culture",
+    "patronage_kind": "fictional",
+    "etymology": {
+     "pl": "Test: nazwa odsyła do legendarnej Wandy.",
+     "en": "Test: the name refers to the legendary Wanda.",
+     "de": "Test: der Name verweist auf die legendäre Wanda."
+    },
+    "etymology_basis": "name_only"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "most_debnicki",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.928392,
+     50.054091
+    ]
+   },
+   "properties": {
+    "id": "most_debnicki",
+    "entity_key": "krk:000014",
+    "is_landmark": true,
+    "landmark_group": "bridges",
+    "name": {
+     "pl": "Most Dębnicki",
+     "en": "Most Dębnicki",
+     "de": "Most Dębnicki"
+    },
+    "prefix": {
+     "pl": "most / kładka",
+     "en": "bridge / footbridge",
+     "de": "Brücke / Steg"
+    },
+    "full_name": {
+     "pl": "Most Dębnicki",
+     "en": "Most Dębnicki",
+     "de": "Most Dębnicki"
+    },
+    "district": {
+     "pl": "I Stare Miasto",
+     "en": "I Old Town",
+     "de": "I Altstadt"
+    },
+    "districts": [
+     {
+      "id": "1",
+      "share": 1
+     }
+    ],
+    "primary_district": "1",
+    "district_status": "assigned",
+    "length_meters": null,
+    "year": null,
+    "patrons": [],
+    "sources": [
+     {
+      "source_id": "supranowicz:1995",
+      "name": "E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995",
+      "url": "https://rcin.org.pl/dlibra/publication/43027/edition/24551",
+      "locator": "s. 43 (hasło: Floriańska)"
+     }
+    ],
+    "flags": [],
+    "reviewed": true,
+    "resolution": {
+     "has_resolution": false,
+     "documents": []
+    },
+    "chronology": {
+     "naming_year": null,
+     "earliest_attestation_year": null,
+     "events": [
+      {
+       "event_type": "object_created",
+       "subject_label": "most drogowy",
+       "date": {
+        "precision": "year",
+        "start": 1888,
+        "end": null,
+        "original_label": "1888"
+       },
+       "source_id": "supranowicz:1995"
+      }
+     ]
+    },
+    "knowledge": "documented",
+    "category_key": "local_place",
+    "patronage_kind": "none",
+    "etymology": {
+     "pl": "Test: most prowadzi do Dębnik.",
+     "en": "Test: the bridge leads to Dębniki.",
+     "de": "Test: die Brücke führt nach Dębniki."
+    },
+    "etymology_basis": "document"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bulwar_czerwienski",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.929317,
+     50.054893
+    ]
+   },
+   "properties": {
+    "id": "bulwar_czerwienski",
+    "entity_key": "krk:000015",
+    "is_landmark": true,
+    "landmark_group": "parks",
+    "name": {
+     "pl": "Bulwar Czerwieński",
+     "en": "Bulwar Czerwieński",
+     "de": "Bulwar Czerwieński"
+    },
+    "prefix": {
+     "pl": "park / bulwar",
+     "en": "park / boulevard",
+     "de": "Park / Boulevard"
+    },
+    "full_name": {
+     "pl": "Bulwar Czerwieński",
+     "en": "Bulwar Czerwieński",
+     "de": "Bulwar Czerwieński"
+    },
+    "district": {
+     "pl": "I Stare Miasto",
+     "en": "I Old Town",
+     "de": "I Altstadt"
+    },
+    "districts": [
+     {
+      "id": "1",
+      "share": 1
+     }
+    ],
+    "primary_district": "1",
+    "district_status": "assigned",
+    "length_meters": null,
+    "year": null,
+    "patrons": [],
+    "sources": [
+     {
+      "source_id": "supranowicz:1995",
+      "name": "E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995",
+      "url": "https://rcin.org.pl/dlibra/publication/43027/edition/24551",
+      "locator": "s. 43 (hasło: Floriańska)"
+     }
+    ],
+    "flags": [],
+    "reviewed": true,
+    "resolution": {
+     "has_resolution": false,
+     "documents": []
+    },
+    "chronology": {
+     "naming_year": null,
+     "earliest_attestation_year": null,
+     "events": []
+    },
+    "knowledge": "documented",
+    "category_key": "military",
+    "patronage_kind": "collective",
+    "etymology": {
+     "pl": "Test: nazwa upamiętnia obrońców.",
+     "en": "Test: the name commemorates the defenders.",
+     "de": "Test: der Name erinnert an die Verteidiger."
+    },
+    "etymology_basis": "document"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "most_wandy",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.049804,
+     50.051577
+    ]
+   },
+   "properties": {
+    "id": "most_wandy",
+    "entity_key": "krk:000016",
+    "is_landmark": true,
+    "landmark_group": null,
+    "name": {
+     "pl": "Most Wandy",
+     "en": "Most Wandy",
+     "de": "Most Wandy"
+    },
+    "prefix": {
+     "pl": "most / kładka",
+     "en": "bridge / footbridge",
+     "de": "Brücke / Steg"
+    },
+    "full_name": {
+     "pl": "Most Wandy",
+     "en": "Most Wandy",
+     "de": "Most Wandy"
+    },
+    "district": {
+     "pl": "XVIII Nowa Huta",
+     "en": "XVIII Nowa Huta",
+     "de": "XVIII Nowa Huta"
+    },
+    "districts": [],
+    "primary_district": null,
+    "district_status": "unknown",
+    "length_meters": null,
+    "year": null,
+    "patrons": [],
+    "sources": [],
+    "flags": [],
+    "reviewed": true,
+    "resolution": {
+     "has_resolution": false,
+     "documents": []
+    },
+    "chronology": {
+     "naming_year": null,
+     "earliest_attestation_year": null,
+     "events": []
+    },
+    "knowledge": "unresolved",
+    "category_key": "other",
+    "patronage_kind": "unknown"
+   }
+  }
+ ]
+}

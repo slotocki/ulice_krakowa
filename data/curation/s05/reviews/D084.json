@@ -1,0 +1,590 @@
+{
+ "batch": "D084",
+ "items": [
+  {
+   "ref": "streets:zamkowa",
+   "decision": "accepted",
+   "reason": "Hasło M1 (Dębniki) dotyczy tej ulicy; Pocztowa, przemianowanie w 1912 r. i zastrzeżenie „zapewne” oddane wiernie, odsyłacz X1 (przecznica) słusznie pominięty."
+  },
+  {
+   "ref": "streets:zaporoska",
+   "decision": "corrected",
+   "reason": "Akt z 2000 r. błędnie odrzucony: opisuje przecznicę ul. Komuny Paryskiej, z którą ulica styka się w geometrii (obok Krymska z tego samego aktu), a akty miejskie z lat 90. podawały dla tego rejonu Dzielnicę VIII; dodano act_adopted, egzonimy i literal.",
+   "fixed": {
+    "ref": "streets:zaporoska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaporoska”, odnoszącego się do Zaporoża.",
+      "en": "The name is derived from the adjective “zaporoska”, referring to Zaporizhzhia (Polish: Zaporoże).",
+      "de": "Der Name ist vom Adjektiv „zaporoska“ abgeleitet, das sich auf Saporischschja (polnisch: Zaporoże) bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Zaporizhzhia",
+     "de": "Saporischschja"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaporoska",
+      "precision": "day",
+      "start": "2000-05-17",
+      "end": null,
+      "original_label": "2000-05-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LI/395/00 z dnia 2000-05-17, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała podaje Dzielnicę VIII, GIS: X Swoszowice; tożsamość potwierdza położenie przy ul. Komuny Paryskiej, na granicy obu dzielnic."
+   }
+  },
+  {
+   "ref": "streets:zaporebie",
+   "decision": "corrected",
+   "reason": "Nazwa jest czytelna słowotwórczo („za porębą”), więc basis none było zbyt ostrożne; usunięto też zdublowane zdarzenie name_changed z tej samej uchwały.",
+   "fixed": {
+    "ref": "streets:zaporebie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „za porębą”; poręba to miejsce po wyrębie lasu.",
+      "en": "The name is derived from the phrase “za porębą” (beyond the clearing); a poręba is a place where the forest has been felled.",
+      "de": "Der Name ist von der Wendung „za porębą“ (hinter der Rodung) abgeleitet; eine poręba ist eine Stelle, an der der Wald gerodet wurde."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Beyond the clearing",
+     "de": "Hinter der Rodung"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaporębie",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 2. Zmienia się, w Dzielnicy XVIII, nazwę końcowego odcinka ul. Kąkolowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała z 2001 r. nadała tę nazwę końcowemu odcinkowi ul. Kąkolowej; motywacji nazwy nie podaje."
+   }
+  },
+  {
+   "ref": "streets:zaradna",
+   "decision": "corrected",
+   "reason": "W DE „unternehmungslustig” (skory do wypraw, rozrywek) błędnie oddaje „przedsiębiorcza”; pozostała treść i akt są poprawne.",
+   "fixed": {
+    "ref": "streets:zaradna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaradna” (przedsiębiorcza, umiejąca sobie radzić).",
+      "en": "The name is derived from the adjective “zaradna” (enterprising, able to cope).",
+      "de": "Der Name ist vom Adjektiv „zaradna“ (unternehmerisch, sich zu helfen wissend) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Resourceful",
+     "de": "Findig"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaradna",
+      "precision": "day",
+      "start": "2015-10-21",
+      "end": null,
+      "original_label": "2015-10-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXVII/448/15 z dnia 2015-10-21, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 2) ul. Zaradna"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zaszkolna",
+   "decision": "corrected",
+   "reason": "Pominięto uchwałę Nr 69 z 11 grudnia 1985 r. w sprawie nazw ulic, której punkt 17 dotyczy właśnie Zaszkolnej (przecznica ul. Księcia Józefa, zgodna z geometrią).",
+   "fixed": {
+    "ref": "streets:zaszkolna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaszkolna”, pochodzącego od wyrażenia „za szkołą”.",
+      "en": "The name is derived from the adjective “zaszkolna”, from the phrase “za szkołą” (behind the school).",
+      "de": "Der Name ist vom Adjektiv „zaszkolna“ abgeleitet, das auf die Wendung „za szkołą“ (hinter der Schule) zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Behind the school",
+     "de": "Hinter der Schule"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaszkolna",
+      "precision": "day",
+      "start": "1985-12-11",
+      "end": null,
+      "original_label": "11 grudnia 1985 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w par. 1. uchwały Nr 69 Rady Narodowej Miasta Krakowa z dnia 11 grudnia 1985 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data uchwały z 1985 r. pochodzi z przywołania w akcie z 1996 r., który skorygował jedynie zapis punktu 17 (opis położenia)."
+   }
+  },
+  {
+   "ref": "streets:zatorska",
+   "decision": "corrected",
+   "reason": "DE błędnie mówiło o korycie „na końcu odcinka” zamiast o końcowym odcinku Wilgi; dodano wydzielenie Przedwiośnia w 1965 r. i usunięto zbędną flagę dzielnicy (Ludwinów leży w dzisiejszej VIII, ulica Przedwiośnie jest obok).",
+   "fixed": {
+    "ref": "streets:zatorska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę na ul. Zatorską (pochodzącą od nazwy miejscowej Zator)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Do 1912 r. ulica nosiła nazwę ul. A. Mickiewicza. W 1912 r. Rada Miejska postanowiła przemianować ją na ul. Walgierza, być może ze względu na pobliską drogę do Tyńca (Walgierz to legendarna postać związana z Tyńcem). Po przesunięciu koryta końcowego odcinka Wilgi nazwę zmieniono w 1926 r. na Zatorska, pochodzącą od nazwy miejscowej Zator. W 1965 r. część na podgórskim brzegu Wilgi otrzymała nazwę Przedwiośnie.",
+      "en": "Until 1912 the street was called A. Mickiewicza. In 1912 the city council decided to rename it Walgierza, perhaps because of the nearby road to Tyniec (Walgierz is a legendary figure associated with Tyniec). After the riverbed of the final stretch of the Wilga was moved, the name was changed in 1926 to Zatorska, derived from the place name Zator. In 1965 the part on the Podgórze bank of the Wilga received the name Przedwiośnie.",
+      "de": "Bis 1912 trug die Straße den Namen A. Mickiewicza. 1912 beschloss der Stadtrat, sie in Walgierza umzubenennen, vielleicht wegen der nahen Straße nach Tyniec (Walgierz ist eine legendäre, mit Tyniec verbundene Gestalt). Nach der Verlegung des Flussbetts im Endabschnitt der Wilga wurde der Name 1926 in Zatorska geändert, abgeleitet vom Ortsnamen Zator. 1965 erhielt der auf dem Podgórzer Ufer der Wilga gelegene Teil den Namen Przedwiośnie."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica do r. 1912 nosiła nazwę ul. A. Mickiewicza."
+      },
+      {
+       "id": "M1",
+       "quote": "przemianować ja na ul. Walgierza"
+      },
+      {
+       "id": "M1",
+       "quote": "zmieniła w r. 1926 (DRK 1926) nazwę na ul. Zatorską (pochodzącą od nazwy miejscowej Zator)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Zator",
+     "de": "Zator"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Walgierza",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (gdy Ludwinów stał się już dzielnicą Krakowa) Rada Miejska postanowiła przemianować ja na ul. Walgierza"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Zatorska",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "1926",
+      "ev": {
+       "id": "M1",
+       "quote": "zmieniła w r. 1926 (DRK 1926) nazwę na ul. Zatorską"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Zatorska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 część położona na prawym, podgórskim brzegu Wilgi otrzymała osobną nazwę ul. Przedwiośnie."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zaulek",
+   "decision": "accepted",
+   "reason": "Hasło M1 (Podgórze) dotyczy tej ulicy przy ul. Dekerta; dawna nazwa, rok 1951 i motywacja zgodne z cytatem."
+  },
+  {
+   "ref": "streets:zascianek",
+   "decision": "corrected",
+   "reason": "DE „der übertragene Name” znaczy „nazwa przenośna”, a nie przeniesiona; brakowało też literal dla słowa znaczącego (zaścianek: osada drobnej szlachty).",
+   "fixed": {
+    "ref": "streets:zascianek",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Była to przeniesiona nazwa znajdującego się tam dworku o nazwie Zaścianek."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica, istniejąca na początku XX w. jako droga w kierunku kopca Kościuszki, otrzymała nazwę w 1912 r. Była to przeniesiona nazwa znajdującego się tam dworku Zaścianek.",
+      "en": "The street, which existed at the beginning of the 20th century as a road towards the Kościuszko Mound, received its name in 1912. The name was transferred from a small manor house there called Zaścianek.",
+      "de": "Die Straße, die am Anfang des 20. Jh. als Weg zum Kościuszko-Hügel bestand, erhielt 1912 ihren Namen. Er wurde von einem dort gelegenen kleinen Gutshaus namens Zaścianek übernommen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1912 (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Była to przeniesiona nazwa znajdującego się tam dworku o nazwie Zaścianek."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Petty gentry hamlet",
+     "de": "Kleinadelsweiler"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zaścianek",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zbaraska",
+   "decision": "corrected",
+   "reason": "Akt z 1997 r. błędnie odrzucony: ulica styka się z ul. Pod Dębami i leży tuż przy ul. Michała Korpala, dokładnie jak w opisie; rozbieżny jest tylko numer dzielnicy podawany w ówczesnych aktach; dodano act_adopted, egzonimy i literal.",
+   "fixed": {
+    "ref": "streets:zbaraska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Zbaraż.",
+      "en": "The name is derived from the place name Zbarazh (Polish: Zbaraż).",
+      "de": "Der Name ist vom Ortsnamen Sbarasch (polnisch: Zbaraż) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Zbarazh",
+     "de": "Sbarasch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zbaraska",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Zbaraska"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała podaje Dzielnicę VIII, GIS: X Swoszowice; tożsamość potwierdza położenie przy ul. Pod Dębami i ul. Michała Korpala."
+   }
+  },
+  {
+   "ref": "streets:zbigniewa_herberta",
+   "decision": "accepted",
+   "reason": "Akt z 2001 r. zgodny z położeniem (IX i XI), osoba, daty życia i rola potwierdzone w W1, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:zbigniewa_seiferta",
+   "decision": "accepted",
+   "reason": "Akt z 2009 r. zgodny z położeniem w XVIII, biogram i data uchwały potwierdzone, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:zbrojow",
+   "decision": "corrected",
+   "reason": "Dowód wiąże nazwę z gruntami rodziny Zbrojów, a legenda miała tylko „pewien wpływ”, więc patronat to family, nie unknown; usunięto odwołanie do monografii i zbędną flagę (Nowa Wieś = V), dodano wytyczenie i postacie z legendy.",
+   "fixed": {
+    "ref": "streets:zbrojow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach dwudziestych naszego wieku na terenach należących do rodziny Zbrojów (DRK 1928)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach dwudziestych XX w. na terenach należących do rodziny Zbrojów, a nazwę otrzymała w 1928 r. Pewien wpływ na jej wybór mogło mieć sąsiedztwo Łobzowa i związana z tamtejszą rezydencją królewską legenda o Rokiczanie, morganatycznej małżonce Kazimierza Wielkiego, i skrzywdzonym przez nią chłopie Zbroi.",
+      "en": "The street was laid out in the twenties of the 20th century on land belonging to the Zbrojowie family and received its name in 1928. The choice may have been influenced to some extent by the proximity of Łobzów and by a legend linked to the royal residence there, about Rokiczana, the morganatic wife of Casimir the Great, and the peasant Zbroja, whom she wronged.",
+      "de": "Die Straße wurde in den Zwanzigerjahren des 20. Jh. auf Grundstücken der Familie Zbrojowie angelegt und erhielt ihren Namen 1928. Einen gewissen Einfluss auf die Namenswahl könnten die Nähe von Łobzów und eine mit der dortigen königlichen Residenz verbundene Legende gehabt haben, die von Rokiczana, der morganatischen Gemahlin Kasimirs des Großen, und dem von ihr geschädigten Bauern Zbroja handelt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach dwudziestych naszego wieku na terenach należących do rodziny Zbrojów (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928."
+      },
+      {
+       "id": "M1",
+       "quote": "Pewien wpływ na jej wybor mogło mieć sąsiedztwo Łobzowa i związana z tamtejszą rezydencją królewską legenda o morganatycznej małżonce Kazimierza Wielkiego Rokiczanie i skrzywdzonym przez nią chłopie Zbroi."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zbrojów",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach dwudziestych naszego wieku na terenach należących do rodziny Zbrojów (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zbrojów",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Związek nazwy z rodziną wynika z kontekstu hasła (grunty rodziny Zbrojów); źródło nie formułuje go wprost."
+   }
+  },
+  {
+   "ref": "streets:zbyszka_z_bogdanca",
+   "decision": "accepted",
+   "reason": "Akt z 1994 r. poprawnie potraktowany jako zmiana pisowni, postać literacka potwierdzona w W1, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:zdrowa",
+   "decision": "corrected",
+   "reason": "Hasło M1 błędnie odrzucone: dawna Krowodrza obejmowała rejon ul. Prądnickiej (ulica się z nią styka; tak samo Lekarska i Siemaszki, dziś w IV); przywrócono motywację szpitalną i rok 1928.",
+   "fixed": {
+    "ref": "streets:zdrowa",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się w sąsiedztwie obiektu związanego ze służbą zdrowia, ówczesnego Miejskiego Szpitala Epidemicznego (dziś Szpital Specjalistyczny im. Jana Pawła II) i stąd jej nazwa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w latach dwudziestych XX w., a nazwę nadano jej w 1928 r. Nazwa wzięła się z sąsiedztwa obiektu służby zdrowia: ówczesnego Miejskiego Szpitala Epidemicznego, późniejszego Szpitala Specjalistycznego im. Jana Pawła II.",
+      "en": "The street was created in the twenties of the 20th century and was named in 1928. The name comes from the proximity of a health-care facility: the then Municipal Epidemic Hospital, later the John Paul II Specialist Hospital.",
+      "de": "Die Straße entstand in den Zwanzigerjahren des 20. Jh. und erhielt ihren Namen 1928. Der Name geht auf die Nähe einer Einrichtung des Gesundheitswesens zurück: des damaligen Städtischen Seuchenkrankenhauses, des späteren Johannes-Paul-II.-Fachkrankenhauses."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych, nazwę nadano jej w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Znajduje się w sąsiedztwie obiektu związanego ze służbą zdrowia, ówczesnego Miejskiego Szpitala Epidemicznego (dziś Szpital Specjalistyczny im. Jana Pawła II) i stąd jej nazwa."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Healthy",
+     "de": "Gesund"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zdrowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych, nazwę nadano jej w r. 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zdrowa",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych, nazwę nadano jej w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zdunska",
+   "decision": "corrected",
+   "reason": "Brak literal i tłumaczenia słowa „zdun” w EN/DE, przez co skojarzenie kafel–zdun było niezrozumiałe; fakty i zdarzenie poprawne.",
+   "fixed": {
+    "ref": "streets:zdunska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa powiązana z poprzednią na zasadzie skojarzenia semantycznego: kafel i zdun"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Przed włączeniem Dębnik do Krakowa ulica nosiła nazwę Kaflarska, od znajdującej się tam fabryki kafli. W 1912 r. przemianowano ją na Zduńską; nazwa została powiązana z poprzednią przez skojarzenie: kafel i zdun.",
+      "en": "Before Dębniki was incorporated into Kraków, the street was called Kaflarska, after a tile factory located there. In 1912 it was renamed Zduńska; the new name was linked to the old one by association: kafel (tile) and zdun (stove fitter).",
+      "de": "Bevor Dębniki nach Krakau eingemeindet wurde, hieß die Straße Kaflarska, nach einer dort gelegenen Kachelfabrik. 1912 wurde sie in Zduńska umbenannt; der neue Name wurde durch Assoziation mit dem alten verbunden: kafel (Kachel) und zdun (Ofensetzer)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazywano ją wówczas ul. Kaflarską ze względu na znajdującą się tam fabrykę kafli"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) ulicę przemianowano na Zduńską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Stove fitters’",
+     "de": "Ofensetzer"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Zduńska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) ulicę przemianowano na Zduńską"
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

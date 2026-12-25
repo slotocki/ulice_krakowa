@@ -1,0 +1,881 @@
+{
+ "batch": "S08-AUDIT-B011",
+ "objects": [
+  {
+   "ref": "streets:fosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (LVII/456/00, 12.07.2000, przecznica Bojanówki, Dz. VIII) zgodny z nazwą, rokiem 2000 i położeniem w Dębnikach; opis słowa „fosa” słownikowy, a Twierdza Kraków z W1 słusznie pominięta.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+     "evidence": "B1: „Nadaje się następujące nazwy niżej wymienionym ulicom […] 8/ ul. Fosa”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; sprawdzić, czy trafia do wydania)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_bielaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 9 (S. Babińskiego na Franciszka Bielaka, 1991) i W1 (7.10.1892–17.01.1973, historyk literatury) zgadzają się z panelem i tłumaczeniami."
+  },
+  {
+   "ref": "streets:franciszka_bohomolca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1720–1784, jezuita, komediopisarz, współtwórca oświecenia) zgodny z kartą i tekstem; położenie w Mistrzejowicach potwierdza W2; patron uczciwie podany jako prawdopodobny."
+  },
+  {
+   "ref": "streets:franciszka_bujaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia trzech Franciszków Bujaków (sędzia i radny Krakowa, historyk, narciarz), brak aktu; panel poprawnie nie wskazuje osoby i nie podaje daty."
+  },
+  {
+   "ref": "streets:franciszka_hynka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1.12.1897–8.09.1958, major pilot balonowy, dwukrotny zdobywca Pucharu Gordona Bennetta) zgodny z datami, rolą i przekładami."
+  },
+  {
+   "ref": "streets:franciszka_hypty",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XLIX/440/96, 8.05.1996, Dz. X, przecznica Chałubińskiego) potwierdza nazwę i rok 1996; brak biogramu jawnie zaznaczony, mianownik Hypta poprawny."
+  },
+  {
+   "ref": "streets:franciszka_karpinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1741–1825, poeta oświecenia, nurt sentymentalny) zgodny z tekstem; W2 wymienia trzech innych, a panel i trzy teksty zaznaczają ryzyko homonimu."
+  },
+  {
+   "ref": "streets:franciszka_kleeberga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1.02.1888–5.04.1941, generał brygady WP) zgodny z kartą, tekstem i stopniem w EN/DE; brak aktu pokazany uczciwie."
+  },
+  {
+   "ref": "streets:franciszka_kniaznina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (4.10.1750–25.08.1807, poeta, dramatopisarz, tłumacz) zgodny z panelem; tytuł źródła z drugim imieniem Dionizy dotyczy tej samej osoby."
+  },
+  {
+   "ref": "streets:franciszka_kowalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 54 (A. Kowalskiego na Franciszka Kowalskiego, 1991) zgodny z datą i poprzednią nazwą; W2 podaje kilku homonimów, więc brak wskazania osoby jest zasadny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+     "evidence": "B1: „54/ ul. A. Kowalskiego - na ul. Franciszka Kowalskiego”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; sprawdzić, czy trafia do wydania)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_maryewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 (nazwa z 1928 r., 1848–1925, burmistrz Podgórza) i B1 (poprawka pisowni z 1996 r.) porównane z nagłówkiem, kartą i dziejami: treść opisu zgodna, błędny rok w nagłówku i zbędne „ok.” przy śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1996 r.” podaje jako rok nadania datę poprawki jednej głoski w nazwisku; ten sam panel mówi, że nazwę nadano w 1928 r.",
+     "evidence": "M1: „nazwę otrzymała w r. 1928 (DRK 1928)”; B1: „Wprowadza się prawidłową pisownię nazwiska patrona ulicy”",
+     "fix": "PL: „Nazwa z 1928 r.” EN i DE: ten sam rok 1928 w nagłówku; akt z 1996 r. oznaczyć jako korektę pisowni, która nie wpływa na rok nadania."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1848 – ok. 1925”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 4 marca 1925 w Krakowie”; M1: „(1848-1925)”",
+     "fix": "PL/EN/DE: 1848 – 1925 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „in the twenties of the 20th century” to kalka, nienaturalna po angielsku.",
+     "evidence": "M1: „wytyczona w latach dwudziestych naszego wieku”",
+     "fix": "PL bez zmian („w latach dwudziestych XX w.”). EN: “The street was laid out in the 1920s and named in 1928 as ul. Franciszka Mariewskiego; in 1996 the spelling of his surname was corrected.” DE bez zmian („in den zwanziger Jahren des 20. Jahrhunderts“)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_niepokolczyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 78 (S. Martensa na Franciszka Niepokólczyckiego, 1991) i W1 (pułkownik saperów, prezes WiN) zgodne z tekstem; niezgodne jest tylko „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1900 – ok. 1974”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 11 czerwca 1974 w Warszawie”",
+     "fix": "PL/EN/DE: 1900 – 1974 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_ptaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (LXXXV/801/97, os. Przy Arce, Dz. XVI) i W1 (działacz ludowy, karczmarz z Bieńczyc, poseł 1908–1913) zgodne z opisem i położeniem w Bieńczycach; błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1859 – ok. 1936”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 29 lipca 1936 w Krakowie”",
+     "fix": "PL/EN/DE: 1859 – 1936 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_pekszyca_grudzinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 11 (J. Bruna na Franciszka Pękrzyca Grudzińskiego, 1991) porównany z opisem i nagłówkiem; X1 dotyczy dawnych nazw ulic Domeyki i Gurgacza i słusznie go nie użyto; brak biogramu zaznaczony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy opisowi („Ulicę przemianowano w 1991 r.”) i uchwale na liście źródeł; rok wypadł, bo pisownia aktu („Pękrzyca”) różni się od nazwy ulicy („Pększyca”).",
+     "evidence": "B1: „Uchwała nr XXV/170/91 z dnia 1991-06-14 […] 11/ ul. J. Bruna - na ul. Franciszka Pękrzyca Grudzińskiego”",
+     "fix": "PL: „Nazwa z 1991 r.” EN i DE: odpowiednio rok 1991 w nagłówku (uznać etykietę aktu za tę samą nazwę mimo różnicy pisowni)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_sapalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (1.04.1791–2.04.1838, matematyk, wykładowca UJ) zgodny z kartą i tekstem; EN „lecturer”, DE „Dozent” oddają „wykładowca”."
+  },
+  {
+   "ref": "streets:franciszka_stefczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (2.12.1861–30.06.1924, inicjator Kas Stefczyka) zgodny z tekstem i przekładami; w karcie zbędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1861 – ok. 1924”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 30 czerwca 1924 tamże”",
+     "fix": "PL/EN/DE: 1861 – 1924 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:franciszka_twaroga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XL/384/96, 10.01.1996, Dz. XVII, przecznica Stokowej) zgodny z nazwą, rokiem i opisem położenia; brak biogramu zaznaczony, mianownik Twaróg poprawny."
+  },
+  {
+   "ref": "streets:franciszka_wezyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (7.10.1785–2.05.1862, dramatopisarz, prezes Towarzystwa Naukowego Krakowskiego) zgodny z rolą i tekstem w trzech językach."
+  },
+  {
+   "ref": "streets:franciszka_zablockiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (2.01.1752–10.09.1821, komediopisarz i poeta) zgodny z datami i rolą; brak aktu pokazany jako patron prawdopodobny."
+  },
+  {
+   "ref": "streets:franciszkanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 z N1 porównane zdanie po zdaniu (zaułek Bracki, niepewna Biskupia, Psi Rynek 1590–XVIII w., Franziskaner Gasse 1807): opis i dzieje zgodne, ale nagłówek przypisuje rok 1590 niewłaściwej nazwie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „ulica Franciszkańska – Nazwa poświadczona w 1590 r.” jest fałszywy: w 1590 r. poświadczony jest Psi Rynek, a nie Franciszkańska.",
+     "evidence": "M1: „nazwę Psi Rynek: In Circulo Canino 1590”; „na początku XIX w. została zastąpiona przez obecną (W 1807: Franziskaner Gasse)”",
+     "fix": "PL: „Nazwa poświadczona w 1807 r.” EN: “Name attested in 1807” DE: „Name 1807 belegt“ (najstarsze poświadczenie liczyć tylko z form obecnej nazwy)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:franka_linke_crawforda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XXV/572/19, 25.09.2019, przecznica Reduty) i W1 (ur. w Krakowie, porucznik, as myśliwski) zgodne z opisem; EN „first lieutenant” i DE „Oberleutnant” trafne; błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1893 – ok. 1918”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 30 lipca 1918 w okolicach Valdobbiadene”",
+     "fix": "PL/EN/DE: 1893 – 1918 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:fryderyka_chopina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 22 to korekta pisowni Szopena na Chopina w wykazie z 1966 r., W1 podaje urodziny 22.02 lub 1.03.1810; opis zgodny, błędny jest rok w nagłówku i „ok.” przy pewnym roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje datę korekty pisowni jako rok nazwy; ulica nosiła nazwę Szopena już wcześniej, a daty nadania dowody nie podają.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 22. „ul. Fryderyka Szopena” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r.”",
+     "fix": "PL: „Data nadania nieustalona” EN: “Naming date unknown” DE: „Datum der Namensgebung unbekannt“; akt z 1994 r. zostaje w dziejach jako korekta pisowni."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1810 – 1849”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 22 lutego lub 1 marca 1810” (niepewny jest dzień, nie rok)",
+     "fix": "PL/EN/DE: 1810 – 1849 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:fryderyka_schillinga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "J1 w pełnym brzmieniu (kupiec, ławnik 1485, rajca 1490–1508, papiernia w Prądniku 1491, zm. w maju 1508) i B1 (26.03.2025) zgodne z opisem; W1 o matematyku słusznie pominięty."
+  },
+  {
+   "ref": "streets:fryderyka_zolla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (Zoll starszy, 1834–1917, prawnik, rektor UJ) zgodny z kartą; brak aktu, a panel zaznacza ryzyko homonimu i patrona prawdopodobnego."
+  },
+  {
+   "ref": "streets:gabriela_narutowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (17/29 marca 1865–16.12.1922, hydrotechnik, pierwszy prezydent RP) zgodny z tekstem; W2 nie daje innego kandydata; „ok.” przy roku urodzenia nieuzasadnione.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1865 – 1922”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 17 marca?/29 marca 1865 w Telszach” (wątpliwy jest dzień, rok pewny)",
+     "fix": "PL/EN/DE: 1865 – 1922 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gabriela_slonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (LXXXI/691/01, 2001, przecznica Skalicy, Dz. VIII) i W1 (ur. ok. 1520, zm. 1598, burmistrz) zgodne z opisem; „ok.” przy 1520 trafne, przy 1598 błędne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Rok śmierci w karcie pokazany jako przybliżony („ok. 1598”), choć dowód podaje pewny rok, a tekst panelu ma „ok. 1520–1598”. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. ok. 1520, zm. między 6 stycznia a 22 marca 1598 w Krakowie”",
+     "fix": "PL: „ok. 1520 – 1598” EN: “c. 1520 – 1598” DE: „um 1520 – 1598“; we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gabrieli_zapolskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (30.03.1857–17.12.1921, aktorka, dramatopisarka, naturalizm) zgodny z tekstem i rolą w EN/DE; „ok.” przy roku urodzenia nie ma podstawy w dowodzie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1857 – 1921”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 30 marca 1857 w Podhajcach”",
+     "fix": "PL/EN/DE: 1857 – 1921 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gaik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis ogranicza się do znaczenia słowa „gaik” (mały gaj), a literal „Little grove”/„Wäldchen” jest trafny."
+  },
+  {
+   "ref": "streets:gajowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Borek Fałęcki i słusznie nie został użyty; objaśnienie przymiotnika „gajowy” oraz rzeczownika (strażnik lasu) poprawne w trzech językach."
+  },
+  {
+   "ref": "streets:gajowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „gajówka” poprawnie objaśniona jako dom gajowego, literal „Forest guard’s lodge”/„Waldhüterhaus” zgodny."
+  },
+  {
+   "ref": "streets:galicyjska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (XCIX/1521/14, 12.03.2014, przecznica Centralnej, Nowa Huta) zgodny z rokiem 2014 i Czyżynami; odczytanie od Galicji w Europie Środkowej poprawne, także w EN/DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+     "evidence": "B1: „Nadaje się następujące nazwy: 1. ul. Galicyjska”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; sprawdzić, czy trafia do wydania)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:garbarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 w pełnym brzmieniu (platea Cerdonum 1527, Tasemberg 1632, Pańska 1807, przywrócenie w 1858 r.) zgodne z opisem, dziejami i nagłówkiem 1858; literal „Tanners’”/„Gerber” poprawne."
+  },
+  {
+   "ref": "streets:garncarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (garncarze i krupnicy, Krupnicza i Krupniki 1599, Garncarska dopiero na planie z 1836 r., regulacje 1883 i 1896) zgodne z opisem, lecz nagłówek przypisuje rok 1599 niewłaściwej nazwie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „ulica Garncarska – Nazwa poświadczona w 1599 r.” jest fałszywy: z 1599 r. pochodzą zapisy Krupnicza i Krupniki, co mówi sam opis.",
+     "evidence": "M1: „ln platea Krupnicza 1599 WRadz 56”; „Nazwa obecna ul. Garncarskiej pojawiła się po raz pierwszy na P 1836”",
+     "fix": "PL: „Nazwa poświadczona w 1836 r.” EN: “Name attested in 1836” DE: „Name 1836 belegt“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (neue Gasse i Heumarkt Gasse 1807, Wiślana 1817, Nadwiślańska 1844, gazownia 1857, Gazowa w 1880 r.) zgodne z opisem i dziejami, lecz nagłówek przypisuje rok 1807 niewłaściwej nazwie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „ulica Gazowa – Nazwa poświadczona w 1807 r.” jest fałszywy i niemożliwy (gazownia powstała w 1857 r.); w 1807 r. ulica nosiła nazwy neue Gasse i Heumarkt Gasse.",
+     "evidence": "M1: „neue Gasse i Heumarkt Gasse (W 1807)”; „nadano nazwę ul. Gazowej (po raz pierwszy zanotowaną w W 1880)”",
+     "fix": "PL: „Nazwa poświadczona w 1880 r.” EN: “Name attested in 1880” DE: „Name 1880 belegt“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gdanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy miasta Gdańsk w północnej Polsce, od którego utworzono przymiotnik; DE podaje egzonim Danzig, zgodnie z literal."
+  },
+  {
+   "ref": "streets:gdynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy miasta Gdynia w północnej Polsce; odczytanie przymiotnika i egzonim Gdingen (także w W1) poprawne."
+  },
+  {
+   "ref": "streets:generala_augusta_fieldorfa_nila",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 121 (A. Zawadzkiego na Gen. Augusta Fieldorfa-Nila, 1991) i W1 (generał brygady, dowódca Kedywu AK) zgodne z opisem; „ok.” przy roku urodzenia błędne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1895 – 1953”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 20 marca 1895 w Krakowie”",
+     "fix": "PL/EN/DE: 1895 – 1953 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_bernarda_monda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (14.11.1887–5.07.1957, generał brygady, działacz niepodległościowy) zgodny z tekstem i stopniem w nazwie ulicy; „ok.” przy roku śmierci błędne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1887 – ok. 1957”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 5 lipca 1957 w Krakowie”",
+     "fix": "PL/EN/DE: 1887 – 1957 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_bohdana_zielinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XCVI/902/01, 28.12.2001, od Wisły do Kapelanki, Dz. VIII) i W1 (1906–2001, szef wywiadu i kontrwywiadu AK) zgodne z rokiem, położeniem, rolą i przekładami."
+  },
+  {
+   "ref": "streets:generala_boleslawa_roi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 § 2 ust. 1 (przywrócenie nazwy historycznej, Ceramiczna na Gen. Bolesława Roi, 1991) i W1 (4.04.1876–27.05.1940, generał dywizji) zgodne z opisem w trzech językach."
+  },
+  {
+   "ref": "streets:generala_boleslawa_wieniawy_dlugoszowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 31 (P. Flachta na Gen. Bolesława Wieniawy-Długoszowskiego, 1991) i W1 (generał dywizji, dyplomata, poeta) zgodne z opisem; obie daty w karcie błędnie z „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1881 – ok. 1942”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 22 lipca 1881 w Maksymówce, zm. 1 lipca 1942 w Nowym Jorku”",
+     "fix": "PL/EN/DE: 1881 – 1942 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_feliksa_deli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (LXXI/1996/21, 3.11.2021, os. Zgody) i pełne J1 (pierwszy komendant główny PSP 1992–1997, wcześniej komendant Szkoły Chorążych, wniosek Klubu Generałów) zgodne z opisem; „ok.” przy roku śmierci błędne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1943 – ok. 2017”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "J1: „zm. 14 lipca 2017 r.”",
+     "fix": "PL/EN/DE: 1943 – 2017 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_franciszka_paszkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XCVII/914/97, 1997, przecznica Kaczorówki) zawiera stopień generała, a z trzech osób w W2 generałem jest tylko urodzony w 1778 r.; tekst zgodny z W1, karta niepotrzebnie osłabia ustalenie i dodaje „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („1778 – ok. 1856”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „zm. 10 marca 1856 w Krakowie”",
+     "fix": "PL/EN/DE: 1778 – 1856 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta: „Prawdopodobny patron (z brzmienia nazwy)… nazwa może upamiętniać kogoś innego”, choć uchwała nazywa „Generała Franciszka Paszkowskiego”, a pozostali dwaj homonimi nie byli generałami; przeczy to też oznaczeniu „Potwierdzone w źródle”.",
+     "evidence": "B1: „2/ ul. Generała Franciszka Paszkowskiego”; W2: „(1778-1856) – generał brygady”, „(1818-1882) – poseł”, „(1853-1926) – doktor prawa, adwokat”",
+     "fix": "Basis patronatu: document, usunąć flagę homonym_risk; nagłówek karty PL „Patron nazwy” (EN/DE: odpowiednik dla patrona udokumentowanego), bez zdania o homonimach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_henryka_kamienskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (nazwa z 1955 r., Henryk Michał Kamieński 1813–1866, filozof) i B1 (korekta z Kamińskiego, 1994) zgodne z opisem, a niejasny tytuł generała ujawniony; błędne są rok w nagłówku i podstawa patrona w karcie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje datę korekty pisowni zamiast roku nadania, który opis i dzieje podają jako 1955.",
+     "evidence": "M1: „Obecną nazwę otrzymała w r. 1955 (W 1956)”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic”",
+     "fix": "PL: „Nazwa z 1955 r.” EN i DE: ten sam rok 1955 w nagłówku; akt z 1994 r. zostaje w dziejach jako korekta pisowni."
+    },
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta podaje filozofa jako „Prawdopodobny patron (z brzmienia nazwy)”, a wskazuje go wprost monografia w haśle tej ulicy; z brzmienia nazwy („Generała”) wynikałby ktoś inny. Zły stopień wiedzy.",
+     "evidence": "M1: „Obecną nazwę otrzymała w r. 1955 (W 1956). […] HENRYK MICHAŁ KAMIEŃSKI (1813-1866), filozof, teoretyk rewolucji społecznej”",
+     "fix": "Basis patronatu: document; nagłówek karty PL „Patron nazwy” (EN/DE: odpowiednik dla patrona udokumentowanego). Niejasność tytułu generała pozostaje w opisie: PL „Nie ustalono, kiedy i dlaczego do nazwy dodano tytuł generała.” EN “It has not been established when and why the title of general was added to the name.” DE „Es ist nicht geklärt, wann und warum der Generalstitel hinzugefügt wurde.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_ignacego_pradzynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 (wytyczona w latach trzydziestych, nazwa 1937, szef sztabu i wódz naczelny) i W1 (generał dywizji) zgodne z opisem i nagłówkiem 1937; błędne „ok.” przy roku urodzenia i kalka w EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1792 – 1850”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 20 lipca 1792 w Sannikach”; M1: „(1792-1850)”",
+     "fix": "PL/EN/DE: 1792 – 1850 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „in the thirties of the 20th century” to kalka, nienaturalna po angielsku.",
+     "evidence": "M1: „wytyczona w latach trzydziestych XX w.”",
+     "fix": "PL bez zmian („w latach trzydziestych XX w.”). EN: “The street was laid out in the 1930s and received its name in 1937.” DE bez zmian („in den Dreißigerjahren des 20. Jahrhunderts“)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jakuba_jasinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (24.07.1761–4.11.1794, generał lejtnant wojsk litewskich) zgodny z tekstem; stopień w nazwie ulicy wyklucza lekarza z W2; „ok.” przy roku urodzenia błędne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1761 – 1794”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 24 lipca 1761 w Węglewie”",
+     "fix": "PL/EN/DE: 1761 – 1794 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jana_karcza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (CXVIII/1254/06, odcinek ul. Unruga od Kozienickiej do Batalionów Chłopskich, 2006) zgodny z opisem i rokiem; W1 podaje stopień pułkownika, a panel nie wyjaśnia rozbieżności z tytułem generała.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Uchwała i nazwa ulicy mówią „Generała”, a karta i opis podają pułkownika bez żadnego zastrzeżenia; rozbieżność odnotowano tylko w wewnętrznej fladze rank_mismatch.",
+     "evidence": "B1: „na nazwę ul. Generała Jana Karcza”; W1: „pułkownik dyplomowany kawalerii Wojska Polskiego”",
+     "fix": "Dodać na końcu opisu: PL „Uchwała tytułuje go generałem; w sprawdzonych źródłach nie znaleźliśmy wyjaśnienia tej różnicy.” EN “The resolution styles him a general; we found no explanation of this difference in the sources checked.” DE „Der Beschluss bezeichnet ihn als General; eine Erklärung für diesen Unterschied haben wir in den geprüften Quellen nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jana_skrzyneckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (8.02.1787–12.01.1860, generał, wódz naczelny powstania listopadowego) zgodny z nazwą alei, kartą i przekładami; brak aktu pokazany uczciwie."
+  },
+  {
+   "ref": "streets:generala_juliana_filipowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XXV/179/99, 7.07.1999, Dz. XI, przecznica ul. Franciszka Bujaka) i W1 (1895–1945, generał brygady) zgodne z rokiem, położeniem i rolą."
+  },
+  {
+   "ref": "streets:generala_jozefa_bema",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 (14.03.1794–10.12.1850, dowódca artylerii w powstaniu listopadowym) zgodny z tekstem i rolą; „ok.” przy roku urodzenia nieuzasadnione.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1794 – 1850”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+     "evidence": "W1: „ur. 14 marca 1794 w Tarnowie”",
+     "fix": "PL/EN/DE: 1794 – 1850 (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  }
+ ]
+}

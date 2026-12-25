@@ -1,0 +1,150 @@
+{
+  "task_id": "S04-D-FULL-SUCCESSOR-001",
+  "review_task_id": "REV-S04-D-FULL-SUCCESSOR-001",
+  "revision": "r02",
+  "status": "frozen_assignment",
+  "model": {
+    "id": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "repair_round": 1,
+  "selection_method": "First correction round after complete r01 review; preserve the exact 1402 ordered operations and amend only the four exact identity-anchor findings in frozen review.",
+  "parent_revision": {
+    "revision": "r01",
+    "package_sha256": "fae967ca19dd59c33ced6d89654590c5528498bec061b5153df3a7710b8cc032",
+    "revision_manifest_sha256": "53c9b9dcd7ee5530c547a9b71cd7c860b9e375cc3599ea78a58bea2c28644666",
+    "review_artifact": "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/review.json",
+    "review_sha256": "ded93782eeb66ec77fc71bf5b330c2a1ec6bbe43f985547f011b71c5d9e332a8",
+    "scope_file": "docs/audits/coordination/S04-D-FULL-SUCCESSOR-001_r01_scope.json",
+    "scope_sha256": "831ee23de4bdfeab7ba95b3cad80c12c2e8fd73cc533941a51e1ab2379ecdcf1",
+    "reviewed_operations": 1402,
+    "accepted_operations": 1398,
+    "needs_changes_operations": 4
+  },
+  "corrections": [
+    {
+      "op_id": "S04-D:claim:S04-D:bip:021",
+      "proposal_index": 1189,
+      "evidence_claim_index": 21,
+      "candidate_decision_index": 21,
+      "wrong_active_anchor": {
+        "entity_key": "krk:001794",
+        "name": "Podleska",
+        "distance_m": 4342.9
+      },
+      "source_text": "uchwała XXXIII/650/25, 2025-07-02, §1: ul. Podłęskiej",
+      "expected_anchor": {
+        "entity_key": "krk:001793",
+        "name": "Podłęska",
+        "distance_m": 888.9,
+        "already_present": true
+      },
+      "action": "Remove krk:001794 from active geometry_crosscheck; optionally retain only as rejected_reference_match with decision=rejected, supports_location=false and exact source evidence. Preserve existing correct krk:001793 anchor and all other values."
+    },
+    {
+      "op_id": "S04-D:claim:S04-D:bip:078",
+      "proposal_index": 1246,
+      "evidence_claim_index": 78,
+      "candidate_decision_index": 78,
+      "wrong_active_anchor": {
+        "entity_key": "krk:002711",
+        "name": "ulica Zgody",
+        "distance_m": 6427.1
+      },
+      "source_text": "uchwała CXII/3045/23, 2023-06-14, §1: building at os. Zgody",
+      "expected_referent": {
+        "entity_key": "krk:002872",
+        "name": "Osiedle Zgody",
+        "type": "landmark/osiedle"
+      },
+      "action": "Remove street Zgody from active geometry_crosscheck. Do not automatically substitute Osiedle Zgody as a geometry anchor without separate exact-location evidence."
+    },
+    {
+      "op_id": "S04-D:claim:S04-D:bip:102",
+      "proposal_index": 1270,
+      "evidence_claim_index": 102,
+      "candidate_decision_index": 102,
+      "wrong_active_anchor": {
+        "entity_key": "krk:002711",
+        "name": "ulica Zgody",
+        "distance_m": 6232.4
+      },
+      "source_text": "uchwała XCII/2518/22, 2022-07-06, §1: os. Zgody",
+      "expected_referent": {
+        "entity_key": "krk:002872",
+        "name": "Osiedle Zgody",
+        "type": "landmark/osiedle"
+      },
+      "action": "Remove street Zgody from active geometry_crosscheck. Do not automatically substitute the osiedle as a geometry anchor without separate exact-location evidence."
+    },
+    {
+      "op_id": "S04-D:claim:S04-D:bip:119",
+      "proposal_index": 1287,
+      "evidence_claim_index": 119,
+      "candidate_decision_index": 119,
+      "wrong_active_anchor": {
+        "entity_key": "krk:002711",
+        "name": "ulica Zgody",
+        "distance_m": 6018.5
+      },
+      "source_text": "uchwała LXXI/1996/21, 2021-11-03, §1: ul. Deli in Osiedlu Zgody",
+      "expected_referent": {
+        "entity_key": "krk:002872",
+        "name": "Osiedle Zgody",
+        "type": "landmark/osiedle"
+      },
+      "action": "Remove street Zgody from active geometry_crosscheck. Do not automatically substitute the osiedle as a geometry anchor without separate exact-location evidence."
+    }
+  ],
+  "input_hashes": {
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/REPORT.md": "8d528ecace982689e690ebe532a0234cf3e1e917966a69751543a4639dc849eb",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/accepted_base_and_source_pins.json": "18bec7955225648ff893e05fd3d8d432f28b440bc3141c697688e8424dd21664",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/build_package.py": "36f36a0ace3f163de56c00f8409b6fb0b169547182ef67bbe93cede6b2bc42a5",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/candidate_decisions.json": "e3b861760b7f2414be852bd9512aaf0f17cb4b747dae682fe2658aa442666d43",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/complete_revision.py": "60afb25a10f8da5f43b6f04bf84d73fd46e75c169e8713ae776ff57bb461506a",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/composition_audit.json": "f7dafbbf18e1ab0f1c55fd36b853ba8b78461d52c074183e0feb2b33dd17dc4a",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/counts.json": "731f1cff6d1a7debfbf6861a8314876faa3c3c4b7a42e328bceed64088e7b5ba",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/dependency_replay.json": "61324fadc9f55708371d061e9be86c7476109b2048f7c3d532fce24f19770ddb",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/evidence.json": "e440761143e77ad033142dcf814f89a2fcd3f262394cd2aa760d53e3fe3578e4",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/initial_git_diff_stat.txt": "628e30fa5428d36e84dfc9d3bfc3d9afc69d1807860fbdeb3940a50988ee3cb1",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/initial_git_status.txt": "d4712f2d256bd5d236e4a1b8aaf5ac2c8256f5a63d46646041fcff8b410e4295",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/input_pin_manifest.json": "d850c350a5e5c1e7e5844013b71bd8f0656b4596a8fc6bf1a834dfb9b7265905",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/manifest.json": "c0aa50b0869da89a5cb814753ebca841cdf140fddaae77d9e6ac9d330dd9429f",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/native_dependency_escalated.json": "45c4903cfb39b1587501022670721bd38324af0b13a045999bb970dcaf25a600",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/predecessor_binding.json": "d53154764ce3fde9c973c0fd2b978528a20cd83e3cdbb01a212bc894a42d675f",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/proposals.json": "58a79864d9e7ac0d5ee8e3a247a0410182fea4b5839066ac13bd58b6b457d5c0",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/related_input_decisions.json": "2cffe9f50e55309b371712f0938c758d1ae037f911495739658e46995f2afe24",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/resume_entry_inventory.json": "e5f56c5510aa8289f3d766909a7bf6abe565ca398063e71b72e025cc343f378e",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/resume_git_diff_stat.txt": "628e30fa5428d36e84dfc9d3bfc3d9afc69d1807860fbdeb3940a50988ee3cb1",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/resume_git_status.txt": "d4712f2d256bd5d236e4a1b8aaf5ac2c8256f5a63d46646041fcff8b410e4295",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/resumed_task_assignment_observed.json": "b570af8c5e9a57091964933d12da012517ff709707e03424a38bb6f8d154589d",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/review_request.json": "41e7f11c77491d6d5f5ea1d4116e3f406a60657cfcf9afaecc8ac82017d8759f",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/scope.json": "2bb1e1f16da99e2a3b03e35ad1c33423c9ff8b7472995b17f73cef8a851c5eda",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/sources.json": "b4a779a4b9788f3d76ec9ee31bb1bf594c8f93d4266e5375274246929a159c12",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/task_assignment_observed.json": "6e69af497cef2546009b008694beffee38d939ee0996eefc034d87f1f5bc298a",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/validation.json": "96c419e27e6c4c0c1bc2e2858880f20f26ba91809723b8ad79067e4aa3aa819a",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/revision_manifest.json": "53c9b9dcd7ee5530c547a9b71cd7c860b9e375cc3599ea78a58bea2c28644666",
+    "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r01/review.json": "ded93782eeb66ec77fc71bf5b330c2a1ec6bbe43f985547f011b71c5d9e332a8",
+    "docs/audits/coordination/S04-D-FULL-SUCCESSOR-001_r01_scope.json": "831ee23de4bdfeab7ba95b3cad80c12c2e8fd73cc533941a51e1ab2379ecdcf1"
+  },
+  "output_bundle": "data/curation/patches/S04-D-FULL-SUCCESSOR-001/r02/",
+  "required_invariants": {
+    "operation_count": 1402,
+    "ordered_ids_unchanged": true,
+    "only_four_review_findings_changed": true,
+    "all_other_operations_byte_or_canonical_identical": true,
+    "all_preimages_null": true,
+    "preserve_unresolved_identity_count_at_least": 158,
+    "preserve_independent_nearby_references": true
+  },
+  "outputs": [
+    "complete proposals/evidence/candidate decisions/manifest/report/revision manifest and all package artifacts required by S04-D contract"
+  ],
+  "limits": [
+    "Do not add an active Osiedle Zgody geometry anchor without independent exact-location evidence.",
+    "Do not promote identities or source claims; keep source-supported candidate proposals unreviewed.",
+    "Do not change any of the other 1398 decisions or the accepted 22 source-anchor corrections.",
+    "No edits to r01 or shared data; output only under r02.",
+    "Full fresh independent review over all 1402 operations required; no integration/publication."
+  ]
+}

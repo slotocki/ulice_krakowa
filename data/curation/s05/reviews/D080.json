@@ -1,0 +1,490 @@
+{
+ "batch": "D080",
+ "items": [
+  {
+   "ref": "streets:winowcow",
+   "decision": "corrected",
+   "reason": "EN i DE miały czas przeszły („grew”, „anbauten”) sugerujący nieudokumentowaną historię miejsca, a EN zostawiał polskie słowo „winowcy” bez tłumaczenia; ujednolicono objaśnienie z literal.",
+   "fixed": {
+    "ref": "streets:winowcow",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "11/ ul. Winowców- położonej w Dzielnicy VII, przecznicy z ul. Kamedulskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do winowców, czyli osób zajmujących się uprawą winorośli i wyrobem wina.",
+      "en": "The name refers to winegrowers, that is, people who grow grapevines and make wine.",
+      "de": "Der Name bezieht sich auf Winzer, also Menschen, die Weinreben anbauen und Wein herstellen."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Winegrowers",
+     "de": "Winzer"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Winowców",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wioslarska",
+   "decision": "corrected",
+   "reason": "Tekst zawierał fakty z M1 (bezimienna droga, 1965), a miał basis name_only i puste ev; pominięto też klub wioślarski nad Wisłą, najważniejszy kontekst nazwy, i pierwotną funkcję drogi.",
+   "fixed": {
+    "ref": "streets:wioslarska",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „wioślarska”, związanego z wioślarstwem. Ulica była pierwotnie bezimienną drogą, wytyczoną około połowy XIX w. jako dojazd do fortu; nazwę otrzymała dopiero w 1965 r. W połowie lat 90. XX w. prowadziła do brzegu Wisły, gdzie znajdowały się zabudowania klubu wioślarskiego.",
+      "en": "The name is formed from the adjective “wioślarska”, relating to rowing. The street was originally an unnamed road, laid out around the middle of the 19th century as an approach to a fort; it received its name only in 1965. In the mid-90s of the 20th century it led to the bank of the Vistula, where the buildings of a rowing club stood.",
+      "de": "Der Name ist vom Adjektiv „wioślarska“ (das Rudern betreffend) gebildet. Die Straße war ursprünglich ein namenloser Weg, der um die Mitte des 19. Jahrhunderts als Zufahrt zu einem Fort angelegt wurde; ihren Namen erhielt sie erst 1965. Mitte der 90er Jahre des 20. Jahrhunderts führte sie zum Weichselufer, wo sich die Gebäude eines Rudervereins befanden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w. Jako dojazd do tzw. fortu FS 1"
+      },
+      {
+       "id": "M1",
+       "quote": "Prowadzi od ul. Księcia Józefa do brzegu Wisły, gdzie znajdują się zabudowania klubu wioslarskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rowing",
+     "de": "Rudern"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wioślarska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "wytyczona około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wioślarska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "otrzymała nazwę dopiero w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie stwierdza wprost, że nazwa pochodzi od klubu wioślarskiego; podaje jedynie jego położenie przy ulicy."
+   }
+  },
+  {
+   "ref": "streets:wita_stwosza",
+   "decision": "corrected",
+   "reason": "Niepoprawna składnia DE („stammt vom Vor- und Nachnamen Wit Stwosz …, einem Bildhauer”) i niezręczne PL „nadana od imienia i nazwiska”; tożsamość, daty i akt z 2002 r. są prawidłowe.",
+   "fixed": {
+    "ref": "streets:wita_stwosza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wit Stwosz",
+       "birth": 1448,
+       "death": 1533,
+       "wiki": "W1",
+       "role": {
+        "pl": "szwabski rzeźbiarz, grafik i malarz, przedstawiciel późnego gotyku",
+        "en": "Swabian sculptor, graphic artist and painter, representative of the Late Gothic",
+        "de": "schwäbischer Bildhauer, Grafiker und Maler, Vertreter der Spätgotik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wit Stwosz, także Wit Stosz (niem. Veit Stoß; ur. ok. 1448 w Horb am Neckar, zm. w 1533 w Norymberdze) – szwabski rzeźbiarz, grafik i malarz, przedstawiciel późnego gotyku."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Wita Stwosza /wg PESEL ul. Wita Stwosza/ - ulicy projektowanej w Dzielnicy I"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Wita Stwosza (ok. 1448–1533), rzeźbiarza, grafika i malarza późnego gotyku.",
+      "en": "The name commemorates Wit Stwosz (c. 1448–1533), a Late Gothic sculptor, graphic artist and painter.",
+      "de": "Der Name erinnert an Wit Stwosz (ca. 1448–1533), einen Bildhauer, Grafiker und Maler der Spätgotik."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Wita Stwosza /wg PESEL ul. Wita Stwosza/ - ulicy projektowanej w Dzielnicy I"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wita Stwosza",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "z dnia 2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom projektowanym"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Odsyłacze X monografii (Piwna; plac św. Marii Magdaleny) dotyczą innego obiektu i nie zostały użyte."
+   }
+  },
+  {
+   "ref": "streets:witolda_doroszewskiego",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. wskazuje Dzielnicę X zgodną z GIS, a daty życia i rola językoznawcy wynikają z W1."
+  },
+  {
+   "ref": "streets:witolda_gombrowicza",
+   "decision": "accepted",
+   "reason": "Akt z 1992 r. nadaje nazwę ulicy w Soboniowicach (zgodne z GIS X), a biogram pisarza odpowiada W1."
+  },
+  {
+   "ref": "streets:wizjonerow",
+   "decision": "accepted",
+   "reason": "Akt z 2016 r. dotyczy tej ulicy w Dzielnicy VI; objaśnienie jest czysto słownikowe i bez dodanych faktów."
+  },
+  {
+   "ref": "streets:wiazowa",
+   "decision": "accepted",
+   "reason": "Hasło M1 dotyczy ulicy w Dąbiu, a obiekt leży na wschodzie Nowej Huty (przy Brzeskiej i Drożyskach), więc słusznie je odrzucono, a nazwę odczytano słownikowo."
+  },
+  {
+   "ref": "streets:wislisko",
+   "decision": "accepted",
+   "reason": "Przeniesienie nazwy w 1937 r., znaczenie „wiśliska” i intencja Rady Miejskiej są zgodne z M1; odsyłacze do innych ulic słusznie pominięto."
+  },
+  {
+   "ref": "streets:wislna",
+   "decision": "corrected",
+   "reason": "Brakowało kluczowego poświadczenia polskiej postaci obecnej nazwy z 1425 r. (Wiszlna vlicza), a tekst nie podawał lat pierwszych zapisów wskazanych w M1.",
+   "fixed": {
+    "ref": "streets:wislna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę zamykała brama, zwana także Wiślną"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Wisły: ulicą prowadziła najkrótsza droga z miasta na brzeg rzeki, a zamykała ją brama, zwana także Wiślną. Ulicę wytyczono w czasie lokacji miasta w 1257 r. Nazwę zapisano po niemiecku w 1311 r. i po łacinie w 1314 r., a w polskiej postaci w 1425 r.",
+      "en": "The name refers to the Vistula: the shortest way from the town to the river bank ran along the street, which was closed off by a gate also called Wiślna. The street was laid out when the town was chartered in 1257. The name was recorded in German in 1311 and in Latin in 1314, and in its Polish form in 1425.",
+      "de": "Der Name bezieht sich auf die Weichsel: Durch die Straße führte der kürzeste Weg von der Stadt zum Flussufer, und ein Tor, das ebenfalls Wiślna hieß, schloss sie ab. Angelegt wurde die Straße bei der Stadtgründung 1257. Der Name ist 1311 auf Deutsch und 1314 auf Latein belegt, in polnischer Form 1425."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę zamykała brama, zwana także Wiślną"
+      },
+      {
+       "id": "M1",
+       "quote": "Prowadziła przez nią najkrótsza droga z miasta na Wiślna brzeg Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwsze tyczące się jej zapisy - niemieckie - pojawiły się na początku XIV w.: In der Visselgassen 1311 RmK I, 215"
+      },
+      {
+       "id": "M1",
+       "quote": "Bardzo wcześnie zanotowano też polskie zapisy nazwy: De contrata Wiszlna vlicza 1425 Hel II, 2045"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Vistula",
+     "de": "Weichsel"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wiślna",
+      "precision": "year",
+      "start": 1257,
+      "end": null,
+      "original_label": "wytyczonych w czasie lokacji z 1257 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "Jedna z naj starszych, wytyczonych w czasie lokacji z 1257 r. ulic śródmieścia"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "In der Visselgassen",
+      "precision": "year",
+      "start": 1311,
+      "end": null,
+      "original_label": "In der Visselgassen 1311",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze tyczące się jej zapisy - niemieckie - pojawiły się na początku XIV w.: In der Visselgassen 1311 RmK I, 215"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "In platea Vizle",
+      "precision": "year",
+      "start": 1314,
+      "end": null,
+      "original_label": "In platea Vizle 1314",
+      "ev": {
+       "id": "M1",
+       "quote": "łacińskie niewiele później: In platea Vizle 1314 RmK I, 324"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Wiszlna vlicza",
+      "precision": "year",
+      "start": 1425,
+      "end": null,
+      "original_label": "De contrata Wiszlna vlicza 1425",
+      "ev": {
+       "id": "M1",
+       "quote": "Bardzo wcześnie zanotowano też polskie zapisy nazwy: De contrata Wiszlna vlicza 1425 Hel II, 2045"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X (Celna, Retmańska) dotyczy innych obiektów; zapis z 1391 r. pominięto, bo monografia uznaje go za bardzo podejrzany."
+   }
+  },
+  {
+   "ref": "streets:wisniowa",
+   "decision": "corrected",
+   "reason": "Błędnie odrzucono M1 jako inny obiekt: monografia przypisuje do Krowodrzy także sąsiednie ul. Wileńską i Żmujdzką (GIS III, nazwy również z 1912 r.), więc hasło dotyczy tej ulicy.",
+   "fixed": {
+    "ref": "streets:wisniowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę (prawdopodobnie odpowiadającą jej ówczesnemu charakterowi przedmiejskiej drogi z niewielkimi domkami w sadach - także wiśniowych) otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie odpowiadała ówczesnemu charakterowi ulicy: przedmiejskiej drogi z niewielkimi domkami w sadach, także wiśniowych. Bezimienna wcześniej uliczka, prowadząca do pól, otrzymała ją w 1912 r.",
+      "en": "The name probably reflected the character of the street at the time: a suburban road with small houses set in orchards, including cherry orchards. The previously unnamed lane, leading to the fields, received it in 1912.",
+      "de": "Der Name entsprach wahrscheinlich dem damaligen Charakter der Straße: einem Vorstadtweg mit kleinen Häusern in Obstgärten, darunter auch Kirschgärten. Die zuvor namenlose Gasse, die zu den Feldern führte, erhielt ihn 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna przedmiejska uliczka, prowadząca do pól"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę (prawdopodobnie odpowiadającą jej ówczesnemu charakterowi przedmiejskiej drogi z niewielkimi domkami w sadach - także wiśniowych) otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cherry",
+     "de": "Kirsche"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Wiśniowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę (prawdopodobnie odpowiadającą jej ówczesnemu charakterowi przedmiejskiej drogi z niewielkimi domkami w sadach - także wiśniowych) otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wydrukowana dzielnica „Krowodrza” obejmuje w monografii także ten rejon: tak samo oznaczono sąsiednie Wileńską i Żmujdzką (nazwy z 1912 r., GIS III)."
+   }
+  },
+  {
+   "ref": "streets:wjazd",
+   "decision": "corrected",
+   "reason": "W tekście pominięto podany w M1 rok nadania nazwy (1912), a DE błędnie oddawało „c.k.” jako „k.u.k.” (to „c. i k.”) zamiast „k.k.”.",
+   "fixed": {
+    "ref": "streets:wjazd",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Droga do c.k. zabudowań wojskowych, będąca rzeczywiście wjazdem do koszar"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do wjazdu do koszar: ulica była drogą prowadzącą do c.k. zabudowań wojskowych. Nazwę otrzymała w 1912 r.",
+      "en": "The name refers to the entrance to the barracks: the street was a road leading to the imperial-royal military buildings. It received the name in 1912.",
+      "de": "Der Name bezieht sich auf die Einfahrt zur Kaserne: Die Straße war ein Weg zu den k.k. Militärgebäuden. Ihren Namen erhielt sie 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Droga do c.k. zabudowań wojskowych, będąca rzeczywiście wjazdem do koszar, nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Entrance",
+     "de": "Einfahrt"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Wjazd",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga do c.k. zabudowań wojskowych, będąca rzeczywiście wjazdem do koszar, nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wydrukowana dzielnica „Warszawskie” odpowiada położeniu w dzisiejszej Dzielnicy I."
+   }
+  },
+  {
+   "ref": "streets:wodociagowa",
+   "decision": "accepted",
+   "reason": "Nazwa od zbiornika wodociągu miejskiego i nadanie w 1932 r. zgodne z M1 dla Zwierzyńca, który odpowiada GIS VII."
+  },
+  {
+   "ref": "streets:wodocza",
+   "decision": "corrected",
+   "reason": "Akt nie mówi nic o pochodzeniu nazwy, więc patronage none/document i kategoria local_place nie mają podstawy; przy nieustalonej etymologii właściwe są unknown/none i other.",
+   "fixed": {
+    "ref": "streets:wodocza",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wodocza",
+      "precision": "day",
+      "start": "2001-06-20",
+      "end": null,
+      "original_label": "z dnia 2001-06-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/691/01 z dnia 2001-06-20, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje znaczenia nazwy; pochodzenia nie ustalono."
+   }
+  },
+  {
+   "ref": "streets:wodzickich",
+   "decision": "accepted",
+   "reason": "Akt z 1998 r. dotyczy tej ulicy w Dzielnicy XVIII, forma nazwy wskazuje ród, a konkretnej osoby (W1) słusznie nie przypisano."
+  },
+  {
+   "ref": "streets:wojciecha_boguslawskiego",
+   "decision": "accepted",
+   "reason": "Patron, wcześniejsza nazwa Jasna (1878, 1882) i zmiana w 1951 r. są zgodne z M1, z zachowanym „prawdopodobnie”."
+  }
+ ]
+}

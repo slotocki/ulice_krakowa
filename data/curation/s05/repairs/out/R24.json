@@ -1,0 +1,1193 @@
+{
+ "pack": "R24",
+ "items": [
+  {
+   "ref": "streets:wiedenska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; zastrzeżenie audytora dotyczy tylko napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” jest już poprawiona w kodzie; basis=name_only jest właściwy, bo akt nie podaje powodu nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wielicka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1900,
+    "reason": "Nie ma aktu nadania; nazwa pojawiła się pod sam koniec XIX w., a najstarszy przytoczony zapis to plan z 1900 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wielkanocna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; zastrzeżenie audytora dotyczy tylko napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” jest już poprawiona w kodzie; basis=name_only jest właściwy, bo akt nie podaje powodu nazwy."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wielkiej_armii_napoleona",
+   "decision": "fixed",
+   "reason": "Uchwała nadaje pełną, jednoznaczną nazwę formacji, więc oba pola basis zmieniono na document z cytatem B1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.basis i etymology.basis = document, dowód B1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2012,
+    "reason": "Uchwała z 2012 r. nadała placowi nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wielkiej_armii_napoleona",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Plac Wielkiej Armii Napoleona /wg PESEL: Plac Wielkiej Armii Napoleona/ placowi położonemu w Dzielnicy I Stare Miasto przy ulicy Powiśle"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wielkiej Armii Napoleona; nadano ją uchwałą Rady Miasta w 2012 r.",
+      "en": "The name refers to Napoleon’s Grand Army; it was given by a city council resolution in 2012.",
+      "de": "Der Name bezieht sich auf die Große Armee Napoleons; er wurde 2012 durch Beschluss des Stadtrats vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Plac Wielkiej Armii Napoleona /wg PESEL: Plac Wielkiej Armii Napoleona/ placowi położonemu w Dzielnicy I Stare Miasto przy ulicy Powiśle"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grand Army of Napoleon",
+     "de": "Große Armee Napoleons"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Plac Wielkiej Armii Napoleona",
+      "precision": "day",
+      "start": "2012-10-10",
+      "end": null,
+      "original_label": "2012-10-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/796/12 z dnia 2012-10-10, § 1: Nadaje się nazwę Plac Wielkiej Armii Napoleona"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patronem jest armia Napoleona, nie osoba bezpośrednio."
+   }
+  },
+  {
+   "ref": "streets:wielopole",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenie były poprawne; błąd dotyczył tylko nagłówka, który ustala pole header.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: okres 1851–1900 (druga połowa XIX w.)."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1900,
+    "reason": "Monografia: nazwę nadano ulicy w drugiej połowie XIX w., bez dokładnego roku."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wierchowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; zastrzeżenie audytora dotyczy tylko napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” jest już poprawiona w kodzie; basis=name_only jest właściwy, bo akt nie podaje powodu nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Uchwała z 1996 r. nadała tę nazwę północnemu odcinkowi ul. Wróblowickiej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wiktora_zina",
+   "decision": "kept",
+   "reason": "Patron, daty i akt zgodne z dowodami; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2017,
+    "reason": "Uchwała z 2017 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wilenski",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; zastrzeżenie audytora dotyczy tylko napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” jest już poprawiona w kodzie; basis=name_only jest właściwy, bo akt nie podaje powodu nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wilhelma_feldmana",
+   "decision": "fixed",
+   "reason": "Dodano brakującą zmianę nazwy na obecną w 1952 r., wynikającą ze zdania „do r. 1952 nosiła nazwę ul. Kremerowskiej Bocznej”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Ulica do 1952 r. nosiła nazwę Kremerowska Boczna, a więc wtedy zmieniono ją na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wilhelma_feldmana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wilhelm Feldman",
+       "birth": 1868,
+       "death": 1919,
+       "wiki": "W1",
+       "role": {
+        "pl": "krytyk literacki, publicysta, prozaik i dramatopisarz",
+        "en": "literary critic, journalist, prose writer and playwright",
+        "de": "Literaturkritiker, Publizist, Prosaautor und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WILHELM FELDMAN (1868-1919), krytyk literacki, publicysta, prozaik i dramatopisarz, od 1889 r. związany z Krakowem."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WILHELM FELDMAN (1868-1919), krytyk literacki, publicysta, prozaik i dramatopisarz, od 1889 r. związany z Krakowem."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Wilhelma Feldmana (1868–1919), krytyka literackiego, publicystę, prozaika i dramatopisarza, od 1889 r. związanego z Krakowem. Ulicę wytyczono w 1936 r.; do 1952 r. nosiła nazwę Kremerowska Boczna.",
+      "en": "The name commemorates Wilhelm Feldman (1868–1919), a literary critic, journalist, prose writer and playwright associated with Kraków from 1889. The street was laid out in 1936; until 1952 it was called Kremerowska Boczna.",
+      "de": "Der Name erinnert an Wilhelm Feldman (1868–1919), einen Literaturkritiker, Publizisten, Prosaautor und Dramatiker, der seit 1889 mit Krakau verbunden war. Die Straße wurde 1936 angelegt; bis 1952 hieß sie Kremerowska Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w r. 1936 i do r. 1952 nosiła nazwę ul. Kremerowskiej Bocznej (DRK 1936)."
+      },
+      {
+       "id": "M1",
+       "quote": "WILHELM FELDMAN (1868-1919), krytyk literacki, publicysta, prozaik i dramatopisarz, od 1889 r. związany z Krakowem."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kremerowska Boczna",
+      "precision": "year",
+      "start": 1936,
+      "end": null,
+      "original_label": "wytyczona została w r. 1936",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w r. 1936 i do r. 1952 nosiła nazwę ul. Kremerowskiej Bocznej (DRK 1936)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wilhelma Feldmana",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "do r. 1952 nosiła nazwę ul. Kremerowskiej Bocznej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w r. 1936 i do r. 1952 nosiła nazwę ul. Kremerowskiej Bocznej (DRK 1936). WILHELM FELDMAN (1868-1919)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1952 to koniec dawnej nazwy, przyjęty jako rok zmiany na obecną; daty aktu monografia nie podaje."
+   }
+  },
+  {
+   "ref": "streets:wilhelma_wilka_wyrwinskiego",
+   "decision": "fixed",
+   "reason": "Dodano do tekstu rozbieżność roku urodzenia (1882 w biogramie, 1884 w monografii) i poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Rozbieżność 1882/1884 podana w tekście PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Monografia i uchwała z 1991 r. zgodnie podają zmianę na dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wilhelma_wilka_wyrwinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wilhelm Wyrwiński",
+       "birth": 1882,
+       "death": 1918,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz, grafik i działacz niepodległościowy",
+        "en": "Polish painter, graphic artist and independence activist",
+        "de": "polnischer Maler, Grafiker und Unabhängigkeitsaktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wilhelm Wyrwiński ps. „Wilk” (ur. 30 grudnia 1882 w Kętach, zm. 28 grudnia 1918 pod Persenkówką) – polski malarz, grafik, projektant zabawek, działacz niepodległościowy, major piechoty Wojska Polskiego, kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WILHELMWYRWIŃSKI-WILK (1884-1918), malarz, absolwent krakowskiej ASP, oficer 5 pułku Legionów, dowodził w r. 1918 pociągiem pancernym"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 105/ ul. S. Szadkowskiego - na ul. Wilhelma „Wilka”-Wyrwińskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano w 1991 r. imieniem Wilhelma Wyrwińskiego ps. „Wilk” (1882–1918), malarza, działacza niepodległościowego i majora Wojska Polskiego. Źródła różnią się co do roku jego urodzenia: podają 1882 albo 1884. Ulicę wytyczono około połowy lat sześćdziesiątych XX w., a od 1965 r. nosiła nazwę ul. S. Szadkowskiego.",
+      "en": "The street was named in 1991 after Wilhelm Wyrwiński, known as “Wilk” (1882–1918), a painter, independence activist and Polish Army major. The sources differ on his year of birth, giving either 1882 or 1884. The street was laid out around the mid-’60s and from 1965 bore the name ul. S. Szadkowskiego.",
+      "de": "Die Straße wurde 1991 nach Wilhelm Wyrwiński, genannt „Wilk“ (1882–1918), benannt, einem Maler, Unabhängigkeitsaktivisten und Major der polnischen Armee. Die Quellen nennen unterschiedliche Geburtsjahre: 1882 oder 1884. Die Straße wurde etwa Mitte der 60er-Jahre des 20. Jahrhunderts angelegt und trug ab 1965 den Namen ul. S. Szadkowskiego."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wytyczona około połowy lat sześćdziesiątych, w r. 1965 otrzymała nazwę ul. S. Szadkowskiego, zmienioną na obecną w r. 1991."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 105/ ul. S. Szadkowskiego - na ul. Wilhelma „Wilka”-Wyrwińskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "S. Szadkowskiego",
+      "precision": "circa",
+      "start": 1965,
+      "end": null,
+      "original_label": "około połowy lat sześćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona około połowy lat sześćdziesiątych, w r. 1965 otrzymała nazwę ul. S. Szadkowskiego, zmienioną na obecną w r. 1991."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "S. Szadkowskiego",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965 otrzymała nazwę ul. S. Szadkowskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona około połowy lat sześćdziesiątych, w r. 1965 otrzymała nazwę ul. S. Szadkowskiego, zmienioną na obecną w r. 1991."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Wilhelma Wilka-Wyrwińskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 105/ ul. S. Szadkowskiego - na ul. Wilhelma „Wilka”-Wyrwińskiego"
+      }
+     }
+    ],
+    "flags": [
+     "birth_year_conflict"
+    ],
+    "note": "Monografia podaje 1884 jako rok urodzenia, biogram W podaje 1882; przyjęto datę z biogramu. Odsyłacz X w monografii (do hasła Sowińskiego) nie dowodzi nic o tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:wincentego_oszustowskiego",
+   "decision": "kept",
+   "reason": "Etykieta ostrożnie i poprawnie opisuje akt zmieniający; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1996,
+    "reason": "Akt z 1996 r. tylko zmienia brzmienie punktu uchwały z 1985 r., a pierwotnego brzmienia nie znamy; to najstarszy zapis nazwy w dowodach."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wincentego_weryhy_darowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z obiema uchwałami; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2004,
+    "reason": "Nazwę nadano 7 lipca 2004 r.; uchwała z 25 sierpnia 2004 r. poprawiła tylko jej brzmienie."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wincentego_witosa",
+   "decision": "fixed",
+   "reason": "Uchwała ustala przebieg „zgodnie z istniejącą sytuacją w terenie”, więc zdarzenie zmieniono ze zmiany geometrii na poświadczenie nazwy; akt podaje imię i nazwisko, stąd basis=document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto geometry_changed; akt jest teraz poświadczeniem nazwy (name_attested)."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 2002,
+    "reason": "Rok nadania nie jest znany; najstarszy zapis nazwy w dowodach to uchwała z 2002 r. opisująca istniejącą ulicę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wincentego_witosa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wincenty Witos",
+       "birth": 1874,
+       "death": 1945,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk, działacz ruchu ludowego, trzykrotny premier Rzeczypospolitej Polskiej",
+        "en": "Polish politician, peasant movement activist, three-time prime minister of the Republic of Poland",
+        "de": "polnischer Politiker, Aktivist der Bauernbewegung, dreimaliger Ministerpräsident der Republik Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wincenty Witos (ur. 21 stycznia 1874 w Wierzchosławicach, zm. 31 października 1945 w Krakowie) – polski polityk, działacz ruchu ludowego, trzykrotny premier Rzeczypospolitej Polskiej (1920–1921, 1923, 1926)."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1/ ul. Wincentego Witosa /wg PESEL ul. Witosa/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wincentego Witosa (1874–1945), polskiego polityka, działacza ruchu ludowego i trzykrotnego premiera Rzeczypospolitej Polskiej.",
+      "en": "The name refers to Wincenty Witos (1874–1945), a Polish politician, peasant movement activist and three-time prime minister of the Republic of Poland.",
+      "de": "Der Name bezieht sich auf Wincenty Witos (1874–1945), einen polnischen Politiker, Aktivisten der Bauernbewegung und dreimaligen Ministerpräsidenten der Republik Polen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1/ ul. Wincentego Witosa /wg PESEL ul. Witosa/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wincentego Witosa",
+      "precision": "day",
+      "start": "2002-07-03",
+      "end": null,
+      "original_label": "2002-07-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVII/1082/02 z dnia 2002-07-03, § 1: 3. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1/ ul. Wincentego Witosa /wg PESEL ul. Witosa/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2002 r. opisuje istniejący przebieg ulicy: nie nadaje nazwy i nie zmienia przebiegu, dlatego jest tylko poświadczeniem nazwy."
+   }
+  },
+  {
+   "ref": "streets:winowcow",
+   "decision": "fixed",
+   "reason": "Akt nadaje tylko zwykłe słowo bez objaśnienia, więc patronage.basis obniżono do name_only (zgodnie z etymology.basis); cytat zdarzenia obejmuje teraz nazwę ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykieta „bez dokumentu nadania” jest już poprawiona w kodzie; basis=name_only jest właściwy, bo akt nie podaje powodu nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Uchwała z 1996 r. nadała nazwę ulicy bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:winowcow",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do winowców, czyli osób zajmujących się uprawą winorośli i wyrobem wina.",
+      "en": "The name refers to winegrowers, that is, people who grow grapevines and make wine.",
+      "de": "Der Name bezieht sich auf Winzer, also Menschen, die Weinreben anbauen und Wein herstellen."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Winegrowers",
+     "de": "Winzer"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Winowców",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Winowców"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wioslarska",
+   "decision": "fixed",
+   "reason": "Powstanie drogi zawężono z całego XIX w. do lat około jego połowy; basis zmieniono na name_only, bo monografia nie mówi, skąd nazwa; poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zakres 1840–1860 („około połowy XIX w.”); circa 1850 odpada, bo roku 1850 nie ma w dowodzie."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1965 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wioslarska",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „wioślarski”, czyli związany z wioślarstwem. Ulica była pierwotnie bezimienną drogą, wytyczoną około połowy XIX w. jako dojazd do fortu; nazwę otrzymała dopiero w 1965 r. W połowie lat 90. XX w. prowadziła do brzegu Wisły, gdzie znajdowały się zabudowania klubu wioślarskiego.",
+      "en": "The name is formed from the adjective “wioślarski”, relating to rowing. The street was originally an unnamed road, laid out around the middle of the 19th century as an approach to a fort; it received its name only in 1965. In the mid-’90s it led to the bank of the Vistula, where the buildings of a rowing club stood.",
+      "de": "Der Name ist vom Adjektiv „wioślarski“ (das Rudern betreffend) gebildet. Die Straße war ursprünglich ein namenloser Weg, der um die Mitte des 19. Jahrhunderts als Zufahrt zu einem Fort angelegt wurde; ihren Namen erhielt sie erst 1965. Mitte der 90er-Jahre des 20. Jahrhunderts führte sie zum Weichselufer, wo sich die Gebäude eines Rudervereins befanden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w. Jako dojazd do tzw. fortu FS 1"
+      },
+      {
+       "id": "M1",
+       "quote": "Prowadzi od ul. Księcia Józefa do brzegu Wisły, gdzie znajdują się zabudowania klubu wioslarskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rowing",
+     "de": "Rudern"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wioślarska",
+      "precision": "range",
+      "start": 1840,
+      "end": 1860,
+      "original_label": "wytyczona około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wioślarska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "otrzymała nazwę dopiero w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie mówi, skąd nazwa; podaje jedynie położenie klubu wioślarskiego przy ulicy. „Około połowy XIX w.” przyjęto jako 1840–1860."
+   }
+  },
+  {
+   "ref": "streets:wislisko",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1937 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wislna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1311,
+    "reason": "Rok nadania nieznany; najstarszy zapis tej samej nazwy, w postaci niemieckiej „In der Visselgassen”, pochodzi z 1311 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wojciecha_boguslawskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1951 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wojciecha_halczyna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1933,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1933 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wojciecha_lipowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wolnica",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia były poprawne; błąd dotyczył tylko nagłówka, który ustala pole header.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: nazwa poświadczona w 1578 r.; „In Circulo” 1369 zostaje na osi."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1578,
+    "reason": "Rok nadania nieznany; najstarszy przytoczony zapis formy „Wolnica” („Wolnicza appellato”) pochodzi z 1578 r., a zapis z 1369 r. dotyczy nazwy Rynek."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wroclawska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Rada Miejska oficjalnie nadała w 1912 r. nazwę używaną dotąd nieoficjalnie od początku XX w."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wrzesinska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1903,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1903 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wszystkich_swietych",
+   "decision": "fixed",
+   "reason": "Uchwała przywraca nazwę, ale nie podaje jej pochodzenia; związek z kościołem odczytano z brzmienia, więc etymology.basis = name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only, zgodnie z patronage.basis."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Uchwała z 1990 r. przywróciła placowi tradycyjną, historyczną nazwę w miejsce nazwy Plac Wiosny Ludów."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wszystkich_swietych",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "W swojej obecnej formie plac powstał w 1838 roku, kiedy to rozebrano znajdujący się w tym miejscu od 1227 roku Kościół Wszystkich Świętych."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do kościoła Wszystkich Świętych, który stał w tym miejscu od 1227 r. Plac w obecnej formie powstał w 1838 r., gdy kościół rozebrano. W 1990 r. przywrócono placowi tę tradycyjną, historyczną nazwę w miejsce nazwy Plac Wiosny Ludów.",
+      "en": "The name refers to All Saints’ Church, which stood on this site from 1227. The square took its present form in 1838, when the church was demolished. In 1990 this traditional, historical name was restored, replacing the name Plac Wiosny Ludów.",
+      "de": "Der Name bezieht sich auf die Allerheiligenkirche, die seit 1227 an dieser Stelle stand. In seiner heutigen Form entstand der Platz 1838, als die Kirche abgerissen wurde. 1990 erhielt der Platz diesen traditionellen, historischen Namen zurück; zuvor hieß er Plac Wiosny Ludów."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr II/12/90 z dnia 1990-06-20, § 1: Placowi noszącemu dotychczas nazwę: Plac Wiosny Ludów przywraca się tradycyjną, historyczną nazwę: Plac Wszystkich Świętych."
+      },
+      {
+       "id": "W1",
+       "quote": "W swojej obecnej formie plac powstał w 1838 roku, kiedy to rozebrano znajdujący się w tym miejscu od 1227 roku Kościół Wszystkich Świętych."
+      }
+     ]
+    },
+    "literal": {
+     "en": "All Saints",
+     "de": "Allerheiligen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Plac Wszystkich Świętych",
+      "precision": "day",
+      "start": "1990-06-20",
+      "end": null,
+      "original_label": "1990-06-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr II/12/90 z dnia 1990-06-20, § 1: Placowi noszącemu dotychczas nazwę: Plac Wiosny Ludów przywraca się tradycyjną, historyczną nazwę: Plac Wszystkich Świętych."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt przywraca nazwę historyczną, ale nie podaje jej motywacji; związek z kościołem odczytany z brzmienia nazwy i opisu miejsca."
+   }
+  },
+  {
+   "ref": "streets:wygoda",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Nazwa pojawiła się na początku XIX w. (plan z 1807 r.); w 1912 r. Rada Miejska tylko zaakceptowała nazwę używaną zwyczajowo."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:waska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; nazwa używana na pewno dopiero w drugiej połowie XIX w., z najstarszym zapisem z 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wedrownikow",
+   "decision": "fixed",
+   "reason": "Uchwała ustala przebieg „zgodnie z istniejącą sytuacją w terenie”, więc niczego w nim nie zmienia; zdarzenie zmieniono na poświadczenie nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 2007,
+    "reason": "Rok nadania nie jest znany; najstarszy zapis nazwy w dowodach to uchwała z 2007 r. opisująca istniejącą aleję."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wedrownikow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „wędrownik”, oznaczającego osobę wędrującą.",
+      "en": "The name is formed from the noun “wędrownik”, meaning a wanderer or hiker.",
+      "de": "Der Name ist vom Substantiv „wędrownik“ abgeleitet, das einen Wanderer bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wanderers",
+     "de": "Wanderer"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Aleja Wędrowników",
+      "precision": "day",
+      "start": "2007-03-14",
+      "end": null,
+      "original_label": "2007-03-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VIII/122/07 z dnia 2007-03-14, § 1: 4. W ramach porządkowania nazewnictwa ulic ustala się aktualny przebieg niżej wymienionych ciągów komunikacyjnych, zgodnie z istniejącą sytuacją w terenie: 3/ al. Wędrowników"
+      }
+     }
+    ],
+    "flags": [
+     "act_geometry_only"
+    ],
+    "note": "Akt z 2007 r. opisuje istniejący przebieg alei: nie nadaje nazwy i nie zmienia przebiegu, dlatego jest tylko poświadczeniem nazwy."
+   }
+  },
+  {
+   "ref": "streets:wegierska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1926 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:weglowa",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia były poprawne; nagłówek ustala pole header, a tytuł hasła poprawiono w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: nazwa poświadczona w 1881 r."
+    },
+    {
+     "i": 1,
+     "result": "code",
+     "note": "Tytuł hasła zniekształcony przez OCR poprawiony w kodzie."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1881,
+    "reason": "Rok nadania nieznany; obecna nazwa pojawiła się w drugiej połowie XIX w., z zapisem z 1881 r., a w 1785 r. ulica nosiła nazwę Piekarska."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_ludwika_anczyca",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_poturalskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_raczkiewicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i biogramem; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła dawną nazwę na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_reymonta",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1926 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_spasowskiego",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE; fakty bez zmian.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Ulica do 1965 r. nazywała się Łobzowska Boczna, a więc wtedy zmieniono ją na dzisiejszą."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wladyslawa_spasowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Spasowski",
+       "birth": 1877,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "filozof i pedagog, twórca koncepcji szkoły pracy",
+        "en": "philosopher and educator, author of the concept of the work school",
+        "de": "Philosoph und Pädagoge, Urheber des Konzepts der Arbeitsschule"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog, działacz lewicowego Związku Nauczycielstwa Polskiego, twórca koncepcji tzw. szkoły pracy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog, działacz lewicowego Związku Nauczycielstwa Polskiego, twórca koncepcji tzw. szkoły pracy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach pięćdziesiątych XX w. Do 1965 r. nazywała się ul. Łobzowska Boczna, po czym otrzymała imię Władysława Spasowskiego (1877–1941), filozofa i pedagoga, twórcy koncepcji tzw. szkoły pracy.",
+      "en": "The street was laid out in the ’50s. Until 1965 it was called ul. Łobzowska Boczna; it was then named after Władysław Spasowski (1877–1941), a philosopher and educator who developed the concept of the “work school”.",
+      "de": "Die Straße wurde in den 50er-Jahren des 20. Jahrhunderts angelegt. Bis 1965 hieß sie ul. Łobzowska Boczna, danach wurde sie nach Władysław Spasowski (1877–1941) benannt, einem Philosophen und Pädagogen, der das Konzept der sogenannten Arbeitsschule entwickelte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych XX w. ulica do r. 1965 nazywała SIę ul. Łobzowska Boczna (W 1966). WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Łobzowska Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "Wytyczona w latach pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych XX w. ulica do r. 1965 nazywała SIę ul. Łobzowska Boczna"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Władysława Spasowskiego",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "do r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "do r. 1965 nazywała SIę ul. Łobzowska Boczna (W 1966). WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1966 w nawiasie monografii to rok źródła, nie zdarzenia. Zakres lat 50. przyjęto jako 1950–1959."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_syrokomli",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1918,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1918 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wladyslawa_taklinskiego",
+   "decision": "fixed",
+   "reason": "Akt podaje pełne imię i nazwisko patrona, więc oba pola basis zmieniono na document z cytatem B1; korekta przebiegu zostaje jako zdarzenie.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1999,
+    "reason": "Rok nadania nie jest znany; najstarszy zapis nazwy w dowodach to uchwała z 1999 r. korygująca przebieg ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wladyslawa_taklinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Takliński",
+       "birth": 1875,
+       "death": 1940,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski naukowiec, profesor mechaniki teoretycznej i wytrzymałości materiałów",
+        "en": "Polish scientist, professor of theoretical mechanics and strength of materials",
+        "de": "polnischer Wissenschaftler, Professor für theoretische Mechanik und Festigkeitslehre"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Władysław Takliński (ur. 17 grudnia 1875 w Warszawie, zm. 24 stycznia 1940 w Sachsenhausen) – polski naukowiec, profesor zwyczajny inżynier specjalność mechanika teoretyczna, wytrzymałość materiałów"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Władysława Taklińskiego /wg PESEL ul. Taklińskiego/ - położonej w Dzielnicy X, od ul. Zakopiańskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Władysława Taklińskiego (1875–1940), polskiego naukowca, profesora mechaniki teoretycznej i wytrzymałości materiałów.",
+      "en": "The name refers to Władysław Takliński (1875–1940), a Polish scientist, professor of theoretical mechanics and strength of materials.",
+      "de": "Der Name bezieht sich auf Władysław Takliński (1875–1940), einen polnischen Wissenschaftler, Professor für theoretische Mechanik und Festigkeitslehre."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Władysława Taklińskiego /wg PESEL ul. Taklińskiego/ - położonej w Dzielnicy X, od ul. Zakopiańskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Władysław Takliński (ur. 17 grudnia 1875 w Warszawie, zm. 24 stycznia 1940 w Sachsenhausen)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Władysława Taklińskiego",
+      "precision": "day",
+      "start": "1999-11-03",
+      "end": null,
+      "original_label": "z dnia 1999-11-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXXIV/244/99 z dnia 1999-11-03, § 2: 3. Korekty przebiegu niżej wymienionych ulic, ustalając ciąg komunikacyjny: 1/ ul. Władysława Taklińskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt dotyczy tylko korekty przebiegu istniejącej ulicy, nie nadania nazwy, ale podaje pełne imię i nazwisko patrona; biogram z W1."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_warnenczyka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią; ustalono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1917 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

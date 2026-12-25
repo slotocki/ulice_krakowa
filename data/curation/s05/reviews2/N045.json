@@ -1,0 +1,106 @@
+{
+ "batch": "N045",
+ "items": [
+  {
+   "ref": "streets:stelmachow",
+   "reason": "Dopełniacz liczby mnogiej nazwy zawodu to grupa ludzi (collective, nie none); DE cytowało polski wyraz wielką literą.",
+   "fixed": {
+    "ref": "streets:stelmachow",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „stelmach” (kołodziej, rzemieślnik wyrabiający wozy i koła).",
+      "en": "The name is formed from the noun “stelmach” (a wheelwright, a craftsman who made wagons and wheels).",
+      "de": "Der Name ist vom Substantiv „stelmach“ abgeleitet (Stellmacher, ein Handwerker, der Wagen und Räder herstellte)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wheelwrights",
+     "de": "Stellmacher"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Tylko analiza słowa; brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "streets:strycharska",
+   "reason": "„Strycharz” to zwykły polski wyraz (rzemieślnik wyrabiający cegły), więc nazwa powinna mieć wyjaśnienie „name_only”.",
+   "fixed": {
+    "ref": "streets:strycharska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „strycharz” (rzemieślnik wyrabiający cegły).",
+      "en": "The name is formed from the noun “strycharz” (a brickmaker, a craftsman who made bricks).",
+      "de": "Der Name ist vom Substantiv „strycharz“ abgeleitet (Ziegler, ein Handwerker, der Ziegel herstellte)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Brickmakers’",
+     "de": "Ziegler"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "streets:studzianki",
+   "reason": "Możliwe są dwa odczytania (małe studnie, wieś Studzianki z dowodu W1); tekst rozstrzygał na rzecz jednego.",
+   "fixed": {
+    "ref": "streets:studzianki",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma formę liczby mnogiej wyrazu „studzianka” (mała studnia, od „studnia”). Tak samo nazywa się wieś Studzianki, pod którą w sierpniu 1944 r. toczyła się bitwa; nie ustalono, czy nazwa ulicy odnosi się do tej wsi.",
+      "en": "The name has the form of the plural of “studzianka” (a small well, from “studnia”, well). The village of Studzianki, near which a battle was fought in August 1944, bears the same name; it has not been established whether the street name refers to that village.",
+      "de": "Der Name hat die Form des Plurals von „studzianka“ (kleiner Brunnen, von „studnia“, Brunnen). Ebenso heißt das Dorf Studzianki, bei dem im August 1944 eine Schlacht stattfand; es ist nicht geklärt, ob sich der Straßenname auf dieses Dorf bezieht."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "w dniach 9–16 sierpnia 1944 roku pod wsią Studzianki (od 1969 roku Studzianki Pancerne), toczyła się bitwa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Little Wells",
+     "de": "Kleine Brunnen"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dokumentu o nadaniu nazwy; W1 opisuje bitwę pod wsią Studzianki i nie dowodzi nazwy ulicy."
+   }
+  }
+ ]
+}

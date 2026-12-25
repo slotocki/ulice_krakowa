@@ -1,0 +1,188 @@
+{
+ "batch": "S08-AUDIT-B056",
+ "objects": [
+  {
+   "ref": "streets:zonkilowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (uchwała XXXII/256/03 z 19.11.2003, § 1 pkt 3: przecznica Wadowskiej, Dzielnica XVII): nazwa, data, typ zdarzenia i nagłówek 2003 zgodne; odczytanie od żonkila poprawne. Napis „bez dokumentu nadania” z pakietu przeczyłby uchwale, ale w bieżącym js/i18n.js brzmi już „Odczytane z samej nazwy”, więc nie zgłoszono."
+  },
+  {
+   "ref": "streets:zolnierska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do przymiotnika od „żołnierz”, bez twierdzeń o nadaniu, a data uczciwie nieustalona; EN soldier i DE Soldat poprawne."
+  },
+  {
+   "ref": "streets:zubrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie od „żubr”, typ „aleja” zgodny z prefiksem obiektu, DE Wisent i EN European bison poprawne, data nieustalona."
+  },
+  {
+   "ref": "streets:zurawia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od przymiotnika „żurawi” (ptak) zgodne z formą żeńską nazwy; EN w objaśnieniu wskazuje ptaka, więc „Crane” nie myli się z dźwigiem, DE Kranich poprawne."
+  },
+  {
+   "ref": "streets:zulowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst podaje tylko toponim „Żułów”, nie rozstrzygając, o którą miejscowość chodzi; EN i DE mają ten sam zakres."
+  },
+  {
+   "ref": "streets:zwirki_i_wigury",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: daty Żwirki 1895–1932, stopień porucznika oraz wspólne zwycięstwo z inż. Wigurą w Challenge 1932 zgodne; brak dat Wigury odpowiada dowodowi, patroni pokazani jako prawdopodobni; DE Oberleutnant to właściwy odpowiednik porucznika."
+  },
+  {
+   "ref": "streets:zwirowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „żwir” z poprawną definicją, EN gravel i DE Kies trafne, data nieustalona."
+  },
+  {
+   "ref": "streets:zytnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (Żytnia, druk. Warszawskie, s. 205; sąsiedztwo dzisiejszej Dzielnicy III): rok 1912, motyw żyta i zastrzeżenie „prawdopodobnie” zachowane w PL, EN („probably”) i DE („wohl”)."
+  },
+  {
+   "ref": "streets:zywiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od Żywca poprawne, lecz tekst PL w odróżnieniu od EN („place name”) i DE („Ortsnamen”) nie mówi, że to nazwa miejscowości.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie PL „Nazwa utworzona od nazwy „Żywiec” w formie przymiotnika” ma powtórzenie „nazwa od nazwy” i pomija, że Żywiec to miejscowość, choć EN i DE to podają (niezgodność wersji językowych).",
+     "evidence": "Brak dowodu dokumentowego (name_only); porównanie z tekstem EN: „formed from the place name “Żywiec””, DE: „gebildet aus dem Ortsnamen „Żywiec““ i kategorią „Miejscowość lub region”.",
+     "fix": "PL: Nazwa utworzona od nazwy miejscowości Żywiec w formie przymiotnika. | EN: The name is an adjective formed from the place name “Żywiec”. (bez zmian) | DE: Der Name ist ein Adjektiv, gebildet aus dem Ortsnamen „Żywiec“. (bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zywiecka_boczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1/N1 to ul. Boczna na Zakrzówku (nazwa z 1912 r.), słusznie odrzucona i nieużyta; odczytanie obu członów poprawne, ale PL nie podaje, że Żywiec to miejscowość, a EN i DE podają.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "W PL „(od nazwy „Żywiec”)” pominięto określenie miejscowości obecne w EN („from the place name “Żywiec””) i DE („vom Ortsnamen „Żywiec“”); wersje językowe nie są równoważne.",
+     "evidence": "Brak dowodu dokumentowego dla tego obiektu (name_only; M1 dotyczy Zakrzówka); porównanie tekstów PL, EN i DE.",
+     "fix": "PL: Nazwa utworzona od przymiotnika „żywiecka” (od nazwy miejscowości Żywiec) z dodanym przymiotnikiem „boczna” (położona z boku). | EN: The name combines the adjective “żywiecka” (from the place name “Żywiec”) with “boczna” (side, lateral). (bez zmian) | DE: Der Name verbindet das Adjektiv „żywiecka“ (vom Ortsnamen „Żywiec“) mit „boczna“ (seitlich gelegen). (bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zyzna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; forma żeńska od „żyzny” z poprawnym objaśnieniem, bez twierdzeń o tamtejszej glebie; EN fertile i DE fruchtbar trafne."
+  },
+  {
+   "ref": "streets:zoltej_cizemki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (druk. Dąbie, s. 205): „około r. 1965”, aluzja do powieści A. Domańskiej i związek z sąsiednimi nazwami oddane wiernie w PL, EN i DE; nagłówek panelu nie uwzględnia jednak daty przybliżonej.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć w tym samym panelu tekst mówi „nadano jej nazwę około 1965 r.”, a oś czasu „ok. 1965 · Nadanie nazwy”. Data przybliżona jest udokumentowana, więc nagłówek przeczy treści.",
+     "evidence": "M1: „Ulicę wytyczono i nadano jej nazwę około r. 1965 (W 1966).”",
+     "fix": "Nagłówek PL: Nazwa z ok. 1965 r. | EN: Named c. 1965 | DE: Name um 1965 vergeben. Zdarzenia (circa 1965) pozostawić bez zmian. Dotyczy reguły nagłówka: gdy jedyne nadanie nazwy ma precyzję „circa”, pokazać rok z „ok.”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zolwia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „żółw”, EN turtle i DE Schildkröte poprawne, data uczciwie nieustalona."
+  }
+ ]
+}

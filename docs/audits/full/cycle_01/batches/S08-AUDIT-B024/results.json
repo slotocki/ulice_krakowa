@@ -1,0 +1,788 @@
+{
+ "batch": "S08-AUDIT-B024",
+ "objects": [
+  {
+   "ref": "streets:ksiedza_franciszka_maja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.07.2000, Dz. X, przecznica Kłuszyńskiej) nadaje nazwę ulicy bezimiennej; rolnika i posła z W1 słusznie nie użyto, brak biogramu pokazano jawnie."
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_trockiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.10.2008 zmienia nazwę początkowego odcinka ul. Sapalskiego od Skotnickiej; tekst, zdarzenie i rok 2008 zgodne, brak biogramu zaznaczony."
+  },
+  {
+   "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano B1/J1 (rondo bezimienne, wniosek Rady Dzielnicy IV, 6.03.2024) i W1 (ur. ok. 1665–1667, zm. 1734); „ok.” przy urodzeniu uzasadnione."
+  },
+  {
+   "ref": "streets:ksiedza_ignacego_jana_skorupki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano B1 (1990, zmiana z Klaudiusza Łazowskiego), B2 (2002, korekta zapisu) i W1 (31.07.1893–14.08.1920); tekst PL/EN/DE zgodny, błędne „ok. 1893” i rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1893 – 1920”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „lipca”.",
+     "evidence": "W1: „ur. 31 lipca 1893 w Warszawie, zm. 14 sierpnia 1920 pod Ossowem”",
+     "fix": "Panel: „1893 – 1920” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 2002 r.” sugeruje nadanie w 2002 r., a wtedy tylko poprawiono zapis imion w uchwale z 1990 r.; patronem ulica ma Skorupkę od 1990 r.",
+     "evidence": "B2: „w uchwale Nr VI/50/90 […] wprowadza się […] w miejsce zapisu „na ul. Ks. Józefa Ignacego Skorupki.” – zapis „na ul. ks. Ignacego Jana Skorupki.””; B1: „ul. Klaudiusza Łazowskiego na ul. Ks. Józefa Ignacego Skorupki”",
+     "fix": "Nagłówek: „Nazwa z 1990 r.”; zdarzenie z 2002 r. pozostawić w dziejach nazwy jako poprawkę brzmienia."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_ignacego_stoszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 3.06.1998 (Dz. XIII, między Saską a Przewozem) zgodny z tekstem; mianownik „Stoszko” to odczytanie dopełniacza „Stoszki”, bez sprzecznego dowodu."
+  },
+  {
+   "ref": "streets:ksiedza_jakuba_wujka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, z J. Zemanka na Ks. Jakuba Wujka) i W1 (jezuita, 1541–27.07.1597, przekład Biblii) zgodne z tekstem; architekt z W2 słusznie pominięty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1541 – ok. 1597”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „lipca”.",
+     "evidence": "W1: „ur. 1541 w Wągrowcu, zm. 27 lipca 1597 w Krakowie”",
+     "fix": "Panel: „1541 – 1597” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_jana_hyca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 12.03.2014 (przecznica Luborzyckiej na południowy wschód) zgodny z tekstem; pułkownika Jana Hyca z W1 nie przypisano ulicy."
+  },
+  {
+   "ref": "streets:ksiedza_jana_korzonkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono B1 (7.05.2025, przecznica Ptaszyckiego), J1 (wniosek właścicieli, droga wewnętrzna) i W1 (1877–1932, kanonik, tłumacz); wszystko oddane wiernie w trzech językach."
+  },
+  {
+   "ref": "streets:ksiedza_jana_kusia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, z J. Chmielka) potwierdza ks. Jana Kusia, ale daty 1920–1989 pochodzą wyłącznie z listy ujednoznaczniającej W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Tekst podaje utożsamienie jako pewne: „Ulica nosi imię księdza Jana Kusia (1920–1989)”, a karta patrona obok mówi „nazwa może upamiętniać kogoś innego”. Akt nie zawiera dat ani biogramu, W1 to jedynie strona ujednoznaczniająca.",
+     "evidence": "B1: „ul. J. Chmielka - na ul. Ks. Jana Kusia”; W1: „Jan Kuś (1920-1989) – polski duchowny” (jedna z siedmiu osób)",
+     "fix": "PL: „Ulica nosi imię księdza Jana Kusia, prawdopodobnie duchownego żyjącego w latach 1920–1989. Nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r.; wcześniej była to ulica J. Chmielka.” EN: “The street is named after Father Jan Kuś, probably the clergyman who lived from 1920 to 1989. The name was given by a resolution of the Kraków City Council of 14 June 1991; before that, the street was called ul. J. Chmielka.” DE: „Die Straße ist nach dem Priester Jan Kuś benannt, wahrscheinlich dem Geistlichen, der von 1920 bis 1989 lebte. Der Name wurde mit Beschluss des Krakauer Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. J. Chmielka.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_jerzego_popieluszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, z F. Szwabowskiego) i W1 (1947–1984, kapelan „Solidarności”, zamordowany przez SB, błogosławiony) zgodne z kartą i tekstami PL/EN/DE."
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_kurzei",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.05.1997 (Dz. XV, przecznica Jancarza) i W1 (proboszcz w Mistrzejowicach, 1937–1976) wzajemnie się wspierają; piłkarz z W2 wykluczony."
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_meiera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów w pakiecie; w aktach BIP ulica pojawia się tylko jako punkt odniesienia dla innych ulic, więc poziom „z nazwy” i brak daty są uczciwe."
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_tischnera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 5.07.2000 (ulica „realizowana”, od Wadowickiej/Brożka/Zakopiańskiej do Kamieńskiego) wiernie oddany; W1 podaje dokładne daty 12.03.1931–28.06.2000, karta nie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1931 – ok. 2000”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca / czerwca”.",
+     "evidence": "W1: „ur. 12 marca 1931 w Starym Sączu, zm. 28 czerwca 2000 w Krakowie”",
+     "fix": "Panel: „1931 – 2000” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_zastawniaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 17.07.1996 (odcinek Centralnej, przecznica Wężyka) i W1 (1893–1960, budowa kościoła św. Judy Tadeusza w Czyżynach 1936–1942) zgodne z tekstem."
+  },
+  {
+   "ref": "streets:ksiedza_kardynala_adama_stefana_sapiehy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez aktu, poziom „z nazwy” uczciwy; rola i lata z W1 (14.05.1867–23.07.1951) zgodne w tekście, w karcie błędne „ok. 1951”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1867 – ok. 1951”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „lipca”.",
+     "evidence": "W1: „ur. 14 maja 1867 w Krasiczynie, zm. 23 lipca 1951 w Krakowie”",
+     "fix": "Panel: „1867 – 1951” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_karola_targosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20.06.2001 (przecznica Rącznej na południe, Dz. XIII) zgodny z tekstem i zdarzeniem; brak biogramu podany wprost."
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_figlewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 24.05.1995 (równoległa do Bystronia, łączy Pankiewicza z Glinik) i W1 (1903–1983) zgodne; dawny numer dzielnicy XVIII nie jest błędem."
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_jancarza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 23.04.1993 (odcinek Srebrnych Orłów od Reduta do Wiślickiej) i W1 (9.12.1947–25.03.1993) zgodne z tekstem; karta fałszywie oznacza rok śmierci jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1947 – ok. 1993”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca”.",
+     "evidence": "W1: „zm. 25 marca 1993 w Luborzycy”",
+     "fix": "Panel: „1947 – 1993” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_siemaszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1 (ulica z lat dwudziestych przy zakładzie dla chłopców, nazwa 1928, 1847–1904) w pełni oddane; W1 potwierdza daty i zgromadzenie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „It was built in the twenties of the 20th century near the home for boys” to nienaturalna kalka z polskiego.",
+     "evidence": "porównanie TEKST EN z tekstem PL",
+     "fix": "EN: „It was built in the 1920s near the home for boys he had founded, and received its name in 1928.” (PL i DE bez zmian)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_mariana_luzara",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20.03.1996 (przecznica Brzeskiej, Dz. XVIII) i W1 (1895–1939, harcmistrz, naczelny kapelan ZHP 1931–1939) zgodne z kartą i tłumaczeniami."
+  },
+  {
+   "ref": "streets:ksiedza_mikolaja_kuczkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.05.1997 (przecznica Kurzei, Dz. XV) i W1 (prawnik, kapłan, 1910–1995) zgodne; lata i role w EN/DE bez zmian sensu."
+  },
+  {
+   "ref": "streets:ksiedza_piotra_skargi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.06.1991 (z B. Macudzińskiego) i W1 (1536–1612) zgodne; M1 opisuje ulicę zlikwidowaną w 1960 r. przy Szwedzkiej, słusznie odrzucone."
+  },
+  {
+   "ref": "streets:ksiedza_piotra_sciegiennego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu nadania; W1 (1801–1890, działacz niepodległościowy) wspiera opis osoby, a karta mówi „prawdopodobny patron”."
+  },
+  {
+   "ref": "streets:ksiedza_pralata_mariana_laczka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.06.1991 (z Powstania Słowackiego na Ks. Prałata Mariana Łaczka) zgodny z tekstem; brak biogramu zaznaczony."
+  },
+  {
+   "ref": "streets:ksiedza_prymasa_stefana_wyszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa z tytułem prymasa wskazuje jednoznacznie osobę z W1 (1901–1981, prymas 1948–1981); brak daty nadania pokazany uczciwie."
+  },
+  {
+   "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.1992 (od Tetmajera do cmentarza przy Pasterniku) i W1 (proboszcz w Bronowicach Małych, 1917–1986) łączą się miejscem, więc tekst ma podstawę; ostrożna flaga homonimu dopuszczalna."
+  },
+  {
+   "ref": "streets:ksiedza_stefana_mazanka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tylko W1 (duchowny, 1895–1950) bez związku z Krakowem; karta pokazuje go jako prawdopodobnego patrona, a datę nadania jako nieustaloną."
+  },
+  {
+   "ref": "streets:ksiedza_stefana_pawlickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano M1 (Zielna Boczna do 1951, P. Findera, 1991; 1839–1916), B1 i W1; fakty i zdarzenia kompletne, usterka tylko w EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „at the end of the thirties of the 20th century” to nienaturalna kalka z polskiego.",
+     "evidence": "porównanie TEKST EN z tekstem PL",
+     "fix": "EN: „The street came into being in the late 1930s and was called Zielna Boczna until 1951; in 1951 it was renamed ul. P. Findera, and in 1991 it received its present name.” (PL i DE bez zmian)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_wincentego_turka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 6.11.1996 (przecznica Koszykarskiej, Dz. XIII) zgodny z tekstem i datą; brak biogramu zaznaczony."
+  },
+  {
+   "ref": "streets:ksiedza_wojciecha_karabuly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 (przecznica Szczerbińskiego, Dz. IX) zgodny; mianownik Karabuła poprawny, biogramu nie dopisano."
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_dercza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.1996, pkt 6 (przecznica Kostrzewskiego, druga od Fortecznej) zgodny z tekstem; brak biogramu zaznaczony."
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_gurgacza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano M1 z korektą N1 (Wiślisko Boczna 1947, Armii Ludowej 1951, 1991), B1 i W1 (1914–1949); fakty zgodne, dwie usterki językowe.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd składni: „początkowo nazwano Wiślisko Boczna” (po „nazwać” narzędnik lub „nazwą”).",
+     "evidence": "M1: „początkowo nazwano ul. WiśZisko […] Boczną (P 1947)”, N1: „Pierwsza nazwa Wiślisko Boczna/P1947”",
+     "fix": "PL: „Ulicę wytyczono w drugiej połowie lat czterdziestych XX w. i początkowo nosiła nazwę Wiślisko Boczna; w 1951 r. przemianowano ją na ul. Armii Ludowej, a w 1991 r. nadano obecną nazwę.” (EN i DE pod tym względem bez zmian)"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „in the second half of the forties of the 20th century” to nienaturalna kalka z polskiego.",
+     "evidence": "porównanie TEKST EN z tekstem PL",
+     "fix": "EN: „The street was laid out in the second half of the 1940s and was first named Wiślisko Boczna; in 1951 it was renamed ul. Armii Ludowej, and in 1991 it received its present name.” (PL i DE bez zmian)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_kajzera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.1996, pkt 8 (przecznica Wróblowickiej, Dz. X) zgodny z tekstem; patron bez biogramu, co panel mówi wprost."
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_maczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.1996, pkt 12, i W1 (administrator w Borku Fałęckim, zm. w Auschwitz) zgodne z tekstem; daty 26.03.1884 i 23.03.1942 są dokładne, a karta dodaje „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1884 – ok. 1942”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca”.",
+     "evidence": "W1: „ur. 26 marca 1884 w Wadowicach, zm. 23 marca 1942 w KL Auschwitz”",
+     "fix": "Panel: „1884 – 1942” (bez „ok.”; EN bez „c.”, DE bez „um”). W regex wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 16.07.1997 (przecznica Folwarcznej) potwierdza księdza o tym nazwisku; lata 1894–1953 wzięto z samej strony ujednoznaczniającej W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Tekst podaje utożsamienie jako pewne: „Nazwa upamiętnia ks. Zygmunta Kaczyńskiego (1894–1953)”, a karta patrona mówi, że „nazwa może upamiętniać kogoś innego”. Akt nie zawiera dat ani biogramu.",
+     "evidence": "B1: „ul. Księdza Zygmunta Kaczyńskiego”; W1: „Zygmunt Kaczyński (1894−1953) − duchowny Zygmunt Kaczyński (1919−1984) − harcmistrz”",
+     "fix": "PL: „Nazwa upamiętnia ks. Zygmunta Kaczyńskiego, prawdopodobnie duchownego żyjącego w latach 1894–1953. Nadano ją uchwałą Rady Miasta z 16 lipca 1997 r. ulicy dotąd bezimiennej, położonej w Dzielnicy XVII jako przecznica ul. Folwarcznej.” EN: “The name commemorates Fr. Zygmunt Kaczyński, probably the clergyman who lived from 1894 to 1953. It was given by a resolution of the city council of 16 July 1997 to a previously unnamed street in District XVII, a cross street of ulica Folwarczna.” DE: „Der Name erinnert an den Priester Zygmunt Kaczyński, wahrscheinlich den Geistlichen, der von 1894 bis 1953 lebte. Er wurde durch Beschluss des Stadtrats vom 16. Juli 1997 einer bis dahin namenlosen Straße im XVII. Stadtbezirk gegeben, einer Querstraße der ulica Folwarczna.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiezycowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; sprawdzono odczytanie przymiotnika „księżycowy” oraz literal „Lunar”/„Mond”, brak daty podany jawnie."
+  },
+  {
+   "ref": "streets:ku_raciborowicom",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 28.06.2006 (Dz. XVII, łukiem do granicy miasta) i W1 (wieś w gminie Michałowice) zgodne z tekstem; błędna etykieta kategorii.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Etykieta kategorii „Miejsce w Krakowie” jest nieprawdziwa: Raciborowice, od których pochodzi nazwa, leżą poza Krakowem, co mówi też sam tekst („wsi Raciborowice w gminie Michałowice”).",
+     "evidence": "W1: „Raciborowice – wieś […] w powiecie krakowskim, w gminie Michałowice”",
+     "fix": "category: remote_place, czyli etykieta PL „Miejscowość lub region” (EN i DE: odpowiadające etykiety kategorii cat_remote_place)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kubusia_puchatka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Tekst (pluszowy miś z książek Milne’a) i egzonimy Winnie-the-Pooh/Winnie-Puuh zgodne z W1, ale panel nie podaje żadnego źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Brak sekcji źródeł, choć informacja o postaci i autorze pochodzi z W1; przy podobnych nazwach (np. Kupały, Kwiatów Polskich) Wikipedia jest wymieniona.",
+     "evidence": "W1: „fikcyjna postać z literatury dziecięcej, pluszowy miś stworzony przez brytyjskiego pisarza Alana Alexandra Milne’a”",
+     "fix": "Dodać do etymology.ev cytat z W1, aby w źródłach pojawiło się „Wikipedia: Kubuś Puchatek”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kujawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (wytyczona ok. 1913 na gruntach Matusińskiego, nazwa 1914, zespół nazw miast i regionów) oddane w całości; Matusiński słusznie nie jest patronem."
+  },
+  {
+   "ref": "streets:kupa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano M1/N1: bóżnica 1643 jako pogląd historyków, Wielki Plac 1785, Szeroka 1807, Mała, 1881 rozciągnięcie nazwy; fakty i EN/DE wierne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt”, a nazwa nie ma żadnego patrona: pochodzi od bóżnicy, której miano znaczy „skarb, kiesa kahału”.",
+     "evidence": "M1: „słowo kupa to po hebrajsku 'skarb, kiesa kahału'”",
+     "fix": "patronage.kind: none (dopisek o patronie znika we wszystkich językach); tekst etymologii bez zmian w tym zakresie."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd składni: „ulicę nazywano Wielki Plac (1785), a na początku XIX w. Szeroka” (po „nazywać” wymagany narzędnik).",
+     "evidence": "M1: „Ulica nazywała się wówczas Wielki Plac (P 1785), zaś na początku XIX w. - ul. Szeroką”",
+     "fix": "PL: „W XVIII w. ulicę nazywano Wielkim Placem (1785), a na początku XIX w. Szeroką; obie nazwy odnosiły się zapewne do jej kształtu.” (EN i DE bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:kupaly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu; tekst pokazuje dwa odczytania (Noc Kupały z W1, nazwisko) i mówi, że nie ustalono, do czego nazwa nawiązuje."
+  },
+  {
+   "ref": "streets:kurkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Bractwo Kurkowe (wskrzeszone 1833), parcelacja Ogrodu Strzeleckiego 1899, nazwa 1903; daty bractwa i parcelacji nie trafiły do daty nadania."
+  },
+  {
+   "ref": "streets:kurniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1/N1 zgodne z tekstem (Droga do Strzelnicy Wielkiej, Mogilska, dworzec 1847, nazwa w 2. poł. XIX w. od nazwy terenowej), lecz nagłówek przypisuje obecnej nazwie rok 1744.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1744 r.” przy ulicy Kurniki jest fałszywy: w 1744 r. poświadczono inną nazwę, „Droga do Strzelnicy Wielkiej”; „Kurniki” nadano dopiero w drugiej połowie XIX w. Przyczyna: earliest_attestation_year w scripts/curation2/release_projection.py bierze najstarsze name_attested bez sprawdzenia, czy label to obecna nazwa (może dotyczyć też innych obiektów bez roku nadania).",
+     "evidence": "M1: „W XVIII w nazywano ją Drogą do Strzelnicy Wielkiej (P 1744)”; „Nowa - obecna - nazwa, nadana w drugiej połowie XIX w. (W 1880, DRK 1881)”",
+     "fix": "Nagłówek PL: „Nazwa z drugiej połowy XIX w.”; EN: “Name from the second half of the 19th century”; DE: „Name aus der zweiten Hälfte des 19. Jahrhunderts“. Co najmniej: „Data nadania nieustalona” zamiast roku 1744; poświadczenia innych nazw pomijać przy liczeniu nagłówka."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kusnierska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu; definicja kuśnierza i odpowiedniki furrier/Kürschner sprawdzone słownikowo, a znaczenie „wieś Kuśnierz” z W1 słusznie niepodane jako pochodzenie."
+  },
+  {
+   "ref": "streets:kuznicy_kollatajowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Tekst zgodny z W1 (grupa wokół Kołłątaja, 1789–1792, Sejm Czteroletni), lecz panel nie pokazuje źródła tych faktów.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji źródeł, choć tekst zawiera fakty spoza samej nazwy (daty 1789–1792, skład grupy, Sejm Czteroletni), wzięte z W1.",
+     "evidence": "W1: „Kuźnica Kołłątajowska (1789–1792) – grupa działaczy społecznych i politycznych oraz publicystów i literatów z okresu Sejmu Czteroletniego”",
+     "fix": "Dodać do etymology.ev cytat z W1, aby w źródłach pojawiło się „Wikipedia: Kuźnica Kołłątajowska”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kuznicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 21.11.2001 (Dz. VI, przecznica Hamerni) daje datę, a znaczenie odczytano ze słowa „kuźnica”; etykietę „bez dokumentu nadania” zastąpiono już w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:kwartowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Dwa znaczenia „kwarty” podane z zastrzeżeniem; rok 1563 zgodny z W1, którego panel nie wymienia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje fakt spoza samej nazwy („dawny podatek z dóbr królewskich, ustanowiony w 1563 r.”), a panel nie ma żadnego źródła.",
+     "evidence": "W1: „nazwa dawnego podatku ustanowionego w 1563 roku naliczanego dzierżawcom […] dochodów z dóbr królewskich”",
+     "fix": "Dodać do etymology.ev cytat z W1, aby w źródłach pojawiło się „Wikipedia: Kwarta (podatek)”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kwatery",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba znaczenia „kwatery” (wydzielony teren, zakwaterowanie) i literal Quarters/Quartiere to samo odczytanie słowa."
+  },
+  {
+   "ref": "streets:kwiatowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 10.07.1992 (między Zagaje a Kostrzewskiego) daje datę w dziejach i nagłówku; tekst ogranicza się do odczytania przymiotnika „kwiatowy”."
+  },
+  {
+   "ref": "streets:kwiatow_polskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst uczciwie podaje poemat Tuwima (W1) jako możliwość; etykieta kategorii przesądza jednak to, czego tekst nie ustala.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Etykieta „Literatura i kultura” przedstawia związek z poematem jako ustalony, a tekst mówi: „Nie ustalono, czy nazwa ulicy nawiązuje do tego utworu”.",
+     "evidence": "W1 dowodzi tylko istnienia poematu „Kwiaty polskie”, nie związku z ulicą; brak aktu",
+     "fix": "category: other, czyli etykieta PL „Inne” (jak przy ulicy Kupały); teksty PL/EN/DE bez zmian."
+    }
+   ]
+  }
+ ]
+}

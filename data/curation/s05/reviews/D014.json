@@ -1,0 +1,631 @@
+{
+ "batch": "D014",
+ "items": [
+  {
+   "ref": "streets:drukarska",
+   "decision": "corrected",
+   "reason": "Przymiotnik „drukarski” dotyczy drukarstwa, a etykieta zawęziła go do drukarni (także w literal: „Printing house”/„Druckerei”); zdarzenie z B1 poprawne.",
+   "fixed": {
+    "ref": "streets:drukarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „drukarski”, czyli związany z drukarstwem.",
+      "en": "The name is formed from the adjective “drukarski”, meaning relating to printing.",
+      "de": "Der Name ist vom Adjektiv „drukarski“ abgeleitet, das „den Buchdruck betreffend“ bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Printing",
+     "de": "Buchdruck"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Drukarska",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Drukarska"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:druskiennicka",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy (Dzielnica X zgodna z GIS), pochodzenie od Druskienik wynika z brzmienia, a położenie nad Niemnem z cytatu W1."
+  },
+  {
+   "ref": "streets:duchacka",
+   "decision": "corrected",
+   "reason": "Treść i rok 1912 zgodne z M1, ale flaga i nota podważają tożsamość bezpodstawnie: „Warszawskie” to dawna dzielnica odpowiadająca m.in. dzisiejszej III (tak samo drukowane są hasła Celarowska, Czerwona, Żytnia).",
+   "fixed": {
+    "ref": "streets:duchacka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa, nadana ulicy w r. 1912 (DRK 1912), związana jest z nazwą sąsiedniego folwarku Duchackie (P 1909), należącego ongiś do posiadłości zakonu szpita]ników Św. Ducha"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od sąsiedniego folwarku Duchackie, należącego dawniej do posiadłości zakonu szpitalników Świętego Ducha. Ulicę tak nazwano w 1912 r.",
+      "en": "The name comes from the neighbouring farm Duchackie, which once belonged to the estates of the Order of Hospitallers of the Holy Spirit. The street was named so in 1912.",
+      "de": "Der Name stammt vom benachbarten Gutshof Duchackie, der einst zum Besitz des Ordens der Spitaliter vom Heiligen Geist gehörte. Die Straße erhielt diesen Namen 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa, nadana ulicy w r. 1912 (DRK 1912), związana jest z nazwą sąsiedniego folwarku Duchackie (P 1909), należącego ongiś do posiadłości zakonu szpita]ników Św. Ducha"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Duchackie",
+     "de": "Duchackie"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Duchacka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Nazwa, nadana ulicy w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa, nadana ulicy w r. 1912 (DRK 1912), związana jest z nazwą sąsiedniego folwarku Duchackie (P 1909)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:dworska",
+   "decision": "accepted",
+   "reason": "M1 (Zakrzówek = dziś VIII) potwierdza nadanie w 1912 r. i motywację dworem kapitulnym; wieku dworu ani kolejki nie pomylono z datą ulicy."
+  },
+  {
+   "ref": "streets:dworski_ogrod",
+   "decision": "accepted",
+   "reason": "Nazwa czytelna z brzmienia, bez twierdzeń o miejscu; akt B1 z 1999-07-07 zgodny co do nazwy i Dzielnicy VIII."
+  },
+  {
+   "ref": "streets:dymnik",
+   "decision": "accepted",
+   "reason": "Znaczenie słownikowe rzeczownika „dymnik” oddane poprawnie i bez twierdzeń o miejscu; akt B1 z 2001-06-20 zgodny z Dzielnicą XIII."
+  },
+  {
+   "ref": "streets:dzialkowa",
+   "decision": "corrected",
+   "reason": "Tłumaczenia EN/DE i literal dodały znaczenie „ogródki działkowe” (allotment/Kleingarten), którego nie ma w tekście PL ani w dowodzie; zdarzenie geometry_changed z opisu przebiegu dopuszczalne.",
+   "fixed": {
+    "ref": "streets:dzialkowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „działkowy”, czyli związany z działkami.",
+      "en": "The name is formed from the adjective “działkowy”, meaning relating to plots of land (Polish: działki).",
+      "de": "Der Name ist vom Adjektiv „działkowy“ abgeleitet, das „auf Parzellen (polnisch: działki) bezogen“ bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Plot",
+     "de": "Parzelle"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Działkowa",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "Uchwała nr LVII/455/00 z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 4/ ul. Działkowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała tylko ustala przebieg istniejącej ulicy; nie dotyczy nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:dzielna",
+   "decision": "accepted",
+   "reason": "Przymiotnik „dzielna” objaśniony i przetłumaczony poprawnie; akt B1 z 1995-09-27 zgodny z Dzielnicą IV."
+  },
+  {
+   "ref": "streets:dziewanny",
+   "decision": "accepted",
+   "reason": "Podstawowe znaczenie słowa „dziewanna” to roślina, literal (Mullein/Königskerze) poprawny; akt B1 z 1995-09-27 zgodny z Dzielnicą IV."
+  },
+  {
+   "ref": "streets:dabrowki",
+   "decision": "corrected",
+   "reason": "Pominięto powstanie ulicy pod koniec XIX w. (pod nazwą Wandy), a zmianę nazwy w 1917 r. oznaczono jako name_assigned zamiast name_changed; osoba i daty poprawne.",
+   "fixed": {
+    "ref": "streets:dabrowki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Dobrawa",
+       "birth": 930,
+       "death": 977,
+       "wiki": "W1",
+       "role": {
+        "pl": "czeska księżniczka, żona księcia Mieszka I",
+        "en": "Czech princess, wife of Duke Mieszko I",
+        "de": "tschechische Prinzessin, Ehefrau von Herzog Mieszko I."
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "DĄBRÓWKA - Dobrawa (?-977), księżniczka czeska, od około 965 r. żona księcia Mieszka I, matka Bolesława Chrobrego."
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. ok. 930, zm. 977) – księżniczka czeska z dynastii Przemyślidów, księżna polska, żona Mieszka I, córka księcia czeskiego Bolesława I Srogiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DĄBRÓWKA - Dobrawa (?-977), księżniczka czeska, od około 965 r. żona księcia Mieszka I, matka Bolesława Chrobrego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Dobrawy, zwanej Dąbrówką (zm. 977), czeskiej księżniczki, żony księcia Mieszka I i matki Bolesława Chrobrego. Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę Wandy; w 1917 r. zmieniono ją na obecną.",
+      "en": "The name refers to Dobrawa, also called Dąbrówka (d. 977), a Czech princess, wife of Duke Mieszko I and mother of Bolesław Chrobry. The street was created at the end of the 19th century and was initially called Wandy; in 1917 it was given its present name.",
+      "de": "Der Name bezieht sich auf Dobrawa, auch Dąbrówka genannt (gest. 977), eine tschechische Prinzessin, Ehefrau von Herzog Mieszko I. und Mutter von Bolesław Chrobry. Die Straße entstand Ende des 19. Jh. und hieß zunächst Wandy; 1917 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DĄBRÓWKA - Dobrawa (?-977), księżniczka czeska, od około 965 r. żona księcia Mieszka I, matka Bolesława Chrobrego."
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała pod koniec XIX w. ulica początkowo nazywała się ul. Wandy. W r 1917 zmieniono nazwę na obecną"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wandy",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała pod koniec XIX w. ulica początkowo nazywała się ul. Wandy"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dąbrówki",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "W r 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała pod koniec XIX w. ulica początkowo nazywała się ul. Wandy. W r 1917 zmieniono nazwę na obecną"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Urodzenie (ok. 930) z biogramu W1; monografia podaje tylko datę śmierci."
+   }
+  },
+  {
+   "ref": "streets:dabska",
+   "decision": "corrected",
+   "reason": "Pominięto powstanie drogi w latach 50. XIX w. i przebudowę z 1965 r. jako zdarzenia, „prawdopodobnie” przeniesiono z usankcjonowania nazwy zwyczajowej na motyw baraku, a original_label dla 1965 r. nie zawierał daty (tu też name_changed zamiast name_assigned).",
+   "fixed": {
+    "ref": "streets:dabska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę, uzasadnioną położeniem na terenie dzielnicy Dąbie, nadano w 1965 r., gdy ulicę przebudowano i przedłużono. Powstała ona w latach pięćdziesiątych XIX w. jako droga dojazdowa do budowanych fortyfikacji. W latach dwudziestych XX w. otrzymała nazwę Barakowa, co prawdopodobnie usankcjonowało nazwę zwyczajową: stał przy niej barak dla bezdomnych.",
+      "en": "The name, justified by the location in the Dąbie district, was given in 1965, when the street was rebuilt and extended. The street was created in the fifties of the 19th century as an access road to fortifications then under construction. In the twenties of the 20th century it was named Barakowa, which probably made a customary name official: a barrack for the homeless stood there.",
+      "de": "Der Name, begründet durch die Lage im Stadtteil Dąbie, wurde 1965 vergeben, als die Straße umgebaut und verlängert wurde. Sie entstand in den fünfziger Jahren des 19. Jh. als Zufahrtsweg zu damals im Bau befindlichen Befestigungen. In den zwanziger Jahren des 20. Jh. erhielt sie den Namen Barakowa, womit wahrscheinlich ein gebräuchlicher Name amtlich bestätigt wurde: An ihr stand eine Obdachlosenbaracke."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      },
+      {
+       "id": "M1",
+       "quote": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała w latach pięćdziesIątych XIX w. jako droga dojazdowa do budowanych wówczas nad Białuchą fortyfikacji"
+      },
+      {
+       "id": "M1",
+       "quote": "Było to prawdopodobnie usankcjonowanie nazwy zwyczajowej, ponieważ jedynym wymienionym przy ulicy zabudowaniem był barak dla bezdomnych"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dąbie",
+     "de": "Dąbie"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Dąbska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1859,
+      "original_label": "w latach pięćdziesIątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach pięćdziesIątych XIX w. jako droga dojazdowa do budowanych wówczas nad Białuchą fortyfikacji"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Barakowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dąbska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Dąbska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:debnicka",
+   "decision": "corrected",
+   "reason": "Zakres wytyczenia 1960–1969 przeczy cytatowi („na początku lat sześćdziesiątych”, przed zmianą nazwy z 1965 r.), a w tekście PL podmiotem „nosiła nazwę” była „Nazwa”; dodano też czas wytyczenia.",
+   "fixed": {
+    "ref": "streets:debnicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano jej w związku z położeniem na terenie Dębnik."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w związku z położeniem ulicy na terenie Dębnik. Ulicę wytyczono na początku lat sześćdziesiątych XX w. i do 1965 r. nosiła nazwę Szwedzka Boczna.",
+      "en": "The name was given because the street lies in the Dębniki area. The street was laid out in the early sixties of the 20th century and until 1965 was called Szwedzka Boczna.",
+      "de": "Der Name wurde vergeben, weil die Straße im Gebiet von Dębniki liegt. Die Straße wurde Anfang der sechziger Jahre des 20. Jh. angelegt und hieß bis 1965 Szwedzka Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano jej w związku z położeniem na terenie Dębnik."
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Szwedzka Boczna",
+      "precision": "range",
+      "start": 1960,
+      "end": 1964,
+      "original_label": "na początku lat sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dębnicka",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data zmiany podana jako „do r. 1965”; dokładna data nieznana."
+   }
+  },
+  {
+   "ref": "streets:deboroga",
+   "decision": "corrected",
+   "reason": "Akt B1 odrzucono błędnie: geometria w data/krakow_streets.geojson styka się z ul. Pod Dębami i leży ok. 34 m od ul. Korpala, dokładnie jak w opisie aktu, a akty sąsiednich ulic (dziś X) też podają Dzielnicę VIII; pochodzenie nazwy pozostaje nieustalone.",
+   "fixed": {
+    "ref": "streets:deboroga",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Dęboroga",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "Uchwała nr XCVII/914/97 z dnia 1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Dęboroga"
+      }
+     }
+    ],
+    "flags": [
+     "act_district_differs_gis"
+    ],
+    "note": "Akt podaje Dzielnicę VIII, GIS X, ale opis przebiegu wskazuje ten sam obiekt: na mapie ulica odchodzi od ul. Pod Dębami, tuż przy ul. Michała Korpala. Akt nie podaje, do czego odnosi się nazwa."
+   }
+  },
+  {
+   "ref": "streets:debowa",
+   "decision": "corrected",
+   "reason": "W tekście brakowało roku zmiany nazwy (1912), wymaganego przy haśle M, a zdarzenie to zmiana z ul. Jana Sobieskiego, więc name_changed, nie name_assigned.",
+   "fixed": {
+    "ref": "streets:debowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono nazwę na obecną (od dąb, dębowy)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od wyrazu „dąb” (przymiotnik „dębowy”); brak danych o motywach jej nadania. Ulica istniała jeszcze przed włączeniem Ludwinowa i Zakrzówka do Krakowa w 1909 r. i nosiła nazwę Jana Sobieskiego; w 1912 r. zmieniono ją na obecną.",
+      "en": "The name is formed from the word “dąb”, meaning oak (adjective “dębowy”); there is no information on the reasons for choosing it. The street already existed before Ludwinów and Zakrzówek were incorporated into Kraków in 1909 and was called Jana Sobieskiego; in 1912 it was given its present name.",
+      "de": "Der Name ist vom Wort „dąb“ (Eiche, Adjektiv „dębowy“) abgeleitet; über die Gründe der Benennung gibt es keine Angaben. Die Straße bestand schon vor der Eingemeindung von Ludwinów und Zakrzówek nach Krakau im Jahr 1909 und hieß Jana Sobieskiego; 1912 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono nazwę na obecną (od dąb, dębowy)"
+      },
+      {
+       "id": "M1",
+       "quote": "Brak jest danych na temat motywów jej nadania"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca jeszcze przed włączeniem w r. 1909 Ludwinowa i Zakrzówka do Krakowa, nazywała się ul. Jana Sobieskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Oak",
+     "de": "Eichen"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Dębowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono nazwę na obecną (od dąb, dębowy)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:dluga",
+   "decision": "corrected",
+   "reason": "Rok 1911 jest datą źródła (DRK 1911), a cytat datuje ukształtowanie wylotu tylko na „początek XX w.”, więc precyzja roczna była błędna; cytat patronatu o szlaku handlowym nie dotyczył nazwy.",
+   "fixed": {
+    "ref": "streets:dluga",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu ulica, mimo że uważana za długą, sięgała tylko do okolicy dzisiejszej ul. Słowiańskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „długa”. Najstarsze zapisy z XV w. podają łacińską formę „In longa platea”, a w XVI w. pojawia się polska forma „Długa ulica”.",
+      "en": "The name comes from the adjective “długa” (long). The earliest records from the 15th century give the Latin form “In longa platea”, and in the 16th century the Polish form “Długa ulica” appears.",
+      "de": "Der Name stammt vom Adjektiv „długa“ (lang). Die ältesten Belege aus dem 15. Jh. nennen die lateinische Form „In longa platea“, im 16. Jh. erscheint die polnische Form „Długa ulica“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwsze zapiski na jej temat pochodzą z XV w.: In longa platea 1466 DKlep 57, In platea Longa 1476 MPH VI, 449"
+      },
+      {
+       "id": "M1",
+       "quote": "Polska postać nazwy pojawia się w XVI w.: Z Kleparza: Długa ulica"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Long",
+     "de": "Lang"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "In longa platea",
+      "precision": "year",
+      "start": 1466,
+      "end": null,
+      "original_label": "In longa platea 1466",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapiski na jej temat pochodzą z XV w.: In longa platea 1466 DKlep 57, In platea Longa 1476 MPH VI, 449"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Długa",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "Na Długiej ulicy kleparskie ku kościołowi ś. Krzyża 1564",
+      "ev": {
+       "id": "M1",
+       "quote": "Na Długiej ulicy kleparskie ku kościołowi ś. Krzyża 1564 LKról 13, 29"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Długa",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "na P 1785 już ulica Długa",
+      "ev": {
+       "id": "M1",
+       "quote": "Na P 1744 jest to Ulica ku składom solnym, na P 1785 już ulica Długa"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Długa",
+      "precision": "range",
+      "start": 1901,
+      "end": 1911,
+      "original_label": "na początku XX w. (DRK 1911)",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecny wylot ulicy i plac Nowy Kleparz ukształtowane zostały na początku XX w. (DRK 1911)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zapis z 1785 r. dotyczy dalszego odcinka, wcześniej zwanego Ulicą ku składom solnym. Rok 1911 to data źródła, stąd zakres dla „początku XX w.”. Monografia nie podaje daty nadania nazwy."
+   }
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "batch": "S08-AUDIT-B040",
+ "objects": [
+  {
+   "ref": "streets:rotmistrza_zbigniewa_dunin_wasowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano przemianowanie części ul. Smoleńsk w 1937 r., powrót nazwy Smoleńsk w 1952 r. i akt z 8.09.1990 (M1, M2, B1); tekst zgodny, lecz karta patrona, nagłówek i typ zdarzenia z 1937 r. mają usterki.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1882 – ok. 1915”, choć źródło podaje dokładną datę śmierci, a tekst obok ma „1882–1915” bez zastrzeżeń.",
+     "evidence": "W1: „zm. 13 czerwca 1915 pod Rokitną”; M1: „ZBIGNIEW WĄSOWICZ-DUNIN (t 1915)”. Wyrażenie regularne ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „czerwca” za skrót „circa”.",
+     "fix": "PL: „1882 – 1915”; EN: “1882 – 1915”; DE: „1882 – 1915“ (death_circa = false; w ca() wymagać granicy słowa przed „ok.”/„ca”)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1937 r.” sugeruje ciągłość od 1937 r., a obecna nazwa obowiązuje dopiero od 1990 r. (w latach 1952–1990 ulica nazywała się Smoleńsk). Inne nazwy przywrócone tą samą uchwałą mają w nagłówku 1990 r.",
+     "evidence": "B1: „1990-09-08 … odcinek ul. Smoleńsk od skrzyżowania z Al. Krasińskiego na ul. Rtm. Zbigniewa Dunin-Wąsowicza”; M1: „W r. 1952 ulicę nazwano znów ul. Smoleńsk, a w r. 1990 przywrócono nazwę”. Funkcja same() nie utożsamia skrótu „Rtm.” z „Rotmistrza”.",
+     "fix": "PL: „Nazwa z 1990 r.”; EN: “Named in 1990”; DE: „Name von 1990“ (year = 1990)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Zdarzenie z 1937 r. ma typ „Nadanie nazwy”, choć była to zmiana istniejącej nazwy Smoleńsk.",
+     "evidence": "M1: „Przemianowana tak w r. 1937 (DRK 1937) końcowa część ul. Smoleńsk”; M2: „W r. 1937 ulicę przemianowano”.",
+     "fix": "Typ name_changed: PL „1937 · Zmiana nazwy · Zbigniewa Dunin-Wąsowicza”; EN “1937 · Name changed”; DE „1937 · Namensänderung“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:rozdroze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1926, bezimienna wcześniej droga i motywacja położeniem na rozdrożu zgodne z M1; druk Ludwinów, Zakrzówek pasuje do Dębnik (VIII)."
+  },
+  {
+   "ref": "streets:rozmarynowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono samo odczytanie od „rozmaryn” oraz „rosemary” i „Rosmarin”, a brak daty jest pokazany wprost."
+  },
+  {
+   "ref": "streets:rozrywka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; panel ogranicza się do znaczenia rzeczownika „rozrywka” i nie przejmuje niepotwierdzonej podpowiedzi o dworku."
+  },
+  {
+   "ref": "streets:ruciana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wywód „ruciany” od „ruta” jest poprawny słowotwórczo; „rue” i „Raute” to właściwe nazwy rośliny."
+  },
+  {
+   "ref": "streets:ruczaj",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa terenowa Ruczaj i wydzielenie z ul. Pychowickiej w 1952 r. zgodne z M1; druk Zakrzówek odpowiada Dębnikom."
+  },
+  {
+   "ref": "streets:rudni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Rudni” to poprawny dopełniacz rzeczownika „rudnia”; objaśnienie huty żelaza i wersje EN/DE zgodne, bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:rumiankowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „rumianek” oraz „chamomile” i „Kamille” poprawne; brak dokumentu zaznaczony."
+  },
+  {
+   "ref": "streets:rusalek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Forma „Rusałek” to dopełniacz liczby mnogiej od „rusałka”; oznaczenie postaci fikcyjnej i „water being/Wasserwesen” odpowiadają znaczeniu słowa."
+  },
+  {
+   "ref": "streets:rusiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel mówi tylko o nazwie miejscowej „Rusiec”, nie wskazując, o który Rusiec chodzi, co uczciwie oddaje niejednoznaczność."
+  },
+  {
+   "ref": "streets:rusznikarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Rozdzielono dawną Rusznikarską (dziś Deptak, B1) i obecną, nazwaną w 1999 r. (B2); zastrzeżenie „może mieć związek” z warsztatami przejęto z M1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Przy uchwale nr XXXIV/244/99 panel podaje „zmienia nazwę”, choć dla tej ulicy akt nadaje nazwę; zmiana dotyczyła sąsiedniej ulicy, dziś Rusznikarska - Deptak.",
+     "evidence": "B2: „2. Nadania nazwy ul. Rusznikarska … drugiej w prawo od ul. Krowoderskich Zuchów”; o zmianie mówi tylko B1: „1. Zmiany nazwy ul. Rusznikarska na ul. Rusznikarska - Deptak”.",
+     "fix": "Relacja „names”: PL „nadaje nazwę”; EN “assigns the name”; DE „verleiht den Namen“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:rybaki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Osada i jurydyka z 1552 r., objęcie nazwą nabrzeża po zasypaniu Starej Wisły, plan z 1906 r. i ocalały odcinek kazimierski zgodne z M1; roku 1552 nie podano jako daty ulicy."
+  },
+  {
+   "ref": "streets:rybaltowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Objaśnienie „rybałt” jako wędrownego śpiewaka i aktora poprawne; EN i DE oddają ten sam sens."
+  },
+  {
+   "ref": "streets:rybianka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów, więc etymologię słusznie zostawiono pustą; zastrzeżenie budzi tylko kategoria „Przyroda”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje kategorię „Przyroda”, czyli sugeruje ustalony charakter nazwy Rybianka, a zaraz niżej podaje „Pochodzenie nieustalone”. Żaden dowód tej kategorii nie uzasadnia.",
+     "evidence": "Dowody: „(brak)”; flagi „no_evidence”, „ambiguous_origin”, knowledge=unresolved, kind=unknown.",
+     "fix": "Kategoria „other”: PL „Inne”, EN “Other”, DE „Sonstiges“ (tak jak przy nieustalonych Rączna i Sajakówka)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:rybitwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 dotyczy zaginionej ulicy na Garbarach (druk Piasek) i słusznie go nie użyto; dawną wieś Rybitwy w dzisiejszej Dzielnicy XIII potwierdza W1."
+  },
+  {
+   "ref": "streets:rybna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do dawnych nazw ulic Bonifraterskiej, Nowej i Trynitarskiej, nie do tej w Zwierzyńcu; pozostawiono samo odczytanie przymiotnika „rybny”."
+  },
+  {
+   "ref": "streets:rycerska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik „rycerska” odniesiono do stanu rycerskiego; „knightly estate” i „Ritterstand” są trafne, daty nie zmyślono."
+  },
+  {
+   "ref": "streets:rydlowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przeniesienie z przedmieścia, „prawdopodobnie” przy rodzinie Rydlów, przebudowa 1855–1870 i pierwsza wzmianka z 1880 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:rymanowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 18.09.1996 dotyczy przecznicy Myślenickiej w Dzielnicy X; odczytanie od Rymanowa poprawne, lecz etykieta zaprzecza istnieniu aktu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem podaje „Nazwa z 1996 r.” i w źródłach uchwałę „nadaje nazwę”. Dokument nadania istnieje; brakuje tylko źródła motywacji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 17/ ul. Rymanowska”.",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w bieżącym js/i18n.js; pakiet pokazuje starsze)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:rymarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1928, odzawodowe pochodzenie od „rymarz” i nieznana motywacja zgodne z M1; zakres 1918–1939 oddaje określenie „w okresie międzywojennym”."
+  },
+  {
+   "ref": "streets:rymka_z_woli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rondo u zbiegu Przyjaźni Polsko-Węgierskiej i Puszkarskiej, akt z 28.08.2024 (B1) oraz założyciel Woli Rymkowej z aktu lokacyjnego 1364 r. (J1) zgodne; dat życia nie dopisano."
+  },
+  {
+   "ref": "streets:rysi_stok",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozbiór na „rysi” (od „ryś”) i „stok” poprawny; „lynx slope” i „Luchshang” oddają znaczenie."
+  },
+  {
+   "ref": "streets:ryszarda_berwinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1819–1879, poeta romantyzmu, tłumacz i uczestnik Wiosny Ludów zgodne z W1; patron pokazany jako prawdopodobny z powodu braku aktu."
+  },
+  {
+   "ref": "streets:rytownicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odniesienie do rytownictwa oraz „engraving” i „Gravierkunst” poprawne; brak dokumentu zaznaczony."
+  },
+  {
+   "ref": "streets:rzeczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1918, odnoga Rudawy zwana Młynówką, zasklepienie 1935–1937 i kierunek od Mazowieckiej zgodne z M1; EN i DE powtarzają te same fakty."
+  },
+  {
+   "ref": "streets:rzemieslnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata trzydzieste jako czas powstania i nadania, pierwsza wzmianka z 1937 r. i zastrzeżenie „być może” zgodne z M1."
+  },
+  {
+   "ref": "streets:rzepakowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wywód od „rzepak” jako rośliny oleistej poprawny; „rapeseed” i „Raps” właściwe."
+  },
+  {
+   "ref": "streets:rzepichy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Żona Piasta i matka Siemowita oraz imię od rzepy zgodne z W1; brak dat życia i status prawdopodobnej patronki pokazano uczciwie."
+  },
+  {
+   "ref": "streets:rzeszowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Folwark augustiański, wytyczenie po I wojnie, rok 1926 i sąsiedztwo trasy ku Rzeszowowi i Lwowowi zgodne z M1; druk Kazimierz odpowiada Dzielnicy I."
+  },
+  {
+   "ref": "streets:rzeznicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Budowa rzeźni 1877–1878, „droga do rzezalni” na planie z 1878 r. i nazwa urzędowa z 1912 r. zgodne z M1; odsyłacze X1 i X2 o innych ulicach pominięto."
+  },
+  {
+   "ref": "streets:rowna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 25.01.2006 dotyczy przecznicy Sawy-Calińskiego w Dzielnicy XVIII; znaczenie „prosta, płaska” poprawne, lecz etykieta zaprzecza istnieniu aktu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem podaje „Nazwa z 2006 r.” i w źródłach uchwałę „nadaje nazwę”. Dokument nadania istnieje; brakuje tylko źródła motywacji.",
+     "evidence": "B1: „Nadaje się nazwy: 2/ ul. Równa /wg PESEL ul. Równa/ - położonej w Dzielnicy XVIII”.",
+     "fix": "PL: „Odczytane z samej nazwy. Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: “Read from the name alone. The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen. Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w bieżącym js/i18n.js; pakiet pokazuje starsze)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:roz",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „Róż” jako dopełniacza od „róża” poprawne; W1 (do 1959 r. Aleja Planu Sześcioletniego) według reguł nie dowodzi dziejów nazwy, więc jego pominięcie nie jest błędem."
+  },
+  {
+   "ref": "streets:rozana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Użyto hasła z Dębnik (M2: Ogrodowa, zmiana w 1912 r., obie nazwy od wyglądu), a nie hasła o średniowiecznej ulicy na Garbarach (M1)."
+  },
+  {
+   "ref": "streets:raczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; panel nie zgaduje, a kategoria „Inne” i pusty opis zgadzają się ze stanem wiedzy."
+  },
+  {
+   "ref": "streets:rekawka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przeniesienie nazwy spod kopca Krakusa pod kościół św. Benedykta, fort 1849–1853, zastrzeżenia „rzekomo” i „podobno” oraz koniec XVIII w. zgodne z M1."
+  },
+  {
+   "ref": "streets:rzacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Rżąka jest poprawny, a W1 potwierdza, że to dziś obszar Krakowa; daty nadania nie zmyślono."
+  },
+  {
+   "ref": "streets:sadka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów i puste pole etymologii są prawidłowe; nie pasuje do nich kategoria „Miejsce w Krakowie”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje kategorię „Miejsce w Krakowie”, czyli sugeruje ustalony charakter nazwy Sadka, a zaraz niżej podaje „Pochodzenie nieustalone”. Żaden dowód tej kategorii nie uzasadnia.",
+     "evidence": "Dowody: „(brak)”; nota: „Pochodzenia nazwy nie da się uczciwie odczytać z dowodów”; knowledge=unresolved, a kind=none.",
+     "fix": "Kategoria „other”: PL „Inne”, EN “Other”, DE „Sonstiges“ oraz patronage.kind = „unknown” zamiast „none” (tak jak przy nieustalonych Rączna i Sajakówka)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sadowa_2",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M2 (druk Krowodrza, 1912 r., domki w sadach) pasuje do tej ulicy: tak samo drukowana jest sąsiednia Wiśniowa, dziś także w Dzielnicy III; hasło o Sądowej (M1) słusznie odrzucono."
+  },
+  {
+   "ref": "streets:sadzawki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rzeczownik „sadzawka” objaśniono poprawnie; „pond” i „Teich” wierne, brak daty zaznaczony."
+  },
+  {
+   "ref": "streets:sajakowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Akt z 20.06.2001 potwierdza nadanie nazwy przecznicy Wadowskiej w Dzielnicy XVII, lecz nie motywację; domysłu o rodzinie Sajaków nie opublikowano."
+  },
+  {
+   "ref": "streets:salezjanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dojazd do fortyfikacji 1849–1855, wcześniejsza nazwa Pod Górami, rok 1926 i związek z klasztorem salezjanów na Dębnikach zgodne z M1."
+  },
+  {
+   "ref": "streets:salwatorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kierunek ku Salwatorowi, wytyczenie w latach dwudziestych i nazwa z 1927 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:samorzadowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 14.05.1997 potwierdza nadanie nazwy przecznicy Mikołajczyka w Dzielnicy XVI, ale nie podaje jej pochodzenia; EN i DE są wierne.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu lub opracowania wymienionego w źródłach”, a jedyny dokument (uchwała) nie mówi nic o pochodzeniu ani znaczeniu nazwy. Objaśnienie jest samym odczytaniem przymiotnika; przy takim samym stanie dowodów Równa i Rymanowska mają name_only.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa … biegnącej linią łamaną” – bez słowa o motywacji; nota recenzenta: „Nazwa z brzmienia przymiotnika i aktu”.",
+     "fix": "knowledge/etymology_basis = name_only: PL „Odczytane z samej nazwy”, EN “Read from the name alone”, DE „Nur aus dem Namen erschlossen“. Treść opisu, uchwała w źródłach i rok w nagłówku bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:samuela_bogumila_lindego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1771–1847, slawista i leksykograf oraz autorstwo „Słownika języka polskiego” zgodne z W1; bez aktu patron pozostaje oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 19.11.1997 potwierdza nadanie nazwy przecznicy Pytlasińskiego w Dzielnicy X, ale nie podaje jej pochodzenia; opis uzdrowiska z W1 słusznie pominięto.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu lub opracowania wymienionego w źródłach”, a jedyny dokument (uchwała) nie mówi nic o pochodzeniu ani znaczeniu nazwy. Objaśnienie jest samym odczytaniem przymiotnika; przy takim samym stanie dowodów Równa i Rymanowska mają name_only.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna … biegnącej w kierunku północno- wschodnim” – bez słowa o motywacji.",
+     "fix": "knowledge/etymology_basis = name_only: PL „Odczytane z samej nazwy”, EN “Read from the name alone”, DE „Nur aus dem Namen erschlossen“. Treść opisu, uchwała w źródłach i rok w nagłówku bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sandomierska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawna nazwa Adama Mickiewicza do 1917 r. i ostrożne „może być związana” z basztą Sandomierską na Wawelu zgodne z M1."
+  },
+  {
+   "ref": "streets:sanocka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od miasta Sanok jest oczywiste językowo; panel zaznacza brak dokumentu i daty."
+  },
+  {
+   "ref": "streets:saperow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Saper” jako żołnierz wojsk inżynieryjnych oraz „sapper” i „Pionier” poprawne; upamiętnienie zbiorowe odpowiada liczbie mnogiej nazwy."
+  },
+  {
+   "ref": "streets:sarmacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel zostawia otwarte dwa odczytania, Sarmatów lub sarmatyzm, i EN oraz DE zachowują tę alternatywę."
+  },
+  {
+   "ref": "streets:sarnie_uroczysko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozbiór na „sarni” i „uroczysko” poprawny; „roe deer” i „Reh” oznaczają właściwe zwierzę."
+  }
+ ]
+}

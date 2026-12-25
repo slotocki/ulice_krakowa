@@ -1,0 +1,606 @@
+{
+ "batch": "D066",
+ "items": [
+  {
+   "ref": "streets:semperitowcow",
+   "reason": "Nagłówek dostaje okres nadania obecnej nazwy zamiast zapisu dawnej nazwy Podrzeźnicza; poprawiono zapis dekad w EN. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1927. Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:semperitowcow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w latach dwudziestych XX w. Początkowo nazywała się Rzeźnicza Boczna (zapis z 1928 r.), sporadycznie też Podrzeźnicza (zapis z 1927 r.). Obecną nazwę nadano jej w latach pięćdziesiątych XX w. dla uczczenia głośnego strajku, który odbył się w 1936 r. w sąsiedniej fabryce Semperit.",
+      "en": "The street came into being in the 1920s. It was initially called Rzeźnicza Boczna (recorded in 1928) and occasionally also Podrzeźnicza (recorded in 1927). It was given its present name in the 1950s to commemorate a widely publicised strike held in 1936 at the neighbouring Semperit factory.",
+      "de": "Die Straße entstand in den 1920er-Jahren. Anfangs hieß sie Rzeźnicza Boczna (belegt 1928), vereinzelt auch Podrzeźnicza (belegt 1927). Ihren heutigen Namen erhielt sie in den 1950er-Jahren zur Erinnerung an einen aufsehenerregenden Streik, der 1936 in der benachbarten Fabrik Semperit stattfand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku, początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928), sporadycznie też Podrzeźnicza (DRK 1927)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Semperitowców",
+      "precision": "range",
+      "start": 1920,
+      "end": 1927,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podrzeźnicza",
+      "precision": "year",
+      "start": 1927,
+      "end": null,
+      "original_label": "Podrzeźnicza (DRK 1927)",
+      "ev": {
+       "id": "M1",
+       "quote": "początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928), sporadycznie też Podrzeźnicza (DRK 1927)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rzeźnicza Boczna",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "Rzeźnicza Boczna (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku, początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Semperitowców",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nagłówek „Senacka” na początku hasła to zapewne błąd OCR; pominięty."
+   }
+  },
+  {
+   "ref": "streets:seniorow_lotnictwa",
+   "reason": "Uchwała tylko nadaje nazwę i nie objaśnia, kim są seniorzy lotnictwa; znaczenie odczytano z brzmienia, więc podstawa name_only. Datę aktu zachowano.",
+   "fixed": {
+    "ref": "streets:seniorow_lotnictwa",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do seniorów lotnictwa, czyli osób związanych z lotnictwem, starszych wiekiem lub stażem. Uchwałą z 10 stycznia 1996 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to the seniors of aviation, that is, people connected with aviation who are older or have long service behind them. A resolution of 10 January 1996 gave it to a street that had no name until then.",
+      "de": "Der Name bezieht sich auf die Senioren der Luftfahrt, also auf mit der Luftfahrt verbundene Menschen höheren Alters oder mit langer Dienstzeit. Mit Beschluss vom 10. Januar 1996 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Aviation seniors",
+     "de": "Senioren der Luftfahrt"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Seniorów Lotnictwa",
+      "precision": "day",
+      "start": "1996-01-10",
+      "end": null,
+      "original_label": "z dnia 1996-01-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "GIS podaje dzielnice III i XIV; akt wskazuje dzielnicę III."
+   }
+  },
+  {
+   "ref": "streets:serbska",
+   "reason": "Tekst objaśniał nazwę nią samą („serbska”); podano podstawową formę przymiotnika i jej znaczenie.",
+   "fixed": {
+    "ref": "streets:serbska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „serbski”, odnoszącego się do Serbii.",
+      "en": "The name is formed from the adjective “serbski” (Serbian), relating to Serbia.",
+      "de": "Der Name ist vom Adjektiv „serbski“ (serbisch) abgeleitet, das sich auf Serbien bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Serbian",
+     "de": "Serbisch"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Serbska",
+      "precision": "day",
+      "start": "2001-03-28",
+      "end": null,
+      "original_label": "z dnia 2001-03-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 1. korekty przebiegu niżej wymienionych ulic, ustalając, zgodnie z aktualnie istniejącą sytuacją w terenie, ciąg komunikacyjny: 4/ ul. Serbskiej"
+      }
+     }
+    ],
+    "flags": [
+     "act_route_only"
+    ],
+    "note": "Uchwała dotyczy przebiegu istniejącej ulicy, nie nadania nazwy; pochodzenie nazwy tylko z brzmienia."
+   }
+  },
+  {
+   "ref": "streets:siarczana",
+   "reason": "Tekst objaśniał nazwę nią samą („siarczana”); podano podstawową formę przymiotnika.",
+   "fixed": {
+    "ref": "streets:siarczana",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „siarczany”, związanego z siarką.",
+      "en": "The name is formed from the adjective “siarczany”, relating to sulphur.",
+      "de": "Der Name ist vom Adjektiv „siarczany“ abgeleitet, das sich auf Schwefel bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sulphur",
+     "de": "Schwefel"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Siarczana",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 3/ ul. Siarczana"
+      }
+     }
+    ],
+    "flags": [
+     "act_route_only"
+    ],
+    "note": "Uchwała dotyczy przebiegu, nie nadania nazwy; stary opis o kopalni i uzdrowisku pominięty."
+   }
+  },
+  {
+   "ref": "streets:siostry_faustyny",
+   "reason": "Uchwała podaje tylko imię zakonne bez nazwiska, więc osobę ustalono z brzmienia nazwy; obie podstawy ujednolicono do name_only.",
+   "fixed": {
+    "ref": "streets:siostry_faustyny",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maria Faustyna Kowalska",
+       "birth": 1905,
+       "death": 1938,
+       "wiki": "W1",
+       "role": {
+        "pl": "święta Kościoła katolickiego, zakonnica, mistyczka, głosicielka kultu Miłosierdzia Bożego",
+        "en": "Catholic saint, nun and mystic who spread the devotion to the Divine Mercy",
+        "de": "katholische Heilige, Ordensschwester und Mystikerin, die die Verehrung der Göttlichen Barmherzigkeit verbreitete"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Maria Faustyna Kowalska (właśc. Helena Kowalska; ur. 25 sierpnia 1905 w Głogowcu, zm. 5 października 1938 w Krakowie) – święta Kościoła katolickiego, zakonnica ze Zgromadzenia Sióstr Matki Bożej Miłosierdzia, mistyczka, stygmatyczka i wizjonerka."
+        },
+        {
+         "id": "W1",
+         "quote": "Znana przede wszystkim jako głosicielka kultu Miłosierdzia Bożego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do siostry Marii Faustyny Kowalskiej (1905–1938), świętej Kościoła katolickiego, zakonnicy i mistyczki, głosicielki kultu Miłosierdzia Bożego. Uchwałą z 2 kwietnia 1993 r. zmieniono nazwę ulicy z Wronia na Siostry Faustyny.",
+      "en": "The name refers to Sister Maria Faustyna Kowalska (1905–1938), a Catholic saint, nun and mystic who spread the devotion to the Divine Mercy. A resolution of 2 April 1993 changed the street’s name from Wronia to Siostry Faustyny.",
+      "de": "Der Name bezieht sich auf Schwester Maria Faustyna Kowalska (1905–1938), eine katholische Heilige, Ordensschwester und Mystikerin, die die Verehrung der Göttlichen Barmherzigkeit verbreitete. Mit Beschluss vom 2. April 1993 wurde die Straße von Wronia in Siostry Faustyny umbenannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXX/511/93 z dnia 1993-04-02, § 2: Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sister Faustina",
+     "de": "Schwester Faustina"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Siostry Faustyny",
+      "precision": "day",
+      "start": "1993-04-02",
+      "end": null,
+      "original_label": "z dnia 1993-04-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXX/511/93 z dnia 1993-04-02, § 2: Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje samo imię zakonne; patronka ustalona z brzmienia nazwy, W1 to jedyna kandydatka."
+   }
+  },
+  {
+   "ref": "streets:sierpowa",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:sierpowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Była ona umotywowana nieregularnym kształtem ulicy, przypominającym rzeczywiście sierp."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa motywowana nieregularnym kształtem ulicy, który przypominał sierp. Bezimienna droga do pól otrzymała tę nazwę w 1912 r. Kształt zmienił się w latach siedemdziesiątych XX w., podczas przedłużania al. Pokoju.",
+      "en": "The name was prompted by the irregular shape of the street, which resembled a sickle. The unnamed track leading to the fields received this name in 1912. The shape changed in the 1970s, when Aleja Pokoju was extended.",
+      "de": "Der Name geht auf die unregelmäßige Form der Straße zurück, die an eine Sichel erinnerte. Der bis dahin namenlose Feldweg erhielt diesen Namen im Jahr 1912. Die Form änderte sich in den Siebzigerjahren des 20. Jahrhunderts, als die Aleja Pokoju verlängert wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna droga do pól otrzymała nazwę obecną w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Była ona umotywowana nieregularnym kształtem ulicy, przypominającym rzeczywiście sierp."
+      },
+      {
+       "id": "M1",
+       "quote": "Kształt ten uległ zmianie podczas przedłużania w latach siedemdziesiątych al. Pokoju."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sickle",
+     "de": "Sichel"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Sierpowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna droga do pól otrzymała nazwę obecną w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "district_printed_neighbour"
+    ],
+    "note": "M podaje Dąbie, a GIS XIV Czyżyny: sąsiednia dzielnica, ta sama nazwa i typ, więc hasło użyte."
+   }
+  },
+  {
+   "ref": "streets:sereno_fenna",
+   "reason": "Dopisane hasło „Fenna Sereno, ulica” podaje wytyczenie ulicy, nadanie nazwy w 1933 r., jej motywację i zmianę z 1950 r.; dodano je do tekstu i zdarzeń. Jednolity zapis: 1925–1929 → 1920–1929.",
+   "fixed": {
+    "ref": "streets:sereno_fenna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Sereno Peck Fenn",
+       "birth": 1844,
+       "death": 1927,
+       "wiki": "W1",
+       "role": {
+        "pl": "amerykański przemysłowiec, prezes YMCA w Cleveland, fundator gmachu YMCA w Krakowie",
+        "en": "American industrialist, president of the YMCA in Cleveland and funder of the YMCA building in Kraków",
+        "de": "amerikanischer Industrieller, Präsident des YMCA in Cleveland und Stifter des YMCA-Gebäudes in Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Sereno Peck Fenn (ur. 25 kwietnia 1844 w Tallmadge, zm. 3 stycznia 1927 w Cleveland) – amerykański przemysłowiec."
+        },
+        {
+         "id": "W1",
+         "quote": "Jako prezes YMCA w mieście Cleveland w stanie Ohio przez 25 lat ufundował gmach YMCA w Krakowie, przy ulicy Krowoderskiej 8."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma charakter pamiątkowy: w r. 1926 dzięki fundacji AmerykanIna Sereno P. Fenna zbudowano na rogu tej ulicy siedzibę YMCA"
+      },
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Sereno Pecka Fenna (1844–1927), amerykańskiego przemysłowca i prezesa YMCA w Cleveland; dzięki jego fundacji w 1926 r. zbudowano na rogu tej ulicy siedzibę YMCA, międzynarodowej protestanckiej organizacji młodzieżowej. Ulicę wytyczono pod koniec lat dwudziestych XX w., a nazwę otrzymała w 1933 r. W 1950 r. przemianowano ją na Stefana Jaracza; uchwałą z 8 września 1990 r. przywrócono jej poprzednią nazwę.",
+      "en": "The name commemorates Sereno Peck Fenn (1844–1927), an American industrialist and president of the YMCA in Cleveland; thanks to his donation, a building for the YMCA, an international Protestant youth organisation, was erected on the corner of this street in 1926. The street was laid out in the late 1920s and received its name in 1933. In 1950 it was renamed Stefana Jaracza; a resolution of 8 September 1990 restored its previous name.",
+      "de": "Der Name erinnert an Sereno Peck Fenn (1844–1927), einen amerikanischen Industriellen und Präsidenten des YMCA in Cleveland; dank seiner Stiftung wurde 1926 an der Ecke dieser Straße das Gebäude des YMCA, einer internationalen protestantischen Jugendorganisation, errichtet. Die Straße wurde in den späten 1920er-Jahren angelegt und erhielt ihren Namen 1933. 1950 wurde sie in Stefana Jaracza umbenannt; mit Beschluss vom 8. September 1990 erhielt sie ihren früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma charakter pamiątkowy: w r. 1926 dzięki fundacji AmerykanIna Sereno P. Fenna zbudowano na rogu tej ulicy siedzibę YMCA"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1950 ulicę przemianowano na ul. S. Jaracza, zaś w r. 1991 przywrócono jej nazwę poprzednią."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      },
+      {
+       "id": "W1",
+       "quote": "Sereno Peck Fenn (ur. 25 kwietnia 1844 w Tallmadge, zm. 3 stycznia 1927 w Cleveland) – amerykański przemysłowiec."
+      },
+      {
+       "id": "W1",
+       "quote": "Jako prezes YMCA w mieście Cleveland w stanie Ohio przez 25 lat ufundował gmach YMCA w Krakowie, przy ulicy Krowoderskiej 8."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Sereno Fenna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "pod koniec lat dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Sereno Fenna",
+      "precision": "year",
+      "start": 1933,
+      "end": null,
+      "original_label": "w r. 1933",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Stefana Jaracza",
+      "precision": "year",
+      "start": 1950,
+      "end": null,
+      "original_label": "W r. 1950",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1950 ulicę przemianowano na ul. S. Jaracza, zaś w r. 1991 przywrócono jej nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Sereno Fenn'a",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Przywrócenie nazwy: M1 podaje 1991 r., uchwała B1 ma datę 8.09.1990; przyjęto datę uchwały."
+   }
+  },
+  {
+   "ref": "streets:samorzadowa",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "fixed": {
+    "ref": "streets:samorzadowa",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „samorządowy”, odnoszącego się do samorządu. Uchwałą z 14 maja 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “samorządowy”, relating to local government. A resolution of 14 May 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „samorządowy“ abgeleitet, das sich auf die kommunale Selbstverwaltung bezieht. Mit Beschluss vom 14. Mai 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Local government",
+     "de": "Kommunal"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Samorządowa",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Stary opis pominięty."
+   }
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "fixed": {
+    "ref": "streets:sanatoryjna",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „sanatoryjny”, czyli związany z sanatorium. Uchwałą z 19 listopada 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “sanatoryjny”, meaning related to a sanatorium. A resolution of 19 November 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „sanatoryjny“ abgeleitet, das sich auf ein Sanatorium bezieht. Mit Beschluss vom 19. November 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sanatorium",
+     "de": "Sanatorium"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sanatoryjna",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "z dnia 1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Opis osiedla Swoszowice (W) dotyczy dzielnicy, nie ulicy; pominięty."
+   }
+  }
+ ]
+}

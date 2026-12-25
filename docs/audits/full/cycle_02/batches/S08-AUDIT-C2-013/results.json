@@ -1,0 +1,551 @@
+{
+ "batch": "S08-AUDIT-C2-013",
+ "objects": [
+  {
+   "ref": "streets:stanislawa_pagaczewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (rondo, 10.10.2018) i W1 (1916–1984, prozaik, poeta, reportażysta) zgodne z panelem; oba poprzednie błędy usunięte: jest „Potwierdzone w źródle” i lata bez „ok.”."
+  },
+  {
+   "ref": "streets:stanislawa_pronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 podaje imię, nazwisko i datę 10.01.1996; W1 (Muzeum Farmacji) nie wymienia Pronia, więc brak biogramu i pominięcie W1 w źródłach są prawidłowe."
+  },
+  {
+   "ref": "streets:stanislawa_pyjasa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (18.09.1996) i W1 (1953–1977, student UJ, opozycjonista) zgodne z kartą i tekstem; stopień wiedzy poprawiony na „Potwierdzone w źródle”."
+  },
+  {
+   "ref": "streets:stanislawa_rokosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 podaje pełne imię i nazwisko oraz datę 8.04.1994; W1 dotyczy Prądnika Białego, nie osoby, więc informacja o braku biogramu jest rzetelna."
+  },
+  {
+   "ref": "streets:stanislawa_rostworowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek ma teraz 1986 r. zgodnie z B2 (uchwała nr 128/86 z 26.11.1986), a 1994 r. jest korektą „Roztworowskiego” z B1; W2 potwierdza kilku imienników, więc patron słusznie nierozstrzygnięty."
+  },
+  {
+   "ref": "streets:stanislawa_tomkowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (zmiana z ul. Owsianej Bocznej, 24.05.1995) i W1 (1850–1933) zgodne z tekstem, fałszywe „ok. 1933” usunięte; w podpisie ilustracji został zbędny średnik.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Podpis ilustracji na karcie patrona ma zbłąkany znak: „Ilustracja: Awit Szubert ; · Public domain”.",
+     "evidence": "Panel PL: „Awit Szubert ; · Public domain · plik w Wikimedia Commons”",
+     "fix": "Autor ilustracji (patrons[0].image.author) we wszystkich językach: „Awit Szubert” (bez „ ;”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_tondosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: ulica z końca lat 40., do 1951 r. Królowej Jadwigi Boczna, malarz 1854–1917, uczeń Matejki; tekst, oś i karta zgodne, „ok. 1854” usunięte, dekada w EN i DE zapisana poprawnie."
+  },
+  {
+   "ref": "streets:stanislawa_wojciechowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, z ul. Juliana Leńskiego) zgodne z osią; karta 1869–1953 bez „ok.”, a wybór prezydenta spośród imienników z W2 pokazany jako prawdopodobny."
+  },
+  {
+   "ref": "streets:staromostowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dzieje mostów (XVIII w., 1802, 1813, 1844–1846) i nazwa od starego mostu zgodne z M1; zakres nadania sięga jednak 1899 r. mimo zapisu nazwy z 1880 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z lat 1850–1899” i oś „1850–1899 · Nadanie nazwy” dopuszczają nadanie po 1880 r., choć ten sam panel pokazuje „1880 · Poświadczenie nazwy · Staromostowa”. Nazwa zapisana w 1880 r. nie mogła powstać później (ten sam błąd poprawiono już przy ul. Słowiańskiej).",
+     "evidence": "M1: „zaczęto w drugiej połowie XIX w. nazywać ul. Staromostową (W 1880)”",
+     "fix": "Zakres nadania 1850–1880 w nagłówku i na osi. PL: „Nazwa z lat 1850–1880”; EN: “Named between 1850 and 1880”; DE: „Name aus den Jahren 1850–1880“. Tekst etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:starowislna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kolejne nazwy z M1 (1792, 1836, 1916–1926, 1950, 1990) zgodne z osią; usunięto fałszywe „nadanie” w 1881 r., a 5 Listopada ma teraz koniec w 1926 r."
+  },
+  {
+   "ref": "streets:stefana_batorego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (wytyczenie 1872–1873, pierwszy zapis W 1880, król od 1576 r.) i B1 (dodanie imienia 20.03.1996) zgodne z panelem; nagłówek zmieniony na „poświadczona w 1880 r.”."
+  },
+  {
+   "ref": "streets:stefana_bobrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 daje rok urodzenia 1841, W1 1840: tekst podaje oba, karta tylko „zm. 1863”; nazwy z lat 1912, 1917 i 1963 zgodne z M1."
+  },
+  {
+   "ref": "streets:stefana_czarnieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z końca XIX w., propozycja zmiany z 1917 r. i św. Teresy (1918) dla innej ulicy oddane wiernie; akt B1 z 1994 r. jest teraz tylko korektą pisowni, a nagłówek ma 1890–1899."
+  },
+  {
+   "ref": "streets:stefana_otwinowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 („do r. 1977” część Nadbrzeżnej, 1910–1976, przewodniczący ZLP w Krakowie) zgodne z tekstem; rok nazwy podany jako „ok. 1977”, a „ok. 1910” usunięte z karty."
+  },
+  {
+   "ref": "streets:stefanii_sempolowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jest tylko biogram W1 (1869–1944), więc „Odczytane z samej nazwy” i nieustalona data są uczciwe; EN ma już „teacher, education activist and campaigner”, bez powtórzenia."
+  },
+  {
+   "ref": "streets:stepowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów i źródeł, objaśnienie jest samym odczytaniem przymiotnika „stepowy”; literal zmieniony na „Steppe” w EN i DE, zgodnie z objaśnieniem."
+  },
+  {
+   "ref": "streets:stokrotek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona w latach 60. XX w., nazwa w 1965 r., nawiązanie do innych nazw roślinnych; tekst, oś i „Daisies” / „Gänseblümchen” zgodne."
+  },
+  {
+   "ref": "streets:stolarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek ma teraz 1537 r. (Platea Mensatorum) zamiast nazwy od dominikanów z 1308 r.; formy z lat 1308, 1319, 1470–1480, 1570 i 1599 oraz obecność stolarzy zgodne z M1."
+  },
+  {
+   "ref": "streets:stradomska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełny tekst M1 z partii D071 potwierdza obie hipotezy językoznawców (nazwa osobowa, „z trudem uprawiany”) oraz zapisy z 1424 i 1807 r.; brakująca nazwa Kazimierska została dodana."
+  },
+  {
+   "ref": "streets:stroma",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: św. Floriana w pierwszej połowie XIX w., zmiana „około r. 1922” z powodu stromego położenia; nagłówek „z ok. 1922 r.” zgadza się już z tekstem i osią."
+  },
+  {
+   "ref": "streets:studencka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bezimienna droga z XVIII w. dodana do tekstu, zmiany z lat 1934, 1951 i 1990 zgodne z M1 i B1; zakres nadania na osi wykracza jednak poza zapis z 1878 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1850–1899 · Nadanie nazwy · Studencka”, a zaraz niżej „1878 · Poświadczenie nazwy · Uliczka Studencka”; nadanie po 1878 r. jest więc wykluczone (ten sam błąd poprawiono już przy ul. Słowiańskiej).",
+     "evidence": "M1: „nadano ulicy w drugiej połowie XIX w. (Uliczka Studencka P 1878)”",
+     "fix": "Zakres zdarzenia name_assigned: 1850–1878 (na osi we wszystkich językach „1850–1878”). Nagłówek „Nazwa przywrócona w 1990 r.” i teksty PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:suche_laki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.07.2000) dowodzi tylko nadania; panel ma już „Odczytane z samej nazwy”, a zdanie o łąkach na suchym gruncie nie udaje ustalenia z aktu."
+  },
+  {
+   "ref": "streets:sudolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996) potwierdza nazwę i rok; wywód od nazwy Sudół oznaczono teraz jako odczytanie z brzmienia, bez dopowiadania, czym jest Sudół."
+  },
+  {
+   "ref": "streets:sulislawa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (11.10.2000) nie wskazuje osoby; panel mówi tylko o imieniu Sulisław i nieustalonej osobie, a stopień wiedzy obniżono do odczytania z nazwy."
+  },
+  {
+   "ref": "streets:swarozyca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza słowiańskie bóstwo; błędny dopisek „Postać fikcyjna” zniknął, a brak dokumentu nadania jest pokazany wprost."
+  },
+  {
+   "ref": "streets:sybirakow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.05.1997) daje nazwę i rok, W1 objaśnienie zesłańców carskich i radzieckich; stopień wiedzy obniżono, a hasło „Sybiracy” jest już w źródłach."
+  },
+  {
+   "ref": "streets:szarych_szeregow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Objaśnienie (konspiracyjna organizacja harcerska z czasu II wojny) wynika z W1, które dopisano do źródeł; data nadania słusznie nieustalona."
+  },
+  {
+   "ref": "streets:szaserow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (22.03.2000) potwierdza nadanie, W1 znaczenie słowa i epokę napoleońską; stopień wiedzy obniżono, a hasło „Szaserzy” jest już w źródłach."
+  },
+  {
+   "ref": "streets:szczepana_humberta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Żabia w 1926 r., obecna nazwa w 1935 r. w setną rocznicę szkoły, architekt 1756–1829; daty na karcie bez „ok.”, a EN ma „laid out in the 1920s”."
+  },
+  {
+   "ref": "streets:szeroka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek ma teraz 1836 r. (Szeroka) zamiast 1785 r. (Wielka); Plac Żydowski z 1880 i 1885 r., wykaz z 1881 r. i nawsie Bawołu zgodne z M1."
+  },
+  {
+   "ref": "streets:szerokie_laki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991) dowodzi tylko zmiany z ul. A. Taborowicza i tak to podano; objaśnienie o rozległych łąkach oznaczono jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:szlak",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zastrzeżenie M1 („miała nosić od r. 1836”) widać teraz w nagłówku i na osi jako „ok. 1836”; jurydyka, Tania i Fabryczna, rok 1881 i przedłużenie ok. 1900 zgodne z M1, a rok 2002 z B1."
+  },
+  {
+   "ref": "streets:szpitalna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek ma teraz 1310 r. (Spitlere gasse) zamiast nazwy Św. Krzyża z 1306 r., a tekst i oś zgadzają się z M1; pozostał jednak dopisek o patronie, którego nazwa nie ma.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt.”, a nazwa nie ma patrona, nawet pośredniego: tekst obok wyprowadza ją wprost od szpitala. Do św. Ducha odnosiła się inna, zanikła nazwa tej ulicy.",
+     "evidence": "M1: „szpitala (od którego wzięła nazwę ulica)”",
+     "fix": "patronage.kind = none zamiast indirect, aby dopisek zniknął w PL, EN i DE; teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:szwolezerow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje szwoleżerów jako lekką kawalerię i jest już wymienione w źródłach; bez aktu nadania panel słusznie ma „Odczytane z samej nazwy”."
+  },
+  {
+   "ref": "streets:szymona_marycjusza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poprawia „Marcjusza” z dziennika z 1966 r. na „Marycjusza”; nagłówek ma teraz poświadczenie z 1966 r., a 1516–1574 i profesura zgadzają się z W1."
+  },
+  {
+   "ref": "streets:sndora_petfiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst w trzech językach ma już „prawdopodobnie 1849” zgodnie z W1, a B1 dotyczy przedłużenia istniejącej ulicy; karta patrona zgubiła jednak zastrzeżenie przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „1823 – 1849” jako daty pewne, choć źródło zna datę śmierci tylko jako prawdopodobną, a tekst w tym samym panelu ma „1823 – prawdopodobnie 1849”. Obiekt ma flagę circa_life_dates, ale w danych wydania brak pola death_circa.",
+     "evidence": "W1: „ur. 1 stycznia 1823 w Kiskőrös, zm. prawdopodobnie 31 lipca 1849 w Segesvárze”",
+     "fix": "Ustawić patrons[0].death_circa = true (rok urodzenia bez zmian). Karta PL: „1823 – ok. 1849”; EN: “1823 – c. 1849”; DE: „1823 – um 1849“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:slomiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata 30. XX w., Dworska Boczna (1934), obecna nazwa w 1952 r., „być może” przez analogię do Siennej; zastrzeżenie i brak danych o motywacji zachowane w trzech językach."
+  },
+  {
+   "ref": "streets:slonecznikowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona pod koniec lat 40., do 1952 r. Emaus Boczna, nazwa podkreśla wiejsko-ogrodowy charakter; tekst, oś i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:slowianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zakres nadania zawężono do 1850–1880 i dodano poświadczenie z 1880 r. zgodnie z M1; dzieje kościoła św. Krzyża zgodne, ale dopisek o patronie nie ma podstaw.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt.”, a nazwa nie ma patrona: przymiotnik „słowiańska” wiąże się przez kościół ze słowiańskimi benedyktynami, nie z osobą ani z wezwaniem św. Krzyża.",
+     "evidence": "M1: „dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża”; „nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w.”",
+     "fix": "patronage.kind = none zamiast indirect, aby dopisek zniknął w PL, EN i DE; teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:tadeusza_boya_zelenskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 zmienia tylko zapis „Żeleńskiego-Boya” z 1966 r.; nagłówek ma teraz poświadczenie z 1966 r., akt opisano jako poprawkę zapisu, a karta ma 1874–1941 bez „ok.” zgodnie z W1."
+  },
+  {
+   "ref": "streets:tadeusza_czackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Szkolna na początku XX w. przed włączeniem Ludwinowa, zmiana w 1912 r., Czacki 1765–1813, założyciel Liceum Krzemienieckiego; tekst, karta i oś zgodne."
+  }
+ ]
+}

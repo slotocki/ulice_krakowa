@@ -1,0 +1,747 @@
+{
+ "batch": "S08-AUDIT-B018",
+ "objects": [
+  {
+   "ref": "streets:jerzego_harasymowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXII/521/00 nadaje nazwę projektowanej ulicy w Dzielnicy VIII, zgodnie z tekstem PL/EN/DE; daty z W1 porównane z polem patrona, gdzie pojawia się zbędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1933 – 1999”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 24 lipca 1933 w Puławach, zm. 21 sierpnia 1999 w Krakowie”",
+     "fix": "Daty patrona we wszystkich językach: „1933 – 1999” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_jurowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XLIV/413/96 (Dzielnica VII, przecznica Królowej Jadwigi) i biogram bramkarza Wisły, drukarza 1920–1989, zgodne z panelem i przekładami."
+  },
+  {
+   "ref": "streets:jerzego_korohody",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXXI/770/97 (Dzielnica XVII, od Luborzyckiej) i W1 o hodowcy roślin 1900–1991 zgodne z panelem; brak dodatkowych twierdzeń w EN/DE."
+  },
+  {
+   "ref": "streets:jerzego_kurylowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XCIX/650/93 zmienia ul. Adama Kuryłowicza na Jerzego; dawna nazwa, rok 1993 i językoznawca 1895–1978 oddane wiernie w trzech językach."
+  },
+  {
+   "ref": "streets:jerzego_lande",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXI/213/95 (dzielnica X) i W1: prawnik, profesor teorii i filozofii prawa 1886–1954; role i daty zgodne, „taternik” oddany poprawnie."
+  },
+  {
+   "ref": "streets:jerzego_potrzebowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, więc name_only uczciwe; malarz 1921–1974 z W1 (zm. w czerwcu 1974 w Krakowie) zgodny z panelem i przekładami."
+  },
+  {
+   "ref": "streets:jerzego_samuela_bandtkiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXII/744/94 § 1 zmienia tylko pisownię Bandtkego→Bandtkiego, a nazwa jest wymieniona już w Dz. Urz. z 1966 r.; tekst to wyjaśnia, lecz nagłówek i rok śmierci w panelu nie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1768 – ok. 1835”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 24 listopada 1768 w Lublinie, zm. 11 czerwca 1835 w Krakowie”",
+     "fix": "Daty patrona we wszystkich językach: „1768 – 1835” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” przedstawia korektę pisowni jako rok nazwy, choć ulica nosiła tę nazwę co najmniej od 1966 r. (sam panel: „1966 · Poświadczenie nazwy”).",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 1. „ul. Jerzego Samuela Bandtkego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Jerzego Samuela Bandtkiego””",
+     "fix": "year = null, nagłówek „Data nadania nieustalona”; relacja aktu: korekta pisowni zamiast „zmienia nazwę”. Zdarzenia 1966 i 13 maja 1994 pozostawić."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_skapskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVIII/1237/26 i uzasadnienie dotyczą tego ronda (Igołomska/Rzepakowa); J1 i W1 różnią się miesiącem urodzenia, ale rok 1933 jest w obu ten sam.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1933 – 2020”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Rozbieżność źródeł dotyczy tylko miesiąca. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "J1: „ur. 18 marca 1933 r. w Hebdowie, zm. 17 maja 2020 r. w Krakowie”; W1: „ur. 18 sierpnia 1933”",
+     "fix": "Daty patrona we wszystkich językach: „1933 – 2020” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_smolenskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, name_only poprawne; geograf fizyczny, geolog i antropogeograf 1881–1940 z W1 powtórzony wiernie w PL/EN/DE."
+  },
+  {
+   "ref": "streets:jerzego_szablowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 poz. 123 (Złotej Kielni→Jerzego Szablowskiego); dwóch Szablowskich w W1, wybór historyka sztuki pokazany jako prawdopodobny („zapewne”) także w EN/DE."
+  },
+  {
+   "ref": "streets:jerzego_szajnowicza_iwanowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 poz. 15: nowa nazwa dla odcinka ul. Cienistej od Obrońców Krzyża do al. Rewolucji Październikowej; odcinek i biogram 1911–1943 oddane dokładnie."
+  },
+  {
+   "ref": "streets:jerzego_turowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXVI/1067/02 podaje samo imię i nazwisko; porównano ostrzeżenie o homonimie w panelu z kategorycznym zdaniem etymologii.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel ostrzega „nazwa może upamiętniać kogoś innego” i daje „Prawdopodobny patron”, a tuż niżej tekst stwierdza bez zastrzeżenia „Nazwa upamiętnia Jerzego Turowicza (1912–1999)”; sprzeczne stopnie pewności (przy ul. Jerzego Szablowskiego użyto „zapewne”).",
+     "evidence": "B1: „ul. Jerzego Turowicza” bez biogramu; W2: „Jerzy Turowicz (1912-1999) – polski dziennikarz […] Jerzy Turowicz (ur. 1957) – polski aktor”",
+     "fix": "Pierwsze zdanie. PL: „Nazwa odnosi się zapewne do Jerzego Turowicza (1912–1999), polskiego dziennikarza i publicysty, redaktora naczelnego „Tygodnika Powszechnego”.” EN: “The name probably refers to Jerzy Turowicz (1912–1999), a Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”.” DE: „Der Name bezieht sich vermutlich auf Jerzy Turowicz (1912–1999), einen polnischen Journalisten und Publizisten, Chefredakteur des „Tygodnik Powszechny“.“ Drugie zdanie bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_waszyngtona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Zwierzyniec): w 1932 r. przemianowano część ul. św. Bronisławy z okazji 200-lecia urodzin; rok, motyw i odcinek obecne w PL/EN/DE."
+  },
+  {
+   "ref": "streets:jerzego_zawieyskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXXV/801/97 (Dzielnica XV, od Parnickiego) zgodna z tekstem i przekładami; data śmierci z W1 porównana z panelem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1902 – ok. 1969”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 2 października 1902 w Radogoszczu, zm. 18 czerwca 1969 w Warszawie”",
+     "fix": "Daty patrona we wszystkich językach: „1902 – 1969” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jerzego_zulawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Kleparz): wytyczenie i nadanie nazwy w 1931 r. zgodne; M1 ma 1847, W1 pełną datę 14 lipca 1874 i ten rok zasadnie przyjęto.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1874 – 1915”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. „Ok.” nie pochodzi też od rozbieżności z M1 (1847), której panel nie objaśnia. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 14 lipca 1874 w Lipowcu, zm. 9 sierpnia 1915 w Dębicy”",
+     "fix": "Daty patrona we wszystkich językach: „1874 – 1915” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jesionowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od słowa „jesion”, ash/Esche poprawne, bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:jeziorany",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy słuchowiska o fikcyjnej wsi i słusznie nie posłużył jako pochodzenie; tekst mówi wprost, że nie ustalono miejsca, w EN/DE tak samo."
+  },
+  {
+   "ref": "streets:jeziorko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo znaczenie słowa „jeziorko”, small lake/kleiner See poprawne, nie przejęto domysłu o starorzeczu ze starego opisu."
+  },
+  {
+   "ref": "streets:jezuitow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXX/280/95 nadaje nazwę w Dzielnicy III bez motywacji i bez wzmianki o klasztorze czy kościele; porównano z objaśnieniem rodzaju patronatu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt.”, co przeczy zdaniu powyżej („Nazwa odnosi się do zakonu jezuitów”) i sugeruje pośrednictwo obiektu, którego dowód nie podaje.",
+     "evidence": "B1: „ul. Jezuitów - położonej w Dzielnicy III, przecznicy z ulicą Dobrego Pasterza […] przecinającej ulicę Dominikanów” – brak kościoła lub klasztoru jako motywu",
+     "fix": "patronage.kind = collective (basis name_only) zamiast indirect, tak aby zdanie o pośrednim odniesieniu nie było wyświetlane; tekst etymologii PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jezdziecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXX/280/95 § 3 zmienia tylko opis położenia z uchwały z 24 X 1977, słusznie pokazana jako poświadczenie, a nie nadanie; „jeździecki” oddane poprawnie w EN/DE."
+  },
+  {
+   "ref": "streets:jezynowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „jeżyna”, bramble/Brombeere i literal Blackberry poprawne."
+  },
+  {
+   "ref": "streets:jezow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "not_applicable",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Uchwała LVI/531/96 (Dzielnica XIII, od Golikówki) nadaje nazwę bez motywu; pochodzenie uczciwie nieustalone, rok 1996 z aktu."
+  },
+  {
+   "ref": "streets:jodlowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „jodła”, fir/Tanne poprawne i bez domysłów o miejscu."
+  },
+  {
+   "ref": "streets:jontkowa_gorka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; rozbiór na imię „Jontek” i „górka” z zastrzeżeniem, że nie wiadomo, o kogo chodzi, obecnym też w EN/DE."
+  },
+  {
+   "ref": "streets:jordanowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od miejscowości Jordanów, literal i przekłady bez dodanych faktów."
+  },
+  {
+   "ref": "streets:josepha_conrada",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 poz. 51 zmienia ul. I. Korownikowa na Josepha Conrada; dane 1857–1924 z W1 zgodne, a korekta przebiegu z 1999 r. nie zmienia nazwy."
+  },
+  {
+   "ref": "streets:jubileuszowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVI/531/96 poz. 15 nadaje nazwę bez motywu; tekst ogranicza się do słowa „jubileusz” i nie wskazuje konkretnej rocznicy."
+  },
+  {
+   "ref": "streets:jugowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Jugowice jako dawną wieś w dzisiejszej Dzielnicy X, tej samej co ulica; odczytanie name_only i przekłady poprawne."
+  },
+  {
+   "ref": "streets:juliana_dunajewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Piasek) i uchwała VI/50/90: ciąg Wallgasse 1807, Podwale 1881, Dunajewskiego 1907, 1 Maja 1951, powrót 1990 oddany w całości i w trzech językach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1821 – 1907”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. „Ok.” nie wynika z rozbieżności z M1 (1822), której panel nie objaśnia. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 4 czerwca 1821 w Stanisławowie, zm. 28 grudnia 1907 w Krakowie”",
+     "fix": "Daty patrona we wszystkich językach: „1821 – 1907” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliana_falata",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Półwsie Zwierzynieckie): wytyczenie na początku lat 30., nazwa w 1932 r., dyrektor szkoły od 1895; wszystko w tekście, zakres 1930–1932 zasadny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1853 – ok. 1929”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 30 lipca 1853 w Tuligłowach, zm. 9 lipca 1929 w Bystrej”; M1: „JULIAN FAŁAT (1853-1929)”",
+     "fix": "Daty patrona we wszystkich językach: „1853 – 1929” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliana_goslara",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: działacz rewolucyjny 1820–1852 (niepewne jest tylko miejsce urodzenia, nie rok); name_only bez aktu uczciwe, przekłady zgodne."
+  },
+  {
+   "ref": "streets:juliana_konstantego_ordona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje Konstantego Juliana Ordona (1810–1887), oficera i powstańca; odwrócona kolejność imion w nazwie ulicy nie zmienia osoby."
+  },
+  {
+   "ref": "streets:juliana_przybosia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: poeta, eseista i tłumacz 1901–1970 zgodny z tekstem PL/EN/DE; w polu dat patrona zbędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1901 – 1970”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 5 marca 1901 w Gwoźnicy Dolnej, zm. 6 października 1970 w Warszawie”",
+     "fix": "Daty patrona we wszystkich językach: „1901 – 1970” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliana_tokarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Czarna Wieś): ulica i nazwa z 1970 r., profesor Politechniki Lwowskiej, WSR i AGH; daty 1883–1961 wskazują geologa, nie polityka z W2.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1883 – 1961”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "M1: „(1883-1961)”; W1: „ur. 29 marca 1883 w Stanisławowie, zm. 17 października 1961 w Krakowie”",
+     "fix": "Daty patrona we wszystkich językach: „1883 – 1961” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliana_tuwima",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: poeta i pisarz 1894–1953, zgodnie z panelem i przekładami; brak aktu pokazany jako name_only."
+  },
+  {
+   "ref": "streets:juliana_ursyna_niemcewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: dramaturg, powieściopisarz, poeta i historyk 1758–1841; role i daty powtórzone wiernie w trzech językach."
+  },
+  {
+   "ref": "streets:julii_nenko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 poz. 94 zmienia ul. Pastkowskiego na Julii Nenko; brak biogramu przyznany wprost, nic nie dopisano."
+  },
+  {
+   "ref": "streets:juliusza_kadena_bandrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 poz. 4 zmienia ul. I Armii Wojska Polskiego na Juliusza Kadena Bandrowskiego; pisarz 1885–1944 z W1 zgodny."
+  },
+  {
+   "ref": "streets:juliusza_kleinera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: historyk literatury polskiej 1886–1957 zgodny z tekstem i przekładami; w polu dat patrona zbędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1886 – ok. 1957”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 24 kwietnia 1886 we Lwowie, zm. 23 marca 1957 w Krakowie”",
+     "fix": "Daty patrona we wszystkich językach: „1886 – 1957” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliusza_kossaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Nowy Świat): Laternowie, Latarnia, jurydyka Wygoda, plac z początku XIX w. („prawdopodobnie” zachowane) i nazwa z 1899 r. od dworku; EN/DE pełne."
+  },
+  {
+   "ref": "streets:juliusza_lea",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1: Kościelna, Królewska 1912, Lea 1925, Dzierżyńskiego 1952 z odcinkiem Granicznej, Lea 1990, zgodnie z panelem; rok urodzenia patrona porównany z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Rok urodzenia 1862 podano jako pewny, choć źródła się różnią, a dokładna data z W1 wskazuje 1861; panel nie sygnalizuje rozbieżności (przy Dunajewskim i Żuławskim w takiej sytuacji przyjęto pełną datę z W).",
+     "evidence": "M1: „JULIUSZ LEO (1862-1918)”; W1: „ur. 15 września 1861 w Stebniku, zm. 21 lutego 1918 w Krakowie”",
+     "fix": "Daty patrona 1861 – 1918 z odsyłaczem do W1. PL: „Nazwa pochodzi od Juliusza Lea (1861–1918; w części źródeł rok urodzenia 1862), ekonomisty, …” EN: “The name comes from Juliusz Leo (1861–1918; some sources give 1862 as his year of birth), an economist, …” DE: „Der Name geht auf Juliusz Leo (1861–1918; in manchen Quellen Geburtsjahr 1862) zurück, Ökonom, …“ Dalszy tekst bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:juliusza_osterwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: aktor i reżyser teatralny 1885–1947 zgodny z tekstem i przekładami; w polu dat patrona zbędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1885 – 1947”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+     "evidence": "W1: „ur. 23 czerwca 1885 w Krakowie, zm. 10 maja 1947 w Warszawie”",
+     "fix": "Daty patrona we wszystkich językach: „1885 – 1947” (PL bez „ok.”, EN bez “c.”, DE bez „um“); usunąć birth_circa/death_circa."
+    }
+   ]
+  },
+  {
+   "ref": "streets:slowackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 o alei (nie o ulicy z X1): Wałowa, J. Kilińskiego 1890, obecna nazwa 1912; błędny rok 1949 z M1 słusznie zastąpiono 1849, akt z 2000 r. pokazany jako korekta przebiegu."
+  },
+  {
+   "ref": "streets:junacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie przymiotnika „junacki” jako dzielny, odważny, valiant/tapfer poprawne."
+  },
+  {
+   "ref": "streets:jurajska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała X/102/94 nadaje nazwę bez motywu; tekst zostawia otwarte, czy chodzi o okres geologiczny, czy o krainę, tak samo w EN/DE."
+  },
+  {
+   "ref": "streets:juranda_ze_spychowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o powieści „Krzyżacy” nie wymienia tej postaci we fragmencie; brak przypisania to świadoma niewiadoma, przekłady ją zachowują."
+  },
+  {
+   "ref": "streets:jurka_bitschana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 14 VI 1991 nadała nazwę w miejsce J. Fąfary jako „Jurka Biczana”, a CXII/744/94 poprawiła tylko pisownię; tekst to oddaje, nagłówek nie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” wskazuje rok korekty pisowni, choć nazwę nadano w 1991 r., co mówi sam tekst („Nadano ją w 1991 r.”).",
+     "evidence": "B1: „ul. J. Fąfary - na ul. Jurka Biczana” (1991-06-14); B2: „następujące zmiany w pisowni nazw ulic: 28. „ul. Jurka Biczana” […] zmienia się na „ul. Jurka Bitschana””",
+     "fix": "year = 1991, nagłówek „Nazwa z 1991 r.”; zdarzenie z 13 maja 1994 pozostawić jako zmianę pisowni."
+    }
+   ]
+  },
+  {
+   "ref": "streets:justowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Wolę Justowską jako dawną wieś i dzisiejszy obszar Krakowa; pochodzenie nazwy tylko z brzmienia, bez przypisania ulicy Decjuszowi."
+  },
+  {
+   "ref": "streets:jutrzenka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie słowa „jutrzenka” jako poranna zorza, Dawn/Morgenröte poprawne."
+  },
+  {
+   "ref": "streets:jutrzynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "not_applicable",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; podstawa „jutrzyn-” niejasna, więc nieustalone pochodzenie jest uczciwym wynikiem i nic nie dopisano."
+  }
+ ]
+}

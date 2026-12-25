@@ -1,0 +1,110 @@
+{
+ "batch": "N051",
+ "items": [
+  {
+   "ref": "streets:wolska",
+   "reason": "Nie ustalono, o którą Wolę chodzi, więc temat „Miejsce w Krakowie” był domysłem; niepewność dopisano do tekstu.",
+   "fixed": {
+    "ref": "streets:wolska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Wola; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name is derived from the place name Wola; it has not been established which locality is meant.",
+      "de": "Der Name ist vom Ortsnamen Wola abgeleitet; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wola",
+     "de": "Wola"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "ambiguous_place"
+    ],
+    "note": "X1 i X2 w monografii dotyczą dawnej nazwy innych ulic; nie użyto."
+   }
+  },
+  {
+   "ref": "streets:szymborskiej",
+   "reason": "Uchwała B1 nadaje parkowi nazwę, a W2 daje biogram patronki; podstawa document, dodano zdarzenie, daty i rolę.",
+   "fixed": {
+    "ref": "streets:szymborskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wisława Szymborska",
+       "birth": 1923,
+       "death": 2012,
+       "wiki": "W2",
+       "role": {
+        "pl": "polska poetka, eseistka i tłumaczka, laureatka Nagrody Nobla w dziedzinie literatury",
+        "en": "Polish poet, essayist and translator, winner of the Nobel Prize in Literature",
+        "de": "polnische Dichterin, Essayistin und Übersetzerin, Trägerin des Nobelpreises für Literatur"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Wisława Maria Szymborska-Włodek (ur. 2 lipca 1923 w Prowencie, obecnie część Kórnika, zm. 1 lutego 2012 w Krakowie) – polska poetka, eseistka, krytyczka, tłumaczka, felietonistka; laureatka Nagrody Nobla w dziedzinie literatury (1996)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nadaje się nazwę Park im. Wisławy Szymborskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano parkowi uchwałą Rady Miasta Krakowa z 28 czerwca 2023 r. Upamiętnia Wisławę Szymborską (1923–2012), poetkę, eseistkę i tłumaczkę, laureatkę Nagrody Nobla w dziedzinie literatury z 1996 r. Od 1929 r. mieszkała ona w Krakowie, gdzie w 1945 r. debiutowała na łamach „Dziennika Polskiego”.",
+      "en": "The park was given its name by a resolution of the Kraków City Council of 28 June 2023. It commemorates Wisława Szymborska (1923–2012), a poet, essayist and translator who won the 1996 Nobel Prize in Literature. She lived in Kraków from 1929 and made her debut there in 1945 in the newspaper “Dziennik Polski”.",
+      "de": "Der Park erhielt seinen Namen durch einen Beschluss des Krakauer Stadtrats vom 28. Juni 2023. Der Name erinnert an Wisława Szymborska (1923–2012), Dichterin, Essayistin und Übersetzerin, die 1996 den Nobelpreis für Literatur erhielt. Sie lebte seit 1929 in Krakau, wo sie 1945 in der Zeitung „Dziennik Polski“ debütierte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nadaje się nazwę Park im. Wisławy Szymborskiej"
+      },
+      {
+       "id": "W2",
+       "quote": "Od 1929 Wisława Szymborska mieszkała w Krakowie, gdzie debiutowała w 1945 na łamach „Dziennika Polskiego” wierszem Szukam słowa."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park im. Wisławy Szymborskiej",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/3060/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto w rejonie ul. Dolnych Młynów, ul. Rajskiej i ul. Karmelickiej, w sąsiedztwie Wojewódzkiej Biblioteki Publicznej w Krakowie z adresem przy ul. Rajskiej 1, zwanemu dalej Parkiem, nadaje się nazwę Park im. Wisławy Szymborskiej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obiekt to park; B1 dotyczy tego samego parku (ul. Dolnych Młynów, Rajska, Karmelicka), co potwierdza W1."
+   }
+  }
+ ]
+}

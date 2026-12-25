@@ -1,0 +1,682 @@
+{
+ "batch": "S08-AUDIT-B003",
+ "objects": [
+  {
+   "ref": "streets:augustyna_kordeckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano M1 z panelem: rok 1912, „prawdopodobnie” przy Skałce, zasypanie Starej Wisły i lata 90. XIX w. zgodne; błędne jest tylko „ok.” przy dacie śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel patrona podaje „1603 – ok. 1673”, choć data śmierci jest pewna, a tekst obok ma „(1603–1673)”. Przyczyna: wyrażenie regularne `ca` w scripts/curation2/release_projection.py (`(ok\\.|około|ca\\.?|…)\\s*ROK`) nie ma granicy słowa i trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "M1: „KORDECKI (1603-1673)”; W1: „zm. 20 marca 1673 w Wieruszowie”",
+     "fix": "PL: „1603 – 1673”; EN: “1603 – 1673”; DE: „1603 – 1673“ (death_circa = false; we wzorcu użyć `\\bca\\.?`)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:autostrada_ms_agh",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst tylko rozkłada nazwę na „autostrada” i skrót „MS AGH”, którego uczciwie nie rozwija, a EN i DE mówią to samo."
+  },
+  {
+   "ref": "streets:azaliowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17 VII 1996, § 3 pkt 2) dotyczy Azaliowej przy Maciejkowej w Dz. IV; azalia jako krzew ozdobny zgodna z W1. Etykieta z pakietu „bez dokumentu nadania” przeczyła temu aktowi, ale w bieżącym js/i18n.js jest już zmieniona na „Odczytane z samej nazwy”."
+  },
+  {
+   "ref": "streets:b3",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; panel uczciwie podaje pochodzenie oznaczenia B3 jako nieustalone i ostrzega o fragmencie przy granicy miasta."
+  },
+  {
+   "ref": "streets:babiego_lata",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Definicja „jesienny okres słonecznej i ciepłej pogody” pochodzi wprost z W1; Indian summer / Altweibersommer to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:babinicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 12 V 1999 potwierdza nadanie nazwy ulicy bezimiennej; W1 o Kmicicu nie zawiera nazwiska Babinicz, więc zdanie „nie ustalono, do kogo się odnosi” jest uczciwe."
+  },
+  {
+   "ref": "streets:bagatela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „drobiazg, rzecz błaha” to samo znaczenie słowa bagatela, oddane w EN (trifle) i DE (Kleinigkeit)."
+  },
+  {
+   "ref": "streets:bagienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do znaczenia przymiotnika „bagienny” i nie twierdzi nic o terenie; boggy/sumpfig poprawne."
+  },
+  {
+   "ref": "streets:bagrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis „bagrów” jako zalanego wyrobiska piaskowni lub żwirowni zgodny z W1; nie dopisano związku z konkretnym zalewem w Krakowie, bo dowód go nie podaje."
+  },
+  {
+   "ref": "streets:bajeczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: początek lat 60. XX w., nazwa w 1965 r. (nie z daty źródła W 1966), sąsiednie Skrzatów i Żółtej Ciżemki – zgodne; akt z 2000 r. ustala tylko przebieg i nie został pokazany jako nadanie."
+  },
+  {
+   "ref": "streets:bakalarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 7 I 2004 nadaje nazwę Bakałarzy w Dz. V; wyjaśnienie „niższy stopień naukowy, bakalaureat” zgodne z W1, w EN i DE bez zmiany sensu."
+  },
+  {
+   "ref": "streets:balanowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 12 VII 2000 potwierdza nadanie w Dz. VIII; żaden dowód nie wyjaśnia słowa Balanówka, a hasła W1 o Skotnikach słusznie nie użyto."
+  },
+  {
+   "ref": "streets:balicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Balice „na zachód od Krakowa” zgodne z W1, a W2 potwierdza przebieg ulicy w kierunku Balic; EN „village” i DE „Dorf” wynikają z W1."
+  },
+  {
+   "ref": "streets:barbary",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca z wieloma świętymi Barbarami; panel podaje tylko imię żeńskie i brak ustalenia osoby, bez źródła W."
+  },
+  {
+   "ref": "streets:barbary_radziwillowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22 IV 1998 (os. Jagiellońskie) i W1: druga żona Zygmunta II Augusta, zm. 1551 – zgodne; rozbieżny rok urodzenia 1520–1523 słusznie pominięto."
+  },
+  {
+   "ref": "streets:bardosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 opisuje operę „Krakowiacy i Górale”, ale w dowodzie nie pada imię Bardos, więc „pochodzenie nieustalone” jest zgodne z zasadami."
+  },
+  {
+   "ref": "streets:barska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 sprawdzono rok 1912, walki konfederatów 1768–1772, powstanie 1849–1855 i odcinek Podgórska; zachowano zastrzeżenie „przynajmniej w początkowej części”, także w EN i DE."
+  },
+  {
+   "ref": "streets:bartnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Dawna forma pszczelarstwa leśnego” to definicja bartnictwa z W1; forest beekeeping / Waldbienenzucht wierne."
+  },
+  {
+   "ref": "streets:bartnikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 definiuje pszczelarza/bartnika jako pracującego „w pasiece lub barci”, tak samo jak tekst; barcie oddano jako tree hives i Bienenstöcke in Baumhöhlen."
+  },
+  {
+   "ref": "streets:bartosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgodne: nadanie 1890, regulacje 1871 i 1883, zastrzeżenie o Wysokiej, biogram Głowackiego; „ok.” należy się tylko rokowi urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel patrona podaje „ok. 1758 – ok. 1794”, choć rok śmierci jest pewny, a tekst obok ma „(ok. 1758–1794)”. Przyczyna: wyrażenie regularne `ca` w scripts/curation2/release_projection.py (`(ok\\.|około|ca\\.?|…)\\s*ROK`) nie ma granicy słowa i trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "M1: „(ok. 1758-1794)”; W1: „zm. 9 czerwca 1794 w Kielcach”",
+     "fix": "PL: „ok. 1758 – 1794”; EN: “c. 1758 – 1794”; DE: „um 1758 – 1794“ (death_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bartosza_glowackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza rok 1912, drogę za c.k. Szkołą Kadecką i odsyła po biogram do hasła Bartosza; rozbieżność dotyczy pewności roku urodzenia i odsyłacza do Wikipedii.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel patrona podaje „1758 – 1794” jako datę pewną, choć tekst tej samej karty ma „ok. 1758–1794”, a encja nosi flagę circa_life_dates.",
+     "evidence": "M1: „biogram por. Bartosza, ulica”; hasło Bartosza (M1 w streets:bartosza): „(ok. 1758-1794)”",
+     "fix": "PL: „ok. 1758 – 1794”; EN: “c. 1758 – 1794”; DE: „um 1758 – 1794“ (birth_circa = true)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Źródło „Wikipedia: Bartosz Głowacki” to strona ujednoznaczniająca (chłop, akordeonista, pociąg pancerny), a nie biogram patrona; na karcie brak też odsyłacza do biogramu.",
+     "evidence": "W2 [DISAMB]: „polski akordeonista Bartosz Głowacki – polski pociąg pancerny”",
+     "fix": "Zastąpić źródłem „Wikipedia: Wojciech Bartos Głowacki” (W1 w streets:bartosza) i podpiąć je jako „Biogram w Wikipedii”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bartlomieja_groickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Śmierć w 1605 r., mieszczanin krakowski, znawca i tłumacz praw – zgodne z W1; niepewny rok urodzenia 1519/1534 słusznie pominięto, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:barwna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko znaczenie „kolorowa, pełna barw”, EN colourful i DE farbenfroh/bunt odpowiadają."
+  },
+  {
+   "ref": "streets:barycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Barycz jako dawna wieś i dziś obszar w Dz. X Swoszowice zgodna z W1; położenie ulicy w tej samej dzielnicy wspiera odczytanie."
+  },
+  {
+   "ref": "streets:bastionowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8 V 1996 nadaje nazwę Bastionowa w Dz. X; tekst wyjaśnia jedynie słowo „bastion” i nie wiąże ulicy z konkretnym fortem z W1."
+  },
+  {
+   "ref": "streets:basztowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z pełnym M1 (D005.json) zgodne: baszty Stolarska, Ciesielska, Pasamoników, Podwale/Wałowa, trzy nazwy odcinków i przeniesienie nazwy w 1881 r.; usterkę ma tylko jedno zdanie DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalne, trudne do zrozumienia zdanie DE: „Ihre der späteren ähnliche Gestalt erhielt sie nach dem Abriss der Mauern und der Anlage der Planty.”",
+     "evidence": "M1: „Ulica w postaci zbliżonej do dzisiejszej ukształtowała się po zniesieniu na początku XIX w. murów miejskich i założeniu plant”",
+     "fix": "PL (bez zmian): „Kształt zbliżony do późniejszego uzyskała po zniesieniu murów i założeniu Plant.” EN (bez zmian): “It took on a form close to its later one after the walls were demolished and the Planty park was laid out.” DE: „Eine Gestalt, die der späteren ähnelte, erhielt sie nach dem Abriss der Mauern und der Anlage der Planty.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:batalionu_parasol",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (pkt 21, os. Przy Arce, 22 IV 1998) podaje nazwę wprost; opis oddziału AK i harcerzy Szarych Szeregów zgodny z W1 w trzech językach."
+  },
+  {
+   "ref": "streets:batalionu_skala_ak",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14 VI 1991 zmienia Stefana Wolasa na Batalionu „Skała” AK; sierpień 1944 i nazwa od pseudonimu mjr. Pańczakiewicza zgodne z W1."
+  },
+  {
+   "ref": "streets:batalionu_zoska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (pkt 22, os. Niepodległości, 22 IV 1998) podaje nazwę wprost; „przede wszystkim z członków Szarych Szeregów” zgodne z W1, zdrobnienia Zośka słusznie nie tłumaczono."
+  },
+  {
+   "ref": "streets:batalionow_chlopskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Konspiracyjna organizacja zbrojna polskiego ruchu ludowego” z II wojny zgodna z W1; Peasant Battalions / Bauernbataillone poprawne."
+  },
+  {
+   "ref": "streets:dziedziniec_batorego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy zamku i nie wymienia Batorego; panel uczciwie podaje samo nazwisko bez wskazania króla."
+  },
+  {
+   "ref": "streets:batowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Batowice jako wieś w gm. Zielonki; tekst mówi tylko o nazwie miejscowości, bez nieudokumentowanej motywacji."
+  },
+  {
+   "ref": "streets:bawol",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgodne: wieś notowana od 1198, włączenie części w 1340, skojarzenie z „bawołem”, kształt po 1845 i pierwszy zapis w 1880; niepewność pochodzenia nazwy wsi zachowano."
+  },
+  {
+   "ref": "streets:baltycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od Morza Bałtyckiego oczywiste i zgodne z W1; Baltic Sea / Ostsee poprawne."
+  },
+  {
+   "ref": "streets:bazancia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Duży ptak z rodziny kurowatych” zgodne z W1; Phasianidae / Fasanenartige to właściwa rodzina."
+  },
+  {
+   "ref": "streets:bednarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bednarz jako wytwórca naczyń drewnianych zgodny z W1; cooper / Böttcher poprawne."
+  },
+  {
+   "ref": "streets:beera_meiselsa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgodne są Miedzuch, Nowa do 1881, Rabina Meiselsa 1912, Paulińska 1917 i daty 1798–1870; błędny jest nagłówek z rokiem 1878.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek karty ulicy Beera Meiselsa brzmi „Nazwa poświadczona w 1878 r.”, tymczasem w 1878 r. poświadczono nazwę Miedzuch; nazwę od Meiselsa nadano dopiero w 1912 r. Przyczyna: w release_projection.py lista `at` (name_attested) nie sprawdza zgodności subject_label z obecną nazwą, inaczej niż lista `ny`.",
+     "evidence": "M1: „Pierwotnie nazywana była ul. Miedzuch (P 1878)”; „W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)”",
+     "fix": "PL: „Nazwa z 1912 r.”; EN: “Named in 1912”; DE: „Name von 1912“ (year = 1912, bez earliest_attestation_year = 1878; wpis „1878 · Poświadczenie nazwy: Miedzuch” zostaje w Dziejach nazwy)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:belwederczykow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 27 IX 1995 nadaje nazwę w Dz. IV; atak na Belweder 29 XI 1830 i Sprzysiężenie Wysockiego zgodne z W1; w PL błędna wielka litera.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Nazwa członków grupy zapisana w środku zdania wielką literą: „Nazwa odnosi się do Belwederczyków”; po polsku to nazwa pospolita, pisana małą.",
+     "evidence": "W1: „W skład oddziału belwederczyków według planów miało wchodzić od 30 do 50 osób”",
+     "fix": "PL: „Nazwa odnosi się do belwederczyków, grupy spiskowców ze Sprzysiężenia Wysockiego, która 29 listopada 1830 r. zaatakowała Belweder, rozpoczynając powstanie listopadowe. Nadano ją w 1995 r. ulicy dotąd bezimiennej.” EN i DE: bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:benedykta_cesarza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22 IV 1998 podaje pełną nazwę w Dz. IX; dowody nie mówią, kim był Benedykt Cesarz, a panel oznacza go tylko jako prawdopodobnego patrona, bez biogramu i dat."
+  },
+  {
+   "ref": "streets:benedykta_dybowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Biogram (1833–1930, przyrodnik, podróżnik, lekarz) zgodny z W1; B1 jest korektą pisowni nazwy ogłoszonej już w 1977 r., czego karta nie oddaje.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” (EN “Named in 1994”) przedstawia korektę pisowni jako nadanie nazwy; ulica nosiła ją, z błędem w nazwisku, co najmniej od 1977 r.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 6. „ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego””",
+     "fix": "PL: „Data nadania nieustalona”; EN i DE: istniejący odpowiednik naming_date_unknown (year = null). Akt z 13 maja 1994 zostaje w Dziejach nazwy."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst pomija jedyną wskazówkę o wieku nazwy: błędna forma była ogłoszona już w 1977 r. (brak we wszystkich trzech językach).",
+     "evidence": "B1: „„ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r.”",
+     "fix": "PL: „Nazwa odnosi się do Benedykta Dybowskiego (1833–1930), polskiego przyrodnika, podróżnika i lekarza. Uchwałą Rady Miasta z 1994 r. poprawiono pisownię nazwy ulicy z „Dybońskiego”, ogłoszonej w dzienniku urzędowym z 1977 r., na „Dybowskiego”.” EN: “The name refers to Benedykt Dybowski (1833–1930), a Polish naturalist, traveller and physician. A City Council resolution of 1994 corrected the spelling of the street name from “Dybońskiego”, as published in the official gazette of 1977, to “Dybowskiego”.” DE: „Der Name bezieht sich auf Benedykt Dybowski (1833–1930), einen polnischen Naturforscher, Reisenden und Arzt. Ein Beschluss des Stadtrats von 1994 korrigierte die Schreibweise des Straßennamens von „Dybońskiego“, wie sie 1977 im Amtsblatt veröffentlicht worden war, zu „Dybowskiego“.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:benedyktynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do Tureckiej, która według hasła w D076 leży w Ludwinowie i nosiła tę nazwę od 1912 r., więc to inna ulica i słusznie jej nie użyto; odczytanie od zakonu benedyktynów poprawne."
+  },
+  {
+   "ref": "streets:berberysowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Berberys jako kolczasty krzew ozdobny zgodny z W1 („cierniste pędy”, „rośliny ozdobne”); barberry / Berberitze poprawne."
+  },
+  {
+   "ref": "streets:berdyczowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14 VI 1991 zmienia Herynga na Berdyczowską; Berdyczów na Ukrainie zgodny z W1, egzonimy Berdychiv / Berditschew właściwe."
+  },
+  {
+   "ref": "streets:berka_joselewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgodne: wytyczenie w latach 80. XIX w., nazwa 1890, daty 1764–1809 i dowództwo pułku; wariant urodzenia 1765 podaje tylko W1."
+  },
+  {
+   "ref": "streets:bernarda_wapowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1450–1535 i role kanonika, historyka i kartografa zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:bernardynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgodne: klasztor 1453, przełom lat 20. i 30. XIX w., aleja topolowa, pierwszy zapis 1880; daty 1825 i ok. 1847 z W1 słusznie nie wyparły monografii."
+  },
+  {
+   "ref": "streets:beskidzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Beskidy jako grupa pasm w Karpatach zgodne z W1; Beskids / Beskiden poprawne."
+  },
+  {
+   "ref": "streets:betlejemska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 17 VII 1996 nadaje nazwę w Dz. XVII; Betlejem w Palestynie jako miejsce narodzin Jezusa zgodne z W1, lokalnych imienników z W2 słusznie nie użyto."
+  },
+  {
+   "ref": "streets:betonowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca „Nowa Huta”, bez związku ze słowem beton, i nie została przytoczona; samo odczytanie słowa poprawne."
+  },
+  {
+   "ref": "streets:biala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 dotyczy ulicy Biała Droga w Dębnikach, a obiekt leży w Dz. IV; hasło słusznie odrzucono i podano tylko znaczenie przymiotnika."
+  }
+ ]
+}

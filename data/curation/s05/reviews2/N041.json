@@ -1,0 +1,360 @@
+{
+ "batch": "N041",
+ "items": [
+  {
+   "ref": "streets:rzepichy",
+   "reason": "Tekst wskazuje jednoznacznie Rzepichę (jedyny kandydat W), a patronat był „unknown”; DE miało błędną apozycję („Stammvater” w mianowniku), EN niejasne odniesienie.",
+   "fixed": {
+    "ref": "streets:rzepichy",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Rzepicha",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "żona Piasta, protoplasty dynastii Piastów, matka Siemowita",
+        "en": "wife of Piast, the progenitor of the Piast dynasty, and mother of Siemowit",
+        "de": "Frau des Piast, des Stammvaters der Piastendynastie, und Mutter Siemowits"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Rzepicha (Rzepka) – wzmiankowana w Kronice Galla Anonima żona Piasta, protoplasty dynastii Piastów, i matka Siemowita."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Rzepichy (Rzepki), żony Piasta, protoplasty dynastii Piastów, i matki Siemowita. Samo imię pochodzi od rzepy i ma formę zdrobniałą.",
+      "en": "The name refers to Rzepicha (Rzepka), the mother of Siemowit and wife of Piast, the progenitor of the Piast dynasty. The personal name itself derives from “rzepa” (turnip) and has a diminutive form.",
+      "de": "Der Name bezieht sich auf Rzepicha (Rzepka), die Mutter Siemowits und Frau des Piast, des Stammvaters der Piastendynastie. Der Personenname selbst ist von „rzepa“ (Rübe) abgeleitet und hat eine Verkleinerungsform."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Rzepicha (Rzepka) – wzmiankowana w Kronice Galla Anonima żona Piasta, protoplasty dynastii Piastów, i matka Siemowita."
+      },
+      {
+       "id": "W1",
+       "quote": "Samo imię ma formę zdrobniałą i pochodzi od rzepy z przyrostkiem pomniejszającym."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dokumentu o nadaniu nazwy; W nie podaje dat życia."
+   }
+  },
+  {
+   "ref": "streets:raczna",
+   "reason": "Pochodzenie od miejscowości Rączna nie ma oparcia w dowodach (brak jakiegokolwiek), a słowo nie jest przejrzyste: etymologia „none”.",
+   "fixed": {
+    "ref": "streets:raczna",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "origin_unclear"
+    ],
+    "note": "Brak dowodów; miejscowość o tej nazwie nie jest w nich wymieniona."
+   }
+  },
+  {
+   "ref": "streets:rzacka",
+   "reason": "DE: błędny przypadek apozycji po „von”; brak literal dla przymiotnika od nazwy miejsca.",
+   "fixed": {
+    "ref": "streets:rzacka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Rżąka, dziś obszaru Krakowa.",
+      "en": "The name is derived from Rżąka, today an area of Kraków.",
+      "de": "Der Name ist von Rżąka abgeleitet, heute einem Gebiet von Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Rżąka – obszar Krakowa, wchodzi w skład Dzielnicy XII Bieżanów-Prokocim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rżąka",
+     "de": "Rżąka"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:sanocka",
+   "reason": "Sanok nie jest miejscem lokalnym (kategoria remote_place); brak literal dla przymiotnika od nazwy miasta.",
+   "fixed": {
+    "ref": "streets:sanocka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miasta Sanok.",
+      "en": "The name is derived from the name of the town of Sanok.",
+      "de": "Der Name stammt vom Namen der Stadt Sanok."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sanok",
+     "de": "Sanok"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:saperow",
+   "reason": "DE cytowało polski wyraz jako „Saper” wielką literą; ujednolicono opis znaczenia w trzech językach.",
+   "fixed": {
+    "ref": "streets:saperow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „saper” (żołnierz wojsk inżynieryjnych).",
+      "en": "The name is derived from the noun “saper” (a sapper, a soldier of the military engineers).",
+      "de": "Der Name ist vom Substantiv „saper“ (Pionier, Soldat der Pioniertruppe) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sappers",
+     "de": "Pioniere"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:sarmacka",
+   "reason": "Przymiotnik „sarmacki” odnosi się także do Sarmatów, nie tylko do sarmatyzmu: podano oba odczytania.",
+   "fixed": {
+    "ref": "streets:sarmacka",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „sarmacki”, odnoszącego się do Sarmatów lub do sarmatyzmu.",
+      "en": "The name is derived from the adjective “sarmacki” (Sarmatian), referring to the Sarmatians or to Sarmatism.",
+      "de": "Der Name ist vom Adjektiv „sarmacki“ (sarmatisch) abgeleitet, das sich auf die Sarmaten oder auf den Sarmatismus bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sarmatian",
+     "de": "Sarmatisch"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:sarnie_uroczysko",
+   "reason": "Błędne znaczenie: sarna to nie „dziki jeleń”, a uroczysko to nie „nazwa” miejsca, lecz wyodrębnione miejsce w terenie.",
+   "fixed": {
+    "ref": "streets:sarnie_uroczysko",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „sarni” (od „sarna”, ssak z rodziny jeleniowatych) i rzeczownika „uroczysko” (wyodrębnione, odludne miejsce, zwykle w lesie).",
+      "en": "The name combines the adjective “sarni” (from “sarna”, roe deer) with the noun “uroczysko” (a distinct, secluded spot, usually in a forest).",
+      "de": "Der Name verbindet das Adjektiv „sarni“ (von „sarna“, Reh) mit dem Substantiv „uroczysko“ (ein abgegrenzter, abgelegener Ort, meist im Wald)."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:sewera",
+   "reason": "Nazwę można uczciwie odczytać językowo (miano Sewer) i podać znaną zbieżność z pseudonimem, bez rozstrzygania patrona.",
+   "fixed": {
+    "ref": "streets:sewera",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od miana Sewer. To imię męskie, a zarazem pseudonim Ignacego Maciejowskiego, polskiego powieściopisarza i nowelisty; nie ustalono, do kogo odnosi się nazwa ulicy.",
+      "en": "The name is formed from “Sewer”. This is a male given name and also the pseudonym of Ignacy Maciejowski, a Polish novelist and short-story writer; it has not been established to whom the street name refers.",
+      "de": "Der Name ist von „Sewer“ gebildet. Dies ist ein männlicher Vorname und zugleich das Pseudonym von Ignacy Maciejowski, einem polnischen Romanautor und Novellisten; es ist nicht geklärt, auf wen sich der Straßenname bezieht."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Ignacy Maciejowski, ps. „Sewer”, „Gryf” (ur. 27 lipca 1835 w Kobiernikach, zm. 22 września 1901 w Krakowie) – polski powieściopisarz i nowelista"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "pseudonym_only"
+    ],
+    "note": "Zbieżność z pseudonimem w W1; brak dokumentu o patronie."
+   }
+  },
+  {
+   "ref": "streets:seweryna_udzieli",
+   "reason": "Dowód (strona ujednoznaczniająca) wymienia dwie osoby, więc patronat nie może być „person”.",
+   "fixed": {
+    "ref": "streets:seweryna_udzieli",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Seweryn Udziela; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person called Seweryn Udziela; it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Seweryn Udziela; es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "W1 wymienia Seweryna Udzielę (etnografa) i Stefana Seweryna Udzielę, bez dat; nie wybrano kandydata."
+   }
+  },
+  {
+   "ref": "streets:siarczanogorska",
+   "reason": "Istnienie wzniesienia o tej nazwie nie wynika z żadnego dowodu; zostawiono samo odczytanie językowe.",
+   "fixed": {
+    "ref": "streets:siarczanogorska",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „siarczana góra” („siarczany”: zawierający siarkę, związany z siarką).",
+      "en": "The name is formed from the phrase “siarczana góra” (sulphur hill; “siarczany” means containing or relating to sulphur).",
+      "de": "Der Name ist aus dem Ausdruck „siarczana góra“ (Schwefelberg) gebildet; „siarczany“ bedeutet schwefelhaltig, den Schwefel betreffend."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sulphur Hill",
+     "de": "Schwefelberg"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:sidzinska",
+   "reason": "Brak literal dla przymiotnika od nazwy miejsca.",
+   "fixed": {
+    "ref": "streets:sidzinska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Sidzina, obszaru Krakowa.",
+      "en": "The name is derived from Sidzina, an area of Kraków.",
+      "de": "Der Name stammt von Sidzina, einem Gebiet in Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Sidzina – obszar Krakowa wchodzący w skład Dzielnicy VIII Dębniki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sidzina",
+     "de": "Sidzina"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  }
+ ]
+}

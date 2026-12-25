@@ -1,0 +1,152 @@
+{
+ "batch": "N009",
+ "items": [
+  {
+   "ref": "streets:droznicka",
+   "reason": "Przy nieustalonym pochodzeniu nie można twierdzić, że nazwa nikogo nie upamiętnia; patronage = unknown/none.",
+   "fixed": {
+    "ref": "streets:droznicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "etymology_unknown"
+    ],
+    "note": "Brak dowodu pochodzenia nazwy; stary opis niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:drozyska",
+   "reason": "Przy nieustalonym pochodzeniu nie można twierdzić, że nazwa nikogo nie upamiętnia (W1 dotyczy tylko Pleszowa); patronage = unknown/none.",
+   "fixed": {
+    "ref": "streets:drozyska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "etymology_unknown"
+    ],
+    "note": "Brak dowodu pochodzenia nazwy; stary opis niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:dziekanowicka",
+   "reason": "Żaden dowód nie umieszcza Dziekanowic w Krakowie; kategorię zmieniono na „Miejscowość lub region”.",
+   "fixed": {
+    "ref": "streets:dziekanowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy „Dziekanowice” (zapewne miejscowości).",
+      "en": "The name is derived from the name “Dziekanowice” (probably a settlement).",
+      "de": "Der Name ist vom Namen „Dziekanowice“ (vermutlich einer Ortschaft) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Dziekanowice",
+     "de": "Dziekanowice"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:debnicki",
+   "reason": "Dopisane hasło M1 podaje dzieje nazwy; opis i zdarzenia oparto na nim, a informację o dawnej wsi na W1.",
+   "fixed": {
+    "ref": "streets:debnicki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Dębnik, dawnej wsi, której plac był głównym placem. Ukształtował się pod koniec XIX lub na początku XX w. i pierwotnie nazywano go nieoficjalnie Placem Dębnickim. Nazwę zmieniono na Rynek Dębnicki w 1912 r., po włączeniu Dębnik do Krakowa.",
+      "en": "The name comes from Dębniki, a former village whose main square this was. The square took shape at the end of the 19th or the beginning of the 20th century and was at first unofficially called Plac Dębnicki. The name was changed to Rynek Dębnicki in 1912, after Dębniki had been incorporated into Kraków.",
+      "de": "Der Name leitet sich von Dębniki ab, einem ehemaligen Dorf, dessen Hauptplatz dies war. Der Platz entstand Ende des 19. oder Anfang des 20. Jahrhunderts und wurde zunächst inoffiziell Plac Dębnicki genannt. 1912, nach der Eingemeindung von Dębniki nach Krakau, wurde der Name in Rynek Dębnicki geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był nieoficjalnie Placem Dębnickim; nazwę tę zmieniono na Rynek Dębnicki w r. 1912 (DRK 1912), po włączeniu Dębnik do Krakowa."
+      },
+      {
+       "id": "M1",
+       "quote": "Ukształtował się pod koniec XIX lub na początku XX w."
+      },
+      {
+       "id": "W1",
+       "quote": "Rynek Dębnicki – główny plac dawnej wsi Dębniki stanowiącej obecnie część Krakowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Rynek Dębnicki",
+      "precision": "range",
+      "start": 1890,
+      "end": 1910,
+      "original_label": "pod koniec XIX lub na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ukształtował się pod koniec XIX lub na początku XX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Dębnicki",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912 (DRK 1912)",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był nieoficjalnie Placem Dębnickim; nazwę tę zmieniono na Rynek Dębnicki w r. 1912 (DRK 1912), po włączeniu Dębnik do Krakowa."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nieoficjalna nazwa Plac Dębnicki nie ma w dowodach daty, więc jest tylko w tekście."
+   }
+  }
+ ]
+}

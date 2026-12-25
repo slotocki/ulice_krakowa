@@ -1,0 +1,575 @@
+{
+ "batch": "L007",
+ "items": [
+  {
+   "ref": "landmarks:os_kliny_zacisze",
+   "decision": "corrected",
+   "reason": "„Kliny” potraktowano jak zwykły rzeczownik (klin), choć osiedle leży w dzielnicy X, gdzie W1 poświadcza obszar Kliny Borkowskie, więc to nazwa miejscowa; kategoria local_place, nie quality.",
+   "fixed": {
+    "ref": "landmarks:os_kliny_zacisze",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z nazwy miejscowej Kliny, zapewne od obszaru Kliny Borkowskie, i rzeczownika „zacisze” (ustronne, spokojne miejsce).",
+      "en": "The name combines the place name Kliny, probably from the area of Kliny Borkowskie, with the noun “zacisze” (a secluded, quiet spot).",
+      "de": "Der Name verbindet den Ortsnamen Kliny, der sich wahrscheinlich auf das Gebiet Kliny Borkowskie bezieht, mit dem Substantiv „zacisze“ (ein abgeschiedener, ruhiger Ort)."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Kliny Borkowskie – obszar Krakowa wchodzący w skład Dzielnicy X Swoszowice"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "no_document_for_object"
+    ],
+    "note": "Hasło M („Zacisze, ulica”, Kleparz) dotyczy innej ulicy, nie osiedla w dzielnicy X; odsyłacz X1 wskazuje na ul. Pawia. Brak dokumentu nadania nazwy osiedlu."
+   }
+  },
+  {
+   "ref": "landmarks:os_cegielniana",
+   "decision": "corrected",
+   "reason": "Tekst pomijał podane w W2 lata budowy osiedla (1974–1975); pochodzenie nazwy, literal i zdarzenie poprawne.",
+   "fixed": {
+    "ref": "landmarks:os_cegielniana",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „cegielnia” (zakład produkujący cegłę). Osiedle powstało w latach 1974–1975.",
+      "en": "The name is derived from the noun “cegielnia” (a brickworks). The estate was built in 1974–1975.",
+      "de": "Der Name ist vom Substantiv „cegielnia“ (Ziegelei) abgeleitet. Die Siedlung entstand in den Jahren 1974–1975."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle powstało w latach 1974–1975 według projektu sporządzonego przez H. Malinowską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Brickworks",
+     "de": "Ziegelei"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Cegielniana",
+      "precision": "range",
+      "start": 1974,
+      "end": 1975,
+      "original_label": "Osiedle powstało w latach 1974–1975",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle powstało w latach 1974–1975 według projektu sporządzonego przez H. Malinowską w technologii wielkopłytowej."
+      }
+     }
+    ],
+    "flags": [
+     "no_document_for_naming"
+    ],
+    "note": "Nazwa wyprowadzona z brzmienia; dokumentu nadania w partii brak. Strona ujednoznaczniająca (W1) pominięta."
+   }
+  },
+  {
+   "ref": "landmarks:os_zaulek_jugowicki",
+   "decision": "corrected",
+   "reason": "Tekst pomijał nadanie nazwy w 2002 r., podawał położenie bez cytatu aktu, a EN/DE zawierały fakt (strona północna), którego nie było w PL; związek z ul. Jugowicką jest wnioskiem i wymaga „zapewne”.",
+   "fixed": {
+    "ref": "landmarks:os_zaulek_jugowicki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z rzeczownika „zaułek” (wąska, boczna uliczka) i przymiotnika „jugowicki”, zapewne od ul. Jugowickiej, po której północnej stronie leży osiedle. Uchwałą Rady Miasta z 2002 r. nadano ją osiedlu domów jednorodzinnych.",
+      "en": "The name combines the noun “zaułek” (a narrow side lane) with the adjective “jugowicki”, probably after Jugowicka Street, on whose north side the estate lies. The City Council gave the name to this estate of single-family houses in 2002.",
+      "de": "Der Name verbindet das Substantiv „zaułek“ (eine schmale Seitengasse) mit dem Adjektiv „jugowicki“, wahrscheinlich nach der Straße Jugowicka, an deren Nordseite die Siedlung liegt. Der Stadtrat verlieh ihn der Einfamilienhaussiedlung im Jahr 2002."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXI/1038/02 z dnia 2002-05-08, § 1: 2. Nadaję się nazwę os. Zaułek Jugowicki /wg PESEL os. Zaułek Jugowicki/ - osiedlu domków jednorodzinnych realizowanemu w Dzielnicy IX, naprzeciwko ulicy Siarczanej, po stronie północnej ul. Jugowickiej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaułek Jugowicki",
+      "precision": "day",
+      "start": "2002-05-08",
+      "end": null,
+      "original_label": "Uchwała nr CXI/1038/02 z dnia 2002-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXI/1038/02 z dnia 2002-05-08, § 1: 2. Nadaję się nazwę os. Zaułek Jugowicki /wg PESEL os. Zaułek Jugowicki/ - osiedlu domków jednorodzinnych realizowanemu w Dzielnicy IX, naprzeciwko ulicy Siarczanej, po stronie północnej ul. Jugowickiej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę osiedlu domków jednorodzinnych w Dzielnicy IX."
+   }
+  },
+  {
+   "ref": "landmarks:os_kurdwanow_nowy",
+   "decision": "corrected",
+   "reason": "Tekst nie objaśniał członu „Nowy”, a zdanie „nazwa wiąże osiedle z dawną wsią…” myliło pochodzenie nazwy z potocznym zasięgiem nazwy Kurdwanów.",
+   "fixed": {
+    "ref": "landmarks:os_kurdwanow_nowy",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy dawnej wsi Kurdwanów z dodatkiem przymiotnika „nowy”. Osiedle bywa też określane po prostu nazwą Kurdwanów, łącznie z terenem tej wsi.",
+      "en": "The name is formed from that of the former village of Kurdwanów with the adjective “nowy” (new). The estate is sometimes simply called Kurdwanów, together with the area of that village.",
+      "de": "Der Name ist aus dem Namen des ehemaligen Dorfes Kurdwanów und dem Adjektiv „nowy“ (neu) gebildet. Die Siedlung wird manchmal zusammen mit dem Gebiet dieses Dorfes einfach Kurdwanów genannt."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Niekiedy określane nazwą Kurdwanów, łącznie z terenem dawnej wsi o tej nazwie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_piaski_nowe",
+   "decision": "accepted",
+   "reason": "Ostrożny odczyt słownikowy bez twierdzeń o miejscu; W1 nie podaje ani pochodzenia nazwy, ani dat, a związek z Piaskami Wielkimi występuje tylko w niepotwierdzonym opisie."
+  },
+  {
+   "ref": "landmarks:os_wola_duchacka_wschod",
+   "decision": "corrected",
+   "reason": "Tekst podawał fakty z W1 (dawna wieś, podział obszaru) bez cytatu i pomijał jedyną istotną informację o wsi: przynależność do klasztoru kanoników regularnych Świętego Ducha.",
+   "fixed": {
+    "ref": "landmarks:os_wola_duchacka_wschod",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wola Duchacka i określenia „Wschód”, wskazującego wschodnią część tego obszaru. Wola Duchacka to dawna wieś, która była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie.",
+      "en": "The name is formed from Wola Duchacka and the word “Wschód” (east), which marks the eastern part of this area. Wola Duchacka is a former village that was owned by the monastery of the Canons Regular of the Holy Spirit in Kraków.",
+      "de": "Der Name ist aus Wola Duchacka und dem Wort „Wschód“ (Osten) gebildet, das den östlichen Teil dieses Gebiets bezeichnet. Wola Duchacka ist ein ehemaliges Dorf, das dem Kloster der Regularkanoniker vom Heiligen Geist in Krakau gehörte."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dzieli się na: Wolę Duchacką Wschód Wolę Duchacką Zachód"
+      },
+      {
+       "id": "W1",
+       "quote": "była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Wola Duchacka”) opisuje obszar nadrzędny i wymienia osiedle z nazwy; nie podaje dat jego budowy ani wprost pochodzenia przydomka „Duchacka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_wola_duchacka_zachod",
+   "decision": "corrected",
+   "reason": "Tekst podawał fakty z W1 (dawna wieś, podział obszaru) bez cytatu i pomijał jedyną istotną informację o wsi: przynależność do klasztoru kanoników regularnych Świętego Ducha.",
+   "fixed": {
+    "ref": "landmarks:os_wola_duchacka_zachod",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wola Duchacka i określenia „Zachód”, wskazującego zachodnią część tego obszaru. Wola Duchacka to dawna wieś, która była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie.",
+      "en": "The name is formed from Wola Duchacka and the word “Zachód” (west), which marks the western part of this area. Wola Duchacka is a former village that was owned by the monastery of the Canons Regular of the Holy Spirit in Kraków.",
+      "de": "Der Name ist aus Wola Duchacka und dem Wort „Zachód“ (Westen) gebildet, das den westlichen Teil dieses Gebiets bezeichnet. Wola Duchacka ist ein ehemaliges Dorf, das dem Kloster der Regularkanoniker vom Heiligen Geist in Krakau gehörte."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dzieli się na: Wolę Duchacką Wschód Wolę Duchacką Zachód"
+      },
+      {
+       "id": "W1",
+       "quote": "była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Wola Duchacka”) opisuje obszar nadrzędny i wymienia osiedle z nazwy; nie podaje dat jego budowy ani wprost pochodzenia przydomka „Duchacka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_kozlowce",
+   "decision": "corrected",
+   "reason": "W1 dowodzi tylko nazwy potocznej Kozłówek, a pochodzenie od nazwy miejscowej Kozłówka odczytano z samego brzmienia, więc basis etymologii to name_only, nie document.",
+   "fixed": {
+    "ref": "landmarks:os_na_kozlowce",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do miejsca o nazwie Kozłówka; osiedle bywa potocznie nazywane Kozłówkiem.",
+      "en": "The name refers to a place called Kozłówka; the estate is colloquially called Kozłówek.",
+      "de": "Der Name bezieht sich auf einen Ort namens Kozłówka; die Siedlung wird umgangssprachlich Kozłówek genannt."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Na Kozłówce (pot. Kozłówek) – osiedle Krakowa w Dzielnicy XII Bieżanów-Prokocim"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_prokocim_nowy",
+   "decision": "corrected",
+   "reason": "Tekst nie objaśniał członu „Nowy” i pomijał lata budowy osiedla (1975–1994) podane w W1.",
+   "fixed": {
+    "ref": "landmarks:os_prokocim_nowy",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy dawnej wsi Prokocim z dodatkiem przymiotnika „nowy”. Osiedle powstało w latach 1975–1994 we wschodniej części tej wsi.",
+      "en": "The name is formed from that of the former village of Prokocim with the adjective “nowy” (new). The estate was built in 1975–1994 in the eastern part of that village.",
+      "de": "Der Name ist aus dem Namen des ehemaligen Dorfes Prokocim und dem Adjektiv „nowy“ (neu) gebildet. Die Siedlung entstand in den Jahren 1975–1994 im östlichen Teil dieses Dorfes."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1975–1994 we wschodniej części dawnej wsi Prokocim"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Prokocim Nowy",
+      "precision": "range",
+      "start": 1975,
+      "end": 1994,
+      "original_label": "Osiedle powstało w latach 1975–1994",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1975–1994 we wschodniej części dawnej wsi Prokocim"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_nowy_biezanow",
+   "decision": "corrected",
+   "reason": "Dopisek „wynika to z nazwy” jest fałszywy: z nazwy nie wynika ani położenie zachodnie, ani historyczny charakter Bieżanowa; brakowało też właściwego objaśnienia nazwy.",
+   "fixed": {
+    "ref": "landmarks:os_nowy_biezanow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Bieżanów z dodatkiem przymiotnika „nowy”: osiedle jest nowszą, zachodnią częścią Bieżanowa, historycznej dzielnicy Krakowa.",
+      "en": "The name is formed from Bieżanów with the adjective “nowy” (new): the estate is the newer, western part of Bieżanów, a historic district of Kraków.",
+      "de": "Der Name ist aus Bieżanów und dem Adjektiv „nowy“ (neu) gebildet: Die Siedlung ist der neuere, westliche Teil von Bieżanów, einem historischen Stadtteil von Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nowsza, zachodnia część Bieżanowa – historycznej dzielnicy Krakowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_zlocien",
+   "decision": "corrected",
+   "reason": "EN/DE nie podawały znaczenia słowa („nazwa rośliny”), a literal „Daisy” sugeruje stokrotkę i nie zgadza się z DE „Margerite”; złocień to po angielsku oxeye daisy.",
+   "fixed": {
+    "ref": "landmarks:os_zlocien",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „złocień” (roślina, potocznie margerytka).",
+      "en": "The name is derived from the noun “złocień” (a plant, the oxeye daisy).",
+      "de": "Der Name ist vom Substantiv „złocień“ (eine Pflanze, die Margerite) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Oxeye daisy",
+     "de": "Margerite"
+    },
+    "events": [],
+    "flags": [
+     "no_document_for_naming"
+    ]
+   }
+  },
+  {
+   "ref": "landmarks:os_plaszow",
+   "decision": "corrected",
+   "reason": "Fakty z W1 (dawna wieś, przyłączenie do Krakowa) podano bez cytatu i pominięto rok przyłączenia 1912.",
+   "fixed": {
+    "ref": "landmarks:os_plaszow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Płaszowa, dawnej wsi na prawym brzegu Wisły, przyłączonej do Krakowa w 1912 r.",
+      "en": "The name refers to Płaszów, a former village on the right bank of the Vistula, incorporated into Kraków in 1912.",
+      "de": "Der Name bezieht sich auf Płaszów, ein ehemaliges Dorf am rechten Weichselufer, das 1912 nach Krakau eingemeindet wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dawna wieś położona na prawym brzegu Wisły na południowy wschód od Krakowa i przyłączona do niego w 1912 roku jako XXI dzielnica katastralna"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Płaszów”) opisuje obszar nadrzędny; rok 1912 dotyczy przyłączenia wsi, nie osiedla, dlatego nie ma go w zdarzeniach."
+   }
+  },
+  {
+   "ref": "landmarks:bulwar_czerwienski",
+   "decision": "corrected",
+   "reason": "Nazwę błędnie uznano za nieustaloną: przymiotnik „czerwieński” da się ostrożnie odczytać (Grody Czerwieńskie); brakowało też nadania z 1991 r. i dawnej nazwy z W1, a kategoria to remote_place.",
+   "fixed": {
+    "ref": "landmarks:bulwar_czerwienski",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „czerwieński”, zapewne od Grodów Czerwieńskich. Nadano ją uchwałą Rady Miasta z 1991 r.; w latach 1980–1990 był to Bulwar Juliusza Lea.",
+      "en": "The name is derived from the adjective “czerwieński”, probably after Grody Czerwieńskie (the Cherven Cities). The City Council adopted it in 1991; in 1980–1990 this was Bulwar Juliusza Lea.",
+      "de": "Der Name ist vom Adjektiv „czerwieński“ abgeleitet, wahrscheinlich nach den Tscherwenischen Burgen (Grody Czerwieńskie). Der Stadtrat beschloss ihn 1991; in den Jahren 1980–1990 hieß die Anlage Bulwar Juliusza Lea."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 5: Znosi się nazwę bulwarów M. Zyblikiewicza, B. Drobnera i Z. Sakiewicza i ustala się następujące nazwy bulwarów: a/ Od Mostu Dębnickiego do Mostu Grunwaldzkiego: Bulwar Czerwieński"
+      },
+      {
+       "id": "W1",
+       "quote": "Bulwar Czerwieński w Krakowie (w latach 1980–1990 Bulwar Juliusza Lea)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bulwar Czerwieński",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 5: Znosi się nazwę bulwarów M. Zyblikiewicza, B. Drobnera i Z. Sakiewicza i ustala się następujące nazwy bulwarów: a/ Od Mostu Dębnickiego do Mostu Grunwaldzkiego: Bulwar Czerwieński"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Bulwar Juliusza Lea",
+      "precision": "range",
+      "start": 1980,
+      "end": 1990,
+      "original_label": "w latach 1980–1990 Bulwar Juliusza Lea",
+      "ev": {
+       "id": "W1",
+       "quote": "Bulwar Czerwieński w Krakowie (w latach 1980–1990 Bulwar Juliusza Lea)"
+      }
+     }
+    ],
+    "flags": [
+     "act_same_section_other_bank",
+     "no_document_for_etymology"
+    ],
+    "note": "Uchwała ujmuje w punkcie a/ także Bulwar Poleski; cytat dotyczy tylko tej nazwy. Akt nie podaje motywacji, Grody Czerwieńskie to odczyt z brzmienia nazwy. Nazwa Juliusza Lea pochodzi tylko z W1; akt nie wymienia jej wśród znoszonych."
+   }
+  },
+  {
+   "ref": "landmarks:bulwar_poleski",
+   "decision": "corrected",
+   "reason": "Polesie to kraina poza Krakowem, więc category to remote_place, nie local_place; tekst nie mówił, czym jest Polesie, pomijał nadanie z 1991 r., a w EN/DE brakowało egzonimów Polesia/Polesien.",
+   "fixed": {
+    "ref": "landmarks:bulwar_poleski",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Polesia, krainy historyczno-geograficznej. Nadano ją uchwałą Rady Miasta z 1991 r.",
+      "en": "The name is derived from Polesie (Polesia), a historical and geographical region. The City Council adopted it in 1991.",
+      "de": "Der Name ist von Polesien (poln. Polesie), einer historisch-geografischen Landschaft, abgeleitet. Der Stadtrat beschloss ihn 1991."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 5: Znosi się nazwę bulwarów M. Zyblikiewicza, B. Drobnera i Z. Sakiewicza i ustala się następujące nazwy bulwarów: a/ Od Mostu Dębnickiego do Mostu Grunwaldzkiego: Bulwar Poleski"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polesia",
+     "de": "Polesien"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bulwar Poleski",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 5: Znosi się nazwę bulwarów M. Zyblikiewicza, B. Drobnera i Z. Sakiewicza i ustala się następujące nazwy bulwarów: a/ Od Mostu Dębnickiego do Mostu Grunwaldzkiego: Bulwar Poleski"
+      }
+     }
+    ],
+    "flags": [
+     "act_same_section_other_bank"
+    ],
+    "note": "Uchwała ujmuje w punkcie a/ także Bulwar Czerwieński; cytat dotyczy tylko tej nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:bulwar_rodla",
+   "decision": "corrected",
+   "reason": "Nazwę błędnie uznano za nieustaloną: „Rodło” ma jedno znaczenie słownikowe (znak Związku Polaków w Niemczech), więc właściwe jest none/name_only bez dat i bez twierdzeń o nadaniu.",
+   "fixed": {
+    "ref": "landmarks:bulwar_rodla",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Rodła, znaku Związku Polaków w Niemczech.",
+      "en": "The name refers to the Rodło, the emblem of the Union of Poles in Germany.",
+      "de": "Der Name bezieht sich auf das Rodło, das Zeichen des Bundes der Polen in Deutschland."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_naming_document"
+    ],
+    "note": "W1 opisuje budowlę hydrotechniczną bez informacji o nadaniu nazwy; brak dokumentu w partii, znaczenie odczytano z samego słowa."
+   }
+  }
+ ]
+}

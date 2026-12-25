@@ -1,0 +1,1385 @@
+{
+ "pack": "R22",
+ "items": [
+  {
+   "ref": "streets:sukiennicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Nazwę „Sukiennicza” wprowadzono zmianą z 1951 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sulislawa",
+   "decision": "fixed",
+   "reason": "Uchwała tylko nadaje nazwę i opisuje położenie; pochodzenie od imienia odczytano z brzmienia, więc podstawa to name_only. Dopisano, że osoby nie ustalono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only; w tekście zaznaczono nieustaloną osobę"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Uchwałą z 2000 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sulislawa",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od imienia męskiego Sulisław; nie ustalono, którą osobę ono oznacza. Ulicę nazwano uchwałą Rady Miasta w 2000 r.",
+      "en": "The name is formed from the male given name Sulisław; the person it refers to has not been identified. The street was named by a City Council resolution in 2000.",
+      "de": "Der Name ist vom männlichen Vornamen Sulisław gebildet; welche Person gemeint ist, wurde nicht ermittelt. Die Straße wurde 2000 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "10/ ul. Sulisława /wg PESEL ul. Sulisława/ - położonej w Dzielnicy XVII, przecznicy z ul. Za Ogrodem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sulisława",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 10/ ul. Sulisława"
+      }
+     }
+    ],
+    "flags": [
+     "name_origin_from_form"
+    ],
+    "note": "Akt nie wskazuje konkretnej osoby; pochodzenie od imienia odczytane z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "streets:swoszowicka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1928,
+    "reason": "Rok nadania nieznany; ulica o obecnej nazwie pojawia się po raz pierwszy w źródle z 1928 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sybirakow",
+   "decision": "fixed",
+   "reason": "Uchwała podaje samą nazwę i położenie; kogo nazwa dotyczy, odczytano z brzmienia i objaśniono Wikipedią, więc podstawa to name_only. Dodano cytat z Wikipedii do dowodów etymologii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only, zgodnie z patronage.basis"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "cytat z W1 dodany do etymology.ev, więc hasło trafi do źródeł panelu"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 1997 r. nazwę nadano ulicy, która dotąd jej nie miała."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sybirakow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Sybiracy – w Polsce określenie na osoby zesłane na Syberię zarówno w czasach carskiej Rosji, jak i ZSRR"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Sybiraków, czyli osób zesłanych na Syberię w czasach carskiej Rosji i ZSRR. Ulicę nazwano uchwałą Rady Miasta w 1997 r.",
+      "en": "The name refers to Sybiracy, people exiled to Siberia in Tsarist Russia and the USSR. The street was named by a City Council resolution in 1997.",
+      "de": "Der Name bezieht sich auf die Sybiracy (Sibirienverbannte), also auf Menschen, die im Zarenreich und in der UdSSR nach Sibirien verbannt wurden. Die Straße wurde 1997 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "18/ ul. Sybiraków /wg PESEL ul. Sybiraków/ - położonej w Dzielnicy XVII, będącej przedłużeniem"
+      },
+      {
+       "id": "W1",
+       "quote": "Sybiracy – w Polsce określenie na osoby zesłane na Syberię zarówno w czasach carskiej Rosji, jak i ZSRR"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Siberian Exiles",
+     "de": "Sibirienverbannte"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sybiraków",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 18/ ul. Sybiraków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:symfoniczna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Ulicę wytyczono i nazwano w 1965 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szaflarska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "W 1965 r. część ul. Tureckiej przemianowano na Szaflarską."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szaserow",
+   "decision": "fixed",
+   "reason": "Uchwała podaje samą nazwę i przebieg; znaczenie odczytano z brzmienia i objaśniono Wikipedią, więc podstawa to name_only. Dodano cytat z Wikipedii do dowodów etymologii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only, zgodnie z patronage.basis"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "cytat z W1 dodany do etymology.ev, więc hasło trafi do źródeł panelu"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Uchwałą z 2000 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szaserow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szaserzy (fr. chasseur – strzelec) – formacje lekkiej piechoty (strzelcy piesi) lub kawalerii (strzelcy konni), rozpowszechnione w okresie wojen napoleońskich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do szaserów (fr. chasseur – strzelec), czyli formacji lekkiej piechoty lub kawalerii, rozpowszechnionych w okresie wojen napoleońskich. Ulicę nazwano uchwałą Rady Miasta w 2000 r.",
+      "en": "The name refers to the chasseurs (French chasseur, “rifleman”), light infantry or cavalry formations that were widespread during the Napoleonic Wars. The street was named by a City Council resolution in 2000.",
+      "de": "Der Name bezieht sich auf die Chasseurs (französisch chasseur, „Schütze“), Verbände der leichten Infanterie oder Kavallerie, die während der Napoleonischen Kriege verbreitet waren. Die Straße wurde 2000 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Szaserów /wg PESEL ul. Szaserów/ - projektowanej w Dzielnicy VII przecznicy z ul. Powstania Styczniowego"
+      },
+      {
+       "id": "W1",
+       "quote": "Szaserzy (fr. chasseur – strzelec) – formacje lekkiej piechoty (strzelcy piesi) lub kawalerii (strzelcy konni), rozpowszechnione w okresie wojen napoleońskich"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chasseurs",
+     "de": "Chasseurs"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Szaserów",
+      "precision": "day",
+      "start": "2000-03-22",
+      "end": null,
+      "original_label": "z dnia 2000-03-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVI/358/00 z dnia 2000-03-22, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Szaserów"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:szczepana_humberta",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: angielskie określenie dekady było kalką; zmieniono je.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “laid out in the 1920s”; DE: „in den 1920er-Jahren“"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1935,
+    "reason": "W 1935 r. nazwę Żabia zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szczepana_humberta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Szczepan Humbert",
+       "birth": 1756,
+       "death": 1829,
+       "wiki": "W1",
+       "role": {
+        "pl": "architekt pochodzenia francuskiego",
+        "en": "architect of French origin",
+        "de": "Architekt französischer Herkunft"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "SZCZEPAN HUMBERT (1756-1829), architekt pochodzenia francuskiego, od 1775 r. działający w Polsce"
+        },
+        {
+         "id": "W1",
+         "quote": "Szczepan Humbert (wym. [œ̃bɛʁ]; ur. 25 lipca 1756 w Paryżu, zm. 19 marca 1829 w Krakowie) – architekt pochodzenia francuskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej (zlokalizowanej w sąsiedztwie), której fundatorem był Szczepan Humbert"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Szczepana Humberta (1756–1829), architekta pochodzenia francuskiego, fundatora Krakowskiej Szkoły Przemysłowej, zlokalizowanej w sąsiedztwie. Ulica, wytyczona w latach dwudziestych XX w., otrzymała w 1926 r. nazwę Żabia; w 1935 r., w setną rocznicę powstania szkoły, zmieniono ją na obecną.",
+      "en": "The name refers to Szczepan Humbert (1756–1829), an architect of French origin and the benefactor who endowed the Kraków Industrial School, located nearby. The street, laid out in the 1920s, was named Żabia in 1926; in 1935, on the hundredth anniversary of the school’s founding, this was changed to the present name.",
+      "de": "Der Name bezieht sich auf Szczepan Humbert (1756–1829), einen Architekten französischer Herkunft und Stifter der in der Nachbarschaft gelegenen Krakauer Industrieschule. Die in den 1920er-Jahren angelegte Straße erhielt 1926 den Namen Żabia; 1935, zum hundertsten Jahrestag der Gründung der Schule, wurde er in den heutigen geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej (zlokalizowanej w sąsiedztwie), której fundatorem był Szczepan Humbert."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Szczepana Humberta",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Żabia",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926 otrzymała nazwę ul. Żabiej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Szczepana Humberta",
+      "precision": "year",
+      "start": 1935,
+      "end": null,
+      "original_label": "Nazwę na obecną zmieniono w r. 1935",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa Żabia do 1912 r. należała do sąsiedniej al. Mickiewicza; to nie jest zdarzenie tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:szczepanska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1302,
+    "reason": "Najstarszy zapis tej samej nazwy, w postaci niemieckiej „In Sinte Stepanis Gasse”, pochodzi z 1302 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szczepanski",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Nazwa zwyczajowa używana od powstania placu, zapisana w źródle z 1807 r.; urzędowa nazwa z 1811 r. była inna, a aktu przywrócenia hasło nie podaje."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szeroka",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozróżnia nazwy Wielka (1785) i Szeroka (1836); błędny był tylko rok w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: nazwa poświadczona w 1836 r.; etykieta bez zmian"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1836,
+    "reason": "Najstarszy zapis nazwy Szeroka pochodzi z 1836 r.; w 1785 r. ulica nosiła inną nazwę, Wielka."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szerokie_laki",
+   "decision": "fixed",
+   "reason": "Uchwała dowodzi tylko zmiany nazwy; znaczenie odczytano z brzmienia, więc podstawa to name_only. Wygładzono zdanie o znaczeniu w trzech językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę A. Taborowicza zmieniono na Szerokie Łąki."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szerokie_laki",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „szerokie łąki”, oznaczającego rozległe łąki. W 1991 r. Rada Miasta zmieniła nazwę ulicy A. Taborowicza na Szerokie Łąki.",
+      "en": "The name is formed from the phrase “szerokie łąki” (“wide meadows”), meaning extensive meadows. In 1991 the City Council changed the name of ul. A. Taborowicza to Szerokie Łąki.",
+      "de": "Der Name ist vom Ausdruck „szerokie łąki“ („breite Wiesen“) gebildet, der ausgedehnte Wiesen bezeichnet. 1991 änderte der Stadtrat den Namen der Straße A. Taborowicza in Szerokie Łąki."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "108/ ul. A. Taborowicza - na ul. Szerokie Łąki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wide Meadows",
+     "de": "Breite Wiesen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Szerokie Łąki",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 108/ ul. A. Taborowicza - na ul. Szerokie Łąki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy; poprzednia nazwa ul. A. Taborowicza (ta sama uchwała)."
+   }
+  },
+  {
+   "ref": "streets:szewska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1309,
+    "reason": "Najstarszy zapis tej samej nazwy, w postaci niemieckiej „In der Shugasse”, pochodzi z 1309 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szlak",
+   "decision": "fixed",
+   "reason": "Źródło podaje rok 1836 z zastrzeżeniem („miała nosić”), więc zdarzenie oznaczono jako przybliżone; zastrzeżenie w tekście pozostaje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "zdarzenie 1836 ma precyzję circa („ok. 1836”)"
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1836,
+    "reason": "Dzisiejszą nazwę ulica „miała nosić” od 1836 r. (rok niepewny); w 1881 r. objęto nią także pozostałe odcinki, co nie jest pierwszym nadaniem."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szlak",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ZIlajduje się na terenie dawnej jurydyki zwanej Szlak, Na Szlaku, należącej do kolegiaty św. Floriana"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z dawną jurydyką Szlak (Na Szlaku), należącą do kolegiaty św. Floriana, na której terenie leży ulica. W XVIII w. istniała już jako droga między Pędzichowem a pałacem jezuitów. Obecną nazwę miała nosić od 1836 r.; wcześniej nazywała się tak sąsiednia ulica Warszawska. W drugiej połowie XIX w. przedłużono ją do ulicy Krowoderskiej, a nowe odcinki nazwano Tania i Fabryczna. W 1881 r. obecną nazwę nadano całej ulicy, a około 1900 r. przedłużono ją do ulicy Łobzowskiej.",
+      "en": "The name is linked to the former jurydyka (separate jurisdiction) of Szlak, or Na Szlaku, which belonged to the collegiate church of St Florian and on whose land the street lies. In the 18th century it already existed as a road between Pędzichów and the Jesuits’ palace. It is said to have borne its present name since 1836; before that, the neighbouring Warszawska Street was called Szlak. In the second half of the 19th century it was extended to Krowoderska Street, and the new sections were named Tania and Fabryczna. In 1881 the present name was given to the whole street, and around 1900 it was extended to Łobzowska Street.",
+      "de": "Der Name hängt mit der ehemaligen Jurydyka (eigener Gerichtsbezirk) Szlak oder Na Szlaku zusammen, die zur Kollegiatkirche St. Florian gehörte und auf deren Gebiet die Straße liegt. Im 18. Jahrhundert bestand sie bereits als Weg zwischen Pędzichów und dem Palast der Jesuiten. Den heutigen Namen soll sie seit 1836 getragen haben; zuvor hieß die benachbarte Straße Warszawska so. In der zweiten Hälfte des 19. Jahrhunderts wurde sie bis zur Straße Krowoderska verlängert, und die neuen Abschnitte erhielten die Namen Tania und Fabryczna. 1881 wurde der heutige Name der gesamten Straße verliehen, und um 1900 wurde sie bis zur Straße Łobzowska verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na terenie dawnej jurydyki zwanej Szlak, Na Szlaku, należącej do kolegiaty św. Floriana"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna ulica istniała już w XVIII w. jako droga między Pędzichowem a pałacem (P 1744)"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę miała nosić od r. 1836 (Tomk 190) - wcześniej nazywała się tak sąsiednia ul. Warszawska"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. (P 1878) przedłużono ją do ul. Krowoderskiej i tej nowej części nadano nazwy ul. Taniej (pomiędzy Pędzichowem a Długą) i Fabrycznej (pomiędzy ul. Długą i Krowoderską)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nadanie całej ulicy nazwy obecnej nastąpiło w r. 1881 (DRK 1881), zaś przedłużenie jej do ul. Łobzowskiej (przez teren tzw. Maślakówki) około r. 1900"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Trail",
+     "de": "Weg"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Szlak",
+      "precision": "circa",
+      "start": 1836,
+      "end": null,
+      "original_label": "Dzisiejszą nazwę miała nosić od r. 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę miała nosić od r. 1836 (Tomk 190) - wcześniej nazywała się tak sąsiednia ul. Warszawska"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Szlak",
+      "precision": "range",
+      "start": 1851,
+      "end": 1878,
+      "original_label": "W drugiej połowie XIX w. (P 1878)",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. (P 1878) przedłużono ją do ul. Krowoderskiej i tej nowej części nadano nazwy ul. Taniej (pomiędzy Pędzichowem a Długą) i Fabrycznej (pomiędzy ul. Długą i Krowoderską)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Szlak",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "Nadanie całej ulicy nazwy obecnej nastąpiło w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Nadanie całej ulicy nazwy obecnej nastąpiło w r. 1881 (DRK 1881)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Szlak",
+      "precision": "circa",
+      "start": 1900,
+      "end": null,
+      "original_label": "około r. 1900",
+      "ev": {
+       "id": "M1",
+       "quote": "Nadanie całej ulicy nazwy obecnej nastąpiło w r. 1881 (DRK 1881), zaś przedłużenie jej do ul. Łobzowskiej (przez teren tzw. Maślakówki) około r. 1900"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Szlak",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "z dnia 2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 3. Przedłuża się ciąg komunikacyjny 2/ ul. Szlak /wg PESEL ul. Szlak/ - położonej w Dzielnicy I"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1836 źródło podaje z zastrzeżeniem („miała nosić”), dlatego zdarzenie i nagłówek mają precyzję przybliżoną; w 1881 r. nazwę rozciągnięto na całą ulicę. Akt z 2002 r. opisuje tylko przebieg ulicy."
+   }
+  },
+  {
+   "ref": "streets:szpitalna",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozróżnia zapis z 1306 r. (Św. Krzyża) i z 1310 r. (od szpitala); błędny był tylko rok w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: nazwa poświadczona w 1310 r.; etykieta bez zmian"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1310,
+    "reason": "Najstarszy zapis dzisiejszej nazwy, w postaci niemieckiej „In dem Spitlere gasse”, pochodzi z 1310 r.; zapis z 1306 r. dotyczy nazwy Św. Krzyża."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szwedzka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Droga stała się ulicą i otrzymała nazwę w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szymona_marycjusza",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia poprawnie opisują akt z 1994 r. jako korektę pisowni; błędny był tylko rok w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: nazwa poświadczona w 1966 r.; etykieta bez zmian"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Uchwała z 1994 r. poprawiła tylko pisownię; nazwa tego patrona figuruje w dzienniku urzędowym z 1966 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sndora_petfiego",
+   "decision": "fixed",
+   "reason": "Źródło podaje datę śmierci tylko jako prawdopodobną; zastrzeżenie dopisano w trzech językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: „prawdopodobnie 1849”; flaga circa_life_dates pozostaje"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1995,
+    "reason": "Uchwała z 1995 r. objęła nazwą tylko przedłużenie „obecnej ul. Sandora Petoefiego”; jest to najstarszy zapis nazwy w dowodach, a rok pierwotnego nadania nie jest znany."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sndora_petfiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Sándor Petőfi",
+       "birth": 1823,
+       "death": 1849,
+       "wiki": "W1",
+       "role": {
+        "pl": "węgierski poeta, uczestnik powstania węgierskiego",
+        "en": "Hungarian poet, participant in the Hungarian uprising",
+        "de": "ungarischer Dichter, Teilnehmer des ungarischen Aufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 1 stycznia 1823 w Kiskőrös, zm. prawdopodobnie 31 lipca 1849 w Segesvárze"
+        },
+        {
+         "id": "W1",
+         "quote": "poeta węgierski słowackiego pochodzenia, ideowy przywódca młodzieży budapeszteńskiej, uczestnik powstania węgierskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Ulica Sandora Petoefiego - położonej w Dzielnicy XVII - przedłużenie obecnej ul. Sandora Petoefiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Sándora Petőfiego (1823 – prawdopodobnie 1849), węgierskiego poetę, uczestnika powstania węgierskiego. Uchwałą z 1995 r. nadano ją przedłużeniu istniejącej już ulicy o tej nazwie.",
+      "en": "The name commemorates Sándor Petőfi (1823 – probably 1849), a Hungarian poet who took part in the Hungarian uprising. A resolution of 1995 gave it to the extension of an already existing street of that name.",
+      "de": "Der Name ehrt Sándor Petőfi (1823 – wahrscheinlich 1849), einen ungarischen Dichter und Teilnehmer des ungarischen Aufstands. Durch einen Beschluss von 1995 erhielt ihn die Verlängerung einer bereits bestehenden Straße dieses Namens."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Ulica Sandora Petoefiego - położonej w Dzielnicy XVII - przedłużenie obecnej ul. Sandora Petoefiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sandora Petoefiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "z dnia 1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5. Ulica Sandora Petoefiego - położonej w Dzielnicy XVII - przedłużenie obecnej ul. Sandora Petoefiego."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Data śmierci w W podana z zastrzeżeniem „prawdopodobnie”. Pisownia w akcie (Petoefiego) różni się od obecnej."
+   }
+  },
+  {
+   "ref": "streets:sadowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem M1, a hasło o ul. Sadowej słusznie odrzucono; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Nazwę nadano nowej ulicy w 1965 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:slawkowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1307,
+    "reason": "Najstarszy zapis tej samej nazwy, w postaci niemieckiej „In der Slacovsen gassen”, pochodzi z 1307 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:slomiana",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Obecną nazwę ulica otrzymała w 1952 r. (wcześniej Dworska Boczna)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:slomiana",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną (od nazwy pospolitej słoma, słomiany) otrzymała w r. 1952"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wyrazu „słoma” (przymiotnik „słomiany”). Ulica powstała w latach trzydziestych XX w. na terenie dawnych fortyfikacji z lat 1884–1894 i pierwotnie nosiła nazwę Dworska Boczna. Obecną nazwę otrzymała w 1952 r., być może przez analogię do ulicy Siennej; motywacji tej nazwy nie ustalono.",
+      "en": "The name comes from the word “słoma” (straw; adjective “słomiany”). The street was created in the 1930s on the site of former fortifications of 1884–1894 and was originally called Dworska Boczna. It received its present name in 1952, possibly by analogy with Sienna Street; the reason for this name has not been established.",
+      "de": "Der Name geht auf das Wort „słoma“ (Stroh; Adjektiv „słomiany“) zurück. Die Straße entstand in den 1930er-Jahren auf dem Gelände ehemaliger Befestigungen von 1884–1894 und hieß ursprünglich Dworska Boczna. Ihren heutigen Namen erhielt sie 1952, möglicherweise in Anlehnung an die Straße Sienna; die Beweggründe für diesen Namen sind nicht geklärt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach trzydziestych XX w. na terenie dawnych fortyfikacji (z l 1884-1894) i pierwotnie nosiła nazwę ul. Dworskiej Bocznej (DRK 1934"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną (od nazwy pospolitej słoma, słomiany) otrzymała w r. 1952 - być może przez analogię do ul. Siennej. Brak danych na temat motywacji tej nazwy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Straw",
+     "de": "Stroh"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Słomiana",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "powstała w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach trzydziestych XX w. na terenie dawnych fortyfikacji (z l 1884-1894)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Dworska Boczna",
+      "precision": "year",
+      "start": 1934,
+      "end": null,
+      "original_label": "ul. Dworskiej Bocznej (DRK 1934",
+      "ev": {
+       "id": "M1",
+       "quote": "pierwotnie nosiła nazwę ul. Dworskiej Bocznej (DRK 1934"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Słomiana",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "otrzymała w r. 1952",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną (od nazwy pospolitej słoma, słomiany) otrzymała w r. 1952"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:slona_woda",
+   "decision": "kept",
+   "reason": "Etykieta poprawna (name_only, z cytatem uchwały); ustalenie dotyczy stałego napisu w panelu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "napis „bez dokumentu nadania” poprawiono w kodzie"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:slonecznikowa",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Do 1952 r. ulica nazywała się Emaus Boczna, więc obecna nazwa pochodzi z 1952 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:slonecznikowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (od nazwy roślinnej słonecznik) ma podkreślać wiejsko-ogrodowy charakter ulicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od rośliny słonecznik i ma podkreślać wiejsko-ogrodowy charakter ulicy. Ulicę wytyczono pod koniec lat czterdziestych XX w.; do 1952 r. nazywano ją Emaus Boczną.",
+      "en": "The name comes from the sunflower and is meant to emphasise the rural, garden-like character of the street. The street was laid out in the late 1940s; until 1952 it was called Emaus Boczna.",
+      "de": "Der Name leitet sich von der Sonnenblume ab und soll den ländlichen, gartenartigen Charakter der Straße betonen. Die Straße wurde Ende der 1940er-Jahre angelegt; bis 1952 hieß sie Emaus Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (od nazwy roślinnej słonecznik) ma podkreślać wiejsko-ogrodowy charakter ulicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sunflower",
+     "de": "Sonnenblume"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Emaus Boczna",
+      "precision": "range",
+      "start": 1945,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Słonecznikowa",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "do r. 1952 nazywano",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono pod koniec lat czterdziestych XX w. i do r. 1952 nazywano ul. Emaus Boczną."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok zmiany nazwy wynika z określenia „do r. 1952”."
+   }
+  },
+  {
+   "ref": "streets:slotna",
+   "decision": "kept",
+   "reason": "Etykieta poprawna (name_only, z cytatem uchwały); ustalenie dotyczy stałego napisu w panelu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "napis „bez dokumentu nadania” poprawiono w kodzie"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:slowianska",
+   "decision": "fixed",
+   "reason": "Nazwa jest poświadczona w źródle z 1880 r., więc nadanie nie mogło nastąpić później; zawężono zakres i dodano poświadczenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "name_assigned 1850–1880, dodane name_attested 1880; nagłówek jako okres nadania, bo ma on pierwszeństwo przed poświadczeniem"
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1850,
+    "end": 1880,
+    "reason": "Nazwę nadano w drugiej połowie XIX w., nie później niż w 1880 r., z którego pochodzi pierwszy zapis."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:slowianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest związana z kościołem św. Krzyża, który stał w tym miejscu. Ufundowali go królowa Jadwiga i król Władysław Jagiełło dla słowiańskich benedyktynów sprowadzonych z Pragi; rozebrano go w 1817 r. Ulica w swoim późniejszym kształcie powstała w XIX w.; na planie z 1836 r. była jeszcze bezimienna, a nazwę otrzymała w drugiej połowie XIX w.",
+      "en": "The name is linked to the Church of the Holy Cross, which stood on this site. It was founded by Queen Jadwiga and King Władysław Jagiełło for Slavic Benedictines brought from Prague, and was demolished in 1817. The street in its later form dates from the 19th century; it was still unnamed on a plan of 1836 and received its name in the second half of the 19th century.",
+      "de": "Der Name hängt mit der Heilig-Kreuz-Kirche zusammen, die an dieser Stelle stand. Königin Hedwig und König Władysław Jagiełło stifteten sie für slawische Benediktiner, die aus Prag geholt worden waren; 1817 wurde sie abgerissen. Die Straße in ihrer späteren Form stammt aus dem 19. Jahrhundert; auf einem Plan von 1836 war sie noch namenlos, ihren Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "kościół zaś został rozebrany w r. 1817"
+      },
+      {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Slavic",
+     "de": "Slawisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Słowiańska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "XIX-wieczną",
+      "ev": {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Słowiańska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1880,
+      "original_label": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Słowiańska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wikipedia (W1) nie została użyta jako źródło nazewnicze."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_boya_zelenskiego",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia poprawnie opisują akt z 1994 r. jako korektę pisowni; pozostałe usterki dotyczą nagłówka i kodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” przy roku śmierci poprawiono w kodzie; etykieta ma dokładne lata"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "nagłówek: nazwa poświadczona w 1966 r.; etykieta już mówi o zmianie pisowni"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Uchwała z 1994 r. zmieniła tylko szyk nazwiska; nazwa tego patrona figuruje w dzienniku urzędowym z 1966 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_czackiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. nazwę Szkolna zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_kantora",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę Jana Marchewczyka zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_kosciuszki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1909,
+    "reason": "Rok nadania nieznany; w 1909 r. ulica nosiła już tę nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_lehra_splawinskiego",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia poprawnie opisują akt z 1994 r. jako korektę pisowni; błędny był tylko rok w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: nazwa poświadczona w 1977 r.; etykieta już mówi o zmianie pisowni"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1977,
+    "reason": "Uchwała z 1994 r. dodała tylko łącznik w nazwisku; nazwa figuruje w dzienniku urzędowym z 1977 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_ochlewskiego",
+   "decision": "fixed",
+   "reason": "Uchwała zapisuje nazwisko inaczej niż dzisiejsza nazwa ulicy; rozbieżność ujawniono w tekście w trzech językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” przy roku urodzenia poprawiono w kodzie; etykieta ma dokładne lata"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "dopisano zdanie o formie „Ochlawskiego” w uchwale"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę C. Wojnarowskiej zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_ochlewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Ochlewski",
+       "birth": 1894,
+       "death": 1975,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski skrzypek, pedagog i wydawca muzyczny",
+        "en": "Polish violinist, music educator and music publisher",
+        "de": "polnischer Geiger, Musikpädagoge und Musikverleger"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Ochlewski (ur. 22 marca 1894 w Olszanie, zm. 26 stycznia 1975 w Warszawie) – polski skrzypek, pedagog i wydawca muzyczny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Ochlewskiego (1894–1975), polskiego skrzypka, pedagoga i wydawcy muzycznego. Nadano ją w 1991 r. w miejsce wcześniejszej nazwy „C. Wojnarowskiej”. W uchwale nazwisko zapisano jako „Ochlawskiego”.",
+      "en": "The name refers to Tadeusz Ochlewski (1894–1975), a Polish violinist, music educator and music publisher. It was given in 1991, replacing the earlier name “C. Wojnarowskiej”. In the resolution the surname is spelled “Ochlawskiego”.",
+      "de": "Der Name bezieht sich auf Tadeusz Ochlewski (1894–1975), einen polnischen Geiger, Musikpädagogen und Musikverleger. Er wurde 1991 anstelle des früheren Namens „C. Wojnarowskiej“ vergeben. Im Beschluss ist der Nachname als „Ochlawskiego“ geschrieben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tadeusza Ochlewskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 119/ ul. C. Wojnarowskiej - na ul. Tadeusza Ochlawskiego"
+      }
+     }
+    ],
+    "flags": [
+     "act_spelling_variant"
+    ],
+    "note": "Akt B1 podaje formę „Ochlawskiego”; przyjęto zapis Ochlewski zgodny z nazwą ulicy i W1. Do weryfikacji."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_pawlikowskiego",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Obecną nazwę nadano w 1951 r. (wcześniej A. Grabowskiego Boczna)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_pawlikowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Pawlikowski",
+       "birth": 1861,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "reżyser, krytyk teatralny i muzyczny, dyrektor teatru im. J. Słowackiego",
+        "en": "theatre director, theatre and music critic, director of the J. Słowacki Theatre",
+        "de": "Theaterregisseur, Theater- und Musikkritiker, Direktor des J.-Słowacki-Theaters"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Tadeusz Pawlikowski (ur. 9 listopada 1861 w Medyce, zm. 28 września 1915 w Krakowie) – reżyser i dyrektor teatrów."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Pawlikowskiego (1861–1915), reżysera, krytyka teatralnego i muzycznego, dyrektora teatru im. J. Słowackiego w latach 1893–1899 i 1913–1915. Ulicę wytyczono w latach trzydziestych XX w.; początkowo nosiła nazwę A. Grabowskiego Boczna, a obecną nadano jej w 1951 r.",
+      "en": "The name refers to Tadeusz Pawlikowski (1861–1915), a stage director and theatre and music critic, director of the J. Słowacki Theatre in 1893–1899 and 1913–1915. The street was laid out in the 1930s; it was originally called A. Grabowskiego Boczna and was given its present name in 1951.",
+      "de": "Der Name bezieht sich auf Tadeusz Pawlikowski (1861–1915), einen Regisseur, Theater- und Musikkritiker, der 1893–1899 und 1913–1915 Direktor des J.-Słowacki-Theaters war. Die Straße wurde in den 1930er-Jahren angelegt; zunächst hieß sie A. Grabowskiego Boczna, ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      },
+      {
+       "id": "M1",
+       "quote": "TADEUSZ HENRYK PAWLIKOWSKI (1861-1915), znany reżyser, krytyk teatralny i muzyczny. W r. 1885 osiadł w Krakowie; w latach 1893-1899 i 1913-1915 był dyrektorem teatru im. J. Słowackiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "A. Grabowskiego Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "Wytyczona w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Tadeusza Pawlikowskiego",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "Obecną nadano jej w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach trzydziestych XX w. ulica początkowo nosiła nazwę ul. A. Grabowskiego Bocznej. Obecną nadano jej w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M o tej samej nazwie i typie, dzielnica Piasek (dziś I)."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_rejtana",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; ustalono tylko okres w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1890,
+    "end": 1900,
+    "reason": "Ulica otrzymała nazwę pod koniec XIX w.; zapisano ją w źródle z 1900 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

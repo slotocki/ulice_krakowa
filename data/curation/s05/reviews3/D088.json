@@ -1,0 +1,848 @@
+{
+ "batch": "D088",
+ "items": [
+  {
+   "ref": "streets:swietego_wincentego",
+   "reason": "Akt B1 sam nadaje nazwę Św. Wincentego, więc etymologia jest udokumentowana; dopisano rok nadania. Nieustalone pozostaje tylko to, który święty Wincenty jest patronem.",
+   "fixed": {
+    "ref": "streets:swietego_wincentego",
+    "category": "religious",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1995 r. Odnosi się do świętego Wincentego; nie ustalono, którego ze świętych tego imienia upamiętniono.",
+      "en": "The name was given in 1995. It refers to Saint Vincent; it has not been established which saint of this name is commemorated.",
+      "de": "Der Name wurde 1995 vergeben. Er bezieht sich auf den heiligen Vinzenz; es ist nicht geklärt, welcher Heilige dieses Namens gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 23/ ul. Św. Wincentego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Św. Wincentego",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 23/ ul. Św. Wincentego"
+      }
+     }
+    ],
+    "flags": [
+     "patron_not_documented"
+    ],
+    "note": "Akt nadaje nazwę wprost, ale nie wskazuje, o którego świętego Wincentego chodzi; patron nieustalony."
+   }
+  },
+  {
+   "ref": "streets:swietej_agnieszki",
+   "reason": "Zaimki w EN i DE nie wskazywały ulicy; podmiotem jest teraz ulica we wszystkich trzech wersjach.",
+   "fixed": {
+    "ref": "streets:swietej_agnieszki",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta była związana z sąsiednim, pochodzącym z połowy XV w. kościołem św. św. Agnieszki i Łucji oraz klasztorem ss. Bernardynek, istniejącym do 1801 r."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa była związana z sąsiednim kościołem św. św. Agnieszki i Łucji, pochodzącym z połowy XV w., oraz z klasztorem bernardynek, istniejącym do 1801 r. Ulicę zaczęto nazywać ulicą św. Agnieszki dopiero w pierwszej połowie XIX w. W źródłach średniowiecznych określano ją tylko opisowo, jako bezimienną przecznicę.",
+      "en": "The name was linked to the neighbouring church of Saints Agnes and Lucy, dating from the mid-15th century, and to the convent of the Bernardine nuns, which existed until 1801. The street began to be called ulica św. Agnieszki only in the first half of the 19th century. Medieval sources referred to it only descriptively, as an unnamed cross-street.",
+      "de": "Der Name war mit der benachbarten Kirche der hll. Agnes und Lucia aus der Mitte des 15. Jh. sowie mit dem Kloster der Bernhardinerinnen verbunden, das bis 1801 bestand. Die Straße wurde erst ab der ersten Hälfte des 19. Jh. ulica św. Agnieszki genannt. In mittelalterlichen Quellen wurde sie nur umschreibend als namenlose Querstraße bezeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta była związana z sąsiednim, pochodzącym z połowy XV w. kościołem św. św. Agnieszki i Łucji oraz klasztorem ss. Bernardynek, istniejącym do 1801 r."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę w źródłach średniowiecznych określano tylko opisowo jako bezimienną przecznicę"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "ulica św. Agnieszki",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "P 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą św. Agnieszki zaczęto ją nazywać dopiero w pierwszej połowie XIX w. (P 1836)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:swietej_bronislawy",
+   "reason": "Treść zgodna z M1; w DE doprecyzowano podmiot („sie” mogło odnosić się do pustelni lub kaplicy).",
+   "fixed": {
+    "ref": "streets:swietej_bronislawy",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bronisława Odrowążówna",
+       "birth": 1200,
+       "death": 1259,
+       "wiki": "W1",
+       "role": {
+        "pl": "zakonnica norbertanka w klasztorze zwierzynieckim",
+        "en": "Norbertine nun at the Zwierzyniec convent",
+        "de": "Norbertinerin im Kloster Zwierzyniec"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "BRONISŁAWA ODROWĄZÓWNA (ok. 1200-1259), zakonnica w zwierzynieckim klasztorze ss. Norbertanek."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "BRONISŁAWA ODROWĄZÓWNA (ok. 1200-1259), zakonnica w zwierzynieckim klasztorze ss. Norbertanek."
+      },
+      {
+       "id": "M1",
+       "quote": "Jako droga wiodąca do powstałej w r. 1702 (wg innych źródeł w r. 1759) kaplicy św. Bronisławy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Patronką ulicy jest bł. Bronisława Odrowążówna (ok. 1200–1259), zakonnica w klasztorze norbertanek na Zwierzyńcu. Ulica powstała z drogi wiodącej do kaplicy św. Bronisławy, zbudowanej podobno w miejscu jej pustelni; droga musiała istnieć przynajmniej od XVIII w. Nazwę nadano w 1912 r., a w 1932 r. część ulicy położoną bliżej kopca Kościuszki przemianowano na al. J. Waszyngtona.",
+      "en": "The street is named after Blessed Bronisława Odrowążówna (c. 1200–1259), a nun at the Norbertine convent in Zwierzyniec. The street developed from the road leading to the chapel of St Bronisława, reportedly built on the site of her hermitage; the road must have existed at least since the 18th century. The name was given in 1912, and in 1932 the part of the street closer to the Kościuszko Mound was renamed al. J. Waszyngtona.",
+      "de": "Namensgeberin der Straße ist die sel. Bronisława Odrowążówna (um 1200–1259), Nonne im Prämonstratenserinnenkloster in Zwierzyniec. Die Straße ging aus dem Weg zur Kapelle der hl. Bronisława hervor, die angeblich an der Stelle ihrer Einsiedelei erbaut wurde; der Weg muss mindestens seit dem 18. Jh. bestanden haben. Ihren Namen erhielt die Straße 1912, und 1932 wurde der näher am Kościuszko-Hügel gelegene Teil der Straße in al. J. Waszyngtona umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako droga wiodąca do powstałej w r. 1702 (wg innych źródeł w r. 1759) kaplicy św. Bronisławy"
+      },
+      {
+       "id": "M1",
+       "quote": "BRONISŁAWA ODROWĄZÓWNA (ok. 1200-1259), zakonnica w zwierzynieckim klasztorze ss. Norbertanek."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica nazwę otrzymała w r. 1912 (DRK 1912), zaś w r. 1932 część jej, położoną bliżej kopca Kościuszki, przemianowano na al. J. Waszyngtona (DRK 1932)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "ulica św. Bronisławy",
+      "precision": "range",
+      "start": 1844,
+      "end": 1847,
+      "original_label": "w l. 1844-1847",
+      "ev": {
+       "id": "M1",
+       "quote": "W l. 1844-1847 została przebudowana jako droga bita, aby ułatwić dostęp do kopca Kościuszki"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica św. Bronisławy",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica nazwę otrzymała w r. 1912 (DRK 1912), zaś w r. 1932 część jej, położoną bliżej kopca Kościuszki, przemianowano na al. J. Waszyngtona (DRK 1932)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica św. Bronisławy",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "w r. 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica nazwę otrzymała w r. 1912 (DRK 1912), zaś w r. 1932 część jej, położoną bliżej kopca Kościuszki, przemianowano na al. J. Waszyngtona (DRK 1932)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W 1932 r. część ulicy wydzielono jako al. J. Waszyngtona."
+   }
+  },
+  {
+   "ref": "streets:swietej_kingi",
+   "reason": "Ulica miała wcześniej nazwę J. Kochanowskiego, więc zdarzenie z 1917 r. to zmiana nazwy, a nie pierwsze nadanie.",
+   "fixed": {
+    "ref": "streets:swietej_kingi",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kinga (Kunegunda)",
+       "birth": 1234,
+       "death": 1292,
+       "wiki": "W1",
+       "role": {
+        "pl": "królewna węgierska, żona Bolesława Wstydliwego, księcia krakowsko-sandomierskiego",
+        "en": "Hungarian princess, wife of Bolesław the Chaste, Duke of Kraków and Sandomierz",
+        "de": "ungarische Königstochter, Gemahlin Bolesławs des Keuschen, des Herzogs von Krakau und Sandomir"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KUNEGUNDA, zdrobniale Kinga (1234-1292), królewna węgierska, żona Bolesława Wstydliwego, księcia krakowsko-sandomierskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KUNEGUNDA, zdrobniale Kinga (1234-1292), królewna węgierska, żona Bolesława Wstydliwego, księcia krakowsko-sandomierskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Patronką jest św. Kinga (Kunegunda, 1234–1292), królewna węgierska, żona Bolesława Wstydliwego, księcia krakowsko-sandomierskiego. Ulica powstała na początku XX w. po częściowej rozbiórce fortyfikacji i do 1917 r. nazywała się ul. J. Kochanowskiego. Obecną nazwę otrzymała w 1917 r., prawdopodobnie dlatego, że leży w sąsiedztwie ul. Wielickiej, trasy wylotowej w kierunku Wieliczki i Bochni, a podania ludowe łączą Kingę z odkryciem soli w tych miejscowościach.",
+      "en": "The street is named after St Kinga (Kunigunde, 1234–1292), a Hungarian princess and wife of Bolesław the Chaste, Duke of Kraków and Sandomierz. The street was created at the beginning of the 20th century after the partial demolition of fortifications and until 1917 was called ul. J. Kochanowskiego. It received its present name in 1917, probably because it lies near ulica Wielicka, the road leading out towards Wieliczka and Bochnia, and folk legends link Kinga with the discovery of salt in those towns.",
+      "de": "Namensgeberin ist die hl. Kinga (Kunigunde, 1234–1292), ungarische Königstochter und Gemahlin Bolesławs des Keuschen, des Herzogs von Krakau und Sandomir. Die Straße entstand Anfang des 20. Jh. nach dem teilweisen Abbruch der Befestigungen und hieß bis 1917 ul. J. Kochanowskiego. Den heutigen Namen erhielt sie 1917, wahrscheinlich weil sie in der Nähe der ulica Wielicka liegt, der Ausfallstraße in Richtung Wieliczka und Bochnia, und Volkssagen Kinga mit der Entdeckung des Salzes in diesen Orten verbinden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę otrzymała w r. 1917 (DRK 1917), prawdopodobnie dlatego, że"
+      },
+      {
+       "id": "M1",
+       "quote": "Podania ludowe łączą jej postać z odkryciem soli w Wieliczce i Bochni."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "ulica św. Kingi",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "do r. 1917 nazywała się ul. J. Kochanowskiego. Dzisiejszą nazwę otrzymała w r. 1917 (DRK 1917)"
+      }
+     }
+    ],
+    "flags": [
+     "name_reason_uncertain"
+    ],
+    "note": "Monografia podaje motyw nadania tylko jako prawdopodobny."
+   }
+  },
+  {
+   "ref": "streets:swietej_rodziny",
+   "reason": "Akt B1 wprost podaje pełną nazwę „Świętej Rodziny”, więc oba pola basis to document; dopisano rok nadania.",
+   "fixed": {
+    "ref": "streets:swietej_rodziny",
+    "category": "religious",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Świętej Rodziny"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1997 r. Odnosi się do Świętej Rodziny, czyli Jezusa, Najświętszej Maryi Panny i świętego Józefa.",
+      "en": "The name was given in 1997. It refers to the Holy Family: Jesus, the Virgin Mary and Saint Joseph.",
+      "de": "Der Name wurde 1997 vergeben. Er bezieht sich auf die Heilige Familie: Jesus, die Jungfrau Maria und den heiligen Josef."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Świętej Rodziny"
+      },
+      {
+       "id": "W1",
+       "quote": "rodzina, której członkami byli Jezus Chrystus, Najświętsza Maria Panna i święty Józef"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Holy Family",
+     "de": "Heilige Familie"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Świętej Rodziny",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "z dnia 1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Świętej Rodziny"
+      }
+     }
+    ],
+    "flags": [
+     "no_person_named"
+    ],
+    "note": "Akt wprost podaje Świętą Rodzinę; jej skład objaśniono na podstawie W1."
+   }
+  },
+  {
+   "ref": "streets:swietej_teresy",
+   "reason": "Poprawiono błędne sformułowania EN i DE; we wszystkich wersjach dodano czas wytyczenia ulicy z M1.",
+   "fixed": {
+    "ref": "streets:swietej_teresy",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1918 nazwę tę zmieniono na obecną (DRK 1918), pochodzącą od wezwania sąsiedniego kościoła."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wezwania sąsiedniego kościoła św. Teresy, należącego do karmelitanek bosych. Ulica, wytyczona pod koniec XIX w., od 1898 r. nosiła nazwę Stefana Czarnieckiego. W 1918 r. zmieniono ją na obecną, ponieważ w Podgórzu, przyłączonym do Krakowa w 1915 r., istniała już ul. S. Czarnieckiego.",
+      "en": "The name comes from the dedication of the neighbouring church of St Teresa, which belonged to the Discalced Carmelite nuns. The street, laid out at the end of the 19th century, was called ulica Stefana Czarnieckiego from 1898; in 1918 it was given its present name, because there was already a ul. S. Czarnieckiego in Podgórze, which had been incorporated into Kraków in 1915.",
+      "de": "Der Name stammt vom Patrozinium der benachbarten Kirche der hl. Teresa, die den Unbeschuhten Karmelitinnen gehörte. Die Ende des 19. Jh. angelegte Straße hieß ab 1898 ulica Stefana Czarnieckiego; 1918 erhielt sie ihren heutigen Namen, da es in Podgórze, das 1915 nach Krakau eingemeindet worden war, bereits eine ulica S. Czarnieckiego gab."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1918 nazwę tę zmieniono na obecną (DRK 1918), pochodzącą od wezwania sąsiedniego kościoła."
+      },
+      {
+       "id": "M1",
+       "quote": "Zmiana nazwy była konieczna ze względu na to, że w przyłączonym do Krakowa w r. 1915 Podgórzu istniała już ul. S. Czarnieckiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ul. Stefana Czarnieckiego",
+      "precision": "year",
+      "start": 1898,
+      "end": null,
+      "original_label": "od r. 1898",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona pod koniec XIX w. ulica nosiła od r. 1898 nazwę ul. Stefana Czarnieckiego (DRK 1898)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica św. Teresy",
+      "precision": "year",
+      "start": 1918,
+      "end": null,
+      "original_label": "W r. 1918",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1918 nazwę tę zmieniono na obecną (DRK 1918), pochodzącą od wezwania sąsiedniego kościoła."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:swietokrzyska",
+   "reason": "Zdanie o zmianie z 1912 r. odwracało sens słowa „jeszcze” i miało niejasny zaimek; poprawiono PL, EN i DE.",
+   "fixed": {
+    "ref": "streets:swietokrzyska",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ponieważ u zbiegu jej z ul Wrocławską znajdowała się figura ukrzyzowanego Chrystusa"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Świętego Krzyża. Na początku XX w. ulica nosiła nazwę ul. św. Krzyża, od figury ukrzyżowanego Chrystusa przy skrzyżowaniu z ul. Wrocławską. W 1912 r., po włączeniu Krowodrzy do Krakowa, w którym istniała już ul. św. Krzyża, pochodząca ze średniowiecza, nazwę zmieniono na obecną; zachowano związek z nazwą poprzednią.",
+      "en": "The name refers to the Holy Cross. At the start of the 20th century the street was called ul. św. Krzyża, after a figure of the crucified Christ at its junction with ulica Wrocławska. In 1912, after Krowodrza had been incorporated into Kraków, which already had a ul. św. Krzyża dating back to the Middle Ages, the name was changed to the present one; the link with the former name was kept.",
+      "de": "Der Name bezieht sich auf das Heilige Kreuz. Anfang des 20. Jh. hieß die Straße ul. św. Krzyża, nach einem Kruzifix an der Kreuzung mit der ulica Wrocławska. Nach der Eingemeindung Krowodrzas nach Krakau, wo es bereits eine aus dem Mittelalter stammende ul. św. Krzyża gab, wurde der Name 1912 in den heutigen geändert; die Verbindung zum früheren Namen blieb erhalten."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ponieważ u zbiegu jej z ul Wrocławską znajdowała się figura ukrzyzowanego Chrystusa"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1912 (DRK 1912), po włączeniu Krowodrzy do Krakowa, w którym istniała średniowieczna jeszcze ul. Św. Krzyża."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Holy Cross",
+     "de": "Heilig-Kreuz"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "ulica Świętokrzyska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1912 (DRK 1912), po włączeniu Krowodrzy do Krakowa, w którym istniała średniowieczna jeszcze ul. Św. Krzyża."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zabiniec",
+   "reason": "Treść zgodna z M1; usunięto sztuczny zapis dekady w EN i DE („the thirties of the 20th century”).",
+   "fixed": {
+    "ref": "streets:zabiniec",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to dawna nazwa mokrych łąk, położonych w sąsiedztwie Białuchy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej nazwy mokrych łąk położonych w sąsiedztwie Białuchy. Do lat trzydziestych XX w. ulica była częścią ul. Murowanej, którą linia kolejowa do Warszawy, budowana w latach 1931–1934, rozdzieliła na dwie osobne ulice. Około 1955 r. części położonej za torem nadano nazwę Żabiniec; już w 1918 r. notowano Drogę Żabiniec.",
+      "en": "The name comes from the old name of wet meadows near the Białucha river. The street was part of ulica Murowana until the railway line to Warsaw, built in 1931–1934, split it into two separate streets. Around 1955 the part beyond the track was named Żabiniec; a Droga Żabiniec was already recorded in 1918.",
+      "de": "Der Name geht auf die alte Bezeichnung feuchter Wiesen in der Nähe der Białucha zurück. Die Straße war Teil der ulica Murowana, bis diese durch die 1931–1934 gebaute Bahnlinie nach Warschau in zwei getrennte Straßen geteilt wurde. Um 1955 erhielt der Teil jenseits des Gleises den Namen Żabiniec; eine Droga Żabiniec ist bereits 1918 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to dawna nazwa mokrych łąk, położonych w sąsiedztwie Białuchy."
+      },
+      {
+       "id": "M1",
+       "quote": "Około r. 1955 (W 1956) części położonej za torem nadano nazwę Żytnia Żabiniec (por. Droga Żabiniec DRK 1918)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Droga Żabiniec",
+      "precision": "year",
+      "start": 1918,
+      "end": null,
+      "original_label": "DRK 1918",
+      "ev": {
+       "id": "M1",
+       "quote": "Około r. 1955 (W 1956) części położonej za torem nadano nazwę Żytnia Żabiniec (por. Droga Żabiniec DRK 1918)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Żabiniec",
+      "precision": "range",
+      "start": 1931,
+      "end": 1934,
+      "original_label": "w l. 1931-1934",
+      "ev": {
+       "id": "M1",
+       "quote": "Budowana w l. 1931-1934 linia kolejowa do Warszawy rozdzieliła ją na dwie osobne ulice."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Żabiniec",
+      "precision": "circa",
+      "start": 1955,
+      "end": null,
+      "original_label": "Około r. 1955",
+      "ev": {
+       "id": "M1",
+       "quote": "Około r. 1955 (W 1956) części położonej za torem nadano nazwę Żytnia Żabiniec (por. Droga Żabiniec DRK 1918)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wyraz „Żytnia” w cytacie to nagłówek strony wtrącony przez OCR, nie część nazwy."
+   }
+  },
+  {
+   "ref": "streets:swietego_tomasza",
+   "reason": "Najstarszy datowany rokiem zapis nazwy Żydowska w M1 pochodzi z 1494 r., nie z 1632 r.",
+   "fixed": {
+    "ref": "streets:swietego_tomasza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nosił ją w drugiej połowie XIX w. fragment ulicy pomiędzy ulicami Floriańską a Szpitalną. Kościół św. Tomasza zbudowali na rogu ul. Szpitalnej w r. 1618"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z kościołem św. Tomasza, zbudowanym w 1618 r. na rogu ul. Szpitalnej; w drugiej połowie XIX w. nosił ją tylko odcinek między ulicami Floriańską a Szpitalną. Inne części ulicy, wytyczonej na podstawie planu lokacyjnego z 1257 r., miały osobne nazwy, m.in. Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia i Różana. W 1881 r. Rada Miejska zniosła nazwy odcinków i całość nazwała ul. św. Tomasza. W latach 1955–1990 była to ul. Ludwika Solskiego.",
+      "en": "The name is linked to the church of St Thomas, built in 1618 on the corner of ulica Szpitalna; in the second half of the 19th century only the section between ulica Floriańska and ulica Szpitalna bore it. Other parts of the street, laid out according to the town foundation plan of 1257, had separate names, including Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia and Różana. In 1881 the City Council abolished the names of the sections and named the whole street ul. św. Tomasza. From 1955 to 1990 it was ul. Ludwika Solskiego.",
+      "de": "Der Name hängt mit der Kirche des hl. Thomas zusammen, die 1618 an der Ecke der ulica Szpitalna erbaut wurde; in der zweiten Hälfte des 19. Jahrhunderts trug ihn nur der Abschnitt zwischen der ulica Floriańska und der ulica Szpitalna. Andere Teile der nach dem Lokationsplan von 1257 angelegten Straße hatten eigene Namen, darunter Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia und Różana. 1881 schaffte der Stadtrat die Namen der Abschnitte ab und nannte die ganze Straße ul. św. Tomasza. Von 1955 bis 1990 hieß sie ul. Ludwika Solskiego."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Historia nazw tej ulicy, wytyczonej na podstawie planu lokacyjnego z r. 1257, jest jeszcze bardziej niejasna i skomplikowana"
+      },
+      {
+       "id": "M1",
+       "quote": "Nosił ją w drugiej połowie XIX w. fragment ulicy pomiędzy ulicami Floriańską a Szpitalną. Kościół św. Tomasza zbudowali na rogu ul. Szpitalnej w r. 1618"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 (DRK 1881) Rada Miejska postanowiła znieść dotychczasowe nazwy poszczególnych odcinków ulicy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica św. Tomasza",
+      "precision": "year",
+      "start": 1257,
+      "end": null,
+      "original_label": "z r. 1257",
+      "ev": {
+       "id": "M1",
+       "quote": "Historia nazw tej ulicy, wytyczonej na podstawie planu lokacyjnego z r. 1257, jest jeszcze bardziej niejasna i skomplikowana"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Szpiglarska",
+      "precision": "year",
+      "start": 1357,
+      "end": null,
+      "original_label": "In platea Speculatorum 1357",
+      "ev": {
+       "id": "M1",
+       "quote": "nieco później nazywana już była ul. Szpiglarską: łac. In platea Speculatorum 1357 RmK I, 1684"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Żydowska",
+      "precision": "year",
+      "start": 1494,
+      "end": null,
+      "original_label": "1494",
+      "ev": {
+       "id": "M1",
+       "quote": "zaczęto nazywać ul. Żydowską: Platea Speculatorum seu judaeorum XV Tomk 101, Anno ... 1494 ... ignis devoravit ... plateas ... Iudeorum, Sancti Stephani 1494 MPH V, 908"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Różana",
+      "precision": "year",
+      "start": 1725,
+      "end": null,
+      "original_label": "1725",
+      "ev": {
+       "id": "M1",
+       "quote": "o zabranie gruntu na Różanej ulicy przez 00. Soc. Iesu 1725 Tomk 108"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ul. św. Tomasza",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 (DRK 1881) Rada Miejska postanowiła znieść dotychczasowe nazwy poszczególnych odcinków ulicy (Żydowska, Wolbromska, Kącik, św. Tomasza, Różana) i nadała całości nazwę ul. św. Tomasza."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Ludwika Solskiego",
+      "precision": "year",
+      "start": 1955,
+      "end": null,
+      "original_label": "W r. 1955",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1955 ulicę przemianowano na ul. Ludwika Solskiego, a w r. 1990 przywrócono nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ul. Św. Tomasza",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 1/ ul. Ludwika Solskiego na ul. Św. Tomasza,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dawne nazwy (Szpiglarska, Żydowska, Różana) dotyczyły tylko odcinków ulicy."
+   }
+  },
+  {
+   "ref": "streets:swietego_wawrzynca",
+   "reason": "Jednolity zapis: 1850–1899 → 1851–1900.",
+   "fixed": {
+    "ref": "streets:swietego_wawrzynca",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w czasie lokacji Kazimierza, byc może w mIeJSCU wcześniejszej drogi prowadzącej do kościoła św. Wawrzyńca"
+      },
+      {
+       "id": "M1",
+       "quote": "Domum, sitam sicuti itur ad ecclesiam sancti Laurentii 1376 Chm 72"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z kościołem św. Wawrzyńca, pierwotnie parafialnym kościołem wsi Bawół, rozebranym na początku XIX w. Ulicę wytyczono w czasie lokacji Kazimierza, być może w miejscu wcześniejszej drogi prowadzącej do tego kościoła. Nazwa kształtowała się w drugiej połowie XIV w.; łacińska forma Platea s. Laurencii pochodzi z 1390 r. Do połowy XIX w. używano formy ulica Wawrzyniecka, potem przyjęła się obecna. Odcinek za ul. Starowiślną powstał około 1909 r.",
+      "en": "The name is linked to the church of St Lawrence, originally the parish church of the village of Bawół, demolished at the beginning of the 19th century. The street was laid out when Kazimierz was founded as a town, perhaps on the site of an earlier road leading to this church. The name took shape in the second half of the 14th century; the Latin form Platea s. Laurencii dates from 1390. Until the mid-19th century the form ulica Wawrzyniecka was used, after which the present one took hold. The section beyond ulica Starowiślna was built around 1909.",
+      "de": "Der Name hängt mit der Kirche des hl. Laurentius zusammen, ursprünglich Pfarrkirche des Dorfes Bawół, die Anfang des 19. Jh. abgetragen wurde. Die Straße wurde bei der Stadtgründung von Kazimierz angelegt, vielleicht an der Stelle eines älteren Weges zu dieser Kirche. Der Name bildete sich in der zweiten Hälfte des 14. Jh. heraus; die lateinische Form Platea s. Laurencii stammt von 1390. Bis zur Mitte des 19. Jh. war die Form ulica Wawrzyniecka gebräuchlich, danach setzte sich die heutige durch. Der Abschnitt jenseits der ulica Starowiślna entstand um 1909."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w czasie lokacji Kazimierza, byc może w mIeJSCU wcześniejszej drogi prowadzącej do kościoła św. Wawrzyńca"
+      },
+      {
+       "id": "M1",
+       "quote": "Domum, sitam sicuti itur ad ecclesiam sancti Laurentii 1376 Chm 72"
+      },
+      {
+       "id": "M1",
+       "quote": "Aż do połowy XIX w. używana była w odmiennej niż dzisiejsza formie: ulica Wawrzyniecka (1792 Tomk 217, P 1836), następnie przybrała postać obecną."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea s. Laurencii",
+      "precision": "year",
+      "start": 1390,
+      "end": null,
+      "original_label": "Platea s. Laurencii 1390",
+      "ev": {
+       "id": "M1",
+       "quote": "później już Platea s. Laurencii 1390 Chm 252"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ulica Wawrzyniecka",
+      "precision": "year",
+      "start": 1792,
+      "end": null,
+      "original_label": "ulica Wawrzyniecka (1792",
+      "ev": {
+       "id": "M1",
+       "quote": "Aż do połowy XIX w. używana była w odmiennej niż dzisiejsza formie: ulica Wawrzyniecka (1792 Tomk 217, P 1836), następnie przybrała postać obecną."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ul. św. Wawrzyńca",
+      "precision": "range",
+      "start": 1851,
+      "end": 1900,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "wyprostowanie jej przebiegu i przedłużenie do ul. Starowiślnej nastąpiło w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ul. św. Wawrzyńca",
+      "precision": "circa",
+      "start": 1909,
+      "end": null,
+      "original_label": "około r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "odcinek poza ul. Starowiślną powstał około r. 1909 (DRK 1909)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:swietego_lazarza",
+   "reason": "Jednolity zapis: 1850–1899 → 1851–1900. Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:swietego_lazarza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta miała związek ze znajdującym się w sąsiedztwie uniwersyteckim szpitalem św. Łazarza."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa miała związek z sąsiednim uniwersyteckim szpitalem św. Łazarza, który w 1788 r. znalazł się w tym miejscu, w budynkach po klasztorze karmelitów bosych (wcześniej mieścił się w pojezuickim gmachu koło kościoła św. Barbary). Ulica ukształtowała się w drugiej połowie XIX w., ale do początku XX w. była bezimienna; nieoficjalnie nazywano ją ul. 3 Maja. Obecną nazwę nadała jej Rada Miejska w 1909 r.",
+      "en": "The name was linked to the neighbouring university hospital of St Lazarus, which came to this site in 1788, into the buildings of a former monastery of the Discalced Carmelites (earlier it was housed in a former Jesuit building by the church of St Barbara). The street took shape in the second half of the 19th century but remained nameless until the early 20th century; unofficially it was called ul. 3 Maja. The City Council gave it its present name in 1909.",
+      "de": "Der Name hing mit dem benachbarten Universitätskrankenhaus des hl. Lazarus zusammen, das 1788 an diesen Ort kam, in die Gebäude eines ehemaligen Klosters der Unbeschuhten Karmeliten (zuvor war es in einem ehemaligen Jesuitengebäude bei der Kirche der hl. Barbara untergebracht). Die Straße bildete sich in der zweiten Hälfte des 19. Jh. heraus, blieb aber bis Anfang des 20. Jh. namenlos; inoffiziell nannte man sie ul. 3 Maja. Den heutigen Namen gab ihr der Stadtrat 1909."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta miała związek ze znajdującym się w sąsiedztwie uniwersyteckim szpitalem św. Łazarza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. św. Łazarza",
+      "precision": "range",
+      "start": 1851,
+      "end": 1878,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica ukształtowała się w drugiej połowie XIX w. (P 1878), ale do początku XX w. była bezimienna."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. 3 Maja",
+      "precision": "year",
+      "start": 1906,
+      "end": null,
+      "original_label": "ul. 3 Maja (P 1906)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nieoficjalnie nazywano ją ul. 3 Maja (P 1906)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ul. św. Łazarza",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę nadała jej oficjalnie Rada Miejska w r. 1909 (DRK 1909)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  }
+ ]
+}

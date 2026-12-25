@@ -1,0 +1,117 @@
+{
+ "batch": "L003",
+ "items": [
+  {
+   "ref": "landmarks:os_szkolne",
+   "reason": "[R20] Literal DE był członem złożenia z łącznikiem; zastąpiono go naturalnym słowem albo null.",
+   "fixed": {
+    "ref": "landmarks:os_szkolne",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „szkolny” (związany ze szkołą). Do 1959 r. osiedle nosiło oznaczenie B-1. Powstało w latach 1950–1955.",
+      "en": "The name comes from the Polish adjective “szkolny” (related to a school). Until 1959 the estate was designated B-1. It was built between 1950 and 1955.",
+      "de": "Der Name stammt vom polnischen Adjektiv „szkolny“ (die Schule betreffend). Bis 1959 trug die Siedlung die Bezeichnung B-1. Sie wurde zwischen 1950 und 1955 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Szkolne (do roku 1959 osiedle B-1)"
+      },
+      {
+       "id": "W1",
+       "quote": "Osiedle Szkolne wybudowano w latach 1950–1955."
+      }
+     ]
+    },
+    "literal": {
+     "en": "School",
+     "de": "Schule"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Szkolne",
+      "precision": "range",
+      "start": 1950,
+      "end": 1955,
+      "original_label": "wybudowano w latach 1950–1955",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Szkolne wybudowano w latach 1950–1955."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Szkolne",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle B-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Szkolne (do roku 1959 osiedle B-1)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_handlowe",
+   "reason": "[R20] Literal DE był członem złożenia z łącznikiem; zastąpiono go naturalnym słowem albo null.",
+   "fixed": {
+    "ref": "landmarks:os_handlowe",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „handlowy” (związany z handlem). Do 1959 r. osiedle nosiło oznaczenie D-2.",
+      "en": "The name comes from the Polish adjective “handlowy” (related to trade). Until 1959 the estate was designated D-2.",
+      "de": "Der Name stammt vom polnischen Adjektiv „handlowy“ (den Handel betreffend). Bis 1959 trug die Siedlung die Bezeichnung D-2."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Handlowe (do roku 1959 Osiedle D-2)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Commercial",
+     "de": "Handel"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Handlowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle D-2",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Handlowe (do roku 1959 Osiedle D-2)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  }
+ ]
+}

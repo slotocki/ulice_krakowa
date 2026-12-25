@@ -5,6 +5,10 @@ Wzbogaca pasujące obiekty w GeoJSON o metadane uchwały z 1912 roku:
 dawny przebieg/nazwę, dzielnicę oraz referencję do strony i czytnika.
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import os
 import sys

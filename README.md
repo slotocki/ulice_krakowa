@@ -32,31 +32,19 @@ Następnie otwórz w przeglądarce adres:
    * Wyszukiwanie po nazwisku patrona, pełnej nazwie oraz słowach kluczowych w etymologii.
    * Pełna obsługa klawiatury (strzałki góra/dół, Enter, Escape).
 
-3. **Panel boczny z metryką ulicy:**
-   * **Ulice z nowożytną uchwałą RMK (np. ul. Lema, ul. Szymborskiej):** wyświetla numer uchwały, datę, cytat z oficjalnego uzasadnienia i bezpośredni przycisk otwierający dokument w BIP Kraków.
-   * **Ulice historyczne (np. ul. Floriańska, ul. Grodzka, ul. Szeroka):** wskazuje metrykę historyczną (XIII–XV w.) i linkuje do opracowania naukowego w Repozytorium Cyfrowym Instytutów Naukowych (RCIN).
+3. **Panel boczny, który mówi, skąd wiadomo:**
+   * Każdy opis ma stopień wiedzy: potwierdzony w źródle, odczytany z samej nazwy albo nieustalony.
+   * Pod nazwą widać rok nadania, przywrócenia lub najstarszego zapisu dzisiejszej nazwy, jeśli da się go udokumentować.
+   * Uchwały prowadzą do BIP, hasła monografii do strony w Repozytorium Cyfrowym Instytutów Naukowych (RCIN).
+   * Treść jest po polsku, angielsku i niemiecku.
 
 ---
 
-## 🛠️ Skrypty automatyzacji i Data Engineering
+## 🛠️ Dane i ich przebudowa
 
-W katalogu `scripts/` znajdują się skrypty do zbierania pełnych danych:
+Opisy, dowody, recenzje i audyt leżą w `data/curation/` i `docs/audits/`. Jak poprawić opis, przebudować wydanie, zainstalować je i cofnąć: **[docs/CURATION.md](docs/CURATION.md)**.
 
-### 1. Pobieranie uchwał z BIP Kraków (`scripts/scrape_bip_krakow.py`)
-Przeszukuje Biuletyn Informacji Publicznej Miasta Krakowa, parsuje wyniki, wyodrębnia sygnaturę uchwały, datę, wykrytą nazwę ulicy oraz treść sekcji **UZASADNIENIE**:
-```bash
-python scripts/scrape_bip_krakow.py --phrase "w sprawie nadania nazwy ulicy" --limit 10 --output data/uchwaly_bip.json
-```
-
-### 2. Pobieranie geometrii z OpenStreetMap (`scripts/fetch_osm_krakow.py`)
-Odpytuje Overpass API o wszystkie ulice Krakowa i łączy odcinki drogowe w GeoJSON (MultiLineString):
-```bash
-# Pobranie konkretnej ulicy:
-python scripts/fetch_osm_krakow.py --street "Stanisława Lema"
-
-# Pobranie wszystkich dróg w Krakowie (może zająć 1-2 minuty):
-python scripts/fetch_osm_krakow.py --output data/krakow_streets.geojson
-```
+Plików `data/krakow_*.geojson` nie edytuj ręcznie. Dawne skrypty zapisujące te pliki są wyłączone.
 
 ---
 
@@ -66,3 +54,5 @@ python scripts/fetch_osm_krakow.py --output data/krakow_streets.geojson
 * **Główny Urząd Statystyczny (GUS):** Rejestr TERYT / baza ULIC (oficjalne słowniki nazw ulic w gminie 1261011 Kraków).
 * **OpenStreetMap & CARTO:** wektorowe linie ulic i estetyczne kafelki kartograficzne.
 * **Polska Akademia Nauk (PAN):** Elżbieta Supranowicz, *„Nazwy ulic Krakowa”* (1995) – legalnie dostępna w Repozytorium Cyfrowym Instytutów Naukowych (RCIN).
+* **MSIP Kraków:** granice miasta i dzielnic (stan po zmianach z 2014 r.).
+* **Wikipedia i Wikimedia Commons:** biogramy i portrety na wolnych licencjach. Nie służą jako dowód, kogo upamiętnia ulica.

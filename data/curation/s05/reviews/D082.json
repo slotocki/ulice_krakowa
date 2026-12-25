@@ -1,0 +1,929 @@
+{
+ "batch": "D082",
+ "items": [
+  {
+   "ref": "streets:wladyslawa_czaplickiego",
+   "decision": "corrected",
+   "reason": "Akt podaje tylko „Władysława Czaplickiego”, a jedyny kandydat W1 to Ferdynand Władysław Czaplicki (inne pierwsze imię), więc jego dat i roli nie wolno przypisać patronowi; dodano flagi homonym_risk i no_biography.",
+   "fixed": {
+    "ref": "streets:wladyslawa_czaplickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Czaplicki",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Władysława Czaplickiego /wg PESEL Czaplickiego /"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 18 listopada 2009 r. Ulica otrzymała imię Władysława Czaplickiego.",
+      "en": "The name was given by a resolution of the Kraków City Council of 18 November 2009. The street was named after Władysław Czaplicki.",
+      "de": "Der Name wurde durch Beschluss des Krakauer Stadtrats vom 18. November 2009 vergeben. Die Straße wurde nach Władysław Czaplicki benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/1121/09 z dnia 2009-11-18, § 1: Nadaje się nazwę: 1) ul. Władysława Czaplickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Czaplickiego",
+      "precision": "day",
+      "start": "2009-11-18",
+      "end": null,
+      "original_label": "z dnia 2009-11-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/1121/09 z dnia 2009-11-18, § 1: Nadaje się nazwę: 1) ul. Władysława Czaplickiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk",
+     "no_biography"
+    ],
+    "note": "Akt nie wskazuje, o którego Władysława Czaplickiego chodzi. W1 opisuje Ferdynanda Władysława Czaplickiego (1828–1886); tożsamość niepotwierdzona, biogramu nie użyto."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_ekielskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1998 r. nadaje nazwę tej ulicy (Dzielnica VIII), W1 ma zgodne imię, nazwisko, daty i rolę krakowskiego architekta, a tłumaczenia są wierne."
+  },
+  {
+   "ref": "streets:wladyslawa_krygowskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 z 2005 r. dotyczy tej ulicy (Dzielnica X), a biogram z W1 (1906–1998) i tłumaczenia są zgodne z dowodem."
+  },
+  {
+   "ref": "streets:wladyslawa_klosinskiego",
+   "decision": "corrected",
+   "reason": "Błędna składnia DE („erhielt den Namen Władysław Kłosiński, eines Pädagogen”) i nienaturalne EN; cytat etymologii nie obejmował aktu z datą podaną w tekście.",
+   "fixed": {
+    "ref": "streets:wladyslawa_klosinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Kłosiński",
+       "birth": 1880,
+       "death": 1952,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski pedagog, autor elementarzy i podręczników nauczania początkowego",
+        "en": "Polish educator, author of primers and early-years textbooks",
+        "de": "polnischer Pädagoge, Autor von Fibeln und Lehrbüchern für den Anfangsunterricht"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Władysław Kłosiński (ur. 8 czerwca 1880 r. w Tarnowie, zm. 22 maja 1952 r. w Krakowie) – polski pedagog, autor elementarzy, podręczników nauczania początkowego i podręczników dla pedagogów"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę ul. Władysława Kłosińskiego dla drogi położonej w Dzielnicy II Grzegórzki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 6 listopada 2024 r. na wniosek Małopolskiego Centrum Edukacji. Dotąd bezimienna droga otrzymała imię Władysława Kłosińskiego, pedagoga i autora elementarzy.",
+      "en": "The name was given by a resolution of the Kraków City Council of 6 November 2024, at the request of the Małopolskie Centrum Edukacji (an education centre). The previously unnamed road was named after Władysław Kłosiński, an educator and author of primers.",
+      "de": "Der Name wurde durch Beschluss des Krakauer Stadtrats vom 6. November 2024 auf Antrag des Małopolskie Centrum Edukacji (eines Bildungszentrums) vergeben. Die bis dahin namenlose Straße wurde nach Władysław Kłosiński benannt, einem Pädagogen und Autor von Fibeln."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/323/24 z dnia 2024-11-06, § 1: Nadaje się nazwę ul. Władysława Kłosińskiego dla drogi położonej w Dzielnicy II Grzegórzki"
+      },
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o nazwanie imieniem Władysława Kłosińskiego, drogi zlokalizowanej na terenie Dzielnicy II Grzegórzki, wystąpiło Małopolskie Centrum Edukacji"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Kłosińskiego",
+      "precision": "day",
+      "start": "2024-11-06",
+      "end": null,
+      "original_label": "z dnia 2024-11-06",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/323/24 z dnia 2024-11-06, § 1: Nadaje się nazwę ul. Władysława Kłosińskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z uzasadnienia aktu (J1); daty z J1."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_ludwika_anczyca",
+   "decision": "corrected",
+   "reason": "W1 podaje pełną datę zgonu 28 lipca 1883 (rok 1863 w M1 to pomyłka druku lub OCR), więc rok 1883 należało wpisać; w tekście pominięto związek patrona z Salwatorem i tablicę na kościele, a nota błędnie podważała rok 1912.",
+   "fixed": {
+    "ref": "streets:wladyslawa_ludwika_anczyca",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Ludwik Anczyc",
+       "birth": 1823,
+       "death": 1883,
+       "wiki": "W1",
+       "role": {
+        "pl": "dramatopisarz, założyciel znanej drukarni, działacz oświatowy",
+        "en": "playwright, founder of a well-known printing house, educational activist",
+        "de": "Dramatiker, Gründer einer bekannten Druckerei, Bildungsaktivist"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW LUDWIK ANCZYC (1823-1863), dramatopisarz, założyciel znanej drukarni, działacz oświatowy"
+        },
+        {
+         "id": "W1",
+         "quote": "Władysław Ludwik Anczyc herbu Ancuta, pseudonimy literackie Kazimierz Góralczyk, W.A. Lasota (ur. 12 grudnia 1823 w Wilnie, zm. 28 lipca 1883 w Krakowie) – polski poeta, dramatopisarz, wydawca"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW LUDWIK ANCZYC (1823-1863), dramatopisarz, założyciel znanej drukarni, działacz oświatowy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono około 1911 r. na terenie częściowo zlikwidowanych austriackich szańców na Salwatorze. Nazwę otrzymała w 1912 r. Nazwa odnosi się do Władysława Ludwika Anczyca, dramatopisarza, założyciela znanej drukarni i działacza oświatowego. Okolice kościoła na Salwatorze były jego ulubionym miejscem, a na kościele wmurowano poświęconą mu tablicę.",
+      "en": "The street was laid out around 1911 on the site of partly dismantled Austrian ramparts in Salwator. It received its name in 1912. The name refers to Władysław Ludwik Anczyc, a playwright, founder of a well-known printing house and educational activist. The area around the church in Salwator was his favourite place, and a plaque in his memory was set into the church wall.",
+      "de": "Die Straße wurde um 1911 auf dem Gelände teilweise abgetragener österreichischer Schanzen in Salwator angelegt. Ihren Namen erhielt sie 1912. Der Name bezieht sich auf Władysław Ludwik Anczyc, einen Dramatiker, Gründer einer bekannten Druckerei und Bildungsaktivisten. Die Umgebung der Kirche in Salwator war sein Lieblingsort, und an der Kirche wurde eine Gedenktafel für ihn angebracht."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona około r. 1911 na terenie częściowo zlikwidowanych szańców"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912). WŁADYSŁAW LUDWIK ANCZYC"
+      },
+      {
+       "id": "M1",
+       "quote": "Okolice kościoła na Salwatorze były jego ulubionym miejscem; na kościele wmurowano tablicę pamiątkową ku jego czci"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Władysława Ludwika Anczyca",
+      "precision": "circa",
+      "start": 1911,
+      "end": null,
+      "original_label": "wytyczona około r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona około r. 1911 na terenie częściowo zlikwidowanych szańców"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Władysława Ludwika Anczyca",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [
+     "death_year_conflict"
+    ],
+    "note": "M1 podaje rok zgonu 1863, W1 pełną datę 28 lipca 1883; przyjęto 1883."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_podkowinskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1997 r. nadaje nazwę tej ulicy (Dzielnica IV), a daty 1866–1895 i rola malarza są w W1; tłumaczenia są wierne."
+  },
+  {
+   "ref": "streets:wladyslawa_poturalskiego",
+   "decision": "corrected",
+   "reason": "Zdanie DE „wurde von der bisherigen ul. Pionierów umbenannt” jest niepoprawne, a PL „przemianowano z dawnej ul. Pionierów” niezręczne; brak biogramu oceniono prawidłowo.",
+   "fixed": {
+    "ref": "streets:wladyslawa_poturalskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Poturalski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "90/ ul. Pionierów - na ul. Władysława Poturalskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 14 czerwca 1991 r.; wcześniej była to ul. Pionierów. Nazwa odnosi się do Władysława Poturalskiego.",
+      "en": "The name was given by a resolution of the Kraków City Council of 14 June 1991; the street was previously called ul. Pionierów. The name refers to Władysław Poturalski.",
+      "de": "Der Name wurde durch Beschluss des Krakauer Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. Pionierów. Der Name bezieht sich auf Władysław Poturalski."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 90/ ul. Pionierów - na ul. Władysława Poturalskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Poturalskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 90/ ul. Pionierów - na ul. Władysława Poturalskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Materiał nie zawiera biogramu osoby; akt podaje tylko imię i nazwisko."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_raczkiewicza",
+   "decision": "corrected",
+   "reason": "Pominięto najważniejszy fakt o patronie z W1: był prezydentem Rzeczypospolitej Polskiej na uchodźstwie (1939–1947); poprawiono też sztuczne sformułowania o zmianie nazwy.",
+   "fixed": {
+    "ref": "streets:wladyslawa_raczkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Raczkiewicz",
+       "birth": 1885,
+       "death": 1947,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski adwokat i polityk, prezydent RP na uchodźstwie (1939–1947)",
+        "en": "Polish lawyer and politician, President of Poland in exile (1939–1947)",
+        "de": "polnischer Rechtsanwalt und Politiker, Präsident der Republik Polen im Exil (1939–1947)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Władysław Raczkiewicz (ur. 16 stycznia?/28 stycznia 1885 w Kutaisi, zm. 6 czerwca 1947 w Ruthin) – polski adwokat, działacz niepodległościowy, polityczny, społeczny i wojskowy"
+        },
+        {
+         "id": "W1",
+         "quote": "prezydent Rzeczypospolitej Polskiej na uchodźstwie (1939–1947)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "113/ ul. W. Wadasa - na ul. Władysława Raczkiewicza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 14 czerwca 1991 r.; wcześniej była to ul. W. Wadasa. Nazwa odnosi się do Władysława Raczkiewicza, adwokata i polityka, prezydenta Rzeczypospolitej Polskiej na uchodźstwie w latach 1939–1947.",
+      "en": "The name was given by a resolution of the Kraków City Council of 14 June 1991; the street was previously called ul. W. Wadasa. The name refers to Władysław Raczkiewicz, a lawyer and politician who was President of Poland in exile from 1939 to 1947.",
+      "de": "Der Name wurde durch Beschluss des Krakauer Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. W. Wadasa. Der Name bezieht sich auf Władysław Raczkiewicz, einen Rechtsanwalt und Politiker, der von 1939 bis 1947 Präsident der Republik Polen im Exil war."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 113/ ul. W. Wadasa - na ul. Władysława Raczkiewicza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Raczkiewicza",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 113/ ul. W. Wadasa - na ul. Władysława Raczkiewicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie wskazuje, którą osobę upamiętniono; biogram z jedynego kandydata W1, bez potwierdzenia tożsamości."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_reymonta",
+   "decision": "corrected",
+   "reason": "Błąd rodzaju w DE („eines abgetragenen Bastions” zamiast „einer abgetragenen Bastion”), niezręczne EN oraz pominięta informacja, że ulica sięgała początkowo tylko ul. Miechowskiej, a dalszy ciąg powstał po wojnie.",
+   "fixed": {
+    "ref": "streets:wladyslawa_reymonta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Reymont",
+       "birth": 1867,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "pisarz i publicysta, laureat Nagrody Nobla w dziedzinie literatury",
+        "en": "writer and journalist, winner of the Nobel Prize in Literature",
+        "de": "Schriftsteller und Publizist, Literaturnobelpreisträger"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW STANISŁAW REYMONT, właściwie Rejment (1867-1925), słynny pisarz i publicysta, laureat literackiej nagrody Nobla (1924)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW STANISŁAW REYMONT, właściwie Rejment (1867-1925), słynny pisarz i publicysta, laureat literackiej nagrody Nobla (1924)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w 1923 r. w miejscu rozebranego bastionu w Czarnej Wsi. Nazwę otrzymała w 1926 r.; sięgała wtedy jedynie do ul. Miechowskiej, a dalszy ciąg powstał po wojnie. Nazwa odnosi się do Władysława Stanisława Reymonta (1867–1925), pisarza i laureata Nagrody Nobla w dziedzinie literatury.",
+      "en": "The street was laid out in 1923 on the site of a demolished bastion in Czarna Wieś. It received its name in 1926; at that time it ran only as far as ul. Miechowska, and the rest was built after the war. The name refers to Władysław Stanisław Reymont (1867–1925), a writer and winner of the Nobel Prize in Literature.",
+      "de": "Die Straße wurde 1923 an der Stelle einer abgetragenen Bastion in Czarna Wieś angelegt. Ihren Namen erhielt sie 1926; damals reichte sie nur bis zur ul. Miechowska, die Fortsetzung entstand nach dem Krieg. Der Name bezieht sich auf Władysław Stanisław Reymont (1867–1925), einen Schriftsteller und Literaturnobelpreisträger."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1923 w miejscu rozebranego wówczas bastionu"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1926 (DRK 1926). Sięgała wtedy jedynie do ul. Miechowskiej, ciąg dalszy powstał po wojnie. WŁADYSŁAW STANISŁAW REYMONT"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Władysława Reymonta",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "wytyczono w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1923 w miejscu rozebranego wówczas bastionu"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Władysława Reymonta",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1926 (DRK 1926)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "X1 (odsyłacz Reymonta Władysława Boczna) dotyczy innego obiektu i nie został użyty."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_spasowskiego",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia zmiany nazwy urywał się przed nową nazwą, a zdanie „Nazwa odnosi się do filozofa…” (też w EN i DE) sugerowało nieokreśloną osobę; rok 1965 i dawna nazwa są prawidłowe.",
+   "fixed": {
+    "ref": "streets:wladyslawa_spasowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Spasowski",
+       "birth": 1877,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "filozof i pedagog, twórca koncepcji szkoły pracy",
+        "en": "philosopher and educator, author of the concept of the work school",
+        "de": "Philosoph und Pädagoge, Urheber des Konzepts der Arbeitsschule"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog, działacz lewicowego Związku Nauczycielstwa Polskiego, twórca koncepcji tzw. szkoły pracy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog, działacz lewicowego Związku Nauczycielstwa Polskiego, twórca koncepcji tzw. szkoły pracy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach pięćdziesiątych XX w. Do 1965 r. nazywała się ul. Łobzowska Boczna, po czym otrzymała imię Władysława Spasowskiego (1877–1941), filozofa i pedagoga, twórcy koncepcji tzw. szkoły pracy.",
+      "en": "The street was laid out in the fifties of the 20th century. Until 1965 it was called ul. Łobzowska Boczna; it was then named after Władysław Spasowski (1877–1941), a philosopher and educator who developed the concept of the “work school”.",
+      "de": "Die Straße wurde in den fünfziger Jahren des 20. Jahrhunderts angelegt. Bis 1965 hieß sie ul. Łobzowska Boczna, danach wurde sie nach Władysław Spasowski (1877–1941) benannt, einem Philosophen und Pädagogen, der das Konzept der sogenannten Arbeitsschule entwickelte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych XX w. ulica do r. 1965 nazywała SIę ul. Łobzowska Boczna (W 1966). WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Łobzowska Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "Wytyczona w latach pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych XX w. ulica do r. 1965 nazywała SIę ul. Łobzowska Boczna"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Władysława Spasowskiego",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "do r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "do r. 1965 nazywała SIę ul. Łobzowska Boczna (W 1966). WŁADYSŁAW SPASOWSKI (1877-1941), filozof, pedagog"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1966 w nawiasie monografii to rok źródła, nie zdarzenia. Zakres lat 50. przyjęto jako 1950–1959."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_syrokomli",
+   "decision": "corrected",
+   "reason": "Błąd chronologii: Norbertańska nie była nazwą wcześniejszą, lecz używaną przez krótki czas także obok obecnej (źródło z 1926 r., po nadaniu w 1918 r.); dodano jej poświadczenie i prawdziwe nazwisko poety, poprawiono „eines Bastions” w DE.",
+   "fixed": {
+    "ref": "streets:wladyslawa_syrokomli",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Syrokomla",
+       "birth": 1823,
+       "death": 1862,
+       "wiki": "W1",
+       "role": {
+        "pl": "poeta i tłumacz epoki romantyzmu",
+        "en": "poet and translator of the Romantic era",
+        "de": "Dichter und Übersetzer der Romantik"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW SYROKOMLA, właściwie Ludwik Kondratowicz (1823-1862), poeta"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 17 września?/29 września 1823 w Smolhowie, zm. 15 września 1862 w Wilnie) – polsko-białoruski poeta i tłumacz epoki romantyzmu"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SYROKOMLA, właściwie Ludwik Kondratowicz (1823-1862), poeta"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono około 1911 r. na gruntach norbertanek, w miejscu dawnych okopów kościuszkowskich i późniejszego austriackiego bastionu. Obecną nazwę otrzymała w 1918 r.; przez krótki czas nazywano ją także, ze względu na położenie, ul. Norbertańską. Nazwa odnosi się do Władysława Syrokomli, właściwie Ludwika Kondratowicza (1823–1862), poety zwanego „lirnikiem wioskowym”.",
+      "en": "The street was laid out around 1911 on land belonging to the Norbertine nuns, on the site of the former Kościuszko entrenchments and a later Austrian bastion. It received its current name in 1918; for a short time it was also called ul. Norbertańska because of its location. The name refers to Władysław Syrokomla, whose real name was Ludwik Kondratowicz (1823–1862), a poet known as the “village lyre-player”.",
+      "de": "Die Straße wurde um 1911 auf Grundstücken der Norbertinerinnen angelegt, an der Stelle der früheren Kościuszko-Schanzen und einer späteren österreichischen Bastion. Ihren heutigen Namen erhielt sie 1918; für kurze Zeit wurde sie wegen ihrer Lage auch ul. Norbertańska genannt. Der Name bezieht sich auf Władysław Syrokomla, eigentlich Ludwik Kondratowicz (1823–1862), einen Dichter, der als „Dorfleierspieler“ bekannt war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1911 (Otwarcie ulicy na gruntach p Norbertanek DRK 1911)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała w r. 1918 (DRK 1918)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przez pewien (krótki zresztą) okres ulicę nazywano także - w związku z jej położeniem - ul. Norbertanskq (DRK 1926)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Władysława Syrokomli",
+      "precision": "circa",
+      "start": 1911,
+      "end": null,
+      "original_label": "wytyczona około r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1911 (Otwarcie ulicy na gruntach p Norbertanek DRK 1911)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Władysława Syrokomli",
+      "precision": "year",
+      "start": 1918,
+      "end": null,
+      "original_label": "nazwę obecną otrzymała w r. 1918",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała w r. 1918 (DRK 1918)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Norbertańska",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "DRK 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Przez pewien (krótki zresztą) okres ulicę nazywano także - w związku z jej położeniem - ul. Norbertanskq (DRK 1926)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Forma „Norbertanskq” w M1 to błąd OCR (Norbertańską); 1926 to rok źródła, stąd poświadczenie, nie nadanie."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_taklinskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 tylko koryguje przebieg istniejącej ulicy, więc geometry_changed i basis name_only są właściwe; jedyny kandydat W1 ma identyczne imię i nazwisko, a daty i rola są zgodne z cytatem."
+  },
+  {
+   "ref": "streets:wladyslawa_warnenczyka",
+   "decision": "corrected",
+   "reason": "Rok 1917 to zmiana istniejącej nazwy (T. Kościuszki), a nie pierwsze nadanie; w tekście zabrakło wyjaśnienia nazwy Ku Plantom (park zwany Plantami Sokolskimi), a cytat patrona pomijał jego imię.",
+   "fixed": {
+    "ref": "streets:wladyslawa_warnenczyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław III Warneńczyk",
+       "birth": 1424,
+       "death": 1444,
+       "wiki": "W1",
+       "role": {
+        "pl": "król Polski i Węgier",
+        "en": "King of Poland and Hungary",
+        "de": "König von Polen und Ungarn"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW III WARNEŃCZTI{ (1424-1444), król polski i węgierski, zginął w bitwie z Turkami pod Warną"
+        },
+        {
+         "id": "W1",
+         "quote": "Władysław III Warneńczyk (ur. 31 października 1424 w Krakowie, zm. 10 listopada 1444 pod Warną) – król Polski, król Węgier"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW III WARNEŃCZTI{ (1424-1444), król polski i węgierski, zginął w bitwie z Turkami pod Warną"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w drugiej połowie XIX w. na podmokłych terenach między ul. Kalwaryjską a brzegiem Wisły, gdzie założono wówczas park, tzw. Planty Sokolskie; stąd jej pierwotna nazwa: ul. Ku Plantom. Pod koniec XIX w. nazwę zmieniono na ul. T. Kościuszki, a w 1917 r. nadano obecną. Odnosi się ona do króla Władysława III Warneńczyka (1424–1444), który zginął w bitwie z Turkami pod Warną.",
+      "en": "The street came into being in the second half of the 19th century on marshy ground between ul. Kalwaryjska and the bank of the Vistula, where a park known as Planty Sokolskie was laid out at that time; hence its original name, ul. Ku Plantom (“Towards the Planty”). At the end of the 19th century it was renamed ul. T. Kościuszki, and in 1917 it received its current name. This refers to King Władysław III Warneńczyk (1424–1444), who was killed fighting the Turks at the Battle of Varna.",
+      "de": "Die Straße entstand in der zweiten Hälfte des 19. Jahrhunderts auf sumpfigem Gelände zwischen der ul. Kalwaryjska und dem Weichselufer, wo damals ein Park, die sogenannten Planty Sokolskie, angelegt wurde; daher ihr ursprünglicher Name ul. Ku Plantom („Zu den Planty“). Ende des 19. Jahrhunderts wurde sie in ul. T. Kościuszki umbenannt, 1917 erhielt sie ihren heutigen Namen. Er bezieht sich auf König Władysław III. Warneńczyk (1424–1444), der in der Schlacht bei Warna gegen die Türken fiel."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "gdzie założono wówczas park, tzw. Planty Sokolskie. Stąd też pierwotna nazwa ulicy brzmiała: ul. Ku Plantom"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę zmieniono na ul. T. Kościuszki (P 1900), zaś w r. 1917 nadano nazwę obecną (DRK 1917)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ku Plantom",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "powstała w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w. na nie wykorzystanych do tego czasu podmokłych terenach"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "T. Kościuszki",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "Pod koniec XIX w. nazwę zmieniono na ul. T. Kościuszki",
+      "ev": {
+       "id": "M1",
+       "quote": "Pod koniec XIX w. nazwę zmieniono na ul. T. Kościuszki (P 1900)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Władysława Warneńczyka",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę zmieniono na ul. T. Kościuszki (P 1900), zaś w r. 1917 nadano nazwę obecną (DRK 1917). WŁADYSŁAW III"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres „pod koniec XIX w.” przyjęto jako 1880–1899. Imię króla w M1 zniekształcone przez OCR."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_lokietka",
+   "decision": "corrected",
+   "reason": "Brakowało poświadczenia nazwy Droga do Toń, a rok 1912 to zmiana tej nazwy, nie pierwsze nadanie; cytat patrona nie obejmował tytułu króla, a EN dodawało „trade” do traktu śląskiego.",
+   "fixed": {
+    "ref": "streets:wladyslawa_lokietka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Łokietek",
+       "birth": 1260,
+       "death": 1333,
+       "wiki": "W1",
+       "role": {
+        "pl": "król Polski, książę łęczycko-kujawski",
+        "en": "King of Poland, Duke of Łęczyca and Kuyavia",
+        "de": "König von Polen, Herzog von Łęczyca und Kujawien"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW ŁOKIETEK (1260-1333), książę łęczycko-kujawski, zjednoczył większość ziem polskich po okresie rozbicia dzielnicowego. W r. 1320 koronowany na króla Polski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW ŁOKIETEK (1260-1333), książę łęczycko-kujawski, zjednoczył większość ziem polskich po okresie rozbicia dzielnicowego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "We wczesnym średniowieczu ulica była częścią traktu śląskiego, później nosiła nazwę Droga do Toń. W 1912 r. nazwano ją ul. Łokietka, a uchwałą z 13 maja 1994 r. zmieniono pisownię na ul. Władysława Łokietka. Nazwa odnosi się do króla Władysława Łokietka (1260–1333), który zjednoczył większość ziem polskich po okresie rozbicia dzielnicowego.",
+      "en": "In the early Middle Ages the street was part of the Silesian route (trakt śląski); later it was called Droga do Toń. In 1912 it was named ul. Łokietka, and a resolution of 13 May 1994 changed the spelling to ul. Władysława Łokietka. The name refers to King Władysław Łokietek (1260–1333), who united most of the Polish lands after the period of feudal fragmentation.",
+      "de": "Im frühen Mittelalter war die Straße Teil des schlesischen Weges (trakt śląski), später hieß sie Droga do Toń. 1912 wurde sie ul. Łokietka genannt, und durch Beschluss vom 13. Mai 1994 wurde die Schreibweise in ul. Władysława Łokietka geändert. Der Name bezieht sich auf König Władysław Łokietek (1260–1333), der nach der Zeit der Teilfürstentümer die meisten polnischen Gebiete vereinte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, będąca we wczesnym średniowieczu częścią traktu śląskiego, później Drogą do Toń (P 1892, DRK 1912), nazwę otrzymała w r. 1912"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 12. „ul. Łokietka” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Władysława Łokietka”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Droga do Toń",
+      "precision": "year",
+      "start": 1892,
+      "end": null,
+      "original_label": "P 1892",
+      "ev": {
+       "id": "M1",
+       "quote": "później Drogą do Toń (P 1892, DRK 1912)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Łokietka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, będąca we wczesnym średniowieczu częścią traktu śląskiego, później Drogą do Toń (P 1892, DRK 1912), nazwę otrzymała w r. 1912."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Władysława Łokietka",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 12. „ul. Łokietka” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Władysława Łokietka”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "1892 to rok źródła, stąd poświadczenie nazwy, nie powstanie ulicy. Forma „Łokietka” z 1912 r. według brzmienia sprzed korekty w akcie B1."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_lozinskiego",
+   "decision": "corrected",
+   "reason": "Wersja DE dodawała określenie „polnischen”, którego nie ma w PL i EN, a cytat etymologii nie zawierał daty uchwały podanej w tekście; tożsamość, akt i daty są prawidłowe.",
+   "fixed": {
+    "ref": "streets:wladyslawa_lozinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Łoziński",
+       "birth": 1843,
+       "death": 1913,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski powieściopisarz, historyk i encyklopedysta",
+        "en": "Polish novelist, historian and encyclopaedist",
+        "de": "polnischer Romanschriftsteller, Historiker und Enzyklopädist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 29 maja 1843 w Oparach, zm. 20 maja 1913 we Lwowie) – polski powieściopisarz, historyk i encyklopedysta"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Władysława Łozińskiego - ulica prostopadła do ul. Benedykta Dybowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 14 grudnia 1993 r. Ulica otrzymała imię Władysława Łozińskiego, powieściopisarza i historyka.",
+      "en": "The name was given by a resolution of the Kraków City Council of 14 December 1993. The street was named after Władysław Łoziński, a novelist and historian.",
+      "de": "Der Name wurde durch Beschluss des Krakauer Stadtrats vom 14. Dezember 1993 vergeben. Die Straße wurde nach Władysław Łoziński benannt, einem Romanschriftsteller und Historiker."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 1: Nadaje się następujące nazwy ulicom i placowi nie posiadającym dotąd nazw: 2/ ul. Władysława Łozińskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Łozińskiego",
+      "precision": "day",
+      "start": "1993-12-14",
+      "end": null,
+      "original_label": "z dnia 1993-12-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 1: Nadaje się następujące nazwy ulicom i placowi nie posiadającym dotąd nazw: 2/ ul. Władysława Łozińskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie wskazuje, którą osobę upamiętniono; biogram z jedynego kandydata W1, bez potwierdzenia tożsamości."
+   }
+  }
+ ]
+}

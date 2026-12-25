@@ -1,0 +1,916 @@
+{
+ "batch": "D059",
+ "items": [
+  {
+   "ref": "streets:powstancow_slaskich",
+   "decision": "corrected",
+   "reason": "Akt i M1 wprost podają grupę, więc patronat ma basis „document”, a nie „name_only” bez cytatu; „pod koniec lat siedemdziesiątych” to nie cały zakres 1970–1979; cytaty nie obejmowały Telewizyjnej przy budowie ani zmiany z 1991 r., a EN („improve traffic”) było niezręczne.",
+   "fixed": {
+    "ref": "streets:powstancow_slaskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 41/ ul. Inwalidów Wojennych - na Al. Powstańców Śląskich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Aleja powstała pod koniec lat siedemdziesiątych XX w., częściowo w miejscu ul. Czyżówki, jako arteria przelotowa mająca usprawnić komunikację z Nową Hutą. W fazie projektowania i budowy roboczo nazywano ją ul. Telewizyjną (przebiega u stóp ośrodka Telewizji Kraków na Krzemionkach). W 1980 r. otrzymała oficjalnie nazwę ul. Inwalidów Wojennych, a w 1991 r. przemianowano ją na al. Powstańców Śląskich. Nazwa odnosi się do powstańców śląskich.",
+      "en": "The avenue was built in the late seventies of the twentieth century, partly on the site of ul. Czyżówka, as a through road intended to improve transport links with Nowa Huta. During design and construction it had the working name ul. Telewizyjna (it runs below the Telewizja Kraków television centre on the Krzemionki hills). In 1980 it was officially named ul. Inwalidów Wojennych, and in 1991 it was renamed al. Powstańców Śląskich. The name refers to the Silesian insurgents.",
+      "de": "Die Allee entstand Ende der siebziger Jahre des 20. Jahrhunderts, teilweise anstelle der ul. Czyżówka, als Durchgangsstraße, die die Verkehrsanbindung an Nowa Huta verbessern sollte. In der Planungs- und Bauphase trug sie den Arbeitsnamen ul. Telewizyjna (sie verläuft unterhalb des Fernsehzentrums von Telewizja Kraków auf den Krzemionki). 1980 erhielt sie offiziell den Namen ul. Inwalidów Wojennych, 1991 wurde sie in al. Powstańców Śląskich umbenannt. Der Name bezieht sich auf die schlesischen Aufständischen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa arteria przelotowa, zbudowana (częściowo w mIeJSCU ul. Czyżówki) pod koniec lat siedemdziesiątych, w celu usprawnienia komunikacji z Nową Hutą. W fazie projektowania i budowy roboczo nazywana była ul. Telewizyjną"
+      },
+      {
+       "id": "M1",
+       "quote": "(przebiega u stóp położonego na Krzemionkach ośrodka Telewizji Kraków), ale oficjalnie otrzymała w r. 1980 nazwę ul. lnwalidow Wojennych."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 41/ ul. Inwalidów Wojennych - na Al. Powstańców Śląskich"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Silesian Insurgents",
+     "de": "Schlesische Aufständische"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Telewizyjna",
+      "precision": "range",
+      "start": 1975,
+      "end": 1979,
+      "original_label": "pod koniec lat siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Nowa arteria przelotowa, zbudowana (częściowo w mIeJSCU ul. Czyżówki) pod koniec lat siedemdziesiątych, w celu usprawnienia komunikacji z Nową Hutą. W fazie projektowania i budowy roboczo nazywana była ul. Telewizyjną"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Inwalidów Wojennych",
+      "precision": "year",
+      "start": 1980,
+      "end": null,
+      "original_label": "w r. 1980",
+      "ev": {
+       "id": "M1",
+       "quote": "oficjalnie otrzymała w r. 1980 nazwę ul. lnwalidow Wojennych"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Powstańców Śląskich",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 41/ ul. Inwalidów Wojennych - na Al. Powstańców Śląskich"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie podają motywu nadania nazwy; etymologia ogranicza się do znaczenia nazwy."
+   }
+  },
+  {
+   "ref": "streets:poznanska",
+   "decision": "corrected",
+   "reason": "Pominięto powstanie ulicy na początku XX w. na dawnych terenach fortecznych, a DE używało formy „Posen/Posener” wbrew regule zachowania polskich nazw dzisiejszych polskich miast.",
+   "fixed": {
+    "ref": "streets:poznanska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nie jest to nazwa typu kierunkowego, lecz konwencjonalna (pochodzi od nazwy miejscowej Poznań)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica ukształtowała się na początku XX w. na dawnych terenach fortecznych; była drogą polną bez nazwy, a w 1912 r. otrzymała nazwę Poznańska. Nazwa pochodzi od nazwy miejscowej Poznań i ma charakter konwencjonalny, nie kierunkowy.",
+      "en": "The street took shape at the beginning of the 20th century on former fortress grounds; it was a field road without a name until it was named Poznańska in 1912. The name comes from the city of Poznań and is conventional: it does not indicate the direction in which the street leads.",
+      "de": "Die Straße entstand zu Beginn des 20. Jahrhunderts auf ehemaligem Festungsgelände; sie war ein namenloser Feldweg, bis sie 1912 den Namen Poznańska erhielt. Der Name leitet sich vom Ortsnamen Poznań ab und ist konventionell, gibt also nicht die Richtung der Straße an."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ukształtowała się na początku XX w. na dawnych terenach fortecznych."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912: droga polna bez nazwy)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nie jest to nazwa typu kierunkowego, lecz konwencjonalna (pochodzi od nazwy miejscowej Poznań)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Poznań",
+     "de": "Poznań"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Poznańska",
+      "precision": "range",
+      "start": 1901,
+      "end": 1912,
+      "original_label": "na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ukształtowała się na początku XX w. na dawnych terenach fortecznych."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Poznańska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912: droga polna bez nazwy)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:prandoty",
+   "decision": "corrected",
+   "reason": "EN i DE miały zdanie o znanej podmiejskiej restauracji, którego brakowało w PL, a „od nazwiska” jest błędne (Prandota to imię); rok śmierci 1260 jest wątpliwy (stary opis podaje 1266), więc go nie publikujemy.",
+   "fixed": {
+    "ref": "streets:prandoty",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Prandota",
+       "birth": 1200,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "biskup krakowski od 1242 r.",
+        "en": "Bishop of Kraków from 1242",
+        "de": "Bischof von Krakau ab 1242"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "PRĘDOTA (zapisywany Prandota) (ok. 1200-1260), biskup krakowski od r. 1242"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "PRĘDOTA (zapisywany Prandota) (ok. 1200-1260), biskup krakowski od r. 1242"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica otrzymała nazwę w 1912 r. Wcześniej była to bezimienna droga, określana jako droga koło Czarnego Osła – od znanej, podmiejskiej wówczas restauracji „Pod Czarnym Osłem”. Nazwa odnosi się do Prandoty, biskupa krakowskiego od 1242 r., który zabiegał z powodzeniem o kanonizację biskupa Stanisława ze Szczepanowa.",
+      "en": "The street received its name in 1912. Before that it was an unnamed road, described as the road by the Czarny Osioł (Black Donkey), after “Pod Czarnym Osłem”, a well-known restaurant then on the outskirts of the city. The name refers to Prandota, Bishop of Kraków from 1242, who successfully sought the canonisation of Bishop Stanislaus of Szczepanów.",
+      "de": "Die Straße erhielt ihren Namen 1912. Zuvor war sie ein namenloser Weg, der als Weg beim Czarny Osioł (Schwarzer Esel) bezeichnet wurde, nach dem bekannten, damals vor der Stadt gelegenen Restaurant „Pod Czarnym Osłem“. Der Name bezieht sich auf Prandota, ab 1242 Bischof von Krakau, der sich erfolgreich um die Heiligsprechung des Bischofs Stanislaus von Szczepanów bemühte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912. Wcześniej była to bezimienna droga, określana (DRK 1912) jako droga koło Czarnego Osła (\"Pod Czarnym Osłem\" to nazwa znanej, podmiejskiej wówczas restauracji)."
+      },
+      {
+       "id": "M1",
+       "quote": "PRĘDOTA (zapisywany Prandota) (ok. 1200-1260), biskup krakowski od r. 1242"
+      },
+      {
+       "id": "M1",
+       "quote": "podjął uwieńczone powodzeniem starania o kanonizację biskupa Stanisława ze Szczepanowa (1253)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Prandoty",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Rok śmierci pominięty: M1 podaje 1260, a niepotwierdzony stary opis 1266; wymaga sprawdzenia w innym źródle. Rok urodzenia przybliżony (ok. 1200)."
+   }
+  },
+  {
+   "ref": "streets:praska",
+   "decision": "corrected",
+   "reason": "DE „wurde sie in den heutigen Namen umbenannt” i EN „renamed to its present name” są niepoprawne językowo, w PL zaimek „ją” oznaczał raz nazwę, raz ulicę; budowa ulicy i jej przedłużenie nie miały cytatu ani zdarzenia powstania.",
+   "fixed": {
+    "ref": "streets:praska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa konwencjonalna, mająca związek z Pragą czeską."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w związku z budową w l. 1933–1935 osiedla robotniczego na Dębnikach i otrzymała wówczas nazwę ul. Osiedle Legionowe. Około 1951 r. nadano jej obecną nazwę i przedłużono ją o część ul. Czarodziejskiej. Jest to nazwa konwencjonalna, mająca związek z czeską Pragą.",
+      "en": "The street was created in connection with the building of a workers’ housing estate in Dębniki in 1933–1935 and was then named ul. Osiedle Legionowe. Around 1951 it was given its present name and extended to include part of ul. Czarodziejska. The name is conventional and refers to Prague, the Czech city.",
+      "de": "Die Straße entstand im Zusammenhang mit dem Bau einer Arbeitersiedlung in Dębniki in den Jahren 1933–1935 und erhielt damals den Namen ul. Osiedle Legionowe. Um 1951 bekam sie ihren heutigen Namen und wurde um einen Teil der ul. Czarodziejska verlängert. Der Name ist konventionell und bezieht sich auf das tschechische Prag."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie ulicy związane jest z budową na Dębnikach w l. 1933-1935 nowego osiedla robotniczego. Otrzymała wówczas nazwę ul. Osiedle Legionowe."
+      },
+      {
+       "id": "M1",
+       "quote": "Zmieniono ją na obecną około r. 1951, przedłużając przy okazji ulicę o część ul. Czarodziejskiej."
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa konwencjonalna, mająca związek z Pragą czeską."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Prague",
+     "de": "Prager"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Legionowe",
+      "precision": "range",
+      "start": 1933,
+      "end": 1935,
+      "original_label": "w l. 1933-1935",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie ulicy związane jest z budową na Dębnikach w l. 1933-1935 nowego osiedla robotniczego. Otrzymała wówczas nazwę ul. Osiedle Legionowe."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Osiedle Legionowe",
+      "precision": "range",
+      "start": 1933,
+      "end": 1935,
+      "original_label": "w l. 1933-1935",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie ulicy związane jest z budową na Dębnikach w l. 1933-1935 nowego osiedla robotniczego. Otrzymała wówczas nazwę ul. Osiedle Legionowe."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Praska",
+      "precision": "circa",
+      "start": 1951,
+      "end": null,
+      "original_label": "około r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Zmieniono ją na obecną około r. 1951"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:prochowa",
+   "decision": "corrected",
+   "reason": "Cytaty patronatu, etymologii i nadania urywały się przed istotą (wytwórnią nabojów), a tekst nie mówił o powstaniu drogi w drugiej połowie XIX w., tylko o używaniu wtedy nazwy.",
+   "fixed": {
+    "ref": "streets:prochowa",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna, nadana w r. 1912 (DRK 1912), miała związek z założoną przez Austriaków w końcu lat pięćdziesiątych XIX w. wytw6rniq nabojów (tzw. Friedens Artillerie Laboratorium), która pracowała na potrzeby garnizonu twierdzy krakowskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Droga powstała w drugiej połowie XIX w. i do 1912 r. nosiła nieoficjalną nazwę ul. Polna. Obecna nazwa, nadana w 1912 r., miała związek z wytwórnią nabojów założoną przez Austriaków w końcu lat pięćdziesiątych XIX w., która pracowała na potrzeby garnizonu twierdzy krakowskiej.",
+      "en": "The road was created in the second half of the 19th century and until 1912 was unofficially called ul. Polna. Its present name, given in 1912, was connected with a cartridge factory founded by the Austrians in the late fifties of the 19th century, which worked to supply the garrison of the Kraków fortress.",
+      "de": "Der Weg entstand in der zweiten Hälfte des 19. Jahrhunderts und trug bis 1912 den inoffiziellen Namen ul. Polna. Der heutige Name, der 1912 vergeben wurde, stand im Zusammenhang mit einer Patronenfabrik, die die Österreicher Ende der fünfziger Jahre des 19. Jahrhunderts gegründet hatten und die für die Garnison der Festung Krakau arbeitete."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstała w drugiej połowie XIX w. droga do r. 1912 nosiła nieoficjalną nazwę ul. Polnej."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna, nadana w r. 1912 (DRK 1912), miała związek z założoną przez Austriaków w końcu lat pięćdziesiątych XIX w. wytw6rniq nabojów (tzw. Friedens Artillerie Laboratorium), która pracowała na potrzeby garnizonu twierdzy krakowskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Gunpowder",
+     "de": "Schießpulver"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Polna",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w drugiej połowie XIX w. droga do r. 1912 nosiła nieoficjalną nazwę ul. Polnej."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Prochowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa obecna, nadana w r. 1912 (DRK 1912), miała związek z założoną przez Austriaków w końcu lat pięćdziesiątych XIX w. wytw6rniq nabojów (tzw. Friedens Artillerie Laboratorium), która pracowała na potrzeby garnizonu twierdzy krakowskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:profesor_janiny_bieniarzowny",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia i etymologii urywał się przed nazwą ulicy, a w DE podmiotem „erinnert an” była ulica zamiast nazwy; wydłużono cytat i poprawiono zdanie.",
+   "fixed": {
+    "ref": "streets:profesor_janiny_bieniarzowny",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Janina Bieniarzówna",
+       "birth": 1916,
+       "death": 1997,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska historyczka",
+        "en": "Polish historian",
+        "de": "polnische Historikerin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Janina Bieniarzówna (ur. 24 maja 1916 w Krakowie, zm. 1 marca 1997 tamże) – polska historyk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "4/ ul. Profesor Janiny Bieniarzówny /wg Pesel ul. Profesor Bieniarzówny/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia historyczkę Janinę Bieniarzównę (1916–1997). Nadano ją ulicy dotąd bezimiennej uchwałą Rady Miasta z 1998 r.",
+      "en": "The name commemorates the historian Janina Bieniarzówna (1916–1997). It was given to a previously unnamed street by a City Council resolution of 1998.",
+      "de": "Der Name erinnert an die Historikerin Janina Bieniarzówna (1916–1997). Er wurde 1998 durch einen Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 4/ ul. Profesor Janiny Bieniarzówny"
+      },
+      {
+       "id": "W1",
+       "quote": "Janina Bieniarzówna (ur. 24 maja 1916 w Krakowie, zm. 1 marca 1997 tamże) – polska historyk"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesor Janiny Bieniarzówny",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 4/ ul. Profesor Janiny Bieniarzówny"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:profesora_adama_bochnaka",
+   "decision": "accepted",
+   "reason": "Akt B1 podaje zmianę ul. Oskara Langego na tę nazwę, biogram zgodny z W1, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:profesora_boleslawa_wiktora_wicherkiewicza",
+   "decision": "corrected",
+   "reason": "DE miało błędny przypadek w dopowiedzeniu („an …, polnischer Augenarzt” zamiast biernika), a cytat zdarzenia i etymologii urywał się przed nazwą ulicy.",
+   "fixed": {
+    "ref": "streets:profesora_boleslawa_wiktora_wicherkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław Wiktor Wicherkiewicz",
+       "birth": 1847,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz okulista, profesor",
+        "en": "Polish ophthalmologist, professor",
+        "de": "polnischer Augenarzt, Professor"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław Wiktor Wicherkiewicz (ur. 7 czerwca 1847 w Kcyni, zm. 7 grudnia 1915 w Wiedniu) – polski lekarz okulista, profesor"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Profesora Bolesława Wiktora Wicherkiewicza /wg PESEL ul. Profesora Wicherkiewicza/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bolesława Wiktora Wicherkiewicza (1847–1915), polskiego lekarza okulistę i profesora. Uchwałą Rady Miasta z 1999 r. nadano nazwę ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Bolesław Wiktor Wicherkiewicz (1847–1915), a Polish ophthalmologist and professor. A City Council resolution of 1999 gave the name to a street that had previously been unnamed.",
+      "de": "Der Name erinnert an Bolesław Wiktor Wicherkiewicz (1847–1915), einen polnischen Augenarzt und Professor. Mit einem Beschluss des Stadtrats von 1999 erhielt eine bis dahin namenlose Straße diesen Namen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/185/99 z dnia 1999-07-07, § 2: Nadaje się następujące nazwy niżej wymienionym ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Profesora Bolesława Wiktora Wicherkiewicza"
+      },
+      {
+       "id": "W1",
+       "quote": "Bolesław Wiktor Wicherkiewicz (ur. 7 czerwca 1847 w Kcyni, zm. 7 grudnia 1915 w Wiedniu) – polski lekarz okulista, profesor"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesora Bolesława Wiktora Wicherkiewicza",
+      "precision": "day",
+      "start": "1999-07-07",
+      "end": null,
+      "original_label": "1999-07-07",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/185/99 z dnia 1999-07-07, § 2: Nadaje się następujące nazwy niżej wymienionym ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Profesora Bolesława Wiktora Wicherkiewicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:profesora_bronislawa_geremka",
+   "decision": "corrected",
+   "reason": "Pominięto najważniejszy fakt biogramu z W1 (minister spraw zagranicznych 1997–2000), „nadano nazwę działce drogowej”/„Straßengrundstück” to kalka języka aktu, a położenie przy ul. Komuny Paryskiej nie miało cytatu.",
+   "fixed": {
+    "ref": "streets:profesora_bronislawa_geremka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bronisław Geremek",
+       "birth": 1932,
+       "death": 2008,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski historyk mediewista i polityk, minister spraw zagranicznych (1997–2000)",
+        "en": "Polish medieval historian and politician, foreign minister (1997–2000)",
+        "de": "polnischer Mediävist und Politiker, Außenminister (1997–2000)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bronisław Geremek (ur. 6 marca 1932 w Warszawie jako Beniamin Lewertow, zm. 13 lipca 2008 w Lubieniu) – polski historyk mediewista i polityk"
+        },
+        {
+         "id": "W1",
+         "quote": "minister spraw zagranicznych (1997–2000)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę - ulica Prof. Bronisława Geremka /wg PESEL Profesora Geremka/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bronisława Geremka (1932–2008), polskiego historyka mediewistę i polityka, ministra spraw zagranicznych w latach 1997–2000. Nadano ją uchwałą Rady Miasta z 2014 r. drodze będącej przecznicą ul. Komuny Paryskiej.",
+      "en": "The name commemorates Bronisław Geremek (1932–2008), a Polish medieval historian and politician who was foreign minister from 1997 to 2000. It was given by a City Council resolution of 2014 to a road branching off ul. Komuny Paryskiej.",
+      "de": "Der Name erinnert an Bronisław Geremek (1932–2008), einen polnischen Mediävisten und Politiker, der von 1997 bis 2000 Außenminister war. Er wurde 2014 durch einen Beschluss des Stadtrats einer Seitenstraße der ul. Komuny Paryskiej verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/1442/14 z dnia 2014-01-29, § 1: Nadaje się nazwę - ulica Prof. Bronisława Geremka /wg PESEL Profesora Geremka/ - działce drogowej /działka nr 274, obr. 69, jednostka ewidencyjna Podgórze/, przecznicy z ulicy Komuny Paryskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Bronisław Geremek (ur. 6 marca 1932 w Warszawie jako Beniamin Lewertow, zm. 13 lipca 2008 w Lubieniu) – polski historyk mediewista i polityk"
+      },
+      {
+       "id": "W1",
+       "quote": "minister spraw zagranicznych (1997–2000)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Prof. Bronisława Geremka",
+      "precision": "day",
+      "start": "2014-01-29",
+      "end": null,
+      "original_label": "2014-01-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/1442/14 z dnia 2014-01-29, § 1: Nadaje się nazwę - ulica Prof. Bronisława Geremka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2014 r. podaje dzielnicę VIII Dębniki; GIS: X Swoszowice. Akt uwzględniony (granice zmieniono w 2014 r.)."
+   }
+  },
+  {
+   "ref": "streets:profesora_henryka_wereszyckiego",
+   "decision": "accepted",
+   "reason": "Akt B1 podaje zmianę ul. Franciszka Kajty na tę nazwę, daty i rola zgodne z W1, cytaty obejmują nazwę."
+  },
+  {
+   "ref": "streets:profesora_jana_studniarskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy X, jedyny biogram W1 pasuje do tytułu profesora, a daty i tłumaczenia są zgodne."
+  },
+  {
+   "ref": "streets:profesora_jana_slaskiego",
+   "decision": "corrected",
+   "reason": "Brak dat i roli jest właściwy (W1 to ujednoznacznienie bez wskazania profesora), ale cytat zdarzenia i etymologii urywał się przed nazwą ulicy, a tekst pomijał podany w akcie tytuł profesora.",
+   "fixed": {
+    "ref": "streets:profesora_jana_slaskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Ślaski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "10/ ul. Profesora Jana Ślaskiego /wg Pesel ul. Profesora Ślaskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do profesora Jana Ślaskiego; nie ustalono jednoznacznie, o którą osobę o tym imieniu i nazwisku chodzi. Nadano ją ulicy dotąd bezimiennej uchwałą Rady Miasta z 1997 r.",
+      "en": "The name refers to Professor Jan Ślaski; it has not been established which person of this name is meant. It was given to a previously unnamed street by a City Council resolution of 1997.",
+      "de": "Der Name bezieht sich auf Professor Jan Ślaski; es ist nicht geklärt, welche Person dieses Namens gemeint ist. Er wurde 1997 durch einen Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 10/ ul. Profesora Jana Ślaskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesora Jana Ślaskiego",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 10/ ul. Profesora Jana Ślaskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Wikipedia: strona ujednoznaczniająca, kilka osób o tym imieniu i nazwisku; nie wskazano właściwej, dlatego bez dat i roli."
+   }
+  },
+  {
+   "ref": "streets:profesora_jerzego_wisniewskiego",
+   "decision": "corrected",
+   "reason": "Nierozstrzygnięcie osoby jest właściwe (W2 podaje też innego profesora), ale cytat etymologii urywał się przed nazwą ulicy, a tekst pomijał podany w akcie tytuł profesora.",
+   "fixed": {
+    "ref": "streets:profesora_jerzego_wisniewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jerzy Wiśniewski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "11/ ul. Profesora Jerzego Wiśniewskiego /wg Pesel ul. Profesora Wiśniewskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do profesora Jerzego Wiśniewskiego; nie ustalono jednoznacznie, o którą osobę o tym imieniu i nazwisku chodzi. Nadano ją ulicy dotąd bezimiennej uchwałą Rady Miasta z 1997 r.",
+      "en": "The name refers to Professor Jerzy Wiśniewski; it has not been established which person of this name is meant. It was given to a previously unnamed street by a City Council resolution of 1997.",
+      "de": "Der Name bezieht sich auf Professor Jerzy Wiśniewski; es ist nicht geklärt, welche Person dieses Namens gemeint ist. Er wurde 1997 durch einen Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Profesora Jerzego Wiśniewskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesora Jerzego Wiśniewskiego",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Profesora Jerzego Wiśniewskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "W2 wymienia kilka osób o tym imieniu i nazwisku. Najbliższy kandydat to historyk z W1 (1928–1983, zm. w Krakowie), ale żaden dowód nie wiąże go z ulicą, dlatego bez dat i roli."
+   }
+  },
+  {
+   "ref": "streets:profesora_kazimierza_tadeusza_opalka",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia i etymologii urywał się przed nazwą ulicy, a w tekście pominięto teorię prawa obecną w W1 i w roli.",
+   "fixed": {
+    "ref": "streets:profesora_kazimierza_tadeusza_opalka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Tadeusz Opałek",
+       "birth": 1918,
+       "death": 1995,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prawnik, teoretyk i filozof prawa",
+        "en": "Polish jurist, legal theorist and philosopher of law",
+        "de": "polnischer Jurist, Rechtstheoretiker und Rechtsphilosoph"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz Opałek (ur. 13 lipca 1918 w Krakowie, zm. 11 listopada 1995 tamże) – polski prawnik, teoretyk i filozof prawa"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "6/ ul. Profesora Kazimierza Tadeusza Opałka /wg Pesel ul. Profesora Opałka/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Tadeusza Opałka (1918–1995), polskiego prawnika, teoretyka i filozofa prawa. Uchwałą Rady Miasta z 1998 r. nadano nazwę ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Kazimierz Tadeusz Opałek (1918–1995), a Polish jurist, legal theorist and philosopher of law. A City Council resolution of 1998 named a street that had previously been unnamed.",
+      "de": "Der Name erinnert an Kazimierz Tadeusz Opałek (1918–1995), einen polnischen Juristen, Rechtstheoretiker und Rechtsphilosophen. Mit einem Beschluss des Stadtrats von 1998 erhielt eine bis dahin namenlose Straße diesen Namen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 6/ ul. Profesora Kazimierza Tadeusza Opałka"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz Opałek (ur. 13 lipca 1918 w Krakowie, zm. 11 listopada 1995 tamże) – polski prawnik, teoretyk i filozof prawa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesora Kazimierza Tadeusza Opałka",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 6/ ul. Profesora Kazimierza Tadeusza Opałka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dopasowanie po nazwisku, imieniu i tytule; W podaje Kazimierz Opałek bez drugiego imienia Tadeusz."
+   }
+  },
+  {
+   "ref": "streets:profesora_mariana_miesowicza",
+   "decision": "corrected",
+   "reason": "W EN i DE nazwa ulicy została w dopełniaczu („ul. Sosnowieckiej”), a nazwa uczelni nieprzetłumaczona; pominięto też podany w akcie związek z Centrum Cyklotronowym im. M. Mięsowicza.",
+   "fixed": {
+    "ref": "streets:profesora_mariana_miesowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Mięsowicz",
+       "birth": 1907,
+       "death": 1992,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski fizyk i polityk",
+        "en": "Polish physicist and politician",
+        "de": "polnischer Physiker und Politiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Marian Mięsowicz (ur. 21 listopada 1907 we Lwowie, zm. 5 kwietnia 1992 w Krakowie) – polski fizyk i polityk, profesor Akademii Górniczo-Hutniczej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2. ul. prof. Mariana Mięsowicza /wg PESEL ul. Profesora Mięsowicza/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia fizyka i polityka Mariana Mięsowicza (1907–1992), profesora Akademii Górniczo-Hutniczej. Uchwałą Rady Miasta z 2014 r. nadano ją przecznicy ul. Sosnowieckiej, dochodzącej do Centrum Cyklotronowego Bronowice jego imienia.",
+      "en": "The name commemorates the physicist and politician Marian Mięsowicz (1907–1992), a professor at the Academy of Mining and Metallurgy (AGH). A City Council resolution of 2014 gave it to a side street of ul. Sosnowiecka that leads to the Bronowice Cyclotron Centre, which is named after him.",
+      "de": "Der Name erinnert an den Physiker und Politiker Marian Mięsowicz (1907–1992), Professor an der Akademie für Bergbau und Hüttenwesen (AGH). Durch einen Beschluss des Stadtrats von 2014 erhielt ihn eine Seitenstraße der ul. Sosnowiecka, die zum nach ihm benannten Zyklotronzentrum Bronowice führt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/1521/14 z dnia 2014-03-12, § 1: Nadaje się następujące nazwy: 2. ul. prof. Mariana Mięsowicza /wg PESEL ul. Profesora Mięsowicza/ - przecznicy z ulicy Sosnowieckiej"
+      },
+      {
+       "id": "B1",
+       "quote": "dochodzącej do Centrum Cyklotronowego Bronowice im. Profesora Mariana Mięsowicza"
+      },
+      {
+       "id": "W1",
+       "quote": "Marian Mięsowicz (ur. 21 listopada 1907 we Lwowie, zm. 5 kwietnia 1992 w Krakowie) – polski fizyk i polityk, profesor Akademii Górniczo-Hutniczej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Prof. Mariana Mięsowicza",
+      "precision": "day",
+      "start": "2014-03-12",
+      "end": null,
+      "original_label": "2014-03-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/1521/14 z dnia 2014-03-12, § 1: Nadaje się następujące nazwy: 2. ul. prof. Mariana Mięsowicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica wg GIS: IV Prądnik Biały; akt podaje jednostkę ewidencyjną Krowodrza."
+   }
+  }
+ ]
+}

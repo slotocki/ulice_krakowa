@@ -1,0 +1,259 @@
+{
+ "batch": "D008",
+ "items": [
+  {
+   "ref": "streets:bosacka",
+   "reason": "Angielska dekada zapisana była słownie jako kalka; poprawiono na „the 1880s”, reszta zgodna z hasłem.",
+   "fixed": {
+    "ref": "streets:bosacka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od gruntów zwanych Bosackie, będących własnością karmelitów bosych z Czernej. Ulica powstała w latach osiemdziesiątych XIX w., a nazwę otrzymała w 1890 r., ponieważ prowadzi do obszarów dawniej tak zwanych.",
+      "en": "The name comes from land called Bosackie, owned by the Discalced Carmelites of Czerna. The street came into being in the 1880s and received its name in 1890, because it leads to areas formerly known by that name.",
+      "de": "Der Name stammt von den Bosackie genannten Ländereien, die den Unbeschuhten Karmeliten aus Czerna gehörten. Die Straße entstand in den 1880er-Jahren und erhielt ihren Namen 1890, weil sie zu Gebieten führt, die früher so hießen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstała w latach osiemdziesiątych XIX w. na gruntach zwanych Bosackie (por. P 1909), będących własnością karmelitów bosych z Czernej"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Bosacka",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "Powstała w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach osiemdziesiątych XIX w. na gruntach zwanych Bosackie"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bosacka",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:braci_dudzinskich",
+   "reason": "Akt tylko nadaje nazwę, bez imion i motywu, więc podstawą jest brzmienie (name_only), a osoby pozostają nieustalone; nie ma dowodu dedykacji rodzinie.",
+   "fixed": {
+    "ref": "streets:braci_dudzinskich",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do braci o nazwisku Dudziński. Uchwałą z 1991 r. nadano ją placowi przed dworcem PKP Kraków-Płaszów.",
+      "en": "The name refers to brothers with the surname Dudziński. A 1991 resolution gave it to the square in front of the Kraków-Płaszów railway station.",
+      "de": "Der Name bezieht sich auf Brüder mit dem Nachnamen Dudziński. Ein Beschluss von 1991 gab ihn dem Platz vor dem Bahnhof Kraków-Płaszów."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 1. Plac przed Dworcem PKP Kraków-Płaszów otrzymuje nazwę: Plac Braci Dudzińskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Plac Braci Dudzińskich",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 1. Plac przed Dworcem PKP Kraków-Płaszów otrzymuje nazwę: Plac Braci Dudzińskich"
+      }
+     }
+    ],
+    "flags": [
+     "people_not_named_in_evidence",
+     "monograph_other_object"
+    ],
+    "note": "Akt nadaje nazwę bez objaśnienia i bez imion, dlatego osoby są nieustalone. Odsyłacz X1 dotyczy dawnej nazwy ul. Andrzeja Potebni, nie tego placu."
+   }
+  },
+  {
+   "ref": "streets:braci_jamkow",
+   "reason": "Akt z 1994 r. tylko poprawia pisownię, a nazwa była ogłoszona już w 1977 r.; usunięto też domyślny mianownik „Jamka” i podstawę document.",
+   "fixed": {
+    "ref": "streets:braci_jamkow",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do braci, których nazwisko występuje w niej w dopełniaczu liczby mnogiej: „Jamków”. W Dzienniku Urzędowym Rady Narodowej m. Krakowa z 1977 r. figurowała jako „Braci Janków”; uchwałą z 1994 r. zmieniono pisownię na „Braci Jamków”.",
+      "en": "The name refers to brothers whose surname appears in it in the genitive plural, “Jamków”. In the 1977 official gazette of the Kraków National Council it was listed as “Braci Janków”; a 1994 resolution changed the spelling to “Braci Jamków”.",
+      "de": "Der Name bezieht sich auf Brüder, deren Nachname darin im Genitiv Plural „Jamków“ erscheint. Im Amtsblatt des Krakauer Nationalrats von 1977 war er als „Braci Janków“ verzeichnet; durch einen Beschluss von 1994 wurde die Schreibweise in „Braci Jamków“ geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 2. „ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”,"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Braci Janków",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Braci Jamków",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "Uchwała nr CXII/744/94 z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 2. „ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”,"
+      }
+     }
+    ],
+    "flags": [
+     "people_not_named_in_evidence"
+    ],
+    "note": "Akt z 1994 r. poprawia pisownię, nie nadaje nazwy. Mianownika nazwiska ani imion braci dowody nie podają, więc nie odtwarzano go w EN i DE."
+   }
+  },
+  {
+   "ref": "streets:bonifraterska",
+   "reason": "Jednolity zapis: 1850–1899 → 1851–1900. Zakres przycięty do pewnego roku: 1851–1900 → 1851–1878.",
+   "fixed": {
+    "ref": "streets:bonifraterska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa obowiązuje od r. 1903 (DRK 1903) - ulica prowadzi w kierunku wspomnianego już szpitala, znajdującego się przy klasztorze 00. Bonifratrow."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od zakonu bonifratrów: ulica prowadzi w kierunku ich szpitala, znajdującego się przy klasztorze. Ulica ukształtowała się ostatecznie w drugiej połowie XIX w. i początkowo nosiła nazwę Przesmyk, zapewne ze względu na ówczesne położenie. Obecna nazwa obowiązuje od 1903 r.",
+      "en": "The name comes from the order of the Brothers Hospitallers (in Polish: bonifratrzy): the street leads towards their hospital, located next to the monastery. The street took its final shape in the second half of the nineteenth century and was initially called Przesmyk, probably because of its location at the time. The present name has been in use since 1903.",
+      "de": "Der Name geht auf den Orden der Barmherzigen Brüder (polnisch: bonifratrzy) zurück: Die Straße führt in Richtung ihres Krankenhauses, das sich beim Kloster befindet. Ihre endgültige Gestalt erhielt die Straße in der zweiten Hälfte des 19. Jahrhunderts; anfangs hieß sie Przesmyk, wohl wegen ihrer damaligen Lage. Der heutige Name gilt seit 1903."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Początkowo nosiła nazwę ul. Przesmyk (P 1878), umotywowaną zapewne jej ówczesnym położeniem."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa obowiązuje od r. 1903 (DRK 1903) - ulica prowadzi w kierunku wspomnianego już szpitala, znajdującego się przy klasztorze 00. Bonifratrow."
+      },
+      {
+       "id": "M1",
+       "quote": "dzisiejsza ulica ukształtowała się ostatecznie w drugiej połowie XIX w."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Przesmyk",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Początkowo nosiła nazwę ul. Przesmyk (P 1878), umotywowaną zapewne jej ówczesnym położeniem."
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Przesmyk",
+      "precision": "range",
+      "start": 1851,
+      "end": 1878,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "i dzisiejsza ulica ukształtowała się ostatecznie w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bonifraterska",
+      "precision": "year",
+      "start": 1903,
+      "end": null,
+      "original_label": "Obecna nazwa obowiązuje od r. 1903",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecna nazwa obowiązuje od r. 1903 (DRK 1903) - ulica prowadzi w kierunku wspomnianego już szpitala, znajdującego się przy klasztorze 00. Bonifratrow."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Przesmyk to dawna nazwa tej ulicy; przedłużenie (Rybna, Trynitarska) to inny odcinek."
+   }
+  }
+ ]
+}

@@ -1,0 +1,779 @@
+{
+ "batch": "S08-AUDIT-B043",
+ "objects": [
+  {
+   "ref": "streets:stanislawa_klimeckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1883–1942, stopień kapitana piechoty, zawód prawnika i urząd prezydenta Krakowa zgodne z W1; brak aktu uczciwie pokazany jako data nieustalona."
+  },
+  {
+   "ref": "streets:stanislawa_konarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano rok 1912, podział Szkolna (południe) / Misiorowskiego (północ) i biogram pijara 1700–1773; wszystko zgodne, także w EN i DE."
+  },
+  {
+   "ref": "streets:stanislawa_kunickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 wymienia trzech Stanisławów Kunickich (inżynier, działacz, rzeźbiarz); panel słusznie nie wybiera żadnego i mówi to we wszystkich językach."
+  },
+  {
+   "ref": "streets:stanislawa_klosowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pilot 1913–1971 i Złoty Krzyż Virtuti Militari zgodne z W1; drugi kandydat to biolog ur. 1952, a karta ostrzega o możliwej innej osobie."
+  },
+  {
+   "ref": "streets:lema",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała VIII/122/07 z 14.03.2007 dotyczy tego ciągu (dzielnice II, III, XIV); biogram pisarza zgodny z W1, błędny jest stopień wiedzy i „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only, panel głosi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem przytacza uchwałę z opisem „nadaje nazwę”, która wprost podaje imię i nazwisko. Przy takim samym dowodzie ul. Stanisława Pronia i ul. Stanisława Rokosza mają stopień documented.",
+     "evidence": "B1: „Uchwała nr VIII/122/07 z dnia 2007-03-14, § 1: 1. Nadaje się następujące nazwy: 1/ ul. Stanisława Lema”",
+     "fix": "knowledge=documented („Potwierdzone w źródle” / “Confirmed in a source” / „Durch Quelle bestätigt“). Do tekstu dodać zdanie: PL „Nazwę nadano uchwałą z 14 marca 2007 r.” EN “The name was given by a resolution of 14 March 2007.” DE „Der Name wurde durch Beschluss vom 14. März 2007 vergeben.“ Karta może nadal mówić „prawdopodobny patron”, bo akt nie zawiera biogramu."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1921 – ok. 2006”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „zm. 27 marca 2006 w Krakowie”",
+     "fix": "Karta PL, EN i DE: „1921 – 2006” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_lentza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1861–1920 oraz role malarza, portrecisty i ilustratora zgodne z W1; przekłady oddają je dokładnie."
+  },
+  {
+   "ref": "streets:stanislawa_mierzwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Komunistycznej Partii Polskiej uchwałą z 14.06.1991 zgodna z B1 (poz. 48), a adwokat i działacz ludowy 1905–1985 z W1."
+  },
+  {
+   "ref": "streets:stanislawa_mikolajczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. W. Majakowskiego w 1991 r. zgodna z B1 (poz. 75), premierostwo 1943–1944 z W1; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – 1966”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „ur. 18 lipca 1901 w Holsterhausen”",
+     "fix": "Karta PL, EN i DE: „1901 – 1966” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_mitery",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1: 1937, Kaletników 1952, przywrócenie 14.06.1991; „1837” w M1 to błąd OCR przy DRK 1937, a sporny rok śmierci (1916 lub 1915) świadomie pominięto."
+  },
+  {
+   "ref": "streets:stanislawa_moniuszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok nadania 1928, wytyczenie w latach dwudziestych i twórca opery narodowej zgodne z M1; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1819 – ok. 1872”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „zm. 4 czerwca 1872 w Warszawie”; M1: „STANISŁAW MONIUSZKO (1819-1872)”",
+     "fix": "Karta PL, EN i DE: „1819 – 1872” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_pagaczewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXIII/2963/18 dotyczy ronda przy Podbipięty i Klasztornej, typ i nazwa się zgadzają; błędny stopień wiedzy i oba „ok.” na karcie prozaika.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only, panel głosi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem przytacza uchwałę z opisem „nadaje nazwę”, która wprost podaje imię i nazwisko. Przy takim samym dowodzie ul. Stanisława Pronia i ul. Stanisława Rokosza mają stopień documented.",
+     "evidence": "B1: „Uchwała nr CXIII/2963/18 z dnia 2018-10-10, § 1: Nadaje się nazwę Rondo Stanisława Pagaczewskiego”",
+     "fix": "knowledge=documented („Potwierdzone w źródle” / “Confirmed in a source” / „Durch Quelle bestätigt“). Do tekstu dodać zdanie: PL „Nazwę nadano uchwałą z 10 października 2018 r.” EN “The name was given by a resolution of 10 October 2018.” DE „Der Name wurde durch Beschluss vom 10. Oktober 2018 vergeben.“ Karta może nadal mówić „prawdopodobny patron”, bo akt nie zawiera biogramu."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1916 – ok. 1984”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „ur. 9 lipca 1916 w Krakowie, zm. 7 czerwca 1984 tamże”",
+     "fix": "Karta PL, EN i DE: „1916 – 1984” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_pigonia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Historyk literatury, edytor i pedagog 1885–1968 zgodnie z W1; dopełniacz „Pigonia” i formy EN/DE „Pigoń” poprawne."
+  },
+  {
+   "ref": "streets:stanislawa_pronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (10.01.1996) nadaje nazwę przecznicy ul. Zolla w Dzielnicy XII; W1 o Muzeum Farmacji nie dotyczy osoby i słusznie go nie użyto, brak biogramu podano wprost."
+  },
+  {
+   "ref": "streets:stanislawa_przybyszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pisarz Młodej Polski 1868–1927 zgodny z W1; „Young Poland” i „Junges Polen“ to przyjęte nazwy epoki."
+  },
+  {
+   "ref": "streets:stanislawa_pyjasa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVIII/581/96 dotyczy przecznicy ul. Odlewniczej w Dzielnicy V; opozycjonista i student UJ 1953–1977 zgodny z W1, błędny jest stopień wiedzy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only, panel głosi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem przytacza uchwałę z opisem „nadaje nazwę”, która wprost podaje imię i nazwisko. Przy takim samym dowodzie ul. Stanisława Pronia i ul. Stanisława Rokosza mają stopień documented.",
+     "evidence": "B1: „Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Stanisława Pyjasa”",
+     "fix": "knowledge=documented („Potwierdzone w źródle” / “Confirmed in a source” / „Durch Quelle bestätigt“). Do tekstu dodać zdanie: PL „Nazwę nadano uchwałą z 18 września 1996 r.” EN “The name was given by a resolution of 18 September 1996.” DE „Der Name wurde durch Beschluss vom 18. September 1996 vergeben.“ Karta może nadal mówić „prawdopodobny patron”, bo akt nie zawiera biogramu."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_rokosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.04.1994) nadaje nazwę przecznicy ul. Górnickiego; W1 opisuje tylko Prądnik Biały, więc podanie samego nazwiska bez biogramu jest właściwe."
+  },
+  {
+   "ref": "streets:stanislawa_rostworowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 i B2 wynika nazwa z uchwały nr 128/86 i sama korekta pisowni w 1994 r.; tekst mówi to dobrze, przeczy mu nagłówek; wybór wśród kilku Rostworowskich słusznie otwarty.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje rok korekty pisowni jako rok nazwy, choć tekst tego samego panelu mówi, że nazwę wprowadzono uchwałą z 26 listopada 1986 r. Przyczyną jest relacja „zmienia nazwę” przy uchwale nr CXII/744/94.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 19. „ul. Stanisława Roztworowskiego” […] zmienia się na „ul. Stanisława Rostworowskiego””; B2: „uchwały Nr 128/86 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic”",
+     "fix": "Nagłówek: PL „Nazwa z 1986 r.” EN “Named in 1986” DE „Name von 1986“. Relacja uchwały nr CXII/744/94: korekta pisowni zamiast „zmienia nazwę”; zdarzenie z 13 maja 1994 r. opisać jako korektę pisowni."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_samostrzelnika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Ok. 1480” i rok śmierci 1541 zgodne z W1, zastrzeżenie zasadne; malarz, iluminator i miniaturzysta oddany w DE jako „Buchmaler“ poprawnie."
+  },
+  {
+   "ref": "streets:stanislawa_skarbinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1932, wytyczenie na początku lat trzydziestych i współzałożyciel AGH zgodne z M1; lata 1857–1925 zgodne też z W1."
+  },
+  {
+   "ref": "streets:stanislawa_skarzynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lotnik nad Atlantykiem 1899–1942 zgodny z W1, trzej inni z W2 uwzględnieni przez „najprawdopodobniej”; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1899 – ok. 1942”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „zm. 26 czerwca 1942 na Morzu Północnym”",
+     "fix": "Karta PL, EN i DE: „1899 – 1942” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_staszica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie pod koniec XIX w., rok 1898 i lata 1755–1826 zgodne z M1 (Piasek, dziś dzielnica I); przyrodnik, filozof i działacz obozu reform oddany wiernie."
+  },
+  {
+   "ref": "streets:stanislawa_stojalowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Duchowny, prałat i polityk 1845–1911 zgodny z W1; W2 potwierdza położenie na Kurdwanowie, brak daty nadania pokazany uczciwie."
+  },
+  {
+   "ref": "streets:stanislawa_szczygielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje opactwo w Tyńcu, a nie osobę; panel słusznie podaje samo imię i nazwisko oraz „nie ustalono, kim była”."
+  },
+  {
+   "ref": "streets:stanislawa_tomkowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Owsiana Boczna 24.05.1995 zgodna z B1, konserwator i historyk sztuki z W1; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1850 – ok. 1933”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „zm. 11 marca 1933 tamże”",
+     "fix": "Karta PL, EN i DE: „1850 – 1933” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_tondosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Królowej Jadwigi Boczna do 1951 r., wytyczenie pod koniec lat czterdziestych i uczeń Matejki zgodne z M1; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1854 – 1917”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „ur. 10 marca 1854 w Krakowie”; M1: „STANISŁAW TONDOS (1854-1917)”",
+     "fix": "Karta PL, EN i DE: „1854 – 1917” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_wojciechowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Juliana Leńskiego w 1991 r. zgodna z B1 (poz. 65), drugi prezydent RP z W1, homonimy z W2 sygnalizuje ostrzeżenie; na karcie błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1869 – 1953”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „ur. 15 marca 1869 w Kaliszu”; W2: „Stanisław Wojciechowski (1869-1953)”",
+     "fix": "Karta PL, EN i DE: „1869 – 1953” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stanislawa_worcella",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dwa etapy wytyczenia (koniec XIX w. i 1937), Pawia Boczna do 1951 r. oraz poseł z 1831 r. zgodne z M1; W1 potwierdza lata 1799–1857."
+  },
+  {
+   "ref": "streets:stanislawa_wyspianskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Łęczycka od 1912 r. (od Łęczycy) i zmiana w 1926 r. zgodne z M1; lata 1869–1907 i role dramaturga, malarza i poety poprawne w trzech językach."
+  },
+  {
+   "ref": "streets:stanislawa_zaremby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 podaje pięciu Stanisławów Zarembów, w tym dwóch matematyków; pozostawienie osoby jako nieustalonej jest uczciwe."
+  },
+  {
+   "ref": "streets:stanislawa_ze_skalbmierza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 łączy Skarbimierz z dzisiejszym Skalbmierzem i podaje ok. 1365–1431 oraz pierwszego rektora odnowionej uczelni; różnicę form nazwy wyjaśniono we wszystkich językach."
+  },
+  {
+   "ref": "streets:stanislawa_lempickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Historyk literatury 1886–1947 i profesura na Uniwersytecie Jana Kazimierza zgodne z W1; przekłady wierne."
+  },
+  {
+   "ref": "streets:stanislawy_demetraki_paleolog",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 i J1 potwierdzają rondo, datę 19.03.2026 i wniosek Rady Dzielnicy XIV; stopień, służba w policji i urząd ministra zgodne z W1."
+  },
+  {
+   "ref": "streets:stanislawy_wysockiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Aktorka, reżyserka i dyrektorka teatrów 1877–1941 zgodna z W1; „theatre director” i „Theaterregisseurin“ oddają reżyserię właściwie."
+  },
+  {
+   "ref": "streets:stare_wislisko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 i odsyłacz X1 dotyczą ul. Wiślisko na Grzegórzkach i słusznie nie dały historii temu obiektowi; odczyt „dawne koryto Wisły” i literal poprawne."
+  },
+  {
+   "ref": "streets:starego_debu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXVII/351/07 z 21.11.2007 dotyczy przecznicy ul. Pasternik; odczyt „stary dąb” i literal Old Oak/Alte Eiche poprawne, myląca jest tylko etykieta.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr XXVII/351/07 z opisem „nadaje nazwę” i datę nadania. Bez źródła pozostaje tylko powód nazwy, a nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr XXVII/351/07 z dnia 2007-11-21, § 1: Nadaje się następujące nazwy: 1/ ul. Starego Dębu”",
+     "fix": "Etykieta: PL „Odczytane z samej nazwy” + „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN “Read from the name alone” + “We found no source that states why the name was given.” DE „Nur aus dem Namen erschlossen“ + „Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ Bieżący js/i18n.js ma już to brzmienie; panel w pakiecie jeszcze nie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:starego_wiarusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXIII/1161/06 z 28.06.2006 dotyczy ulicy między Łokietka a Pękowicką; „wiarus” jako stary żołnierz objaśniony dobrze, myląca jest tylko etykieta.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr CXIII/1161/06 z opisem „nadaje nazwę” i datę nadania. Bez źródła pozostaje tylko powód nazwy, a nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr CXIII/1161/06 z dnia 2006-06-28, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 1/ ul. Starego Wiarusa”",
+     "fix": "Etykieta: PL „Odczytane z samej nazwy” + „Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN “Read from the name alone” + “We found no source that states why the name was given.” DE „Nur aus dem Namen erschlossen“ + „Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ Bieżący js/i18n.js ma już to brzmienie; panel w pakiecie jeszcze nie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:staromostowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Most Wielicki, most stały z 1802 r., powódź 1813 r., nowy most 1844–1846 i zapis nazwy z 1880 r. zgodne z M1; nagłówek o poświadczeniu dotyczy właściwej nazwy."
+  },
+  {
+   "ref": "streets:starowiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do odczytu „stara wieś”, a literal Old Village/Altes Dorf mu odpowiada."
+  },
+  {
+   "ref": "streets:starowislna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 z partii D070 potwierdza Starą Wisłę, 1792, 1836, 1881, 5 Listopada i lata 1950 i 1990; tekst jest wierny, a usterki dotyczą tylko osi czasu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1881 · Nadanie nazwy · Starowiślna” zaraz po „1836 · Poświadczenie nazwy · Starowiślna”. W 1881 r. nazwy nie nadano, tylko urzędowo rozciągnięto istniejącą na całą ulicę, co mówi też tekst panelu.",
+     "evidence": "M1: „Na P 1836 jej nazwa ma już dzisiejszą postać: ul. Starowiślna”; „Nazwę tę przeniesiono w r. 1881 na obecną ul. Dajwór, a nazwą Starowiślna objęto urzędowo całą ulicę”",
+     "fix": "Usunąć zdarzenie name_assigned z 1881 r. (fakt pozostaje w tekście): PL „w 1881 r. nazwą tą objęto urzędowo całą ulicę” EN “in 1881 the name was officially extended to the whole street” DE „1881 wurde der Name amtlich auf die ganze Straße ausgedehnt“."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Na osi brak końca nazwy 5 Listopada: po „1916 · Zmiana nazwy · 5 Listopada” następuje od razu „1950 · Bohaterów Stalingradu”, więc oś sugeruje, że nazwa 5 Listopada trwała do 1950 r.",
+     "evidence": "M1: „W l. 1916-1926 nosiła przejściowo nazwę ul. 5 Listopada”",
+     "fix": "Pokazać zdarzenie „5 Listopada” jako zakres 1916–1926 (tak samo w PL, EN i DE)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:starowolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst podaje samo odczytanie „stara wola” ze słownikowym znaczeniem „woli”, bez twierdzeń o dziejach tej ulicy, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:startowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie rzeczownika „start” jest czysto słownikowe i nie przypisuje ulicy związku z lotniskiem."
+  },
+  {
+   "ref": "streets:stary_gosciniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „gościniec” jako dawna droga i literal Old Road/Alte Landstraße oddają sens nazwy."
+  },
+  {
+   "ref": "streets:stawisko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „stawisko” objaśniono jako miejsce po stawie lub ze stawem, a przekłady zachowują oba warianty."
+  },
+  {
+   "ref": "streets:stawowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik od „staw” z objaśnieniem pond/Teich, bez twierdzeń o istnieniu stawu przy ulicy."
+  },
+  {
+   "ref": "streets:stanczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Błazen Zygmunta I i Zygmunta II Augusta, ur. ok. 1480, zm. 1556–1562 zgodnie z W1; niepewność tożsamości i daty śmierci pokazana, także w EN i DE."
+  },
+  {
+   "ref": "streets:stefana_banacha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Matematyk 1892–1945, pionier analizy funkcjonalnej i profesor we Lwowie zgodny z W1; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1892 – 1945”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+     "evidence": "W1: „ur. 30 marca 1892 w Krakowie”",
+     "fix": "Karta PL, EN i DE: „1892 – 1945” (bez „ok.”/“c.”/„um“). We wzorcu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_batorego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie 1872–1873, zapis z 1880 r. i dodanie imienia w 1996 r. zgodne z M1 i B1; X1 (dziś św. Benedykta) słusznie pominięty, mylący jest tylko nagłówek.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1996 r.” sugeruje, że nazwa pochodzi z 1996 r., a wtedy dodano tylko imię tego samego patrona; nazwa Batorego jest poświadczona od 1880 r., co mówi tekst i oś panelu.",
+     "evidence": "M1: „nazwa notowana po raz pierwszy w W 1880”; B1: „Zmienia się nazwy: 1/ ul. Batorego położonej w Dzielnicy I na- ul. Stefana Batorego”",
+     "fix": "Nagłówek: PL „Nazwa poświadczona w 1880 r.” EN “Name attested in 1880” DE „Name 1880 belegt“; dodanie imienia w 1996 r. pozostaje w tekście i na osi."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_bobrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Na Pastwisku 1912, Pasterska 1917 i nazwa obecna 1963 zgodne z M1; rok urodzenia różni się między M1 (1841) a W1 (17 stycznia 1840), czego panel nie pokazuje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta i tekst podają rok urodzenia 1841 jako pewny, choć źródła są sprzeczne (flaga source_date_conflict), a podlinkowany w panelu biogram podaje 17 stycznia 1840 r. Użytkownik nie widzi niepewności.",
+     "evidence": "M1: „STEFAN BOBROWSKI (1841-1863)”; W1: „ur. 17 stycznia 1840 w Terechowie, zm. 12 kwietnia 1863”",
+     "fix": "Karta: „1840 lub 1841 – 1863”. Tekst: PL „Stefana Bobrowskiego (ur. 1840 lub 1841, zm. 1863)” EN “Stefan Bobrowski (born 1840 or 1841, died 1863)” DE „Stefan Bobrowski (geb. 1840 oder 1841, gest. 1863)“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_czarnieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Koniec XIX w., propozycja z 1917 r., św. Teresy w 1918 r. i hetman polny koronny zgodne z M1; tekst jest poprawny, ale nagłówek i oś mylą korektę pisowni z nadaniem.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” oraz zdarzenie „13 maja 1994 · Zmiana nazwy” przedstawiają poprawkę jednej litery (Czarneckiego na Czarnieckiego) jako pochodzenie nazwy. Ulica nosi ją od końca XIX w., co mówi tekst i oś tego samego panelu.",
+     "evidence": "M1: „Ulica została wytyczona i otrzymała nazwę - zachowaną do dziś - pod koniec XIX w. (W 1900)”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 4. „ul. Stefana Czarneckiego” […] zmienia się na „ul. Stefana Czarnieckiego””",
+     "fix": "Nagłówek: PL „Nazwa poświadczona w 1900 r.” EN “Name attested in 1900” DE „Name 1900 belegt“ (albo „koniec XIX w.”). Relacja uchwały nr CXII/744/94 i zdarzenie z 13 maja 1994 r.: korekta pisowni zamiast „zmienia nazwę”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_garczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Grunwaldzka Boczna 1936, Herwina Piątka 1937 i nazwa obecna 1952 zgodne z M1; poeta 1805–1833 odróżniony od lekarza z W1 i pozostałych osób z W2."
+  }
+ ]
+}

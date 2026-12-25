@@ -1,0 +1,366 @@
+{
+ "batch": "L002",
+ "items": [
+  {
+   "ref": "landmarks:most_niepodleglosci",
+   "reason": "EN i DE podawały obcy wyraz jako podstawę polskiej nazwy; przywrócono słowo „niepodległość” z tłumaczeniem w nawiasie.",
+   "fixed": {
+    "ref": "landmarks:most_niepodleglosci",
+    "category": "event_date",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „niepodległość” (stan państwa niezależnego od obcej władzy).",
+      "en": "The name is derived from the Polish noun “niepodległość” (independence, the condition of a state free from foreign rule).",
+      "de": "Der Name ist vom polnischen Substantiv „niepodległość“ (Unabhängigkeit, der Zustand eines Staates ohne fremde Herrschaft) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Independence",
+     "de": "Unabhängigkeit"
+    },
+    "events": [],
+    "flags": [
+     "object_unconfirmed",
+     "monograph_other_object"
+    ],
+    "note": "Nie potwierdzono obiektu o tej nazwie. Hasło M dotyczy placu Niepodległości, nie mostu, więc nie użyto."
+   }
+  },
+  {
+   "ref": "landmarks:os_wandy",
+   "reason": "Dopisano dawne oznaczenie A-1 i zastrzeżenie, że nie ustalono, o którą Wandę chodzi; 23 czerwca 1949 r. to początek budowy, więc data przeszła ze zdarzeń do tekstu.",
+   "fixed": {
+    "ref": "landmarks:os_wandy",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od imienia żeńskiego Wanda; nie ustalono, o którą Wandę chodzi. Do 1959 r. osiedle nosiło oznaczenie A-1. Od niego 23 czerwca 1949 r. rozpoczęto budowę Nowej Huty.",
+      "en": "The name is formed from the female given name Wanda; it has not been established which Wanda is meant. Until 1959 the estate was designated A-1. The construction of Nowa Huta began here on 23 June 1949.",
+      "de": "Der Name ist vom weiblichen Vornamen Wanda gebildet; es ist nicht geklärt, welche Wanda gemeint ist. Bis 1959 trug die Siedlung die Bezeichnung A-1. Mit ihr begann am 23. Juni 1949 der Bau von Nowa Huta."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Wandy (do roku 1959 Osiedle A-1)"
+      },
+      {
+       "id": "W1",
+       "quote": "Jest to najstarsze nowohuckie osiedle od którego rozpoczęto 23 czerwca 1949 budowę Nowej Huty."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Wandy",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Wandy (do roku 1959 Osiedle A-1) – osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy zlikwidowanej ulicy Wandy na Grzegórzkach, nie osiedla. Pakiet nie wskazuje, do której Wandy odnosi się nazwa. Data 23.06.1949 to rozpoczęcie budowy, dlatego jest w tekście, a nie jako powstanie obiektu."
+   }
+  },
+  {
+   "ref": "landmarks:os_willowe",
+   "reason": "Dopisano, że do 1959 r. była to część osiedla A-1, bo oś czasu pokazywała zmianę nazwy bez wyjaśnienia.",
+   "fixed": {
+    "ref": "landmarks:os_willowe",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „willowy” (od rzeczownika „willa”). Do 1959 r. była to część osiedla oznaczonego A-1.",
+      "en": "The name is formed from the Polish adjective “willowy”, derived from the noun “willa” (villa). Until 1959 the area was part of the estate designated A-1.",
+      "de": "Der Name ist vom polnischen Adjektiv „willowy“ gebildet, das vom Substantiv „willa“ (Villa) abgeleitet ist. Bis 1959 gehörte das Gebiet zur Siedlung mit der Bezeichnung A-1."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Willowe (do roku 1959 część Osiedla A-1 od os. A-11)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Villa",
+     "de": "Villen"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Willowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 część Osiedla A-1",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Willowe (do roku 1959 część Osiedla A-1 od os. A-11) – zabytkowe osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 to strona ujednoznaczniająca, pominięta. W2 dotyczy tego osiedla, ale nie podaje pochodzenia nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_skarpie",
+   "reason": "Artykuł o osiedlu wprost podaje pochodzenie nazwy, więc „document” zostaje; poprawiono niezręczne „stammt von der Lage … auf dem Weichselhang” w DE i apostrof w EN.",
+   "fixed": {
+    "ref": "landmarks:os_na_skarpie",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od położenia osiedla na wiślanej skarpie. Do 1959 r. osiedle nosiło oznaczenia A-0 i A-Południe.",
+      "en": "The name comes from the estate’s location on the Vistula escarpment. Until 1959 the estate was known as A-0 and also as A-Południe.",
+      "de": "Der Name geht auf die Lage der Siedlung am Steilhang über der Weichsel zurück. Bis 1959 trug die Siedlung die Bezeichnungen A-0 und A-Południe."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Nazwa osiedla pochodzi od położenia na wiślaną skarpą."
+      },
+      {
+       "id": "W2",
+       "quote": "Osiedle Na Skarpie (do roku 1959 osiedle A-0 także osiedle A-Południe)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Escarpment",
+     "de": "Am Steilhang"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Na Skarpie",
+      "precision": "range",
+      "start": 1950,
+      "end": 1952,
+      "original_label": "w latach 1950–1952",
+      "ev": {
+       "id": "W2",
+       "quote": "Było wznoszone jako jedno z pierwszych w Nowej Hucie w latach 1950–1952 według projektu Tadeusza Ptaszyckiego, Bolesława Skrzybalskiego, Adama Fołtyna i Zbigniewa Sieradzkiego."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Na Skarpie",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle A-0",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Na Skarpie (do roku 1959 osiedle A-0 także osiedle A-Południe)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_mlodosci",
+   "reason": "Dopisano poprzednie oznaczenie A-25 z W1 i przywrócono polskie słowo „młodość” w EN i DE.",
+   "fixed": {
+    "ref": "landmarks:os_mlodosci",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „młodość”. Poprzednio osiedle nosiło oznaczenie A-25.",
+      "en": "The name is derived from the Polish noun “młodość” (youth). The estate was previously designated A-25.",
+      "de": "Der Name ist vom polnischen Substantiv „młodość“ (Jugend) abgeleitet. Zuvor trug die Siedlung die Bezeichnung A-25."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Młodości, poprzednio osiedle A-25"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Youth",
+     "de": "Jugend"
+    },
+    "events": [],
+    "flags": [],
+    "note": "W1 nie podaje dat budowy ani zmiany nazwy z A-25, więc zdarzeń nie wpisano."
+   }
+  },
+  {
+   "ref": "landmarks:os_ogrodowe",
+   "reason": "Dopisano dawne oznaczenie A-Z i lata budowy z W1; podano formę słownikową przymiotnika „ogrodowy”.",
+   "fixed": {
+    "ref": "landmarks:os_ogrodowe",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ogrodowy” (od rzeczownika „ogród”). Do 1959 r. osiedle nosiło oznaczenie A-Z. Powstało w latach 1950–1956.",
+      "en": "The name comes from the Polish adjective “ogrodowy”, derived from the noun “ogród” (garden). Until 1959 the estate was designated A-Z. It was built between 1950 and 1956.",
+      "de": "Der Name stammt vom polnischen Adjektiv „ogrodowy“, das vom Substantiv „ogród“ (Garten) abgeleitet ist. Bis 1959 trug die Siedlung die Bezeichnung A-Z. Sie wurde zwischen 1950 und 1956 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Ogrodowe (do roku 1959 Osiedle A-Z)"
+      },
+      {
+       "id": "W1",
+       "quote": "w latach 1950–1956"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Garden",
+     "de": "Garten"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Ogrodowe",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "w latach 1950–1956",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle zostało zbudowane w drugim okresie budowy Nowej Huty, tj. w latach 1950–1956."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Ogrodowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-Z",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Ogrodowe (do roku 1959 Osiedle A-Z) – zabytkowe osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:estakada_obroncow_lwowa",
+   "reason": "Jednolity zapis: stopień wiedzy jak w bliźniaczym rekordzie ulicznym.",
+   "fixed": {
+    "ref": "landmarks:estakada_obroncow_lwowa",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Imię Obrońców Lwowa nadano uchwałą z 26 czerwca 2002 r. projektowanej wówczas estakadzie nad ul. Wielicką, która miała łączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich. Estakadę zbudowano w 2003 r.",
+      "en": "The name Obrońców Lwowa (Defenders of Lwów) was given by resolution of 26 June 2002 to the viaduct then planned over ulica Wielicka, intended to link Aleja Powstańców Śląskich with ulica Powstańców Wielkopolskich. It was built in 2003.",
+      "de": "Den Namen Obrońców Lwowa (Verteidiger von Lemberg) erhielt durch Beschluss vom 26. Juni 2002 die damals geplante Estakade über der ulica Wielicka, die die Aleja Powstańców Śląskich mit der ulica Powstańców Wielkopolskich verbinden sollte. Die Estakade wurde 2003 gebaut."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      },
+      {
+       "id": "W1",
+       "quote": "Estakada im. Obrońców Lwowa – estakada w Krakowie zbudowana w 2003 r. nieopodal skrzyżowania ulic Wielickiej, Alei Powstańców Śląskich i Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Lwów",
+     "de": "Verteidiger von Lemberg"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Obrońców Lwowa",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Estakada Obrońców Lwowa",
+      "precision": "year",
+      "start": 2003,
+      "end": null,
+      "original_label": "zbudowana w 2003 r.",
+      "ev": {
+       "id": "W1",
+       "quote": "Estakada im. Obrońców Lwowa – estakada w Krakowie zbudowana w 2003 r. nieopodal skrzyżowania ulic Wielickiej, Alei Powstańców Śląskich i Powstańców Wielkopolskich."
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

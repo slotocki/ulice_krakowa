@@ -1,0 +1,788 @@
+{
+ "batch": "S08-AUDIT-B037",
+ "objects": [
+  {
+   "ref": "streets:powisle",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 daty 1878, 1881 i 1903, formy Nad Wisłą i Nadwiśle oraz mokradła wiślane; panel, EN i DE są zgodne."
+  },
+  {
+   "ref": "streets:powojowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst to samo odczytanie słowa „powój”, a Bindweed i Winde oddają tę roślinę."
+  },
+  {
+   "ref": "streets:powroznicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 rok 1909 (ul. J. Słowackiego), nadanie w 1912 r. oraz zastrzeżenie o niewyjaśnionej motywacji i możliwym warsztacie; zachowane w trzech językach."
+  },
+  {
+   "ref": "streets:powstania_listopadowego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1830–1831 i charakter powstania zgodne z W1; nazwa oznaczona jako odczytana z brzmienia, bez daty nadania."
+  },
+  {
+   "ref": "streets:powstania_styczniowego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1863–1864 i przeciwnik (Imperium Rosyjskie) zgodne z W1; brak dokumentu nadania pokazany uczciwie."
+  },
+  {
+   "ref": "streets:powstania_warszawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1 drogę forteczną 1855–1870, Okopy 1912, Powstańców Warszawy i zmianę z 8.09.1990; niezgodna jest tylko etykieta pierwszego zdarzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś „Dzieje nazwy” pokazuje „1855–1870 · Powstanie obiektu · Okopy”, jakby droga nosiła tę nazwę od powstania.",
+     "evidence": "M1: „powstała wzdłuż nich tzw. wojskowa droga strategiczna. W r. 1912 (DRK 1912) otrzymała nazwę ul. Okopy”",
+     "fix": "Etykieta zdarzenia 1855–1870: PL „wojskowa droga strategiczna (bez nazwy)”, EN “strategic military road (unnamed)”, DE „strategische Militärstraße (ohne Namen)“; „Okopy” zostawić dopiero przy 1912 r."
+    }
+   ]
+  },
+  {
+   "ref": "streets:powstancow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "M1, X1 i X2 dotyczą innych nazw i słusznie je pominięto; nieustalone powstanie podano jako niewiadomą, usterka jest tylko w zdaniu EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN używa błędnego przyimka: “insurgents, that is participants of an uprising” (uczestnik czegoś to “participant in”).",
+     "evidence": "Tekst PL: „do powstańców, czyli uczestników powstania”",
+     "fix": "EN: The name refers in general to insurgents, that is, participants in an uprising; it has not been established which uprising is meant. (PL i DE bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:powstancow_wielkopolskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów; odczytanie od uczestników powstania wielkopolskiego wynika z nazwy, DE poprawne, usterka przyimka w EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN używa błędnego przyimka: “participants of the Greater Poland Uprising” (uczestnik czegoś to “participant in”).",
+     "evidence": "Tekst PL: „do uczestników powstania wielkopolskiego”",
+     "fix": "EN: The name refers to participants in the Greater Poland Uprising, an independence struggle in the Greater Poland region. (PL i DE bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:most_powstancow_slaskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 opisuje aleję, a X1 plac, więc nie przypisano ich mostowi; W1 potwierdza sam obiekt (ul. Starowiślna – ul. Na Zjeździe), a data nadania słusznie pozostaje nieustalona."
+  },
+  {
+   "ref": "streets:powstancow_slaskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1 ul. Czyżówki, roboczą nazwę Telewizyjna, Inwalidów Wojennych z 1980 r. i zmianę z 14.06.1991; wszystkie wersje językowe zgodne."
+  },
+  {
+   "ref": "streets:poziomkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „poziomka” jest słownikowe, Wild strawberry i Walderdbeere poprawne."
+  },
+  {
+   "ref": "streets:poznanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 początek XX w., drogę polną bez nazwy, rok 1912 i konwencjonalny, niekierunkowy charakter nazwy; EN i DE to zachowują."
+  },
+  {
+   "ref": "streets:poludniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „południowy” bez twierdzeń o położeniu, a odcinek 1 m oznaczono jako graniczny."
+  },
+  {
+   "ref": "streets:prandoty",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się rok 1912, droga koło Czarnego Osła, biskupstwo od 1242 r. i kanonizacja Stanisława; „ok. 1200” ma oparcie w M1, a sporny rok śmierci świadomie pominięto."
+  },
+  {
+   "ref": "streets:praska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 Osiedle Legionowe z lat 1933–1935, zmianę ok. 1951 r. i część ul. Czarodziejskiej; treść zgodna, nagłówek pomija znaną datę przybliżoną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” kłóci się z osią i tekstem tego samego panelu, które podają nadanie obecnej nazwy „ok. 1951”.",
+     "evidence": "M1: „Zmieniono ją na obecną około r. 1951”",
+     "fix": "Nagłówek PL: „Nazwa z ok. 1951 r.”; EN: “Named c. 1951”; DE: „Name seit etwa 1951“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:prochowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 drugą połowę XIX w., nieoficjalną ul. Polną, rok 1912 i austriacką wytwórnię nabojów; zgodne w PL, EN i DE."
+  },
+  {
+   "ref": "streets:profesor_janiny_bieniarzowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (3.06.1998) wymienia tę ulicę w Dzielnicy VIII, a W1 daje daty 1916–1997 i zawód; tekst zgodny, błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1916 – ok. 1997”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „zm. 1 marca 1997 tamże”",
+     "fix": "PL: „1916 – 1997”; EN: “1916 – 1997”; DE: „1916 – 1997“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_adama_bochnaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza zmianę ul. Oskara Langego 14.06.1991, a W1 daty 1899–1974 i funkcje; nagłówek nie podaje znanego roku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej podana jest uchwała z 1991 r., która nadała tę nazwę („Prof. Adama Bochnaka” i „Profesora Adama Bochnaka” nie zostały uznane za tę samą nazwę przez różnicę „Prof.”/„Profesora”).",
+     "evidence": "B1: „Uchwała nr XXV/170/91 z dnia 1991-06-14 […] ul. Oskara Langego - na ul. Prof. Adama Bochnaka”",
+     "fix": "Nagłówek PL: „Nazwa z 1991 r.”; EN: “Named in 1991”; DE: „Name von 1991“ (year=1991; przy porównaniu nazw traktować „prof.” i „profesora” jako to samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_adama_rozanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1874–1940 i specjalizacja zgodne z W1; patron oznaczony jako prawdopodobny, odcinek 4 m jako graniczny, a tytuł profesora pochodzi z samej nazwy."
+  },
+  {
+   "ref": "streets:profesora_boleslawa_wiktora_wicherkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.1999) nadaje nazwę przecznicy ul. Bartla, W1 potwierdza okulistę 1847–1915; błędne jest tylko „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1847 – 1915”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 7 czerwca 1847 w Kcyni”",
+     "fix": "PL: „1847 – 1915”; EN: “1847 – 1915”; DE: „1847 – 1915“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_bronislawa_geremka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (29.01.2014) dotyczy przecznicy ul. Komuny Paryskiej, a W1 potwierdza daty i urząd ministra 1997–2000; błędne są „ok.” przy obu latach i nagłówek.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1932 – ok. 2008”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 6 marca 1932 w Warszawie […] zm. 13 lipca 2008 w Lubieniu”",
+     "fix": "PL: „1932 – 2008”; EN: “1932 – 2008”; DE: „1932 – 2008“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej podana jest uchwała z 2014 r., która nadała tę nazwę („Prof. Bronisława Geremka” i „Profesora Bronisława Geremka” nie zostały uznane za tę samą nazwę przez różnicę „Prof.”/„Profesora”).",
+     "evidence": "B1: „Uchwała nr XCVI/1442/14 z dnia 2014-01-29, § 1: Nadaje się nazwę - ulica Prof. Bronisława Geremka”",
+     "fix": "Nagłówek PL: „Nazwa z 2014 r.”; EN: “Named in 2014”; DE: „Name von 2014“ (year=2014; przy porównaniu nazw traktować „prof.” i „profesora” jako to samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_henryka_wereszyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza zmianę ul. Franciszka Kajty 30.08.2017, W1 historyka 1898–1990; nagłówek nie podaje roku 2017.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej podana jest uchwała z 2017 r., która nadała tę nazwę („Prof. Henryka Wereszyckiego” i „Profesora Henryka Wereszyckiego” nie zostały uznane za tę samą nazwę przez różnicę „Prof.”/„Profesora”).",
+     "evidence": "B1: „Uchwała nr LXXXI/1957/17 z dnia 2017-08-30 […] ul. Franciszka Kajty na ul. prof. Henryka Wereszyckiego”",
+     "fix": "Nagłówek PL: „Nazwa z 2017 r.”; EN: “Named in 2017”; DE: „Name von 2017“ (year=2017; przy porównaniu nazw traktować „prof.” i „profesora” jako to samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_jana_studniarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.09.2018) wskazuje przecznicę ul. Taklińskiego w Dzielnicy X, W1 elektrotechnika 1876–1946; błędne są „ok. 1876” i nagłówek.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1876 – 1946”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 21 marca 1876 w Szamotułach”",
+     "fix": "PL: „1876 – 1946”; EN: “1876 – 1946”; DE: „1876 – 1946“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej podana jest uchwała z 2018 r., która nadała tę nazwę („Prof. Jana Studniarskiego” i „Profesora Jana Studniarskiego” nie zostały uznane za tę samą nazwę przez różnicę „Prof.”/„Profesora”).",
+     "evidence": "B1: „Uchwała nr CXI/2915/18 z dnia 2018-09-26, § 1: Nadaje się nazwę ul. prof. Jana Studniarskiego”",
+     "fix": "Nagłówek PL: „Nazwa z 2018 r.”; EN: “Named in 2018”; DE: „Name von 2018“ (year=2018; przy porównaniu nazw traktować „prof.” i „profesora” jako to samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_jana_slaskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.11.1997) nadaje nazwę, a żadna z trzech osób w W1 nie jest profesorem, więc brak rozstrzygnięcia patrona jest właściwy. Plakietka z pakietu „bez dokumentu nadania” kłóci się z cytowaną uchwałą, ale bieżący js/i18n.js ma już poprawione brzmienie, więc bez ustalenia."
+  },
+  {
+   "ref": "streets:profesora_jerzego_wisniewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.11.1997) nie wskazuje osoby, a W2 wymienia cztery o tym nazwisku; homonim słusznie pozostał nierozstrzygnięty. Plakietka z pakietu „bez dokumentu nadania” kłóci się z cytowaną uchwałą, ale bieżący js/i18n.js ma już poprawione brzmienie, więc bez ustalenia."
+  },
+  {
+   "ref": "streets:profesora_kazimierza_tadeusza_opalka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (3.06.1998) podaje pełną nazwę z Dzielnicy VIII, W1 prawnika 1918–1995; błędne jest tylko „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1918 – 1995”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 13 lipca 1918 w Krakowie”",
+     "fix": "PL: „1918 – 1995”; EN: “1918 – 1995”; DE: „1918 – 1995“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_mariana_miesowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.03.2014) opisuje przecznicę ul. Sosnowieckiej do Centrum Cyklotronowego, W1 fizyka i polityka 1907–1992; nagłówek nie podaje roku 2014.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej podana jest uchwała z 2014 r., która nadała tę nazwę („Prof. Mariana Mięsowicza” i „Profesora Mariana Mięsowicza” nie zostały uznane za tę samą nazwę przez różnicę „Prof.”/„Profesora”).",
+     "evidence": "B1: „Uchwała nr XCIX/1521/14 z dnia 2014-03-12, § 1: Nadaje się następujące nazwy: 2. ul. prof. Mariana Mięsowicza”",
+     "fix": "Nagłówek PL: „Nazwa z 2014 r.”; EN: “Named in 2014”; DE: „Name von 2014“ (year=2014; przy porównaniu nazw traktować „prof.” i „profesora” jako to samo)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_marka_stachowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (21.03.2012) dotyczy odcinka od ul. Wandy w Grzegórzkach, W1 kompozytora i pedagoga; błędne jest tylko „ok. 1936”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1936 – 2004”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 21 marca 1936 w Piekarach Śląskich”",
+     "fix": "PL: „1936 – 2004”; EN: “1936 – 2004”; DE: „1936 – 2004“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_michala_bobrzynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.07.2000) opisuje przedłużenie ul. Grota-Roweckiego, W1 historyka i prawnika; błędne jest tylko „ok. 1935”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1849 – ok. 1935”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „zm. 3 lipca 1935 w Łopuchówku”",
+     "fix": "PL: „1849 – 1935”; EN: “1849 – 1935”; DE: „1849 – 1935“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_michala_zyczkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (23.10.2013) nadaje nazwę przecznicy al. Jana Pawła II w Czyżynach; daty 1930–2006 i mechanika stosowana na Politechnice Krakowskiej zgodne z W1."
+  },
+  {
+   "ref": "streets:profesora_stanislawa_lojasiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.10.2008) wskazuje przecznicę ul. Grota-Roweckiego; matematyk UJ 1926–2002 zgodny z W1."
+  },
+  {
+   "ref": "streets:profesora_stefana_myczkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (1999) nadaje nazwę ulicy, B2 (2003) tylko jej przedłużeniu, co tekst oddaje dobrze; nagłówek bierze rok przedłużenia, a lata życia mają zbędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 2003 r.” podaje zły rok: nazwa istnieje od 1999 r., a uchwała z 2003 r. objęła tylko projektowane przedłużenie (kod bierze najpóźniejszy rok).",
+     "evidence": "B1: „Uchwała nr XXXIV/244/99 z dnia 1999-11-03 […] ul. Profesora Stefana Myczkowskiego”; B2: „stanowiącej po realizacji przedłużenie istniejącej ul. Profesora Stefana Myczkowskiego”",
+     "fix": "Nagłówek PL: „Nazwa z 1999 r.”; EN: “Named in 1999”; DE: „Name von 1999“ (year=1999)."
+    },
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1923 – ok. 1977”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „ur. 14 lipca 1923 w Jankowicach, zm. 2 czerwca 1977”",
+     "fix": "PL: „1923 – 1977”; EN: “1923 – 1977”; DE: „1923 – 1977“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_tadeusza_seweryna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991) łączy istniejącą ul. Prof. Seweryna z ul. Piecka pod jedną nazwą, co tekst oddaje; daty 1894–1975 zgodne z W1, mylący jest nagłówek.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1991 r.” sugeruje powstanie nazwy w 1991 r., choć według uchwały część ciągu już ją wtedy nosiła; data pierwszego nadania nie jest znana z dowodów.",
+     "evidence": "B1: „Ciąg ulic: Prof. Tadeusza Seweryna i Wilhelma Piecka otrzymują na całej długości nazwę ul. Prof. Tadeusza Seweryna”",
+     "fix": "Nagłówek PL: „Data nadania nieustalona”; EN: “Naming date unknown”; DE: „Datum der Namensgebung unbekannt“; zdarzenie z 14 czerwca 1991 r. zostawić na osi."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_wojciecha_marii_bartla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.1999) wskazuje przecznicę ul. Korpala w Dzielnicy X; historyk prawa 1923–1992 zgodny z W1."
+  },
+  {
+   "ref": "streets:profesora_wladyslawa_konopczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza zmianę ul. Jana Szwai 30.08.2017, W1 historyka UJ; błędne jest tylko „ok. 1952”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1880 – ok. 1952”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "W1: „zm. 12 lipca 1952 w Młynniku koło Ojcowa”",
+     "fix": "PL: „1880 – 1952”; EN: “1880 – 1952”; DE: „1880 – 1952“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_wladyslawa_szafera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 al. Pokoju Boczną, rok 1975, sąsiedztwo Ogrodu Botanicznego i biogram; zgodne, błędne jest tylko „ok. 1886”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1886 – 1970”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+     "evidence": "M1: „WŁADYSŁAW SZAFER (1886-1970)”; W1: „ur. 23 lipca 1886 w Sosnowcu”",
+     "fix": "PL: „1886 – 1970”; EN: “1886 – 1970”; DE: „1886 – 1970“. Usunąć birth_circa/death_circa dla tej osoby; w regule wymagać granicy słowa: `\\bca\\.?`."
+    }
+   ]
+  },
+  {
+   "ref": "streets:profesora_wlodzimierza_demetrykiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.09.2018) dotyczy drogi na Kampusie UJ, a biogram w J1 (pełny tekst w D060.json) i W1 zgodnie podają archeologa 1859–1937."
+  },
+  {
+   "ref": "streets:profesora_zygmunta_chylinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (21.10.2015) wskazuje przecznicę ul. Siewnej w Dzielnicy IV; fizyk i filozof UJ 1930–1994 zgodny z W1."
+  },
+  {
+   "ref": "streets:prokocimska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; pochodzenie od Prokocimia wynika z przymiotnika, nie dopisano daty ani motywu."
+  },
+  {
+   "ref": "streets:promienistych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko formę gramatyczną od „promienisty” i otwarcie wskazano, że nie wiadomo, do kogo nazwa się odnosi."
+  },
+  {
+   "ref": "streets:promienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie „promienny” oraz Radiant i Strahlend odpowiadają znaczeniu słowa."
+  },
+  {
+   "ref": "streets:prosta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „prosty” nie twierdzi nic o rzeczywistym przebiegu ulicy, a Straight i Gerade są poprawne."
+  },
+  {
+   "ref": "streets:proszowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; pochodzenie od miasta Proszowice wynika z przymiotnika, nazwę miejscowości zachowano w EN i DE."
+  },
+  {
+   "ref": "streets:pruska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.05.1997) nadaje nazwę bez motywacji, więc pozostawienie wyboru między krainą a miejscowością Prusy jest uczciwe. Plakietka z pakietu „bez dokumentu nadania” kłóci się z cytowaną uchwałą, ale bieżący js/i18n.js ma już poprawione brzmienie, więc bez ustalenia."
+  },
+  {
+   "ref": "streets:przebisniegow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.09.1995) dotyczy ulicy przy Mogiłki w Dzielnicy XII; Snowdrops i Schneeglöckchen oddają nazwę rośliny. Plakietka z pakietu „bez dokumentu nadania” kłóci się z cytowaną uchwałą, ale bieżący js/i18n.js ma już poprawione brzmienie, więc bez ustalenia."
+  },
+  {
+   "ref": "streets:przecinek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko formę rzeczownika z zastrzeżeniem, że źródło nazwy nie jest ustalone; Comma i Komma poprawne."
+  },
+  {
+   "ref": "streets:przedwiosnie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 wydzielenie z ul. Zatorskiej w 1965 r. i domysł o powieści Żeromskiego; nieznana motywacja zachowana w trzech językach."
+  },
+  {
+   "ref": "streets:przegon",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 nieoficjalną nazwę Krowia do 1912 r., wypas na Błoniach, folwark i bydło Norbertanek; tekst i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:przegorzalska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; pochodzenie od Przegorzał wynika z przymiotnika, bez dopisanej daty nadania."
+  },
+  {
+   "ref": "streets:przekatna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; definicja przekątnej wielokąta poprawna w PL, EN i DE."
+  }
+ ]
+}

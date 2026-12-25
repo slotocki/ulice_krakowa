@@ -1,0 +1,860 @@
+{
+ "batch": "D021",
+ "items": [
+  {
+   "ref": "streets:gerberowa",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy XII, nazwa oczywista słownikowo (roślina), data uchwały i brak patrona zgodne z dowodem."
+  },
+  {
+   "ref": "streets:gipsowa",
+   "decision": "corrected",
+   "reason": "Brakowało znaczenia dosłownego przymiotnika „gipsowa”; bez niego nazwa pól „Gipsy” jest w EN/DE niezrozumiała. Reszta zgodna z M1.",
+   "fixed": {
+    "ref": "streets:gipsowa",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pozostaje ona w związku z nazwą pól na pograniczu Podgórza i Woli Duchackiej - Gipsy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z nazwą pól „Gipsy” na pograniczu Podgórza i Woli Duchackiej. Ulica, wcześniej droga polna, otrzymała nazwę w 1926 r.",
+      "en": "The name is linked to the name of fields called “Gipsy” on the border of Podgórze and Wola Duchacka. The street, earlier a field road, received its name in 1926.",
+      "de": "Der Name steht im Zusammenhang mit dem Namen der Felder „Gipsy“ an der Grenze von Podgórze und Wola Duchacka. Die Straße, zuvor ein Feldweg, erhielt ihren Namen 1926."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica - będąca wcześniej drogą polną - nazwę otrzymała w r. 1926 (DRK 1926). Pozostaje ona w związku z nazwą pól na pograniczu Podgórza i Woli Duchackiej - Gipsy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Gypsum",
+     "de": "Gips"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Gipsowa",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica - będąca wcześniej drogą polną - nazwę otrzymała w r. 1926 (DRK 1926). Pozostaje ona w związku z nazwą pól na pograniczu Podgórza i Woli Duchackiej - Gipsy."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak daty powstania drogi ani pól; pusta lista dawnych nazw nie jest ustaleniem negatywnym."
+   }
+  },
+  {
+   "ref": "streets:gliniana",
+   "decision": "corrected",
+   "reason": "Odrzucenie hasła M o średniowiecznej ulicy na Kazimierzu słuszne, ale objaśnienie było wadliwe językowo: w PL i DE określenie „związana z gliną / mit Lehm verbunden” odnosiło się do nazwy zamiast objaśniać przymiotnik.",
+   "fixed": {
+    "ref": "streets:gliniana",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „gliniany” (z gliny, zawierający glinę).",
+      "en": "The name is formed from the Polish adjective “gliniany” (made of clay, clayey).",
+      "de": "Der Name ist vom polnischen Adjektiv „gliniany“ (aus Lehm, lehmig) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Clayey",
+     "de": "Lehmig"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy średniowiecznej ulicy przy bramie Glinianej na Kazimierzu (inny obiekt); nie dowodzi nadania nazwy dzisiejszej ulicy. Dzielnica GIS XIII nie zgadza się z Kazimierzem."
+   }
+  },
+  {
+   "ref": "streets:golkowicka",
+   "decision": "corrected",
+   "reason": "Etykieta zdarzenia act_adopted musi być nazwą nadaną w akcie, a B1 podaje zapis „Gołkowicka”, nie „Golkowicka”.",
+   "fixed": {
+    "ref": "streets:golkowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wsi Golkowice, położonej na Pogórzu Wielickim.",
+      "en": "The name is formed from the village of Golkowice, situated in the Wieliczka Foothills.",
+      "de": "Der Name ist vom Dorf Golkowice abgeleitet, das im Wieliczka-Vorgebirge (Pogórze Wielickie) liegt."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Położona na Pogórzu Wielickim, na dwóch wzniesieniach rozdzielonych południkowo rzeką Wilgą."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Golkowice",
+     "de": "Golkowice"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Gołkowicka",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Gołkowicka - położonej w Dzielnicy X, przecznicy z ul. Schonborna"
+      }
+     }
+    ],
+    "flags": [
+     "act_spelling_variant"
+    ],
+    "note": "W akcie nadano nazwę w zapisie „Gołkowicka”, w rekordzie jest „Golkowicka”; dzielnica X zgodna. Nazwa od wsi, nie od osoby."
+   }
+  },
+  {
+   "ref": "streets:gontyna",
+   "decision": "corrected",
+   "reason": "Usunięto dopisek redakcyjny „samo podanie nie dowodzi…” (nie ma go w M1), poprawiono niegramatyczne „świątynia gontyna” i dodano brakujące znaczenie dosłowne.",
+   "fixed": {
+    "ref": "streets:gontyna",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1912 (DRK 1912), opierając się na podaniu"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do podania, według którego w miejscu kaplicy św. Małgorzaty stała niegdyś pogańska świątynia, czyli gontyna. Ulicę wytyczono w 1911 r. na terenie rozebranych wówczas fortyfikacji, a nazwę nadano jej w 1912 r.",
+      "en": "The name refers to a legend according to which a pagan temple, in Polish “gontyna”, once stood on the site of St. Margaret’s Chapel. The street was laid out in 1911 on the site of fortifications demolished at that time, and it was named in 1912.",
+      "de": "Der Name bezieht sich auf eine Sage, nach der an der Stelle der Margaretenkapelle einst ein heidnischer Tempel, polnisch „gontyna“, stand. Die Straße wurde 1911 auf dem Gelände der damals abgetragenen Befestigungen angelegt und erhielt 1912 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1911 na terenie rozebranych wówczas fortyfikacji"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1912 (DRK 1912), opierając się na podaniu, wedle którego w miejscu kaplicy św. Małgorzaty (pochodzącej z 1690 r.) stała ongiś pogańska świątynia, czyli gontyna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Pagan temple",
+     "de": "Heidnischer Tempel"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Gontyna",
+      "precision": "year",
+      "start": 1911,
+      "end": null,
+      "original_label": "Ulicę wytyczono w r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1911 na terenie rozebranych wówczas fortyfikacji (tzw. szańca FS 30 z lat 1866-1867"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Gontyna",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Nazwę nadano jej w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1912 (DRK 1912), opierając się na podaniu, wedle którego w miejscu kaplicy św. Małgorzaty (pochodzącej z 1690 r.) stała ongiś pogańska świątynia"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa oparta na podaniu; zastrzeżenie, że podanie nie dowodzi istnienia świątyni, pochodzi z noty N1, nie z monografii."
+   }
+  },
+  {
+   "ref": "streets:golebia",
+   "decision": "corrected",
+   "reason": "Zapis z 1454 r. brzmi „platea Columbarum”, więc label „Gołębia” był błędny; tekst nie mówił, że nazwa Garncarska dotyczyła tylko zachodniej części, a wśród zdarzeń brakowało jej i pierwszego polskiego zapisu z 1599 r.",
+   "fixed": {
+    "ref": "streets:golebia",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa miała widocznie już Gołębia wówczas (i ma do dziś) związek z realiami"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa ma zapewne związek z gołębiami; około połowy XV w. zapisano ją po łacinie jako platea Columbarum (1454). Wcześniej zachodnią część ulicy nazywano „ostatnią”, a od 1331 r. Garncarską, od mieszkających tam garncarzy; stara i nowa nazwa współistniały przez około 100 lat. W drugiej połowie XVIII w. nazwa Gołębia przeszła na całą ulicę, a oficjalnie ujednolicono ją w 1881 r.",
+      "en": "The name is probably connected with pigeons; around the middle of the 15th century it was recorded in Latin as platea Columbarum (1454). Earlier, the western part of the street was called the “last” street, and from 1331 Garncarska (Potters’ Street), after the potters who lived there; the old and new names coexisted for about 100 years. In the second half of the 18th century the name Gołębia passed to the whole street, and it was officially made uniform in 1881.",
+      "de": "Der Name hängt vermutlich mit Tauben zusammen; um die Mitte des 15. Jh. wurde er lateinisch als platea Columbarum (1454) verzeichnet. Zuvor hieß der westliche Teil der Straße die „letzte“ Straße und ab 1331 Garncarska (Töpferstraße), nach den dort wohnenden Töpfern; alter und neuer Name bestanden etwa 100 Jahre nebeneinander. In der zweiten Hälfte des 18. Jh. ging der Name Gołębia auf die ganze Straße über, und 1881 wurde er amtlich vereinheitlicht."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Około połowy XV w. źródła notują po raz pierwszy nową - obecną - nazwę: De platea Columbarum 1454 PtCr 445."
+      },
+      {
+       "id": "M1",
+       "quote": "Wkrótce pojawia się już nazwa ulicy lub przecznicy Garncarskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Oficjalnie objęto całą ulicę jednolitą nazwą w r. 1881"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa miała widocznie już Gołębia wówczas (i ma do dziś) związek z realiami"
+      },
+      {
+       "id": "M1",
+       "quote": "określano początkowo opisowo, w związku z jej umiejscowieniem, jako ulicę ostatnią"
+      },
+      {
+       "id": "M1",
+       "quote": "Przez około 100 lat obie nazwy, dawna i nowa, koegzystują ze sobą"
+      },
+      {
+       "id": "M1",
+       "quote": "ul. Gołębiej przeszła na całość ulicy w drugiej połowie XVIII w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dove",
+     "de": "Tauben"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "platea Lutifigulorum",
+      "precision": "year",
+      "start": 1331,
+      "end": null,
+      "original_label": "In platea Lutifigulorum 1331",
+      "ev": {
+       "id": "M1",
+       "quote": "In platea ultima Vissle lutifigulorum 1331 RmK I, 1063, następnie In platea Lutifigulorum 1331 RmK I, 1066"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea Columbarum",
+      "precision": "year",
+      "start": 1454,
+      "end": null,
+      "original_label": "De platea Columbarum 1454",
+      "ev": {
+       "id": "M1",
+       "quote": "Około połowy XV w. źródła notują po raz pierwszy nową - obecną - nazwę: De platea Columbarum 1454 PtCr 445."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Gołębia",
+      "precision": "year",
+      "start": 1599,
+      "end": null,
+      "original_label": "In platea Gołębia 1599",
+      "ev": {
+       "id": "M1",
+       "quote": "Polskie zapisy pojawiają się pod koniec XVI w.: In platea Gołębia 1599 WRadz 48"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Gołębia",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "Oficjalnie objęto całą ulicę jednolitą nazwą w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Oficjalnie objęto całą ulicę jednolitą nazwą w r. 1881 (DRK 1881)."
+      }
+     }
+    ],
+    "flags": [
+     "partial_old_names"
+    ],
+    "note": "Motyw gołębi to wniosek autorki („widocznie”). Zapisy z 1331 i 1454 r. dotyczą zachodniej części ulicy; wschodnia (między Wiślną i Bracką) długo nie miała ustalonej nazwy."
+   }
+  },
+  {
+   "ref": "streets:gramatyka",
+   "decision": "corrected",
+   "reason": "Pominięto kluczowe ogniwo etymologii (folwark nazwano później Gramatyka), a istnienie bezimiennej drogi w latach trzydziestych błędnie podano jako wytyczenie ulicy; brakowało poświadczenia nazwy z 1956 r.",
+   "fixed": {
+    "ref": "streets:gramatyka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej jest pamiątką po znajdującym się w tej okolicy folwarku, zwanym najpierw Królowa Wola, który w r. 1517 niejaki Piotr Danielowicz ofiarował uniwersytetowi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest pamiątką po folwarku Gramatyka, zwanym najpierw Królowa Wola. W 1517 r. Piotr Danielowicz ofiarował go uniwersytetowi na uposażenie katedry gramatyki, stąd późniejsza nazwa folwarku. Ulica istniała jako bezimienna droga już w latach trzydziestych XX w., a nazwę otrzymała w okresie powojennym.",
+      "en": "The name recalls the Gramatyka manor farm, first called Królowa Wola. In 1517 Piotr Danielowicz donated it to the university to endow the chair of grammar, hence the farm’s later name. The street already existed as an unnamed road in the thirties of the 20th century and received its name in the postwar period.",
+      "de": "Der Name erinnert an das Vorwerk Gramatyka, das zunächst Królowa Wola hieß. 1517 schenkte Piotr Danielowicz es der Universität zur Ausstattung des Lehrstuhls für Grammatik, daher der spätere Name des Vorwerks. Die Straße bestand bereits in den Dreißigerjahren des 20. Jh. als namenloser Weg und erhielt ihren Namen in der Nachkriegszeit."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej jest pamiątką po znajdującym się w tej okolicy folwarku, zwanym najpierw Królowa Wola, który w r. 1517 niejaki Piotr Danielowicz ofiarował uniwersytetowi i przeznaczył na uposażenie katedry gramatyki - stąd jego późniejsza nazwa Gramatyka"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica nazwę otrzymała w okresie powojennym (W 1956), choć jako bezimienna droga istniała już w latach trzydziestych (P 1938)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grammar",
+     "de": "Grammatik"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Gramatyka",
+      "precision": "year",
+      "start": 1956,
+      "end": null,
+      "original_label": "W 1956",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica nazwę otrzymała w okresie powojennym (W 1956), choć jako bezimienna droga istniała już w latach trzydziestych (P 1938)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pamiątka po folwarku, nie po osobie; zapisy z 1564 i 1785 r. dotyczą folwarku. Rok 1956 to data źródła poświadczającego nazwę, nie data nadania; w latach trzydziestych droga już istniała, data wytyczenia nieznana."
+   }
+  },
+  {
+   "ref": "streets:grenadierow",
+   "decision": "corrected",
+   "reason": "Objaśnienie „nazwa żołnierzy / the name of soldiers” było niezrozumiałe, a EN i DE wywodziły polską nazwę od rzeczownika angielskiego i niemieckiego; data i akt poprawne.",
+   "fixed": {
+    "ref": "streets:grenadierow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do grenadierów, czyli żołnierzy jednego z rodzajów piechoty.",
+      "en": "The name refers to grenadiers, soldiers of a type of infantry.",
+      "de": "Der Name bezieht sich auf Grenadiere, Soldaten einer Gattung der Infanterie."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Grenadiers",
+     "de": "Grenadiere"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Grenadierów",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Grenadierów - położonej w Dzielnicy VI"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje motywu nazwy; grupę wskazuje samo brzmienie nazwy."
+   }
+  },
+  {
+   "ref": "streets:grochowska",
+   "decision": "corrected",
+   "reason": "Pominięto wytyczenie ulicy tuż po wojnie (tekst i zdarzenie), a zmiana z 1951 r. dotyczy tylko części ulicy i wymagała flagi zakresu.",
+   "fixed": {
+    "ref": "streets:grochowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna jest nazwą pamiątkową (Grochów - niegdyś wieś, dziś dzielnica Warszawy, wsławiona bitwą pod Olszynką Grochowską w r. 1831)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, związana z Grochowem, dawną wsią, dziś dzielnicą Warszawy, wsławioną bitwą pod Olszynką Grochowską w 1831 r. Ulicę wytyczono tuż po wojnie; do 1951 r. jej część nosiła nazwę Olszowa, ponieważ prowadziła w kierunku Olszy.",
+      "en": "A commemorative name linked to Grochów, a former village and now a district of Warsaw, famed for the Battle of Olszynka Grochowska in 1831. The street was laid out just after the war; until 1951 part of it was called Olszowa, because it led towards Olsza.",
+      "de": "Ein Gedenkname, der sich auf Grochów bezieht, ein ehemaliges Dorf und heute ein Stadtteil von Warschau, bekannt durch die Schlacht bei Olszynka Grochowska im Jahr 1831. Die Straße wurde kurz nach dem Krieg angelegt; bis 1951 hieß ein Teil von ihr Olszowa, weil er in Richtung Olsza führte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna jest nazwą pamiątkową (Grochów - niegdyś wieś, dziś dzielnica Warszawy, wsławiona bitwą pod Olszynką Grochowską w r. 1831)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono tuż po wojnie (P 1947) i do r. 1951 część jej, położona na terenie dzielnicy Warszawskie, nazywała się ul. Olszowa (prowadziła w kierunku Olszy)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grochów",
+     "de": "Grochów"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Grochowska",
+      "precision": "range",
+      "start": 1945,
+      "end": 1947,
+      "original_label": "tuż po wojnie (P 1947)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono tuż po wojnie (P 1947) i do r. 1951 część jej, położona na terenie dzielnicy Warszawskie, nazywała się ul. Olszowa"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Grochowska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "do r. 1951 część jej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono tuż po wojnie (P 1947) i do r. 1951 część jej, położona na terenie dzielnicy Warszawskie, nazywała się ul. Olszowa"
+      }
+     }
+    ],
+    "flags": [
+     "partial_rename_1951"
+    ],
+    "note": "Rok 1951 dotyczy końca nazwy Olszowa tylko dla części ulicy; daty nadania nazwy całej ulicy monografia nie podaje. Rok 1912 dotyczy innej, zlikwidowanej ulicy Olszowej."
+   }
+  },
+  {
+   "ref": "streets:grodzka",
+   "decision": "corrected",
+   "reason": "Pominięto najstarsze poświadczenie nazwy (In der Burchgassen, 1308) i podano jako pierwsze dopiero zapis z 1313 r.; w tekście brakowało zakresu pierwotnej nazwy i dawnych nazw dalszego odcinka.",
+   "fixed": {
+    "ref": "streets:grodzka",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jedna z najstarszych na terenie miasta dróg, łącząca zamek, czyli gród"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od grodu, czyli zamku, do którego ulica prowadziła. Najstarsze jej zapisy, niemiecki i łacińskie, pochodzą z początku XIV w. i dotyczyły początkowo tylko odcinka od Rynku do granicy Okołu; dalszą część zwano m.in. ulicą św. Andrzeja i Kazimierską. Całość ulicy objęto obecną nazwą ostatecznie w XVI w.",
+      "en": "The name comes from the “gród”, the castle or stronghold, to which the street led. Its oldest records, in German and Latin, date from the early 14th century and at first referred only to the section from the Main Square (Rynek) to the boundary of Okół; the further part was called, among other names, St. Andrew’s Street and Kazimierska. The present name was finally extended to the whole street in the 16th century.",
+      "de": "Der Name stammt vom „gród“, der Burg, zu der die Straße führte. Seine ältesten Belege, auf Deutsch und Latein, stammen vom Anfang des 14. Jh. und bezogen sich zunächst nur auf den Abschnitt vom Marktplatz (Rynek) bis zur Grenze von Okół; der weitere Teil hieß unter anderem St.-Andreas-Straße und Kazimierska. Im 16. Jh. ging der heutige Name endgültig auf die gesamte Straße über."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jedna z najstarszych na terenie miasta dróg, łącząca zamek, czyli gród"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwsze zapisy nazwy ulicy pochodzą z początku XIV w."
+      },
+      {
+       "id": "M1",
+       "quote": "Ostatecznie całość ulicy objęto dzisiejszą nazwą w XVI w."
+      },
+      {
+       "id": "M1",
+       "quote": "odnosiła się zrazu jedynie do początkowego odcinka ulicy, od Rynku do granicy Okołu"
+      },
+      {
+       "id": "M1",
+       "quote": "później używano nazw: ulica św. Andrzeja, ulica Kazimierska, lub ulica bramy Kazimierskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Castle",
+     "de": "Burg"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Burchgassen",
+      "precision": "year",
+      "start": 1308,
+      "end": null,
+      "original_label": "In der Burchgassen 1308",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy nazwy ulicy pochodzą z początku XIV w.: niem. In der Burchgassen 1308 RmK I, 63, łac. In platea Castri 1313 RmK I, 276"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea Castri",
+      "precision": "year",
+      "start": 1313,
+      "end": null,
+      "original_label": "In platea Castri 1313",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy nazwy ulicy pochodzą z początku XIV w.: niem. In der Burchgassen 1308 RmK I, 63, łac. In platea Castri 1313 RmK I, 276"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Grodzka",
+      "precision": "century",
+      "start": 1501,
+      "end": 1600,
+      "original_label": "objęto dzisiejszą nazwą w XVI w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ostatecznie całość ulicy objęto dzisiejszą nazwą w XVI w."
+      }
+     }
+    ],
+    "flags": [
+     "partial_old_names"
+    ],
+    "note": "Odsyłacz X do „Dembowskiego Edwarda, aleja” pominięty jako inny obiekt. Spór o Platea Officialis pozostaje nierozstrzygnięty."
+   }
+  },
+  {
+   "ref": "streets:grunwaldzka",
+   "decision": "corrected",
+   "reason": "Zdarzenie z 1963 r. dotyczyło odłączonego odcinka, a zapisano je jako zmianę nazwy Grunwaldzkiej na Francesco Nullo; w EN/DE pozostała odmieniona polska forma „ul. Mogilskiej”.",
+   "fixed": {
+    "ref": "streets:grunwaldzka",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym, związana z bitwą pod Grunwaldem."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, związana z bitwą pod Grunwaldem. Ulicę wytyczono w latach dwudziestych XX w., a nazwę nadano jej w 1928 r. W 1963 r. część położoną na południe od ul. Mogilskiej przemianowano na ul. Francesco Nullo.",
+      "en": "A commemorative name linked to the Battle of Grunwald. The street was laid out in the twenties of the 20th century and named in 1928. In 1963 the part south of ul. Mogilska was renamed ul. Francesco Nullo.",
+      "de": "Ein Gedenkname, der mit der Schlacht bei Grunwald verbunden ist. Die Straße wurde in den Zwanzigerjahren des 20. Jh. angelegt und 1928 benannt. 1963 wurde der Teil südlich der ul. Mogilska in ul. Francesco Nullo umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym, związana z bitwą pod Grunwaldem."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grunwald",
+     "de": "Grunwald"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Grunwaldzka",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Grunwaldzka",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Grunwaldzka",
+      "precision": "year",
+      "start": 1963,
+      "end": null,
+      "original_label": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo."
+      }
+     }
+    ],
+    "flags": [
+     "partial_rename_1963"
+    ],
+    "note": "W 1963 r. od ulicy odłączono część na południe od ul. Mogilskiej (odtąd Francesco Nullo); sama Grunwaldzka nie zmieniła nazwy."
+   }
+  },
+  {
+   "ref": "streets:grzegorzecka",
+   "decision": "corrected",
+   "reason": "Pominięto dawną nazwę początkowego odcinka (Wielopole, 1881–1887) i najwcześniejsze określenie jako ulicy z 1878 r. w tekście, przez co wyglądało, że nazwa pojawiła się dopiero w 1912 r.",
+   "fixed": {
+    "ref": "streets:grzegorzecka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca od średniowiecza droga, prowadząca w kierunku wsi (dziś dzielnicy miasta) Grzegórzki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wsi Grzegórzki (dawniej Grzegorzkowice), do której prowadziła istniejąca od średniowiecza droga. Ulicą nazwano ją po raz pierwszy na planie z 1878 r.; w latach 1881–1887 jej początkowy odcinek nosił nazwę Wielopole. W 1912 r. nazwę Grzegórzecka oficjalnie nadano części położonej na ówczesnym przedmieściu, do mostu na Białusze.",
+      "en": "The name comes from the village of Grzegórzki (formerly Grzegorzkowice), to which a road existing since the Middle Ages led. It was first described as a street on a plan of 1878; in 1881–1887 its initial section bore the name Wielopole. In 1912 the name Grzegórzecka was officially given to the part lying in what was then the suburb, up to the bridge over the Białucha.",
+      "de": "Der Name stammt vom Dorf Grzegórzki (früher Grzegorzkowice), zu dem ein seit dem Mittelalter bestehender Weg führte. Als Straße wurde er erstmals auf einem Plan von 1878 bezeichnet; 1881–1887 trug der Anfangsabschnitt den Namen Wielopole. 1912 wurde der Name Grzegórzecka amtlich dem in der damaligen Vorstadt gelegenen Teil bis zur Brücke über die Białucha verliehen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca od średniowiecza droga, prowadząca w kierunku wsi (dziś dzielnicy miasta) Grzegórzki"
+      },
+      {
+       "id": "M1",
+       "quote": "Położona na ówczesnym przedmieściu część ulicy (do mostu na Białusze) otrzymała oficjalnie nazwę ul. Grzegórzeckiej w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Określenia ulica użyto w związku z nią po raz pierwszy na P 1878"
+      },
+      {
+       "id": "M1",
+       "quote": "W l. 1881-1887 początkowy odcinek ulicy traktowany był widocznie jako przedłużenie ul. Wielopole, nosił bowiem jej nazwę."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grzegórzki",
+     "de": "Grzegórzki"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Grzegórzecka",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "po raz pierwszy na P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Określenia ulica użyto w związku z nią po raz pierwszy na P 1878, przy czym nazwa pojawiała się najczęściej już w dzisiejszej postaci"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Wielopole",
+      "precision": "range",
+      "start": 1881,
+      "end": 1887,
+      "original_label": "W l. 1881-1887",
+      "ev": {
+       "id": "M1",
+       "quote": "W l. 1881-1887 początkowy odcinek ulicy traktowany był widocznie jako przedłużenie ul. Wielopole, nosił bowiem jej nazwę."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Grzegórzecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała oficjalnie nazwę ul. Grzegórzeckiej w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Położona na ówczesnym przedmieściu część ulicy (do mostu na Białusze) otrzymała oficjalnie nazwę ul. Grzegórzeckiej w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "partial_name_1912",
+     "partial_name_1881_1887"
+    ],
+    "note": "Nazwa z 1912 r. dotyczy części do mostu na Białusze, która po budowie al. Pokoju w latach sześćdziesiątych XX w. właściwie przestała istnieć; Wielopole dotyczy tylko początkowego odcinka."
+   }
+  },
+  {
+   "ref": "streets:gustawa_herlinga_grudzinskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy XIII, a daty życia i rola patrona są zgodne z W1."
+  },
+  {
+   "ref": "streets:gustawa_pokrzywki",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy (Dzielnica XVI), a daty 1899–1987 i rola mechanika lotniczego są zgodne z W1."
+  },
+  {
+   "ref": "streets:gzymsikow",
+   "decision": "corrected",
+   "reason": "W tekście etymologii brakowało roku nadania nazwy (1975), który M1 podaje wprost; reszta poprawna.",
+   "fixed": {
+    "ref": "streets:gzymsikow",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "upamiętnia rodzinę Gzymsików, bohaterów wodewilu Stefana Turskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia rodzinę Gzymsików, postacie z wodewilu Stefana Turskiego „Krowoderskie zuchy” z 1910 r. Nadano ją w 1975 r.",
+      "en": "The name commemorates the Gzymsik family, characters from Stefan Turski's vaudeville “Krowoderskie zuchy” from 1910. It was given in 1975.",
+      "de": "Der Name erinnert an die Familie Gzymsik, Figuren aus dem Vaudeville „Krowoderskie zuchy“ von Stefan Turski aus dem Jahr 1910. Er wurde 1975 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej, nadana w r. 1975, upamiętnia rodzinę Gzymsików, bohaterów wodewilu Stefana Turskiego „Krowoderskie zuchy”, napisanego w r. 1910"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Gzymsików",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "Ulica powstała w latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach siedemdziesiątych naszego wieku"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Gzymsików",
+      "precision": "year",
+      "start": 1975,
+      "end": null,
+      "original_label": "Nazwa jej, nadana w r. 1975",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa jej, nadana w r. 1975, upamiętnia rodzinę Gzymsików, bohaterów wodewilu Stefana Turskiego „Krowoderskie zuchy”, napisanego w r. 1910"
+      }
+     }
+    ],
+    "flags": [
+     "fictional_family"
+    ],
+    "note": "Postacie literackie z wodewilu, nie realna rodzina ani Turski jako patron. Dzielnica druku: Nowa Wieś; GIS V."
+   }
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "batch": "S08-AUDIT-B005",
+ "objects": [
+  {
+   "ref": "streets:boleslawa_kontryma",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano B1 (uchwała XLIV/413/96, ul. Bolesława Kontryma, Dz. XVIII) i W1 (1898–1953, major piechoty WP, oficer AK) z kartą patrona, datą 20.03.1996 oraz EN/DE; zgodne."
+  },
+  {
+   "ref": "streets:boleslawa_krzywoustego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1086–1138, tytuły książęce i dynastia Piastów zgodne z W1; brak aktu uczciwie pokazany jako patron prawdopodobny bez daty nadania."
+  },
+  {
+   "ref": "streets:boleslawa_lesmiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1877–1937 i rola „polski poeta i prozaik” zgodne z W1; EN i DE oddają to samo zdanie."
+  },
+  {
+   "ref": "streets:boleslawa_limanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono z M1 rok 1787, trakt solny, pierwotną nazwę Lwowska, zmianę w 1935 r. oraz biogram 1835–1935; rok zmiany nazwy nie jest pomylony z rokiem śmierci."
+  },
+  {
+   "ref": "streets:boleslawa_orlinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (LXXI/1040/13, przecznica ul. Stella-Sawickiego, Dz. XIV) oraz W1 (1899–1992, rajd Warszawa–Tokio–Warszawa 1926) zgodne z tekstem i zdarzeniem z 10.04.2013."
+  },
+  {
+   "ref": "streets:boleslawa_prusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Słoneczna 1912 z zastrzeżeniem „być może”, obecna nazwa 1955 (nie 1956, rok wykazu), Aleksander Głowacki 1847–1912; wszystko oddane w PL, EN i DE."
+  },
+  {
+   "ref": "streets:boleslawa_wallek_walewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje 1885–1944, kompozytora i dyrygenta; forma nazwiska i tłumaczenia zgodne, brak aktu oznaczony."
+  },
+  {
+   "ref": "streets:boleslawa_wstydliwego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza księcia krakowskiego i sandomierskiego 1226–1279; etymologia poprawna, ale karta patrona pokazuje rok urodzenia jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1226 – 1279”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+     "evidence": "W1: „Bolesław V Wstydliwy (ur. 21 czerwca 1226 w Starym Korczynie, zm. 7 grudnia 1279)”",
+     "fix": "W karcie patrona: „1226 – 1279” (EN i DE analogicznie, bez „c.”/„um”); usunąć birth_circa/death_circa. Przyczyna: wyrażenie regularne funkcji `ca` w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki nazwy miesiąca („lipca 1908”, „czerwca 1934”); przed skrótem potrzebna jest granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:boleslawa_smialego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: przydomki Szczodry i Śmiały, ur. ok. 1042 (przybliżenie prawdziwe), zgon 1081 albo 1082, król 1076–1079; te dane zgodne, przynależności dynastycznej dowód nie podaje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie kończy się „księcia i króla Polski z dynastii Piastów”, a jedyny dowód w pakiecie nic nie mówi o dynastii (dopisane z wiedzy własnej).",
+     "evidence": "W1: „książę w 1058–1076, następnie król Polski w 1076–1079.”",
+     "fix": "PL: „Nazwa odnosi się do Bolesława II Szczodrego, zwanego także Śmiałym (ok. 1042–1081/1082), księcia, a w latach 1076–1079 króla Polski.” EN: “The name refers to Bolesław II the Generous, also called the Bold (c. 1042–1081/1082), duke and, in 1076–1079, King of Poland.” DE: „Der Name bezieht sich auf Bolesław II. den Freigebigen, auch der Kühne genannt (um 1042–1081/1082), Herzog und 1076–1079 König von Polen.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:bonarka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano fortyfikacje 1866–1867, pierwszy zapis nazwy 1880, ciąg rzeczka → osada → ulica, formę Budnarka z XV w. i zastrzeżenie o Janie Bonerze; zgodne."
+  },
+  {
+   "ref": "streets:bonerowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1895, nazwa 1907, związek z posiadłością Jana Bonera „według przekazów historycznych”; patronat pośredni pokazany właściwie, choć W1 mówi o rodzinie Bonerów."
+  },
+  {
+   "ref": "streets:bonifraterska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: ukształtowanie w 2. poł. XIX w., Przesmyk na planie z 1878, obecna nazwa od 1903, szpital przy klasztorze bonifratrów; dzieje osobnego odcinka (Rybna/Trynitarska) słusznie nie weszły do zdarzeń."
+  },
+  {
+   "ref": "streets:borkowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dowód W1 (Borek Fałęcki) nie wspomina tej ulicy; tekst poprzestaje na nazwie Borek i mówi wprost, że miejsca nie ustalono."
+  },
+  {
+   "ref": "streets:borkowskie_blonia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (CXIV/1018/98, Dz. IX) potwierdza nazwę i datę 22.04.1998; objaśnienie „błonia” i „borkowskie” jest odczytaniem słów, tłumaczenia wierne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr CXIV/1018/98 z dnia 1998-04-22: „Nadaje się następujące nazwy ulicom dotąd bezimiennym […] ul. Borkowskie Błonia”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:borowinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; samo znaczenie słowa „borowina” (torf leczniczy) oddane poprawnie jako medicinal peat / Heilmoor, bez twierdzeń o uzdrowisku."
+  },
+  {
+   "ref": "streets:borsucza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; „borsuk” poprawnie objaśniony jako drapieżny ssak łasicowaty, literal Badger/Dachs właściwy."
+  },
+  {
+   "ref": "streets:borowczana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa wyświetlana „Borówczana” poprawna mimo uproszczonego identyfikatora; „borówka” jako krzew jagodowy, a dopisek o dwóch gatunkach w EN/DE to tylko wyjaśnienie znaczenia słowa."
+  },
+  {
+   "ref": "streets:bosacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1: powstanie w latach 80. XIX w., grunty Bosackie karmelitów bosych z Czernej, nazwa 1890 z podanym motywem; fakty zgodne, usterka tylko w angielskim zapisie dekady.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Kalka „in the eighties of the nineteenth century”; po angielsku tak dekady się nie zapisuje.",
+     "evidence": "M1: „Powstała w latach osiemdziesiątych XIX w.”",
+     "fix": "PL bez zmian. EN: “The name comes from land called Bosackie, owned by the Discalced Carmelites of Czerna. The street came into being in the 1880s and received its name in 1890, because it leads to areas formerly known by that name.” DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bosakow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie; forma może oznaczać nazwisko lub grupę osób, więc status „pochodzenie nieustalone” jest uczciwy."
+  },
+  {
+   "ref": "streets:botaniczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: część ul. Ariańskiej przemianowana w 1912 r., Ogród Botaniczny z 1783 r. na gruntach Czartoryskich; rok założenia ogrodu nie trafił do dziejów nazwy."
+  },
+  {
+   "ref": "streets:bozego_ciala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano kościół 1342, ulicę w 2. poł. XIV w., nazwę od 1807, przedłużenie do Miodowej (pocz. XIX w.) i do Dietla (ok. 1892); rozbieżnych dat z W1 nie wymieszano."
+  },
+  {
+   "ref": "streets:bozego_milosierdzia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: uliczka z końca XIX w., nazwa 1907, otacza kościół z dwóch stron; wcześniejszej nazwy sąsiedniej ul. Smoleńsk nie przypisano temu obiektowi."
+  },
+  {
+   "ref": "streets:bozywoja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (LXII/521/00, Dz. XVII) potwierdza nazwę i datę 11.10.2000; samo imię Bożywój słusznie bez wskazania osoby.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr LXII/521/00 z dnia 2000-10-11: „Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym […] ul. Bożywoja”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:braci_dudzinskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XXV/170/91) nadaje nazwę placowi przed dworcem Kraków-Płaszów, a X1 (dawna ulica, dziś Potiebni) to inny obiekt i nie został użyty; brak imion braci zgodny z dowodem."
+  },
+  {
+   "ref": "streets:braci_jamkow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "B1 z 1994 r. zmienia tylko pisownię „Braci Janków” (Dz. Urz. z 1977 r.) na „Braci Jamków”; tekst mówi to poprawnie, ale nagłówek podaje rok korekty jako rok nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu „Nazwa z 1994 r.” podaje datę korekty pisowni jako rok nadania; źródło opisane jest „zmienia nazwę”. Nazwa istniała co najmniej od 1977 r., co mówi etymologia w tym samym panelu.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 2. „ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków””",
+     "fix": "Usunąć rok 1994 jako rok nazwy (relacja aktu: korekta pisowni, year = null). Dodać zdarzenie name_attested 1977 z etykietą „Braci Janków” (źródło B1). Nagłówek PL: „Nazwa poświadczona w 1977 r.”, EN: “Name attested in 1977”, DE: „Name 1977 belegt“. Opis źródła: PL „koryguje pisownię nazwy”, EN “corrects the spelling of the name”, DE „korrigiert die Schreibweise des Namens“. Zdarzenie „13 maja 1994 · Przyjęcie aktu” pozostaje."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „the Jamka brothers” i DE „die Brüder Jamka” podają mianownik „Jamka” jako pewny; dowód zna tylko formę „Jamków”, która pasuje też do nazwiska Jamek. Niepewność jest zapisana jedynie w nocie recenzenta.",
+     "evidence": "B1: „zmienia się na „ul. Braci Jamków””",
+     "fix": "PL bez zmian. EN: “The name refers to brothers whose surname appears in the genitive form “Jamków” (probably Jamka). In the 1977 official gazette of the Kraków National Council it was listed as “Braci Janków”; a 1994 resolution changed the spelling to “Braci Jamków”.” DE: „Der Name bezieht sich auf Brüder, deren Nachname in der Genitivform „Jamków“ erscheint (vermutlich Jamka). Im Amtsblatt des Krakauer Nationalrats von 1977 war er als „Braci Janków“ verzeichnet; durch einen Beschluss von 1994 wurde die Schreibweise in „Braci Jamków“ geändert.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:braci_kiemliczow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (XXI/213/95) potwierdza nazwę i datę 24.05.1995; W1 o „Potopie” nie wymienia Kiemliczów, więc brak wskazania postaci literackich jest świadomą niewiadomą.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr XXI/213/95 z dnia 1995-05-24: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 6/ ul. Braci Kiemliczów”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:braci_polskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (LXXXIII/742/01) zmienia nazwę końcowego odcinka ul. Orłowskiego, W1 potwierdza arian i lata 1562–1563; tekst i Polish Brethren / Polnische Brüder poprawne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „zmienia nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr LXXXIII/742/01 z dnia 2001-07-11: „zmienia się nazwę końcowego odcinka ul. Aleksandra Orłowskiego […] na nazwę ul. Braci Polskich”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:braci_schindlerow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst poprzestaje na nazwisku Schindler i mówi, że imion braci nie ustalono, bez skojarzenia z Oskarem Schindlerem."
+  },
+  {
+   "ref": "streets:bracka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano przedlokacyjne pochodzenie, kościół i klasztor franciszkanów oraz zapisy 1302 (1289), 1309 i 1465; treść zgodna, nagłówek panelu wskazuje nie najwcześniejsze poświadczenie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1309 r.” pomija wcześniejszy zapis łaciński, który panel sam pokazuje jako „1289–1302 · Poświadczenie nazwy: Platea Fratrum Minorum”; rok 1309 to dopiero forma niemiecka.",
+     "evidence": "M1: „Nazwa pojawiła się po raz pierwszy - w postaci łacińskiej - prawdopodobnie pod koniec XIII w. (In platea Fratrum Minorum 1302 (1289) RmK I, 25), nieco póżniej zaś w niemieckiej (In der Bruder Gasse 1309”",
+     "fix": "Nagłówek PL: „Nazwa poświadczona w latach 1289–1302”, EN: “Name attested in 1289–1302”, DE: „Name 1289–1302 belegt“ (earliest_attestation_year powinno uwzględniać także zdarzenia z precyzją zakresu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:branicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Branice jako dawną wieś i część Dzielnicy XVIII; wyprowadzenie przymiotnika oczywiste, ale źródła tych faktów panel nie pokazuje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje fakty o Branicach („dawnej wsi, obecnie części Nowej Huty”), a panel nie ma żadnego źródła.",
+     "evidence": "W1 Branice (Kraków): „część Krakowa wchodząca w skład Dzielnicy XVIII Nowa Huta, dawna wieś.”",
+     "fix": "Dodać do ŹRÓDEŁ pozycję „Wikipedia: Branice (Kraków)” (W1); teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:braterska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; przymiotnik „braterski” objaśniony samym znaczeniem, literal Brotherly/Brüderlich właściwy."
+  },
+  {
+   "ref": "streets:braterstwa_broni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; zwrot „braterstwo broni” objaśniony słownikowo, Waffenbrüderschaft i Brotherhood in Arms to właściwe odpowiedniki, bez domysłów o konkretnej armii."
+  },
+  {
+   "ref": "streets:bratkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie i nazwanie w 1965 r. (1966 to rok wykazu), konwencjonalne nazwy głównie od kwiatów, tu od bratków; pansies/Stiefmütterchen poprawne."
+  },
+  {
+   "ref": "streets:bratyslawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona i nazwana w 1977 r., nazwa konwencjonalna i pamiątkowa od Bratysławy; oba zdarzenia i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:brogi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 27.09.2000 tylko koryguje przebieg i tak został pokazany (zmiana geometrii, brak roku nadania); objaśnienie słowa „bróg” zgodne z W1."
+  },
+  {
+   "ref": "streets:bronislawa_czecha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (XLIV/413/96, Dz. VII) i W1 potwierdzają narciarza i taternika Bronisława Czecha oraz datę 20.03.1996; błędne jest tylko „ok.” przy obu latach życia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1908 – ok. 1944”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+     "evidence": "W1: „Bronisław Czech (ur. 25 lipca 1908 w Zakopanem, zm. 5 czerwca 1944 w obozie koncentracyjnym w Auschwitz)”",
+     "fix": "W karcie patrona: „1908 – 1944” (EN i DE analogicznie, bez „c.”/„um”); usunąć birth_circa/death_circa. Przyczyna: wyrażenie regularne funkcji `ca` w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki nazwy miesiąca („lipca 1908”, „czerwca 1934”); przed skrótem potrzebna jest granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bronislawa_malinowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 zastępuje ul. F. Malinowskiego nazwą ul. Bronisława Malinowskiego (14.06.1991); W2 wymienia cztery osoby, więc nierozstrzygnięcie patrona jest uczciwe.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „zmienia nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr XXV/170/91 z dnia 1991-06-14: „76/ ul. F. Malinowskiego - na ul. Bronisława Malinowskiego”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:bronislawa_pierackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 zmienia ul. Radłową na ul. Bronisława Pierackiego (14.06.1991), X1 dotyczy ul. Studenckiej i został pominięty; W1 podaje dokładną datę śmierci, a panel pokazuje ją z „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1895 – ok. 1934”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+     "evidence": "W1: „Bronisław Wilhelm Pieracki (ur. 28 maja 1895 w Gorlicach, zm. 15 czerwca 1934 w Warszawie)”",
+     "fix": "W karcie patrona: „1895 – 1934” (EN i DE analogicznie, bez „c.”/„um”); usunąć birth_circa/death_circa. Przyczyna: wyrażenie regularne funkcji `ca` w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki nazwy miesiąca („lipca 1908”, „czerwca 1934”); przed skrótem potrzebna jest granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bronislawa_piatkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (CXXXI/3690/24, przecznica ul. Hemara, Dz. VI), J1 i W1 zgodnie podają 1878–1966 oraz profesora fotogrametrii; błędny rok 1959 ze starego opisu nie został przejęty."
+  },
+  {
+   "ref": "streets:bronislawa_schnborna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza rysownika i grafika Bronisława Schönborna (1909–1971); nazwa wyświetlana ma poprawne „ö”, ale rok urodzenia oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1909 – 1971”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+     "evidence": "W1: „Bronisław Waldemar Schönborn (ur. 23 lipca 1909 w Poznaniu, zm. 28 maja 1971 w Krakowie)”",
+     "fix": "W karcie patrona: „1909 – 1971” (EN i DE analogicznie, bez „c.”/„um”); usunąć birth_circa/death_circa. Przyczyna: wyrażenie regularne funkcji `ca` w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki nazwy miesiąca („lipca 1908”, „czerwca 1934”); przed skrótem potrzebna jest granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:bronislawa_wlodarczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy Aeroklubu Krakowskiego i nie wymienia tej osoby; panel podaje tylko imię i nazwisko z nazwy oraz mówi o braku biogramu."
+  },
+  {
+   "ref": "streets:bronowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Pakiet zawiera tylko W1, ale monografia (s. 32, plik 34) ma pełne hasło tej ulicy, pominięte wskutek błędu OCR w nagłówku „Bronowieka”; położenie (Łobzów, skrzyżowanie z ul. Rydla) zgodne z V/VI.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "sources",
+     "problem": "Panel twierdzi „Data nadania nieustalona” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, choć hasło monografii o tej ulicy podaje pochodzenie, dawną nazwę Trakt Pruski i rok 1912. Pominięto główne fakty, a stopień wiedzy name_only jest błędny (powinno być documented).",
+     "evidence": "Supranowicz 1995, s. 32 (data/cache_supranowicz.json, klucz „Bronowieka, ulica”; data/curation/patches/S04-C/r01/pages/034.txt): „Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi […] W XIX w. zwana Traktem Pruskim […] Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912).”",
+     "fix": "knowledge = documented; dodać źródło „E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995, s. 32 (hasło: Bronowicka, ulica)”."
+    },
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "„Nazwa utworzona od nazwy Bronowice, dziś dzielnicy VI Krakowa.” nie mówi, że to dawna droga do wsi Bronowice Wielkie i Małe, ani nie podaje dawnej nazwy i roku 1912.",
+     "evidence": "Supranowicz 1995, s. 32: „Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi […] W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna […] Obecną nazwę ulica otrzymała oficjalnie w r. 1912”",
+     "fix": "PL: „Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, niegdyś wsi. W XIX w. zwano ją Traktem Pruskim, a pod koniec tego wieku przebudowano na strategiczną drogę forteczną. Obecną nazwę otrzymała oficjalnie w 1912 r.” EN: “A former medieval road leading towards Bronowice Wielkie and Bronowice Małe, once villages. In the 19th century it was called Trakt Pruski (“Prussian Road”), and at the end of that century it was rebuilt as a strategic fortress road. It officially received its present name in 1912.” DE: „Eine ehemalige mittelalterliche Straße in Richtung Bronowice Wielkie und Bronowice Małe, einst Dörfer. Im 19. Jahrhundert hieß sie Trakt Pruski („Preußische Straße“), und am Ende dieses Jahrhunderts wurde sie zu einer strategischen Festungsstraße umgebaut. Ihren heutigen Namen erhielt sie offiziell 1912.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Brak dziejów nazwy i roku w nagłówku („Data nadania nieustalona”), choć rok urzędowego nadania jest znany.",
+     "evidence": "Supranowicz 1995, s. 32: „Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912).”; „W XIX w. zwana Traktem Pruskim”",
+     "fix": "Dodać name_attested „Trakt Pruski” (century 1801–1900, „W XIX w.”) i name_assigned „Bronowicka” (year 1912, „w r. 1912”). Nagłówek PL: „Nazwa z 1912 r.”, EN i DE analogicznie z rokiem 1912."
+    }
+   ]
+  },
+  {
+   "ref": "streets:browarniana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o opactwie tynieckim nie wspomina browaru ani ulicy i słusznie nie został użyty; tekst objaśnia tylko słowo „browar”."
+  },
+  {
+   "ref": "streets:brunona_schulza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 zmienia ul. J. Strzelczyka na ul. Brunona Schulza (14.06.1991); W1/W2 potwierdzają pisarza i homonimy, ostrożne „najprawdopodobniej” właściwe, lecz rok urodzenia błędnie ma „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1892 – 1942”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+     "evidence": "W1: „Bruno Schulz (ur. 12 lipca 1892 w Drohobyczu, zm. 19 listopada 1942 tamże)”",
+     "fix": "W karcie patrona: „1892 – 1942” (EN i DE analogicznie, bez „c.”/„um”); usunąć birth_circa/death_circa. Przyczyna: wyrażenie regularne funkcji `ca` w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki nazwy miesiąca („lipca 1908”, „czerwca 1934”); przed skrótem potrzebna jest granica słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „zmienia nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr XXV/170/91 z dnia 1991-06-14: „103/ ul. J. Strzelczyka - na ul. Brunona Schulza”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:bruzdowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; „bruzda” jako zagłębienie wyorane w roli to samo znaczenie słowa, Furrow/Furche poprawne."
+  },
+  {
+   "ref": "streets:brusnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (LXI/602/96, Dz. XVII) potwierdza nazwę i datę 16.10.1996; związek z Bruśnikiem podano jako prawdopodobny, zgodnie z brakiem motywu w akcie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr LXI/602/96 z dnia 1996-10-16: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Bruśnicka”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:brzask",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (XCVII/914/97, Dz. VIII) potwierdza nazwę i datę 19.11.1997; „brzask” jako pierwsze światło dnia oddany poprawnie w EN i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+     "evidence": "B1: Uchwała nr XCVII/914/97 z dnia 1997-11-19: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Brzask”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; dotyczy wszystkich obiektów name_only z aktem nazwy)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:brzegowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; podano oba znaczenia słowa „brzeg” (skraj lądu nad wodą, krawędź), bez twierdzenia o konkretnej rzece."
+  },
+  {
+   "ref": "streets:brzeska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 i W3 nie mówią, skąd nazwa; związek z miastem Brzesko w Małopolsce podano z „zapewne”, oddanym jako probably/wohl."
+  },
+  {
+   "ref": "streets:brzozowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "M1: wytyczenie w latach 80. XIX w., Boczna 1885 tylko dla odcinka, nazwa całej ulicy 1890, analogia do Podbrzezia z „prawdopodobnie”; fakty zgodne, usterka w angielskim zapisie dekady.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Kalka „in the eighties of the 19th century”; po angielsku tak dekady się nie zapisuje.",
+     "evidence": "M1: „Ulicę wytyczono w latach osiemdziesiątych XIX w.”",
+     "fix": "PL bez zmian. EN, trzecie zdanie: “The street was laid out in the 1880s.” DE bez zmian."
+    }
+   ]
+  }
+ ]
+}

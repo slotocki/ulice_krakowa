@@ -5,6 +5,10 @@ Skrypt do pobierania geometrii ulic Krakowa z OpenStreetMap za pomocą Overpass 
 i eksportu do formatu GeoJSON (LineString / MultiLineString).
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import sys
 import json
 import argparse

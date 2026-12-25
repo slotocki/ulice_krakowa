@@ -1,5 +1,10 @@
 # Wykaz Źródeł i Weryfikacji Patronów Ulic Krakowa (Dogrywka – 100% Pokrycia)
 
+> [!WARNING]
+> **Status archiwalny dokumentu (przegląd 2026-10-06 / S00):**
+> Tytułowa deklaracja „100% Pokrycia / Brak halucynacji” oraz zebrane w tym dokumencie dane reprezentują stan poprzedniego etapu prac sprzed krytycznego przeglądu planu.
+> Zgodnie z [PLAN_SANITYZACJI_I_MERYTORYKI.md](../PLAN_SANITYZACJI_I_MERYTORYKI.md) (sekcja 2) ustalenia te stanowią hipotezy badawcze (kandydatów do weryfikacji), a nie ostateczny dowód historyczny. Informacje o patronach, rolach, datach i źródłach podlegają rozliczeniu w ramach rejestru dowodów (S02, S05) oraz niezależnego audytu partiami (S08-AUDIT).
+
 **Dokument audytowy i dowodowy potwierdzający brak halucynacji.**
 
 Niniejszy plik stanowi kompletny wykaz wszystkich patronów uzupełnionych w ramach dogrywki badawczej, wraz ze wskazaniem ich tożsamości, dat życia, funkcji historycznej, bezpośredniego odnośnika do źródła miejskiego/encyklopedycznego oraz zweryfikowanego portretu z oficjalnego CDN Wikimedia Commons (`?width=360`).

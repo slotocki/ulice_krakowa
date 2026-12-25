@@ -14,6 +14,10 @@ Pobiera bezbłędne, precyzyjne geometrie z OpenStreetMap dla wszystkich ulic de
 - Promenada/Park im. Wisławy Szymborskiej
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import urllib.request
 import urllib.parse

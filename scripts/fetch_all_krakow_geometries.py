@@ -4,6 +4,10 @@ Pobieranie pełnej siatki geometrii ulic Krakowa za pomocą kafelkowania (Spatia
 z automatyczną rotacją serwerów Overpass i odpornością na błędy 429 (Too Many Requests).
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import urllib.request
 import urllib.parse
 import json

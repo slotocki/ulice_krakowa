@@ -1,0 +1,711 @@
+{
+ "batch": "S08-AUDIT-B012",
+ "objects": [
+  {
+   "ref": "streets:generala_jozefa_chlopickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano M1 (wytyczona pod koniec lat dwudziestych, nazwa 1928, dyktator powstania, śmierć w Krakowie) z tekstami i zdarzeniami: zgodne; błędne jest tylko „ok. 1771”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „ok. 1771 – 1854”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+     "evidence": "W1: „ur. 14 marca 1771 w Kapustynie, zm. 30 września 1854”; M1: „(1771-1854)”",
+     "fix": "PL/EN/DE: „1771 – 1854” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jozefa_dwernickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1895 jako końcowy odcinek Blichu i nazwa z 1912 po wyprostowaniu Blichu są oddane wiernie w trzech językach; błędne jest tylko „ok. 1779”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „ok. 1779 – 1857”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+     "evidence": "W1: „ur. 19 marca 1779 w Warszawie, zm. 23 listopada 1857”; M1: „(1779-1857)”",
+     "fix": "PL/EN/DE: „1779 – 1857” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jozefa_olszyny_wilczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.09.1995, § 1 pkt 11: łącznik Chełmońskiego i Kasznicy, dotąd bez nazwy) oraz daty 1890–1939 i stopień z W1 zgadzają się z panelem i tłumaczeniami."
+  },
+  {
+   "ref": "streets:generala_jozefa_sowinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sekwencja z M1: ok. 1935 Kielecka Boczna (poświadczona 1936), 1937 Wilka-Wyrwińskiego, 1952 nazwa obecna, zgadza się z tekstem i osią; błędne jest tylko „ok. 1777”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „ok. 1777 – 1831”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+     "evidence": "W1: „ur. 15 marca 1777, zm. 6 września 1831”; M1: „(1777-1831)”",
+     "fix": "PL/EN/DE: „1777 – 1831” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jozefa_sulkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak dokumentu; daty 1773–1798 i rola adiutanta Napoleona wynikają z W1, patron pokazany jako prawdopodobny, a stopnia generała, którego W1 nie podaje, tekst nie przypisuje."
+  },
+  {
+   "ref": "streets:generala_kazimierza_pulaskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozbieżność roku urodzenia (M1 1746, W1 1745) uczciwie pominięta; Mała, przedłużenie w 1910, nazwa z 1912 i motyw konfederatów barskich zgodne z M1 w trzech językach."
+  },
+  {
+   "ref": "streets:generala_kazimierza_sosnkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, § 2 pkt 23: Duracza na Sosnkowskiego) i W1 (1885–1969, generał broni, polityk, dyplomata) odpowiadają treści panelu."
+  },
+  {
+   "ref": "streets:generala_kiwerskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dwa akty (B1 27.09.1995 Jana Wojciecha Kiwerskiego, B2 10.01.1996 zmiana na Generała Kiwerskiego) są na osi osobno; podano stopień podpułkownika z W1, bez dopisywania generalskiego."
+  },
+  {
+   "ref": "streets:generala_leopolda_okulickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z O. Dłuskiego (B1, 1991) i korekta przebiegu (B2, 17.03.1999) oddane poprawnie; rok w nagłówku 1991, a nie 1999; biogram zgodny z W1."
+  },
+  {
+   "ref": "streets:generala_mariana_kukiela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.09.1995, § 1 pkt 10, ulica bez dotychczasowej nazwy) oraz W1 (1885–1973, generał dywizji, historyk wojskowości) zgodne z trzema wersjami tekstu."
+  },
+  {
+   "ref": "streets:generala_michala_karaszewicza_tokarzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (§ 2 pkt 52: W. Kostrzewy na Karaszewicza-Tokarzewskiego) i W1 (1893–1964) zgodne; odwrotny szyk nazwiska w haśle W1 dotyczy tej samej osoby."
+  },
+  {
+   "ref": "streets:generala_mieczyslawa_boruty_spiechowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (§ 2 pkt 26: F. Engelsa na Boruty-Spiechowicza) i W1 (1894–1985, generał brygady, działacz niepodległościowy i kombatancki) zgodne z tekstem PL/EN/DE."
+  },
+  {
+   "ref": "streets:generala_mieczyslawa_smorawinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono pełne J1 z pliku partii: II Brygada Legionów, dowództwo 6. DP w 1927, Kozielsk, Katyń, wniosek ZIM dla drogi wewnętrznej; wszystko oddane wiernie, akt z 26.02.2020."
+  },
+  {
+   "ref": "streets:generala_stanislawa_maczka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, § 4) potwierdza rondo u zbiegu Broniewskiego, Dąbrowskiej i Andersa, a W1 rolę; błędne jest tylko „ok. 1892”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „ok. 1892 – 1994”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+     "evidence": "W1: „ur. 31 marca 1892 w Szczercu, zm. 11 grudnia 1994 w Edynburgu”",
+     "fix": "PL/EN/DE: „1892 – 1994” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_stanislawa_sosabowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.09.2007: projektowana trasa Wolbromska, Opolska–Pachońskiego) i W1 (1892–1967, 1. Samodzielna Brygada Spadochronowa, Arnhem) zgodne z tekstami."
+  },
+  {
+   "ref": "streets:generala_stefana_grota_roweckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, więc patron pokazany jako prawdopodobny; lata 1895–1944 oraz funkcje w ZWZ i AK zgodne z W1, pseudonim „Grot” potwierdza osobę."
+  },
+  {
+   "ref": "streets:generala_tadeusza_bora_komorowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (§ 3 pkt 6: nowa ulica Młyńska–O. Dłuskiego) i B2 (korekta przebiegu 1999) oddane poprawnie, funkcje zgodne z W1; błędne jest tylko „ok. 1895”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „ok. 1895 – 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „czerwca”.",
+     "evidence": "W1: „ur. 1 czerwca 1895 w Chorobrowie, zm. 24 sierpnia 1966”",
+     "fix": "PL/EN/DE: „1895 – 1966” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_tadeusza_kutrzeby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Projekt z końca lat 20., wytyczenie ok. 1965, Dusznicka z zastrzeżeniem „być może” i nazwa z 1975 zgodne z M1; sporną nazwę armii (Pomorze/Poznań) pominięto, akt z 2000 r. nie zawyża roku nadania."
+  },
+  {
+   "ref": "streets:generala_tadeusza_pelczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wybrano generała (1892–1985) zgodnie z „Gen.” w B1, a nie inżyniera z W2; przecznica Tumanowicza i funkcje w AK zgodne z B1 i W1."
+  },
+  {
+   "ref": "streets:estakada_generala_tadeusza_rozwadowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, status odczytania z nazwy uczciwy; 1866–1928 i stopień generała broni zgodne z W1 (niepewny jest tylko dzień urodzenia, nie rok)."
+  },
+  {
+   "ref": "streets:generala_witolda_urbanowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z listy W1 tylko Witold Urbanowicz (1908–1996) jest generałem i lotnikiem, co pasuje do „Gen.” w B1 (18.06.1997, os. Na Lotnisku, przecznica Broniewskiego)."
+  },
+  {
+   "ref": "streets:generala_wladyslawa_andersa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (§ 2 pkt 96: Al. Rew. Październikowej na Al. Gen. Andersa) i W1 (1892–1970, Armia Polska w ZSRR, 2 Korpus) zgodne; objaśnienie dawnej nazwy w EN i DE poprawne."
+  },
+  {
+   "ref": "streets:generala_wladyslawa_sikorskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: plac z końca XIX w., Wielopole, plac Jabłonowskich 1926, nazwa obecna 1948, z zachowanym „prawdopodobnie”; błędne jest tylko „ok. 1943” przy dacie śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Nagłówek patrona pokazuje „1881 – ok. 1943”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „lipca”.",
+     "evidence": "W1: „ur. 20 maja 1881 w Tuszowie Narodowym, zm. 4 lipca 1943 w Gibraltarze”; M1: „(1881-1943)”",
+     "fix": "PL/EN/DE: „1881 – 1943” (bez „ok.” / “c.” / „um“). W funkcji ca() dodać granicę słowa przed skrótami, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie)\\s*rok, i przebudować projekcję."
+    }
+   ]
+  },
+  {
+   "ref": "streets:geodetow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; odczytanie dopełniacza l. mn. od „geodeta” i jego znaczenie poprawne, W1 (geodezja) nie przedstawiono jako dowodu nadania; literal Surveyors’/Geodäten trafny."
+  },
+  {
+   "ref": "streets:geologow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie słowa „geolog” w dopełniaczu l. mn., definicja poprawna i jednakowa w EN i DE."
+  },
+  {
+   "ref": "streets:gerberowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.09.1995, § 1 pkt 23) daje datę 1995; pochodzenie od gerbery oznaczono jako odczytane z nazwy i nie przypisano ulicy botanikowi Gerberowi z W1."
+  },
+  {
+   "ref": "streets:gilowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „gil” objaśniono jako ptaka zgodnie z W1 (gil zwyczajny), Eurasian bullfinch i Dompfaff to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:gipsowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: dawna droga polna, nazwa z 1926 r., związek z polami „Gipsy” na pograniczu Podgórza i Woli Duchackiej; wszystkie trzy fakty są w PL, EN i DE."
+  },
+  {
+   "ref": "streets:gliniana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 opisuje średniowieczną ulicę przy bramie Glinianej na Kazimierzu, a obiekt leży w Podgórzu; hasło słusznie pominięto, zostało odczytanie przymiotnika „gliniany”."
+  },
+  {
+   "ref": "streets:glinik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wskazano jedynie podstawę słowotwórczą „glina” z objaśnieniem, bez twierdzeń o terenie, EN i DE oddają to samo."
+  },
+  {
+   "ref": "streets:gminna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Bez dokumentu; polskie odczytanie przymiotnika „gminny” poprawne, W1 o Łagiewnikach słusznie nieużyte, ale wersja DE mówi więcej niż polska.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: „Der Name ist vom Adjektiv gminny (gemeindlich) gebildet und bezieht sich auf die Gmina (Gemeinde).“ stwierdza, że NAZWA odnosi się do gminy; w PL i EN do gminy odnosi się tylko znaczenie przymiotnika, a motywacja nazwy nie jest znana.",
+     "evidence": "PL: „Nazwa utworzona od przymiotnika gminny, odnoszącego się do gminy.”; brak dokumentu o motywie nadania",
+     "fix": "PL i EN bez zmian. DE: „Der Name ist vom Adjektiv gminny (gemeindlich, die Gmina, also die Gemeinde, betreffend) gebildet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:gnieznienska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 mówi o dawnej nazwie ul. Warmijskiej, więc nie użyto go dla ulicy na Prądniku Białym; odczytanie od miasta Gniezno (DE Gnesen) poprawne."
+  },
+  {
+   "ref": "streets:golikowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów i otwarcie podane „nie wiemy jeszcze” jest prawidłowe; zastrzeżenie dotyczy tylko kategorii miejsca przy nieustalonym pochodzeniu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje etykietę kategorii „Miejsce w Krakowie”, a zaraz niżej „Pochodzenie nieustalone”. Etykieta sugeruje ustalone pochodzenie nazwy Golikówka od miejsca, czego nic nie potwierdza.",
+     "evidence": "DOWODY: (brak); nota: „w nazwie widać rdzeń „Golik”, ale bez imienia nie ustalono patrona”",
+     "fix": "category: „other” (PL „Inne”), jak przy innej nieustalonej nazwie w tej partii (Goplana); pozostałe pola bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:golkowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "B1 (24.05.1995) nadaje nazwę w zapisie „Gołkowicka”, obiekt nosi nazwę „Golkowicka”, a W1 opisuje wieś Golkowice; tekst nie wyjaśnia rozbieżności widocznej na osi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Oś pokazuje „Gołkowicka”, a nagłówek „Golkowicka”, bez słowa wyjaśnienia, choć różnica dotyczy podstawy nazwy (Golkowice). Ponadto „Nazwa utworzona od wsi Golkowice” jest niezręczne: nazwę tworzy się od nazwy wsi.",
+     "evidence": "B1: „8/ ul. Gołkowicka - położonej w Dzielnicy X”; W1: „Golkowice – wieś w Polsce”",
+     "fix": "PL: „Nazwa utworzona od nazwy wsi Golkowice, położonej na Pogórzu Wielickim. W uchwale z 1995 r. zapisano ją w formie „Gołkowicka”.” EN: “The name is formed from the name of the village of Golkowice, situated in the Wieliczka Foothills. In the 1995 resolution it was spelled “Gołkowicka”.” DE: „Der Name ist vom Namen des Dorfes Golkowice abgeleitet, das im Wieliczka-Vorgebirge (Pogórze Wielickie) liegt. Im Beschluss von 1995 wurde er in der Form „Gołkowicka“ geschrieben.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN powtarza usterkę PL: “The name is formed from the village of Golkowice” (nazwa nie powstaje z wsi, lecz z jej nazwy); w EN i DE także brak informacji o zapisie z uchwały.",
+     "evidence": "B1: „ul. Gołkowicka”; W1: „Golkowice – wieś”",
+     "fix": "Teksty EN i DE jak w ustaleniu dotyczącym etymologii."
+    }
+   ]
+  },
+  {
+   "ref": "streets:gontyna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1911 na rozebranych fortyfikacjach, nazwa 1912, podanie o świątyni w miejscu kaplicy św. Małgorzaty; zachowano, że to podanie, także w EN (legend) i DE (Sage)."
+  },
+  {
+   "ref": "streets:goplana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 i W2 mówią o „Balladynie”, nie wspominając Goplany; świadomie pozostawione „pochodzenie nieustalone” jest prawidłowe, a tłumaczeń brak, bo nie ma tekstu."
+  },
+  {
+   "ref": "streets:goryczkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; odczytanie od rośliny goryczka (Gentiana) zgodne z W1, inne znaczenia z W2 słusznie pominięte, gentian i Enzian poprawne."
+  },
+  {
+   "ref": "streets:gospodarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; znaczenie przymiotnika „gospodarski” (gospodarz lub gospodarstwo) objaśnione poprawnie i tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:golaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 podaje tylko położenie i długość ulicy, więc „nie wiemy jeszcze” jest uczciwe; zastrzeżenie dotyczy kategorii miejsca przy nieustalonym pochodzeniu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje etykietę kategorii „Miejsce w Krakowie”, a zaraz niżej „Pochodzenie nieustalone”. Etykieta sugeruje ustalone pochodzenie nazwy Gołaśka od miejsca, czego nic nie potwierdza.",
+     "evidence": "W1: „ulica znajdująca się w dzielnicy XI Podgórze Duchackie, na osiedlu Wola Duchacka Zachód” – ani słowa o pochodzeniu nazwy",
+     "fix": "category: „other” (PL „Inne”), jak przy innej nieustalonej nazwie w tej partii (Goplana); pozostałe pola bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:golebia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst wiernie streszcza M1 (Garncarska 1331, Columbarum 1454, cała ulica w II poł. XVIII w., ujednolicenie 1881), ale oś i nagłówek przedstawiają 1881 jako rok nadania nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1881 r.” i zdarzenie „1881 · Nadanie nazwy: Gołębia” są mylące: nazwa jest poświadczona w 1454 r. (platea Columbarum), po polsku w 1599 r., a na całą ulicę przeszła w II połowie XVIII w. W 1881 r. jedynie urzędowo ujednolicono istniejącą nazwę.",
+     "evidence": "M1: „Około połowy XV w. źródła notują po raz pierwszy nową - obecną - nazwę: De platea Columbarum 1454”; „Oficjalnie objęto całą ulicę jednolitą nazwą w r. 1881 (DRK 1881)”",
+     "fix": "Usunąć zdarzenie name_assigned 1881 (fakt pozostaje w tekście etymologii) i ustawić year = null. Nagłówek PL: „Nazwa poświadczona w 1454 r.”, EN: “Name attested in 1454”, DE: „Name 1454 belegt“; nie używać 1331, bo ten rok dotyczy dawnej nazwy Garncarska."
+    }
+   ]
+  },
+  {
+   "ref": "streets:goscinna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie przymiotnika „gościnny” poprawne, hospitable i gastfreundlich oddają to samo znaczenie."
+  },
+  {
+   "ref": "streets:gozdzikowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; odczytanie od rośliny goździk (Dianthus) zgodne z W1, homonimy z W2 (nazwisko, haubica) pominięte, carnation i Nelke poprawne."
+  },
+  {
+   "ref": "streets:grabowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „grab” jako drzewo zgodny z W1 (Carpinus betulus), hornbeam i Hainbuche to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:gradowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; wybrano podstawowe znaczenie słowa „grad” (opad lodu) zgodne z W1, wieloznaczność z W2 nie prowadzi do osoby; hail i Hagel poprawne."
+  },
+  {
+   "ref": "streets:gramatyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: folwark Królowa Wola, dar Danielowicza z 1517 na katedrę gramatyki, bezimienna droga w latach 30., nazwa powojenna; 1956 pokazano jako poświadczenie, nie nadanie."
+  },
+  {
+   "ref": "streets:graniczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do dawnych nazw ulic Lea, Michałowskiego i św. Marka, nie do ulicy w Nowej Hucie; pozostało poprawne odczytanie przymiotnika „graniczny”."
+  },
+  {
+   "ref": "streets:grazyny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Imię odczytano z nazwy, a bohaterkę poematu Mickiewicza (W1) podano z wyraźnym zastrzeżeniem, że związku nie ustalono; zastrzeżenie zachowano w EN i DE."
+  },
+  {
+   "ref": "streets:grazyny_bacewiczowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Brak aktu, więc osoba pokazana jako prawdopodobna; 1909–1969 i „kompozytorka i skrzypaczka” zgodne z W1, formy żeńskie w DE poprawne."
+  },
+  {
+   "ref": "streets:grenadierow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (20.03.1996, § 3 pkt 2) daje datę 1996 i nie podaje motywu; grenadierzy jako rodzaj piechoty to samo odczytanie słowa, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:grochowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „groch” jako roślina strączkowa zgodny z W1 (Pisum sativum), common pea i Erbse poprawne."
+  }
+ ]
+}

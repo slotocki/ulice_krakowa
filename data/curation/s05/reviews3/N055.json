@@ -1,0 +1,74 @@
+{
+ "batch": "N055",
+ "items": [
+  {
+   "ref": "streets:zbozowa",
+   "reason": "Dopisane hasło M1 podaje motywację (magazyny zbożowe) i rok 1912; podstawa document, dodano zdarzenia, poprawiono kategorię.",
+   "fixed": {
+    "ref": "streets:zbozowa",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. od magazynów zbożowych Syndykatu Rolniczego w Krakowie, które znajdowały się przy ulicy. Pierwotnie była to część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odcięta około 1911 r., gdy budowano przejazd pod torami kolejowymi.",
+      "en": "The name was given in 1912 after the grain warehouses of the Syndykat Rolniczy (Agricultural Syndicate) in Kraków, which stood on the street. It was originally part of the road to Prądnik Biały (later ulica Prądnicka), cut off around 1911 when an underpass was built beneath the railway tracks.",
+      "de": "Der Name wurde 1912 nach den Getreidespeichern des Syndykat Rolniczy (Landwirtschaftssyndikat) in Krakau vergeben, die an der Straße lagen. Ursprünglich war sie ein Teil des Weges nach Prądnik Biały (der späteren ulica Prądnicka), der um 1911 beim Bau einer Unterführung unter den Bahngleisen abgetrennt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica stanowiła pierwotnie część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odciętą, gdy około r. 1911 budowano przejazd pod torami kolejowymi."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grain",
+     "de": "Getreide"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Zbożowa",
+      "precision": "circa",
+      "start": 1911,
+      "end": null,
+      "original_label": "około r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica stanowiła pierwotnie część drogi do Prądnika Białego (późniejszej ul. Prądnickiej), odciętą, gdy około r. 1911 budowano przejazd pod torami kolejowymi."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zbożowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę - umotywowaną wówczas istnieniem przy niej magazynów zbożowych (należących do Syndykatu Rolniczego w Krakowie) - otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Kategoria zmieniona z nature na building, bo nazwa pochodzi od magazynów."
+   }
+  }
+ ]
+}

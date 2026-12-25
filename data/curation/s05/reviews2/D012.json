@@ -1,0 +1,74 @@
+{
+ "batch": "D012",
+ "items": [
+  {
+   "ref": "streets:czeladnicza",
+   "reason": "Dawna nazwa brzmiała „W. Halczyna Boczna” (korekta OCR w N1), label bez „ul.”; literal DE „Gesellen-” z łącznikiem nie był słowem.",
+   "fixed": {
+    "ref": "streets:czeladnicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „czeladniczy”; przyczyn jej nadania nie ustalono. Ulica powstała w latach pięćdziesiątych XX w. i początkowo nazywała się ul. W. Halczyna Boczna; pod tą nazwą odnotowano ją w 1961 r.",
+      "en": "The name comes from the adjective “czeladniczy” (relating to journeymen); the reasons for choosing it have not been established. The street was created in the fifties of the 20th century and was initially called ulica W. Halczyna Boczna; it was recorded under that name in 1961.",
+      "de": "Der Name geht auf das Adjektiv „czeladniczy“ (Gesellen-) zurück; die Gründe für die Benennung sind nicht geklärt. Die Straße entstand in den Fünfzigerjahren des 20. Jahrhunderts und hieß zunächst ulica W. Halczyna Boczna; unter diesem Namen ist sie 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Journeymen’s",
+     "de": "Gesellen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "W. Halczyna Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "W. Halczyna Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "zrazu nazywała się ul. Halczyna Boczna (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data nadania obecnej nazwy nie jest podana w źródle. Inicjał „W.” w dawnej nazwie według N1 (OCR go pominął)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,745 @@
+{
+ "batch": "D023",
+ "items": [
+  {
+   "ref": "streets:henryka_rowida",
+   "decision": "accepted",
+   "reason": "Akt z 2002 r. tylko ustala przebieg ulicy w Dzielnicy XVII i tak go opisano, a daty i rola patrona są zgodne z W1."
+  },
+  {
+   "ref": "streets:henryka_siemiradzkiego",
+   "decision": "accepted",
+   "reason": "Hasło M (Piasek) dotyczy tej ulicy, a rok wytyczenia 1887, rok nadania nazwy 1890 i daty życia zgadzają się z cytatem."
+  },
+  {
+   "ref": "streets:henryka_sienkiewicza",
+   "decision": "corrected",
+   "reason": "Rola EN pomijała nowelistę i zawężała publicystę do dziennikarza; nota myliła się też, kwestionując zgodność Nowej Wsi z położeniem ulicy.",
+   "fixed": {
+    "ref": "streets:henryka_sienkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Sienkiewicz",
+       "birth": 1846,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski nowelista, powieściopisarz epoki pozytywizmu i publicysta",
+        "en": "Polish short-story writer, novelist of the Positivist era and essayist",
+        "de": "polnischer Novellist, Romanautor der Positivismus-Epoche und Publizist"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HENRYK SIENKIEWICZ (1846-1916), jeden z najbardziej znanych w świecie pisarzy polskich"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 5 maja 1846 w Woli Okrzejskiej, zm. 15 listopada 1916 w Vevey) – polski nowelista, powieściopisarz epoki pozytywizmu i publicysta"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HENRYK SIENKIEWICZ (1846-1916), jeden z najbardziej znanych w świecie pisarzy polskich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach dwudziestych XX w. na terenach pofortecznych, wykupionych przez miasto w 1906 r.; nazwę nadano w 1925 r. Upamiętnia pisarza Henryka Sienkiewicza (1846–1916), laureata literackiej Nagrody Nobla z 1905 r.",
+      "en": "The street was laid out in the twenties of the 20th century on former fortification land bought by the city in 1906; the name was given in 1925. It commemorates the writer Henryk Sienkiewicz (1846–1916), winner of the Nobel Prize in Literature in 1905.",
+      "de": "Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts auf ehemaligem Festungsgelände angelegt, das die Stadt 1906 erworben hatte; den Namen erhielt sie 1925. Sie ehrt den Schriftsteller Henryk Sienkiewicz (1846–1916), Literaturnobelpreisträger von 1905."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku na terenach pofortecznych, wykupionych w r. 1906 przez zarząd miasta, w miejscu zbudowanego w 1. 1864-1865 bastionu Nowowiejskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Henryka Sienkiewicza",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku na terenach pofortecznych, wykupionych w r. 1906 przez zarząd miasta, w miejscu zbudowanego w 1. 1864-1865 bastionu Nowowiejskiego."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Henryka Sienkiewicza",
+      "precision": "year",
+      "start": 1925,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1925",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1925 (DRK 1925)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M (Nowa Wieś) zgodne z położeniem w Dzielnicy V."
+   }
+  },
+  {
+   "ref": "streets:henryka_uziembly",
+   "decision": "accepted",
+   "reason": "Akt z 2001 r. nadaje nazwę tej ulicy w Dzielnicy XVII, a imię i nazwisko wskazują jednego kandydata, którego daty i rola są zgodne z W1."
+  },
+  {
+   "ref": "streets:henryka_i_karola_czeczow",
+   "decision": "accepted",
+   "reason": "Akt z 2010 r. potwierdza zmianę nazwy z ul. Braci Czeczów, biogram Karola jest zgodny z W1, a brak biogramu Henryka oznaczono flagą."
+  },
+  {
+   "ref": "streets:herbaciana",
+   "decision": "corrected",
+   "reason": "„Tea-related” i „Teebezogen” są nienaturalne jako znaczenie nazwy, a tekst pomijał podany w J1 fakt, że nazwę zaproponowała Rada Dzielnicy XIII Podgórze.",
+   "fixed": {
+    "ref": "streets:herbaciana",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „herbaciany” (od słowa „herbata”). Zaproponowała ją Rada Dzielnicy XIII Podgórze; w 2025 r. nadano ją bezimiennej drodze.",
+      "en": "The name is formed from the adjective “herbaciany” (from “herbata”, meaning tea). It was proposed by the Council of District XIII Podgórze and given to an unnamed road in 2025.",
+      "de": "Der Name ist vom Adjektiv „herbaciany“ (von „herbata“, Tee) abgeleitet. Er wurde vom Rat des Stadtbezirks XIII Podgórze vorgeschlagen und 2025 einer namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXII/520/25 z dnia 2025-03-26, § 1: Nadaje się nazwę ul. Herbaciana dla bezimiennej drogi położonej w Dzielnicy XIII Podgórze"
+      },
+      {
+       "id": "J1",
+       "quote": "Rada Dzielnicy XIII Podgórze zaproponowała nazwanie ulicy Herbaciana"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tea",
+     "de": "Tee-"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Herbaciana",
+      "precision": "day",
+      "start": "2025-03-26",
+      "end": null,
+      "original_label": "z dnia 2025-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXII/520/25 z dnia 2025-03-26, § 1: Nadaje się nazwę ul. Herbaciana dla bezimiennej drogi położonej w Dzielnicy XIII Podgórze"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uzasadnienie (J1) wskazuje, kto zaproponował nazwę, ale nie podaje jej motywu."
+   }
+  },
+  {
+   "ref": "streets:herberta_hoovera",
+   "decision": "corrected",
+   "reason": "„Działacz” partii przetłumaczono mylnie jako „activist”/„Aktivist”; poprawiono role EN i DE bez zmiany treści polskiej.",
+   "fixed": {
+    "ref": "streets:herberta_hoovera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Herbert Hoover",
+       "birth": 1874,
+       "death": 1964,
+       "wiki": "W1",
+       "role": {
+        "pl": "amerykański polityk, 31. prezydent USA, działacz Partii Republikańskiej",
+        "en": "American politician, 31st President of the United States, member of the Republican Party",
+        "de": "US-amerikanischer Politiker, 31. Präsident der Vereinigten Staaten, Mitglied der Republikanischen Partei"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Z wnioskiem o uhonorowanie osoby Herberta Hoovera wystąpiło towarzystwo Jana Karskiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Herbert Clark Hoover (ur. 10 sierpnia 1874 w West Branch w stanie Iowa, zm. 20 października 1964 w Nowym Jorku) – amerykański polityk, 31. prezydent Stanów Zjednoczonych, działacz Partii Republikańskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o uhonorowanie osoby Herberta Hoovera wystąpiło towarzystwo Jana Karskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Rondo upamiętnia Herberta Hoovera (1874–1964), 31. prezydenta Stanów Zjednoczonych. Nazwę nadano w 2020 r. na wniosek towarzystwa Jana Karskiego.",
+      "en": "The roundabout commemorates Herbert Hoover (1874–1964), the 31st President of the United States. The name was given in 2020 at the request of the Jan Karski society.",
+      "de": "Der Kreisverkehr ehrt Herbert Hoover (1874–1964), den 31. Präsidenten der Vereinigten Staaten. Der Name wurde 2020 auf Antrag der Jan-Karski-Gesellschaft vergeben."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o uhonorowanie osoby Herberta Hoovera wystąpiło towarzystwo Jana Karskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Herberta Hoovera",
+      "precision": "day",
+      "start": "2020-02-26",
+      "end": null,
+      "original_label": "z dnia 2020-02-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXXVI/935/20 z dnia 2020-02-26, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom i rondu: 3) Rondo Herberta Hoovera"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rondo w ciągu ul. Mirowskiej (dzielnica VII, zgodnie z GIS)."
+   }
+  },
+  {
+   "ref": "streets:hetmana_piotra_konaszewicza_sahajdacznego",
+   "decision": "corrected",
+   "reason": "DE „der polnischen und ukrainischen Völker” oznacza wiele narodów polskich i ukraińskich zamiast dwóch narodów; poprawiono na liczbę pojedynczą.",
+   "fixed": {
+    "ref": "streets:hetmana_piotra_konaszewicza_sahajdacznego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Konaszewicz-Sahajdaczny",
+       "birth": 1570,
+       "death": 1622,
+       "wiki": "W1",
+       "role": {
+        "pl": "hetman kozaków rejestrowych",
+        "en": "hetman of the registered Cossacks",
+        "de": "Hetman der registrierten Kosaken"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(Petro Konaszewycz-Sahajdacznyj) herbu Pobóg (ur. 1570 w Kulczycach, zm. 20 kwietnia 1622 w Kijowie) – hetman kozaków rejestrowych."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "o upamiętnienie w przestrzeni publicznej Hetmana Piotra Konaszewicza-Sahajdacznego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Rondo upamiętnia hetmana kozaków rejestrowych Piotra Konaszewicza-Sahajdacznego (1570–1622), związanego z historyczną współpracą narodów polskiego i ukraińskiego. Nazwę nadano w 2022 r.",
+      "en": "The roundabout commemorates the hetman of the registered Cossacks Piotr Konaszewicz-Sahajdaczny (1570–1622), associated with the historical cooperation of the Polish and Ukrainian peoples. The name was given in 2022.",
+      "de": "Der Kreisverkehr erinnert an den Hetman der registrierten Kosaken Piotr Konaszewicz-Sahajdaczny (1570–1622), der mit der historischen Zusammenarbeit des polnischen und des ukrainischen Volkes verbunden ist. Der Name wurde 2022 vergeben."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "związanego z historyczną współpracą narodów polskiego i ukraińskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Hetmana Piotra Konaszewicza-Sahajdacznego",
+      "precision": "day",
+      "start": "2022-07-06",
+      "end": null,
+      "original_label": "z dnia 2022-07-06",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCII/2516/22 z dnia 2022-07-06, § 1: Nadaje się nazwę Rondo Hetmana Piotra Konaszewicza-Sahajdacznego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rondo pod estakadą ul. Jasnogórskiej, dzielnica IV Prądnik Biały (zgodnie z GIS)."
+   }
+  },
+  {
+   "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+   "decision": "corrected",
+   "reason": "Sformułowanie „znanego ze zwycięstwa” jest oceną spoza dowodu; zastąpiono je faktami z M1 (zwycięstwo pod Kłuszynem w wojnie z Moskwą, śmierć pod Cecorą).",
+   "fixed": {
+    "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Żółkiewski",
+       "birth": 1550,
+       "death": 1620,
+       "wiki": "W1",
+       "role": {
+        "pl": "kanclerz i hetman wielki koronny",
+        "en": "chancellor and grand hetman of the Crown",
+        "de": "Kanzler und Großhetman der Krone"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "STANISŁAW ŻÓŁKIEWSKI (ok. 1550-1620), kanclerz i hetman wielki koronny."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "STANISŁAW ŻÓŁKIEWSKI (ok. 1550-1620), kanclerz i hetman wielki koronny."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Na początku XX w. ulica nosiła nazwę ul. Szkolnej, od szkoły powszechnej. Nazwę obecną, o charakterze pamiątkowym, nadano w 1912 r. Upamiętnia Stanisława Żółkiewskiego (ok. 1550–1620), kanclerza i hetmana wielkiego koronnego, zwycięzcę w bitwie z wojskami moskiewskimi pod Kłuszynem w 1610 r., który zginął pod Cecorą.",
+      "en": "At the beginning of the 20th century the street was called ul. Szkolna, after the elementary school there. The present name, of a commemorative character, was given in 1912. It commemorates Stanisław Żółkiewski (c. 1550–1620), chancellor and grand hetman of the Crown, who defeated the Muscovite forces at Kłuszyn in 1610 and was killed at Cecora.",
+      "de": "Anfang des 20. Jahrhunderts hieß die Straße nach der dortigen Volksschule ul. Szkolna. Der heutige Name mit Gedenkcharakter wurde 1912 vergeben. Er ehrt Stanisław Żółkiewski (ca. 1550–1620), Kanzler und Großhetman der Krone, der 1610 bei Kłuszyn die Moskauer Truppen besiegte und bei Cecora fiel."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica istniała już na początku XX w. i nosiła umotywowaną obecnością szkoły powszechnej nazwę ul. Szkolnej. Nazwę obecną (o charakterze pamiątkowym) otrzymała w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Toczył wojny z Moskwą (zwycięstwo pod Kłuszynem w r. 1610) i z Turkami. Zginął pod Cecorą."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Hetmana Stanisława Żółkiewskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica istniała już na początku XX w. i nosiła umotywowaną obecnością szkoły powszechnej nazwę ul. Szkolnej. Nazwę obecną (o charakterze pamiątkowym) otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates",
+     "birth_date_conflict"
+    ],
+    "note": "Daty z monografii (ok. 1550–1620). W1 podaje ur. 1547; przyjęto monografię, rozbieżność w fladze. Dzielnica II zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:hetmanska",
+   "decision": "corrected",
+   "reason": "Według M1 nazwę wybrano ze względu na godność hetmańską Jana III Sobieskiego, więc właściwe jest „indirect”, nie „none”; brakowało też wytyczenia ulicy w końcu XIX w. i jasnej daty zmiany nazwy.",
+   "fixed": {
+    "ref": "streets:hetmanska",
+    "category": "military",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zbliżoną tematycznie nazwę ul. Retmanskiej (Jan III Sobieski zanim został królem, był hetmanem wielkim koronnym)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w końcu XIX w.; do 1917 r. nosiła nazwę ul. J. Sobieskiego. Po przyłączeniu Podgórza do Krakowa trzeba było zmienić wiele nazw, więc ulicy nadano nową, zbliżoną tematycznie: Jan III Sobieski, zanim został królem, był hetmanem wielkim koronnym.",
+      "en": "The street was laid out at the end of the 19th century and was called ul. J. Sobieskiego until 1917. After Podgórze was incorporated into Kraków many names had to be changed, so the street was given a new, thematically related one: before he became king, Jan III Sobieski was grand hetman of the Crown.",
+      "de": "Die Straße wurde Ende des 19. Jahrhunderts angelegt und hieß bis 1917 ul. J. Sobieskiego. Nach der Eingemeindung von Podgórze nach Krakau mussten viele Namen geändert werden; die Straße erhielt daher einen neuen, thematisch verwandten Namen: Jan III. Sobieski war Großhetman der Krone, bevor er König wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w końcu XIX w., do r. 1917 nosiła nazwę ul. J. Sobieskiego. Przyłączenie Podgórza do Krakowa spowodowało konieczność zmiany wielu nazw, ulicy nadano więc nową, zbliżoną tematycznie nazwę"
+      },
+      {
+       "id": "M1",
+       "quote": "(Jan III Sobieski zanim został królem, był hetmanem wielkim koronnym)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hetman's",
+     "de": "Hetman-"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Hetmańska",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "wytyczona w końcu XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w końcu XIX w., do r. 1917 nosiła nazwę ul. J. Sobieskiego. Przyłączenie Podgórza do Krakowa spowodowało konieczność zmiany wielu nazw, ulicy nadano więc nową, zbliżoną tematycznie nazwę ul. Retmanskiej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Hetmańska",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "do r. 1917 nosiła nazwę ul. J. Sobieskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w końcu XIX w., do r. 1917 nosiła nazwę ul. J. Sobieskiego. Przyłączenie Podgórza do Krakowa spowodowało konieczność zmiany wielu nazw, ulicy nadano więc nową, zbliżoną tematycznie nazwę ul. Retmanskiej"
+      }
+     }
+    ],
+    "flags": [
+     "ocr_corrected"
+    ],
+    "note": "Nazwa od godności hetmańskiej Jana III Sobieskiego, dawnego patrona ulicy. Forma „Retmanskiej” to błąd OCR (N1)."
+   }
+  },
+  {
+   "ref": "streets:hiacyntowa",
+   "decision": "corrected",
+   "reason": "Literal EN „Hyacinth-” z łącznikiem nie jest poprawną formą angielską, a cytat zdarzenia urywał się przed nazwą ulicy, której dotyczy.",
+   "fixed": {
+    "ref": "streets:hiacyntowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy rośliny hiacynt. Nadano ją w 1995 r. ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the name of the plant hyacinth. It was given in 1995 to a street that had had no name until then.",
+      "de": "Der Name ist vom Namen der Pflanze Hyazinthe abgeleitet. Er wurde 1995 einer bis dahin namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ulicom nie posiadającym dotąd nazw: 24/ ul. Hiacyntowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hyacinth",
+     "de": "Hyazinthen-"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Hiacyntowa",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "z dnia 1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 24/ ul. Hiacyntowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa botaniczna; brak dokumentu o motywie nazwy."
+   }
+  },
+  {
+   "ref": "streets:hieronima_pinocci",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. nadaje nazwę tej ulicy w Dzielnicy X, a jedyny kandydat o tym imieniu i nazwisku ma daty i rolę zgodne z W1."
+  },
+  {
+   "ref": "streets:hieronima_wietora",
+   "decision": "corrected",
+   "reason": "Pominięto wytyczenie ulicy w latach 20. XX w. i związek patrona z miejscem (mieszkał przy bramie Skawińskiej), a zapis „w 1951 r. ul. Małgorzaty Fornalskiej” sugerował nazwę jednoroczną zamiast zmiany w 1951 r.",
+   "fixed": {
+    "ref": "streets:hieronima_wietora",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Hieronim Wietor",
+       "birth": 1480,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "drukarz i księgarz krakowski",
+        "en": "printer and bookseller from Kraków",
+        "de": "Drucker und Buchhändler aus Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HIERONIM WIETOR (po 1480-1546 lub 1547), drukarz i księgarz krakowski, zasłużony dla rozwoju kultury polskiej."
+        },
+        {
+         "id": "W1",
+         "quote": "Hieronim Wietor (Hieronymus Vietor, właśc. Hieronymus Büttner; ur. ok. 1480 w Lubomierzu, zm. 1546 lub 1547 w Krakowie)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HIERONIM WIETOR (po 1480-1546 lub 1547), drukarz i księgarz krakowski, zasłużony dla rozwoju kultury polskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach dwudziestych XX w.; początkowo nosiła nazwę ul. Skawińskiej Bocznej. W 1951 r. przemianowano ją na ul. Małgorzaty Fornalskiej, a w 1990 r. nadano jej obecną nazwę. Upamiętnia Hieronima Wietora (po 1480–1546 lub 1547), krakowskiego drukarza i księgarza zasłużonego dla rozwoju kultury polskiej, który mieszkał w sąsiedztwie, przy bramie Skawińskiej.",
+      "en": "The street was laid out in the twenties of the 20th century and was at first called ul. Skawińska Boczna. In 1951 it was renamed ul. Małgorzaty Fornalskiej, and in 1990 it was given its present name. It commemorates Hieronim Wietor (after 1480–1546 or 1547), a Kraków printer and bookseller who rendered great service to the development of Polish culture and lived nearby, at the Skawińska Gate.",
+      "de": "Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und hieß zunächst ul. Skawińska Boczna. 1951 wurde sie in ul. Małgorzaty Fornalskiej umbenannt, 1990 erhielt sie ihren heutigen Namen. Sie erinnert an Hieronim Wietor (nach 1480–1546 oder 1547), einen Krakauer Drucker und Buchhändler, der sich um die Entwicklung der polnischen Kultur verdient machte und in der Nähe, am Skawińska-Tor, wohnte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w latach dwudziestych (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica początkowo nosiła nazwę ul. Skawińskiej Bocznej. W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej, zaś w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora."
+      },
+      {
+       "id": "M1",
+       "quote": "Mieszkał w sąsiedztwie omawianej ulicy, przy bramie Skawińskiej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Hieronima Wietora",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona została w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została w latach dwudziestych (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Małgorzaty Fornalskiej",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica początkowo nosiła nazwę ul. Skawińskiej Bocznej. W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej, zaś w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Hieronima Wietora",
+      "precision": "year",
+      "start": 1990,
+      "end": null,
+      "original_label": "w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica początkowo nosiła nazwę ul. Skawińskiej Bocznej. W r. 1951 przemianowano ją na ul. Małgorzaty Fornalskiej, zaś w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Hieronima Wietora",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 2. Zmienia się nazwy następujących ulic i placów: 5/ ul. Małgorzaty Fornalskiej na ul. Hieronima Wietora."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Daty: M1 po 1480–1546 lub 1547; W1 ok. 1480. Urodziny przybliżone (1480), śmierć niepewna (null). Dzielnica I zgodna z GIS. W2 podaje dla nazwy Fornalskiej rok 1966; przyjęto 1951 za M1."
+   }
+  },
+  {
+   "ref": "streets:hipokratesa",
+   "decision": "corrected",
+   "reason": "Hipokrates to jednoznaczne imię postaci starożytnej, a nie samo nazwisko, i W1 jest jedynym sensownym kandydatem, więc patrona błędnie uznano za nieustalonego.",
+   "fixed": {
+    "ref": "streets:hipokratesa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Hipokrates",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz grecki, jeden z prekursorów współczesnej medycyny, zwany „ojcem medycyny”",
+        "en": "Greek physician, one of the precursors of modern medicine, known as the “father of medicine”",
+        "de": "griechischer Arzt, einer der Wegbereiter der modernen Medizin, genannt „Vater der Medizin“"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. ok. 460 p.n.e. na wyspie Kos, zm. ok. 377 p.n.e./ok. 375 p.n.e. w Larysie) – lekarz grecki, jeden z prekursorów współczesnej medycyny, obdarzony przydomkiem „ojca medycyny”"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Hipokratesa (ok. 460 – ok. 377 lub 375 p.n.e.), greckiego lekarza zwanego „ojcem medycyny”. Nadano ją w 1997 r.",
+      "en": "The name refers to Hippocrates (c. 460 – c. 377 or 375 BC), the Greek physician known as the “father of medicine”. It was given in 1997.",
+      "de": "Der Name bezieht sich auf Hippokrates (ca. 460 – ca. 377 oder 375 v. Chr.), den griechischen Arzt, der „Vater der Medizin“ genannt wird. Er wurde 1997 vergeben."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "lekarz grecki, jeden z prekursorów współczesnej medycyny, obdarzony przydomkiem „ojca medycyny”"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 3: Nadaje się nazwę Rondo Hipokratesa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Hipokratesa",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "z dnia 1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 3: Nadaje się nazwę Rondo Hipokratesa"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Pola birth/death są puste, bo daty są p.n.e. (ok. 460 – ok. 377/375 p.n.e.), a pole liczbowe nie oznacza ery."
+   }
+  },
+  {
+   "ref": "streets:horodelska",
+   "decision": "corrected",
+   "reason": "Literal „Of Horodło”/„Aus Horodło” jest niezgodny z przyjętą formą (sama nazwa miejscowości) i w DE znaczy „pochodzący z”, a EN „town” dodaje status miasta, którego nie ma w dowodach.",
+   "fixed": {
+    "ref": "streets:horodelska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „horodelski” (od miejscowości Horodło). W 2019 r. przywrócono ulicy tę nazwę.",
+      "en": "The name is formed from the adjective “horodelski” (from the place name Horodło). In 2019 this name was restored to the street.",
+      "de": "Der Name ist vom Adjektiv „horodelski“ (vom Ortsnamen Horodło) abgeleitet. 2019 erhielt die Straße diesen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "8. Z wnioskiem o przywrócenie nazwy ulica Horodelska wystąpiła Rady Dzielnicy XV Mistrzejowice"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Horodło",
+     "de": "Horodło"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Horodelska",
+      "precision": "day",
+      "start": "2019-05-08",
+      "end": null,
+      "original_label": "z dnia 2019-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XV/291/19 z dnia 2019-05-08, § 1: Nadaje się następujące nazwy: 8) ul. Horodelska ulicy położonej w Dzielnicy XV Mistrzejowice"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wniosek o przywrócenie dawnej nazwy (J1); data wcześniejszego nadania nieustalona."
+   }
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+  "task_id": "S04-B-LOCAL-RECONCILIATION-001",
+  "review_task_id": "REV-S04-B-LOCAL-RECONCILIATION-001",
+  "revision": "r01",
+  "status": "frozen_assignment",
+  "model": {
+    "id": "gpt-6-luna",
+    "reasoning_effort": "high"
+  },
+  "selection_method": "Exact residual findings B03–B08 from S04-B/r04 fresh review after accepted bounded metadata successors; no online acquisition and no change to historical claims.",
+  "scope": {
+    "findings": {
+      "B03": "Manifest baseline_hashes must exactly match accepted base 171 map. Keep 284 research pins separately as evidence_hashes; do not alter accepted base or loader.",
+      "B04": "Correct only new crosswalk locators after direct visual read of six pinned frames. Keep absent page numbers unknown; correct Bąkowski frame mappings and cerdones/coriarii distinction; preserve unresolved/partial.",
+      "B05": "Keep exactly 59 genuine conflicts (58 JÓZEFA and starowislna#1/WIŚLNA); restore exactly 28 candidates listed in scope to candidate_only_unverified, distinct from claim_status unresolved.",
+      "B06": "Reconcile coverage/bibliographic/source checks: distinguish inventory, bibliographic checks, rights, candidate-page inspections, full claim matches, identity links; remove nonexisting r04 scan_access_log reference; Grabowski remains rights unknown and rights_verified false. Do not promote any historical claim.",
+      "B07": "Add individual outcomes for the five exact OCR entries in scope; only describe real prior work/attempt bounds. If no original-page inspection exists, outcome stays unresolved/not_checked.",
+      "B08": "Set provenance in new result to actual assigned author; retain r04 history and old author attribution as historical metadata."
+    },
+    "candidate_rows": [
+      "bracka#0",
+      "florianska#0",
+      "garbarska#0",
+      "golebia#0",
+      "grodzka#0",
+      "jagiellonska#0",
+      "jozefa#0",
+      "dietla#1",
+      "kanonicza#0",
+      "karmelicka#0",
+      "lubicz#0",
+      "mikolajska#0",
+      "miodowa#0",
+      "podwale#0",
+      "podzamcze#0",
+      "sienna#0",
+      "starowislna#0",
+      "stradomska#0",
+      "szczepanska#0",
+      "szeroka#0",
+      "szewska#0",
+      "slawkowska#0",
+      "tadeusza_kosciuszki#0",
+      "tyniecka#0",
+      "wislna#0",
+      "swietego_jana#0",
+      "swietego_marka#0",
+      "swietej_anny#0"
+    ],
+    "genuine_conflicts": {
+      "count": 59,
+      "rows": "58 JÓZEFA plus starowislna#1/WIŚLNA"
+    },
+    "ocr_entries_without_individual_outcome": [
+      {
+        "source": "estreicher",
+        "ordinal": 1,
+        "heading": "RYNEK GŁÓWNY",
+        "ocr_lines": "17–18",
+        "body_sha256": "b4297472817f9d37a87fd24180edb8c81be52b1d69aa9151ee41630d7a9bef4b"
+      },
+      {
+        "source": "estreicher",
+        "ordinal": 7,
+        "heading": "RYNEK PODGÓRSKI",
+        "ocr_lines": "35–36",
+        "body_sha256": "4b89832a5a9387c75d2f83795aa3a0c1c1971cb971197a55653c5801309e0afd"
+      },
+      {
+        "source": "grabowski",
+        "ordinal": 1,
+        "heading": "PLANTY",
+        "ocr_lines": "26–27",
+        "body_sha256": "71025374f372143b919181d5414581da5a93dadd7f4fb32678607e0151fb0844"
+      },
+      {
+        "source": "grabowski",
+        "ordinal": 5,
+        "heading": "PLAC WOLNICA",
+        "ocr_lines": "38–39",
+        "body_sha256": "74fb2f3523abc8223c40731c7010e6af30890559333802f0c8ea207d01ff96c5"
+      },
+      {
+        "source": "grabowski",
+        "ordinal": 6,
+        "heading": "KLEPARZ",
+        "ocr_lines": "41–42",
+        "body_sha256": "3957cae755979f14be432f2ef9e8c2cb98c1b982d86be1ac009110c57e6cb726"
+      }
+    ],
+    "tomkowicz_frame_checks": [
+      "frame_011.png",
+      "frame_012.png",
+      "frame_045.png",
+      "frame_141.png",
+      "frame_146.png",
+      "frame_162.png"
+    ],
+    "row_counts_to_preserve": {
+      "ocr_entries": 46,
+      "citation_rows": 87,
+      "catalog_anomalies": 8
+    }
+  },
+  "dependencies": [
+    "REV-S03-MIGRATION",
+    "REV-S03-MIGRATION-BASE",
+    "REV-S04-B-SOURCE-METADATA-RECOVERY-001",
+    "REV-S04-B-GRABOWSKI-RIGHTS-UNRESOLVED-001"
+  ],
+  "input_hashes": {
+    "data/curation/patches/S04-B/r04/review.json": "ae3bdc481205de29915cba79fe8a9649a7a6b024cfcb7397f792db1c7200d7b4",
+    "data/curation/patches/S04-B/r04/manifest.json": "ef4561c5384e6416f7c119fa45ac00c39728822988edb6c7ba0e43dbf21d489b",
+    "data/curation/patches/S04-B/r04/revision_manifest.json": "76ba6e71913ebe7f4a00fc5e570121f4248993dab70191c4135bee0ba33cf8fb",
+    "data/curation/patches/S04-B/r04/proposals.json": "8ced10b15a9014f14c25ec0928461cec4c712014c96949f522fd116b816981dc",
+    "data/curation/patches/S04-B/r04/evidence.json": "24f7da6fec6af508a4c70a0337eb61df7338756bcfc3f9871fa81dbcf3e3e4bc",
+    "data/curation/patches/S04-B/r04/citation_crosswalk.json": "12e3a842ec03d37202b535ba09062c3da47300e6d703b92a73cf7dfbfdf39409",
+    "data/curation/patches/S04-B/r04/citation_index.json": "b85952d7c6c66d9543efaf897310507bc5a5fa8ea81b5e4baa975b443654611a",
+    "data/curation/patches/S04-B/r04/coverage.json": "c10a4be4d477a761254a355d399f62bdc3e9ee3d620ce80e8a6e1d6d54f65681",
+    "data/curation/patches/S04-B/r04/source_index.json": "eda13b906a8a635b0f817bb870f92d455b6b446971574f0b83cbc7dc6e3f0a60",
+    "data/curation/patches/S04-B/r04/source_identity_and_rights.json": "b65b2464c4259294cbd5cd7d18bb01336257f323dcec41a101437f6743c5ce15",
+    "data/curation/patches/S04-B/r04/bibliographic_checks.json": "7df7f4214329283fe235697bd413a7e796e2d9f5b5e10600d5fe31f82029f49f",
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r02/review.json": "b60477efc541f4c1cd963903f9d7b01d86f962d1c5f1aeb785ff393560245d7b",
+    "data/curation/patches/S04-B-GRABOWSKI-RIGHTS-UNRESOLVED-001/r01/review.json": "e56602b5ef4dcae3ded4337b0162d3099a2b8185db4978ac9c6d3d977a271480",
+    "data/curation/patches/S03-MIGRATION-BASE/r01/base_review.json": "c5ea15ff2652ad08f460b7af0ee78a7759eb1c9f12c709cf23aa0f4abf6a4e28",
+    "data/curation/patches/S03-MIGRATION/review.json": "4c9e5add67014e42bbfae1ce75f3693600e664bf4388e5b224eb1276faeb7edf",
+    "docs/agent_prompts/07_S04B_TOMKOWICZ.md": "707f17115c335abb79626037fc0a71d1cba622d263c1088eae0bb61d5734180f",
+    "docs/agent_prompts/reviews/07_REV_S04B.md": "e939dda962877e341fc683216d8c989fcca0ff56abb48fb2823acb0fb5222613",
+    "docs/agent_prompts/13_RECENZENT.md": "17f6c3f5ee4143f7d545fcc9a838cbbf6fe42d37cd53f2562436f9a112b93a3c",
+    "docs/orchestration/model_policy.json": "44bce49222680273ad317fa487c3cc391fb7d3b6f04f8413d5516252e3a6e114",
+    "PLAN_SANITYZACJI_I_MERYTORYKI.md": "a79e5fefc246da5cbbec61f44e649d0162706352655b26c46627edf847d83a9d",
+    "docs/audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md": "b33f575c0beb6ee211647409432e261321530a8b1c79a64e82e9a20bfb734742",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_011.png": "e384f2350a56b1491957036907375859042b3f8c4d938105d60ec304736dd13e",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_012.png": "500953d459ffc12d0f1025f573463c1c0848c395e0205d9b39da1a0213eef307",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_045.png": "f0fa853c2683eabfa137ccf06e193563bb73a6cfbcd8dead284a3fc7d5c982d1",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_141.png": "0ef3cbe52c4a08e4648720963a89cbfb1aba74879e5f47ceb1890aae88cb5ae3",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_146.png": "0545ee99939a13e0e37104e93c97086549726ef6986c09c3f71bb76670c42935",
+    "data/curation/patches/S04-B-SCAN-ACQ/r07/frames/frame_162.png": "1d99c3ab1686eb9de539e6c2017f991132a1142641501dcef0bd02468071d6b9"
+  },
+  "outputs": {
+    "bundle": "data/curation/patches/S04-B-LOCAL-RECONCILIATION-001/r01/",
+    "required": [
+      "corrected_manifest.json",
+      "corrected_citation_crosswalk.json",
+      "corrected_coverage.json",
+      "corrected_source_index.json",
+      "corrected_bibliographic_checks.json",
+      "reconciliation.patch.json",
+      "REPORT.md",
+      "revision_manifest.json"
+    ],
+    "forbidden": [
+      "tasks.json",
+      "coverage.json",
+      "shared sources/claims/entities/master",
+      "prior S04-B revisions",
+      "publication outputs"
+    ]
+  },
+  "gate_scope": [
+    "G-SOURCES",
+    "G-PATCH"
+  ],
+  "limits": [
+    "No online search or retrying known unavailable endpoints.",
+    "No newly verified historical claims, rights, or public-domain assertions.",
+    "Do not modify the existing r04 bundle; all new outputs under the assigned r01 bundle.",
+    "The result reconciles the local package and is not acceptance/integration of parent S04-B."
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+ "pack": "R08",
+ "items": [
+  {
+   "ref": "streets:izaaka",
+   "decision": "kept",
+   "reason": "Pochodzenie od bóżnicy Izaaka i daty zgodne z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy to „plac Izaaka” z 1880 r., „ulica Izaaka” z 1881 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jablonowskich",
+   "decision": "fixed",
+   "reason": "Poprawiono zapis dekady w EN i DE; treść zgodna z M1 i B1.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę nadano w 1890 r., w 1952 r. zastąpiono ją nazwą Stanisława Ziai, a w 1990 r. przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jablonowskich",
+    "category": "person",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z książętami Jabłonowskimi, do których należały tereny, na których wytyczono ulicę w końcu lat osiemdziesiątych XIX w. Nadano ją w 1890 r. W 1952 r. ulicę przemianowano na Stanisława Ziai, a w 1990 r. przywrócono pierwotną nazwę.",
+      "en": "The name is linked to the Jabłonowski princes, who owned the land on which the street was laid out in the late 1880s. It was given in 1890. In 1952 the street was renamed Stanisława Ziai, and in 1990 the original name was restored.",
+      "de": "Der Name steht im Zusammenhang mit den Fürsten Jabłonowski, denen das Gelände gehörte, auf dem die Straße Ende der 1880er-Jahre angelegt wurde. Er wurde 1890 vergeben. 1952 wurde die Straße in Stanisława Ziai umbenannt, 1990 erhielt sie ihren ursprünglichen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jabłonowskich",
+      "precision": "range",
+      "start": 1885,
+      "end": 1889,
+      "original_label": "w końcu lat osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w końcu lat osiemdziesiątych XIX w. na terenach należących do książąt Jabłonowskich."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jabłonowskich",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Nazwę nadano jej w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Stanisława Ziai",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 przemianowano ją na ul. Stanisława Ziai",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano jej w r. 1890 (DRK 1890). W r. 1952 przemianowano ją na ul. Stanisława Ziai, a w r. 1990 przywrócono nazwę pierwotną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Jabłonowskich",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 10/ ul. Stanisława Ziai na ul. Jabłonowskich,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patronat rodzinny wynika z własności terenu; M nie podaje jednej osoby. Biogram Ziai dotyczy dawnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:jacka_malczewskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "W 1926 r. nazwę Bystra zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jadwigi_z_lobzowa",
+   "decision": "fixed",
+   "reason": "Poprawiono zapis dekady w EN i DE; treść zgodna z M1.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1930,
+    "end": 1939,
+    "reason": "M1 podaje nadanie nazwy tylko z dokładnością do lat trzydziestych XX w."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jadwigi_z_lobzowa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jadwiga Strokowa",
+       "birth": 1854,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "działaczka społeczna, nauczycielka i poetka",
+        "en": "social activist, teacher and poet",
+        "de": "Sozialaktivistin, Lehrerin und Dichterin"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JADWIGA z ŁOBZOWA, właściwie Jadwiga Strokowa (1854-1916), poetka krakowska, działaczka społeczna i oświatowa, autorka utworów dla dzieci i młodzieży."
+        },
+        {
+         "id": "W1",
+         "quote": "Jadwiga Strokowa z domu Sas Zubrzycka, ps. „Jadwiga z Łobzowa”, „Jan Swierk” (ur. 1854 w Tłustem, zm. 29 sierpnia 1916 w Rabce) – działaczka społeczna, nauczycielka i poetka."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JADWIGA z ŁOBZOWA, właściwie Jadwiga Strokowa (1854-1916), poetka krakowska"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od pseudonimu „Jadwiga z Łobzowa”, którym posługiwała się poetka krakowska Jadwiga Strokowa (1854–1916), działaczka społeczna i oświatowa, autorka utworów dla dzieci i młodzieży. Ulica powstała i otrzymała nazwę w latach trzydziestych XX w.",
+      "en": "The name comes from the pseudonym “Jadwiga z Łobzowa” (Jadwiga of Łobzów) used by the Kraków poet Jadwiga Strokowa (1854–1916), a social and educational activist and author of works for children and young people. The street came into being and was named in the 1930s.",
+      "de": "Der Name geht auf das Pseudonym „Jadwiga z Łobzowa“ (Jadwiga aus Łobzów) zurück, das die Krakauer Dichterin Jadwiga Strokowa (1854–1916) verwendete, eine Sozial- und Bildungsaktivistin und Autorin von Werken für Kinder und Jugendliche. Die Straße entstand und erhielt ihren Namen in den 1930er-Jahren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      },
+      {
+       "id": "W1",
+       "quote": "Jadwiga Strokowa z domu Sas Zubrzycka, ps. „Jadwiga z Łobzowa”, „Jan Swierk” (ur. 1854 w Tłustem, zm. 29 sierpnia 1916 w Rabce) – działaczka społeczna, nauczycielka i poetka."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "Ulica powstała i nazwę otrzymała w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "nazwę otrzymała w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jadwigi z Łobzowa",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "DRK 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach trzydziestych (DRK 1932)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M podaje dzielnicę Łobzów (wg reguł dziś V), GIS: VI Bronowice; potraktowano jako ten sam obiekt."
+   }
+  },
+  {
+   "ref": "streets:jagiellonska",
+   "decision": "kept",
+   "reason": "Etykieta oddziela nazwę części południowej od nadania całej ulicy, zgodnie z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "W 1881 r. nazwę oficjalnie nadano całej ulicy; rok nazwania samej części południowej nie jest podany."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jakuba",
+   "decision": "kept",
+   "reason": "Obie możliwości pochodzenia oddano zgodnie z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "W 1881 r. nazwę oficjalnie nadano całej dzisiejszej ulicy; wcześniej dotyczyła tylko nieistniejącego przedłużenia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jakuba_zachemskiego",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię i nazwisko, więc document jest właściwe; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę M. Nowotki na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_dekerta",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "M1 datuje nadanie obecnej nazwy na około 1920 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_dlugosza",
+   "decision": "kept",
+   "reason": "Etykieta nie myli poświadczenia z nadaniem; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1900,
+    "reason": "Rok nadania nieznany; w 1900 r. ulica nosiła już obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_gajocha",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię i nazwisko, biogram z W1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę Związku Młodzieży Polskiej na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_kaczary",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię i nazwisko, biogram z W1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Uchwała z 27 września 2000 r. nadała nazwę dawnemu odcinkowi ul. Brogi."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_kantego_andrusikiewicza",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie opisuje uchwałę z 2008 r. jako korektę skorowidza; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Rok nadania nieznany; skorowidz z 1966 r. notuje ulicę Andrusikiewicza (z błędnym imieniem Józef), a uchwała z 2008 r. to tylko korekta tego zapisu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_kasprowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "Ulicę wytyczono i nazwano w 1928 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_kilinskiego",
+   "decision": "fixed",
+   "reason": "Zdarzenie z 1912 r. nie jest nadaniem: M1 mówi, że ulica od początku nosiła obecną nazwę, a Rada Miejska ją zaakceptowała.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Audytor ma rację: typ zdarzenia z 1912 r. zmieniono na name_attested, a nagłówek na poświadczenie z końca XIX w."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1890,
+    "end": 1899,
+    "reason": "Rok nadania nieznany; ulica istniała i nosiła obecną nazwę już pod koniec XIX w., w 1912 r. Rada tylko ją zaakceptowała."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_kilinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Kiliński",
+       "birth": 1760,
+       "death": 1819,
+       "wiki": "W1",
+       "role": {
+        "pl": "warszawski rzemieślnik i radny, przywódca mieszczaństwa w czasie insurekcji warszawskiej",
+        "en": "Warsaw craftsman and city councillor, leader of the townspeople during the Warsaw insurrection",
+        "de": "Warschauer Handwerker und Stadtrat, Anführer der Bürgerschaft in der Warschauer Insurrektion"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JAN KILIŃSKI (1760-1819), rzemieślnik warszawski, radny miejski, przywódca mIeszczaństwa w czasie insurekcji warszawskiej."
+        },
+        {
+         "id": "W1",
+         "quote": "Jan Kiliński (ur. 1760 w Trzemesznie, zm. 28 stycznia 1819 w Warszawie) – pułkownik powstania kościuszkowskiego, uczestnik spisków powstańczych, należał do Rady Miasta Warszawy od roku 1791, pamiętnikarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN KILIŃSKI (1760-1819), rzemieślnik warszawski, radny miejski, przywódca mIeszczaństwa w czasie insurekcji warszawskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię Jana Kilińskiego (1760–1819), warszawskiego rzemieślnika i radnego, przywódcy mieszczaństwa w czasie insurekcji warszawskiej. Istniała już pod koniec XIX w., przed włączeniem Dębnik do Krakowa, i od początku nosiła obecną nazwę; Rada Miejska oficjalnie zaakceptowała ją w 1912 r. Później część ulicy zniesiono podczas budowy węzła drogowego przy moście Grunwaldzkim.",
+      "en": "The street is named after Jan Kiliński (1760–1819), a Warsaw craftsman and city councillor who led the townspeople during the Warsaw insurrection. It already existed at the end of the 19th century, before Dębniki was incorporated into Kraków, and bore its present name from the start; the city council officially approved the name in 1912. Part of the street was later removed during the construction of the road junction at the Grunwaldzki Bridge.",
+      "de": "Die Straße ist nach Jan Kiliński (1760–1819) benannt, einem Warschauer Handwerker und Stadtrat, der die Bürgerschaft in der Warschauer Insurrektion anführte. Sie bestand bereits Ende des 19. Jahrhunderts, vor der Eingemeindung von Dębniki nach Krakau, und trug von Anfang an den heutigen Namen; der Stadtrat bestätigte ihn 1912 offiziell. Später wurde ein Teil der Straße beim Bau des Verkehrsknotens an der Grunwaldzki-Brücke aufgehoben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica istniała już pod koniec XIX w., przed włączeniem Dębnik do Krakowa i nosiła od początku obecną nazwę."
+      },
+      {
+       "id": "M1",
+       "quote": "Została ona oficjalnie zaakceptowana przez Radę Miejską w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Dziś istnieje tylko część dawnej ulicy, resztę znIeSIono w latach siedemdziesiątych podczas budowy węzła drogowego przy moście Grunwaldzkim i ul. Monte Cassino."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN KILIŃSKI (1760-1819), rzemieślnik warszawski, radny miejski, przywódca mIeszczaństwa w czasie insurekcji warszawskiej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Jana Kilińskiego",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica istniała już pod koniec XIX w., przed włączeniem Dębnik do Krakowa i nosiła od początku obecną nazwę."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jana Kilińskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "zaakceptowana przez Radę Miejską w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Została ona oficjalnie zaakceptowana przez Radę Miejską w r. 1912 (DRK 1912)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jana Kilińskiego",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "w latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Dziś istnieje tylko część dawnej ulicy, resztę znIeSIono w latach siedemdziesiątych podczas budowy węzła drogowego przy moście Grunwaldzkim i ul. Monte Cassino."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia opisuje stan z 1995 r. Odsyłacz X1 kieruje do innego obiektu (aleja Słowackiego) i nie został użyty."
+   }
+  },
+  {
+   "ref": "streets:jana_kochanowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. nazwę zwyczajową (od Stachowskiego) zmieniono na obecną, oficjalną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_matejki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, także co do wcześniejszego użycia nieoficjalnego; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1882,
+    "reason": "W 1882 r. Rada Miejska oficjalnie nadała placowi obecną nazwę; zapis z 1878 r. dotyczy użycia nieoficjalnego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_palacha",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię i nazwisko, biogram z W1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę L. Swobody na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_pietrusinskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "W 1951 r. nazwę Harcerska zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_piwnika_ponurego",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imię, nazwisko i pseudonim, biogram z W1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę W. Buczyńskiego na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_sas_zubrzyckiego",
+   "decision": "kept",
+   "reason": "Etykieta odróżnia zmianę nazwy od korekty przebiegu; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę F. Zubrzyckiego na obecną; uchwała z 2001 r. to tylko korekta przebiegu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_sawickiego",
+   "decision": "fixed",
+   "reason": "Poprawiono nazwę urzędu (Najwyższy Trybunał Administracyjny, W2) oraz zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek ustawiono na okres 1950–1959 zgodnie z M1."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "W2 potwierdza nazwę „Najwyższy Trybunał Administracyjny”; poprawiono rolę i tekst PL, dodano cytat z W2."
+    },
+    {
+     "i": 2,
+     "result": "code",
+     "note": "Literówka OCR w tytule hasła jest poprawiana w kodzie, nie w etykiecie."
+    },
+    {
+     "i": 3,
+     "result": "fixed",
+     "note": "EN: “in the 1950s”; ujednolicono także DE („in den 1950er-Jahren“)."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1950,
+    "end": 1959,
+    "reason": "M1 podaje nadanie nazwy z dokładnością do lat pięćdziesiątych XX w."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_sawickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Sawicki",
+       "birth": 1859,
+       "death": 1940,
+       "wiki": null,
+       "role": {
+        "pl": "prawnik, prezes Sądu Najwyższego (1919–1922) i Najwyższego Trybunału Administracyjnego (1922–1928)",
+        "en": "lawyer, President of the Supreme Court (1919–1922) and of the Supreme Administrative Tribunal (1922–1928)",
+        "de": "Jurist, Präsident des Obersten Gerichts (1919–1922) und des Obersten Verwaltungstribunals (1922–1928)"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JAN SAWICKI (1859-1940), wybitny prawnik, w l. 1919-1922 prezes Sądu Najwyższego, a w l. 1922-1928 prezes Naczelnego Trybunału Administracyjnego."
+        },
+        {
+         "id": "W2",
+         "quote": "Jan Sawicki (1859–1940) – polski prawnik, prezes Najwyższego Trybunału Administracyjnego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN SAWICKI (1859-1940), wybitny prawnik, w l. 1919-1922 prezes Sądu Najwyższego, a w l. 1922-1928 prezes Naczelnego Trybunału Administracyjnego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Jana Sawickiego (1859–1940), wybitnego prawnika, prezesa Sądu Najwyższego w latach 1919–1922 i prezesa Najwyższego Trybunału Administracyjnego w latach 1922–1928. Ulicę wytyczono i nazwano w latach pięćdziesiątych XX w.",
+      "en": "The name refers to Jan Sawicki (1859–1940), an eminent lawyer who was President of the Supreme Court in 1919–1922 and President of the Supreme Administrative Tribunal in 1922–1928. The street was laid out and named in the 1950s.",
+      "de": "Der Name bezieht sich auf Jan Sawicki (1859–1940), einen angesehenen Juristen, der in den Jahren 1919–1922 Präsident des Obersten Gerichts und in den Jahren 1922–1928 Präsident des Obersten Verwaltungstribunals war. Die Straße wurde in den 1950er-Jahren angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach pięćdziesiątych XX w."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jana Sawickiego",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach pięćdziesiątych XX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jana Sawickiego",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach pięćdziesiątych XX w."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Strona W2 to tylko ujednoznacznienie; daty z monografii. M1 pisze „Naczelnego”, właściwa nazwa urzędu (Najwyższy Trybunał Administracyjny) według W2."
+   }
+  },
+  {
+   "ref": "streets:jana_sobieskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "Ulicę wytyczono w 1887 r., a nazwę otrzymała w 1890 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_tarnowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "W 1917 r. nazwę Andrzeja Potockiego zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_zamoyskiego",
+   "decision": "fixed",
+   "reason": "Nagłówek ustawiono na 1917 r., bo uchwała z 1994 r. zmieniła tylko pisownię; poprawiono też zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Audytor ma rację: nagłówek 1917. Zdarzenia z 1917 i 1994 r. pozostają; relacja aktu (renames na amends) leży poza etykietą, w danych aktu B1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Imię Zamoyskiego ulica nosi od 1917 r.; uchwała z 1994 r. poprawiła tylko pisownię Zamojskiego na Zamoyskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_zamoyskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Zamoyski",
+       "birth": 1542,
+       "death": 1605,
+       "wiki": "W1",
+       "role": {
+        "pl": "kanclerz i hetman wielki koronny",
+        "en": "Chancellor and Grand Crown Hetman",
+        "de": "Kanzler und Großkronhetman"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JAN ZAMOJSKI (1542-1605), wielki mąż stanu, kanclerz i hetman wielki koronny."
+        },
+        {
+         "id": "W1",
+         "quote": "Jan Sariusz Zamoyski (Jan Zamojski) herbu Jelita (ur. 19 marca 1542, zm. 3 czerwca 1605) – sekretarz królewski od 1565"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN ZAMOJSKI (1542-1605), wielki mąż stanu, kanclerz i hetman wielki koronny."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Jana Zamoyskiego (1542–1605), kanclerza i hetmana wielkiego koronnego. Ulicę wytyczono pod koniec XVIII w., przy zakładaniu miasta Podgórza, w miejscu średniowiecznej drogi w kierunku Skawiny i Tyńca; pierwotnie nosiła nazwę Krzemionki. Około 1890 r. przemianowano ją na ul. A. Mickiewicza, a w 1917 r., po włączeniu Podgórza do Krakowa, nadano jej imię Zamoyskiego. W latach sześćdziesiątych XX w. przedłużono ją o część ul. Łagiewnickiej. W 1994 r. zmieniono pisownię nazwy z „Zamojskiego” na „Zamoyskiego”.",
+      "en": "The name refers to Jan Zamoyski (1542–1605), Chancellor and Grand Crown Hetman. The street was laid out at the end of the 18th century, when the town of Podgórze was being founded, on the line of a medieval road towards Skawina and Tyniec; it was originally called Krzemionki. Around 1890 it was renamed ul. A. Mickiewicza, and in 1917, after Podgórze was incorporated into Kraków, it was named after Zamoyski. In the 1960s it was extended by part of ulica Łagiewnicka. In 1994 the spelling of the name was changed from “Zamojskiego” to “Zamoyskiego”.",
+      "de": "Der Name bezieht sich auf Jan Zamoyski (1542–1605), Kanzler und Großkronhetman. Die Straße wurde Ende des 18. Jahrhunderts bei der Gründung der Stadt Podgórze an der Stelle eines mittelalterlichen Weges in Richtung Skawina und Tyniec angelegt und hieß ursprünglich Krzemionki. Um 1890 wurde sie in ul. A. Mickiewicza umbenannt, und 1917, nach der Eingemeindung von Podgórze nach Krakau, wurde sie nach Zamoyski benannt. In den 1960er-Jahren wurde sie um einen Teil der ulica Łagiewnicka verlängert. 1994 wurde die Schreibweise des Namens von „Zamojskiego“ in „Zamoyskiego“ geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Istniejąca od średniowiecza, położona u stóp Krzemionek droga, która prowadziła w kierunku Skawiny i Tyńca. Gdy pod koniec XVIII w. zakładano miasto Podgórze, wytyczono w tym miejscu ulicę, noszącą pierwotnie właśnie nazwę ul. Krzemionki"
+      },
+      {
+       "id": "M1",
+       "quote": "około r. 1890 (data sprowadzenia do Krakowa zwłok A. Mickiewicza), przemianowano ją na ul. A. Mickiewicza (W 1900, P 1916), zaś po włączeniu Podgórza do Krakowa w r. 1917 (DRK 1917) otrzymała nazwę obecną"
+      },
+      {
+       "id": "M1",
+       "quote": "W latach sześćdziesiątych (W 1966) ulicę przedłużono o część dotychczasowej ul. Łagiewnickiej"
+      },
+      {
+       "id": "B1",
+       "quote": "„ul. Jana Zamojskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Jana Zamoyskiego”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jana Zamoyskiego",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Gdy pod koniec XVIII w. zakładano miasto Podgórze, wytyczono w tym miejscu ulicę, noszącą pierwotnie właśnie nazwę ul. Krzemionki"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Krzemionki",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Gdy pod koniec XVIII w. zakładano miasto Podgórze, wytyczono w tym miejscu ulicę, noszącą pierwotnie właśnie nazwę ul. Krzemionki"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "A. Mickiewicza",
+      "precision": "circa",
+      "start": 1890,
+      "end": null,
+      "original_label": "około r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "około r. 1890 (data sprowadzenia do Krakowa zwłok A. Mickiewicza), przemianowano ją na ul. A. Mickiewicza"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Jana Zamojskiego",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "po włączeniu Podgórza do Krakowa w r. 1917 (DRK 1917) otrzymała nazwę obecną"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jana Zamoyskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "W latach sześćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach sześćdziesiątych (W 1966) ulicę przedłużono o część dotychczasowej ul. Łagiewnickiej"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Jana Zamoyskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "Uchwała nr CXII/744/94 z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 23. „ul. Jana Zamojskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Jana Zamoyskiego”"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:jana_zygmunta_robla",
+   "decision": "kept",
+   "reason": "Akt podaje pełne imiona i nazwisko, biogram z W1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę T. Dąbala na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:janowa_wola",
+   "decision": "fixed",
+   "reason": "Poprawiono zapis dekady w EN i DE; treść zgodna z M1.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1929,
+    "reason": "Ulica powstała i dostała nazwę w latach dwudziestych XX w.; zapisy z XIV i XVI w. dotyczą osady w innym miejscu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:janowa_wola",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Osadę tę darował miastu Kazimierzowi jego założyciel, król Kazimierz Wielki, w r. 1370 (KmK I, 40) za instancją jej zasadźcy, komesa Jana (stąd druga nazwa)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w latach dwudziestych XX w. Nazwę przejęto od osady zwanej w XIV w. Czyżowa lub Janowa Wola; ta druga nazwa pochodzi od jej zasadźcy, komesa Jana. Osada leżała jednak w innym miejscu, pod Krzemionkami w okolicy Matecznego, a nadanie jej nazwy tej ulicy wynikło z nieporozumienia lub błędnej interpretacji źródeł historycznych. Pierwotną nazwę osady, Czyżowa, upamiętnia we właściwym miejscu ul. Czyżówka.",
+      "en": "The street came into being in the 1920s. Its name was taken from a settlement known in the 14th century as Czyżowa or Janowa Wola; the latter name comes from its locator (founding organiser), Comes Jan. The settlement, however, lay elsewhere, below Krzemionki near Mateczny, and giving its name to this street was the result of a misunderstanding or a misinterpretation of historical sources. The settlement’s original name, Czyżowa, is commemorated in the correct place by ulica Czyżówka.",
+      "de": "Die Straße entstand in den 1920er-Jahren. Ihr Name wurde von einer Siedlung übernommen, die im 14. Jahrhundert Czyżowa oder Janowa Wola hieß; der zweite Name geht auf ihren Lokator, den Comes Jan, zurück. Die Siedlung lag jedoch an anderer Stelle, unterhalb der Krzemionki in der Gegend von Mateczny, und die Übertragung ihres Namens auf diese Straße beruhte auf einem Missverständnis oder einer falschen Deutung historischer Quellen. An den ursprünglichen Namen der Siedlung, Czyżowa, erinnert am richtigen Ort die ulica Czyżówka."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej - a raczej nadanie nazwy ulicy, położonej w tej części Podgórza - polegało na nieporozumieniu bądź fałszywej interpretacji źródeł historycznych."
+      },
+      {
+       "id": "M1",
+       "quote": "Była to nazwa znajdującej się w innym miejscu osady, zwanej w XIV w. Czyżowa lub Janowa Wola"
+      },
+      {
+       "id": "M1",
+       "quote": "Osadę tę darował miastu Kazimierzowi jego założyciel, król Kazimierz Wielki, w r. 1370 (KmK I, 40) za instancją jej zasadźcy, komesa Jana (stąd druga nazwa)."
+      },
+      {
+       "id": "M1",
+       "quote": "Znajdowała się pod Krzemionkami w okolicy Matecznego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Janowa Wola",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Ulica powstała w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (por. DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Janowa Wola",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (por. DRK 1928). Nazwa jej - a raczej nadanie nazwy ulicy"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:janusza_korczaka",
+   "decision": "fixed",
+   "reason": "Poprawiono zapis dekady w EN i DE; treść zgodna z M1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1961,
+    "reason": "Do 1961 r. ulica nosiła nazwę Prądnicka Boczna, potem obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:janusza_korczaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Janusz Korczak",
+       "birth": 1878,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz, pedagog, pisarz; dyrektor Żydowskiego Domu Sierot w Warszawie",
+        "en": "physician, educator and writer; director of the Jewish orphanage in Warsaw",
+        "de": "Arzt, Pädagoge und Schriftsteller; Leiter des jüdischen Waisenhauses in Warschau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JANUSZ KORCZAK, właściwie Henryk Goldszmit (1878-1942), lekarz, pisarz, pedagog, długoletni dyrektor Żydowskiego Domu Sierot przy ul. Krochmalnej w Warszawie"
+        },
+        {
+         "id": "W1",
+         "quote": "polsko-żydowski lekarz, pedagog, pisarz, publicysta i działacz społeczny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JANUSZ KORCZAK, właściwie Henryk Goldszmit (1878-1942), lekarz, pisarz, pedagog"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach pięćdziesiątych XX w. i do 1961 r. nosiła nazwę Prądnicka Boczna. Nazwa odnosi się do Janusza Korczaka (1878–1942), właściwie Henryka Goldszmita, lekarza, pisarza i pedagoga, długoletniego dyrektora Żydowskiego Domu Sierot w Warszawie, który zginął wraz z wychowankami z rąk hitlerowców.",
+      "en": "The street was laid out in the 1950s and until 1961 was called Prądnicka Boczna. The name refers to Janusz Korczak (1878–1942), whose real name was Henryk Goldszmit, a physician, writer and educator and for many years director of the Jewish orphanage in Warsaw, who was killed by the Nazis together with the children in his care.",
+      "de": "Die Straße wurde in den 1950er-Jahren angelegt und trug bis 1961 den Namen Prądnicka Boczna. Der Name bezieht sich auf Janusz Korczak (1878–1942), eigentlich Henryk Goldszmit, einen Arzt, Schriftsteller und Pädagogen und langjährigen Leiter des jüdischen Waisenhauses in Warschau, der zusammen mit seinen Zöglingen von den Nationalsozialisten ermordet wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych naszego wieku ulica do r. 1961 nosiła nazwę ul. Prądnickiej Bocznej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Janusza Korczaka",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "Wytyczona w latach pięćdziesiątych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych naszego wieku ulica do r. 1961 nosiła nazwę ul. Prądnickiej Bocznej"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Prądnicka Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "Wytyczona w latach pięćdziesiątych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych naszego wieku ulica do r. 1961 nosiła nazwę ul. Prądnickiej Bocznej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Janusza Korczaka",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "do r. 1961",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach pięćdziesiątych naszego wieku ulica do r. 1961 nosiła nazwę ul. Prądnickiej Bocznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W podaje datę urodzenia 1878 lub 1879; przyjęto daty z monografii."
+   }
+  },
+  {
+   "ref": "streets:janusza_supniewskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1985,
+    "reason": "Do 1985 r. ulica nosiła nazwę Szoferska, potem obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

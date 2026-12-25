@@ -1,0 +1,580 @@
+{
+ "batch": "L010",
+ "items": [
+  {
+   "ref": "landmarks:park_kleparski",
+   "decision": "corrected",
+   "reason": "Nazwa jest przejrzysta (przymiotnik od Kleparza), więc etymologia „none” była błędna; uzupełniono etymologię name_only, rok uchwały i literal.",
+   "fixed": {
+    "ref": "landmarks:park_kleparski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kleparski”, pochodzącego od nazwy Kleparz. Parkowi nadano ją uchwałą z 2026 r.",
+      "en": "The name is formed from the adjective “kleparski”, derived from the place name Kleparz. It was given to the park by a resolution of 2026.",
+      "de": "Der Name ist vom Adjektiv „kleparski“ gebildet, das auf den Ortsnamen Kleparz zurückgeht. Er wurde dem Park durch einen Beschluss von 2026 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2026-06-10, § 1: Parkowi Miejskiemu stanowiącemu teren położony w Dzielnicy V Krowodrza, zlokalizowanemu pomiędzy ul. Prądnicką i ul. Kamienną oraz graniczącemu od południa z Fortem Kleparskim i od wschodu z pętlą tramwajową „Dworzec Towarowy”, zwanemu dalej Parkiem, nadaje się nazwę Park Kleparski."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kleparz",
+     "de": "Kleparz"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Kleparski",
+      "precision": "day",
+      "start": "2026-06-10",
+      "end": null,
+      "original_label": "2026-06-10",
+      "ev": {
+       "id": "B1",
+       "quote": "2026-06-10, § 1: Parkowi Miejskiemu stanowiącemu teren położony w Dzielnicy V Krowodrza, zlokalizowanemu pomiędzy ul. Prądnicką i ul. Kamienną oraz graniczącemu od południa z Fortem Kleparskim i od wschodu z pętlą tramwajową „Dworzec Towarowy”, zwanemu dalej Parkiem, nadaje się nazwę Park Kleparski."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 podaje też nazwy: Fort Kleparski, Park przy Forcie Kleparskim."
+   }
+  },
+  {
+   "ref": "landmarks:park_zaczarowana_dorozka",
+   "decision": "corrected",
+   "reason": "Dorożka z tytułu wiersza nie jest postacią, więc kind to „none”, nie „fictional”; w tekście brakowało roku nadania nazwy, a zwrot „według uzasadnienia” odsyłał do źródła.",
+   "fixed": {
+    "ref": "landmarks:park_zaczarowana_dorozka",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa Parku nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”, którego bohater „zaczarowany dorożkarz” Pan Jan Kaczara mieszkał w pobliżu obecnego Parku."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”. Jego bohater, „zaczarowany dorożkarz” Jan Kaczara, mieszkał w pobliżu obecnego parku. Nazwę w formie Park Zaczarowanej Dorożki nadano uchwałą z 2018 r.",
+      "en": "The name refers to Konstanty Ildefons Gałczyński’s poem “Zaczarowana dorożka” (“The Enchanted Cab”). Its hero, the “enchanted cabman” Jan Kaczara, lived near the present park. The name, in the form Park Zaczarowanej Dorożki, was given by a resolution of 2018.",
+      "de": "Der Name bezieht sich auf Konstanty Ildefons Gałczyńskis Gedicht „Zaczarowana dorożka“ („Die verzauberte Droschke“). Dessen Held, der „verzauberte Droschkenkutscher“ Jan Kaczara, wohnte in der Nähe des heutigen Parks. Der Name wurde in der Form Park Zaczarowanej Dorożki durch einen Beschluss von 2018 verliehen."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa Parku nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”, którego bohater „zaczarowany dorożkarz” Pan Jan Kaczara mieszkał w pobliżu obecnego Parku."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXV/3013/18 z dnia 2018-11-07, § 1: Nadaje się Parkowi Miejskiemu nazwę Park Zaczarowanej Dorożki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Enchanted Cab",
+     "de": "Verzauberte Droschke"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Zaczarowanej Dorożki",
+      "precision": "day",
+      "start": "2018-11-07",
+      "end": null,
+      "original_label": "2018-11-07",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXV/3013/18 z dnia 2018-11-07, § 1: Nadaje się Parkowi Miejskiemu nazwę Park Zaczarowanej Dorożki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:park_aleksandry",
+   "decision": "corrected",
+   "reason": "Nazwa czytelnie pochodzi od imienia Aleksandra, więc etymologia powinna być name_only, nie „none”; osoba pozostaje nieustalona, a dodano rok uchwały.",
+   "fixed": {
+    "ref": "landmarks:park_aleksandry",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od żeńskiego imienia Aleksandra; nie ustalono, do kogo się odnosi. Parkowi nadano ją uchwałą z 2025 r.",
+      "en": "The name is formed from the female given name Aleksandra; it has not been established whom it refers to. It was given to the park by a resolution of 2025.",
+      "de": "Der Name ist vom weiblichen Vornamen Aleksandra gebildet; auf wen er sich bezieht, ist nicht geklärt. Er wurde dem Park durch einen Beschluss von 2025 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2025-07-02, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XII Bieżanów-Prokocim w rejonie ul. Mieczysławy Ćwiklińskiej, ul. Aleksandry, ul. Podłęskiej, ul. Wielickiej, ul. Erazma Jerzmanowskiego, zwanemu dalej Parkiem, nadaje się nazwę Park Aleksandry."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Aleksandry",
+      "precision": "day",
+      "start": "2025-07-02",
+      "end": null,
+      "original_label": "2025-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "2025-07-02, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XII Bieżanów-Prokocim w rejonie ul. Mieczysławy Ćwiklińskiej, ul. Aleksandry, ul. Podłęskiej, ul. Wielickiej, ul. Erazma Jerzmanowskiego, zwanemu dalej Parkiem, nadaje się nazwę Park Aleksandry."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "J1 i W1 nie wyjaśniają pochodzenia nazwy; akt wymienia przy parku ul. Aleksandry, ale nie wskazuje jej jako źródła nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:park_macka_i_doroty",
+   "decision": "corrected",
+   "reason": "DE osłabiało „wybitnych” do „bekannte”, EN/DE nie oddawały formy nazwy z 2004 r., a drzewa i rola patronów nie miały cytatu w etymology.ev.",
+   "fixed": {
+    "ref": "landmarks:park_macka_i_doroty",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maciej Szumowski",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "redaktor Gazety Krakowskiej",
+        "en": "editor of the Gazeta Krakowska",
+        "de": "Redakteur der Gazeta Krakowska"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "16 października 2010 odsłonięto tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej."
+        }
+       ]
+      },
+      {
+       "name": "Dorota Terakowska",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "redaktorka Gazety Krakowskiej",
+        "en": "editor of the Gazeta Krakowska",
+        "de": "Redakteurin der Gazeta Krakowska"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "16 października 2010 odsłonięto tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B2",
+       "quote": "nadaje się nazwę Park Maćka i Doroty"
+      },
+      {
+       "id": "W1",
+       "quote": "patronami parku są Maciej Szumowski i Dorota Terakowska"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Patronami parku są Maciej Szumowski i Dorota Terakowska, wybitni redaktorzy „Gazety Krakowskiej”. W 2004 r. uchwałą nadano nazwę park im. Maćka i Doroty, a uchwałą z 2023 r. – Park Maćka i Doroty. Dla patronów zasadzono w parku dwa drzewa: jarzębinę dla Doroty i wiąz dla Maćka.",
+      "en": "The park is named after Maciej Szumowski and Dorota Terakowska, distinguished editors of the “Gazeta Krakowska”. A resolution of 2004 gave it the name park im. Maćka i Doroty, and a resolution of 2023 the name Park Maćka i Doroty. Two trees were planted in the park for its patrons: a rowan for Dorota and an elm for Maciek.",
+      "de": "Namensgeber des Parks sind Maciej Szumowski und Dorota Terakowska, herausragende Redakteure der „Gazeta Krakowska“. Durch einen Beschluss von 2004 erhielt er den Namen park im. Maćka i Doroty, durch einen Beschluss von 2023 den Namen Park Maćka i Doroty. Für die beiden wurden im Park zwei Bäume gepflanzt: eine Eberesche für Dorota und eine Ulme für Maciek."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Od 2004 nosi imię Maćka i Doroty – patronami parku są Maciej Szumowski i Dorota Terakowska dla których w parku zasadzono dwa drzewa – jarzębinę dla Doroty, wiąz dla Maćka."
+      },
+      {
+       "id": "W1",
+       "quote": "tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LII/502/04 z dnia 2004-06-30, § 1: 2. Nadaje się nazwę park im. Maćka i Doroty"
+      },
+      {
+       "id": "B2",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy X Swoszowice pomiędzy ul. Wichrową, ul. Borkowską, od południa graniczący z zabudową mieszkaniową usytuowaną przy ul. Jana Kulka i ul. Narvik, zwanemu dalej Parkiem, nadaje się nazwę Park Maćka i Doroty."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "park im. Maćka i Doroty",
+      "precision": "day",
+      "start": "2004-06-30",
+      "end": null,
+      "original_label": "2004-06-30",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LII/502/04 z dnia 2004-06-30, § 1: 2. Nadaje się nazwę park im. Maćka i Doroty"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Maćka i Doroty",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B2",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy X Swoszowice pomiędzy ul. Wichrową, ul. Borkowską, od południa graniczący z zabudową mieszkaniową usytuowaną przy ul. Jana Kulka i ul. Narvik, zwanemu dalej Parkiem, nadaje się nazwę Park Maćka i Doroty."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patroni wg W1 (park); daty urodzenia i śmierci nie występują w dowodach."
+   }
+  },
+  {
+   "ref": "landmarks:park_lesny_witkowice",
+   "decision": "corrected",
+   "reason": "Nazwa składa się z oczywistego przymiotnika „leśny” i nazwy Witkowice, więc etymologia „none” była błędna; uzupełniono name_only i literal.",
+   "fixed": {
+    "ref": "landmarks:park_lesny_witkowice",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „leśny” (dotyczący lasu) oraz nazwy miejscowej Witkowice.",
+      "en": "The name is formed from the adjective “leśny” (relating to a forest) and the place name Witkowice.",
+      "de": "Der Name besteht aus dem Adjektiv „leśny“ (den Wald betreffend) und dem Ortsnamen Witkowice."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Witkowice Forest Park",
+     "de": "Waldpark Witkowice"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak aktu nadania nazwy w pakiecie."
+   }
+  },
+  {
+   "ref": "landmarks:park_woznicow",
+   "decision": "accepted",
+   "reason": "Brak dowodów w pakiecie; name_only i kind collective poprawnie oddają słowo „woźnica”, bez twierdzeń o miejscu i bez dat ze starego opisu."
+  },
+  {
+   "ref": "landmarks:park_reduta",
+   "decision": "corrected",
+   "reason": "Pominięto kluczowe nadanie nazwy uchwałą z 2022-09-14 mimo jednoznacznego aktu B1; dodano zdarzenie act_adopted i rok w tekście.",
+   "fixed": {
+    "ref": "landmarks:park_reduta",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „reduta” (małe umocnienie polowe). Parkowi nadano ją uchwałą z 2022 r.",
+      "en": "The name is formed from the noun “reduta” (a small field fortification). It was given to the park by a resolution of 2022.",
+      "de": "Der Name wurde vom Substantiv „reduta“ (kleine Feldbefestigung) gebildet. Er wurde dem Park durch einen Beschluss von 2022 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy III Prądnik Czerwony, zamknięty od wschodu ul. Księdza Mikołaja Kuczkowskiego, od południa zabudową mieszkaniową przy ul. Reduta, od północy i zachodu doliną potoku Sudół Dominikański, zwanemu dalej Parkiem, nadaje się nazwę Park Reduta"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Redoubt",
+     "de": "Redoute"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Reduta",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy III Prądnik Czerwony, zamknięty od wschodu ul. Księdza Mikołaja Kuczkowskiego, od południa zabudową mieszkaniową przy ul. Reduta, od północy i zachodu doliną potoku Sudół Dominikański, zwanemu dalej Parkiem, nadaje się nazwę Park Reduta"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Cytat aktu ma 313 znaków (nieznacznie ponad 300), bo to najkrótszy ciągły fragment zawierający i datę, i nazwę."
+   }
+  },
+  {
+   "ref": "landmarks:park_szymborskiej_karmelicka",
+   "decision": "accepted",
+   "reason": "Pełne imię i nazwisko w nazwie i jeden kandydat W uzasadniają person/name_only; daty i rola zgodne z W1, hasło o ul. Karmelickiej słusznie odrzucone."
+  },
+  {
+   "ref": "landmarks:park_dabie",
+   "decision": "corrected",
+   "reason": "Nazwa przejrzyście pochodzi od nazwy miejscowej Dąbie, więc etymologia „none” była błędna; uzupełniono name_only i literal.",
+   "fixed": {
+    "ref": "landmarks:park_dabie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa pochodzi od nazwy miejscowej Dąbie.",
+      "en": "The name comes from the place name Dąbie.",
+      "de": "Der Name geht auf den Ortsnamen Dąbie zurück."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Dąbie",
+     "de": "Dąbie"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak aktu nadania nazwy w pakiecie; W1 opisuje tylko położenie i wyposażenie parku."
+   }
+  },
+  {
+   "ref": "landmarks:park_linearny_grzegorzki",
+   "decision": "accepted",
+   "reason": "Brak dowodów w pakiecie; objaśnienie z brzmienia (kolejowy + Grzegórzki, zgodnie z dzielnicą GIS) jest poprawne i nie zawiera twierdzeń ze starego opisu."
+  },
+  {
+   "ref": "landmarks:blonia_krakowskie",
+   "decision": "corrected",
+   "reason": "DE „gewöhnliche Bezeichnung” błędnie oddawało „nazwę zwyczajową”, a „städtische Viehweide” pastwisko gminne; pominięcie słowa „park” dotyczy w J1 rejestru zabytków, nie uchwały, a patronat „none” ma podstawę w dokumencie.",
+   "fixed": {
+    "ref": "landmarks:blonia_krakowskie",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa Błonia Krakowskie od wielu lat funkcjonowała jako zwyczajowa i pod nią, bez słowa „park”, obiekt wpisano do rejestru zabytków. Uchwałą z 2023 r. nadano ją parkowi miejskiemu. Błonia to rozległa łąka, dawniej pastwisko gminne.",
+      "en": "The name Błonia Krakowskie had been in customary use for many years, and the site was entered in the register of monuments under it, without the word “park”. A resolution of 2023 gave the name to the municipal park. The Błonia are an extensive meadow, formerly a communal pasture.",
+      "de": "Der Name Błonia Krakowskie war seit vielen Jahren gebräuchlich, und unter ihm wurde das Gelände, ohne das Wort „Park“, in das Denkmalregister eingetragen. Durch einen Beschluss von 2023 wurde er dem städtischen Park verliehen. Die Błonia sind eine weitläufige Wiese, früher eine Gemeindeweide."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa Błonia Krakowskie już od wielu lat funkcjonuje w języku jako nazwa zwyczajowa."
+      },
+      {
+       "id": "J1",
+       "quote": "w obowiązującym rejestrze zabytków Miasta Krakowa obiekt ten wpisany został właśnie pod nazwą Błonia Krakowskie, z pominięciem słowa"
+      },
+      {
+       "id": "B1",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy VII Zwierzyniec, zamknięty pomiędzy Aleją 3 Maja, Aleją Marszałka Ferdynanda Focha i ul. Piastowską, zwanemu dalej Błoniami, nadaje się nazwę Błonia Krakowskie."
+      },
+      {
+       "id": "W1",
+       "quote": "w postaci rozległej łąki (dawniej pastwisko gminne)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Meadows",
+     "de": "Wiesen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Błonia Krakowskie",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy VII Zwierzyniec, zamknięty pomiędzy Aleją 3 Maja, Aleją Marszałka Ferdynanda Focha i ul. Piastowską, zwanemu dalej Błoniami, nadaje się nazwę Błonia Krakowskie."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:las_wolski",
+   "decision": "corrected",
+   "reason": "Przy name_only tekst zawierał twierdzenie o położeniu bez cytatu; zostawiono samo pochodzenie nazwy, dodano literal i kategorię zgodną z nazwą odmiejscową.",
+   "fixed": {
+    "ref": "landmarks:las_wolski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „wolski”, pochodzącego od nazwy Wola (Wola Justowska).",
+      "en": "The name is formed from the adjective “wolski”, derived from the place name Wola (Wola Justowska).",
+      "de": "Der Name ist vom Adjektiv „wolski“ gebildet, das auf den Ortsnamen Wola (Wola Justowska) zurückgeht."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "obszar leśny w zachodniej części Krakowa, w większości na terenie Woli Justowskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wola",
+     "de": "Wola"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak aktu nadania nazwy w pakiecie; wzmianka W1 o zakupie lasu w 1917 r. nie jest zdarzeniem nazewniczym."
+   }
+  },
+  {
+   "ref": "landmarks:las_borkowski",
+   "decision": "corrected",
+   "reason": "Przymiotnik „borkowski” czytelnie pochodzi od nazwy Borek (las leży w dzielnicy Łagiewniki-Borek Fałęcki), więc „unknown/none” było błędne.",
+   "fixed": {
+    "ref": "landmarks:las_borkowski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „borkowski”, pochodzącego od nazwy Borek (Borek Fałęcki).",
+      "en": "The name is formed from the adjective “borkowski”, derived from the place name Borek (Borek Fałęcki).",
+      "de": "Der Name ist vom Adjektiv „borkowski“ gebildet, das auf den Ortsnamen Borek (Borek Fałęcki) zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Borek",
+     "de": "Borek"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak dowodów w pakiecie; odczytano z brzmienia nazwy i dzielnicy GIS (Łagiewniki-Borek Fałęcki)."
+   }
+  },
+  {
+   "ref": "landmarks:skwer_praw_kobiet",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tego skweru, zdarzenie i data poprawne, a wyrażenie „prawa kobiet” objaśniono bez dodatków ze starego opisu."
+  },
+  {
+   "ref": "landmarks:skwer_konika_zwierzynieckiego",
+   "decision": "corrected",
+   "reason": "„Konik zwierzyniecki” to słownikowe określenie Lajkonika, więc nazwa nie jest nieustalona; uzupełniono name_only, literal, kategorię i rok uchwały.",
+   "fixed": {
+    "ref": "landmarks:skwer_konika_zwierzynieckiego",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do konika zwierzynieckiego, czyli Lajkonika. Skwerowi nadano ją uchwałą z 2013 r.",
+      "en": "The name refers to the “konik zwierzyniecki” (little horse of Zwierzyniec), that is, the Lajkonik. It was given to the square by a resolution of 2013.",
+      "de": "Der Name bezieht sich auf den „konik zwierzyniecki“ (Pferdchen von Zwierzyniec), also den Lajkonik. Er wurde der Grünanlage durch einen Beschluss von 2013 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXI/1040/13 z dnia 2013-04-10, § 1: Nadaje się następujące nazwy: 4. Skwer Konika Zwierzynieckiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Little Horse of Zwierzyniec",
+     "de": "Pferdchen von Zwierzyniec"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Skwer Konika Zwierzynieckiego",
+      "precision": "day",
+      "start": "2013-04-10",
+      "end": null,
+      "original_label": "2013-04-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXI/1040/13 z dnia 2013-04-10, § 1: Nadaje się następujące nazwy: 4. Skwer Konika Zwierzynieckiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje motywacji; odczytano z brzmienia nazwy."
+   }
+  }
+ ]
+}

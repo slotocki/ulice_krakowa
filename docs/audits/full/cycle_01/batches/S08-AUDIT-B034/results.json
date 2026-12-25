@@ -1,0 +1,704 @@
+{
+ "batch": "S08-AUDIT-B034",
+ "objects": [
+  {
+   "ref": "streets:orna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do znaczenia przymiotnika „orna”, a EN „arable” i DE „ackerbaulich nutzbar” je oddają."
+  },
+  {
+   "ref": "streets:orszanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, § 2 pkt 47) potwierdza zmianę z „W. Kolskiego” na Orszańską; tekst nie wiąże nazwy z bitwą z W1, a Orsha/Orscha są poprawnymi egzonimami."
+  },
+  {
+   "ref": "streets:orzechowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „orzech” (drzewo lub owoc) jest odczytaniem słowa, obie wersje obcojęzyczne podają oba znaczenia."
+  },
+  {
+   "ref": "streets:orla_bialego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, § 1 pkt 18) nadaje nazwę w Dzielnicy XV zgodnie z położeniem; objaśnienie Orła Białego jako godła RP zgadza się z W1."
+  },
+  {
+   "ref": "streets:osiedle",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 i X2 dotyczą Osiedla Oficerskiego i Legionowego, słusznie odrzucone; pozostaje samo znaczenie rzeczownika „osiedle”."
+  },
+  {
+   "ref": "streets:osiedlowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie przymiotnika „osiedlowy” od „osiedle” poprawne, EN „housing estate” i DE „Siedlung” trafne."
+  },
+  {
+   "ref": "streets:osikowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „osika” objaśniona jako drzewo liściaste, EN aspen i DE Espe są właściwymi nazwami gatunku."
+  },
+  {
+   "ref": "streets:oskara_kolberga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i W1: wytyczenie ok. 1933, nazwa 1937, związek z Krakowem od 1871 zgodne; błędne jest „ok.” przy roku śmierci na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1814 – ok. 1890”, choć rok śmierci jest pewny, a tekst etymologii obok podaje „(1814–1890)”. Fałszywa niepewność powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę słowa „czerwca” przed „1890”.",
+     "evidence": "M1: „OSKAR KOLBERG (1814-1890), etnograf i kompozytor.”; W1: „zm. 3 czerwca 1890 w Krakowie”",
+     "fix": "death_circa = false; karta PL, EN i DE: „1814 – 1890”. W kodzie wymagać granicy słowa: „\\b(ok\\.|około|ca\\.?|…)”. Błąd jest systemowy (daty po „marca”, „czerwca”, „lipca” itd.)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ostatnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie „krańcowa, najdalsza” to znaczenie słowa, bez twierdzeń o położeniu ulicy."
+  },
+  {
+   "ref": "streets:ostrow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; znaczenie „ostrów” jako wyspy lub wyniesienia wśród wód poprawne i tak samo oddane w EN i DE."
+  },
+  {
+   "ref": "streets:ostrowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana jako zdrobnienie od „ostrów”, literal „Little islet” / „Kleine Insel” zgodne z tekstem."
+  },
+  {
+   "ref": "streets:owocowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „owocowy” jest samym odczytaniem słowa, literal Fruit/Obst poprawny."
+  },
+  {
+   "ref": "streets:owsiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „owsiany” (owies) poprawne, literal Oat/Hafer trafny."
+  },
+  {
+   "ref": "streets:oswiecimska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst wskazuje tylko miasto Oświęcim, bez domysłów o motywacji, a EN i DE zachowują polską nazwę miasta."
+  },
+  {
+   "ref": "streets:pachonskiego_boczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 „Boczna” dotyczy Zakrzówka i słusznie go nie użyto; dowody partii nie podają imienia Pachońskiego, więc jawna niewiadoma jest prawidłowa."
+  },
+  {
+   "ref": "streets:pajecza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „pajęczy” (pająki) to odczytanie słowa, literal Spider/Spinnen poprawny."
+  },
+  {
+   "ref": "streets:pala_telekiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1, J1 i W1: lata 1879–1941, dwukrotny premier, geograf, decyzja o pomocy z początku lipca 1920 i akt z 25.04.2018 są zgodne."
+  },
+  {
+   "ref": "streets:palmowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „palmowy” poprawne, tłumaczenia mówią o palmie jako drzewie."
+  },
+  {
+   "ref": "streets:pamietna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „pamiętny” objaśniony jako godny zapamiętania, EN memorable i DE denkwürdig to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:pana_cogito",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (28.03.2001) nadaje nazwę w Dzielnicy III, W1 potwierdza postać z wierszy Herberta; oba źródła są wymienione w panelu."
+  },
+  {
+   "ref": "streets:pana_tadeusza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Autor i rok 1834 zgodne z W1, a W2 (ujednoznacznienie) słusznie pominięte; panel nie wymienia jednak źródła tych danych.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje fakty z Wikipedii („Nazwa utworzona od tytułu poematu Adama Mickiewicza „Pan Tadeusz”, wydanego w 1834 r.”), ale panel nie ma żadnej sekcji źródeł. Przy ul. Pana Cogito analogiczny artykuł jest wymieniony.",
+     "evidence": "W1: „poemat epicki Adama Mickiewicza wydany w dwóch tomach w 1834 w Paryżu”",
+     "fix": "Dodać do źródeł „Wikipedia: Pan Tadeusz” (etymology.ev: W1, cytat „Pan Tadeusz, czyli ostatni zajazd na Litwie – poemat epicki Adama Mickiewicza wydany w dwóch tomach w 1834 w Paryżu”). Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:panienskich_skal",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Opis wapiennych skał w Lesie Wolskim i rezerwatu zgodny z W1, związek z aleją podany tylko jako odczytanie nazwy; brakuje wskazania użytego źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje fakty z Wikipedii („wapiennych skał w Lesie Wolskim w zachodniej części Krakowa, objętych rezerwatem przyrody”), ale panel nie wymienia żadnego źródła.",
+     "evidence": "W1: „Znajduje się w zachodniej części Krakowa, w północnej części Pasma Sowińca na terenie Lasu Wolskiego”; „malowniczymi, występującymi na powierzchni skałami wapiennymi”",
+     "fix": "Dodać do źródeł „Wikipedia: Rezerwat przyrody Panieńskie Skały” (etymology.ev: W1). Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:papierni_pradnickich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Cel nazwy i związek Prądnika z papiernictwem „od późnego średniowiecza i początków renesansu” zgodne z J1, data 11.01.2023 z B1."
+  },
+  {
+   "ref": "streets:papiernicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje tylko Prądnik Biały i nie został użyty; tekst poprzestaje na znaczeniu słowa „papierniczy”."
+  },
+  {
+   "ref": "streets:trakt_papieski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 i J1: przedłużenie ul. Śliwiaka, Pola Miłosierdzia, trzy nazwy z gminy Wieliczka i data 29.06.2016 zgodne; literówkę „Takt” słusznie poprawiono."
+  },
+  {
+   "ref": "streets:paproci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „paproć” jako roślina zarodnikowa, EN fern i DE Farn/Sporenpflanze poprawne."
+  },
+  {
+   "ref": "streets:parafialna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1996, § 3 pkt 14) nadaje nazwę w Dzielnicy X; tekst nie wskazuje konkretnej parafii, a stopień name_only jest uczciwy."
+  },
+  {
+   "ref": "streets:parkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1: park Bednarskiego 1896, przebudowa 1849–1855, Wolska do 1917 i włączenie odcinka Czyżówki w 1995 zgodne; X1 słusznie odrzucony."
+  },
+  {
+   "ref": "streets:partyzantow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 ogólnie opisuje ruch oporu i nie wskazuje, których partyzantów dotyczy nazwa; tekst słusznie objaśnia tylko rzeczownik."
+  },
+  {
+   "ref": "streets:pasieczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „pasieka” poprawne, EN apiary i DE Bienenstand oddają miejsce trzymania pszczół."
+  },
+  {
+   "ref": "streets:pastelowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, § 4 pkt 2) potwierdza zmianę z Pastwiska na Pastelową, lecz nie mówi nic o pochodzeniu nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zawyżony stopień wiedzy: panel mówi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a wyjaśnienie „Nazwa utworzona od przymiotnika „pastelowy” (jasny, delikatny w barwie)” jest samym odczytaniem słowa. Uchwała potwierdza nadanie nazwy, nie jej pochodzenie. Identycznie udokumentowana ul. Parafialna w tej partii ma name_only.",
+     "evidence": "B1: „ul. Pastwisko - położonej w Dzielnicy VIII, na ul. Pastelową” (brak motywacji)",
+     "fix": "Zmienić stopień wiedzy na name_only („Odczytane z nazwy”): etymology.basis = \"name_only\". Teksty PL, EN i DE bez zmian, uchwała pozostaje w źródłach i w dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pasternik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje trasę, nie nazwę; tekst podaje wyłącznie znaczenie dawnego rzeczownika „pasternik”, zgodnie z oznaczeniem name_only."
+  },
+  {
+   "ref": "streets:pasterska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, § 3 pkt 16) potwierdza nadanie i przebieg od zbiegu Skoczylasa i Jasełkowej, lecz nie podaje pochodzenia; X1 słusznie odrzucony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zawyżony stopień wiedzy: panel mówi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a wyjaśnienie „Nazwa utworzona od przymiotnika „pasterski”” jest samym odczytaniem słowa. Uchwała potwierdza nadanie nazwy, nie jej pochodzenie. Identycznie udokumentowana ul. Parafialna w tej partii ma name_only.",
+     "evidence": "B1: „ul. Pasterska - położonej w Dzielnicy XVII, biegnącej od zbiegu ul. Władysława Skoczylasa i ul. Jasełkowa” (brak motywacji)",
+     "fix": "Zmienić stopień wiedzy na name_only („Odczytane z nazwy”): etymology.basis = \"name_only\". Teksty PL, EN i DE bez zmian, uchwała pozostaje w źródłach i w dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:paulinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: powstanie w 2. poł. XIX w., plan 1887, wspólna nazwa Miedzuch, Meiselsa 1912 i Paulińska 1917 od klasztoru na Skałce są zgodne."
+  },
+  {
+   "ref": "streets:pawia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst zgodny z M1 (1744 bezimienna, 1836 przecznica Mogilska, 1878 Pawia, 1880 Zacisze, motyw nieznany) i B1; nagłówek panelu przypisuje jednak nazwie zły rok.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu ulicy Pawiej „Nazwa poświadczona w 1836 r.” jest fałszywy: w 1836 r. poświadczono określenie „przecznica Mogilska”, a nazwę Pawia dopiero w 1878 r. Nagłówek przeczy też tekstowi etymologii. Program bierze najwcześniejsze poświadczenie dowolnej nazwy.",
+     "evidence": "M1: „na P 1836 określona została jako przecznica Mogilska”; „Dzisiejsza nazwa pojawia się po raz pierwszy na P 1878.”",
+     "fix": "earliest_attestation_year = 1878; nagłówek: PL „Nazwa poświadczona w 1878 r.”, EN „Name attested in 1878”, DE „Name 1878 belegt” (lub istniejący szablon z rokiem 1878). W release_projection.py liczyć tylko poświadczenia, których etykieta odpowiada obecnej nazwie. Oś dziejów bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pawla_jasienicy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (16.07.1997) podaje pełną nazwę, a W1 potwierdza Leona Lecha Beynara, lata 1909–1970 i tytuły esejów."
+  },
+  {
+   "ref": "streets:pawla_wlodkowica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: tekst wiernie podaje „między 1370 a 1373” i „po 9 października 1435”, natomiast karta patrona gubi zastrzeżenie przy śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „zm. 1435” jako pewny rok, choć źródło zna tylko datę graniczną; tekst obok mówi „zm. po 9 października 1435”.",
+     "evidence": "W1: „ur. pomiędzy 1370 a 1373 w Brudzeniu Dużym, zm. po 9 października 1435 r. w Krakowie”",
+     "fix": "Na karcie: PL „ur. między 1370 a 1373, zm. po 9 października 1435”, EN „born between 1370 and 1373, died after 9 October 1435”, DE „geb. zwischen 1370 und 1373, gest. nach dem 9. Oktober 1435”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pawla_z_krosna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.2004) podaje pełną nazwę, a W1 potwierdza ur. ok. 1470–1474, śmierć w 1517 i rolę; „ok. 1470” na karcie zachowuje niepewność."
+  },
+  {
+   "ref": "streets:panska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "M1 dotyczy nieistniejącej ulicy na Garbarach i słusznie go nie użyto; tekst daje samo znaczenie „pański”, a usterka dotyczy zapisu literalu DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Dosłowne znaczenie DE „herrschaftlich” zapisano małą literą, choć pozostałe przymiotniki w tej partii mają wielką („Sandig”, „Denkwürdig”).",
+     "evidence": "literal={\"de\": \"herrschaftlich\", \"en\": \"Lordly\"}",
+     "fix": "literal: EN „Lordly”, DE „Herrschaftlich”; tekst PL bez zmian (pole literal nie ma wersji PL)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pejzazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.1999, § 1 pkt 2) potwierdza nadanie nazwy ulicy bezimiennej w Dzielnicy IV, lecz nie wyjaśnia jej pochodzenia.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zawyżony stopień wiedzy: panel mówi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a wyjaśnienie „Nazwa utworzona od przymiotnika „pejzażowy”” jest samym odczytaniem słowa. Uchwała potwierdza nadanie nazwy, nie jej pochodzenie. Identycznie udokumentowana ul. Parafialna w tej partii ma name_only.",
+     "evidence": "B1: „ul. Pejzażowa /wg PESEL ul. Pejzażowa/ - położonej w Dzielnicy IV, przecznicy z ul. Na Polach” (brak motywacji)",
+     "fix": "Zmienić stopień wiedzy na name_only („Odczytane z nazwy”): etymology.basis = \"name_only\". Teksty PL, EN i DE bez zmian, uchwała pozostaje w źródłach i w dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:perkuna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów w pakiecie; tekst tylko identyfikuje Perkuna jako bałtyckiego boga piorunów, bez twierdzeń o nadaniu, a EN i DE podają formę Perkūnas."
+  },
+  {
+   "ref": "streets:perlowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.2002) dotyczy bezimiennej ulicy w Dzielnicy X, a M1 ulicy na Dąbiu z ok. 1965 r., więc odrzucenie M1 jest zasadne; akt nie podaje pochodzenia nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zawyżony stopień wiedzy: panel mówi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a wyjaśnienie „Nazwa utworzona od przymiotnika „perłowy”” jest samym odczytaniem słowa. Uchwała potwierdza nadanie nazwy, nie jej pochodzenie. Identycznie udokumentowana ul. Parafialna w tej partii ma name_only.",
+     "evidence": "B1: „ul. Perłowa /wg PESEL ul. Perłowa/ - położonej w Dzielnicy X, przecznicy z ul. Moczydło” (brak motywacji); M1 odrzucono jako inny obiekt",
+     "fix": "Zmienić stopień wiedzy na name_only („Odczytane z nazwy”): etymology.basis = \"name_only\". Teksty PL, EN i DE bez zmian, uchwała pozostaje w źródłach i w dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:piaskowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 dotyczy dawnej nazwy Karmelickiej i słusznie go nie użyto; pozostaje znaczenie przymiotnika „piaskowy”."
+  },
+  {
+   "ref": "streets:piasta_kolodzieja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza legendarnego protoplastę Piastów i męża Rzepichy; brak dat i oznaczenie „prawdopodobny patron” są uczciwe."
+  },
+  {
+   "ref": "streets:piastowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: wytyczenie 1855–1870 jako część drogi rokadowej, nazwa w 1912 i zastrzeżenie „prawdopodobnie” o analogii do Jagiellońskiej zachowane."
+  },
+  {
+   "ref": "streets:piastowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (9.07.2026) i J1 potwierdzają położenie ronda, wniosek mieszkańca i wcześniejsze użycie potoczne; odniesienia do dynastii Piastów nie potwierdza żaden z nich.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel łączy „Potwierdzone w źródle” z oznaczeniem „Upamiętnienie rodziny”, choć związek z dynastią Piastów wynika tylko z brzmienia nazwy, co przyznaje nota recenzenta („odniesienie do Piastów wynika tylko z jej brzmienia”). Dokument potwierdza jedynie potoczne używanie i nadanie nazwy.",
+     "evidence": "J1: „Potocznie używana nazwa „Rondo Piastowskie\" od lat funkcjonuje w świadomości lokalnej społeczności Mistrzejowic.”",
+     "fix": "Zmienić stopień wiedzy na name_only (etymology.basis = \"name_only\"). Teksty PL, EN i DE bez zmian; uchwała i uzasadnienie pozostają w źródłach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:piaszczysta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „piaszczysty” jako zawierający dużo piasku, EN sandy i DE sandig poprawne."
+  },
+  {
+   "ref": "streets:piekarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: lokacja 1335, połączenie rynku z Bramą Skawińską, zapisy 1550, 1579, 1599 i 1632 zgodne; 1550 to łacińska forma tej samej nazwy, więc nagłówek jest zasadny."
+  },
+  {
+   "ref": "streets:piekarza_ochwata",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z pełnym J1: Władysław Ochwat (1909–1988), piekarz, wójt do 1941 i nieformalny przywódca; położenie ronda i data 20.03.2024 zgodne z B1."
+  },
+  {
+   "ref": "streets:pielegniarek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: ok. 1934, Prądnicka Boczna I, zmiana w 1951, sąsiedztwo szpitala Narutowicza i wzór nazw odzawodowych zgodne; żywą paginę z OCR pominięto."
+  }
+ ]
+}

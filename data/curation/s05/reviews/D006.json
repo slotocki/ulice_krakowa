@@ -1,0 +1,528 @@
+{
+ "batch": "D006",
+ "items": [
+  {
+   "ref": "streets:bialoruska",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia z 2001 r. nie obejmował nazwy ulicy, więc nie wiązał korekty przebiegu z ul. Białoruską; rozszerzono go do pozycji 2/ aktu.",
+   "fixed": {
+    "ref": "streets:bialoruska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Białorusi, państwa w Europie Wschodniej; forma nazwy to przymiotnik „białoruska”.",
+      "en": "The name refers to Belarus, a country in Eastern Europe; the name is the adjective “białoruska”.",
+      "de": "Der Name bezieht sich auf Belarus, einen Staat in Osteuropa; der Name ist das Adjektiv „Białoruska“."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Belarusian",
+     "de": "Belarussisch"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Białoruska",
+      "precision": "day",
+      "start": "2001-03-28",
+      "end": null,
+      "original_label": "2001-03-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 1. korekty przebiegu niżej wymienionych ulic, ustalając, zgodnie z aktualnie istniejącą sytuacją w terenie, ciąg komunikacyjny: 2/ ul. Białoruskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "B1 koryguje przebieg istniejącej ulicy i nie dowodzi nadania nazwy. Hasło W dotyczy państwa, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:biesiadna",
+   "decision": "accepted",
+   "reason": "Akt z 1997 r. dotyczy tej ulicy (Dzielnica VIII, przecznica Kobierzyńskiej), a etymologia słownikowa jest oczywista i bez dopisków."
+  },
+  {
+   "ref": "streets:billewiczow",
+   "decision": "corrected",
+   "reason": "Pominięto rozbieżność dzielnic (akt VIII, GIS X), choć geometria przy ul. Kamienieckiej i Anusi potwierdza akt; akt podaje samą nazwę bez motywu, więc podstawą patronatu jest name_only, a nie document.",
+   "fixed": {
+    "ref": "streets:billewiczow",
+    "category": "person",
+    "patronage": {
+     "kind": "family",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 6/ ul. Billewiczów"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwiska Billewicz; odnosi się do rodu Billewiczów.",
+      "en": "The name is formed from the surname Billewicz and refers to the Billewicz family.",
+      "de": "Der Name ist vom Familiennamen Billewicz abgeleitet und bezieht sich auf die Familie Billewicz."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Billewiczów",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 6/ ul. Billewiczów"
+      }
+     }
+    ],
+    "flags": [
+     "gis_district_mismatch"
+    ],
+    "note": "Akt podaje Dzielnicę VIII, a dane GIS X Swoszowice, ale geometria ulicy leży w granicach Dzielnicy VIII i styka się z ul. Kamieniecką oraz ul. Anusi, zgodnie z opisem w akcie. Akt nie podaje motywu nazwy; związek z „Potopem” (W1) nie jest potwierdzony dowodem."
+   }
+  },
+  {
+   "ref": "streets:biskupa_albina_malysiaka",
+   "decision": "accepted",
+   "reason": "Akt z 2013 r. i położenie przy ul. Komuny Paryskiej są zgodne, a daty życia i funkcja biskupa pomocniczego wynikają z W1."
+  },
+  {
+   "ref": "streets:biskupa_filipa_padniewskiego",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. dotyczy tej ulicy (przecznica Tomickiego), a daty 1510–1572 i urzędy są w cytacie W1."
+  },
+  {
+   "ref": "streets:biskupa_franciszka_hodura",
+   "decision": "corrected",
+   "reason": "Tekst DE pomijał, na jaką nazwę zmieniono ulicę Czarną, a EN zastępował ją ogólnikiem; uzupełniono zgodnie z PL i B1.",
+   "fixed": {
+    "ref": "streets:biskupa_franciszka_hodura",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Hodur",
+       "birth": 1866,
+       "death": 1953,
+       "wiki": "W1",
+       "role": {
+        "pl": "organizator i pierwszy biskup Polskiego Narodowego Kościoła Katolickiego",
+        "en": "organiser and first bishop of the Polish National Catholic Church",
+        "de": "Organisator und erster Bischof der Polnisch-Nationalkatholischen Kirche"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Franciszek Hodur (ur. 1 kwietnia 1866 (według aktu chrztu) lub 2 kwietnia 1866 w Żarkach, zm. 16 lutego 1953 w Scranton) – organizator i pierwszy biskup Polskiego Narodowego Kościoła Katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 3: Zmienia się nazwy następujących ulic: 4/ ul. Czarna na ul. bpa Franciszka Hodura."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nazwana od biskupa Franciszka Hodura (1866–1953), organizatora i pierwszego biskupa Polskiego Narodowego Kościoła Katolickiego. Uchwałą Rady Miasta z 14 grudnia 1993 r. ulicę Czarną przemianowano na ulicę Biskupa Franciszka Hodura.",
+      "en": "The street is named after Bishop Franciszek Hodur (1866–1953), organiser and first bishop of the Polish National Catholic Church. A city council resolution of 14 December 1993 renamed ulica Czarna to ulica Biskupa Franciszka Hodura.",
+      "de": "Die Straße ist nach Bischof Franciszek Hodur (1866–1953) benannt, dem Organisator und ersten Bischof der Polnisch-Nationalkatholischen Kirche. Durch Beschluss des Stadtrats vom 14. Dezember 1993 wurde die ulica Czarna in ulica Biskupa Franciszka Hodura umbenannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 3: Zmienia się nazwy następujących ulic: 4/ ul. Czarna na ul. bpa Franciszka Hodura."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Biskupa Franciszka Hodura",
+      "precision": "day",
+      "start": "1993-12-14",
+      "end": null,
+      "original_label": "1993-12-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 3: Zmienia się nazwy następujących ulic: 4/ ul. Czarna na ul. bpa Franciszka Hodura."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Biskupa Franciszka Hodura",
+      "precision": "day",
+      "start": "1993-12-14",
+      "end": null,
+      "original_label": "1993-12-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIX/650/93 z dnia 1993-12-14, § 3: Zmienia się nazwy następujących ulic: 4/ ul. Czarna na ul. bpa Franciszka Hodura."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmienia nazwę dotychczasowej ulicy Czarnej; nie podaje położenia, więc zgodności z GIS nie da się sprawdzić."
+   }
+  },
+  {
+   "ref": "streets:biskupa_jana_dantyszka",
+   "decision": "accepted",
+   "reason": "Akt z 2015 r. dotyczy tej ulicy (Mistrzejowice, przecznica Wawelskiej), a daty życia i role patrona wynikają z W1."
+  },
+  {
+   "ref": "streets:biskupa_jozefa_gawliny",
+   "decision": "accepted",
+   "reason": "Akt z 1995 r. i przebieg między ul. Olszyny-Wilczyńskiego a Kukiela są zgodne, a daty i funkcje patrona są w cytacie W1."
+  },
+  {
+   "ref": "streets:biskupa_piotra_tomickiego",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. dotyczy tej ulicy (przecznica al. Jana Pawła II), a daty 1464–1535 i urzędy są w cytacie W1."
+  },
+  {
+   "ref": "streets:biskupia",
+   "decision": "corrected",
+   "reason": "W etymologii brakowało najważniejszego faktu, że obecna ulica nosi tę nazwę od początku XIX w., a wcześniej była bezimienną drogą.",
+   "fixed": {
+    "ref": "streets:biskupia",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej jurydyki Biskupie, należącej do posiadłości biskupstwa krakowskiego, na której terenie leży ulica. Do końca XVIII w. ulicą Biskupią nazywano dzisiejszą ulicę Krowoderską, a w miejscu obecnej Biskupiej biegła w drugiej połowie XVIII w. bezimienna droga. Nosi ona nazwę Biskupia od początku XIX w.; nazwa obejmowała wówczas także dzisiejszą ulicę Asnyka.",
+      "en": "The name comes from the former jurydyka (separate jurisdiction) of Biskupie, part of the estates of the Kraków bishopric, on whose land the street lies. Until the end of the 18th century the name ulica Biskupia was used for today’s ulica Krowoderska, while an unnamed road ran along the line of the present Biskupia in the second half of the 18th century. It has been called Biskupia since the beginning of the 19th century; at that time the name also covered today’s ulica Asnyka.",
+      "de": "Der Name stammt von der früheren Jurydyka (eigener Gerichtsbezirk) Biskupie, die zu den Besitzungen des Krakauer Bistums gehörte und auf deren Gebiet die Straße liegt. Bis Ende des 18. Jahrhunderts hieß die heutige ulica Krowoderska ulica Biskupia, während an der Stelle der jetzigen Biskupia in der zweiten Hälfte des 18. Jahrhunderts ein namenloser Weg verlief. Den Namen Biskupia trägt sie seit Anfang des 19. Jahrhunderts; damals umfasste er auch die heutige ulica Asnyka."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "Do końca XVIII w. ul. Biskupią nazywano obecną ul. Krowoderską jako starszą i wcześniej zagospodarowaną"
+      },
+      {
+       "id": "M1",
+       "quote": "w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836). Nazwa ta obejmowała wówczas także obecną ul. Asnyka."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bishop's",
+     "de": "Bischöfliche"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Biskupia",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)",
+      "ev": {
+       "id": "M1",
+       "quote": "Miejsce dzisiejszej ulicy na P 1744 oznaczone jest jako plac goły, w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Biskupia",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "około r. 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Połączenie z ul. Łobzowską powstało około r. 1880"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od jurydyki, nie od osoby. Odsyłacz X1 wskazuje dawne nazwy innej ulicy; nie został użyty jako dowód nadania."
+   }
+  },
+  {
+   "ref": "streets:biskupinska",
+   "decision": "corrected",
+   "reason": "Usunięto z etymologii name_only redakcyjny dopisek o akcie z 2000 r., który nie mówi nic o pochodzeniu nazwy (informacja pozostaje w nocie).",
+   "fixed": {
+    "ref": "streets:biskupinska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do wsi Biskupin w województwie kujawsko-pomorskim, gdzie znajduje się znane stanowisko archeologiczne.",
+      "en": "The name refers to the village of Biskupin in the Kuyavian-Pomeranian Voivodeship, the location of a well-known archaeological site.",
+      "de": "Der Name bezieht sich auf das Dorf Biskupin in der Woiwodschaft Kujawien-Pommern, wo sich eine bekannte archäologische Stätte befindet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Biskupin",
+     "de": "Biskupin"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Biskupińska",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 2: 2. Dokonuje się korekty przebiegu ul. Biskupińskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak w pakiecie aktu nadania nazwy; B1 dotyczy wyłącznie korekty przebiegu. Hasło W dotyczy miejscowości, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:blich",
+   "decision": "corrected",
+   "reason": "Brakowało najwcześniejszego poświadczenia ulicy z 1807 r. (Bleichgasse) i dawnej nazwy terenowej Blech, a „teren do bielenia” nie wyjaśniał, co bielono.",
+   "fixed": {
+    "ref": "streets:blich",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przebiega przez teren dawnego krakowskiego blechu miejskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do dawnego krakowskiego blechu miejskiego, czyli miejsca bielenia płótna, założonego w 1458 r. nad stawem za kościołem św. Mikołaja. Jeszcze pod koniec XVIII w. występowała tylko nazwa terenowa Blech, a określenie „ulica” pojawia się na początku XIX w. Przez cały XIX i początek XX w. używano formy przymiotnikowej (Blichowa); obecna forma występuje w aktach miejskich i na planach od 1908 r.",
+      "en": "The name refers to Kraków’s former municipal blech, a place for bleaching linen, founded in 1458 by a pond behind St Nicholas’ Church. At the end of the 18th century only the field name Blech was in use; the term “street” appears at the beginning of the 19th century. Throughout the 19th and in the early 20th century the adjectival form (Blichowa) was used; the present form is found in municipal records and on maps from 1908.",
+      "de": "Der Name bezieht sich auf die ehemalige Krakauer Stadtbleiche (poln. blech), einen Platz zum Bleichen von Leinwand, der 1458 an einem Teich hinter der Nikolauskirche angelegt wurde. Noch Ende des 18. Jahrhunderts kam nur der Flurname Blech vor; die Bezeichnung „Straße“ erscheint Anfang des 19. Jahrhunderts. Im ganzen 19. und zu Beginn des 20. Jahrhunderts war die adjektivische Form (Blichowa) üblich; die heutige Form findet sich ab 1908 in städtischen Akten und auf Plänen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "załozonego w r. 1458 nad stawem za kościołem św. Mikołaja"
+      },
+      {
+       "id": "M1",
+       "quote": "Przez cały w. XIX i początek w. XX nazwy używano w wyżej przytoczonej formie przymiotnikowej"
+      },
+      {
+       "id": "M1",
+       "quote": "dopiero od r. 1908 (DRK 1908, 1909) znajdujemy w aktach miejskich i na planach formę obecną"
+      },
+      {
+       "id": "M1",
+       "quote": "Jeszcze pod koniec XVIII w. (P 1785) występuje tylko nazwa terenowa Blech, określenie \"ulica\" dla biegnącej tamtędy drogi pojawia się na początku XIX w."
+      },
+      {
+       "id": "W1",
+       "quote": "Nazwa ulicy wywodzi się od blechu, nazywanego też blichem – miejsca, w którym bielono płótno"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bleaching ground",
+     "de": "Bleiche"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Bleichgasse",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "W 1807 Bleichgasse",
+      "ev": {
+       "id": "M1",
+       "quote": "dla biegnącej tamtędy drogi pojawia się na początku XIX w. (W 1807 Bleichgasse, P 1836 ulica Blichowa)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Blichowa",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "P 1836 ulica Blichowa",
+      "ev": {
+       "id": "M1",
+       "quote": "dla biegnącej tamtędy drogi pojawia się na początku XIX w. (W 1807 Bleichgasse, P 1836 ulica Blichowa)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Blich",
+      "precision": "year",
+      "start": 1908,
+      "end": null,
+      "original_label": "od r. 1908 (DRK 1908, 1909)",
+      "ev": {
+       "id": "M1",
+       "quote": "dopiero od r. 1908 (DRK 1908, 1909) znajdujemy w aktach miejskich i na planach formę obecną"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Blich",
+      "precision": "circa",
+      "start": 1895,
+      "end": null,
+      "original_label": "około r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Kształt ulicy, pierwotnie w dolnym odcinku łukowaty, zmieniony został na obecny około r. 1895."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło o tej samej ulicy i nazwie; nazwa od terenu blechu, nie od osoby. Atestacje z 1836 i 1908 nie dowodzą formalnego aktu nadania, więc nie podano name_assigned."
+   }
+  },
+  {
+   "ref": "streets:bobrowa",
+   "decision": "accepted",
+   "reason": "Akt z 1997 r. dotyczy tej ulicy (Dzielnica VIII, przecznica Ślaskiego), a pochodzenie od słowa „bóbr” jest oczywiste i podane bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:bochenska",
+   "decision": "corrected",
+   "reason": "Wersje EN i DE podawały rozbiórkę bramy na początku XIX w., której nie było w PL; ujednolicono trzy teksty na podstawie M1.",
+   "fixed": {
+    "ref": "streets:bochenska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Bramy Bocheńskiej, przebitej w murach miejskich około 1512 r. w okolicy dzisiejszej ulicy Gazowej i rozebranej na początku XIX w. Nie jest to nazwa kierunkowa: ulica nie prowadziła do Bochni. Oficjalnie nadano ją w 1907 r. Wcześniejsza nazwa, Pusta, odpowiadająca prawdopodobnie ówczesnemu wyglądowi ulicy, po raz pierwszy pojawiła się na planie z 1878 r. i utrzymywała się w obiegu jeszcze dość długo po oficjalnej zmianie.",
+      "en": "The name refers to the Bocheńska Gate (Brama Bocheńska), opened in the city walls around 1512 near today’s ulica Gazowa and demolished at the beginning of the 19th century. It is not a directional name: the street did not lead to Bochnia. It was officially assigned in 1907. The earlier name, Pusta (“empty”), which probably reflected the street’s appearance at the time, first appeared on a plan of 1878 and remained in use for quite a long time after the official change.",
+      "de": "Der Name bezieht sich auf das Bocheńska-Tor (Brama Bocheńska), das um 1512 nahe der heutigen ulica Gazowa in die Stadtmauer gebrochen und Anfang des 19. Jahrhunderts abgetragen wurde. Es handelt sich nicht um eine Richtungsangabe: Die Straße führte nicht nach Bochnia. Offiziell wurde der Name 1907 vergeben. Der frühere Name Pusta („leer“), der wahrscheinlich dem damaligen Aussehen der Straße entsprach, erschien erstmals auf einem Plan von 1878 und blieb nach der offiziellen Änderung noch recht lange in Gebrauch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Około r. 1512 przebito w murach miejskich w okolicy obecnej ul. Gazowej nową bramę, nazwaną bramą Bocheńską"
+      },
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      },
+      {
+       "id": "M1",
+       "quote": "Bramę Bocheńską rozebrano na początku XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Mimo oficjalnej zmiany nazwa poprzednia utrzymywała się jeszcze w obiegu dość długo"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bochnia",
+     "de": "Bochnia"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Bocheńska",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "oficjalnie w r. 1907 (DRK 1907)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Pusta",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "po raz pierwszy pojawiła się na P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od nieistniejącej już bramy, nie od osoby."
+   }
+  },
+  {
+   "ref": "streets:boczna",
+   "decision": "accepted",
+   "reason": "Hasło M dotyczy tej ulicy (Zakrzówek), a nadanie w 1912 r. i motywacja nazwy są oddane wiernie."
+  }
+ ]
+}

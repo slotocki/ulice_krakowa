@@ -1,0 +1,206 @@
+{
+ "batch": "D085",
+ "items": [
+  {
+   "ref": "streets:zygmunta_milkowskiego",
+   "reason": "Jawne imię i nazwisko dwóch osób z W2: brakowało standardowej formuły homonimu; poprawiono też etykietę i cytat zdarzenia.",
+   "fixed": {
+    "ref": "streets:zygmunta_milkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Zygmunt Miłkowski; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person named Zygmunt Miłkowski; it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Zygmunt Miłkowski; es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Zygmunta Miłkowskiego",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "Uchwała nr LVII/455/00 z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1/ ul. Zygmunta Miłkowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Dwóch kandydatów o tym imieniu i nazwisku (W1: płk, 1894–1945; W2: strona ujednoznaczniająca, pisarz 1824–1915); żaden nie jest oczywiście najbardziej znany. Akt B1 tylko opisuje przebieg, nie nadaje nazwy."
+   }
+  },
+  {
+   "ref": "streets:zielna",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:zielna",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa, nadana jej w r. 1912 (DRK 1912), miała zapewne charakteryzować ówczesne położenie ulicy wśród zieleni, m.in. ziół."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała już na początku XX w. jako bezimienna droga. Nazwę nadano jej w 1912 r.; miała zapewne charakteryzować ówczesne położenie ulicy wśród zieleni, m.in. ziół. Zachowała się jedynie niewielka część ulicy; w miejscu pozostałej wytyczono w 1973 r. ul. Monte Cassino.",
+      "en": "The street already existed at the beginning of the 20th century as a nameless road. It was given its name in 1912, which was probably meant to describe the street’s location at the time amid greenery, including herbs. Only a small part of the street has survived; ulica Monte Cassino was laid out in place of the rest in 1973.",
+      "de": "Die Straße bestand schon Anfang des 20. Jh. als namenloser Weg. Ihren Namen erhielt sie 1912; er sollte wahrscheinlich die damalige Lage der Straße inmitten von Grün, unter anderem von Kräutern, beschreiben. Nur ein kleiner Teil der Straße blieb erhalten; an der Stelle des übrigen Teils wurde 1973 die ulica Monte Cassino angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa, nadana jej w r. 1912 (DRK 1912), miała zapewne charakteryzować ówczesne położenie ulicy wśród zieleni, m.in. ziół."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecnie zachowała się jedynie niewielka część ulicy; w miejscu pozostałej części wytyczono w r. 1973 ul. Monte Cassino."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Herbal",
+     "de": "Kräuter"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ulica Zielna",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "nadana jej w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa, nadana jej w r. 1912 (DRK 1912), miała zapewne charakteryzować ówczesne położenie ulicy wśród zieleni, m.in. ziół."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Zielna",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "w r. 1973 ul. Monte Cassino",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecnie zachowała się jedynie niewielka część ulicy; w miejscu pozostałej części wytyczono w r. 1973 ul. Monte Cassino."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:zygmunta_krasinskiego",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:zygmunta_krasinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunt Krasiński",
+       "birth": 1812,
+       "death": 1859,
+       "wiki": "W2",
+       "role": {
+        "pl": "polski poeta, dramaturg i prozaik",
+        "en": "Polish poet, dramatist and prose writer",
+        "de": "polnischer Dichter, Dramatiker und Prosaist"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Napoleon Stanisław Adam Feliks Zygmunt Krasiński (ur. 19 lutego 1812 w Paryżu, zm. 23 lutego 1859 tamże) – polski poeta, dramaturg i prozaik, hrabia"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano ulicy w r. 1912, aby uczcic 100-1ecie urodzin Z. Krasińskiego (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. dla uczczenia setnej rocznicy urodzin Zygmunta Krasińskiego (1812–1859), polskiego poety i dramaturga. Ulica ukształtowała się z drogi biegnącej obok wału fortyfikacji twierdzy Kraków. Od 1890 r. nosiła nazwę Swoboda, taką jak folwark, który na początku XIX w. znajdował się między Błoniami a ul. Kościuszki.",
+      "en": "The name was given in 1912 to mark the centenary of the birth of Zygmunt Krasiński (1812–1859), a Polish poet and dramatist. The street developed from a road running beside the rampart of the Kraków fortress. From 1890 it was called Swoboda, like the manor farm that stood between Błonia and ulica Kościuszki at the beginning of the 19th century.",
+      "de": "Der Name wurde 1912 zum hundertsten Geburtstag von Zygmunt Krasiński (1812–1859), einem polnischen Dichter und Dramatiker, vergeben. Die Straße entwickelte sich aus einem Weg neben dem Wall der Festung Krakau. Ab 1890 hieß sie Swoboda, wie das Vorwerk, das Anfang des 19. Jh. zwischen den Błonia und der ulica Kościuszki lag."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano ulicy w r. 1912, aby uczcic 100-1ecie urodzin Z. Krasińskiego (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, która ukształtowała się z drogi obok wału, na odcinku dzisiejszej al. Krasińskiego, od r. 1890 (DRK 1890) nosiła oficjalnie nazwę ul. Swoboda (tak brzmiała nazwa folwarku, który na początku XIX w. znajdował się pomiędzy Błoniami a ul. Kościuszki"
+      },
+      {
+       "id": "W2",
+       "quote": "ur. 19 lutego 1812 w Paryżu, zm. 23 lutego 1859 tamże"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ulica Swoboda",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "od r. 1890 (DRK 1890) nosiła oficjalnie nazwę ul. Swoboda",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, która ukształtowała się z drogi obok wału, na odcinku dzisiejszej al. Krasińskiego, od r. 1890 (DRK 1890) nosiła oficjalnie nazwę ul. Swoboda"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "aleja Zygmunta Krasińskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Obecną nazwę nadano ulicy w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano ulicy w r. 1912, aby uczcic 100-1ecie urodzin Z. Krasińskiego (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "life_dates_conflict"
+    ],
+    "note": "Monografia podaje daty 1812–1856; użyto daty śmierci z biogramu W (1859). Dzielnica I w druku, GIS: V i VII."
+   }
+  }
+ ]
+}

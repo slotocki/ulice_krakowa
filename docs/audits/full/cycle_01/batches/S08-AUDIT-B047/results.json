@@ -1,0 +1,745 @@
+{
+ "batch": "S08-AUDIT-B047",
+ "objects": [
+  {
+   "ref": "streets:tenczynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: okolica Na Tęczyńskiem w XVI w., dwór Tęczyńskich, wytyczenie ok. 1896, nazwa 1903 i zachowana dawna pisownia zgadzają się w PL, EN i DE."
+  },
+  {
+   "ref": "streets:teodora_axentowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się 1924 (powstanie i nazwa plac Kazimierza Wielkiego), 1952 (obecna nazwa) oraz daty 1859–1938; rozbieżny rok 1954 z W2 nie jest dowodem nadania i słusznie nie wszedł do osi."
+  },
+  {
+   "ref": "streets:teodora_parnickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 wprost nadaje ulicy nazwę „Teodora Parnickiego” (24.05.1995), B2 z 1996 r. to przedłużenie; W1 potwierdza daty życia, ale stopień wiedzy zaniżono, a rok urodzenia błędnie oznaczono „ok.”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: panel pokazuje „Odczytane z nazwy – bez dokumentu nadania”, „Nie znaleźliśmy dokumentu” i „Prawdopodobny patron”, mimo że uchwała nadaje ulicy pełne imię i nazwisko patrona, a homonimu nie stwierdzono. Taki sam układ dowodów (uchwała + jednoznaczna W) w tej partii ma „Potwierdzone w źródle” (Talowski, Pryliński, Arciszewski).",
+     "evidence": "B1: „Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Teodora Parnickiego”; LABEL.md, reguła 2: gdy B wprost podaje osobę z imienia i nazwiska jako nazwę ulicy, to document.",
+     "fix": "patronage.basis = document, etymology.basis = document (knowledge = documented, nagłówek „Patron nazwy”), dowód B1."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie „Nazwa odnosi się zapewne do Teodora Parnickiego” wprowadza zastrzeżenie, którego dowody nie uzasadniają (następstwo zaniżonego stopnia wiedzy).",
+     "evidence": "B1: „ul. Teodora Parnickiego - położonej w Dzielnicy XV”; W1: „Teodor Parnicki (ur. 5 marca 1908 …, zm. 5 grudnia 1988 …) – polski pisarz, autor powieści historycznych i historyczno-fantastycznych”.",
+     "fix": "PL: „Nazwę nadano uchwałą Rady Miasta z 24 maja 1995 r. Patronem jest Teodor Parnicki (1908–1988), polski pisarz, autor powieści historycznych.” EN: “The name was assigned by a resolution of the City Council of 24 May 1995. The street is named after Teodor Parnicki (1908–1988), a Polish writer and author of historical novels.” DE: „Der Name wurde durch Beschluss des Stadtrats vom 24. Mai 1995 vergeben. Namensgeber ist Teodor Parnicki (1908–1988), ein polnischer Schriftsteller und Verfasser historischer Romane.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W ramce patrona (Teodor Parnicki) rok pokazano jako przybliżony: „ok. 1908 – 1988”, choć źródło podaje dokładną datę, a opis pod ramką podaje rok bez „ok.”. Fałszywa niepewność.",
+     "evidence": "W1: „ur. 5 marca 1908 w Berlinie-Charlottenburgu”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?\\s*ROK” trafia w końcówkę słów „marca”/„lipca” (dotyczy więc wszystkich patronów z datą w marcu lub lipcu).",
+     "fix": "PL „1908 – 1988”, EN „1908 – 1988”, DE „1908 – 1988” (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:teodora_rygiera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jedyny dowód W1 (rzeźbiarz, 9.10.1841–18.12.1913) zgadza się z ramką i opisem; brak aktu uczciwie pokazany jako odczytanie z nazwy i nieustalona data."
+  },
+  {
+   "ref": "streets:teodora_talowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 nadaje nazwę 6.11.1996 w Dębnikach, W1 potwierdza architekta i malarza 1857–1910; błędne jest tylko „ok.” przy roku urodzenia w ramce.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W ramce patrona (Teodor Talowski) rok pokazano jako przybliżony: „ok. 1857 – 1910”, choć źródło podaje dokładną datę, a opis pod ramką podaje rok bez „ok.”. Fałszywa niepewność.",
+     "evidence": "W1: „ur. 23 marca 1857 w Zassowie”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?\\s*ROK” trafia w końcówkę słów „marca”/„lipca” (dotyczy więc wszystkich patronów z datą w marcu lub lipcu).",
+     "fix": "PL „1857 – 1910”, EN „1857 – 1910”, DE „1857 – 1910” (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:teofila_lenartowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie 1893, nazwa 1894, pierwotny przebieg i przedłużenie w latach 30. zgodne z M1/N1; rok śmierci 1893 wzięto z dziennej daty w W1 zamiast 1892 z M1, co jest zasadne."
+  },
+  {
+   "ref": "streets:teren_do_jazdy_konnej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis jest wyłącznie odczytaniem słów „teren do jazdy konnej”, bez faktów o miejscu, a literal EN/DE oddaje sens."
+  },
+  {
+   "ref": "streets:tokarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie od „tokarz” to samo odczytanie słowa, a Turners’ / Drechsler są trafnymi odpowiednikami."
+  },
+  {
+   "ref": "streets:tomasza_arciszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 116 potwierdza zmianę z ul. B. Wesołowskiego 14.06.1991, a W1 daty 1877–1955, PPS i premierostwo na uchodźstwie 1944–1947; EN i DE zgodne."
+  },
+  {
+   "ref": "streets:tomasza_janiszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza nadanie 18.06.1997, wybór lekarza spośród osób z W2 pokazano jako prawdopodobny, a funkcje (lekarz miejski, minister 1919) są w W1; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W ramce patrona (Tomasz Janiszewski) rok pokazano jako przybliżony: „1867 – ok. 1939”, choć źródło podaje dokładną datę, a opis pod ramką podaje rok bez „ok.”. Fałszywa niepewność.",
+     "evidence": "W1: „zm. 23 lipca 1939 w Broku”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?\\s*ROK” trafia w końcówkę słów „marca”/„lipca” (dotyczy więc wszystkich patronów z datą w marcu lub lipcu).",
+     "fix": "PL „1867 – 1939”, EN „1867 – 1939”, DE „1867 – 1939” (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:tomasza_prylinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 6 nadaje nazwę 6.11.1996, W1 potwierdza architekta i konserwatora 1847–1895 działającego głównie w Krakowie; tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:tomasza_zana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poeta z W1 (1796–1855) wskazany z zastrzeżeniem ze względu na żołnierza AK z W2; błędne jest „ok.” przy dokładnie znanym roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W ramce patrona (Tomasz Zan) rok pokazano jako przybliżony: „1796 – ok. 1855”, choć źródło podaje dokładną datę, a opis pod ramką podaje rok bez „ok.”. Fałszywa niepewność.",
+     "evidence": "W1: „zm. 19 lipca 1855 w Kochaczynie pod Orszą”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?\\s*ROK” trafia w końcówkę słów „marca”/„lipca” (dotyczy więc wszystkich patronów z datą w marcu lub lipcu).",
+     "fix": "PL „1796 – 1855”, EN „1796 – 1855”, DE „1796 – 1855” (bez „ok.”/“c.”/„um”); we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:topazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 12 nadaje nazwę 16.10.1996 i nie podaje motywacji; odczytanie od „topaz” poprawne, lecz nagłówek przeczy istnieniu uchwały.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr LXI/602/96 z dnia 1996-10-16, § 1: Nadaje się następujące nazwy … 12/ ul. Topazowa”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (Roboczy js/i18n.js ma już to brzmienie; pakiet audytowy pokazuje jeszcze stare)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:topiarnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko znaczenie słowa „topiarnia”, bez niepotwierdzonej wzmianki o piecach siarkowych ze starego opisu."
+  },
+  {
+   "ref": "streets:topografow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa zbiorowa odczytana z liczby mnogiej słowa „topograf”, definicja zawodu poprawna we wszystkich językach."
+  },
+  {
+   "ref": "streets:topolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się topole przy drodze na cmentarz z 1802 r., nazwa Mogilska i wytyczenie z nazwaniem ok. 1880; nagłówek panelu nie uwzględnia jednak tej daty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” jest sprzeczny z osią tego samego panelu („ok. 1880 · Nadanie nazwy · Topolowa”) i z opisem.",
+     "evidence": "M1: „Około r. 1880 na części tej dawnej trasy wytyczono ulicę, którą … nazwano ul. Topolową (W 1880)”.",
+     "fix": "Nagłówek PL: „Nazwa z ok. 1880 r.”; EN: “Named c. 1880”; DE: „Benannt um 1880“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:toporczykow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; dwa odczytania (nazwisko albo ród herbu Topór) podano jako nierozstrzygnięte, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:torfowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie słowa „torf” poprawne i bez twierdzeń o dawnych torfowiskach ze starego opisu."
+  },
+  {
+   "ref": "streets:torowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „tor” kolejowego bez przypisywania ulicy konkretnej linii, Track / Gleis poprawne."
+  },
+  {
+   "ref": "streets:torunska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się koniec lat 40., nazwa Kawiory Boczna do 1951 r., nazwa pamiątkowa od Torunia, sąsiednie Bydgoska i Elbląska oraz skrócenie ulicy."
+  },
+  {
+   "ref": "streets:totus_tuus",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 nadaje nazwę 22.05.2013 przy Centrum Jana Pawła II, W1 potwierdza dewizę i znaczenie „Cały Twój”; nagłówek przeczy jednak istnieniu uchwały.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr LXXIV/1102/13 z dnia 2013-05-22, § 1: Nadaje się następujące nazwy: 1. ul. Totus Tuus”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (Roboczy js/i18n.js ma już to brzmienie; pakiet audytowy pokazuje jeszcze stare)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:towarowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912 i sąsiedztwo powstającego dworca towarowego zgodne z M1; druk „Krowodrza” wobec dzisiejszej dzielnicy I to sąsiedni obszar, nie inny obiekt."
+  },
+  {
+   "ref": "streets:traczy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; dwa znaczenia słowa „tracz” (rzemieślnik i ptak) podano jako nierozstrzygnięte, sawyer/merganser i Holzsäger/Säger trafne."
+  },
+  {
+   "ref": "streets:trawiasta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „trawiasty” objaśniony słownikowo, Grassy / Grasig poprawne."
+  },
+  {
+   "ref": "streets:trawniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od „trawnik”, bez niepotwierdzonych pastwisk folwarcznych ze starego opisu, Lawns / Rasenflächen poprawne."
+  },
+  {
+   "ref": "streets:tretowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów i nieprzejrzysta forma; panel uczciwie pokazuje „Pochodzenie nieustalone” zamiast domysłu o słowie „tret”."
+  },
+  {
+   "ref": "streets:truskawiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 18 nadaje nazwę 18.09.1996, odczytanie od Truskawca oraz egzonimy Truskavets / Truskawez poprawne; nagłówek przeczy istnieniu uchwały.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy … 18/ ul. Truskawiecka”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (Roboczy js/i18n.js ma już to brzmienie; pakiet audytowy pokazuje jeszcze stare)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:truskawkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od owocu „truskawka”, Strawberry / Erdbeere poprawne."
+  },
+  {
+   "ref": "streets:trybuny_ludow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza polski tytuł „Trybuna Ludów”, Paryż i rok 1849, ale źródła tych faktów panel nie pokazuje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Opis podaje fakty spoza samego brzmienia nazwy (dziennik, Paryż, 1849 r., tytuł francuski), a panel nie ma sekcji „Źródła”; w wydaniu pole sources jest puste.",
+     "evidence": "W1: „La Tribune des Peuples (fr. Trybuna Ludów) – międzynarodowy dziennik polityczny … wydawany w języku francuskim od 15 marca do 13 czerwca 1849 … w Paryżu”.",
+     "fix": "Dodać do etymology.ev cytat z W1, aby panel PL/EN/DE pokazał źródło „Wikipedia: La Tribune des Peuples”; treść opisów bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:trynitarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis wiernie oddaje M1 (trynitarze 1688, ostrożnie Różana, nazwa z 2. poł. XIX w., Rybna), ale na osi rok planu lokacyjnego stał się rokiem powstania ulicy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś pokazuje „1335 · Powstanie obiektu” jako dokładny rok, a 1335 to data planu lokacyjnego Kazimierza, według którego ulicę wytyczono; roku wytyczenia źródło nie podaje.",
+     "evidence": "M1: „Wytyczona została jako ulica na podstawie pierwotnego planu lokacyjnego Kazimierza z r. 1335”.",
+     "fix": "Usunąć zdarzenie object_created 1335 (opis PL/EN/DE już poprawnie wiąże rok 1335 z planem) albo zmienić precision na circa: PL „ok. 1335”, EN “c. 1335”, DE „um 1335“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:trzcinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; słownikowe objaśnienie „trzcina” poprawne, Reedy / Schilfig oddaje przymiotnik."
+  },
+  {
+   "ref": "streets:trzech_kroli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 3 nadaje nazwę 28.03.2001, a utożsamienie z Mędrcami ze Wschodu wynika ze znaczenia zwrotu; nagłówek przeczy istnieniu uchwały.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 1: Nadaje się następujące nazwy … 3/ ul. Trzech Króli”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (Roboczy js/i18n.js ma już to brzmienie; pakiet audytowy pokazuje jeszcze stare)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:trzecia_gora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko dosłowne „trzecie wzniesienie”, a niepewną przynależność do miasta zaznaczono ostrzeżeniem o krótkim odcinku przy granicy."
+  },
+  {
+   "ref": "streets:tuchowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik jednoznacznie odczytany od miejscowości Tuchów, bez dopisanych faktów."
+  },
+  {
+   "ref": "streets:tulipanowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od kwiatu „tulipan”, Tulip / Tulpen poprawne."
+  },
+  {
+   "ref": "streets:turecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się Wolnych przed 1909, Benedyktyńska 1912, obecna nazwa 1918, Szaflarska 1965; nieznana motywacja podana wprost, bez zgadywania."
+  },
+  {
+   "ref": "streets:turkusowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „turkusowy” objaśniony jako barwa, Turquoise / Türkisfarben poprawne."
+  },
+  {
+   "ref": "streets:turniejowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; słowo „turniej” objaśnione ogólnie z zaznaczeniem dawnego znaczenia rycerskiego, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:turonia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis ogranicza się do formy dopełniacza słowa „turoń” i jego znaczenia obrzędowego, patronat pozostaje nieustalony."
+  },
+  {
+   "ref": "streets:turowiec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 poz. 4 potwierdza nadanie 12.07.2000 w Dzielnicy IV, a akt milczy o pochodzeniu, więc „Pochodzenie nieustalone” jest właściwe."
+  },
+  {
+   "ref": "streets:turystyczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „turystyczny” objaśniony słownikowo, Tourist / Touristisch poprawne."
+  },
+  {
+   "ref": "streets:turzymy_marii",
+   "aspects": {
+    "identity": "fail",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza działaczkę Marię Turzymę (ok. 1860–1922), więc „ok.” jest tu zasadne; nazwa obiektu ma jednak odwrócony szyk i nie zgadza się z rejestrem miejskim.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "identity",
+     "problem": "Nagłówek „ulica Turzymy Marii” ma szyk nazwisko–imię, inaczej niż wszystkie pozostałe nazwy osobowe partii. Rejestr miejski nie zna takiej ulicy, zna tylko „Plac Marii Turzymy” ok. 150 m dalej, więc podejrzany jest także typ obiektu (40-metrowy odcinek); samego typu nie rozstrzygam.",
+     "evidence": "data/curation/evidence/geometry/cache/msip_streets.json, objectid 2843, pole ulica: „Plac Marii Turzymy”; W1: „Maria Turzyma, właśc. Maria Wiśniewska z domu Głowacka”.",
+     "fix": "name.pl/en/de: „Marii Turzymy” (nagłówek „ulica Marii Turzymy”). Osobno sprawdzić, czy odcinek nie należy do placu; jeśli tak, full_name.pl „Plac Marii Turzymy”, prefix „plac”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:twardowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się 1849–1855, Główna Zakrzowiecka, rok 1912 i legendarny czarnoksiężnik z pracownią na Krzemionkach Zakrzowskich; w opisie PL jest błąd składniowy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd przypadka: „Ulicę wytyczono w latach 1849–1855 jako droga dojazdowa do fortyfikacji”.",
+     "evidence": "M1: „Wytyczona została w l. 1849-1855 jako droga dojazdowa do fortyfikacji” (mianownik pasuje tylko do strony biernej z M1, nie do „Ulicę wytyczono”).",
+     "fix": "PL, zdanie 1: „Ulicę wytyczono w latach 1849–1855 jako drogę dojazdową do fortyfikacji w rejonie Skał Twardowskiego.” EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:tymiankowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od zioła „tymianek”, Thyme / Thymian poprawne."
+  },
+  {
+   "ref": "streets:tymotkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od trawy „tymotka”, Timothy grass / Lieschgras to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:tyniecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się droga w kierunku Tyńca, plany z końca XIX w., „prawdopodobnie” średniowieczna metryka i nazwa z 1912 r.; X1 o Tynieckiej Bocznej słusznie pominięto."
+  },
+  {
+   "ref": "streets:tyrczanka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 poz. 8 potwierdza nadanie 20.06.2001 w Dzielnicy XIII bez motywacji; panel nie powtarza domysłu o przydomku lub roli ze starego opisu."
+  },
+  {
+   "ref": "streets:tytusa_chalubinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza daty 1820–1889 oraz role lekarza, botanika i taternika; brak aktu pokazany jako odczytanie z nazwy."
+  },
+  {
+   "ref": "streets:tytusa_czyzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1/N1 zgadzają się lata 60. XX w. jako czas wytyczenia i nazwania, daty 1880–1945 oraz „Formiści”; nagłówek nie pokazuje znanej dekady nadania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” jest sprzeczny z osią („1960–1969 · Nadanie nazwy”) i opisem; nieznany jest tylko dokładny rok.",
+     "evidence": "M1: „Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)”.",
+     "fix": "Nagłówek PL: „Nazwa z lat 1960–1969”; EN: “Named 1960–1969”; DE: „Benannt 1960–1969“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:teczowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „tęczowy” powiązany z tęczą, Rainbow / Regenbogen poprawne."
+  }
+ ]
+}

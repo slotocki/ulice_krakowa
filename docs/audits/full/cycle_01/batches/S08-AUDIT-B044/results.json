@@ -1,0 +1,749 @@
+{
+ "batch": "S08-AUDIT-B044",
+ "objects": [
+  {
+   "ref": "streets:stefana_grota_roweckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1895–1944, stopień generała dywizji i dowództwo AK zgodne z W1; W2 mówi o tym samym patronie, ale jako Wikipedia słusznie nie posłużyła za dowód nadania, więc „name_only” i brak roku są uczciwe."
+  },
+  {
+   "ref": "streets:stefana_jaracza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, Dz. IV, przecznica Żabińca) nadaje nazwę ulicy dotąd bezimiennej; daty 1883–1945 i dyrekcja Ateneum zgodne z W1, a odsyłacz X1 do Fenna Sereno słusznie pominięto."
+  },
+  {
+   "ref": "streets:stefana_jurczaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (30.08.2017, ulica w realizacji w Mistrzejowicach) i wniosek NSZZ „Solidarność” z J1 oddane wiernie; w pełnym J1 sprawdzono „senator II, III i IV kadencji”; mylne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1938 – ok. 2012”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "J1: „ur. 15 listopada 1938 w Krakowie, zm. 2 czerwca 2012 r. w Krakowie”. Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „czerwca” za skrót „circa”.",
+     "fix": "PL: „1938 – 2012”; EN: “1938 – 2012”; DE: „1938 – 2012“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_kisielewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1992, przy ul. Władysława Jagiełły) zgadza się z rokiem w nagłówku i na osi, role pisarza i kompozytora z W1; mylne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1911 – 1991”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "W1: „ur. 7 marca 1911 w Warszawie, zm. 27 września 1991 tamże”. Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „marca” za skrót „circa”.",
+     "fix": "PL: „1911 – 1991”; EN: “1911 – 1991”; DE: „1911 – 1991“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_korbonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.2019, łącznik Małego Płaszowa i Golikówki, Dz. XIII) i p.o. Delegata Rządu w 1945 r. z W1 zgodne z tekstem w trzech językach; mylne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – 1989”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "W1: „ur. 2 marca 1901 w Praszce, zm. 23 kwietnia 1989 w Waszyngtonie”. Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „marca” za skrót „circa”.",
+     "fix": "PL: „1901 – 1989”; EN: “1901 – 1989”; DE: „1901 – 1989“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_kolaczkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Historyk literatury i krytyk zgodnie z W1, patron pokazany jako prawdopodobny; w W1 niepewny jest tylko dzień urodzenia (5 lub 17 lipca), a nie rok 1887.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1887 – 1940”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "W1: „ur. 5 lipca?/17 lipca 1887 w Ujarzyńcach na Podolu, zm. 16 lutego 1940 w Krakowie” (znak zapytania dotyczy dnia). Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „lipca” za skrót „circa”.",
+     "fix": "PL: „1887 – 1940”; EN: “1887 – 1940”; DE: „1887 – 1940“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_okrzei",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Mianownik „Okrzeja” od formy „Okrzei” poprawny, członkostwo w PPS i Organizacji Bojowej zgodne z W1, brak dokumentu nadania zaznaczony; mylne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1886 – ok. 1905”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "W1: „ur. 3 kwietnia 1886 w Dębem Wielkim, zm. 21 lipca 1905 w Warszawie”. Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „lipca” za skrót „circa”.",
+     "fix": "PL: „1886 – 1905”; EN: “1886 – 1905”; DE: „1886 – 1905“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_otwinowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 mówi „Do r. 1977 stanowiła część ul. Nadbrzeżnej”: panel pokazuje 1977 jako wydzielenie ulicy, a nie jako rok nadania, i zachowuje funkcję w ZLP; mylne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1910 – 1976”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+     "evidence": "W1: „ur. 3 marca 1910 w Pyzdrach, zm. 30 stycznia 1976 w Krakowie”; M1: „(1910-1976)”. Przyczyna: wyrażenie ca() w scripts/curation2/release_projection.py bierze końcówkę „ca” słowa „marca” za skrót „circa”.",
+     "fix": "PL: „1910 – 1976”; EN: “1910 – 1976”; DE: „1910 – 1976“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa przed „ca”: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_rogozinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: przemianowana w 1985 r. część ul. Przy Rondzie i wyprawa do Kamerunu w 1882 r. zgodne z tekstem, typem zdarzenia i nagłówkiem; daty 1861–1896 takie same w M1 i W1."
+  },
+  {
+   "ref": "streets:stefana_starzynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Prezydentura komisaryczna i obrona cywilna Warszawy zgodne z W1, rok 1939 podaje W2; drugi Stefan Starzyński (major artylerii) jest zasygnalizowany w karcie i w tekście."
+  },
+  {
+   "ref": "streets:stefana_steca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (28.08.2024, Dz. XIV, przecznica Stella-Sawickiego) i J1 (major pilot, as myśliwski, twórca szachownicy, 1889–1921) zgodne z panelem oraz tekstami EN i DE."
+  },
+  {
+   "ref": "streets:stefana_stolarza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991, § 2 pkt 89) zmienia J. Pietrucha na Stefana Stolarza, co panel oddaje wiernie; podpułkownik piechoty i ofiara Katynia 1889–1940 według W1."
+  },
+  {
+   "ref": "streets:stefana_ziobrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (22.04.1998, Dz. IX, przecznica Benedykta Cesarza) zgodny z tekstem; hasło M1 dotyczy Bobrowskiego na Dąbiu i słusznie je pominięto, a brak biogramu podano wprost."
+  },
+  {
+   "ref": "streets:stefana_zeromskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pisarz 1864–1925 wybrany z W1, a homonim z W2 (żużlowiec 1954–2004) uwzględniony ostrzeżeniem w karcie „prawdopodobnego patrona”; daty nadania nie podano, bo brak dokumentu."
+  },
+  {
+   "ref": "streets:stefanii_sempolowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Daty 1869–1944 i działalność zgodne z W1, brak dokumentu zaznaczony; DE „Bildungsaktivistin” wierne, natomiast EN gubi „działaczkę oświatową”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „a Polish teacher and educator and advocate of children's rights” – „educator” powtarza „teacher” zamiast oddać „działaczka oświatowa”, a podwójne „and” jest niezręczne; ten sam błąd jest w roli („Polish teacher and educator, children's rights activist…”).",
+     "evidence": "W1: „polska nauczycielka i działaczka oświatowa, bojowniczka o prawa dziecka, dziennikarka i pisarka”",
+     "fix": "PL bez zmian: „Nazwa odnosi się do Stefanii Sempołowskiej (1869–1944), polskiej nauczycielki i działaczki oświatowej, bojowniczki o prawa dziecka.” EN: “The name refers to Stefania Sempołowska (1869–1944), a Polish teacher, education activist and campaigner for children’s rights.” Rola EN: “Polish teacher and education activist, campaigner for children’s rights, journalist and writer”. DE bez zmian: „Der Name bezieht sich auf Stefania Sempołowska (1869–1944), eine polnische Lehrerin und Bildungsaktivistin, Kämpferin für Kinderrechte.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefanii_wojtulanis",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (3.04.2024, bezimienna przecznica Podłużnej, Dz. VII) i J1 (kapitan pilot PSP, 1912–2005) zgodne z panelem; W1 o Wojtulanis-Karpińskiej to ta sama osoba (te same daty i pseudonim „Barbara”)."
+  },
+  {
+   "ref": "streets:stelmachow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „stelmach” = kołodziej poprawne, a wheelwright i Stellmacher to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:stepowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów; objaśnienie „odnoszący się do stepu” poprawne i wiernie przełożone, ale literal EN i DE znaczy „przypominająca step”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Literal „Steppe-like” / „Steppenartig” znaczy „podobna do stepu”, czyli co innego niż objaśnienie w tym samym panelu („relating to the steppe” / „die Steppe betreffend“).",
+     "evidence": "Tekst PL panelu: „przymiotnika „stepowy” (odnoszący się do stepu…)”; brak dokumentu o podobieństwie miejsca do stepu.",
+     "fix": "literal EN: “Steppe”; DE: „Steppe“; teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stoczniowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „stoczniowiec” = pracownik stoczni oraz Shipyard workers / Werftarbeiter w liczbie mnogiej odpowiadają formie nazwy."
+  },
+  {
+   "ref": "streets:stoigniewa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; panel poprzestaje na imieniu Stoigniew i mówi, że osoby nie ustalono, co powtarzają EN i DE."
+  },
+  {
+   "ref": "streets:stokowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywiedzenie od „stok” oraz Slope / Hang poprawne, bez twierdzeń o ukształtowaniu miejsca."
+  },
+  {
+   "ref": "streets:stokrotek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie w latach sześćdziesiątych XX w., nazwa z 1965 r. i nawiązanie do nazw roślinnych zgodne z tekstem, osią i nagłówkiem; Daisies / Gänseblümchen poprawne."
+  },
+  {
+   "ref": "streets:stolarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 porównano z tekstem i osią: 1308 i 1319 od dominikanów, 1470–1480 od Św. Trójcy, 1537 Mensatorum, 1570 i 1599 formy polskie; oś jest poprawna, rok w nagłówku nie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu ulicy Stolarskiej brzmi „Nazwa poświadczona w 1308 r.”, a w 1308 r. zapisano inną nazwę, „In der Prediger bruder gasse” (od dominikanów); nazwa od stolarzy pojawia się dopiero w 1537 r. Nagłówek przeczy tekstowi i osi tego samego panelu.",
+     "evidence": "M1: „In der Prediger bruder gasse 1308 RmK I, 59”; „w XVI w. ulica przybierała już dzisiejszą nazwę: Plateam Mensatorum … 1537 PpK I, 93”; „Stoliarską ulicę … 1570 Ldk 70”. Przyczyna: lista `at` w scripts/curation2/release_projection.py nie sprawdza, czy subject_label odpowiada obecnej nazwie.",
+     "fix": "Nagłówek PL: „Nazwa poświadczona w 1537 r.”; EN: “Name attested in 1537”; DE: „Name 1537 belegt“ (earliest_attestation_year = 1537, Platea Mensatorum); oś i teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:storczykowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od storczyka oraz Orchid / Orchidee poprawne."
+  },
+  {
+   "ref": "streets:stradomska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W pełnym haśle M1 sprawdzono szlak solny od XI w., osadę Stradom, zapis platea Stradomia (1424), formy z XIX w. i dwie hipotezy językoznawców; w tekście brakuje dawnej nazwy Kazimierska.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst pomija dawną nazwę ulicy, Kazimierska, którą podają oba źródła; czytelnik widzi tylko formy Stradom i Stradomska.",
+     "evidence": "M1: „czasem też, jak widać, używano nazwy ulicy Kazimierskiej (prowadziła w kierunku Kazimierza)”; W1: „Początkowo nazywana była Kazimierską.”",
+     "fix": "Po zdaniu drugim dodać. PL: „Czasem nazywano ją też Kazimierską, bo prowadziła w kierunku Kazimierza.” EN: “It was sometimes also called Kazimierska, because it led towards Kazimierz.” DE: „Zuweilen hieß sie auch Kazimierska, weil sie in Richtung Kazimierz führte.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:strazacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „strażak” poprawne, a Firefighters / Feuerwehr oddają sens przymiotnika."
+  },
+  {
+   "ref": "streets:stroma",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie i nazwa św. Floriana w pierwszej połowie XIX w., „przypuszczalnie” przy probostwie oraz zmiana około 1922 r. zgodne z tekstem i osią; nagłówek pomija znaną datę przybliżoną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy tekstowi („Obecną nazwę otrzymała około 1922 r.”) i osi („ok. 1922 · Zmiana nazwy”) w tym samym panelu.",
+     "evidence": "M1: „Nazwa zmieniona została na dzisiejszą (umotywowaną stromym położeniem ulicy) około r. 1922.”",
+     "fix": "Nagłówek PL: „Nazwa z ok. 1922 r.”; EN: “Named c. 1922”; DE: „Name von etwa 1922“; reszta bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:strumienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywiedzenie od „strumień” oraz Stream / Bach poprawne, bez twierdzeń o konkretnym cieku."
+  },
+  {
+   "ref": "streets:strumyk",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; zachowano zdrobnienie: „niewielki ciek wodny”, Brook, Bächlein."
+  },
+  {
+   "ref": "streets:strycharska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „strycharz” jako wytwórca cegieł objaśniony poprawnie, Brickmakers’ / Ziegler to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:strzelcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Związku Strzeleckim nie dowodzi motywu i słusznie go nie użyto; podwójne znaczenie słowa „strzelec” (strzelający, członek formacji) oddano w EN i DE."
+  },
+  {
+   "ref": "streets:strzelecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga z początku XVII w. („prawdopodobnie”), Strzelnica Bractwa Kurkowego od XVI w., Krzyżowa (W 1880) i nazwa z 1881 r. zgodne z tekstem, osią i nagłówkiem; słusznie nie wspomniano o innej ulicy Strzeleckiej z 1782 r. jako o tej samej."
+  },
+  {
+   "ref": "streets:strzelnica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.05.1997 poprawia tylko opis pozycji 384 skorowidza z 1966 r. i nie jest nadaniem nazwy, więc brak daty i odczytanie „miejsce do ćwiczeń strzeleckich” są uczciwe."
+  },
+  {
+   "ref": "streets:stroza_rybna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła od Rybnej do Bonifraterskiej, Nowej i Trynitarskiej, czyli do innych ulic, i słusznie go nie użyto; objaśnienie wyrazów „stróża” i „rybna” oddano wiernie w EN i DE."
+  },
+  {
+   "ref": "streets:strakowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „strąk” jako owoc roślin strączkowych oraz pod / Hülse poprawne, a rezygnacja z literal uzasadniona."
+  },
+  {
+   "ref": "streets:strecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 opisuje Strękową Górę, wieś o innej pisowni nazwy, i słusznie nie posłużyła za wyjaśnienie; panel uczciwie pozostawia pochodzenie nieustalone."
+  },
+  {
+   "ref": "streets:studencka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 i B1 porównano nadanie w drugiej połowie XIX w., plan z 1878 r., przedłużenie z 1896 r., Pierackiego 1934, Świerczewskiego 1951 i przywrócenie 8.09.1990; daty są zgodne, pominięto początek samej drogi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst pomija powstanie ulicy: M1 poświadcza ją jako bezimienną drogę już w XVIII w., a opis zaczyna się od XIX-wiecznej nazwy i „przedłużenia” z 1896 r., bez wzmianki, co przedłużono.",
+     "evidence": "M1: „Jako bezimienna droga (na odcinku pomiędzy ul. Garncarską a Loretańską) istniała na pewno już w XVIII w. (P 1785, P 1836).”",
+     "fix": "Dodać na początku. PL: „Ulica istniała jako bezimienna droga już w XVIII w., na odcinku między ul. Garncarską a Loretańską.” EN: “The street already existed in the 18th century as an unnamed road between ulica Garncarska and ulica Loretańska.” DE: „Die Straße bestand bereits im 18. Jahrhundert als namenloser Weg zwischen der ulica Garncarska und der ulica Loretańska.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:studzianki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza bitwę pod wsią Studzianki w sierpniu 1944 r.; panel podaje tylko zbieżność nazw i mówi, że związku ulicy ze wsią nie ustalono, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:studzienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywiedzenie od „studnia” oraz Well / Brunnen poprawne."
+  },
+  {
+   "ref": "streets:styczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie geometryczne oraz Tangent / Tangente poprawne, bez domysłów o układzie ulicy."
+  },
+  {
+   "ref": "streets:stepice",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie; panel słusznie nie podaje żadnego wyjaśnienia mikrotoponimu."
+  },
+  {
+   "ref": "streets:sucha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie przymiotnika „suchy” oraz Dry / Trocken poprawne, bez twierdzeń o gruncie."
+  },
+  {
+   "ref": "streets:suche_laki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.07.2000, projektowana ulica na os. Witkowice II, Dz. IV) potwierdza nazwę i datę, ale nie motyw; Dry Meadows / Trockene Wiesen poprawne.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a zdanie „Nazwa utworzona od wyrażenia „suche łąki”, czyli łąk na suchym gruncie” jest wyłącznie odczytaniem z brzmienia; uchwała potwierdza tylko nadanie nazwy, nie jej pochodzenie.",
+     "evidence": "B1: „ul. Suche Łąki /wg PESEL ul. Suche Łąki/ - projektowanej na terenie os. Witkowice II w Dzielnicy IV, przecznicy z ulicy Turowiec” – bez słowa o pochodzeniu nazwy.",
+     "fix": "etymology.basis: „document” → „name_only” (knowledge=name_only); zdarzenie, rok w nagłówku i źródło bez zmian. Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:suchy_jar",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba człony nazwy objaśnione poprawnie, Dry Ravine / Trockene Schlucht odpowiadają polskiemu „jar”."
+  },
+  {
+   "ref": "streets:sudecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywiedzenie od Sudetów jednoznaczne z formy nazwy, Sudetes / Sudeten poprawne."
+  },
+  {
+   "ref": "streets:sudolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, Dz. III, przecznica Majora) potwierdza nazwę i datę, lecz nigdzie nie wspomina o nazwie Sudół.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a zdanie „Nazwa utworzona od nazwy Sudół” jest wyłącznie odczytaniem z brzmienia; uchwała potwierdza tylko nadanie nazwy, nie jej pochodzenie.",
+     "evidence": "B1: „ul. Sudolska - położonej w Dzielnicy III, przecznicy z ul. Majora, pierwszej w prawo od ul. Dobrego Pasterza” – bez słowa o pochodzeniu nazwy.",
+     "fix": "etymology.basis: „document” → „name_only” (knowledge=name_only); zdarzenie, rok w nagłówku i źródło bez zmian. Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sukiennicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: fabryka sukna ks. Sierakowskiego (ok. 1790), powstanie pod koniec XIX w., św. Stanisława (P 1916), Koletek Boczna i zmiana w 1951 r. zgodne z tekstem, osią i nagłówkiem w trzech językach."
+  },
+  {
+   "ref": "streets:sulislawa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (11.10.2000, Dz. XVII, przecznica Za Ogrodem) potwierdza nazwę i datę; pochodzenie od imienia odczytano z formy, co przyznaje nota recenzenta, ale nie panel.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a zdanie „Nazwa utworzona od imienia męskiego Sulisław” jest wyłącznie odczytaniem z brzmienia; uchwała potwierdza tylko nadanie nazwy, nie jej pochodzenie.",
+     "evidence": "B1: „ul. Sulisława /wg PESEL ul. Sulisława/ - położonej w Dzielnicy XVII” – bez słowa o osobie i pochodzeniu nazwy; flaga name_origin_from_form nie jest pokazywana użytkownikowi.",
+     "fix": "etymology.basis: „document” → „name_only” (knowledge=name_only); zdarzenie, rok w nagłówku i źródło bez zmian. Zaznaczyć też nieustaloną osobę, jak przy ul. Stoigniewa. PL: „Nazwa utworzona od imienia męskiego Sulisław; nie ustalono, którą osobę ono oznacza. Ulicę nazwano uchwałą Rady Miasta w 2000 r.” EN: “The name is formed from the male given name Sulisław; the person it refers to has not been identified. The street was named by a City Council resolution in 2000.” DE: „Der Name ist vom männlichen Vornamen Sulisław gebildet; welche Person gemeint ist, wurde nicht ermittelt. Die Straße wurde 2000 durch Beschluss des Stadtrats benannt.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:swarozyca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza, że Swarożyc to słowiański bóg ognia; tekst w trzech językach mówi poprawnie o bóstwie, lecz dopisek panelu nazywa go postacią fikcyjną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Pod etymologią panel dodaje „Postać fikcyjna” (EN „Fictional character”, DE „Fiktive Figur“), choć tekst wyżej mówi o bóstwie; bóstwo o poświadczonym kulcie nie jest postacią literacką.",
+     "evidence": "W1: „słowiański bóg ognia, syn Swaroga. Jeden z niewielu bogów, których kult zaświadczony został na obszarze całej Słowiańszczyzny.”",
+     "fix": "Dopisek PL: „Postać mitologiczna”; EN: “Mythological figure”; DE: „Mythologische Gestalt“ (albo ukryć dopisek dla tego obiektu); teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swoboda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (Ludwinów): zwyczajowa Jelonków, nazwa z 1912 r., „prawdopodobnie” od nazwy terenowej i późniejsza forma Swobody oddane z zastrzeżeniami; X1 (dziś al. Krasińskiego) to inna ulica, słusznie nieużyta."
+  }
+ ]
+}

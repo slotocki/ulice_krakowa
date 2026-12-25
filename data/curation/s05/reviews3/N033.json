@@ -1,0 +1,161 @@
+{
+ "batch": "N033",
+ "items": [
+  {
+   "ref": "streets:nowolipki",
+   "reason": "Pochodzenia nie ustalono i nie ma żadnych dowodów, więc ani kategoria „miejsce w Krakowie”, ani wniosek o patronacie nie mają podstaw.",
+   "fixed": {
+    "ref": "streets:nowolipki",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dowodu; pochodzenia nazwy nie da się uczciwie odczytać."
+   }
+  },
+  {
+   "ref": "streets:obroncow_poczty_gdanskiej",
+   "reason": "Opis podaje datę i przebieg obrony z W1, a etymology.ev było puste; dodano ten sam cytat co przy patronacie.",
+   "fixed": {
+    "ref": "streets:obroncow_poczty_gdanskiej",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "obrona gmachu Poczty Polskiej w Wolnym Mieście Gdańsku przez zorganizowaną grupę polskich pocztowców, trwała od rana do wieczora 1 września 1939"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Poczty Polskiej w Gdańsku, czyli polskich pocztowców, którzy 1 września 1939 r. bronili gmachu poczty.",
+      "en": "The name refers to the defenders of the Polish Post Office in Gdańsk, that is, Polish postal workers who defended the post office building on 1 September 1939.",
+      "de": "Der Name bezieht sich auf die Verteidiger der Polnischen Post in Gdańsk, also auf polnische Postangestellte, die am 1. September 1939 das Postgebäude verteidigten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "obrona gmachu Poczty Polskiej w Wolnym Mieście Gdańsku przez zorganizowaną grupę polskich pocztowców, trwała od rana do wieczora 1 września 1939"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of the Gdańsk Post Office",
+     "de": "Verteidiger der Post in Gdańsk"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:obroncow_warszawy",
+   "reason": "Nazwa nie wskazuje roku, a W1 nie wiąże bitwy z ulicą; odniesienie do 1939 r. podano z zastrzeżeniem.",
+   "fixed": {
+    "ref": "streets:obroncow_warszawy",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Warszawy, najprawdopodobniej żołnierzy Wojska Polskiego i wspierającej ich ludności cywilnej, którzy bronili miasta we wrześniu 1939 r.",
+      "en": "The name refers to the defenders of Warsaw, most probably the soldiers of the Polish Army and the civilians supporting them who defended the city in September 1939.",
+      "de": "Der Name bezieht sich auf die Verteidiger Warschaus, höchstwahrscheinlich auf die Soldaten der Polnischen Armee und die sie unterstützenden Zivilisten, die die Stadt im September 1939 verteidigten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Obrona Warszawy – bitwa powietrzno-lądowa stoczona w obronie Warszawy podczas kampanii wrześniowej, w dniach 1–28 września 1939 roku, przez Wojsko Polskie, wspierane przez ludność cywilną"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Warsaw",
+     "de": "Verteidiger Warschaus"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa nie podaje roku obrony; W1 opisuje tylko 1939 r., stąd zastrzeżenie."
+   }
+  },
+  {
+   "ref": "streets:ochota",
+   "reason": "DE pomijało znaczenie „chęć”, a literal „Bereitschaft” sugerował dyżur; poprawiono oba.",
+   "fixed": {
+    "ref": "streets:ochota",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „ochota” (chęć, gotowość do czegoś).",
+      "en": "The name is derived from the noun “ochota”, meaning willingness or eagerness to do something.",
+      "de": "Der Name leitet sich vom Substantiv „ochota“ ab, das Lust oder Bereitschaft zu etwas bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Eagerness",
+     "de": "Bereitwilligkeit"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ogrodniki",
+   "reason": "Forma mianownika „Ogrodniki” nie dowodzi upamiętnienia ogrodników; usunięto patronat zbiorowy i zapisano niepewność.",
+   "fixed": {
+    "ref": "streets:ogrodniki",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma postać liczby mnogiej rzeczownika „ogrodnik”; nie ustalono, czy odnosi się do ogrodników, czy do nazwy miejsca.",
+      "en": "The name has the form of the plural of the noun “ogrodnik” (gardener); it has not been established whether it refers to gardeners or to a place name.",
+      "de": "Der Name hat die Form des Plurals des Substantivs „ogrodnik“ (Gärtner); es ist nicht geklärt, ob er sich auf Gärtner oder auf einen Ortsnamen bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Gardeners",
+     "de": "Gärtner"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Mianownik liczby mnogiej może być też nazwą miejsca; brak dowodów."
+   }
+  }
+ ]
+}

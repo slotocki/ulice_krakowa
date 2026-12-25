@@ -1,0 +1,425 @@
+{
+ "batch": "S08-AUDIT-C3-007",
+ "objects": [
+  {
+   "ref": "streets:wladyslawa_klosinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel pokazuje teraz „1880 – 1952” bez „ok.”, zgodnie z J1 (8 czerwca 1880 – 22 maja 1952); uchwała z 6.11.2024 i wniosek Małopolskiego Centrum Edukacji zgodne z B1 i J1."
+  },
+  {
+   "ref": "streets:wladyslawa_warnenczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Planty Sokolskie, kolejne nazwy Ku Plantom i T. Kościuszki oraz nadanie w 1917 r. porównano z M1; lata 1424–1444 i śmierć pod Warną zgadzają się w M1 i W1."
+  },
+  {
+   "ref": "streets:za_targiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza położenie za placem Nowowiejskim z targowiskiem i koniec lat 50. XX w.; dekada 1950–1959 w nagłówku i na osi jest zgodna z przyjętym zapisem."
+  },
+  {
+   "ref": "streets:zablocie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zaimki w DE poprawiono („damals erhielt er auch seinen heutigen Namen”); wieś w rękach Kazimierza od 1357 r., parafia św. Jakuba i zakres 1851–1880 (W 1880) zgodne z M1."
+  },
+  {
+   "ref": "streets:zagonow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Związek z ogrodem działkowym podano za M1 z zastrzeżeniem „prawdopodobnie” także w EN i DE; wytyczenie i nazwanie pod koniec lat 50. XX w. zgodne."
+  },
+  {
+   "ref": "streets:zaulek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dekerta Boczna do 1951 r. i nazwa od charakteru bocznej uliczki zgodne z M1; oś pokazuje jednak zmianę nazwy z 1951 r. jako pierwsze nadanie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1951 · Nadanie nazwy: Zaułek”, choć wiersz wyżej ulica ma już nazwę „Dekerta Boczna”, a opis mówi „Do 1951 r. ulica nosiła nazwę Dekerta Boczna”. To zmiana nazwy, nie pierwsze nadanie (ten sam błąd poprawiono przy ul. Zwycięstwa).",
+     "evidence": "M1: „do r. 1951 nosiła nazwę ul. Dekerta Bocznej. W r. 1951 otrzymała swą obecną nazwę”",
+     "fix": "Typ zdarzenia name_changed: „1951 · Zmiana nazwy · Zaułek”. Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zbrojow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Grunty rodziny Zbrojów, wytyczenie w latach 20. i nazwa z 1928 r. zgodne z M1; wpływ legendy o Rokiczanie i chłopie Zbroi pozostał przypuszczeniem w trzech językach."
+  },
+  {
+   "ref": "streets:zdrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza nazwę z 1928 r. od sąsiedztwa Miejskiego Szpitala Epidemicznego, późniejszego im. Jana Pawła II; oś 1920–1928 nie wykracza poza rok nadania."
+  },
+  {
+   "ref": "streets:zofii_kossak_szczuckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwałę z 23.10.2024 dla bezimiennej drogi porównano z B1, a lata 1889–1968 i określenie „powieściopisarka” z J1; dnia urodzenia zniekształconego przez OCR nie użyto."
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Oś ma teraz „1952 · Zmiana nazwy” po Miedzianej Bocznej, zgodnie z M1; tekst mówi o pamiątkowym charakterze i nie dopowiada, o które zwycięstwo chodzi."
+  },
+  {
+   "ref": "streets:lezce",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodów o nazwie Łężce; panel w trzech językach podaje pochodzenie i datę jako nieustalone, a kategoria „Inne” niczego nie przesądza."
+  },
+  {
+   "ref": "streets:slaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Średniowieczny trakt śląski przez Długą, Śląską, Wrocławską i Łokietka oraz nazwa z 1926 r. zgodne z M1; „dzisiejsza” odnosi się poprawnie tylko do Śląskiej."
+  },
+  {
+   "ref": "streets:swietego_filipa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek i oś mają ten sam zakres 1801–1807, a EN mówi już „the name was transferred”; kolejność św. Walentego (1499), Krowia (1521), św. Filipa (1807) zgodna z M1."
+  },
+  {
+   "ref": "streets:swietego_jacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "EN i DE podają wprost lata 20. XX w. jak PL; legenda z „prawdopodobnie”, forty 1849–1855 i rok 1926 zgodne z M1, a 1183 z W1 mieści się w „przed 1200” z M1."
+  },
+  {
+   "ref": "streets:swietego_sebastiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "EN i DE mają już datę wytyczenia („late 1870s”, „Ende der 1870er-Jahre”); kościół 1528–1821, nadanie w 1880 r. i przedłużenie z 1893 r. zgodne z M1, ale zakres powstania sięga poza plan z 1878 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1870–1879 · Powstanie obiektu”, choć ulica jest już na planie z 1878 r., więc nie mogła powstać w 1879 r. Nota recenzenta mówi, że zakres kończy się na 1878, czyli panel nie odpowiada decyzji; przy ul. Ariańskiej ten sam plan P 1878 daje „1870–1878”.",
+     "evidence": "M1: „Wytyczona została pod koniec lat siedemdziesiątych XIX w. (P 1878)”; nota: „zapisano jako zakres dekady do 1878 r., bo ulica jest na planie z tego roku”",
+     "fix": "„1870–1878 · Powstanie obiektu · św. Sebastiana”. Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietego_tomasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Żydowska ma na osi najstarszy datowany zapis z 1494 r.; pełne hasło M1 (D088) potwierdza kościół z 1618 r., nazwy odcinków, uchwałę z 1881 r. i Solskiego od 1955 r., a B1 powrót nazwy w 1990 r."
+  },
+  {
+   "ref": "streets:swietego_wawrzynca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Platea s. Laurencii z 1390 r., Wawrzyniecka (1792, do połowy XIX w.) i odcinek za Starowiślną z ok. 1909 r. zgodne z M1; zachowano „być może” przy wcześniejszej drodze."
+  },
+  {
+   "ref": "streets:swietego_lazarza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Szpital w tym miejscu od 1788 r., nieoficjalna nazwa 3 Maja (P 1906) i nadanie przez Radę Miejską w 1909 r. zgodne z M1; zakres powstania ulicy pomija jej obecność na planie z 1878 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1851–1900 · Powstanie obiektu”, choć hasło wskazuje ulicę już na planie z 1878 r.; zakres dopuszcza więc powstanie 22 lata po jej zaznaczeniu. Przy ul. Bonifraterskiej i ul. Powiśle „druga połowa XIX w.” z tym samym P 1878 daje „1851–1878”.",
+     "evidence": "M1: „Ulica ukształtowała się w drugiej połowie XIX w. (P 1878), ale do początku XX w. była bezimienna.”",
+     "fix": "„1851–1878 · Powstanie obiektu · św. Łazarza”. Teksty PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:swietej_agnieszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podpis źródła ma już poprawne „św. Agnieszki”; kościół św. św. Agnieszki i Łucji z połowy XV w., klasztor bernardynek do 1801 r. i zapis z 1836 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:swietej_marii_magdaleny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zburzenie kościoła i powstanie placu w 1811 r., zapis z 1880 r. i plac Wita Stwosza od 1952 r. zgodne z M1; przywrócenie nazwy 8.09.1990 potwierdza też B1."
+  },
+  {
+   "ref": "landmarks:blonia_krakowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie z 28.06.2023 zgodne z B1, wieloletni zwyczajowy użytek i wpis do rejestru bez słowa „park” z J1, a rozległa łąka i dawne pastwisko gminne z W1."
+  },
+  {
+   "ref": "landmarks:estakada_obroncow_lwowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 26.06.2002 dla projektowanej estakady nad ul. Wielicką zgodna z B1, budowa w 2003 r. z W1; stopień „Odczytane z samej nazwy” uczciwy, bo akt nie objaśnia patronów."
+  },
+  {
+   "ref": "landmarks:most_pilsudskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytuł PL, EN i DE zawiera już człon „Marszałka”, zgodnie z B1; zmianę z Mostu Tadeusza Kościuszki porównano z B1, biogram 1867–1935 z M1, a Drugi i Czwarty Most z W1."
+  },
+  {
+   "ref": "landmarks:most_kardynala_macharskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 30.08.2017 i położenie w ciągu S-7 zgodne z B1, wnioskodawcy (internauci, PAU) z J1; brak dat i biogramu patrona pokazano otwarcie."
+  },
+  {
+   "ref": "landmarks:os_krzeslawice",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów o nazwie Krzesławice; panel podaje datę i pochodzenie jako nieustalone, bez domysłów i bez źródeł."
+  },
+  {
+   "ref": "landmarks:os_ruszcza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dla nazwy Ruszcza pakiet nie ma żadnego dowodu; panel w PL, EN i DE zgodnie mówi, że pochodzenie jest nieustalone."
+  },
+  {
+   "ref": "landmarks:os_wadow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 mówi tylko, że Wadów to obszar w Dzielnicy XVII, co zgadza się z dzielnicą w panelu; pochodzenie nazwy słusznie pozostawiono nieustalone."
+  },
+  {
+   "ref": "landmarks:os_zlotej_jesieni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "EN i DE przytaczają już polskie wyrażenie „złota jesień” z tłumaczeniem w nawiasie; data 24.05.1995 i Dzielnica XVI zgodne z B1, a stopień wiedzy „z samej nazwy” właściwy."
+  },
+  {
+   "ref": "landmarks:park_lotnikow_polskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek i oś zaczynają się od uchwały z 13.04.2005 (B2), a akt z 14.09.2022 (B1) opisano jako formalne nadanie; tekst mówi, że data odejścia od Parku Kultury i Wypoczynku (W1) jest nieustalona."
+  },
+  {
+   "ref": "landmarks:park_bagry_wielkie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie z 14.09.2016 (B1) i ponowne z 8.07.2020 (B2) są w tekście i na osi; związek z zalewem Bagry Wielkie i terenami przyległymi wynika z J1."
+  },
+  {
+   "ref": "landmarks:park_strzelecki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 6.03.2024 zgodny z B1, a użyczenie terenu przez Towarzystwo Strzeleckie „Bractwo Kurkowe” z J1; żaden dokument nie objaśnia jednak nazwy, a panel oznacza jej pochodzenie jako potwierdzone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zawyżony stopień wiedzy: panel podaje „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a jedyne objaśnienie „Nazwa utworzona od przymiotnika „strzelecki”” jest samym odczytaniem słowa. Czytelnik może uznać, że uchwała potwierdza pochodzenie nazwy. W tej samej sytuacji (akt bez objaśnienia) os. Złotej Jesieni i Park Lotników Polskich mają „Odczytane z samej nazwy”.",
+     "evidence": "B1: „nadaje się nazwę Park Strzelecki” (bez uzasadnienia nazwy); nota: J1 „nie podaje wprost powodu nazwy, dlatego tekst nie wyprowadza nazwy od Towarzystwa”",
+     "fix": "Stopień wiedzy name_only: PL „Odczytane z samej nazwy”, EN “Read from the name alone”, DE „Nur aus dem Namen erschlossen“ (ze standardowym zdaniem pod etykietą). Tekst etymologii PL, EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "landmarks:park_zaczarowana_dorozka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytuł EN ma już „Enchanted Cab Park”, spójnie z polem znaczenia i opisem; uchwała z 7.11.2018 zgodna z B1, a wiersz Gałczyńskiego i Jan Kaczara mieszkający w pobliżu z J1."
+  }
+ ]
+}

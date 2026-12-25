@@ -1,0 +1,1653 @@
+{
+ "pack": "R04",
+ "items": [
+  {
+   "ref": "streets:czarodziejska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "W 1917 r. zmieniono nieoficjalną nazwę Twardowskiego na Czarodziejską."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czechoslowacka",
+   "decision": "fixed",
+   "reason": "Rok 1961 dotyczy dawnej nazwy Tyniecka Boczna, więc nagłówek nie podaje roku; poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek bez roku; poświadczenie z 1961 r. zostaje w dziejach pod dawną nazwą."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: “in the 1950s”; DE ujednolicono."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Hasło nie podaje daty nadania obecnej nazwy, a zapis z 1961 r. dotyczy nazwy Tyniecka Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czechoslowacka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna nadana została być może przez skojarzenie z istniejącą już wcześniej ul. Praską"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Czechosłowacji. Nadano ją być może przez skojarzenie z istniejącą już wcześniej ul. Praską. Ulicę wytyczono w latach pięćdziesiątych XX w.; początkowo nosiła nazwę Tyniecka Boczna, pod którą odnotowano ją w 1961 r.",
+      "en": "The name is derived from Czechoslovakia. It may have been given by association with ulica Praska (Prague Street), which already existed. The street was laid out in the 1950s and was initially called Tyniecka Boczna, the name under which it was recorded in 1961.",
+      "de": "Der Name ist von der Tschechoslowakei abgeleitet. Vergeben wurde er womöglich in Anlehnung an die schon früher bestehende ulica Praska (Prager Straße). Die Straße wurde in den 1950er-Jahren angelegt und hieß zunächst Tyniecka Boczna; unter diesem Namen ist sie 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna nadana została być może przez skojarzenie z istniejącą już wcześniej ul. Praską"
+      },
+      {
+       "id": "M1",
+       "quote": "początkowo nosiła nazwę ul. TYnieckiej Bocznej (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Czechoslovak",
+     "de": "Tschechoslowakisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Tyniecka Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "wytyczona w latach pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych XX w., początkowo nosiła nazwę ul. TYnieckiej Bocznej (W 1961)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Tyniecka Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "nosiła nazwę ul. TYnieckiej Bocznej (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych XX w., początkowo nosiła nazwę ul. TYnieckiej Bocznej (W 1961)."
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_date"
+    ],
+    "note": "Data zmiany na obecną nazwę nieznana. Motywacja to tylko przypuszczenie źródła."
+   }
+  },
+  {
+   "ref": "streets:czeladnicza",
+   "decision": "fixed",
+   "reason": "Rok 1961 dotyczy dawnej nazwy W. Halczyna Boczna, więc nagłówek nie podaje roku; poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek bez roku; poświadczenie z 1961 r. zostaje w dziejach pod dawną nazwą."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: “in the 1950s”; DE ujednolicono."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Hasło nie podaje daty zmiany na obecną nazwę, a zapis z 1961 r. dotyczy nazwy W. Halczyna Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czeladnicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „czeladniczy”; przyczyn jej nadania nie ustalono. Ulica powstała w latach pięćdziesiątych XX w. i początkowo nazywała się ul. W. Halczyna Boczna; pod tą nazwą odnotowano ją w 1961 r.",
+      "en": "The name comes from the adjective “czeladniczy” (relating to journeymen); the reasons for choosing it have not been established. The street was created in the 1950s and was initially called ulica W. Halczyna Boczna; it was recorded under that name in 1961.",
+      "de": "Der Name geht auf das Adjektiv „czeladniczy“ (Gesellen-) zurück; die Gründe für die Benennung sind nicht geklärt. Die Straße entstand in den 1950er-Jahren und hieß zunächst ulica W. Halczyna Boczna; unter diesem Namen ist sie 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa (od przymiotnika czeladniczy) nadana z nie ustalonych przyczyn."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Journeymen’s",
+     "de": "Gesellen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "W. Halczyna Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "W. Halczyna Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "zrazu nazywała się ul. Halczyna Boczna (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach pięćdziesiątych i zrazu nazywała się ul. Halczyna Boczna (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data nadania obecnej nazwy nie jest podana w źródle. Inicjał „W.” w dawnej nazwie według N1 (OCR go pominął)."
+   }
+  },
+  {
+   "ref": "streets:czeslawa_milosza",
+   "decision": "kept",
+   "reason": "Daty życia 1911–2004 w etykiecie są pewne i zgodne z W1; błędne „ok.” powstawało w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” z końcówki „czerwca” usunięte w release_projection.py; etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czwartakow",
+   "decision": "fixed",
+   "reason": "Akt z 1991 r. ma tę samą nazwę po obu stronach zmiany, więc jej nie nadaje; opisano to w tekście, a zdarzenie zmieniono na poświadczenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek bez roku, zdanie o uchwale w PL/EN/DE, zdarzenie jako name_attested; relację dokumentu ustala kod."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Nazwa istniała już przed uchwałą z 1991 r., a roku jej nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czwartakow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od słowa „czwartacy”, oznaczającego żołnierzy czwartego pułku. Uchwała z 14 czerwca 1991 r. wymienia ulicę w wykazie zmian, ale z nazwą w niezmienionym brzmieniu.",
+      "en": "The name is formed from the word “czwartacy”, meaning soldiers of a fourth regiment. A resolution of 14 June 1991 includes the street in its list of changes, but with the name unchanged.",
+      "de": "Der Name ist vom Wort „czwartacy“ gebildet, das Soldaten eines vierten Regiments bezeichnet. Ein Beschluss vom 14. Juni 1991 führt die Straße in der Liste der Änderungen auf, jedoch mit unverändertem Namen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 17/ ul. Czwartaków - na ul. Czwartaków"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Soldiers of the Fourth Regiment",
+     "de": "Soldaten des vierten Regiments"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Czwartaków",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 17/ ul. Czwartaków - na ul. Czwartaków"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Dowody nie wskazują, o którą formację chodzi (W1 opisuje pułk z czasów Królestwa Kongresowego, ale nie dowodzi patronatu). Uchwała z 1991 r. ma tę samą nazwę po obu stronach zmiany, więc zapisano ją jako poświadczenie, nie nadanie."
+   }
+  },
+  {
+   "ref": "streets:czysta",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1892,
+    "reason": "Ulica wytyczona w 1891 r. otrzymała nazwę w 1892 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czyzynskie",
+   "decision": "kept",
+   "reason": "Akt nadaje nazwę bez objaśnienia, więc name_only jest właściwe; uwaga dotyczy podpisu w interfejsie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Brzmienie etykiety stopnia wiedzy poprawiono w i18n."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czyzowka",
+   "decision": "fixed",
+   "reason": "Hasło datuje powstanie i nazwanie ulicy na początek XX w., a nie na cały wiek; zawężono zakres obu zdarzeń.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Oba zdarzenia mają zakres 1901–1910 zamiast całego XX w.; nagłówek dostał ten sam okres."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1901,
+    "end": 1910,
+    "reason": "Nazwę nadano na początku XX w., razem z powstaniem ulicy; dokładny rok nieznany."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czyzowka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy jest upamiętnieniem nazwy wsi Czyżowej (Czyżów, Czyżówka)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia dawną wieś Czyżową (Czyżów, Czyżówkę), zwaną tak od rzeczki Czyżowej, dawnej młynówki Wilgi. Ulica powstała i otrzymała nazwę na początku XX w.",
+      "en": "The name commemorates the former village of Czyżowa (Czyżów, Czyżówka), named after the stream Czyżowa, a former millrace of the Wilga. The street was created and named at the beginning of the 20th century.",
+      "de": "Der Name erinnert an das ehemalige Dorf Czyżowa (Czyżów, Czyżówka), benannt nach dem Bach Czyżowa, einem ehemaligen Mühlgraben der Wilga. Die Straße entstand und erhielt ihren Namen zu Beginn des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulicy jest upamiętnieniem nazwy wsi Czyżowej (Czyżów, Czyżówka)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Czyżówka",
+      "precision": "range",
+      "start": 1901,
+      "end": 1910,
+      "original_label": "powstała na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Czyżówka",
+      "precision": "range",
+      "start": 1901,
+      "end": 1910,
+      "original_label": "na początku XX w.; wtedy też nadano jej nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres 1901–1910 oddaje „początek XX w.”; dokładnego roku hasło nie podaje."
+   }
+  },
+  {
+   "ref": "streets:dajwor",
+   "decision": "fixed",
+   "reason": "Najstarszy zapis nazwy Dajwór pochodzi z 1880 r., a rok 1885 dotyczy oznaczenia Wałowa; poprawiono zdarzenie i zapis dekady.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek i zdarzenie wskazują 1880 r.; zapis Wałowa z 1885 r. pozostaje osobno."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Hasło podaje jako najstarszy zapis nazwy na planach rok 1880; roku nadania nie podaje."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dajwor",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1640 posiadłość została wydzierżawiona niejakiemu Marcinowi Dajworowi - i jego to nazwisko stało się z czasem nazwą folwarku"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od folwarku Dajwór, który w 1640 r. wydzierżawiono Marcinowi Dajworowi; jego nazwisko stało się z czasem nazwą folwarku. Ulicę wytyczono po 1845 r., a nazwa pojawiła się na planach w latach osiemdziesiątych XIX w. Czasem oznaczano ją też jako ul. Wałową (1885).",
+      "en": "The name comes from the Dajwór manor farm, leased in 1640 to Marcin Dajwór, whose surname in time became the name of the farm. The street was laid out after 1845, and the name appeared on plans in the 1880s. It was sometimes also marked as ulica Wałowa (1885).",
+      "de": "Der Name geht auf das Vorwerk Dajwór zurück: 1640 wurde das Anwesen an Marcin Dajwór verpachtet, dessen Familienname mit der Zeit zum Namen des Vorwerks wurde. Die Straße wurde nach 1845 angelegt; der Name erschien in den 1880er-Jahren auf Plänen. Gelegentlich wurde sie auch als ulica Wałowa bezeichnet (1885)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1640 posiadłość została wydzierżawiona niejakiemu Marcinowi Dajworowi - i jego to nazwisko stało się z czasem nazwą folwarku"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po r. 1845, nazwa jej pojawiła się na planach w latach osiemdziesiątych"
+      },
+      {
+       "id": "M1",
+       "quote": "Czasem (P 1885) oznaczano ją jako ul. Wałową"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Dajwór",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwa jej pojawiła się na planach w latach osiemdziesiątych (W 1880, DRK 1881)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Wałowa",
+      "precision": "year",
+      "start": 1885,
+      "end": null,
+      "original_label": "(P 1885) oznaczano ją jako ul. Wałową",
+      "ev": {
+       "id": "M1",
+       "quote": "Czasem (P 1885) oznaczano ją jako ul. Wałową"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 („Daj wór” → Miodowa) nie został użyty jako dowód; hasło M1 opisuje tę ulicę."
+   }
+  },
+  {
+   "ref": "streets:daleka",
+   "decision": "kept",
+   "reason": "Uchwała z 2003 r. tylko opisuje przebieg istniejącej ulicy; etykieta to oddaje.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2003) ustala przebieg ulicy, a roku nadania nazwy dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:daliowa",
+   "decision": "kept",
+   "reason": "Akt nadaje nazwę bez objaśnienia, więc name_only jest właściwe; uwaga dotyczy podpisu w interfejsie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Brzmienie etykiety stopnia wiedzy poprawiono w i18n."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:daniela_chodowieckiego",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN i DE oraz dodano rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "W 1952 r. zmieniono nazwę Tadeusza Wyrwy-Furgalskiego na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:daniela_chodowieckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Daniel Chodowiecki",
+       "birth": 1726,
+       "death": 1801,
+       "wiki": "W1",
+       "role": {
+        "pl": "polsko-niemiecki malarz i rysownik",
+        "en": "Polish-German painter and draughtsman",
+        "de": "polnisch-deutscher Maler und Zeichner"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Daniel Mikołaj Chodowiecki (ur. 16 października 1726 w Gdańsku, zm. 7 lutego 1801 w Berlinie) – polsko-niemiecki malarz i rysownik."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DANIEL CHODOWIECKI (1726-1801), słynny malarz, grafIk i rysownik."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię i nazwisko Daniela Chodowieckiego (1726–1801), malarza, grafika i rysownika. Wytyczona w latach trzydziestych XX w., w 1937 r. otrzymała nazwę Tadeusza Wyrwy-Furgalskiego; w 1952 r. zmieniono ją na obecną.",
+      "en": "The street bears the first and last name of Daniel Chodowiecki (1726–1801), a painter, graphic artist and draughtsman. Laid out in the 1930s, it was named after Tadeusz Wyrwa-Furgalski in 1937; in 1952 the name was changed to the present one.",
+      "de": "Die Straße trägt Vor- und Nachnamen von Daniel Chodowiecki (1726–1801), einem Maler, Grafiker und Zeichner. In den 1930er-Jahren angelegt, wurde sie 1937 nach Tadeusz Wyrwa-Furgalski benannt; 1952 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 zmieniono ją na obecną"
+      },
+      {
+       "id": "M1",
+       "quote": "DANIEL CHODOWIECKI (1726-1801), słynny malarz, grafIk i rysownik."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Daniela Chodowieckiego",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Tadeusza Wyrwy-Furgalskiego",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w okresie międzywojennym, w latach trzydziestych, w r. 1937 otrzymała nazwę ul. Tadeusza Wyrwy-Furgalskiego (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Daniela Chodowieckiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 zmieniono ją na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 zmieniono ją na obecną"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:do_kopca",
+   "decision": "fixed",
+   "reason": "Akt z 1991 r. tylko nadaje nazwę i nie mówi, o jaki kopiec chodzi, więc znaczenie jest odczytane z brzmienia (name_only); uchwałę zapisano jako act_adopted.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. odcinek al. Marszałka Józefa Piłsudskiego nazwano al. Do Kopca."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:do_kopca",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "a na pozostałym odcinku na Al. Do Kopca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „do kopca”, czyli w kierunku kopca. Na mocy uchwały z 1991 r. otrzymał ją odcinek dotychczasowej al. Marszałka Józefa Piłsudskiego.",
+      "en": "The name is formed from the phrase “do kopca”, meaning “to the mound”. Under a 1991 resolution it was given to a section of what had been aleja Marszałka Józefa Piłsudskiego.",
+      "de": "Der Name ist von der Wendung „do kopca“ („zum Hügel“) abgeleitet. Durch einen Beschluss von 1991 erhielt ihn ein Abschnitt der bisherigen aleja Marszałka Józefa Piłsudskiego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego"
+      },
+      {
+       "id": "B1",
+       "quote": "od ul. Kukułczej do Al. Żubrowej na Al. Kasy Oszczędności m. Krakowa a na pozostałym odcinku na Al. Do Kopca"
+      }
+     ]
+    },
+    "literal": {
+     "en": "To the Mound",
+     "de": "Zum Hügel"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Do Kopca",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nadaje nazwę bez objaśnienia; znaczenie odczytano z brzmienia. Dokument nie mówi, o który kopiec chodzi."
+   }
+  },
+  {
+   "ref": "streets:do_sanktuarium_bozego_milosierdzia",
+   "decision": "kept",
+   "reason": "Sama nazwa w akcie podaje pełną nazwę sanktuarium, więc poziom document jest właściwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2001,
+    "reason": "Nazwę nadano uchwałą z 28 grudnia 2001 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dobrego_pasterza",
+   "decision": "fixed",
+   "reason": "Dowody nie łączą nazwy z kościołem, więc patronat pośredni był domysłem; zmieniono kind na none.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind „none” zamiast „indirect”; tekst PL/EN/DE bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Akt z 1999 r. koryguje tylko przebieg ulicy, a roku nadania nazwy dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dobrego_pasterza",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Dobrego Pasterza – określenia Jezusa Chrystusa w tradycji chrześcijańskiej.",
+      "en": "The name refers to the Good Shepherd, a title of Jesus Christ in Christian tradition.",
+      "de": "Der Name bezieht sich auf den Guten Hirten, eine Bezeichnung für Jesus Christus in der christlichen Tradition."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Good Shepherd",
+     "de": "Guter Hirte"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Dobrego Pasterza",
+      "precision": "day",
+      "start": "1999-03-17",
+      "end": null,
+      "original_label": "1999-03-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/103/99 z dnia 1999-03-17, § 2: Wprowadza się korektę przebiegu niżej wymienionych ulic, ustalając ciąg komunikacyjny: 2/ ul. Dobrego Pasterza"
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_act",
+     "religious_title"
+    ],
+    "note": "Dowody nie zawierają aktu nadania nazwy (B1 dotyczy tylko przebiegu); związku nazwy z kościołem z W1 dowody nie potwierdzają."
+   }
+  },
+  {
+   "ref": "streets:doktora_ludwika_zamenhofa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1931,
+    "reason": "Obecną nazwę ulica otrzymała w 1931 r., wcześniej nazywała się Niecała."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:doktora_mieczyslawa_owcy_orwicza",
+   "decision": "kept",
+   "reason": "Etykieta wiernie oddaje hasło, łącznie z niedatowanym przywróceniem nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Do 1952 r. ulica miała inną nazwę, potem Owcy-Orwicza; data przywrócenia tej nazwy po epizodzie z 1991 r. jest nieznana („wkrótce”)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:doktora_tadeusza_kudlinskiego",
+   "decision": "fixed",
+   "reason": "Akt podaje imię i nazwisko, a dowody nie wskazują innej osoby tak nazwanej, więc flaga homonym_risk była nieuzasadniona.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Bez drugiej osoby o tym imieniu i nazwisku nie dodajemy „najprawdopodobniej”; sprzeczność z kartą „prawdopodobny patron” usuwa zdjęcie flagi."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Usunięto flagę homonym_risk, a z nią ostrzeżenie o innych osobach."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Nazwę nadano uchwałą z 19 kwietnia 1995 r. ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:doktora_tadeusza_kudlinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Kudliński",
+       "birth": 1898,
+       "death": 1990,
+       "wiki": "W1",
+       "role": {
+        "pl": "krytyk teatralny i prozaik związany z Krakowem",
+        "en": "theatre critic and prose writer associated with Kraków",
+        "de": "mit Krakau verbundener Theaterkritiker und Prosaschriftsteller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dr. Tadeusza Kudlińskiego (1898–1990), krytyka teatralnego i prozaika związanego z Krakowem. Nadano ją w 1995 r. uchwałą Rady Miasta ulicy dotąd bezimiennej, łączącej ul. Piastowską z ul. Słonecznikową.",
+      "en": "The name refers to Dr Tadeusz Kudliński (1898–1990), a theatre critic and prose writer associated with Kraków. It was given in 1995 by a resolution of the City Council to a previously unnamed street linking Piastowska Street with Słonecznikowa Street.",
+      "de": "Der Name bezieht sich auf Dr. Tadeusz Kudliński (1898–1990), einen mit Krakau verbundenen Theaterkritiker und Prosaschriftsteller. Er wurde 1995 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße gegeben, die die Piastowska-Straße mit der Słonecznikowa-Straße verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      },
+      {
+       "id": "W1",
+       "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Doktora Tadeusza Kudlińskiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje imię i nazwisko bez biogramu; W1 nie wspomina o tytule „dr”. Dowody nie wskazują innej osoby o tym imieniu i nazwisku, dlatego bez flagi homonym_risk."
+   }
+  },
+  {
+   "ref": "streets:doktora_twardego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i aktem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. ul. Wandy Wasilewskiej przemianowano na Doktora Twardego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dolnych_mlynow",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1858,
+    "reason": "Obecną nazwę nadano w 1858 r.; zapis z 1807 r. dotyczy nazwy Dolna."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dominikanska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1824,
+    "reason": "Ulicę przeprowadzono i nazwano w 1824 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dominikanski",
+   "decision": "fixed",
+   "reason": "Rok 1434 dotyczy dawnej nazwy Szeroka; obecną nadano w latach 70. XIX w. Poprawiono nagłówek i zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek podaje okres 1870–1879; zapisy z XV–XVI w. zostają pod dawną nazwą."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1870,
+    "end": 1879,
+    "reason": "Nazwę Szeroka zmieniono na obecną w latach siedemdziesiątych XIX w."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dominikanski",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dominikanów, którzy w 1223 r. objęli stojący przy placu kościół Świętej Trójcy. Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej; w źródłach pojawiła się ona w XV w., początkowo w formie łacińskiej (1434) i niemieckiej (1435), a w polskiej od XVI w. Na obecną zmieniono ją w latach siedemdziesiątych XIX w.",
+      "en": "The name refers to the Dominicans, who took over the Holy Trinity Church beside the square in 1223. Until the 19th century the square was called Szeroka (“Broad”), a name prompted by its shape; it appeared in the sources in the 15th century, first in Latin (1434) and German (1435) forms, and in Polish from the 16th century. It was changed to the present name in the 1870s.",
+      "de": "Der Name bezieht sich auf die Dominikaner, die 1223 die Dreifaltigkeitskirche am Platz übernahmen. Bis ins 19. Jahrhundert trug der Platz wegen seiner Form den Namen Szeroka („Breite“); dieser erscheint in den Quellen im 15. Jahrhundert, zunächst in lateinischer (1434) und deutscher (1435) Form, auf Polnisch ab dem 16. Jahrhundert. In den 1870er-Jahren wurde er durch den heutigen ersetzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      },
+      {
+       "id": "M1",
+       "quote": "Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      },
+      {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dominican",
+     "de": "Dominikaner"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea Lata",
+      "precision": "year",
+      "start": 1434,
+      "end": null,
+      "original_label": "In platea Lata 1434",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Breitengasse",
+      "precision": "year",
+      "start": 1435,
+      "end": null,
+      "original_label": "der Breitengassen 1435",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1570,
+      "end": null,
+      "original_label": "1570",
+      "ev": {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dominikański",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     }
+    ],
+    "flags": [
+     "origin_inferred"
+    ],
+    "note": "Związek z dominikanami wnioskowany z M1 (kościół Św. Trójcy); Wikipedia nie użyta do etymologii."
+   }
+  },
+  {
+   "ref": "streets:domowa",
+   "decision": "kept",
+   "reason": "Akt nadaje nazwę bez objaśnienia, więc name_only jest właściwe; uwaga dotyczy podpisu w interfejsie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Brzmienie etykiety stopnia wiedzy poprawiono w i18n."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dworska",
+   "decision": "fixed",
+   "reason": "Dodano pominiętą informację o kolejce z kamieniołomu do Wisły, bez której zdanie o drodze wzdłuż toru było niezrozumiałe.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Tekst PL/EN/DE objaśnia kolejkę; dodano cytat z hasła."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Droga wzdłuż toru otrzymała nazwę Dworska w 1912 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dworska",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Droga wzdłuż toru otrzymała w 1912 r (DRK 1912) nazwę ul. Dworskiej - znajdowały się tam wówczas zabudowania XVII-wiecznego dworu kapitulnego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od zabudowań XVII-wiecznego dworu kapitulnego, które znajdowały się przy tej drodze. Pod koniec XIX w. zbudowano kolejkę łączącą kamieniołom w tzw. Skałach Twardowskiego z brzegiem Wisły; droga wzdłuż jej toru otrzymała w 1912 r. nazwę Dworska.",
+      "en": "The name comes from the buildings of a 17th-century chapter manor that stood by this road. At the end of the 19th century a light railway was built to link the quarry in the so-called Skały Twardowskiego (Twardowski Rocks) with the bank of the Vistula; the road along its track was named Dworska in 1912.",
+      "de": "Der Name geht auf die Gebäude eines Kapitelhofs aus dem 17. Jahrhundert zurück, die an diesem Weg standen. Ende des 19. Jahrhunderts wurde eine Kleinbahn gebaut, die den Steinbruch in den sogenannten Skały Twardowskiego (Twardowski-Felsen) mit dem Weichselufer verband; der Weg entlang ihres Gleises erhielt 1912 den Namen Dworska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Droga wzdłuż toru otrzymała w 1912 r (DRK 1912) nazwę ul. Dworskiej - znajdowały się tam wówczas zabudowania XVII-wiecznego dworu kapitulnego."
+      },
+      {
+       "id": "M1",
+       "quote": "Pod koniec XIX w. zbudowano kolejkę, łączącą kamieniołom w tzw. Skałach Twardowskiego z brzegiem Wisły."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Manor house",
+     "de": "Herrenhaus"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Dworska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w 1912 r",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga wzdłuż toru otrzymała w 1912 r (DRK 1912) nazwę ul. Dworskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:dzialkowa",
+   "decision": "kept",
+   "reason": "Uchwała z 2000 r. tylko ustala przebieg istniejącej ulicy; etykieta to oddaje.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2000) ustala przebieg ulicy, a roku nadania nazwy dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dabrowki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "W 1917 r. zmieniono nazwę Wandy na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dabska",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekad w EN i DE oraz dodano rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "W 1965 r. zmieniono nazwę Barakowa na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dabska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę, uzasadnioną położeniem na terenie dzielnicy Dąbie, nadano w 1965 r., gdy ulicę przebudowano i przedłużono. Powstała ona w latach pięćdziesiątych XIX w. jako droga dojazdowa do budowanych fortyfikacji. W latach dwudziestych XX w. otrzymała nazwę Barakowa, co prawdopodobnie usankcjonowało nazwę zwyczajową: stał przy niej barak dla bezdomnych.",
+      "en": "The name, justified by the location in the Dąbie district, was given in 1965, when the street was rebuilt and extended. The street was created in the 1850s as an access road to fortifications then under construction. In the 1920s it was named Barakowa, which probably made a customary name official: a barrack for the homeless stood there.",
+      "de": "Der Name, begründet durch die Lage im Stadtteil Dąbie, wurde 1965 vergeben, als die Straße umgebaut und verlängert wurde. Sie entstand in den 1850er-Jahren als Zufahrtsweg zu damals im Bau befindlichen Befestigungen. In den 1920er-Jahren erhielt sie den Namen Barakowa, womit wahrscheinlich ein gebräuchlicher Name amtlich bestätigt wurde: An ihr stand eine Obdachlosenbaracke."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      },
+      {
+       "id": "M1",
+       "quote": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała w latach pięćdziesIątych XIX w. jako droga dojazdowa do budowanych wówczas nad Białuchą fortyfikacji"
+      },
+      {
+       "id": "M1",
+       "quote": "Było to prawdopodobnie usankcjonowanie nazwy zwyczajowej, ponieważ jedynym wymienionym przy ulicy zabudowaniem był barak dla bezdomnych"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dąbie",
+     "de": "Dąbie"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Dąbska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1859,
+      "original_label": "w latach pięćdziesIątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach pięćdziesIątych XIX w. jako droga dojazdowa do budowanych wówczas nad Białuchą fortyfikacji"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Barakowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach dwudziestych naszego wieku otrzymała nazwę ul. Barakowej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dąbska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Dąbska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 ulicę przebudowano i przedłużono oraz zmieniono jej nazwę na obecną, uzasadnioną położeniem na terenie dzielnicy Dąbie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:debnicka",
+   "decision": "fixed",
+   "reason": "Treść zgodna z hasłem; poprawiono zapis dekady w EN i DE oraz dodano rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Do 1965 r. ulica nosiła nazwę Szwedzka Boczna, potem obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:debnicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano jej w związku z położeniem na terenie Dębnik."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w związku z położeniem ulicy na terenie Dębnik. Ulicę wytyczono na początku lat sześćdziesiątych XX w. i do 1965 r. nosiła nazwę Szwedzka Boczna.",
+      "en": "The name was given because the street lies in the Dębniki area. The street was laid out in the early 1960s and until 1965 was called Szwedzka Boczna.",
+      "de": "Der Name wurde vergeben, weil die Straße im Gebiet von Dębniki liegt. Die Straße wurde Anfang der 1960er-Jahre angelegt und hieß bis 1965 Szwedzka Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano jej w związku z położeniem na terenie Dębnik."
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Szwedzka Boczna",
+      "precision": "range",
+      "start": 1960,
+      "end": 1964,
+      "original_label": "na początku lat sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dębnicka",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono ją na początku lat sześćdziesiątych XX w. i do r. 1965 nosiła nazwę ul. Szwedzkiej Bocznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data zmiany podana jako „do r. 1965”; dokładna data nieznana."
+   }
+  },
+  {
+   "ref": "streets:debowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. zmieniono nazwę Jana Sobieskiego na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dluga",
+   "decision": "fixed",
+   "reason": "Dodano szlak handlowy i dzieje dalszego odcinka; zapis z 1785 r. dotyczy tylko tego odcinka, więc przeniesiono go ze zdarzeń do tekstu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Tekst PL/EN/DE uzupełniony; usunięto mylące zdarzenie z 1785 r."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1466,
+    "reason": "Roku nadania brak; najstarszy zapis to łacińska postać tej samej nazwy „In longa platea” z 1466 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dluga",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu ulica, mimo że uważana za długą, sięgała tylko do okolicy dzisiejszej ul. Słowiańskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „długa”. Ulica jest częścią średniowiecznego szlaku handlowego z Krakowa przez Olkusz i Sławków na Śląsk. Najstarsze zapisy z XV w. podają łacińską formę „In longa platea”, a w XVI w. pojawia się polska forma „Długa ulica”. W średniowieczu ulica sięgała tylko do okolic dzisiejszej ul. Słowiańskiej; jej dalszy ciąg w 1744 r. nazywano Ulicą ku składom solnym, a w 1785 r. już Długą.",
+      "en": "The name comes from the adjective “długa” (long). The street is part of a medieval trade route from Kraków through Olkusz and Sławków to Silesia. The earliest records, from the 15th century, give the Latin form “In longa platea”; the Polish form “Długa ulica” appears in the 16th century. In the Middle Ages the street reached only as far as the area of today’s ulica Słowiańska; its continuation was called Ulica ku składom solnym (Street towards the Salt Stores) in 1744 and already Długa in 1785.",
+      "de": "Der Name stammt vom Adjektiv „długa“ (lang). Die Straße ist Teil eines mittelalterlichen Handelswegs von Krakau über Olkusz und Sławków nach Schlesien. Die ältesten Belege aus dem 15. Jahrhundert nennen die lateinische Form „In longa platea“, im 16. Jahrhundert erscheint die polnische Form „Długa ulica“. Im Mittelalter reichte die Straße nur bis in die Gegend der heutigen ulica Słowiańska; ihre Fortsetzung hieß 1744 Ulica ku składom solnym (Straße zu den Salzlagern) und 1785 bereits Długa."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwsze zapiski na jej temat pochodzą z XV w.: In longa platea 1466 DKlep 57, In platea Longa 1476 MPH VI, 449"
+      },
+      {
+       "id": "M1",
+       "quote": "Polska postać nazwy pojawia się w XVI w.: Z Kleparza: Długa ulica"
+      },
+      {
+       "id": "M1",
+       "quote": "szlaku handlowego z Krakowa przez Olkusz, Sławków na Śląsk"
+      },
+      {
+       "id": "M1",
+       "quote": "W średniowieczu ulica, mimo że uważana za długą, sięgała tylko do okolicy dzisiejszej ul. Słowiańskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Na P 1744 jest to Ulica ku składom solnym, na P 1785 już ulica Długa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Long",
+     "de": "Lang"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "In longa platea",
+      "precision": "year",
+      "start": 1466,
+      "end": null,
+      "original_label": "In longa platea 1466",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapiski na jej temat pochodzą z XV w.: In longa platea 1466 DKlep 57, In platea Longa 1476 MPH VI, 449"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Długa",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "Na Długiej ulicy kleparskie ku kościołowi ś. Krzyża 1564",
+      "ev": {
+       "id": "M1",
+       "quote": "Na Długiej ulicy kleparskie ku kościołowi ś. Krzyża 1564 LKról 13, 29"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Długa",
+      "precision": "range",
+      "start": 1901,
+      "end": 1911,
+      "original_label": "na początku XX w. (DRK 1911)",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecny wylot ulicy i plac Nowy Kleparz ukształtowane zostały na początku XX w. (DRK 1911)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zapis z 1785 r. dotyczy dalszego odcinka, dlatego jest w tekście, a nie w zdarzeniach. Rok 1911 to data źródła, stąd zakres dla „początku XX w.”. Monografia nie podaje daty nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:edmunda_biernackiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i aktem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. ul. Henryka Biernackiego przemianowano na Edmunda Biernackiego, czyli zmieniono patrona."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:edmunda_krzymuskiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie opisuje akt z 1994 r. jako korektę pisowni; błąd był tylko w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Naprawione polem header: poświadczenie z 1977 r. zamiast nadania w 1994 r."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1977,
+    "reason": "Nazwę, jeszcze w pisowni „Krzymulskiego”, wymienia dziennik urzędowy z 1977 r.; akt z 1994 r. to korekta pisowni."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:edmunda_neussera",
+   "decision": "fixed",
+   "reason": "W zdaniu o 1996 r. niemieckie „bisher” było błędne; zastąpiono je „bis dahin”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „die bis dahin keinen Namen hatte“."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Nazwę nadano uchwałą z 18 września 1996 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:edmunda_neussera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Edmund Neusser",
+       "birth": 1852,
+       "death": 1912,
+       "wiki": "W1",
+       "role": {
+        "pl": "austriacki lekarz internista, pianista",
+        "en": "Austrian internist and pianist",
+        "de": "österreichischer Internist und Pianist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Edmund Neusser, od 1905 Edmund von Neusser (ur. 1 grudnia 1852 w Swoszowicach, zm. 30 lipca 1912 w Bad Fischau) – austriacki lekarz internista, pianista"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Edmunda Neussera"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa od Edmunda Neussera (1852–1912), austriackiego lekarza internisty urodzonego w Swoszowicach. Nazwę nadano w 1996 r. ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to Edmund Neusser (1852–1912), an Austrian internist born in Swoszowice. The name was given in 1996 to a street that had not previously had one.",
+      "de": "Der Name bezieht sich auf Edmund Neusser (1852–1912), einen österreichischen Internisten, der in Swoszowice geboren wurde. Der Name wurde 1996 einer Straße gegeben, die bis dahin keinen Namen hatte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Edmunda Neussera"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Edmunda Neussera",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "Uchwała nr LVIII/581/96 z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Edmunda Neussera"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:edwarda_bzymka_strzalkowskiego",
+   "decision": "fixed",
+   "reason": "Poprawiono niegramatyczne dopowiedzenie w wersji niemieckiej.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „einen Major der Heimatarmee (Armia Krajowa) und polnischen politischen Aktivisten“."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. ul. F. Jóźwiaka zmieniono na obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:edwarda_bzymka_strzalkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Edward Bzymek-Strzałkowski",
+       "birth": 1912,
+       "death": 1981,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski działacz polityczny, major Armii Krajowej i więzień Urzędu Bezpieczeństwa",
+        "en": "Polish political activist, Home Army major and prisoner of the Security Office (Urząd Bezpieczeństwa)",
+        "de": "polnischer politischer Aktivist, Major der Heimatarmee (Armia Krajowa) und Häftling des Sicherheitsamts (Urząd Bezpieczeństwa)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Edward Bzymek–Strzałkowski ps. Bazyli, Grudzień, Wolski, XII (ur. 12 października 1912 w Wymysłowie, zm. 14 sierpnia 1981 w Wesołej) – polski działacz polityczny, major Armii Krajowej i więzień Urzędu Bezpieczeństwa"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 43/ ul. F. Jóźwiaka - na ul. Edwarda „Bzymka”-Strzałkowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa od Edwarda Bzymka-Strzałkowskiego (1912–1981), majora Armii Krajowej i polskiego działacza politycznego. Nazwę nadano w 1991 r. zamiast dotychczasowej nazwy ul. F. Jóźwiaka.",
+      "en": "The name refers to Edward Bzymek-Strzałkowski (1912–1981), a major of the Home Army and a Polish political activist. It was given in 1991, replacing the earlier name ul. F. Jóźwiaka.",
+      "de": "Der Name bezieht sich auf Edward Bzymek-Strzałkowski (1912–1981), einen Major der Heimatarmee (Armia Krajowa) und polnischen politischen Aktivisten. Er wurde 1991 vergeben und ersetzte die bisherige Bezeichnung ul. F. Jóźwiaka."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 43/ ul. F. Jóźwiaka - na ul. Edwarda „Bzymka”-Strzałkowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Edwarda Bzymka-Strzałkowskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 43/ ul. F. Jóźwiaka - na ul. Edwarda „Bzymka”-Strzałkowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:edwarda_dembowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; brakowało tylko daty w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "Obecną nazwę aleja otrzymała około 1920 r.; rok 1937 dotyczy tylko przedłużenia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:edwarda_rydza_smiglego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; brakowało tylko roku w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14 czerwca 1991 r. ul. Armii Radzieckiej zmieniono na obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

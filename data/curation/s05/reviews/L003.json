@@ -1,0 +1,823 @@
+{
+ "batch": "L003",
+ "items": [
+  {
+   "ref": "landmarks:os_stalowe",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia i lat budowy, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); dodano pominięte w opisie lata budowy.",
+   "fixed": {
+    "ref": "landmarks:os_stalowe",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „stalowy” (wykonany ze stali). Do 1959 r. osiedle nosiło oznaczenie A-11. Powstało w latach 1954–1956.",
+      "en": "The name comes from the Polish adjective “stalowy” (made of steel). Until 1959 the estate was designated A-11. It was built between 1954 and 1956.",
+      "de": "Der Name stammt vom polnischen Adjektiv „stalowy“ (aus Stahl). Bis 1959 trug die Siedlung die Bezeichnung A-11. Sie wurde zwischen 1954 und 1956 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Stalowe (do 1959 Osiedle A-11)"
+      },
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1954–1956"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Steel",
+     "de": "Stahl"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Stalowe",
+      "precision": "range",
+      "start": 1954,
+      "end": 1956,
+      "original_label": "Osiedle powstało w latach 1954–1956",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1954–1956, jego dawne oznaczenie to A-11."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Stalowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do 1959 Osiedle A-11",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Stalowe (do 1959 Osiedle A-11)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_szkolne",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia i lat budowy, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); dodano pominięte w opisie lata budowy.",
+   "fixed": {
+    "ref": "landmarks:os_szkolne",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „szkolny” (związany ze szkołą). Do 1959 r. osiedle nosiło oznaczenie B-1. Powstało w latach 1950–1955.",
+      "en": "The name comes from the Polish adjective “szkolny” (related to a school). Until 1959 the estate was designated B-1. It was built between 1950 and 1955.",
+      "de": "Der Name stammt vom polnischen Adjektiv „szkolny“ (die Schule betreffend). Bis 1959 trug die Siedlung die Bezeichnung B-1. Sie wurde zwischen 1950 und 1955 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Szkolne (do roku 1959 osiedle B-1)"
+      },
+      {
+       "id": "W1",
+       "quote": "Osiedle Szkolne wybudowano w latach 1950–1955."
+      }
+     ]
+    },
+    "literal": {
+     "en": "School",
+     "de": "Schul-"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Szkolne",
+      "precision": "range",
+      "start": 1950,
+      "end": 1955,
+      "original_label": "wybudowano w latach 1950–1955",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Szkolne wybudowano w latach 1950–1955."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Szkolne",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle B-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Szkolne (do roku 1959 osiedle B-1)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_hutnicze",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”).",
+   "fixed": {
+    "ref": "landmarks:os_hutnicze",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „hutniczy” (związany z hutnictwem). Do 1959 r. osiedle nosiło oznaczenie A-33.",
+      "en": "The name comes from the Polish adjective “hutniczy” (related to metallurgy). Until 1959 the estate was designated A-33.",
+      "de": "Der Name stammt vom polnischen Adjektiv „hutniczy“ (das Hüttenwesen betreffend). Bis 1959 trug die Siedlung die Bezeichnung A-33."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Hutnicze (do roku 1959 Osiedle A-33)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Metallurgical",
+     "de": "Metallurgisch"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Hutnicze",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-33",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Hutnicze (do roku 1959 Osiedle A-33)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_teatralne",
+   "decision": "corrected",
+   "reason": "Teatr Ludowy nie jest związany z osobą, więc patronat to none/document (W1 wprost podaje źródło nazwy), nie indirect/name_only; dodano pominięte lata budowy, a w EN/DE znaczenie nazwy teatru, bez którego związek z „Teatralne” był nieczytelny.",
+   "fixed": {
+    "ref": "landmarks:os_teatralne",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Na terenie osiedla znajduje się Teatr Ludowy, od którego osiedle wzięło swą nazwę."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Osiedle wzięło swą nazwę od Teatru Ludowego, znajdującego się na jego terenie. Do 1959 r. osiedle nosiło oznaczenie C-1. Powstało w latach 1950–1953.",
+      "en": "The estate took its name from the Teatr Ludowy (People’s Theatre) located within it. Until 1959 the estate was designated C-1. It was built between 1950 and 1953.",
+      "de": "Die Siedlung erhielt ihren Namen vom Teatr Ludowy (Volkstheater), das sich auf ihrem Gebiet befindet. Bis 1959 trug die Siedlung die Bezeichnung C-1. Sie wurde zwischen 1950 und 1953 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Na terenie osiedla znajduje się Teatr Ludowy, od którego osiedle wzięło swą nazwę."
+      },
+      {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 1950–1953."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Theatre",
+     "de": "Theater"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Teatralne",
+      "precision": "range",
+      "start": 1950,
+      "end": 1953,
+      "original_label": "Zbudowane zostało w latach 1950–1953",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Teatralne (do 1959 Osiedle C-1) – zabytkowe osiedle w Krakowie, w dzielnicy XVIII, jedno z osiedli starszej części Nowej Huty, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy. Zbudowane zostało w latach 1950–1953."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Teatralne",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do 1959 Osiedle C-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Teatralne (do 1959 Osiedle C-1)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_gorali",
+   "decision": "corrected",
+   "reason": "Według W1 nazwa pochodzi od tytułu opery, a nie od upamiętnienia grupy, więc patronat to none/document i kategoria fiction_culture (nie collective/name_only i people_group); dodano lata budowy, a w EN/DE znaczenie tytułu i poprawne „in Osiedle Teatralne”.",
+   "fixed": {
+    "ref": "landmarks:os_gorali",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwę przyjęło od tytułu pierwszego przedstawienia wykonanego w teatrze na Osiedlu Teatralnym – opery autorstwa Wojciecha Bogusławskiego pt. Krakowiacy i górale."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od tytułu pierwszego przedstawienia w teatrze na Osiedlu Teatralnym, opery Wojciecha Bogusławskiego „Krakowiacy i górale”. Do 1959 r. osiedle nosiło oznaczenie C 2 Południe. Powstało w latach 1950–1953.",
+      "en": "The name comes from the title of the first performance staged in the theatre in Osiedle Teatralne: Wojciech Bogusławski’s opera “Krakowiacy i górale” (Cracovians and Highlanders). Until 1959 the estate was designated C 2 Południe. It was built between 1950 and 1953.",
+      "de": "Der Name stammt vom Titel der ersten Aufführung im Theater in der Siedlung Osiedle Teatralne: der Oper „Krakowiacy i górale“ (Krakauer und Goralen) von Wojciech Bogusławski. Bis 1959 trug die Siedlung die Bezeichnung C 2 Południe. Sie wurde zwischen 1950 und 1953 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwę przyjęło od tytułu pierwszego przedstawienia wykonanego w teatrze na Osiedlu Teatralnym – opery autorstwa Wojciecha Bogusławskiego pt. Krakowiacy i górale."
+      },
+      {
+       "id": "W1",
+       "quote": "Zostało zbudowane w latach 1950–1953."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Highlanders",
+     "de": "Goralen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Górali",
+      "precision": "range",
+      "start": 1950,
+      "end": 1953,
+      "original_label": "Zostało zbudowane w latach 1950–1953",
+      "ev": {
+       "id": "W1",
+       "quote": "Nazwę przyjęło od tytułu pierwszego przedstawienia wykonanego w teatrze na Osiedlu Teatralnym – opery autorstwa Wojciecha Bogusławskiego pt. Krakowiacy i górale. Zostało zbudowane w latach 1950–1953."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Górali",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle C 2 Południe",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Górali (do roku 1959 Osiedle C 2 Południe)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_urocze",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia i lat budowy, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); dodano pominięte w opisie lata budowy.",
+   "fixed": {
+    "ref": "landmarks:os_urocze",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „uroczy” (czarujący, pełen wdzięku). Do 1959 r. osiedle nosiło oznaczenie C-33. Powstało w latach 1956–1958.",
+      "en": "The name comes from the Polish adjective “uroczy” (charming, full of grace). Until 1959 the estate was designated C-33. It was built between 1956 and 1958.",
+      "de": "Der Name stammt vom polnischen Adjektiv „uroczy“ (reizend, anmutig). Bis 1959 trug die Siedlung die Bezeichnung C-33. Sie wurde zwischen 1956 und 1958 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Urocze (do roku 1959 Osiedle C-33)"
+      },
+      {
+       "id": "W2",
+       "quote": "Zostało zbudowane w latach 1956–1958."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Charming",
+     "de": "Reizend"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Urocze",
+      "precision": "range",
+      "start": 1956,
+      "end": 1958,
+      "original_label": "Zostało zbudowane w latach 1956–1958",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Urocze (do roku 1959 Osiedle C-33) – zabytkowe osiedle w Krakowie, jedno z osiedli starszej części Nowej Huty, w dzielnicy XVIII, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy. Zostało zbudowane w latach 1956–1958."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Urocze",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle C-33",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Urocze (do roku 1959 Osiedle C-33)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_zielone",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”).",
+   "fixed": {
+    "ref": "landmarks:os_zielone",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zielony” (mający barwę zieleni). Do 1959 r. osiedle nosiło oznaczenie B-2 Południe.",
+      "en": "The name comes from the Polish adjective “zielony” (green in colour). Until 1959 the estate was designated B-2 Południe.",
+      "de": "Der Name stammt vom polnischen Adjektiv „zielony“ (grün). Bis 1959 trug die Siedlung die Bezeichnung B-2 Południe."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Zielone (do roku 1959 osiedle B-2 Południe)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Green",
+     "de": "Grün"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Zielone",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle B-2 Południe",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Zielone (do roku 1959 osiedle B-2 Południe)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_zgody",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”).",
+   "fixed": {
+    "ref": "landmarks:os_zgody",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „zgoda” (porozumienie, harmonia). Do 1959 r. osiedle nosiło oznaczenie C-32.",
+      "en": "The name comes from the Polish noun “zgoda” (agreement, harmony). Until 1959 the estate was designated C-32.",
+      "de": "Der Name stammt vom polnischen Substantiv „zgoda“ (Einvernehmen, Eintracht). Bis 1959 trug die Siedlung die Bezeichnung C-32."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Zgody (do roku 1959 osiedle C-32)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Concord",
+     "de": "Eintracht"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Zgody",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle C-32",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Zgody (do roku 1959 osiedle C-32)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 w batchu dotyczy placu, nie osiedla; nie został użyty."
+   }
+  },
+  {
+   "ref": "landmarks:os_sloneczne",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”).",
+   "fixed": {
+    "ref": "landmarks:os_sloneczne",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „słoneczny” (nasłoneczniony, pełen słońca). Do 1959 r. osiedle nosiło oznaczenie B-33.",
+      "en": "The name comes from the Polish adjective “słoneczny” (sunny, full of sunshine). Until 1959 the estate was designated B-33.",
+      "de": "Der Name stammt vom polnischen Adjektiv „słoneczny“ (sonnig, voller Sonne). Bis 1959 trug die Siedlung die Bezeichnung B-33."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Słoneczne (do roku 1959 Osiedle B-33)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sunny",
+     "de": "Sonnig"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Słoneczne",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle B-33",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Słoneczne (do roku 1959 Osiedle B-33)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_szklane_domy",
+   "decision": "corrected",
+   "reason": "Literal DE „Glashäuser” znaczy przede wszystkim „szklarnie”; wizję z powieści oddaje „Gläserne Häuser”, zgodnie z opisem DE („gläserner Häuser”).",
+   "fixed": {
+    "ref": "landmarks:os_szklane_domy",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla nawiązuje do utopijnej wizji szklanych domów z powieści Stefana Żeromskiego pt. Przedwiośnie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do utopijnej wizji szklanych domów z powieści Stefana Żeromskiego „Przedwiośnie”. Do 1959 r. osiedle nosiło oznaczenie B-32.",
+      "en": "The name refers to the utopian vision of glass houses from Stefan Żeromski’s novel “Przedwiośnie”. Until 1959 the estate was designated B-32.",
+      "de": "Der Name bezieht sich auf die utopische Vision gläserner Häuser aus dem Roman „Przedwiośnie“ von Stefan Żeromski. Bis 1959 trug die Siedlung die Bezeichnung B-32."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla nawiązuje do utopijnej wizji szklanych domów z powieści Stefana Żeromskiego pt. Przedwiośnie."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Glass Houses",
+     "de": "Gläserne Häuser"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Szklane Domy",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle B-32",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Szklane Domy (do roku 1959 osiedle B-32)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_kolorowe",
+   "decision": "accepted",
+   "reason": "W2 nie podaje ani pochodzenia nazwy, ani dawnego oznaczenia czy dat; odczyt przymiotnika „kolorowy” jako name_only bez zdarzeń jest właściwy, a przekłady EN/DE są wierne."
+  },
+  {
+   "ref": "landmarks:os_handlowe",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); kategoria craft_trade (rzemiosło i handel), nie other.",
+   "fixed": {
+    "ref": "landmarks:os_handlowe",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „handlowy” (związany z handlem). Do 1959 r. osiedle nosiło oznaczenie D-2.",
+      "en": "The name comes from the Polish adjective “handlowy” (related to trade). Until 1959 the estate was designated D-2.",
+      "de": "Der Name stammt vom polnischen Adjektiv „handlowy“ (den Handel betreffend). Bis 1959 trug die Siedlung die Bezeichnung D-2."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Handlowe (do roku 1959 Osiedle D-2)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Commercial",
+     "de": "Handels-"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Handlowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle D-2",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Handlowe (do roku 1959 Osiedle D-2)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_spoldzielcze",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”).",
+   "fixed": {
+    "ref": "landmarks:os_spoldzielcze",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „spółdzielczy” (związany ze spółdzielnią). Do 1959 r. osiedle nosiło oznaczenie D-1.",
+      "en": "The name comes from the Polish adjective “spółdzielczy” (related to a cooperative). Until 1959 the estate was designated D-1.",
+      "de": "Der Name stammt vom polnischen Adjektiv „spółdzielczy“ (die Genossenschaft betreffend). Bis 1959 trug die Siedlung die Bezeichnung D-1."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Spółdzielcze (do 1959 Osiedle D-1)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cooperative",
+     "de": "Genossenschaftlich"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Spółdzielcze",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do 1959 Osiedle D-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Spółdzielcze (do 1959 Osiedle D-1)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_centrum_a",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia i lat budowy, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); dodano pominięte w opisie lata budowy; opis i literal pomijały literę A, jedyny człon odróżniający to osiedle od pozostałych Centrów.",
+   "fixed": {
+    "ref": "landmarks:os_centrum_a",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z rzeczownika „centrum” (środek, ośrodek) i litery A. Do 1959 r. osiedle nosiło oznaczenie A-31. Powstało w latach 1950–1953.",
+      "en": "The name combines the Polish noun “centrum” (centre, hub) with the letter A. Until 1959 the estate was designated A-31. It was built between 1950 and 1953.",
+      "de": "Der Name besteht aus dem polnischen Substantiv „centrum“ (Zentrum, Mittelpunkt) und dem Buchstaben A. Bis 1959 trug die Siedlung die Bezeichnung A-31. Sie wurde zwischen 1950 und 1953 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Centrum A (do roku 1959 Osiedle A-31)"
+      },
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1953."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre A",
+     "de": "Zentrum A"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Centrum A",
+      "precision": "range",
+      "start": 1950,
+      "end": 1953,
+      "original_label": "Osiedle powstało w latach 1950–1953",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum A (do roku 1959 Osiedle A-31) – zabytkowe osiedle w Krakowie, w starszej części Nowej Huty, w dzielnicy XVIII Nowa Huta, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy. Osiedle powstało w latach 1950–1953."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum A",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-31",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum A (do roku 1959 Osiedle A-31)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:os_centrum_b",
+   "decision": "corrected",
+   "reason": "Wikipedia dowodzi tylko dawnego oznaczenia i lat budowy, a nie objaśnia nazwy: pochodzenie odczytano z jej brzmienia, więc basis etymologii to name_only (document dałby fałszywy status „udokumentowane”); dodano pominięte w opisie lata budowy; opis i literal pomijały literę B, jedyny człon odróżniający to osiedle od pozostałych Centrów.",
+   "fixed": {
+    "ref": "landmarks:os_centrum_b",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z rzeczownika „centrum” (środek, ośrodek) i litery B. Do 1959 r. osiedle nosiło oznaczenie B-31. Powstało w latach 1950–1953.",
+      "en": "The name combines the Polish noun “centrum” (centre, hub) with the letter B. Until 1959 the estate was designated B-31. It was built between 1950 and 1953.",
+      "de": "Der Name besteht aus dem polnischen Substantiv „centrum“ (Zentrum, Mittelpunkt) und dem Buchstaben B. Bis 1959 trug die Siedlung die Bezeichnung B-31. Sie wurde zwischen 1950 und 1953 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Centrum B (do roku 1959 osiedle B-31)"
+      },
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1953."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre B",
+     "de": "Zentrum B"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Centrum B",
+      "precision": "range",
+      "start": 1950,
+      "end": 1953,
+      "original_label": "Osiedle powstało w latach 1950–1953",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum B (do roku 1959 osiedle B-31) – osiedle w Krakowie, w starszej części Nowej Huty, w dzielnicy XVIII Nowa Huta, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy. Osiedle powstało w latach 1950–1953."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum B",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle B-31",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum B (do roku 1959 osiedle B-31)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  }
+ ]
+}

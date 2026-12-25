@@ -1,0 +1,511 @@
+{
+ "batch": "L009",
+ "items": [
+  {
+   "ref": "landmarks:park_kosciuszki",
+   "decision": "corrected",
+   "reason": "Treść zgodna z aktem B1, ale tytuł Najwyższego Naczelnika i daty życia podane w tekście nie miały cytatu (cytat z W2 urwano przed tą funkcją); uzupełniono dowód.",
+   "fixed": {
+    "ref": "landmarks:park_kosciuszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Kościuszko",
+       "birth": 1746,
+       "death": 1817,
+       "wiki": "W2",
+       "role": {
+        "pl": "polski inżynier wojskowy",
+        "en": "Polish military engineer",
+        "de": "polnischer Militäringenieur"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Andrzej Tadeusz Bonawentura Kościuszko (ur. 4 lutego 1746 w Mereczowszczyźnie, zm. 15 października 1817 w Solurze) – polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park im. Tadeusza Kościuszki."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa Park im. Tadeusza Kościuszki została nadana uchwałą Rady Miasta Krakowa z 28 czerwca 2023 r. Patronem jest Tadeusz Kościuszko (1746–1817), polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej.",
+      "en": "The name Park im. Tadeusza Kościuszki was given by a resolution of the Kraków City Council of 28 June 2023. The patron is Tadeusz Kościuszko (1746–1817), a Polish military engineer and Supreme Commander of the National Armed Forces during the Kościuszko Uprising.",
+      "de": "Den Namen Park im. Tadeusza Kościuszki verlieh ein Beschluss des Krakauer Stadtrats vom 28. Juni 2023. Namenspate ist Tadeusz Kościuszko (1746–1817), ein polnischer Militäringenieur und Oberbefehlshaber der Nationalen Streitkräfte während des Kościuszko-Aufstands."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park im. Tadeusza Kościuszki."
+      },
+      {
+       "id": "W2",
+       "quote": "Andrzej Tadeusz Bonawentura Kościuszko (ur. 4 lutego 1746 w Mereczowszczyźnie, zm. 15 października 1817 w Solurze) – polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park im. Tadeusza Kościuszki",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "Uchwała nr CXIII/3056/23 z dnia 2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/3056/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy IV Prądnik Biały"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy ulicy T. Kościuszki na Półwsiu (inny obiekt), nie użyto. Kopiec i biogram z M pominięte."
+   }
+  },
+  {
+   "ref": "landmarks:park_decjusza",
+   "decision": "accepted",
+   "reason": "Samo nazwisko bez imienia i bez dokumentu: W1 nie mówi, o którego Decjusza chodzi, więc unknown i tekst ograniczony do nazwiska są zgodne z regułą."
+  },
+  {
+   "ref": "landmarks:park_jerzmanowskich",
+   "decision": "accepted",
+   "reason": "Oboje patroni są wymienieni z imienia i nazwiska w samej nazwie, a brak biogramu w dowodach poprawnie oznaczono null i flagą no_biography."
+  },
+  {
+   "ref": "landmarks:park_strzelecki",
+   "decision": "corrected",
+   "reason": "Tekst pomijał nadanie nazwy uchwałą z 2024 r. i użyczenie terenu przez Towarzystwo Strzeleckie „Bractwo Kurkowe” (J1), a cytat zdarzenia urywał się przed nazwą parku; kategoria other zmieniona na people_group (strzelcy).",
+   "fixed": {
+    "ref": "landmarks:park_strzelecki",
+    "category": "people_group",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „strzelecki” (dotyczący strzelców). Nadano ją uchwałą Rady Miasta Krakowa z 6 marca 2024 r. Teren na prowadzenie parku użyczyło miastu Towarzystwo Strzeleckie „Bractwo Kurkowe” w Krakowie.",
+      "en": "The name is formed from the adjective “strzelecki” (relating to shooters). It was given by a resolution of the Kraków City Council of 6 March 2024. The land for the park was lent to the city by the Towarzystwo Strzeleckie “Bractwo Kurkowe”, a shooting society in Kraków.",
+      "de": "Der Name ist vom Adjektiv „strzelecki“ (die Schützen betreffend) abgeleitet. Er wurde durch einen Beschluss des Krakauer Stadtrats vom 6. März 2024 verliehen. Das Gelände für den Park überließ der Stadt leihweise die Schützengesellschaft Towarzystwo Strzeleckie „Bractwo Kurkowe“ in Krakau."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Strzelecki"
+      },
+      {
+       "id": "J1",
+       "quote": "pomiędzy Towarzystwem Strzeleckim „Bractwo Kurkowe” w Krakowie a Gminą Miejską Kraków, przedmiotem której jest bezpłatne użyczenie części działki nr 137 obręb 50 jednostka ewidencyjna Śródmieście o pow. 14612 m2 na cele prowadzenia Parku Strzeleckiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Shooters’",
+     "de": "Schützen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Strzelecki",
+      "precision": "day",
+      "start": "2024-03-06",
+      "end": null,
+      "original_label": "Uchwała nr CXXIX/3561/24 z dnia 2024-03-06",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXXIX/3561/24 z dnia 2024-03-06, § 1: Parkowi Miejskiemu, stanowiącemu teren zieleni położony w Dzielnicy II Grzegórzki w rejonie ul. Topolowej, ul. Zygmunta Augusta, ul. Lubicz i ul. Bosackiej, zwanemu dalej Parkiem, nadaje się nazwę Park Strzelecki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "J1 wiąże teren parku z Towarzystwem Strzeleckim „Bractwo Kurkowe” (umowa użyczenia), ale nie podaje wprost powodu nazwy, dlatego tekst nie wyprowadza nazwy od Towarzystwa."
+   }
+  },
+  {
+   "ref": "landmarks:park_ratuszowy",
+   "decision": "accepted",
+   "reason": "Akty z 2003 i 2023 r. dotyczą tego samego parku, a informacja o usankcjonowaniu nazwy używanej przez mieszkańców wynika wprost z W1; przymiotnik i tłumaczenia są poprawne."
+  },
+  {
+   "ref": "landmarks:park_szwedzki",
+   "decision": "corrected",
+   "reason": "Tekst pomijał nadanie nazwy uchwałami z 2004 i 2023 r. oraz podane w B2 i W1 sąsiedztwo Bloku Szwedzkiego (nota błędnie twierdziła, że brak takiego elementu), a cytat z B2 urywał się przed nazwą.",
+   "fixed": {
+    "ref": "landmarks:park_szwedzki",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „szwedzki” (dotyczący Szwecji). Nadano ją uchwałą z 17 listopada 2004 r. i ponownie uchwałą z 28 czerwca 2023 r. Park graniczy z Blokiem Szwedzkim.",
+      "en": "The name is formed from the adjective “szwedzki” (relating to Sweden). It was given by a resolution of 17 November 2004 and again by a resolution of 28 June 2023. The park borders the Blok Szwedzki (“Swedish Block”).",
+      "de": "Der Name ist vom Adjektiv „szwedzki“ (Schweden betreffend) abgeleitet. Er wurde durch einen Beschluss vom 17. November 2004 und erneut durch einen Beschluss vom 28. Juni 2023 verliehen. Der Park grenzt an den Blok Szwedzki („Schwedischer Block“)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXV/599/04 z dnia 2004-11-17, § 1: 3. Nadaje się nazwę park Szwedzki /wg PESEL park Szwedzki/ - obszarowi zieleni położonemu w Dzielnicy XVIII"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta na os. Szklane Domy graniczący z Aleją Przyjaźni, Aleją Solidarności oraz Blokiem Szwedzkim, zwanemu dalej Parkiem, nadaje się nazwę Park Szwedzki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Swedish",
+     "de": "Schwedisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Szwedzki",
+      "precision": "day",
+      "start": "2004-11-17",
+      "end": null,
+      "original_label": "Uchwała nr LXV/599/04 z dnia 2004-11-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXV/599/04 z dnia 2004-11-17, § 1: 3. Nadaje się nazwę park Szwedzki /wg PESEL park Szwedzki/ - obszarowi zieleni położonemu w Dzielnicy XVIII"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Szwedzki",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta na os. Szklane Domy graniczący z Aleją Przyjaźni, Aleją Solidarności oraz Blokiem Szwedzkim, zwanemu dalej Parkiem, nadaje się nazwę Park Szwedzki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody wymieniają sąsiedni Blok Szwedzki, ale nie mówią wprost, że park wziął od niego nazwę; tekst podaje samo sąsiedztwo."
+   }
+  },
+  {
+   "ref": "landmarks:park_wisniowy_sad",
+   "decision": "corrected",
+   "reason": "Treść i tłumaczenia są zgodne z aktem, ale oba cytaty z B1 urywały się przed nadaniem nazwy Park Wiśniowy Sad (cytat etymologii nie obejmował też daty uchwały); uzupełniono je.",
+   "fixed": {
+    "ref": "landmarks:park_wisniowy_sad",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa parku odpowiada nazwie ulicy Wiśniowy Sad (czyli sad wiśniowy), w rejonie której leży teren parku. Nazwę nadano uchwałą z 14 września 2022 r.",
+      "en": "The park's name matches that of Wiśniowy Sad Street (meaning cherry orchard), in whose area the park lies. The name was given by a resolution of 14 September 2022.",
+      "de": "Der Parkname entspricht dem Namen der Straße Wiśniowy Sad (Kirschgarten), in deren Umgebung der Park liegt. Den Namen verlieh ein Beschluss vom 14. September 2022."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta w rejonie ulicy Wiśniowy Sad, w sąsiedztwie osiedla Kolorowego i osiedla Spółdzielczego, zwanemu dalej Parkiem, nadaje się nazwę Park Wiśniowy Sad"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cherry Orchard",
+     "de": "Kirschgarten"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Wiśniowy Sad",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta w rejonie ulicy Wiśniowy Sad, w sąsiedztwie osiedla Kolorowego i osiedla Spółdzielczego, zwanemu dalej Parkiem, nadaje się nazwę Park Wiśniowy Sad"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa zbieżna z nazwą ulicy; kierunku zależności dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:park_zeromskiego",
+   "decision": "corrected",
+   "reason": "EN: „publicist” to fałszywy przyjaciel (specjalista od reklamy, nie publicysta); osoba, daty i flaga homonym_risk są właściwe.",
+   "fixed": {
+    "ref": "landmarks:park_zeromskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stefan Żeromski",
+       "birth": 1864,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, publicysta, dramaturg",
+        "en": "Polish prose writer, journalist and playwright",
+        "de": "polnischer Prosaiker, Publizist und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefan Żeromski (ur. 14 października 1864 w Strawczynie, zm. 20 listopada 1925 w Warszawie) – polski prozaik, publicysta, dramaturg"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Stefana Żeromskiego (1864–1925), polskiego prozaika, publicysty i dramaturga.",
+      "en": "The name refers to Stefan Żeromski (1864–1925), a Polish prose writer, journalist and playwright.",
+      "de": "Der Name bezieht sich auf Stefan Żeromski (1864–1925), einen polnischen Prosaiker, Publizisten und Dramatiker."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Strona ujednoznaczniająca wymienia też innego Stefana Żeromskiego (żużlowca); wybrano pisarza jako oczywiście najbardziej znanego. Brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:park_zalew_nowohucki",
+   "decision": "accepted",
+   "reason": "Brak dowodów, a oba człony nazwy są czytelne słownikowo; tekst nie dodaje twierdzeń o miejscu, a literal i tłumaczenia są poprawne."
+  },
+  {
+   "ref": "landmarks:park_bagry_wielkie",
+   "decision": "corrected",
+   "reason": "Pominięto, że nazwę Bagry Wielkie nosi sam zalew (J1), czyli skąd wzięła się nazwa parku; EN i DE opuszczały nazwę parku podaną w PL, a cytat z B2 urywał się przed nazwą.",
+   "fixed": {
+    "ref": "landmarks:park_bagry_wielkie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa parku odpowiada nazwie zalewu Bagry Wielkie, który park obejmuje wraz z terenami przyległymi. Nazwę Park Miejski Bagry Wielkie nadano uchwałą Rady Miasta Krakowa z 14 września 2016 r. i ponownie uchwałą z 8 lipca 2020 r.",
+      "en": "The park’s name matches that of the Bagry Wielkie reservoir, which the park encompasses together with the adjacent land. The name Park Miejski Bagry Wielkie was given by a resolution of the Kraków City Council of 14 September 2016 and again by a resolution of 8 July 2020.",
+      "de": "Der Name des Parks entspricht dem des Stausees Bagry Wielkie, den der Park samt den angrenzenden Flächen umfasst. Den Namen Park Miejski Bagry Wielkie verlieh der Krakauer Stadtrat durch einen Beschluss vom 14. September 2016 und erneut durch einen Beschluss vom 8. Juli 2020."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Zalew Bagry Wielkie (dalej: Zalew) jest największym zbiornikiem wodnym Krakowa"
+      },
+      {
+       "id": "J1",
+       "quote": "Ustanowienie Parku Miejskiego Bagry Wielkie, obejmującego Zalew oraz tereny przyległe"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LII/980/16 z dnia 2016-09-14, § 1: Nadaje się nazwę Park Miejski Bagry Wielkie terenowi zieleni wraz ze zbiornikiem wodnym"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr XLII/1142/20 z dnia 2020-07-08, § 1: Parkowi Miejskiemu stanowiącemu teren zieleni wraz ze zbiornikiem wodnym Zalew Bagry, położonemu w Dzielnicy XIII Podgórze pomiędzy ulicami Żołnierską, Kaczą, Bagrową, a linią kolejową, zwanemu dalej Parkiem, nadaje się nazwę Park Miejski Bagry Wielkie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Miejski Bagry Wielkie",
+      "precision": "day",
+      "start": "2016-09-14",
+      "end": null,
+      "original_label": "Uchwała nr LII/980/16 z dnia 2016-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LII/980/16 z dnia 2016-09-14, § 1: Nadaje się nazwę Park Miejski Bagry Wielkie terenowi zieleni wraz ze zbiornikiem wodnym"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Miejski Bagry Wielkie",
+      "precision": "day",
+      "start": "2020-07-08",
+      "end": null,
+      "original_label": "Uchwała nr XLII/1142/20 z dnia 2020-07-08",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr XLII/1142/20 z dnia 2020-07-08, § 1: Parkowi Miejskiemu stanowiącemu teren zieleni wraz ze zbiornikiem wodnym Zalew Bagry, położonemu w Dzielnicy XIII Podgórze pomiędzy ulicami Żołnierską, Kaczą, Bagrową, a linią kolejową, zwanemu dalej Parkiem, nadaje się nazwę Park Miejski Bagry Wielkie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2020 r. zastąpił akt z 2016 r. (wg J2). Pochodzenia samej nazwy Bagry dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:park_zakrzowek",
+   "decision": "corrected",
+   "reason": "Nazwę niepotrzebnie uznano za nieustaloną: jednoznacznie wskazuje miejsce Zakrzówek (sam autor dał local_place), a nadanie uchwałą z 2022 r. wynika wprost z B1; niejasne pozostaje tylko pochodzenie samego toponimu.",
+   "fixed": {
+    "ref": "landmarks:park_zakrzowek",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa parku odnosi się do nazwy miejscowej Zakrzówek. Nadano ją uchwałą Rady Miasta Krakowa z 29 czerwca 2022 r. parkowi położonemu w Dzielnicy VIII Dębniki.",
+      "en": "The park’s name refers to the place name Zakrzówek. It was given by a resolution of the Kraków City Council of 29 June 2022 to the park located in District VIII Dębniki.",
+      "de": "Der Name des Parks bezieht sich auf den Ortsnamen Zakrzówek. Er wurde dem im Stadtbezirk VIII Dębniki gelegenen Park durch einen Beschluss des Krakauer Stadtrats vom 29. Juni 2022 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XC/2455/22 z dnia 2022-06-29, § 1: Parkowi Miejskiemu stanowiącemu teren położony w dzielnicy VIII Dębniki"
+      },
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Zakrzówek"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Zakrzówek",
+      "precision": "day",
+      "start": "2022-06-29",
+      "end": null,
+      "original_label": "Uchwała nr XC/2455/22 z dnia 2022-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XC/2455/22 z dnia 2022-06-29, § 1: Parkowi Miejskiemu stanowiącemu teren położony w dzielnicy VIII Dębniki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pochodzenia samego toponimu Zakrzówek dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:skalki_twardowskiego",
+   "decision": "accepted",
+   "reason": "Bez dokumentu i bez imienia osoby nie można ustalić; tekst ogranicza się do rzeczownika i nazwiska, nie powtarza legendy ze starego opisu, a EN/DE są wierne."
+  },
+  {
+   "ref": "landmarks:park_debnicki",
+   "decision": "accepted",
+   "reason": "Przymiotnik od nazwy Dębniki odczytano poprawnie; odsyłacz X1 dotyczy placu, a W1 nie podaje ani pochodzenia nazwy, ani dającej się ustalić daty."
+  },
+  {
+   "ref": "landmarks:park_kurdwanow",
+   "decision": "corrected",
+   "reason": "Nazwa parku (Kurdwanów) nie jest identyczna z nazwą osiedla (Kurdwanów Nowy), a EN i DE zrównywały nazwę z samym osiedlem („entspricht dem Wohnviertel”) zamiast z jego nazwą.",
+   "fixed": {
+    "ref": "landmarks:park_kurdwanow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa parku odnosi się do nazwy miejscowej Kurdwanów; park leży na osiedlu Kurdwanów Nowy.",
+      "en": "The park’s name refers to the place name Kurdwanów; the park lies in the Kurdwanów Nowy housing estate.",
+      "de": "Der Name des Parks bezieht sich auf den Ortsnamen Kurdwanów; der Park liegt in der Wohnsiedlung Kurdwanów Nowy."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Park Kurdwanów – park miejski w Krakowie, znajdujący się w Dzielnicy XI Podgórze Duchackie, na osiedlu Kurdwanów Nowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dowodu nadania nazwy; W1 opisuje tylko lokalizację. Stary opis nie użyty."
+   }
+  },
+  {
+   "ref": "landmarks:park_stacja_wisla",
+   "decision": "corrected",
+   "reason": "Tekst publikowany zawierał dopisek o brakach w dowodach (miejsce na to jest w nocie), w DE dodatkowo niezręczny („die Belege nennen nicht, auf welche Station”); brakowało też literal.",
+   "fixed": {
+    "ref": "landmarks:park_stacja_wisla",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z rzeczownika „stacja” i nazwy Wisła.",
+      "en": "The name combines the noun “stacja” (station) with the name Wisła.",
+      "de": "Der Name verbindet das Substantiv „stacja“ (Station) mit dem Namen Wisła."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wisła Station",
+     "de": "Station Wisła"
+    },
+    "events": [],
+    "flags": [
+     "no_origin_evidence"
+    ],
+    "note": "Dowody nie mówią, do której stacji odnosi się nazwa; stary opis jest niepotwierdzony, nie użyto."
+   }
+  }
+ ]
+}

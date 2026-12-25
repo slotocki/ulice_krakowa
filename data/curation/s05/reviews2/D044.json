@@ -1,0 +1,218 @@
+{
+ "batch": "D044",
+ "items": [
+  {
+   "ref": "streets:ludwika_zieleniewskiego",
+   "reason": "Jedna uchwała była dwoma zdarzeniami (act_adopted i name_changed); usunięto duplikat i „ul.” z etykiety zdarzenia.",
+   "fixed": {
+    "ref": "streets:ludwika_zieleniewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludwik Zieleniewski",
+       "birth": 1819,
+       "death": 1885,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski konstruktor i wynalazca, przemysłowiec",
+        "en": "Polish engineer and inventor, industrialist",
+        "de": "polnischer Konstrukteur und Erfinder, Industrieller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludwik Hiacynt Zieleniewski (ur. 15 sierpnia 1819 w Krakowie, zm. 19 września 1885 tamże) – polski konstruktor i wynalazca, przemysłowiec, pionier przemysłu maszyn i narzędzi rolniczych w Galicji, działacz społeczny."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na nazwę ul. Ludwika Zieleniewskiego /wg PESEL Zieleniewskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę zmieniono w 2012 r. uchwałą Rady Miasta: wcześniej była to ul. Wandy, a obecna nazwa upamiętnia Ludwika Zieleniewskiego (1819–1885), konstruktora, wynalazcę i przemysłowca.",
+      "en": "The name was changed in 2012 by resolution of the City Council: the street was previously ul. Wandy, and the current name commemorates Ludwik Zieleniewski (1819–1885), an engineer, inventor and industrialist.",
+      "de": "Der Name wurde 2012 durch Beschluss des Stadtrats geändert: Die Straße hieß zuvor ul. Wandy, der heutige Name erinnert an Ludwik Zieleniewski (1819–1885), einen Konstrukteur, Erfinder und Industriellen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 1. Zmienia się, - w Dzielnicy II Grzegórzki nazwę ul. Wandy, przecznicy z ulicy Grzegórzeckiej działka nr 272/7 obręb 17 jednostka ewidencyjna Śródmieście - na nazwę ul. Ludwika Zieleniewskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ludwika Zieleniewskiego",
+      "precision": "day",
+      "start": "2012-03-21",
+      "end": null,
+      "original_label": "z dnia 2012-03-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 1. Zmienia się, - w Dzielnicy II Grzegórzki nazwę ul. Wandy, przecznicy z ulicy Grzegórzeckiej działka nr 272/7 obręb 17 jednostka ewidencyjna Śródmieście - na nazwę ul. Ludwika Zieleniewskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy z ul. Wandy. Położenie w akcie (II Grzegórzki) zgodne z GIS."
+   }
+  },
+  {
+   "ref": "streets:ludzmierska",
+   "reason": "Jedna uchwała była dwoma zdarzeniami; usunięto duplikat i „ul.” z etykiety, a „nazwa od nazwy” doprecyzowano jako nazwę miejscową.",
+   "fixed": {
+    "ref": "streets:ludzmierska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Ludźmierz. Nadano ją uchwałą z 1991 r. w miejsce wcześniejszej nazwy ul. K. Marksa.",
+      "en": "The name is derived from the place name Ludźmierz. It was given by a resolution of 1991, replacing the earlier name ul. K. Marksa.",
+      "de": "Der Name ist vom Ortsnamen Ludźmierz abgeleitet. Er wurde durch einen Beschluss von 1991 vergeben und ersetzte den früheren Namen ul. K. Marksa."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Ludźmierz",
+     "de": "Ludźmierz"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ludźmierska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy (K. Marksa → Ludźmierska); cytat nie podaje dzielnicy. Pochodzenie nazwy tylko z jej brzmienia."
+   }
+  },
+  {
+   "ref": "streets:macieja_wielgusa",
+   "reason": "Tekst publiczny mówił o „dostępnych źródłach” i braku biogramu; zastosowano neutralną formułę i usunięto „ul.” z etykiety zdarzenia.",
+   "fixed": {
+    "ref": "streets:macieja_wielgusa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maciej Wielgus",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/ - położonej, w Dzielnicy XVI „Bieńczyce”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Macieja Wielgusa; nie ustalono bliżej, o kogo chodzi. Nadano ją uchwałą Rady Miasta w 2007 r.",
+      "en": "The name refers to Maciej Wielgus; his exact identity has not been established. It was given by a resolution of the City Council in 2007.",
+      "de": "Der Name bezieht sich auf Maciej Wielgus; um wen genau es sich handelt, ist nicht geklärt. Er wurde 2007 durch Beschluss des Stadtrats vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/236/07 z dnia 2007-07-04, § 1: Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Macieja Wielgusa",
+      "precision": "day",
+      "start": "2007-07-04",
+      "end": null,
+      "original_label": "z dnia 2007-07-04",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/236/07 z dnia 2007-07-04, § 1: Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/ - położonej, w Dzielnicy XVI „Bieńczyce”"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Artykuł W1 dotyczy innej osoby (astrofizyk ur. w 1986 r.), nieużyty; akt podaje imię i nazwisko patrona, bez biogramu."
+   }
+  },
+  {
+   "ref": "streets:madera",
+   "reason": "Etykieta zdarzenia ma być samą nazwą, bez „ul.”.",
+   "fixed": {
+    "ref": "streets:madera",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Madera",
+      "precision": "day",
+      "start": "2002-01-23",
+      "end": null,
+      "original_label": "z dnia 2002-01-23",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVIII/928/02 z dnia 2002-01-23, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Madera"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak dowodów o pochodzeniu nazwy; położenie w akcie (XI) zgodne z GIS. Hasło roboczego opisu nieużyte."
+   }
+  }
+ ]
+}

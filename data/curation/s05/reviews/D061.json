@@ -1,0 +1,926 @@
+{
+ "batch": "D061",
+ "items": [
+  {
+   "ref": "streets:przemyska",
+   "decision": "corrected",
+   "reason": "Przemyśl to miejscowość poza Krakowem (remote_place), a tekst pomijał dawny folwark augustiański i otwarcie mostu w 1913 r.; w EN/DE był szczegół „na wschód”, którego brakowało w PL.",
+   "fixed": {
+    "ref": "streets:przemyska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Przemyśla; ulica była położona w sąsiedztwie ulicy wylotowej i linii kolejowej prowadzącej na wschód, w kierunku Rzeszowa i Przemyśla, obok ulic Halickiej i Rzeszowskiej. Nazwę nadano w 1926 r. Ulica powstała na terenach dawnego folwarku augustiańskiego, a intensywny rozwój tej części miasta wiązał się z otwarciem w 1913 r. mostu na Wiśle u wylotu ul. Starowiślnej.",
+      "en": "The name derives from the city of Przemyśl; the street lay close to a main road out of the city and a railway line leading east towards Rzeszów and Przemyśl, next to Halicka and Rzeszowska streets. The name was given in 1926. The street was laid out on the land of a former Augustinian manor farm, and the rapid development of this part of the city was linked to the opening in 1913 of a bridge over the Vistula at the end of Starowiślna Street.",
+      "de": "Der Name leitet sich von der Stadt Przemyśl ab; die Straße lag in der Nähe einer Ausfallstraße und einer Bahnlinie, die nach Osten in Richtung Rzeszów und Przemyśl führt, neben den Straßen Halicka und Rzeszowska. Der Name wurde 1926 vergeben. Die Straße entstand auf dem Gelände eines ehemaligen Gutshofs der Augustiner; die rasche Entwicklung dieses Stadtteils hing mit der Eröffnung einer Weichselbrücke am Ende der Starowiślna-Straße im Jahr 1913 zusammen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano ulicy w r. 1926 (DRK 1926)"
+      },
+      {
+       "id": "M1",
+       "quote": "prowadzącej na wschod, w kierunku Rzeszowa, Przemyśla (obok znajdują się także ul. Halicka i Rzeszowska)"
+      },
+      {
+       "id": "M1",
+       "quote": "powstała na terenach dawnego folwarku augustiańskiego. Intensywny rozwój tej części miasta związany był z otwarciem w r. 1913 mostu na Wiśle u wylotu ul. Starowiślnej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Przemyśl",
+     "de": "Przemyśl"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Przemyska",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "Nazwę nadano ulicy w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano ulicy w r. 1926 (DRK 1926)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przemyslowa",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę nią samą („Przemysłowa” od „przemysłowa”), a wersje EN/DE błędnie podawały, że nazwa jest przymiotnikiem angielskim lub niemieckim.",
+   "fixed": {
+    "ref": "streets:przemyslowa",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, utworzona od słowa „przemysł”, nawiązuje do położenia ulicy w północnej, przemysłowej części Podgórza. Ulica powstała i otrzymała nazwę po I wojnie światowej, najpóźniej w 1920 r.",
+      "en": "The name, formed from the Polish word “przemysł” (industry), refers to the street’s location in the northern, industrial part of Podgórze. The street was built and named after the First World War, no later than 1920.",
+      "de": "Der Name ist vom polnischen Wort „przemysł“ (Industrie) abgeleitet und bezieht sich auf die Lage der Straße im nördlichen, industriell geprägten Teil von Podgórze. Die Straße entstand und erhielt ihren Namen nach dem Ersten Weltkrieg, spätestens 1920."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę po I WOJnIe światowej (DRK 1920)"
+      },
+      {
+       "id": "M1",
+       "quote": "Położona jest w północnej, przemysłowej części Podgórza"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Industrial",
+     "de": "Industriell"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Przemysłowa",
+      "precision": "range",
+      "start": 1918,
+      "end": 1920,
+      "original_label": "po I WOJnIe światowej (DRK 1920)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę po I WOJnIe światowej (DRK 1920)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Przemysłowa",
+      "precision": "range",
+      "start": 1918,
+      "end": 1920,
+      "original_label": "po I WOJnIe światowej (DRK 1920)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę po I WOJnIe światowej (DRK 1920)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przeskok",
+   "decision": "accepted",
+   "reason": "Motywacja (metafora położenia między ulicami Kazimierza Wielkiego i Łączną), rok 1912 i typ zdarzenia zgodne z M1; tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:przelecz",
+   "decision": "corrected",
+   "reason": "EN i DE pomijały Krzemionki obecne w PL, a tekst nie podawał, że przełęcz łączy ulice po przeciwległych stronach pasma; w DE niezręczne „Straße wurde eine Straße”.",
+   "fixed": {
+    "ref": "streets:przelecz",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przełęczy, czyli obniżenia w paśmie Krzemionek, łączącej ulice Podskale i Czyżówkę, położone po przeciwległych stronach tego pasma. Ulica znajduje się w miejscu dawnej średniowiecznej drogi; status ulicy uzyskała na początku XX w., a jej nazwę poświadczono po raz pierwszy w 1928 r.",
+      "en": "The name comes from a pass (Polish: przełęcz), a low point in the Krzemionki ridge, linking Podskale and Czyżówka streets on opposite sides of the ridge. The street follows the line of an old medieval road; it became a street in the early 20th century, and its name is first attested in 1928.",
+      "de": "Der Name geht auf einen Pass (polnisch „przełęcz“) zurück, eine Senke im Höhenzug Krzemionki, welche die Straßen Podskale und Czyżówka auf den gegenüberliegenden Seiten des Höhenzugs verbindet. Die Straße liegt an der Stelle eines alten mittelalterlichen Weges; zur Straße wurde sie zu Beginn des 20. Jh., ihr Name ist erstmals 1928 belegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica znajduje się w miejscu dawnej średniowiecznej drogi, na przełęczy łączącej ulice Podskale i Czyżówkę"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się na początku XX w.; nazwę jej spotykamy po raz pierwszy w r. 1928 (DRK 1928)"
+      },
+      {
+       "id": "M1",
+       "quote": "położone po przeciwległych stronach pasma Krzemionek"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Mountain pass",
+     "de": "Gebirgspass"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Przełęcz",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę jej spotykamy po raz pierwszy w r. 1928 (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się na początku XX w.; nazwę jej spotykamy po raz pierwszy w r. 1928 (DRK 1928)"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Przełęcz",
+      "precision": "range",
+      "start": 1901,
+      "end": 1920,
+      "original_label": "Ulicą stała się na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się na początku XX w.; nazwę jej spotykamy po raz pierwszy w r. 1928 (DRK 1928)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przy_moscie",
+   "decision": "corrected",
+   "reason": "Zgubiono zastrzeżenie, że ulicę tylko początkowo traktowano jako przedłużenie Sokolskiej, EN/DE miały błędne przyimki („on Kazimierz”, „auf Kazimierz”), a w zdarzeniach brakowało poświadczonej formy Przymoście.",
+   "fixed": {
+    "ref": "streets:przy_moscie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od mostu, przy którym leżała ulica: nieistniejącego mostu Podgórskiego, zwanego też mostem Franciszka Józefa, zbudowanego w latach 1844–1850 i rozebranego w 1936 r., który łączył ul. Mostową na Kazimierzu z ul. Brodzińskiego (dawną Krakowską) w Podgórzu. Ulica powstała na początku XX w. i początkowo była traktowana jako przedłużenie ul. Sokolskiej; obecną nazwę otrzymała po I wojnie światowej, najpóźniej w 1924 r. Sporadycznie występowała też forma Przymoście.",
+      "en": "The name comes from the bridge beside which the street lay: the no longer extant Podgórski Bridge, also called the Franz Joseph Bridge, built in 1844–1850 and demolished in 1936, which linked Mostowa Street in Kazimierz with Brodzińskiego Street (formerly Krakowska) in Podgórze. The street came into being in the early 20th century and was at first treated as an extension of Sokolska Street; it received its present name after the First World War, no later than 1924. The form Przymoście was also occasionally used.",
+      "de": "Der Name geht auf die Brücke zurück, an der die Straße lag: die nicht mehr bestehende Podgórski-Brücke, auch Franz-Joseph-Brücke genannt, die 1844–1850 erbaut und 1936 abgerissen wurde und die Mostowa-Straße in Kazimierz mit der Brodzińskiego-Straße (früher Krakowska) in Podgórze verband. Die Straße entstand zu Beginn des 20. Jh. und galt anfangs als Verlängerung der Sokolska-Straße; ihren heutigen Namen erhielt sie nach dem Ersten Weltkrieg, spätestens 1924. Gelegentlich kam auch die Form Przymoście vor."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Mostem, przy którym leżała, był nie istniejący dziś tzw. most Podgórski (lub most Franciszka Józefa)"
+      },
+      {
+       "id": "M1",
+       "quote": "zbudowany w l. 1844-1850, rozebrany w 1936 r."
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała na początku XX w., początkowo traktowana jako przedłużenie ul. Sokolskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała po I wojnie światowej (P 1924)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa sporadycznie występowała też w formie Przymoście (P 1924)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Bridge",
+     "de": "An der Brücke"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Przy Moście",
+      "precision": "range",
+      "start": 1901,
+      "end": 1920,
+      "original_label": "Powstała na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała na początku XX w., początkowo traktowana jako przedłużenie ul. Sokolskiej"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Przy Moście",
+      "precision": "range",
+      "start": 1918,
+      "end": 1924,
+      "original_label": "nazwę obecną otrzymała po I wojnie światowej (P 1924)",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała po I wojnie światowej (P 1924)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Przymoście",
+      "precision": "year",
+      "start": 1924,
+      "end": null,
+      "original_label": "Przymoście (P 1924)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa sporadycznie występowała też w formie Przymoście (P 1924)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przy_mlynowce",
+   "decision": "corrected",
+   "reason": "Uchwała nie podaje pochodzenia nazwy, więc basis to name_only, a utożsamienie z Młynówką Królewską jest wnioskiem i wymaga „zapewne”; kategoria to obiekt miejscowy (sztuczny kanał), nie przyroda.",
+   "fixed": {
+    "ref": "streets:przy_mlynowce",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Młynówki, zapewne Młynówki Królewskiej, czyli sztucznego koryta rzeki Rudawy zbudowanego w XIII wieku. Nadano ją uchwałą Rady Miasta z 27 września 2000 r. bezimiennej dotąd ulicy w pobliżu ul. Balickiej.",
+      "en": "The name refers to the Młynówka, presumably the Młynówka Królewska, an artificial channel of the Rudawa river built in the 13th century. It was given by a City Council resolution of 27 September 2000 to a previously unnamed street near Balicka Street.",
+      "de": "Der Name bezieht sich auf die Młynówka, vermutlich die Młynówka Królewska, ein im 13. Jahrhundert angelegtes künstliches Bett des Flusses Rudawa. Er wurde durch Beschluss des Stadtrats vom 27. September 2000 einer bis dahin namenlosen Straße in der Nähe der Balicka-Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXI/503/00 z dnia 2000-09-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: - ul. Przy Młynówce"
+      },
+      {
+       "id": "W1",
+       "quote": "Młynówka Królewska – sztuczne koryto rzeki Rudawy zbudowane w XIII wieku"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Mill Race",
+     "de": "Am Mühlgraben"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Przy Młynówce",
+      "precision": "day",
+      "start": "2000-09-27",
+      "end": null,
+      "original_label": "Uchwała nr LXI/503/00 z dnia 2000-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXI/503/00 z dnia 2000-09-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: - ul. Przy Młynówce"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przy_poczcie",
+   "decision": "corrected",
+   "reason": "Uchwała nie objaśnia nazwy (basis name_only) i nie dowodzi, że plac leży przy poczcie; w DE pozostawiono odmienioną formę „Piotra Ożańskiego”.",
+   "fixed": {
+    "ref": "streets:przy_poczcie",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „przy poczcie”. Uchwałą Rady Miasta z 18 marca 2009 r. otrzymał ją plac noszący wcześniej nazwę placu Piotra Ożańskiego.",
+      "en": "The name is formed from the Polish phrase “przy poczcie” (by the post office). It was given by a City Council resolution of 18 March 2009 to a square previously named after Piotr Ożański.",
+      "de": "Der Name ist aus der polnischen Wendung „przy poczcie“ (bei der Post) gebildet. Er wurde durch Beschluss des Stadtrats vom 18. März 2009 einem Platz gegeben, der zuvor nach Piotr Ożański benannt war."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXVI/861/09 z dnia 2009-03-18, § 1: Zmienia się nazwę placu Piotra Ożańskiego na Plac przy poczcie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Post Office",
+     "de": "An der Post"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Plac przy poczcie",
+      "precision": "day",
+      "start": "2009-03-18",
+      "end": null,
+      "original_label": "Uchwała nr LXVI/861/09 z dnia 2009-03-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXVI/861/09 z dnia 2009-03-18, § 1: Zmienia się nazwę placu Piotra Ożańskiego na Plac przy poczcie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przy_rondzie",
+   "decision": "corrected",
+   "reason": "Tekst nie mówił, że nazwa pochodzi od Ronda, zlewał ulice Kordylewskiego i Rogozińskiego w jedną, miał błąd gramatyczny („na ul. Gliniana”), a rok 1985 to skrócenie ulicy, nie zmiana jej nazwy; nazwa z lat 50. zastąpiła wcześniejsze, więc name_changed.",
+   "fixed": {
+    "ref": "streets:przy_rondzie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do okrągłego placu zwanego Rondem, utworzonego w miejscu poaustriackiego fortu rozebranego w 1950 r.; nadano ją w latach pięćdziesiątych XX w. Ulica powstała w związku z budową fortyfikacji w 1824 r. W 1912 r. część północną nazwano Piaski (od dawnego folwarku), a południową Gliniana (od cegielni miejskiej i miejsca wydobywania gliny). W 1985 r. większą część ulicy przemianowano na ul. Kordylewskiego i ul. Rogozińskiego; dawną nazwę zachował niewielki fragment między ul. Mogilską i Sądową.",
+      "en": "The name refers to a circular square known as the Rondo, created on the site of a former Austrian fort demolished in 1950; it was given in the fifties of the 20th century. The street owes its origin to the building of fortifications in 1824. In 1912 the northern part was named Piaski (after a former manor farm) and the southern part Gliniana (after the municipal brickworks and a place where clay was dug). In 1985 most of the street was renamed as Kordylewskiego and Rogozińskiego streets; only a small section between Mogilska and Sądowa streets kept the old name.",
+      "de": "Der Name bezieht sich auf einen runden Platz namens Rondo, der an der Stelle eines 1950 abgerissenen ehemals österreichischen Forts angelegt wurde; er wurde in den fünfziger Jahren des 20. Jh. vergeben. Die Straße entstand im Zusammenhang mit dem Bau von Befestigungen im Jahr 1824. 1912 erhielt der nördliche Teil den Namen Piaski (nach einem früheren Gutshof), der südliche den Namen Gliniana (nach der städtischen Ziegelei und einer Stelle, an der Lehm abgebaut wurde). 1985 wurde der größte Teil der Straße in Kordylewskiego- und Rogozińskiego-Straße umbenannt; nur ein kleiner Abschnitt zwischen Mogilska- und Sądowa-Straße behielt den alten Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji w r. 1824"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 otrzymała nazwę ul. Piaski (część północna, dochodząca do ul. Mogilskiej) i ul. Glinianej (część południowa, łącząca się z ul. Grzegórzecką)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano ulicy w latach pięćdziesiątych (W 1961)"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1950 rozebrano poaustriacki fort"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1985 większa część ulicy została przemianowana na ul. K. Kor dylewskiego i S. Rogozińskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "utworzono w jego miejscu okrągły plac, nazwany Rondem"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa pierwsza jest przeniesioną nazwą folwarku istniejącego jeszcze pod koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "cegielni miejskiej i miejsca w jej pobliżu, gdzie wydobywano glinę"
+      },
+      {
+       "id": "M1",
+       "quote": "dawną nazwę zachował jedynie niewielki fragment pomiędzy ul. Mogilską i Sądową"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Roundabout",
+     "de": "Am Kreisverkehr"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Przy Rondzie",
+      "precision": "year",
+      "start": 1824,
+      "end": null,
+      "original_label": "Powstanie swoje zawdzięcza budowie fortyfikacji w r. 1824",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji w r. 1824"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Piaski",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 otrzymała nazwę ul. Piaski",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 otrzymała nazwę ul. Piaski (część północna, dochodząca do ul. Mogilskiej) i ul. Glinianej (część południowa, łącząca się z ul. Grzegórzecką)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Gliniana",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 otrzymała nazwę ul. Piaski (część północna, dochodząca do ul. Mogilskiej) i ul. Glinianej",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 otrzymała nazwę ul. Piaski (część północna, dochodząca do ul. Mogilskiej) i ul. Glinianej (część południowa, łącząca się z ul. Grzegórzecką)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Przy Rondzie",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano ulicy w latach pięćdziesiątych (W 1961)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Przy Rondzie",
+      "precision": "year",
+      "start": 1985,
+      "end": null,
+      "original_label": "W r. 1985 większa część ulicy została przemianowana",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1985 większa część ulicy została przemianowana na ul. K. Kor dylewskiego i S. Rogozińskiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przyjazni_polsko_wegierskiej",
+   "decision": "corrected",
+   "reason": "Uchwała nie mówi o „nowej” ulicy ani nie objaśnia nazwy: usunięto dopisek we wszystkich językach i ustawiono basis name_only.",
+   "fixed": {
+    "ref": "streets:przyjazni_polsko_wegierskiej",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do przyjaźni polsko-węgierskiej. Nadano ją uchwałą Rady Miasta z 21 października 2009 r. przecznicy ul. Jerzego Turowicza w Dzielnicy XI Podgórze Duchackie, dochodzącej do Bonarka City Center.",
+      "en": "The name refers to Polish-Hungarian friendship. It was given by a City Council resolution of 21 October 2009 to a side street off Jerzego Turowicza Street in District XI Podgórze Duchackie, leading to Bonarka City Center.",
+      "de": "Der Name bezieht sich auf die polnisch-ungarische Freundschaft. Er wurde durch Beschluss des Stadtrats vom 21. Oktober 2009 einer Seitenstraße der Jerzego-Turowicza-Straße im Stadtbezirk XI Podgórze Duchackie gegeben, die zum Bonarka City Center führt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/1097/09 z dnia 2009-10-21, § 1: Nadaje się nazwę ul. Przyjaźni Polsko-Węgierskiej"
+      },
+      {
+       "id": "B1",
+       "quote": "przecznicy położonej w Dzielnicy XI Podgórze Duchackie z ul. Jerzego Turowicza"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polish-Hungarian Friendship",
+     "de": "Polnisch-Ungarische Freundschaft"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Przyjaźni Polsko-Węgierskiej",
+      "precision": "day",
+      "start": "2009-10-21",
+      "end": null,
+      "original_label": "Uchwała nr LXXXIII/1097/09 z dnia 2009-10-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXIII/1097/09 z dnia 2009-10-21, § 1: Nadaje się nazwę ul. Przyjaźni Polsko-Węgierskiej"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przylasek",
+   "decision": "corrected",
+   "reason": "Błąd gramatyczny „ulicę Słowicza” (powinno być „Słowiczą”), a pochodzenie nazwy wynika z jej brzmienia, nie z uchwały (basis name_only).",
+   "fixed": {
+    "ref": "streets:przylasek",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „przylasek” (niewielki las, zagajnik). Uchwałą Rady Miasta z 24 maja 1995 r. zastąpiła wcześniejszą nazwę ulicy: Słowicza.",
+      "en": "The name derives from the Polish noun “przylasek”, meaning a small wood or grove. By a City Council resolution of 24 May 1995 it replaced the street’s earlier name, Słowicza.",
+      "de": "Der Name leitet sich vom polnischen Substantiv „przylasek“ (Wäldchen, kleiner Hain) ab. Durch Beschluss des Stadtrats vom 24. Mai 1995 ersetzte er den früheren Straßennamen Słowicza."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 4: Zmienia się nazwy dla następujących ulic: 3/ ul. Słowicza - położonej w Dzielnicy XVIII, na ul. Przylasek."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Little Grove",
+     "de": "Wäldchen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Przylasek",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "Uchwała nr XXI/213/95 z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 4: Zmienia się nazwy dla następujących ulic: 3/ ul. Słowicza - położonej w Dzielnicy XVIII, na ul. Przylasek."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przylaszczki",
+   "decision": "corrected",
+   "reason": "DE „frühlingshafte Waldblume” to błędny przekład (wiosenna = kwitnąca wiosną), a uchwała nie objaśnia nazwy, więc basis name_only.",
+   "fixed": {
+    "ref": "streets:przylaszczki",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przylaszczki, wiosennej rośliny leśnej. Nadano ją uchwałą Rady Miasta z 27 września 1995 r. ulicy, która dotąd nie miała nazwy, w Dzielnicy XII.",
+      "en": "The name derives from “przylaszczka”, the Polish word for hepatica, a spring woodland plant. It was given by a City Council resolution of 27 September 1995 to a previously unnamed street in District XII.",
+      "de": "Der Name leitet sich von „przylaszczka“ ab, dem polnischen Wort für das Leberblümchen, eine im Frühling blühende Waldpflanze. Er wurde durch Beschluss des Stadtrats vom 27. September 1995 einer bis dahin namenlosen Straße im Stadtbezirk XII gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 27/ ul. Przylaszczki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hepatica",
+     "de": "Leberblümchen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Przylaszczki",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "Uchwała nr XXX/280/95 z dnia 1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 27/ ul. Przylaszczki"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przyrodnicza",
+   "decision": "corrected",
+   "reason": "Literal „Natural”/„Naturkundlich” nie oddaje znaczenia „dotyczący przyrody” podanego w tekście, a uchwała nie objaśnia nazwy, więc basis name_only.",
+   "fixed": {
+    "ref": "streets:przyrodnicza",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „przyrodniczy”, czyli odnoszący się do przyrody. Nadano ją uchwałą Rady Miasta z 18 września 1996 r. bezimiennej dotąd przecznicy ul. Konstantego Jelskiego w Dzielnicy X.",
+      "en": "The name derives from the Polish adjective “przyrodniczy”, meaning relating to nature. It was given by a City Council resolution of 18 September 1996 to a previously unnamed side street off Konstantego Jelskiego Street in District X.",
+      "de": "Der Name leitet sich vom polnischen Adjektiv „przyrodniczy“ ab, das „auf die Natur bezogen“ bedeutet. Er wurde durch Beschluss des Stadtrats vom 18. September 1996 einer bis dahin namenlosen Seitenstraße der Konstantego-Jelskiego-Straße im Stadtbezirk X gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 16/ ul. Przyrodnicza"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Nature",
+     "de": "Natur"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Przyrodnicza",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "Uchwała nr LVIII/581/96 z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 16/ ul. Przyrodnicza"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:przystanek",
+   "decision": "corrected",
+   "reason": "Ostatnie zdanie PL było niepoprawne logicznie („z czasem … dawna stacja nie istniała”), a Przystanek Podgórze to nazwa z planu z 1916 r. tej samej stacji; ujednolicono też EN/DE.",
+   "fixed": {
+    "ref": "streets:przystanek",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do dawnej stacji kolejowej Podgórze-Miasto, na planie z 1916 r. oznaczonej jako Przystanek Podgórze. Plac wytyczono przy niej w 1923 r., a nazwę otrzymał nieco później, najpóźniej w 1928 r. Z czasem nazwa straciła uzasadnienie, gdyż linię kolejową przeprowadzono inną, dogodniejszą trasą, a dawna stacja przestała istnieć.",
+      "en": "The name refers to the former railway station Podgórze-Miasto, marked as Przystanek Podgórze (“Podgórze Halt”) on a map of 1916. The square was laid out beside it in 1923 and received its name a little later, no later than 1928. In time the name lost its justification, as the railway line was rerouted along a more convenient course and the old station ceased to exist.",
+      "de": "Der Name bezieht sich auf den früheren Bahnhof Podgórze-Miasto, der auf einem Plan von 1916 als Przystanek Podgórze („Haltepunkt Podgórze“) verzeichnet ist. Der Platz wurde 1923 daneben angelegt und erhielt seinen Namen etwas später, spätestens 1928. Mit der Zeit verlor der Name seine Berechtigung, da die Bahnlinie auf eine günstigere Trasse verlegt wurde und der alte Bahnhof nicht mehr bestand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "dawna stacja Podgórze-Miasto (lub - jak na P 1916 - Przystanek Podgórze) nie istnieje"
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczony został w r. 1923 (Otwarcie placu przy stacji Podgórze-Miasto DRK 1923)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę otrzymał nieco później (DRK 1928) Nazwa ta straciła z czasem uzasadnienie, gdyż linię kolejową przeprowadzono inną, dogodniejszą trasą"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Stop",
+     "de": "Haltestelle"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Przystanek",
+      "precision": "year",
+      "start": 1923,
+      "end": null,
+      "original_label": "Wytyczony został w r. 1923",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczony został w r. 1923 (Otwarcie placu przy stacji Podgórze-Miasto DRK 1923)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Przystanek",
+      "precision": "range",
+      "start": 1923,
+      "end": 1928,
+      "original_label": "nazwę otrzymał nieco później (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczony został w r. 1923 (Otwarcie placu przy stacji Podgórze-Miasto DRK 1923), nazwę otrzymał nieco później (DRK 1928)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:pradnicka",
+   "decision": "corrected",
+   "reason": "EN i DE dodawały nieobecne w dowodzie i w PL określenie Białego Prądnika jako wsi („the village”, „dem Dorf”).",
+   "fixed": {
+    "ref": "streets:pradnicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Prądnika (Białego Prądnika), dokąd prowadziła dawna droga. Droga istniała być może już w średniowieczu, a na pewno w XVIII w. W latach 1850–1855 obsadzono ją drzewami i przebudowano na drogę dojazdową do fortyfikacji (szańca FS 11). Nazwę otrzymała w 1912 r.; w 1911 r. nieco zmieniono jej przebieg, prowadząc go podkopem pod torem kolejowym.",
+      "en": "The name derives from Prądnik (Biały Prądnik), towards which the old road led. The road may have existed already in the Middle Ages, and certainly did in the 18th century. In 1850–1855 it was lined with trees and rebuilt as an access road to the fortifications (redoubt FS 11). It received its name in 1912; in 1911 its route was slightly changed, taking it through an underpass beneath the railway tracks.",
+      "de": "Der Name leitet sich von Prądnik (Biały Prądnik) ab, wohin die alte Straße führte. Die Straße bestand möglicherweise schon im Mittelalter, mit Sicherheit aber im 18. Jahrhundert. In den Jahren 1850–1855 wurde sie mit Bäumen bepflanzt und zur Zufahrtsstraße zu den Befestigungen (Schanze FS 11) umgebaut. Ihren Namen erhielt sie 1912; 1911 wurde ihr Verlauf leicht verändert, indem man sie unter den Bahngleisen hindurchführte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "droga w kierunku Białego Prądnika została w l. 1850-1855 wysadzona drzewami"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Prądnik",
+     "de": "Prądnik"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Prądnicka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Prądnicka",
+      "precision": "range",
+      "start": 1850,
+      "end": 1855,
+      "original_label": "w l. 1850-1855 wysadzona drzewami i przebudowana",
+      "ev": {
+       "id": "M1",
+       "quote": "droga w kierunku Białego Prądnika została w l. 1850-1855 wysadzona drzewami i przebudowana jako droga dojazdowa do powstałych wówczas fortyfikacji"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Prądnicka",
+      "precision": "year",
+      "start": 1911,
+      "end": null,
+      "original_label": "W r. 1911 nieco zmieniono jej przebieg",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1911 nieco zmieniono jej przebieg, wykonując podkop pod torem kolejowym"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:puszkarska",
+   "decision": "corrected",
+   "reason": "EN i DE podawały „koniec XIX w.” zamiast końca lat pięćdziesiątych XIX w., jak w M1 i w PL.",
+   "fixed": {
+    "ref": "streets:puszkarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do historii Twierdzy Kraków: w końcu lat pięćdziesiątych XIX w. założono tu warsztaty artyleryjskie, osłaniane przez szańce FS 23 i 24. Przymiotnik „puszkarskie” pochodzi od rzeczownika puszkarz, czyli rzemieślnika wyrabiającego broń palną. Ulica powstała prawdopodobnie w latach dwudziestych XX w., a najwcześniej poświadczono ją w 1928 r.",
+      "en": "The name relates to the history of the Kraków Fortress: at the end of the fifties of the 19th century artillery workshops were set up here, protected by redoubts FS 23 and 24. The adjective “puszkarskie” comes from “puszkarz”, a craftsman who made firearms. The street probably came into being in the twenties of the 20th century and is first attested in 1928.",
+      "de": "Der Name bezieht sich auf die Geschichte der Festung Krakau: Ende der fünfziger Jahre des 19. Jh. wurden hier Artilleriewerkstätten eingerichtet, die von den Schanzen FS 23 und 24 geschützt wurden. Das Adjektiv „puszkarskie“ leitet sich vom Substantiv „puszkarz“ ab, einem Handwerker, der Feuerwaffen herstellte. Die Straße entstand vermutlich in den zwanziger Jahren des 20. Jh. und ist erstmals 1928 belegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej związana jest z historią twierdzy Kraków"
+      },
+      {
+       "id": "M1",
+       "quote": "warsztaty artyleryjskie (czyli puszkarskie, por. puszkarz"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała prawdopodobnie w latach dwudziestych naszego wieku (po raz pierwszy w DRK 1928)"
+      },
+      {
+       "id": "M1",
+       "quote": "w miejscu tym założono w końcu lat pięćdziesiątych XIX w. warsztaty artyleryjskie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Gunsmiths’",
+     "de": "Büchsenmacher"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Puszkarska",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "powstała prawdopodobnie w latach dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała prawdopodobnie w latach dwudziestych naszego wieku (po raz pierwszy w DRK 1928)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Puszkarska",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "po raz pierwszy w DRK 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała prawdopodobnie w latach dwudziestych naszego wieku (po raz pierwszy w DRK 1928)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  }
+ ]
+}

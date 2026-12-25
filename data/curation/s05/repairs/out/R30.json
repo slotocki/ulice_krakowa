@@ -1,0 +1,2308 @@
+{
+ "pack": "R30",
+ "items": [
+  {
+   "ref": "streets:pana_tadeusza",
+   "decision": "fixed",
+   "reason": "Tekst podaje autora i rok wydania poematu z W1, więc W1 musi być zacytowany w etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pana_tadeusza",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od tytułu poematu Adama Mickiewicza „Pan Tadeusz”, wydanego w 1834 r.",
+      "en": "The name is derived from the title of Adam Mickiewicz’s epic poem “Pan Tadeusz”, published in 1834.",
+      "de": "Der Name leitet sich vom Titel des Versepos „Pan Tadeusz“ von Adam Mickiewicz ab, das 1834 veröffentlicht wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Pan Tadeusz, czyli ostatni zajazd na Litwie – poemat epicki Adama Mickiewicza wydany w dwóch tomach w 1834 w Paryżu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "patron_not_documented"
+    ],
+    "note": "Strona ujednoznaczniająca W2 pominięta; poemat jako źródło nazwy, bez dowodu, komu ulica została poświęcona."
+   }
+  },
+  {
+   "ref": "streets:panienskich_skal",
+   "decision": "fixed",
+   "reason": "Położenie skał, wapień i rezerwat pochodzą z W1, dodano dwa cytaty jako źródło objaśnienia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytaty W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:panienskich_skal",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Panieńskich Skał, wapiennych skał w Lesie Wolskim w zachodniej części Krakowa, objętych rezerwatem przyrody.",
+      "en": "The name refers to the Panieńskie Skały (Maidens’ Rocks), limestone rocks in the Las Wolski forest in the western part of Kraków, protected as a nature reserve.",
+      "de": "Der Name bezieht sich auf die Panieńskie Skały (Jungfernfelsen), Kalksteinfelsen im Wald Las Wolski im Westen von Krakau, die als Naturreservat geschützt sind."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Rezerwat przyrody Panieńskie Skały – krajobrazowy rezerwat przyrody o powierzchni 6,41 ha, założony w 1953 roku. Znajduje się w zachodniej części Krakowa, w północnej części Pasma Sowińca na terenie Lasu Wolskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "fragmentu lasu naturalnego z malowniczymi, występującymi na powierzchni skałami wapiennymi"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Maidens’ Rocks",
+     "de": "Jungfernfelsen"
+    },
+    "events": [],
+    "flags": [
+     "no_naming_date"
+    ],
+    "note": "Aleja prowadzi w stronę rezerwatu; związek ulicy z rezerwatem nie jest udokumentowany."
+   }
+  },
+  {
+   "ref": "streets:pawla_wlodkowica",
+   "decision": "fixed",
+   "reason": "W1 zna tylko datę graniczną („zm. po 9 października 1435”), więc 1435 nie może stać na karcie jako pewny rok śmierci; pełne określenie dat pozostaje w tekście.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "death = null (jak birth); określenia „między 1370 a 1373” i „po 9 października 1435” są w tekście PL/EN/DE obok karty"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pawla_wlodkowica",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Paweł Włodkowic",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski kapłan katolicki, uczony i prawnik",
+        "en": "Polish Catholic priest, scholar and jurist",
+        "de": "polnischer katholischer Priester, Gelehrter und Jurist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. pomiędzy 1370 a 1373 w Brudzeniu Dużym, zm. po 9 października 1435 r. w Krakowie) – polski kapłan katolicki, uczony, prawnik, pisarz religijny i prawno-polityczny, rektor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Pawła Włodkowica (ur. między 1370 a 1373, zm. po 9 października 1435), polskiego kapłana, uczonego i prawnika, rektora Uniwersytetu Jagiellońskiego.",
+      "en": "The name refers to Paweł Włodkowic (born between 1370 and 1373, died after 9 October 1435), a Polish priest, scholar and jurist, rector of the Jagiellonian University.",
+      "de": "Der Name bezieht sich auf Paweł Włodkowic (geb. zwischen 1370 und 1373, gest. nach dem 9. Oktober 1435), einen polnischen Priester, Gelehrten und Juristen sowie Rektor der Jagiellonen-Universität."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W1 podaje tylko granice dat: ur. między 1370 a 1373, zm. po 9 października 1435 r.; dlatego birth i death puste, a pełne określenia są w tekście."
+   }
+  },
+  {
+   "ref": "streets:pieninska",
+   "decision": "fixed",
+   "reason": "Niemiecka nazwa gór to „Pieninen”, tak też mówi tekst DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "literal.de = „Pieninen”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pieninska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Pienin, pasma górskiego w Karpatach.",
+      "en": "The name is derived from the Pieniny, a mountain range in the Carpathians.",
+      "de": "Der Name leitet sich von den Pieninen ab, einem Gebirgszug in den Karpaten."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Pieniny",
+     "de": "Pieninen"
+    },
+    "events": [],
+    "flags": [
+     "no_document_etymology"
+    ],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:pierzchowka",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "decision": "kept",
+   "reason": "Audytor ma rację, ale zdanie o wójcie Kluzeku jest tylko w J1 innego obiektu (sprawdzone w D055), więc nie wolno go tu jeszcze cytować. Po dopisaniu dowodu: basis document, rola „wójt”, bez homonym_risk.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "potwierdzone w D055 J1; po dopisaniu basis=document i rola „wójt”"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "tekst z informacją „wójt” dopiero po dopisaniu J1"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "źródłem będzie dopisane J1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": "D055",
+     "from_ref": "streets:piekarza_ochwata",
+     "from_id": "J1",
+     "why": "Uzasadnienie uchwały CXXX/3612/24: „w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie” – jedyny dokument wskazujący patrona i jego rolę."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:pleszowska",
+   "decision": "fixed",
+   "reason": "W zdaniu PL dopowiedzenie nie zgadzało się przypadkiem z „dawnej wsi”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "przebudowano zdanie PL; EN i DE poprawne"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pleszowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Pleszowa, dawnej wsi, która od 1951 r. jest częścią Krakowa.",
+      "en": "The name is derived from the former village of Pleszów, part of Kraków since 1951.",
+      "de": "Der Name ist vom früheren Dorf Pleszów abgeleitet, das seit 1951 zu Krakau gehört."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Pleszów – dawna wieś, od 1951 część Krakowa obecnie wchodząca w skład Dzielnicy XVIII Nowa Huta."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Pleszów",
+     "de": "Pleszów"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Wikipedia opisuje miejscowość; nie podaje nadania nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:pocieszka",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:podgorski",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 dokumentuje dawne nazwy (Rynek, Rynek Główny), przyjęcie obecnej nazwy w 1915 r. i dzieje placu; etykietę oparto na nim.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "basis=document, nowy tekst PL/EN/DE według M1"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "zdarzenia 1880, 1900, 1915 i nagłówek 1915"
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "M1 (s. 143) cytowane jako źródło"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1915,
+    "reason": "M1: nazwę w obecnej postaci plac przyjął po przyłączeniu Podgórza do Krakowa w r. 1915; wcześniej Rynek lub Rynek Główny."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:podgorski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Podgórza. Pierwotnie plac nazywano po prostu Rynkiem, czasem Rynkiem Głównym; obecną nazwę przyjął po przyłączeniu Podgórza do Krakowa w 1915 r. Wytyczono go na skrzyżowaniu średniowiecznych dróg prowadzących od Wisły w kierunku Wieliczki i Skawiny. Trójkątny kształt nadano mu w końcu XVIII w., a ostatecznie uformowano go na początku XX w.",
+      "en": "The name comes from Podgórze. The square was originally called simply Rynek (“Market Square”), sometimes Rynek Główny (“Main Market Square”); it took its present name after Podgórze was incorporated into Kraków in 1915. It was laid out at a crossing of medieval roads leading from the Vistula towards Wieliczka and Skawina. It was given its triangular shape at the end of the 18th century and took its final form at the beginning of the 20th century.",
+      "de": "Der Name geht auf Podgórze zurück. Ursprünglich hieß der Platz einfach Rynek („Marktplatz“), manchmal Rynek Główny („Hauptmarkt“); den heutigen Namen erhielt er nach der Eingemeindung von Podgórze nach Krakau im Jahr 1915. Angelegt wurde er an einer Kreuzung mittelalterlicher Wege, die von der Weichsel in Richtung Wieliczka und Skawina führten. Seine dreieckige Form erhielt er Ende des 18. Jahrhunderts, seine endgültige Gestalt Anfang des 20. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      },
+      {
+       "id": "M1",
+       "quote": "w miejscu skrzyżowania średniowiecznych jeszcze dróg, prowadzących od Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "Trójkątny kształt nadano mu w końcu XVIII w., w pierwszym okresie powstawania Podgórza, zaś ostatecznie uformowany został na początku XX w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Podgórze",
+     "de": "Podgórze"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Rynek",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rynek Główny",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "P 1900",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Podgórski",
+      "precision": "year",
+      "start": 1915,
+      "end": null,
+      "original_label": "w r. 1915",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dopisano hasło monografii M1. Czas uformowania trójkątnego kształtu różni się w W1 (do końca XIX w.) i M1 (koniec XVIII w.); przyjęto M1."
+   }
+  },
+  {
+   "ref": "streets:pogodna",
+   "decision": "fixed",
+   "reason": "„Fair” bez kontekstu znaczy głównie „sprawiedliwy”; „Bright” jest zgodne z objaśnieniem (bright, cloudless) i jednoznacznie dotyczy pogody lepiej niż „Fair-weather”, które kojarzy się z idiomem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "literal.en = „Bright” zamiast proponowanego „Fair-weather” (idiom „fair-weather friend”)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pogodna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „pogodna” (jasna, bezchmurna, o dobrej pogodzie).",
+      "en": "The name derives from the adjective “pogodna” (bright, cloudless, with fair weather).",
+      "de": "Der Name stammt vom Adjektiv „pogodna“ (hell, wolkenlos, mit schönem Wetter)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Bright",
+     "de": "Heiter"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:popielidow",
+   "decision": "fixed",
+   "reason": "Informacja o rzekomej dynastii sprzed Piastów pochodzi z W1, dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:popielidow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Popielidów, rzekomej, legendarnej dynastii władców panującej przed Piastami.",
+      "en": "The name derives from the Popielids, an alleged legendary dynasty of rulers said to have reigned before the Piasts.",
+      "de": "Der Name leitet sich von den Popieliden ab, einer angeblichen, legendären Herrscherdynastie, die vor den Piasten geherrscht haben soll."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Popielidzi – spotykane głównie w literaturze popularnonaukowej określenie rzekomej dynastii, panującej przed Piastami."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:powstancow",
+   "decision": "fixed",
+   "reason": "Poprawiono angielski przyimek: uczestnik czegoś to „participant in”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „participants in an uprising”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:powstancow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się ogólnie do powstańców, czyli uczestników powstania; nie ustalono, o które powstanie chodzi.",
+      "en": "The name refers in general to insurgents, that is, participants in an uprising; it has not been established which uprising is meant.",
+      "de": "Der Name bezieht sich allgemein auf Aufständische, also Teilnehmer eines Aufstands; es ist nicht geklärt, welcher Aufstand gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Insurgents",
+     "de": "Aufständische"
+    },
+    "events": [],
+    "flags": [
+     "ambiguous_name",
+     "monograph_other_object"
+    ],
+    "note": "Hasło M1 dotyczy innej nazwy (al. Powstańców Śląskich) i innego obiektu, więc nie zostało użyte; odsyłacze X1 i X2 też dotyczą innych nazw."
+   }
+  },
+  {
+   "ref": "streets:powstancow_wielkopolskich",
+   "decision": "fixed",
+   "reason": "Poprawiono angielski przyimek: uczestnik czegoś to „participant in”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „participants in the Greater Poland Uprising”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:powstancow_wielkopolskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do uczestników powstania wielkopolskiego, zrywu niepodległościowego na ziemiach wielkopolskich.",
+      "en": "The name refers to participants in the Greater Poland Uprising, an independence struggle in the Greater Poland region.",
+      "de": "Der Name bezieht sich auf Teilnehmer des Großpolnischen Aufstands, eines Unabhängigkeitskampfes in der Region Großpolen."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Greater Poland Insurgents",
+     "de": "Aufständische Großpolens"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak dokumentu; odczytanie z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "streets:pysocice",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:pysonce",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:rokitnianska",
+   "decision": "fixed",
+   "reason": "Przymiotnik „rokitniański” można utworzyć od obu nazw, a dokumentu brak; niepewność z flagi ambiguous_place pokazano w tekście.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst wskazuje obie możliwe podstawy, literal = null"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE poprawione tak samo"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:rokitnianska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Rokitna lub Rokitno; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name derives from the place name Rokitna or Rokitno; it has not been established which locality is meant.",
+      "de": "Der Name leitet sich vom Ortsnamen Rokitna oder Rokitno ab; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "ambiguous_place"
+    ],
+    "note": "Szarża pod Rokitną (W1) dotyczy wydarzenia, a nie nadania nazwy ulicy; nie użyto jako dowodu."
+   }
+  },
+  {
+   "ref": "streets:rybianka",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; temat „Przyroda” przy takim stanie wiedzy ukrywa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sadka",
+   "decision": "fixed",
+   "reason": "Skoro pochodzenia nie ustalono, nie można twierdzić, że nazwa nikogo nie upamiętnia ani że pochodzi od miejsca w Krakowie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind=unknown, category=other"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sadka",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "origin_unclear"
+    ],
+    "note": "Pochodzenia nazwy nie da się uczciwie odczytać z dowodów."
+   }
+  },
+  {
+   "ref": "streets:sikorki",
+   "decision": "fixed",
+   "reason": "Forma „sikorki” jest dwuznaczna, a tekst rozstrzygał ją jako liczbę mnogą bez dowodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst PL/EN/DE podaje obie możliwości; literal w liczbie pojedynczej (nazwa ptaka)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sikorki",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „sikorka” (zdrobnienie słowa „sikora”, nazwy ptaka); forma „sikorki” może być dopełniaczem liczby pojedynczej albo mianownikiem liczby mnogiej.",
+      "en": "The name is formed from the noun “sikorka” (a diminutive of “sikora”, the bird known in English as the tit); the form “sikorki” may be either the genitive singular or the nominative plural.",
+      "de": "Der Name ist vom Substantiv „sikorka“ gebildet (Verkleinerungsform von „sikora“, dem polnischen Wort für die Meise); die Form „sikorki“ kann Genitiv Singular oder Nominativ Plural sein."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Titmouse",
+     "de": "Meise"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:smolki",
+   "decision": "kept",
+   "reason": "Etykieta wiernie oddaje M1 wraz z zastrzeżeniem „prawdopodobnie”; brakowało tylko decyzji o nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Około 1900 r. nadano nazwę Franciszka Smolki; zmianę patrona na dzisiejszego, Stanisława Smolkę, M1 datuje tylko domyślnie („prawdopodobnie w okresie powojennym”), bez lat."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:sobotka",
+   "decision": "fixed",
+   "reason": "Nota etykiety sama stwierdza niejednoznaczność, której użytkownik nie widział; dokumentu brak.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst PL/EN/DE pokazuje oba odczytania, literal = null, flaga ambiguous_origin"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sobotka",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma formę rzeczownika „sobótka” (ludowe święto nocy świętojańskiej) albo takiej samej nazwy miejscowej; nie ustalono, które odczytanie jest właściwe.",
+      "en": "The name has the form either of the noun “sobótka” (the folk festival of St John’s Night) or of an identical place name; it has not been established which reading is correct.",
+      "de": "Der Name hat entweder die Form des Substantivs „sobótka“ (Volksfest der Johannisnacht) oder die eines gleichlautenden Ortsnamens; es ist nicht geklärt, welche Deutung zutrifft."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document",
+     "ambiguous_origin"
+    ],
+    "note": "Ta sama forma może oznaczać też inne obiekty; brak dokumentu wskazującego, którego znaczenia dotyczy ulica."
+   }
+  },
+  {
+   "ref": "streets:soczyny",
+   "decision": "fixed",
+   "reason": "Pochodzenia nie ustalono, więc kind=none i basis=name_only były nieuprawnionym rozstrzygnięciem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind=unknown, basis=none, category=other"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:soczyny",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document",
+     "etymology_unclear"
+    ],
+    "note": "Mikrotoponim bez dokumentu; pochodzenia nie da się odczytać z samej nazwy."
+   }
+  },
+  {
+   "ref": "streets:soltyka",
+   "decision": "fixed",
+   "reason": "Źródła różnią się rokiem urodzenia (W1 1790, M1 1791); rozbieżność podano w tekście zamiast jednego pewnego roku na karcie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst PL/EN/DE: „ur. 1790 lub 1791, zm. 1843”; birth = null, by karta nie rozstrzygała sporu"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: obecną, odrębną nazwę otrzymała w r. 1912; wcześniej była częścią ulicy Blich."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:soltyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Roman Sołtyk",
+       "birth": null,
+       "death": 1843,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał brygady, poseł na sejmy 1825 i 1830, uczestnik powstania listopadowego",
+        "en": "brigadier general, deputy to the 1825 and 1830 Sejms, participant in the November Uprising",
+        "de": "Brigadegeneral, Abgeordneter der Sejms von 1825 und 1830, Teilnehmer des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej, członek tajnego Towarzystwa Patriotycznego."
+        },
+        {
+         "id": "W1",
+         "quote": "Roman Sołtyk herbu Sołtyk (ur. 28 lutego 1790 w Warszawie, zm. 22 października 1843 w Saint-Germain-en-Laye we Francji) – polski generał brygady, poseł z powiatu koneckiego na sejmy 1825 i 1830 roku, uczestnik powstania listopadowego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej, członek tajnego Towarzystwa Patriotycznego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od generała Romana Sołtyka (ur. 1790 lub 1791, zm. 1843), uczestnika kampanii napoleońskiej i powstania listopadowego. Ulicę wytyczono około 1895 r. na gruntach należących do rodziny Sołtyków; początkowo była częścią ulicy Blich i nosiła jej nazwę, a obecną, odrębną nazwę otrzymała w 1912 r.",
+      "en": "The name comes from General Roman Sołtyk (born 1790 or 1791, died 1843), a participant in the Napoleonic campaign and the November Uprising. The street was laid out around 1895 on land owned by the Sołtyk family; it was initially part of Blich Street and bore that name, and received its present, separate name in 1912.",
+      "de": "Der Name geht auf General Roman Sołtyk (geb. 1790 oder 1791, gest. 1843) zurück, einen Teilnehmer des napoleonischen Feldzugs und des Novemberaufstands. Die Straße wurde um 1895 auf Grundstücken der Familie Sołtyk angelegt; zunächst war sie Teil der Straße Blich und trug deren Namen, 1912 erhielt sie ihren heutigen, eigenen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Początkowo, gdy nie istniał jeszcze dolny odcinek ul. Blich, ulica stanowiła jej część i nosiła nazwę Blich. Obecną, odrębną nazwę otrzymała w r. 1912 (DRR 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "ROMAN SOŁTYK (1791-1843), generał, uczestnik kampanii napoleońskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Roman Sołtyk herbu Sołtyk (ur. 28 lutego 1790 w Warszawie, zm. 22 października 1843"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Blich",
+      "precision": "circa",
+      "start": 1895,
+      "end": null,
+      "original_label": "wytyczono około r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono około r. 1895."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Sołtyka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną, odrębną nazwę otrzymała w r. 1912 (DRR 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Hasło M ma niski wynik dopasowania, ale tytuł i treść (ul. Blich, 1912) dotyczą tej ulicy. Rok urodzenia: W1 1790, M1 1791; birth puste, obie daty podaje tekst."
+   }
+  },
+  {
+   "ref": "streets:spadochroniarzy",
+   "decision": "fixed",
+   "reason": "Rzeczownik obejmuje także skoczków cywilnych, a dokumentu wskazującego wojsko brak; ujednolicono tekst i znaczenie dosłowne.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "szersza definicja w PL/EN/DE, category=people_group zamiast military"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "literal.en = „Parachutists”, zgodnie z DE"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:spadochroniarzy",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „spadochroniarz” (osoba skacząca ze spadochronem, także żołnierz wojsk spadochronowych).",
+      "en": "The name is formed from the noun “spadochroniarz” (a parachutist, also a paratrooper).",
+      "de": "Der Name ist vom Substantiv „spadochroniarz“ (Fallschirmspringer, auch Fallschirmjäger) gebildet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Parachutists",
+     "de": "Fallschirmspringer"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:stanislawa_dzialowskiego",
+   "decision": "kept",
+   "reason": "Etykieta podaje 1900 i 1942 zgodnie z W1; fałszywe „ok.” pochodziło z kodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "dane etykiety są poprawne; wzorzec „ca.” trafiający w nazwę miesiąca poprawiono w release_projection.py"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:stefanii_sempolowskiej",
+   "decision": "fixed",
+   "reason": "„Educator” powtarzało „teacher” i gubiło „działaczka oświatowa” z W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "poprawiono tekst EN i rolę EN"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stefanii_sempolowskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stefania Sempołowska",
+       "birth": 1869,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska nauczycielka i działaczka oświatowa, bojowniczka o prawa dziecka, dziennikarka i pisarka",
+        "en": "Polish teacher and education activist, campaigner for children’s rights, journalist and writer",
+        "de": "polnische Lehrerin und Bildungsaktivistin, Kämpferin für Kinderrechte, Journalistin und Schriftstellerin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefania Aniela Sempołowska (ur. 2 października 1869 w Poloniszu, zm. 31 stycznia 1944 w Warszawie) – polska nauczycielka i działaczka oświatowa, bojowniczka o prawa dziecka, dziennikarka i pisarka"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Stefanii Sempołowskiej (1869–1944), polskiej nauczycielki i działaczki oświatowej, bojowniczki o prawa dziecka.",
+      "en": "The name refers to Stefania Sempołowska (1869–1944), a Polish teacher, education activist and campaigner for children’s rights.",
+      "de": "Der Name bezieht sich auf Stefania Sempołowska (1869–1944), eine polnische Lehrerin und Bildungsaktivistin, Kämpferin für Kinderrechte."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dokumentu o nadaniu nazwy; biogram z W1."
+   }
+  },
+  {
+   "ref": "streets:stepowa",
+   "decision": "fixed",
+   "reason": "„Steppe-like” znaczy „podobna do stepu”, a przymiotnik oznacza „odnoszący się do stepu”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "literal: „Steppe” / „Steppe”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stepowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „stepowy” (odnoszący się do stepu, otwartej i bezleśnej przestrzeni porośniętej trawami).",
+      "en": "The name is formed from the adjective “stepowy” (relating to the steppe, an open, treeless grassland).",
+      "de": "Der Name ist vom Adjektiv „stepowy“ abgeleitet (die Steppe betreffend, eine offene, baumlose Grasfläche)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Steppe",
+     "de": "Steppe"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "streets:swarozyca",
+   "decision": "fixed",
+   "reason": "W1 mówi o bogu o poświadczonym kulcie, więc dopisek „Postać fikcyjna” był mylny; kind=none go usuwa (tak samo opisano ul. Światowida).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind=none, dopisek znika; tekst mówi o bóstwie, category=religious"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swarozyca",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od imienia słowiańskiego bóstwa „Swarożyc”.",
+      "en": "The name is formed from the name of the Slavic deity “Swarożyc”.",
+      "de": "Der Name ist vom Namen der slawischen Gottheit „Swarożyc“ abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "słowiański bóg ognia, syn Swaroga"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Swarożyc to bóstwo o poświadczonym kulcie, nie osoba ani postać literacka, stąd kind=none (jak przy ul. Światowida). Brak dokumentu o nadaniu nazwy; W1 użyto tylko do identyfikacji bóstwa."
+   }
+  },
+  {
+   "ref": "streets:szarych_szeregow",
+   "decision": "fixed",
+   "reason": "Objaśnienie korzysta z W1, a cytat był tylko przy patronacie; dodano go do etymologii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szarych_szeregow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szare Szeregi – kryptonim konspiracyjny Organizacji Harcerzy ZHP, potocznie także całego Związku Harcerstwa Polskiego, w okresie okupacji niemieckiej podczas II wojny światowej 1939–1945."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Szarych Szeregów, konspiracyjnej organizacji harcerskiej z okresu II wojny światowej.",
+      "en": "The name refers to the Szare Szeregi, a clandestine Scouting organisation during the Second World War.",
+      "de": "Der Name bezieht sich auf die Szare Szeregi, eine konspirative Pfadfinderorganisation während des Zweiten Weltkriegs."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szare Szeregi – kryptonim konspiracyjny Organizacji Harcerzy ZHP, potocznie także całego Związku Harcerstwa Polskiego, w okresie okupacji niemieckiej podczas II wojny światowej 1939–1945."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grey Ranks",
+     "de": "Graue Reihen"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:szwolezerow",
+   "decision": "fixed",
+   "reason": "Objaśnienie korzysta z W1, a cytat był tylko przy patronacie; dodano go do etymologii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szwolezerow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szwoleżerowie, lekkokonni (z fr. chevau-légers, od cheval – koń i léger – lekki) – francuskie określenie lekkiej kawalerii."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do szwoleżerów, czyli żołnierzy lekkiej kawalerii.",
+      "en": "The name refers to the szwoleżerowie, light cavalry soldiers.",
+      "de": "Der Name bezieht sich auf die Szwoleżerowie, Soldaten der leichten Kavallerie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szwoleżerowie, lekkokonni (z fr. chevau-légers, od cheval – koń i léger – lekki) – francuskie określenie lekkiej kawalerii."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Light cavalrymen",
+     "de": "Leichte Reiter"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:tadeusza_stryjenskiego",
+   "decision": "kept",
+   "reason": "Etykieta podaje 1849 i 1943 zgodnie z W1; fałszywe „ok.” pochodziło z kodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "dane etykiety są poprawne; wzorzec „ca.” trafiający w nazwę miesiąca poprawiono w release_projection.py"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:trybuny_ludow",
+   "decision": "fixed",
+   "reason": "Dziennik, miejsce i rok wydawania pochodzą z W1, dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:trybuny_ludow",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do dziennika „Trybuna Ludów” (fr. La Tribune des Peuples), wydawanego w Paryżu w 1849 r.",
+      "en": "The name refers to the newspaper “Trybuna Ludów” (La Tribune des Peuples), published in Paris in 1849.",
+      "de": "Der Name bezieht sich auf die Zeitung „Trybuna Ludów“ (La Tribune des Peuples), die 1849 in Paris erschien."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "La Tribune des Peuples (fr. Trybuna Ludów) – międzynarodowy dziennik polityczny, głoszący idee Wiosny Ludów, wydawany w języku francuskim od 15 marca do 13 czerwca 1849 i ponownie od 1 października do 10 listopada tego samego roku w Paryżu."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tribune of the Peoples",
+     "de": "Tribüne der Völker"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Dopasowanie po brzmieniu tytułu; W1 dotyczy dziennika, nie dowodzi nadania nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:turzymy_marii",
+   "decision": "kept",
+   "reason": "Etykieta jest poprawna i używa naturalnego szyku „Maria Turzyma”; błąd dotyczy nazwy w danych strukturalnych, której etykieta nie zawiera.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "słuszne, ale JESZCZE NIENAPRAWIONE: name/full_name w danych strukturalnych → „Marii Turzymy”; sprawdzić też, czy to nie odcinek placu Marii Turzymy"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:twardowskiego",
+   "decision": "fixed",
+   "reason": "Poprawiono przypadek: „wytyczono … jako drogę dojazdową”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „drogę dojazdową”; EN i DE bez zmian"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: nazwę oficjalnie otrzymała w r. 1912; wcześniej droga lub ulica główna Zakrzowiecka."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:twardowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Twardowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "legendarny czarnoksiężnik z XVI w.",
+        "en": "legendary 16th-century sorcerer",
+        "de": "legendärer Zauberer des 16. Jahrhunderts"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach 1849–1855 jako drogę dojazdową do fortyfikacji w rejonie Skał Twardowskiego. Nazywano ją Główną Zakrzowiecką, a nazwę Twardowskiego otrzymała oficjalnie w 1912 r. Nazwa pochodzi od Piotra Twardowskiego, legendarnego czarnoksiężnika z XVI w., który ponoć miał pracownię w grocie na Krzemionkach Zakrzowskich.",
+      "en": "The street was laid out in 1849–1855 as an access road to fortifications near the Twardowski Rocks. It was known as Główna Zakrzowiecka and officially received the name Twardowskiego in 1912. The name comes from Piotr Twardowski, a legendary 16th-century sorcerer who reportedly had a workshop in a grotto in the Krzemionki Zakrzowskie hills.",
+      "de": "Die Straße wurde in den Jahren 1849–1855 als Zufahrtsstraße zu Befestigungen in der Nähe der Twardowski-Felsen angelegt. Sie wurde Główna Zakrzowiecka genannt; den Namen Twardowskiego erhielt sie offiziell 1912. Der Name geht auf Piotr Twardowski zurück, einen legendären Zauberer des 16. Jahrhunderts, der angeblich eine Werkstatt in einer Grotte auf den Krzemionki Zakrzowskie hatte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została w l. 1849-1855 jako droga dojazdowa do fortyfikacji umiejscowionych w rejonie tzw. Skał Twardowsklego."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912), nazwę oficjalnie otrzymała w r. 1912."
+      },
+      {
+       "id": "M1",
+       "quote": "PIOTR TWARDOWSKI był legendarnym (czy półlegendarnym) XVI-wiecznym czamoksiężnik.iem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Główna Zakrzowiecka",
+      "precision": "range",
+      "start": 1849,
+      "end": 1855,
+      "original_label": "w l. 1849-1855",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została w l. 1849-1855 jako droga dojazdowa do fortyfikacji umiejscowionych w rejonie tzw. Skał Twardowsklego."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Główna Zakrzowiecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "DRK 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Twardowskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazywana drogą główną Zakrzowiecką, ulicą główną Zakrzowiecką (DRK 1912), nazwę oficjalnie otrzymała w r. 1912."
+      }
+     }
+    ],
+    "flags": [
+     "legendary_figure",
+     "no_biography"
+    ],
+    "note": "Monografia (hasło o Piotrze Twardowskim, dopasowanie po nazwie i patronie zgodne z dzielnicą i datami); postać legendarna, brak biogramu W. Wikipedia o ulicy nie dowodzi nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:uniwersalu_polanieckiego",
+   "decision": "fixed",
+   "reason": "Informacja o akcie wydanym przez Kościuszkę pochodzi z W1, dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:uniwersalu_polanieckiego",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do uniwersału połanieckiego, aktu prawnego wydanego przez Tadeusza Kościuszkę.",
+      "en": "The name refers to the Połaniec Universal, a legal act issued by Tadeusz Kościuszko.",
+      "de": "Der Name bezieht sich auf das Universal von Połaniec, einen Rechtsakt, der von Tadeusz Kościuszko erlassen wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "akt prawny wydany przez Tadeusza Kościuszkę 7 maja 1794 roku w okolicach miasta Połaniec"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Połaniec Universal",
+     "de": "Universal von Połaniec"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:warszauera",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; brakowało tylko decyzji o nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1909,
+    "reason": "M1: obecną nazwę otrzymała w r. 1909 (wcześniej Ubogich); rok 1908 z Wikipedii nie ma pierwszeństwa przed monografią."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wernyhory",
+   "decision": "fixed",
+   "reason": "W1 mówi, że autentyczność postaci jest nierozstrzygnięta, więc „Postać fikcyjna” było zbyt kategoryczne; poprawiono też nazwę instrumentu lirnika w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind=person z rolą „legendarny…” zamiast fictional; zdanie o niepewności w PL/EN/DE"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN „hurdy-gurdy player”, DE „Drehleierspieler”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wernyhory",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Wernyhora",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "legendarny wieszcz i lirnik kozacki z XVIII w.",
+        "en": "legendary 18th-century Cossack seer and hurdy-gurdy player",
+        "de": "legendärer kosakischer Seher und Drehleierspieler des 18. Jahrhunderts"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+        },
+        {
+         "id": "W1",
+         "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Wernyhory, legendarnego wieszcza i lirnika kozackiego z XVIII w. Nie ma pewności, czy była to postać autentyczna.",
+      "en": "The name refers to Wernyhora, a legendary Cossack seer and hurdy-gurdy player of the 18th century. It is uncertain whether he really existed.",
+      "de": "Der Name bezieht sich auf Wernyhora, einen legendären kosakischen Seher und Drehleierspieler des 18. Jahrhunderts. Ob er wirklich gelebt hat, ist ungewiss."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      },
+      {
+       "id": "W1",
+       "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "legendary_figure"
+    ],
+    "note": "Odczytanie z brzmienia nazwy. Historyczność postaci niepewna (W1), dlatego nie „fictional”, lecz person z rolą „legendarny” i zastrzeżeniem w tekście, jak przy ul. Twardowskiego."
+   }
+  },
+  {
+   "ref": "streets:wiejska",
+   "decision": "fixed",
+   "reason": "Nazwa pochodzi od przymiotnika pospolitego, nie od miejsca w Krakowie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category=quality zamiast local_place, tak jak Podmiejska, Zamiejska i Sielska (zamiast proponowanego other)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wiejska",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „wiejski” (dotyczący wsi).",
+      "en": "The name is formed from the adjective “wiejski”, meaning rural, relating to a village.",
+      "de": "Der Name ist vom Adjektiv „wiejski“ abgeleitet, das „ländlich, das Dorf betreffend“ bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Rural",
+     "de": "Ländlich"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wielkie_kolo",
+   "decision": "fixed",
+   "reason": "Objaśniono tylko znaczenie słów, motywacja nieznana, więc temat „Miejsce w Krakowie” był domysłem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category=other"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wielkie_kolo",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z przymiotnika „wielki” i rzeczownika „koło”, który oznacza okrąg albo koło pojazdu lub maszyny.",
+      "en": "The name combines the adjective “wielki” (great, large) and the noun “koło”, which means a circle or a wheel.",
+      "de": "Der Name verbindet das Adjektiv „wielki“ (groß) mit dem Substantiv „koło“, das einen Kreis oder ein Rad bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Great Circle",
+     "de": "Großer Kreis"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Znaczenie słów; motywacja nazwy nieustalona."
+   }
+  },
+  {
+   "ref": "streets:wielogorska",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:szymborskiej",
+   "decision": "kept",
+   "reason": "Audytor ma rację, lecz w dowodach obiektu nie ma ani uchwały, ani biogramu poetki; W1 opisuje tylko park. Etykietę trzeba przepisać po dopisaniu obu dowodów.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "uchwała CXIII/3060/23 sprawdzona w naming_acts.json; po dopisaniu basis=document"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "zdarzenie act_adopted 2023-06-28 i nagłówek 2023 po dopisaniu uchwały"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "biogram jest w L010 (landmarks:park_szymborskiej_karmelicka W1)"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Tymczasowo: roku nadania nie ma w dowodach obiektu; po dopisaniu uchwały CXIII/3060/23 → named 2023."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "data/curation/evidence/bip/naming_acts.json",
+     "from_ref": "bip:uchwala:27176",
+     "from_id": "B1",
+     "why": "Uchwała CXIII/3060/23 z 28.06.2023 nadaje parkowi nazwę Park im. Wisławy Szymborskiej; nie ma jej w żadnej partii (dopasowanie niejednoznaczne)."
+    },
+    {
+     "from_batch": "L010",
+     "from_ref": "landmarks:park_szymborskiej_karmelicka",
+     "from_id": "W1",
+     "why": "Biogram Wisławy Szymborskiej (daty życia, rola, Nobel 1996)."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wolska",
+   "decision": "fixed",
+   "reason": "Nie ustalono, o którą Wolę chodzi, więc temat „Miejsce w Krakowie” był domysłem; niepewność dopisano do tekstu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category=remote_place („Miejscowość lub region”), tekst mówi, że miejscowości nie ustalono"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wolska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Wola; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name is derived from the place name Wola; it has not been established which locality is meant.",
+      "de": "Der Name ist vom Ortsnamen Wola abgeleitet; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wola",
+     "de": "Wola"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "ambiguous_place"
+    ],
+    "note": "X1 i X2 w monografii dotyczą dawnej nazwy innych ulic; nie użyto."
+   }
+  },
+  {
+   "ref": "streets:zagloby",
+   "decision": "fixed",
+   "reason": "Postacią literacką jest Zagłoba, a nie jego nazwisko; poprawiono składnię i dodano W1 jako źródło.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nowe zdanie PL"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE poprawione tak samo"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zagloby",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "(Jan) Onufry Zagłoba herbu Wczele – postać literacka stworzona przez Henryka Sienkiewicza w Trylogii"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Zagłoby, postaci literackiej z Trylogii Henryka Sienkiewicza.",
+      "en": "The name refers to Zagłoba, a literary character from Henryk Sienkiewicz’s Trilogy.",
+      "de": "Der Name bezieht sich auf Zagłoba, eine literarische Figur aus der Trilogie von Henryk Sienkiewicz."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "(Jan) Onufry Zagłoba herbu Wczele – postać literacka stworzona przez Henryka Sienkiewicza w Trylogii"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zajecza",
+   "decision": "kept",
+   "reason": "Hasło monografii (Dąbie, 1912) sprawdzone w indeksie S04-C i trafne, ale nie ma go w dowodach obiektu ani w żadnej partii; etykieta do przepisania po dopisaniu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "po dopisaniu: droga do pól, na których żyły zające; basis=document"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "name_assigned 1912 i nagłówek 1912 po dopisaniu"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "źródłem będzie dopisane hasło"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Tymczasowo: roku nadania nie ma w dowodach obiektu; po dopisaniu hasła s04c:corrected:1045 → named 1912."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "data/curation/patches/S04-C/r03/corrected_source_heading_index.json",
+     "from_ref": "s04c:corrected:1045",
+     "from_id": "M1",
+     "why": "Hasło „Zajęcza, ulica” (Dąbie, s. 202 pliku): nazwa z 1912 r. i jej geneza; niedopasowane przez uszkodzony nagłówek OCR."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:zakliki_z_mydlnik",
+   "decision": "fixed",
+   "reason": "Objaśnienie położenia Mydlnik pochodzi z W1, dodano cytat (dotyczy miejsca, nie patrona).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zakliki_z_mydlnik",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby zwanej Zaklika z Mydlnik (Mydlniki to dziś obszar Krakowa); nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person known as Zaklika of Mydlniki (now an area of Kraków); it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Zaklika aus Mydlniki (heute ein Gebiet in Krakau); es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Mydlniki – obszar Krakowa wchodzący w skład Dzielnicy VI Bronowice, dawniej wieś służebna."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dokumentu i biogramu; W1 dotyczy wsi Mydlniki, nie patrona."
+   }
+  },
+  {
+   "ref": "streets:zamknieta",
+   "decision": "kept",
+   "reason": "Hasło monografii (Podgórze, 1923) sprawdzone w indeksie S04-C i trafne, ale nie ma go w dowodach obiektu ani w żadnej partii; etykieta do przepisania po dopisaniu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "po dopisaniu: nazwa od zamknięcia ulicy torem Bonarka–Płaszów; basis=document"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "object_created i name_assigned 1923 oraz nagłówek po dopisaniu"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "źródłem będzie dopisane hasło"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Tymczasowo: roku nadania nie ma w dowodach obiektu; po dopisaniu hasła s04c:corrected:1049 → named 1923."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "data/curation/patches/S04-C/r03/corrected_source_heading_index.json",
+     "from_ref": "s04c:corrected:1049",
+     "from_id": "M1",
+     "why": "Hasło „Zamknięta, ulica” (Podgórze, s. 202 pliku): wytyczenie i nazwa z 1923 r. oraz motywacja; niedopasowane przez uszkodzony nagłówek OCR."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:zamogile",
+   "decision": "fixed",
+   "reason": "Informacja o dawnej wsi Mogiła pochodzi z W1, dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev; teksty bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zamogile",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona z przyimkiem „za” od rzeczownika „mogiła” (kopiec grobowy) albo od nazwy Mogiła, dawnej wsi, obecnie części Krakowa; nie ustalono, które odczytanie jest właściwe.",
+      "en": "The name combines the preposition “za” (behind, beyond) with either the noun “mogiła” (grave mound) or the name Mogiła, a former village that is now part of Kraków; it has not been established which reading is correct.",
+      "de": "Der Name verbindet die Präposition „za“ (hinter, jenseits) entweder mit dem Substantiv „mogiła“ (Grabhügel) oder mit dem Namen Mogiła, einem ehemaligen Dorf, das heute zu Krakau gehört; es ist nicht geklärt, welche Deutung zutrifft."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Mogiła – dawna wieś, obecnie część miasta Krakowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zasluzonych",
+   "decision": "fixed",
+   "reason": "Imiesłów w zdaniu PL nie miał orzeczenia; DE dostosowano do nowego brzmienia (bez „grupy”).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nowe zdanie PL; w DE „auf verdiente Personen”, zgodnie z PL i EN"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zasluzonych",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osób zasłużonych; utworzono ją od przymiotnika „zasłużony”.",
+      "en": "The name refers to people of merit; it is formed from the adjective “zasłużony” (distinguished, of merit).",
+      "de": "Der Name bezieht sich auf verdiente Personen und ist vom Adjektiv „zasłużony“ (verdient) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "People of Merit",
+     "de": "Verdiente Personen"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zdzislawa_jachimeckiego",
+   "decision": "kept",
+   "reason": "Etykieta podaje 1882 i 1953 zgodnie z W1; fałszywe „ok.” pochodziło z kodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "dane etykiety są poprawne; wzorzec „ca.” trafiający w nazwę miesiąca poprawiono w release_projection.py"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:zdzislawa_opiala",
+   "decision": "kept",
+   "reason": "Etykieta podaje 1930 i 1974 zgodnie z W1; fałszywe „ok.” pochodziło z kodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "dane etykiety są poprawne; wzorzec „ca.” trafiający w nazwę miesiąca poprawiono w release_projection.py"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:do_zamku",
+   "decision": "kept",
+   "reason": "Etykieta jest poprawna; ostrzeżenie o granicy miasta pochodziło z flagi geometrii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "streets:do_zamku wyłączono już z flagi border_fragment w release_projection.py"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:generala_jana_skrzyneckiego",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 dokumentuje patrona, powstanie i nazwanie ulicy około 1920 r. oraz likwidację początkowego odcinka; etykietę oparto na nim.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "M1: ulica powstała i otrzymała nazwę około r. 1920."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:generala_jana_skrzyneckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Zygmunt Skrzynecki",
+       "birth": null,
+       "death": 1860,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski wojskowy, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego",
+        "en": "Polish military officer, general of the Polish and Belgian armies, commander-in-chief of the November Uprising",
+        "de": "polnischer Offizier, General der polnischen und belgischen Armee, Oberbefehlshaber des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego"
+        },
+        {
+         "id": "M1",
+         "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jana Zygmunta Skrzyneckiego (ur. 1786 lub 1787, zm. 1860), generała, uczestnika kampanii napoleońskiej i wodza naczelnego powstania listopadowego; po jego upadku przebywał we Francji i Belgii, a ostatnie lata życia spędził w Krakowie. Ulica powstała i otrzymała nazwę około 1920 r. Później, przy przebudowie węzła drogowego na Matecznym, zlikwidowano jej początkowy odcinek.",
+      "en": "The name commemorates Jan Zygmunt Skrzynecki (born 1786 or 1787, died 1860), a general who took part in the Napoleonic campaign and was commander-in-chief of the November Uprising; after its defeat he lived in France and Belgium, and he spent the last years of his life in Kraków. The street was created and named around 1920. Its initial section was later removed during the reconstruction of the Mateczny road junction.",
+      "de": "Der Name erinnert an Jan Zygmunt Skrzynecki (geb. 1786 oder 1787, gest. 1860), einen General, der am napoleonischen Feldzug teilnahm und Oberbefehlshaber des Novemberaufstands war; nach dessen Niederlage lebte er in Frankreich und Belgien, seine letzten Lebensjahre verbrachte er in Krakau. Die Straße entstand um 1920 und erhielt damals ihren Namen. Später wurde beim Umbau des Verkehrsknotens Mateczny ihr Anfangsabschnitt beseitigt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      },
+      {
+       "id": "M1",
+       "quote": "uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym. Po upadku powstania przebywał na emigracji we Francji i w Belgii. Końcowy okres życia spędził w Krakowie."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jana Skrzyneckiego",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "W latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Dopisano hasło monografii M1. Rok urodzenia: W1 1787, M1 1786; birth puste, obie daty podaje tekst. Dekadę likwidacji odcinka (lata siedemdziesiąte XX w.) podaje zdarzenie, bo zapis „1970s”/„1970er” odrzuca walidator liczb."
+   }
+  },
+  {
+   "ref": "streets:glowna",
+   "decision": "kept",
+   "reason": "Etykieta jest poprawna (literal „Main Avenue” / „Hauptallee”); błąd dotyczy tłumaczenia full_name składanego w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "słuszne, ale JESZCZE NIENAPRAWIONE: w release_projection.py dodać streets:glowna do SPECIAL („Main Avenue”, „Hauptallee”)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lezce",
+   "decision": "kept",
+   "reason": "Brak dowodów, pochodzenie pozostaje nieustalone; sprzeczny temat usuwa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "przy pochodzeniu nieustalonym temat jest już ukrywany w projekcji wydania"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:swietego_ducha",
+   "decision": "kept",
+   "reason": "Hasło „Św. Ducha, plac” jest wklejone w M1 innego obiektu (sprawdzone w D088) i dotyczy tego placu; etykieta do przepisania po dopisaniu dowodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "po dopisaniu: szpital i kościół zakonu Św. Ducha, basis=document, kind=indirect"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "nazwa od lat osiemdziesiątych XIX w. (W 1880) – zdarzenia i nagłówek po dopisaniu"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "źródłem będzie hasło ze s. 170"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Tymczasowo: lat nadania nie ma w dowodach obiektu; po dopisaniu hasła → period 1880–1889 („od lat osiemdziesiątych XIX w.”)."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "D088",
+     "from_ref": "streets:swietej_bronislawy",
+     "from_id": "M1",
+     "why": "Druga część tekstu M1 to osobne hasło „Św. Ducha, plac” (s. 170): powstanie placu, nazwa od lat 80. XIX w., szpital i kościół Św. Ducha; wydzielić od słów „Św. Ducha, plac”, a z hasła Bronisławy usunąć."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:zywiecka",
+   "decision": "fixed",
+   "reason": "PL miał „nazwa od nazwy” i pomijał, że Żywiec to miejscowość, choć EN i DE to podają.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nowe zdanie PL; EN i DE bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zywiecka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa jest przymiotnikiem utworzonym od nazwy miejscowości Żywiec.",
+      "en": "The name is an adjective formed from the place name “Żywiec”.",
+      "de": "Der Name ist ein Adjektiv, gebildet aus dem Ortsnamen „Żywiec“."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Żywiec",
+     "de": "Żywiec"
+    },
+    "events": [],
+    "flags": [
+     "no_naming_date"
+    ]
+   }
+  },
+  {
+   "ref": "streets:zywiecka_boczna",
+   "decision": "fixed",
+   "reason": "PL pomijał, że Żywiec to miejscowość, choć EN i DE to podają.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „od nazwy miejscowości Żywiec”; EN i DE bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zywiecka_boczna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „żywiecka” (od nazwy miejscowości Żywiec) z dodanym przymiotnikiem „boczna” (położona z boku).",
+      "en": "The name combines the adjective “żywiecka” (from the place name “Żywiec”) with “boczna” (side, lateral).",
+      "de": "Der Name verbindet das Adjektiv „żywiecka“ (vom Ortsnamen „Żywiec“) mit „boczna“ (seitlich gelegen)."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "no_naming_date"
+    ],
+    "note": "Hasło monografii o „Boczna” w Zakrzówku dotyczy innego obiektu; nie użyto."
+   }
+  }
+ ]
+}

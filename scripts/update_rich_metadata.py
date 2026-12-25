@@ -7,6 +7,10 @@ Aktualizuje metadane w data/streets_sample.json z zachowaniem precyzyjnych geome
 - Działające linki do BIP z parametrem %26typ%3Du oraz do plików PDF
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 
 RICH_METADATA = {

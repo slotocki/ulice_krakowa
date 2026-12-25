@@ -1,0 +1,795 @@
+{
+ "batch": "S08-AUDIT-B026",
+ "objects": [
+  {
+   "ref": "streets:lewkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano X1 (odsyłacz do hasła „Ciemna”) z treścią tego hasła (D011, streets:ciemna, M1): wprost podaje, że nazwę Lewkowa nadano dla upamiętnienia Lewka.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: panel podaje „Odczytane z nazwy – bez dokumentu nadania”, „Nie znaleźliśmy dokumentu, który by je potwierdzał” i „Prawdopodobny patron”, choć monografia w haśle wskazanym odsyłaczem X1 wprost nazywa patrona. Wie o tym także nota recenzenta.",
+     "evidence": "X1: „Lewkowa, ulica: Ciemna, ulica.”; D011 streets:ciemna M1: „Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski.”",
+     "fix": "knowledge=documented, basis patronatu=document, patron Lewko, zm. ok. 1395 (N1 w D011 koryguje OCR „tok.” na znak śmierci i „ok.”)."
+    },
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Pominięto główne fakty znane z monografii: motywację nadania, czas (od lat dwudziestych XX w.) i dawne nazwy odcinka; zostało samo „Nazwa odnosi się do Lewka…”.",
+     "evidence": "D011 streets:ciemna M1: „nazywana była w drugiej połowie XIX w. […] Pod Kierkowem”; „W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią”; „Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową.”",
+     "fix": "PL: Nazwa upamiętnia Lewka (zm. ok. 1395), żydowskiego bankiera czterech kolejnych władców Polski, którego Kazimierz Wielki mianował żupnikiem bocheńskim i wielickim. Używano jej od lat dwudziestych XX w. dla najdłuższej, środkowej części ul. Ciemnej. W drugiej połowie XIX w. odcinek ten nazywano Pod Kierkowem; w 1912 r. przemianowano go na Kącik, a w 1915 r. przywrócono poprzednią nazwę. | EN: The name commemorates Lewko (died c. 1395), a Jewish banker to four successive rulers of Poland, whom Casimir the Great appointed administrator of the Bochnia and Wieliczka salt mines. It was used from the 1920s for the longest, middle part of ulica Ciemna. In the second half of the 19th century this section was called Pod Kierkowem; in 1912 it was renamed Kącik, and in 1915 the previous name was restored. | DE: Der Name erinnert an Lewko (gest. um 1395), einen jüdischen Bankier von vier aufeinanderfolgenden Herrschern Polens, den Kasimir der Große zum Verwalter der Salzbergwerke in Bochnia und Wieliczka ernannte. Er wurde seit den 1920er Jahren für den längsten, mittleren Teil der ulica Ciemna verwendet. In der zweiten Hälfte des 19. Jahrhunderts hieß dieser Abschnitt Pod Kierkowem; 1912 wurde er in Kącik umbenannt, 1915 erhielt er seinen früheren Namen zurück."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Brak dziejów nazwy, choć monografia je podaje dla tego odcinka.",
+     "evidence": "D011 streets:ciemna M1: „W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią […] Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową.”",
+     "fix": "Zdarzenia: 1850–1899 name_attested „Pod Kierkowem”; 1912 name_changed „Kącik”; 1915 name_changed „Pod Kierkowem”; 1920–1929 name_attested „Lewkowa”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "W źródłach jest tylko Wikipedia; brakuje monografii, która dokumentuje nazwę.",
+     "evidence": "D011 streets:ciemna M1, s. 36 (hasło: Ciemna, ulica)",
+     "fix": "Dodać: E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995, s. 36 (hasło: Ciemna, ulica)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lesna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z B1 (odcinek al. Piłsudskiego od 28 Lipca 1943 do Kukułczej, 14.06.1991) i B2 (ustalenie przebiegu 14.03.2007)."
+  },
+  {
+   "ref": "streets:libertowska",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów w pakiecie; panel uczciwie podaje „Pochodzenie nieustalone” i nie dopisuje treści."
+  },
+  {
+   "ref": "streets:librowszczyzna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1/N1 porównano: teren od połowy XIX w. w rękach Librowskich, wytyczenie 1895 pod nazwą Zyblikiewicza, nazwa 1907, zastrzeżenie „prawdopodobnie” przy Wiślanej.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Upamiętnienie rodziny” (kind=family), a źródło mówi o przejęciu nazwy terenowej, nie o uczczeniu rodziny; sama nota recenzenta to potwierdza.",
+     "evidence": "M1: „Od ich Ilazwiska pochodziła nazwa tego terenu - Librowszczyzna”; „była to, jak wspomniano, funkcjonująca w okolicy nazwa terenowa”",
+     "fix": "kind=indirect zamiast family (adnotacja „Nazwa odnosi się do patrona tylko pośrednio…”); teksty PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lilli_wenedy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytuł, autor i rok 1839 zgodne z W1; stopień „odczytane z nazwy” właściwy, bo nie ma aktu ani hasła o ulicy."
+  },
+  {
+   "ref": "streets:lipowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: droga do Niepołomic i Mogiły, 1850–1855, nieoficjalna Wałowa 1921, Lipowa 1926; zachowano niewiadomą co do lip."
+  },
+  {
+   "ref": "streets:lipska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 potwierdza kilka miejscowości Lipsk (Saksonia, Podlaskie); panel poprawnie nie rozstrzyga, o którą chodzi."
+  },
+  {
+   "ref": "streets:lirnikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Znaczenie słowa „lirnik” (wędrowny śpiewak z lirą korbową) zgodne z W1; „hurdy-gurdy” i „Drehleier” trafne."
+  },
+  {
+   "ref": "streets:liryczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; jedno zdanie jest samym odczytaniem przymiotnika „liryczna” od liryki jako rodzaju literackiego."
+  },
+  {
+   "ref": "streets:litawora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Litawora jako postać poematu „Grażyna” Mickiewicza; brak dokumentu o ulicy jest zaznaczony."
+  },
+  {
+   "ref": "streets:litewska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z M1 porównano dawną nazwę Polna, rok 1912 i grupę nazw od miast, dzielnic historycznych i krajów; treść zgodna.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna kalka w EN: „after its location in the area of fields”.",
+     "evidence": "M1: „uzasadnioną jej ówczesnym położeniem w okolicy p6l”",
+     "fix": "EN: The street already existed before Krowodrza was incorporated into Kraków and was originally called Polna, because it lay near fields (Polish: pole, “field”). PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lisciasta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; zdanie ogranicza się do odczytania przymiotnika „liściasta” od „liść”, literal Leafy/Belaubt poprawny."
+  },
+  {
+   "ref": "streets:longinusa_podbipiety",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 porównano z nagłówkiem i osią: akt z 1994 r. koryguje pisownię nazwy ogłoszonej już w 1986 r.; postać i powieść zgodne z W1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje rok korekty pisowni jako rok nazwy. Ulica nosiła imię tej postaci najpóźniej w 1986 r. Akt ma relację „zmienia nazwę” zamiast korekty zapisu.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 17. „ul. Podbipięty Longina” wymienioną w Dz. Urz. Woj.Krak. Nr 17 z 1986 r. zmienia się na „ul. Longinusa Podbipięty””",
+     "fix": "Relacja aktu: korekta pisowni (nie renames), year=null; dodać zdarzenie name_attested 1986 „Podbipięty Longina” i nagłówek „Nazwa poświadczona w 1986 r.” (EN: Name attested in 1986; DE: Name 1986 belegt). Zdarzenie act_adopted 13.05.1994 zostaje."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst pomija jedyną w dowodach informację o wcześniejszym istnieniu nazwy (1986), przez co wspiera mylny odczyt roku 1994.",
+     "evidence": "B1: „wymienioną w Dz. Urz. Woj.Krak. Nr 17 z 1986 r.”",
+     "fix": "PL: Nazwa odnosi się do Longinusa Podbipięty, postaci literackiej z powieści Henryka Sienkiewicza „Ogniem i mieczem”. W 1986 r. figurowała w dzienniku urzędowym jako „Podbipięty Longina”; uchwałą z 1994 r. poprawiono jej pisownię na obecną. | EN: The name refers to Longinus Podbipięta, a literary character from Henryk Sienkiewicz’s novel “Ogniem i mieczem”. In 1986 it was listed in the official gazette as “Podbipięty Longina”; a 1994 resolution corrected the spelling to the current form. | DE: Der Name bezieht sich auf Longinus Podbipięta, eine literarische Figur aus Henryk Sienkiewiczs Roman „Ogniem i mieczem“. 1986 war er im Amtsblatt als „Podbipięty Longina“ aufgeführt; durch einen Beschluss von 1994 wurde die Schreibweise in die heutige Form korrigiert."
+    }
+   ]
+  },
+  {
+   "ref": "streets:loretanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: kaplica zwana Loretem 1712–1719, uliczka z 1431, nazwa „prawdopodobnie” ok. 1880; nagłówek bez roku jest ostrożny, a przybliżona data widnieje na osi."
+  },
+  {
+   "ref": "streets:lotnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z M1 porównano wytyczenie pod koniec lat trzydziestych i sąsiedztwo lotniska; roku planu 1947 słusznie nie podano jako daty nadania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna kalka w EN: „in the late thirties of the 20th century”.",
+     "evidence": "M1: „Ulica wytyczona pod koniec lat trzydziestych (P 1947)”",
+     "fix": "EN: The street was laid out in the late 1930s. PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lubelska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano przecznicę Krowoderską (1807), Św. Ducha, przedłużenie 1911, zmianę 1912 i nadanie nazwy przedłużeniu w 1926; tekst zgodny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje przy 1911 r. nazwę „Lubelska”, choć ulica nosiła wtedy nazwę Św. Ducha, a na Lubelską zmieniono ją dopiero w 1912 r.",
+     "evidence": "M1: „Na początku XX w. nosiła nazwę ul. Św. Ducha”; „W r. 1912 (DRK 1912) przemianowano ją na ul. Lubelską”; „W r. 1911 ulicę przedłużono”",
+     "fix": "Etykieta zdarzenia geometry_changed 1911: „Św. Ducha” (we wszystkich językach)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lubicz",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano jurydykę do 1801, przywilej 1670, Wesołą (1744), Lubicz (1807, 1836) i przebudowę 1897–1898; błędny jest rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „ulica Lubicz – Nazwa poświadczona w 1744 r.” jest fałszywy: w 1744 r. poświadczona jest nazwa Wesoła, a Lubicz dopiero w 1807 r. earliest_attestation_year bierze najwcześniejsze poświadczenie bez sprawdzenia, czy dotyczy obecnej nazwy.",
+     "evidence": "M1: „na P 1744 nazwana jest ul. Wesołą, na P 1785 bezimienna, zaś w W 1807 i P 1836 - ul. Lubicz”",
+     "fix": "earliest_attestation_year=1807. Nagłówek PL: Nazwa poświadczona w 1807 r. | EN: Name attested in 1807 | DE: Name 1807 belegt. W projekcji liczyć tylko zdarzenia, których etykieta odpowiada obecnej nazwie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lublanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Lublanę jako stolicę Słowenii i słoweńską formę Ljubljana; brak dokumentu nadania jest zaznaczony."
+  },
+  {
+   "ref": "streets:lubocka",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie; panel uczciwie pokazuje „Pochodzenie nieustalone”."
+  },
+  {
+   "ref": "streets:luborzycka",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów o nazwie Luborzycka; świadoma niewiadoma, bez dopisanego domysłu."
+  },
+  {
+   "ref": "streets:lubostron",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1795–1800 i „lube ustronie” zgodne z W1; tekst mówi tylko o zbieżności nazwy z pałacem."
+  },
+  {
+   "ref": "streets:lubuska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza ziemię lubuską jako krainę historyczną; Lubusz Land i Land Lebus to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:luciany_frassati_gawronskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 i pełnym J1 porównano daty 1902–2007, rolę kurierki, udział w uwolnieniu części profesorów, wnioskodawcę i 10. rocznicę śmierci."
+  },
+  {
+   "ref": "streets:lucjana_rydla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: poeta 1870–1918 (nie ojciec, lekarz, z W1), wesele, Droga do fortu 1928, nazwa 1933."
+  },
+  {
+   "ref": "streets:lucjana_siemienskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Z M1 porównano daty 1807–1877, pobyt w Krakowie od 1843, profesurę 1849–1850, „Czas” i dawną nazwę do 1952 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Nienaturalna kalka w EN: „in the late forties of the 20th century”.",
+     "evidence": "M1: „wytyczona pod koniec lat czterdziestych XX W.”",
+     "fix": "EN: The street was laid out in the late 1940s and was called Kazimierza Wielkiego Boczna until 1952. PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludmily_korbutowej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Daty 1882–1943 i Stronnictwo Demokratyczne zgodne z W1 (tam pisownia Korbuttowa); patronka pokazana jako prawdopodobna.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE jest nienaturalne („eine polnische Aktivistin im gesellschaftlichen und politischen Bereich”), a nazwa partii w tekście pozostała bez objaśnienia, które mają tekst EN i rola DE.",
+     "evidence": "W1: „polska działaczka społeczna i polityczna, członek Stronnictwa Demokratycznego”",
+     "fix": "DE: Der Name bezieht sich auf Ludmiła Korbutowa (1882–1943), eine gesellschaftlich und politisch engagierte Polin und Mitglied des Stronnictwo Demokratyczne (Demokratische Partei). Rola DE: gesellschaftlich und politisch engagierte Polin, Mitglied des Stronnictwo Demokratyczne (Demokratische Partei). PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 porównano z kartą: urodzenie 1844 i role zgodne, ale datę śmierci znamy tylko jako „przed 2 grudnia 1926”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta podaje „1844 – 1926” bez zastrzeżenia, mimo flagi circa_life_dates; W1 daje tylko granicę daty śmierci.",
+     "evidence": "W1: „zm. przed 2 grudnia 1926 we Lwowie”",
+     "fix": "Karta: death_circa=true, czyli „1844 – ok. 1926” (EN: 1844 – c. 1926; DE: 1844 – um 1926); w tekstach PL „(1844 – ok. 1926)”, EN “(1844 – c. 1926)”, DE „(1844 – um 1926)“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludomira_rozyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1883–1953 i rola kompozytora Młodej Polski zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:ludomila_korczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (18.09.1996, Dzielnica X, przecznica Myślenickiej) i W1 (balneolog 1867–1936) zgodne z panelem."
+  },
+  {
+   "ref": "streets:ludowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zgodne z M1: wytyczenie 1926, nazwa 1928, a motywacja proletariacka zachowana jako „prawdopodobnie”."
+  },
+  {
+   "ref": "streets:ludwika_bierkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola chirurga i profesora UJ oraz rok 1801 zgodne z W1; rok śmierci na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1801 – ok. 1860”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+     "evidence": "W1: „zm. 27 czerwca 1860 w Krakowie”",
+     "fix": "Daty na karcie patrona: „1801 – 1860” (death_circa=false). Tekstów PL/EN/DE nie zmieniać; we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwika_gardowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1890–1965 i rola grafika oraz pedagoga zgodne z W1; brak dokumentu nadania zaznaczony."
+  },
+  {
+   "ref": "streets:ludwika_hieronima_morstina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (11.07.2001, początkowy odcinek Lasowiska, przedłużenie na południowy wschód) i W1 (1886–1966) zgodne z tekstem."
+  },
+  {
+   "ref": "streets:ludwika_idzikowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola majora pilota i rok 1891 zgodne z W1; rok śmierci na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1891 – ok. 1929”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+     "evidence": "W1: „zm. 13 lipca 1929 na wyspie Graciosa”",
+     "fix": "Daty na karcie patrona: „1891 – 1929” (death_circa=false). Tekstów PL/EN/DE nie zmieniać; we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwika_jedrzejczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza zmianę z F. Sasuły na Ludwika Jędrzejczyka 14.06.1991; brak biogramu podano otwarcie."
+  },
+  {
+   "ref": "streets:ludwika_krzywickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola socjologa i ekonomisty oraz rok 1859 zgodne z W1; rok śmierci na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1859 – ok. 1941”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+     "evidence": "W1: „zm. 10 czerwca 1941 w Warszawie”",
+     "fix": "Daty na karcie patrona: „1859 – 1941” (death_circa=false). Tekstów PL/EN/DE nie zmieniać; we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwika_nabielaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1804–1883 i pięć ról na karcie zgodne z W1; tekst skraca je do działacza i poety bez zmiany sensu."
+  },
+  {
+   "ref": "streets:ludwika_osieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.05.1997, Dzielnica XVII, przecznica Kantorowickiej) zgodne; osoby bez biogramu nie dopowiedziano."
+  },
+  {
+   "ref": "streets:ludwika_pasteura",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1822–1895 i rola chemika, prekursora mikrobiologii zgodne z W1; EN i DE używają formy Louis."
+  },
+  {
+   "ref": "streets:ludwika_rydygiera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola chirurga i generała brygady oraz rok 1850 zgodne z W1; rok śmierci na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1850 – ok. 1920”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+     "evidence": "W1: „zm. 25 czerwca 1920 we Lwowie”",
+     "fix": "Daty na karcie patrona: „1850 – 1920” (death_circa=false). Tekstów PL/EN/DE nie zmieniać; we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwika_solskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995, Dzielnica IV) i W1 (1855–1954, aktor) zgodne; odsyłacz X1 do św. Tomasza słusznie pominięto jako inny obiekt."
+  },
+  {
+   "ref": "streets:ludwika_wegierskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 17.03.1999 i tytuły króla Węgier i Polski zgodne z B1/W1; rok urodzenia na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1326 – 1382”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+     "evidence": "W1: „ur. 5 marca 1326 w Wyszehradzie”",
+     "fix": "Daty na karcie patrona: „1326 – 1382” (birth_circa=false). Tekstów PL/EN/DE nie zmieniać; we wzorcu wymagać granicy słowa: (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwika_zieleniewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 potwierdza zmianę z ul. Wandy 21.03.2012 w Dzielnicy II, a W1 daty 1819–1885 i rolę konstruktora oraz przemysłowca."
+  },
+  {
+   "ref": "streets:ludwinowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1/N1 opisują ulicę zlikwidowaną w latach siedemdziesiątych XX w., więc jej historii słusznie nie przypisano; źródło objaśnia jednak, czym jest Ludwinów.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie „Nazwa utworzona od nazwy Ludwinów” (EN „derived from the name Ludwinów”) nie mówi, czym jest Ludwinów, choć dowód to podaje.",
+     "evidence": "M1: „na terenie Ludwinowa, […] ongiś wsi, obecnie dzielnicy Krakowa”; N1: „od terenu Ludwinowa,dawnejwsi/późniejszejdzielnicy”",
+     "fix": "PL: Nazwa utworzona od Ludwinowa, dawnej wsi, później części Krakowa. | EN: The name is derived from Ludwinów, a former village that later became part of Kraków. | DE: Der Name ist von Ludwinów abgeleitet, einem ehemaligen Dorf, das später ein Teil Krakaus wurde."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ludwisarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Znaczenie „ludwisarz” (odlewnik dzwonów i przedmiotów z brązu) zgodne z W1; tekst jest samym odczytaniem słowa, a literal trafny."
+  },
+  {
+   "ref": "streets:ludzmierska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (K. Marksa na Ludźmierską, 14.06.1991) porównano z nagłówkiem, osią i komunikatem o stopniu wiedzy, które sobie przeczą.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy: panel głosi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu”, a zarazem pokazuje „Nazwa z 1991 r.” i uchwałę nadającą tę nazwę. Z nazwy odczytano tylko pochodzenie od Ludźmierza. Analogiczna ul. Leśna ma stopień documented.",
+     "evidence": "B1: „Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską”",
+     "fix": "knowledge=documented, etymology_basis=name_only (z adnotacją, że znaczenie odczytano z nazwy). Teksty PL/EN/DE bez zmian. Uwaga: js/i18n.js zmieniono po wygenerowaniu pakietu; nowy opis („nie znaleźliśmy źródła, które podawałoby powód nadania nazwy”) usuwa fałszywe zdanie, więc przed poprawką sprawdzić bieżący panel."
+    }
+   ]
+  },
+  {
+   "ref": "streets:lusinska",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów o nazwie Lusińska; panel uczciwie pokazuje „Pochodzenie nieustalone”."
+  },
+  {
+   "ref": "streets:lutego_tura",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 (powieść „Krzyżacy”) nie wspomina o tej nazwie i słusznie go nie użyto; tekst objaśnia tylko słowa „luty” i „tur”."
+  },
+  {
+   "ref": "streets:lwa_landaua",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1908–1968 i Nobel z fizyki zgodne z W1; oba kalendarze dają ten sam rok urodzenia."
+  },
+  {
+   "ref": "streets:lwowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano Salinarną, Słowackiego, przywrócenie w 1917 i zmianę w 1935; dawnej Lwowskiej (dziś Limanowskiego) nie pomylono z tą ulicą.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Zdarzenie z 1935 r. ma typ „Nadanie nazwy”, choć była to zmiana istniejącej nazwy Salinarna; wcześniejsze zmiany na tej samej osi mają typ „Zmiana nazwy”.",
+     "evidence": "M1: „nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej”",
+     "fix": "Typ zdarzenia 1935: name_changed, etykieta „Lwowska” (PL: Zmiana nazwy; EN i DE: etykieta typu name_changed)."
+    }
+   ]
+  }
+ ]
+}

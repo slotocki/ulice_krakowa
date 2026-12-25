@@ -1,0 +1,650 @@
+{
+ "batch": "D044",
+ "items": [
+  {
+   "ref": "streets:ludwika_solskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica IV) i biogram W1 dotyczą tej ulicy i osoby; odsyłacz X1 do ul. św. Tomasza słusznie odrzucony jako inny obiekt."
+  },
+  {
+   "ref": "streets:ludwika_wegierskiego",
+   "decision": "corrected",
+   "reason": "Daty życia 1326–1382 stały przy tytule „króla Węgier i Polski” i czytały się jak lata panowania (wg W1: 1342–1382 i 1370–1382); przeniesiono je do nazwiska, a cytat aktu wydłużono do nazwy ulicy.",
+   "fixed": {
+    "ref": "streets:ludwika_wegierskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludwik Węgierski",
+       "birth": 1326,
+       "death": 1382,
+       "wiki": "W1",
+       "role": {
+        "pl": "król Węgier i król Polski",
+        "en": "King of Hungary and Poland",
+        "de": "König von Ungarn und Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludwik Węgierski, znany też jako Ludwik Andegaweński (węg. I. Nagy Lajos; ur. 5 marca 1326 w Wyszehradzie, zm. 10 września 1382 w Trnawie) – król Węgier w latach 1342–1382 jako Ludwik I Wielki, król Polski w latach 1370–1382."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Ludwika Węgierskiego /wg Pesel ul. Ludwika Węgierskiego/ - położonej w Dzielnicy VII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nazwana w 1999 r. uchwałą Rady Miasta imieniem Ludwika Węgierskiego (1326–1382), króla Węgier i Polski.",
+      "en": "The street was named in 1999 by resolution of the City Council after Ludwik Węgierski (Louis of Hungary, 1326–1382), King of Hungary and Poland.",
+      "de": "Die Straße wurde 1999 durch Beschluss des Stadtrats nach Ludwik Węgierski (Ludwig von Ungarn, 1326–1382), König von Ungarn und Polen, benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/104/99 z dnia 1999-03-17, § 2: Nadaje się następujące nazwy niżej wymienionym ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Ludwika Węgierskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Ludwika Węgierskiego",
+      "precision": "day",
+      "start": "1999-03-17",
+      "end": null,
+      "original_label": "z dnia 1999-03-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/104/99 z dnia 1999-03-17, § 2: Nadaje się następujące nazwy niżej wymienionym ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Ludwika Węgierskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron wskazany przez nazwę i artykuł W1 (monarcha). Położenie w akcie (VII) zgodne z GIS."
+   }
+  },
+  {
+   "ref": "streets:ludwika_zieleniewskiego",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzeń i etymologii urywały się na „nazwę ul. Wandy” i nie dowodziły nowej nazwy z pola label; wydłużono je do „na nazwę ul. Ludwika Zieleniewskiego”.",
+   "fixed": {
+    "ref": "streets:ludwika_zieleniewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludwik Zieleniewski",
+       "birth": 1819,
+       "death": 1885,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski konstruktor i wynalazca, przemysłowiec",
+        "en": "Polish engineer and inventor, industrialist",
+        "de": "polnischer Konstrukteur und Erfinder, Industrieller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludwik Hiacynt Zieleniewski (ur. 15 sierpnia 1819 w Krakowie, zm. 19 września 1885 tamże) – polski konstruktor i wynalazca, przemysłowiec, pionier przemysłu maszyn i narzędzi rolniczych w Galicji, działacz społeczny."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na nazwę ul. Ludwika Zieleniewskiego /wg PESEL Zieleniewskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę zmieniono w 2012 r. uchwałą Rady Miasta: wcześniej była to ul. Wandy, a obecna nazwa upamiętnia Ludwika Zieleniewskiego (1819–1885), konstruktora, wynalazcę i przemysłowca.",
+      "en": "The name was changed in 2012 by resolution of the City Council: the street was previously ul. Wandy, and the current name commemorates Ludwik Zieleniewski (1819–1885), an engineer, inventor and industrialist.",
+      "de": "Der Name wurde 2012 durch Beschluss des Stadtrats geändert: Die Straße hieß zuvor ul. Wandy, der heutige Name erinnert an Ludwik Zieleniewski (1819–1885), einen Konstrukteur, Erfinder und Industriellen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 1. Zmienia się, - w Dzielnicy II Grzegórzki nazwę ul. Wandy, przecznicy z ulicy Grzegórzeckiej działka nr 272/7 obręb 17 jednostka ewidencyjna Śródmieście - na nazwę ul. Ludwika Zieleniewskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Ludwika Zieleniewskiego",
+      "precision": "day",
+      "start": "2012-03-21",
+      "end": null,
+      "original_label": "z dnia 2012-03-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 1. Zmienia się, - w Dzielnicy II Grzegórzki nazwę ul. Wandy, przecznicy z ulicy Grzegórzeckiej działka nr 272/7 obręb 17 jednostka ewidencyjna Śródmieście - na nazwę ul. Ludwika Zieleniewskiego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Ludwika Zieleniewskiego",
+      "precision": "day",
+      "start": "2012-03-21",
+      "end": null,
+      "original_label": "z dnia 2012-03-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/530/12 z dnia 2012-03-21, § 1: 1. Zmienia się, - w Dzielnicy II Grzegórzki nazwę ul. Wandy, przecznicy z ulicy Grzegórzeckiej działka nr 272/7 obręb 17 jednostka ewidencyjna Śródmieście - na nazwę ul. Ludwika Zieleniewskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy z ul. Wandy. Położenie w akcie (II Grzegórzki) zgodne z GIS."
+   }
+  },
+  {
+   "ref": "streets:ludwinowska",
+   "decision": "accepted",
+   "reason": "Nota N1 zastrzega, by nie utożsamiać ulicy opisanej w M1 (zniknęła w latach 70. XX w.) z dzisiejszą Ludwinowską, więc odczyt z samej nazwy (Ludwinów), bez zdarzeń, jest właściwy."
+  },
+  {
+   "ref": "streets:ludzmierska",
+   "decision": "corrected",
+   "reason": "Tekst PL twierdził, że ulica nosiła nazwę K. Marksa „na mocy uchwały z 1991 r.”, a uchwała tę nazwę właśnie zniosła; Ludźmierz nie jest też miejscem w Krakowie, więc category to remote_place.",
+   "fixed": {
+    "ref": "streets:ludzmierska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Ludźmierz. Nadano ją uchwałą z 1991 r. w miejsce wcześniejszej nazwy ul. K. Marksa.",
+      "en": "The name is derived from the name Ludźmierz. It was given by a resolution of 1991, replacing the earlier name ul. K. Marksa.",
+      "de": "Der Name ist vom Namen Ludźmierz abgeleitet. Er wurde durch einen Beschluss von 1991 vergeben und ersetzte den früheren Namen ul. K. Marksa."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Ludźmierz",
+     "de": "Ludźmierz"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Ludźmierska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Ludźmierska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 79/ ul. K. Marksa - na ul. Ludźmierską"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy (K. Marksa → Ludźmierska); cytat nie podaje dzielnicy. Pochodzenie nazwy tylko z jej brzmienia."
+   }
+  },
+  {
+   "ref": "streets:lwowska",
+   "decision": "corrected",
+   "reason": "Pominięto dawną nazwę ul. J. Słowackiego (początek XX w.) i przywrócenie Salinarnej w 1917 r. w tekście oraz zdarzenie zmiany na Słowackiego; uzupełniono, przywrócenie z 1917 r. oznaczono jako name_changed, w DE użyto egzonimu Lemberg.",
+   "fixed": {
+    "ref": "streets:lwowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczoną pod koniec XVIII w. nazwano Salinarną, bo tędy biegła dawna droga z salin wielickich do portu wiślanego. Na początku XX w. przemianowano ją na ul. J. Słowackiego, a w 1917 r. przywrócono nazwę Salinarna. Nazwę Lwowska nadano w 1935 r., ponieważ ulica stała się jedną z dróg wyjazdowych z miasta na wschód, przez Wieliczkę i Bochnię do Lwowa.",
+      "en": "The street, laid out at the end of the 18th century, was named Salinarna because the old route from the Wieliczka salt works to the Vistula river port ran this way. In the early 20th century it was renamed ul. J. Słowackiego, and in 1917 the name Salinarna was restored. The name Lwowska was given in 1935 because the street had become one of the roads leading out of the city to the east, through Wieliczka and Bochnia to Lwów.",
+      "de": "Die Ende des 18. Jahrhunderts angelegte Straße wurde Salinarna genannt, weil hier der alte Weg von den Salinen in Wieliczka zum Weichselhafen verlief. Anfang des 20. Jahrhunderts wurde sie in ul. J. Słowackiego umbenannt, 1917 erhielt sie den Namen Salinarna zurück. Den Namen Lwowska bekam sie 1935, weil sie zu einer der Ausfallstraßen der Stadt nach Osten geworden war, über Wieliczka und Bochnia nach Lemberg."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lwów",
+     "de": "Lemberg"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ul. Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. J. Słowackiego",
+      "precision": "century",
+      "start": 1901,
+      "end": 2000,
+      "original_label": "Na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Salinarna",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917 przywrócono",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ul. Lwowska",
+      "precision": "year",
+      "start": 1935,
+      "end": null,
+      "original_label": "W r. 1935",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 (Podgórze, s. 96) dotyczy tej ulicy: dawna Salinarna, od 1935 Lwowska. Druga dawna Lwowska (dziś Limanowskiego) to inny obiekt, nie połączono."
+   }
+  },
+  {
+   "ref": "streets:macieja_kalenkiewicza",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica IV) i W1 zgodne; lata, stopień i rola wynikają z cytatów, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:macieja_moraczewskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica VIII) i W1 zgodne; daty, rola, zdarzenie i tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:macieja_slomczynskiego",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica IV) i W1 zgodne; przyjęto rok urodzenia 1920 z cytatu, a nie 1922 ze starego opisu."
+  },
+  {
+   "ref": "streets:macieja_wielgusa",
+   "decision": "corrected",
+   "reason": "Akt B1 podaje pełne imię i nazwisko patrona, a jedyny artykuł W1 dotyczy oczywiście innej osoby (ur. 1986), więc według reguł to person z flagą no_biography, a nie unknown/homonym_unresolved.",
+   "fixed": {
+    "ref": "streets:macieja_wielgusa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maciej Wielgus",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/ - położonej, w Dzielnicy XVI „Bieńczyce”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nazwana w 2007 r. uchwałą Rady Miasta imieniem Macieja Wielgusa; dostępne źródła nie zawierają jego biogramu.",
+      "en": "The street was named in 2007 by resolution of the City Council after Maciej Wielgus; the available sources contain no biography of him.",
+      "de": "Die Straße wurde 2007 durch Beschluss des Stadtrats nach Maciej Wielgus benannt; die verfügbaren Quellen enthalten keine Biografie von ihm."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/236/07 z dnia 2007-07-04, § 1: Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Macieja Wielgusa",
+      "precision": "day",
+      "start": "2007-07-04",
+      "end": null,
+      "original_label": "z dnia 2007-07-04",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/236/07 z dnia 2007-07-04, § 1: Nadaje się nazwę - ul. Macieja Wielgusa /wg PESEL ul.Wielgusa/ - położonej, w Dzielnicy XVI „Bieńczyce”"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Artykuł W1 dotyczy innej osoby (astrofizyk ur. w 1986 r.), nieużyty; akt podaje imię i nazwisko patrona, bez biogramu."
+   }
+  },
+  {
+   "ref": "streets:madera",
+   "decision": "accepted",
+   "reason": "Akt B1 podaje samą nazwę bez motywacji, a słowo jest wieloznaczne (wyspa, wino, miejsce lokalne, nazwisko), więc unknown/none jest uczciwe; data uchwały poprawna."
+  },
+  {
+   "ref": "streets:magazynowa",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica XII) poprawnie ujęty jako zdarzenie; etymologia słownikowa bez twierdzeń o miejscu, literal poprawny."
+  },
+  {
+   "ref": "streets:majora_adama_krolikiewicza",
+   "decision": "corrected",
+   "reason": "Cytat J1 w etymologii (weryfikacja przez IPN) nie dowodził dat ani medalu, zastąpiono go zdaniem biograficznym z J1; poprawiono błędną składnię DE („einem … ersten”).",
+   "fixed": {
+    "ref": "streets:majora_adama_krolikiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Królikiewicz",
+       "birth": 1894,
+       "death": 1966,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski jeździec, major kawalerii Wojska Polskiego",
+        "en": "Polish equestrian, major of the Polish Army cavalry",
+        "de": "polnischer Reiter, Major der Kavallerie der polnischen Armee"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Adam Łukasz Królikiewicz (ur. 9 grudnia 1894 r. we Lwowie, zm. 4 maja 1966 r. w Konstancinie) - polski jeździec, major kawalerii Wojska Polskiego, pierwszy polski medalista olimpijski w konkurencji indywidualnej."
+        },
+        {
+         "id": "W1",
+         "quote": "Adam Łukasz Królikiewicz (ur. 9 grudnia 1894 we Lwowie, zm. 4 maja 1966 w Konstancinie) – major kawalerii Wojska Polskiego, żołnierz Legionów Polskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy: 7) ul. Majora Adama Królikiewicza ulicy położonej w Dzielnicy VIII Dębniki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nazwana w 2019 r. uchwałą Rady Miasta imieniem majora Adama Królikiewicza (1894–1966), polskiego jeźdźca i pierwszego polskiego medalisty olimpijskiego w konkurencji indywidualnej.",
+      "en": "The street was named in 2019 by resolution of the City Council after Major Adam Królikiewicz (1894–1966), a Polish equestrian and the first Polish individual Olympic medallist.",
+      "de": "Die Straße wurde 2019 durch Beschluss des Stadtrats nach Major Adam Królikiewicz (1894–1966) benannt, einem polnischen Reiter und dem ersten polnischen Olympiamedaillengewinner in einem Einzelwettbewerb."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XV/291/19 z dnia 2019-05-08, § 1: Nadaje się następujące nazwy: 7) ul. Majora Adama Królikiewicza"
+      },
+      {
+       "id": "J1",
+       "quote": "Adam Łukasz Królikiewicz (ur. 9 grudnia 1894 r. we Lwowie, zm. 4 maja 1966 r. w Konstancinie) - polski jeździec, major kawalerii Wojska Polskiego, pierwszy polski medalista olimpijski w konkurencji indywidualnej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Majora Adama Królikiewicza",
+      "precision": "day",
+      "start": "2019-05-08",
+      "end": null,
+      "original_label": "z dnia 2019-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XV/291/19 z dnia 2019-05-08, § 1: Nadaje się następujące nazwy: 7) ul. Majora Adama Królikiewicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z uzasadnienia aktu (J1) i W1. Położenie w akcie (VIII) zgodne z GIS."
+   }
+  },
+  {
+   "ref": "streets:majora_mieczyslawa_slabego",
+   "decision": "corrected",
+   "reason": "Tekst nazywał patrona jednocześnie majorem i kapitanem, pomijając z W1 stopień majora ludowego WP, od którego pochodzi „Majora” w nazwie; rozdzielono oba stopnie.",
+   "fixed": {
+    "ref": "streets:majora_mieczyslawa_slabego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mieczysław Słaby",
+       "birth": 1905,
+       "death": 1948,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz wojskowy, major ludowego Wojska Polskiego, obrońca Westerplatte",
+        "en": "military physician, major in the Polish People's Army, defender of Westerplatte",
+        "de": "Militärarzt, Major der Polnischen Volksarmee, Verteidiger der Westerplatte"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Mieczysław Mikołaj Słaby (ur. 9 grudnia 1905 w Przemyślu, zm. 15 marca 1948) – kapitan lekarz Wojska Polskiego II RP i major ludowego Wojska Polskiego, obrońca Westerplatte, ofiara represji UB."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "3/ ul. Majora Mieczysława Słabego /wg PESEL ul. Majora Słabego/ - położonej w Dzielnicy VIII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nazwana w 2001 r. uchwałą Rady Miasta imieniem majora Mieczysława Słabego (1905–1948), lekarza wojskowego i obrońcy Westerplatte. Był kapitanem Wojska Polskiego II RP i majorem ludowego Wojska Polskiego.",
+      "en": "The street was named in 2001 by resolution of the City Council after Major Mieczysław Słaby (1905–1948), a military physician and defender of Westerplatte. He was a captain in the Polish Army of the Second Polish Republic and a major in the Polish People's Army.",
+      "de": "Die Straße wurde 2001 durch Beschluss des Stadtrats nach Major Mieczysław Słaby (1905–1948) benannt, einem Militärarzt und Verteidiger der Westerplatte. Er war Hauptmann der polnischen Armee der Zweiten Republik und Major der Polnischen Volksarmee."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/691/01 z dnia 2001-06-20, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. Majora Mieczysława Słabego",
+      "precision": "day",
+      "start": "2001-06-20",
+      "end": null,
+      "original_label": "z dnia 2001-06-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/691/01 z dnia 2001-06-20, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 3/ ul. Majora Mieczysława Słabego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Położenie w akcie (VIII) zgodne z GIS. Biogram tylko z W1."
+   }
+  },
+  {
+   "ref": "streets:majora_pilota_mariana_pisarka",
+   "decision": "corrected",
+   "reason": "EN i DE podawały uchwałę Rady Miasta, której brakowało w PL, a w rolach EN/DE zgubiono „as myśliwski” (fighter ace); ujednolicono trzy wersje i poprawiono niezręczne „major pilot”.",
+   "fixed": {
+    "ref": "streets:majora_pilota_mariana_pisarka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Pisarek",
+       "birth": 1912,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "major pilot Polskich Sił Powietrznych, as myśliwski",
+        "en": "major and pilot in the Polish Air Force, fighter ace",
+        "de": "Major und Pilot der polnischen Luftstreitkräfte, Jagdflieger-Ass"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+        },
+        {
+         "id": "W1",
+         "quote": "Marian Pisarek (ur. 3 stycznia 1912 w Łosiu, zm. 29 kwietnia 1942 we Francji) – major pilot Polskich Sił Powietrznych w Wielkiej Brytanii, as myśliwski, dwukrotny kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1) ul. mjr. pil. Mariana Pisarka /wg PESEL ul. Majora Pilota Pisarka/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica w osiedlu Dywizjonu 303 nazwana w 2016 r. uchwałą Rady Miasta imieniem Mariana Pisarka (1912–1942), majora pilota Polskich Sił Powietrznych, uczestnika bitwy o Anglię.",
+      "en": "The street in the Dywizjonu 303 estate was named in 2016 by resolution of the City Council after Marian Pisarek (1912–1942), a major and pilot in the Polish Air Force who took part in the Battle of Britain.",
+      "de": "Die Straße in der Siedlung Dywizjonu 303 wurde 2016 durch Beschluss des Stadtrats nach Marian Pisarek (1912–1942) benannt, einem Major und Piloten der polnischen Luftstreitkräfte und Teilnehmer der Luftschlacht um England."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      },
+      {
+       "id": "J1",
+       "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ul. mjr. pil. Mariana Pisarka",
+      "precision": "day",
+      "start": "2016-06-29",
+      "end": null,
+      "original_label": "z dnia 2016-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwisko w akcie i w nazwie ulicy w formie „Pisarka” (dopełniacz), w J i W „Pisarek”. Położenie w akcie (XIV) zgodne z GIS."
+   }
+  }
+ ]
+}

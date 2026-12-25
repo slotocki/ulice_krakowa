@@ -10,6 +10,10 @@ Każdy rekord otrzymuje pełną geometrię (Point [lon, lat]) oraz
 kompletną strukturę metadanych toponimicznych, patronackich, historycznych i trójjęzycznych (i18n).
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import os
 import re

@@ -1,0 +1,141 @@
+{
+ "batch": "L005",
+ "items": [
+  {
+   "ref": "landmarks:os_na_stoku",
+   "reason": "W1 opisuje położenie osiedla na zboczu, ale nie mówi, że stąd pochodzi nazwa; związek odczytano z brzmienia, więc name_only.",
+   "fixed": {
+    "ref": "landmarks:os_na_stoku",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „na stoku”, czyli na zboczu; osiedle leży na jednym ze zboczy Wzgórz Krzesławickich.",
+      "en": "The name is derived from the phrase “na stoku” (on the slope); the estate lies on one of the slopes of the Wzgórza Krzesławickie hills.",
+      "de": "Der Name ist vom Ausdruck „na stoku“ (am Hang) abgeleitet; die Siedlung liegt an einem der Hänge der Hügelkette Wzgórza Krzesławickie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Slope",
+     "de": "Am Hang"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Położenie na zboczu z W1; źródło nie podaje wprost pochodzenia nazwy (inaczej niż przy os. Na Wzgórzach)."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_wzgorzach",
+   "reason": "W1 wprost podaje pochodzenie nazwy, więc „document” zostaje; poprawiono zapis dekady w EN i DE. Naturalny zapis dekad w wersji EN/DE.",
+   "fixed": {
+    "ref": "landmarks:os_na_wzgorzach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wzgórz leżących na obszarze dawnej wsi Krzesławice; osiedle leży na ich południowym stoku. Zbudowano je w latach 60. XX wieku.",
+      "en": "The name comes from the hills lying in the area of the former village of Krzesławice; the estate lies on their southern slope. It was built in the 1960s.",
+      "de": "Der Name leitet sich von den Hügeln auf dem Gebiet des ehemaligen Dorfes Krzesławice ab; die Siedlung liegt an deren Südhang. Sie wurde in den 1960er-Jahren erbaut."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      },
+      {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Hills",
+     "de": "Auf den Hügeln"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Na Wzgórzach",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach 60. XX wieku",
+      "ev": {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_pradnik_czerwony",
+   "reason": "W1 mówi o dawnej wsi i dzisiejszej jednostce, ale nie podaje wprost, skąd wzięto nazwę osiedla; związek odczytano z brzmienia, więc name_only.",
+   "fixed": {
+    "ref": "landmarks:os_pradnik_czerwony",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nawiązuje do Prądnika Czerwonego, dawnej podkrakowskiej wsi.",
+      "en": "The name refers to Prądnik Czerwony, a former village near Kraków.",
+      "de": "Der Name bezieht sich auf Prądnik Czerwony, ein ehemaliges Dorf bei Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Red Prądnik",
+     "de": "Roter Prądnik"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Pakiet nie wyjaśnia, skąd pochodzi nazwa samej wsi."
+   }
+  }
+ ]
+}

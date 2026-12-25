@@ -1,0 +1,179 @@
+{
+ "batch": "N021",
+ "items": [
+  {
+   "ref": "streets:klasztorna",
+   "reason": "Nazwa pochodzi od przymiotnika i nie wskazuje żadnego patrona, nawet pośredniego; kind zmieniono na none.",
+   "fixed": {
+    "ref": "streets:klasztorna",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „klasztorna” (związana z klasztorem).",
+      "en": "The name derives from the adjective “klasztorna” (related to a monastery).",
+      "de": "Der Name leitet sich vom Adjektiv „klasztorna“ ab (zum Kloster gehörig)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Monastic",
+     "de": "Klösterlich"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa od przymiotnika „klasztorna”, bez osoby. Wzmianki o opactwie i o 1222 r. z W2 dotyczą miejsca, nie nazewnictwa ulicy; pominięte."
+   }
+  },
+  {
+   "ref": "streets:kleparski",
+   "reason": "Dopisane hasło M1 dotyczy tego placu: przepisano opis (Kleparz, dawne nazwy, podział rynku, 1880) i dodano zdarzenia.",
+   "fixed": {
+    "ref": "streets:kleparski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Kleparza, miasta lokowanego w 1366 r. przez Kazimierza Wielkiego; był to jego rynek, obejmujący też teren dzisiejszego placu Matejki. W źródłach wymieniono go po raz pierwszy na początku XV w. (1405). Na początku XIX w. nosił nazwę Targu Końskiego, a jego zachodnią stronę nazywano ul. Piwną, zapewne dlatego, że Kleparz słynął z browarów. W drugiej połowie XIX w. nowe budynki podzieliły go na plac Matejki i Rynek Kleparski. Obecna nazwa funkcjonuje oficjalnie od 1880 r.",
+      "en": "The name comes from Kleparz, a town founded in 1366 by Casimir the Great; this was its market square, which also took in the area of today’s plac Matejki. It is first mentioned in the sources in the early 15th century (1405). In the early 19th century it was called Targ Koński (Horse Market), and its western side was known as ulica Piwna (Beer Street), probably because Kleparz was known for its breweries. In the second half of the 19th century new buildings divided it into plac Matejki and Rynek Kleparski. The present name has been in official use since 1880.",
+      "de": "Der Name geht auf Kleparz zurück, eine 1366 von Kasimir dem Großen gegründete Stadt; dies war ihr Marktplatz, der auch das Gelände des heutigen plac Matejki umfasste. In den Quellen wird er erstmals Anfang des 15. Jahrhunderts (1405) erwähnt. Anfang des 19. Jahrhunderts hieß er Targ Koński (Pferdemarkt), und seine Westseite nannte man ulica Piwna (Bierstraße), wohl weil Kleparz für seine Brauereien bekannt war. In der zweiten Hälfte des 19. Jahrhunderts teilten neue Gebäude ihn in den plac Matejki und den Rynek Kleparski. Der heutige Name ist seit 1880 offiziell in Gebrauch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ukształtował się rynek lokowanego w 1366 r. przez Kazimierza Wielkiego miasta"
+      },
+      {
+       "id": "M1",
+       "quote": "Rynek (którego obecna nazwa funkcjonuje oficjalnie od r 1880) wymieniony jest w źródłach po raz pierwszy na początku XV w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kleparz",
+     "de": "Kleparz"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Circulus",
+      "precision": "year",
+      "start": 1405,
+      "end": null,
+      "original_label": "1405",
+      "ev": {
+       "id": "M1",
+       "quote": "Domum ligneam ... sitam in acie Circuli ... eundo de Cracovia ad ecclesiam s. Floriani (1405)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Targ Koński (Pferdemarkt)",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "Jeszcze na początku XIX w. nosił nazwę Targu końskiego (Pferdemarkt W 1807)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Kleparski",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "od r 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Rynek (którego obecna nazwa funkcjonuje oficjalnie od r 1880)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Ul. Piwna to nazwa zachodniej strony placu (na początku XIX w.), dlatego jest tylko w opisie, nie w zdarzeniach. Daty 1366 (lokacja miasta) nie podano jako powstania placu."
+   }
+  },
+  {
+   "ref": "streets:konopna",
+   "reason": "DE pomijało informację o roślinie włóknistej; uzupełniono.",
+   "fixed": {
+    "ref": "streets:konopna",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „konopna” (związana z konopiami, rośliną włóknistą).",
+      "en": "The name derives from the adjective “konopna” (hempen), related to hemp, a fibre plant.",
+      "de": "Der Name leitet sich vom Adjektiv „konopna“ ab (zum Hanf, einer Faserpflanze, gehörig)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Hemp",
+     "de": "Hanf"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Uprawa z hasła nieweryfikowana, pominięta."
+   }
+  },
+  {
+   "ref": "streets:konrada_wallenroda",
+   "reason": "W1 wskazuje realną osobę o podobnym nazwisku, a zastrzeżenia nie było w opisie; dodano je w trzech językach.",
+   "fixed": {
+    "ref": "streets:konrada_wallenroda",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Konrada Wallenroda, tytułowej postaci powieści poetyckiej Adama Mickiewicza. Podobnie nazywał się wielki mistrz zakonu krzyżackiego Konrad von Wallenrode.",
+      "en": "The name most probably refers to Konrad Wallenrod, the title character of a narrative poem by Adam Mickiewicz. A Grand Master of the Teutonic Order, Konrad von Wallenrode, bore a similar name.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Konrad Wallenrod, die Titelfigur einer Verserzählung von Adam Mickiewicz. Einen ähnlichen Namen trug der Hochmeister des Deutschen Ordens Konrad von Wallenrode."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Konrad Wallenrod – powieść poetycka Adama Mickiewicza."
+      },
+      {
+       "id": "W1",
+       "quote": "Konrad IV von Wallenrode – wielki mistrz zakonu krzyżackiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Strona ujednoznaczniająca W1: obok utworu Mickiewicza jest też historyczny wielki mistrz zakonu krzyżackiego o podobnym imieniu i nazwisku; biogram pominięty."
+   }
+  }
+ ]
+}

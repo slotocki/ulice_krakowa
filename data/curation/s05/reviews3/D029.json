@@ -1,0 +1,392 @@
+{
+ "batch": "D029",
+ "items": [
+  {
+   "ref": "streets:jerzego_turowicza",
+   "reason": "Akt podaje samo imię i nazwisko, a W2 zna też aktora Jerzego Turowicza (ur. 1957); tekst dostał zastrzeżenie zgodne z flagą homonym_risk.",
+   "fixed": {
+    "ref": "streets:jerzego_turowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jerzy Turowicz",
+       "birth": 1912,
+       "death": 1999,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego”",
+        "en": "Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”",
+        "de": "polnischer Journalist und Publizist, Chefredakteur des „Tygodnik Powszechny“"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Turowicz (ur. 10 grudnia 1912 w Krakowie, zm. 27 stycznia 1999 tamże) – polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego” (1945–1953 i 1956–1999)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Jerzego Turowicza (1912–1999), polskiego dziennikarza i publicysty, redaktora naczelnego „Tygodnika Powszechnego”. Uchwałą Rady Miasta z 2002 r. nadano ją projektowanej ulicy, przecznicy ul. Księdza Józefa Tischnera.",
+      "en": "The name most probably refers to Jerzy Turowicz (1912–1999), a Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”. A City Council resolution of 2002 gave it to a planned street branching off ulica Księdza Józefa Tischnera.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Jerzy Turowicz (1912–1999), einen polnischen Journalisten und Publizisten, Chefredakteur des „Tygodnik Powszechny“. Durch einen Beschluss des Stadtrats von 2002 erhielt ihn eine geplante Querstraße der ulica Księdza Józefa Tischnera."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jerzego Turowicza",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "z dnia 2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom projektowanym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Jerzego Turowicza"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Uchwała podaje samo imię i nazwisko; spośród dwóch osób z W2 (dziennikarz 1912–1999, aktor ur. 1957) wskazano oczywiście bardziej znanego dziennikarza."
+   }
+  },
+  {
+   "ref": "streets:jezuitow",
+   "reason": "Uchwała nie wspomina kościoła ani klasztoru, więc nazwa odnosi się wprost do zakonu jako grupy; zmieniono indirect na collective, basis name_only bez zmian.",
+   "fixed": {
+    "ref": "streets:jezuitow",
+    "category": "religious",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do zakonu jezuitów.",
+      "en": "The name refers to the Jesuit order.",
+      "de": "Der Name bezieht sich auf den Jesuitenorden."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Jesuits’",
+     "de": "Jesuiten"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jezuitów",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "z dnia 1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 28/ ul. Jezuitów"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odniesienie do zakonu odczytane z samego brzmienia nazwy; uchwała nie podaje motywacji ani związku miejsca z jezuitami."
+   }
+  },
+  {
+   "ref": "streets:jezdziecka",
+   "reason": "Dodano pominięty fakt z B1: ulicy dotyczył już punkt 69 uchwały z 1977 r., a akt z 1995 r. zmienił tylko jego brzmienie.",
+   "fixed": {
+    "ref": "streets:jezdziecka",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „jeździecki” (związany z jazdą konną). W 1995 r. zmieniono zapis o położeniu ulicy w uchwale z 24 października 1977 r. w sprawie niektórych ulic i placów w Krakowie.",
+      "en": "The name is formed from the Polish adjective “jeździecki” (relating to horse riding). In 1995 the entry on the street’s location was amended in the resolution of 24 October 1977 on certain streets and squares in Kraków.",
+      "de": "Der Name ist vom polnischen Adjektiv „jeździecki“ (das Reiten betreffend) abgeleitet. 1995 wurde der Eintrag zur Lage der Straße im Beschluss vom 24. Oktober 1977 über einige Straßen und Plätze in Krakau geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w § 2. uchwały Nr 38 Rady Narodowej Miasta Krakowa z dnia 24 października 1977 r. w sprawie niektórych ulic i placów w Krakowie /Dziennik Urzędowy Rady Narodowej Miasta Krakowa Nr 22 z dnia 31 grudnia 1977 r. pozycja 99/ w części dotyczącej Dzielnicy Kraków Podgórze, punkt 69 otrzymuje brzmienie: \"69. ul. Jeździecka"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Equestrian",
+     "de": "Reiterlich"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Jeździecka",
+      "precision": "day",
+      "start": "1977-10-24",
+      "end": null,
+      "original_label": "24 października 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w § 2. uchwały Nr 38 Rady Narodowej Miasta Krakowa z dnia 24 października 1977 r. w sprawie niektórych ulic i placów w Krakowie /Dziennik Urzędowy Rady Narodowej Miasta Krakowa Nr 22 z dnia 31 grudnia 1977 r. pozycja 99/ w części dotyczącej Dzielnicy Kraków Podgórze, punkt 69 otrzymuje brzmienie: \"69. ul. Jeździecka"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jeździecka",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "Uchwała nr XXX/280/95 z dnia 1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków - wprowadza się następujące zmiany: 2/ w § 2. uchwały Nr 38 Rady Narodowej Miasta Krakowa z dnia 24 października 1977 r. w sprawie niektórych ulic i placów w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 1995 r. nadaje nowe brzmienie punktowi 69 uchwały z 24 października 1977 r. (opis położenia ulicy). Samego tekstu z 1977 r. brak w dowodach, dlatego rok 1977 ujęto jako poświadczenie, nie nadanie."
+   }
+  },
+  {
+   "ref": "streets:juliana_falata",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1930–1932 → 1930–1939. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1932.",
+   "fixed": {
+    "ref": "streets:juliana_falata",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Julian Fałat",
+       "birth": 1853,
+       "death": 1929,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz, od 1895 r. dyrektor krakowskiej Szkoły Sztuk Pięknych",
+        "en": "Polish painter, director of the Kraków School of Fine Arts from 1895",
+        "de": "polnischer Maler, ab 1895 Direktor der Krakauer Kunstschule"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JULIAN FAŁAT (1853-1929), malarz, od 1895 r. dyrektor krakowskiej Szkoły Sztuk Pięknych, przekształconej przez niego w Akademię."
+        },
+        {
+         "id": "W1",
+         "quote": "Julian Fałat (ur. 30 lipca 1853 w Tuligłowach, zm. 9 lipca 1929 w Bystrej) – polski malarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JULIAN FAŁAT (1853-1929), malarz, od 1895 r. dyrektor krakowskiej Szkoły Sztuk Pięknych, przekształconej przez niego w Akademię."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Juliana Fałata (1853–1929), malarza, od 1895 r. dyrektora krakowskiej Szkoły Sztuk Pięknych, którą przekształcił w Akademię. Ulicę wytyczono na początku lat trzydziestych XX w., a nazwę otrzymała w 1932 r.",
+      "en": "The name honours Julian Fałat (1853–1929), a painter and, from 1895, director of the Kraków School of Fine Arts, which he transformed into an academy. The street was laid out in the early 1930s and received its name in 1932.",
+      "de": "Der Name ehrt Julian Fałat (1853–1929), einen Maler, der ab 1895 die Krakauer Kunstschule leitete und sie in eine Akademie umwandelte. Die Straße wurde Anfang der dreißiger Jahre des 20. Jahrhunderts angelegt und erhielt 1932 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., nazwę otrzymała w r. 1932 (DRK 1932)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Juliana Fałata",
+      "precision": "range",
+      "start": 1930,
+      "end": 1932,
+      "original_label": "na początku lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., nazwę otrzymała w r. 1932 (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Juliana Fałata",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "w r. 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., nazwę otrzymała w r. 1932 (DRK 1932)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:juliana_dunajewskiego",
+   "reason": "M1 podaje rok urodzenia 1822, a W1 pełną datę z 1821 r.; rozbieżność ujawniono w tekście, tak jak przy ul. Juliusza Lea.",
+   "fixed": {
+    "ref": "streets:juliana_dunajewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Julian Dunajewski",
+       "birth": 1821,
+       "death": 1907,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski ekonomista, profesor i rektor Uniwersytetu Jagiellońskiego, minister skarbu Austrii",
+        "en": "Polish economist, professor and rector of the Jagiellonian University, Austrian minister of finance",
+        "de": "polnischer Ökonom, Professor und Rektor der Jagiellonen-Universität, österreichischer Finanzminister"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Julian Antoni Dunajewski herbu Sas także zwany Julian Ritter von Dunajewski (ur. 4 czerwca 1821 w Stanisławowie, zm. 28 grudnia 1907 w Krakowie) – polski ekonomista, profesor i rektor Uniwersytetu Jagiellońskiego, działacz państwowy, 1880–1891 minister skarbu Austrii."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JULIAN DUNAJEWSKI (1822-1907), konserwatywny polityk i ekonomista galicyjski"
+      },
+      {
+       "id": "B1",
+       "quote": "4/ ul. 1-go Maja na ul. Juliana Dunajewskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Juliana Dunajewskiego (1821–1907; w części źródeł rok urodzenia 1822), ekonomistę i polityka, rektora Uniwersytetu Jagiellońskiego, ministra skarbu Austrii, który miał tu długoletnią rezydencję. Ulica powstała z części średniowiecznej drogi wokół murów miasta, zwanej podwalem; w 1807 r. zapisano ją jako Wallgasse, a w 1881 r. Rada Miejska zatwierdziła nazwę Podwale. W 1907 r. przemianowano ją na ul. Dunajewskiego, w 1951 r. na ul. 1 Maja, a w 1990 r. przywrócono nazwę poprzednią.",
+      "en": "The name honours Julian Dunajewski (1821–1907; some sources give 1822 as his year of birth), an economist and politician, rector of the Jagiellonian University and Austrian minister of finance, who had his long-time residence here. The street developed from part of a medieval road running outside the city walls, known as “podwale”; it was recorded as Wallgasse in 1807, and in 1881 the City Council approved the name Podwale. It was renamed after Dunajewski in 1907 and became ul. 1 Maja in 1951; the previous name was restored in 1990.",
+      "de": "Der Name ehrt Julian Dunajewski (1821–1907; in manchen Quellen Geburtsjahr 1822), den Ökonomen und Politiker, Rektor der Jagiellonen-Universität und österreichischen Finanzminister, der hier lange Zeit residierte. Die Straße entstand aus einem Teil eines mittelalterlichen Weges außerhalb der Stadtmauern, der „podwale“ genannt wurde; 1807 ist sie als Wallgasse belegt, 1881 bestätigte der Stadtrat den Namen Podwale. 1907 wurde sie nach Dunajewski benannt, 1951 in ul. 1 Maja umbenannt; 1990 erhielt sie den früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Miejsce to nazywano powszechnie podwalem, co stało się później nazwą drogi., z której wykształciła się ulica (po raz pierwszy w W 1807 Wallgasse). Oficjalnie nazwę Podwala zatwierdziła dla niej Rada Miejska w r. 1881 (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1907 ulicę przemianowano na ul. J. Dunajewskiego (znajdowała się tu długoletnia rezydencja tego polityka)."
+      },
+      {
+       "id": "M1",
+       "quote": "JULIAN DUNAJEWSKI (1822-1907), konserwatywny polityk i ekonomista galicyjski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wallgasse",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "po raz pierwszy w W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "z której wykształciła się ulica (po raz pierwszy w W 1807 Wallgasse)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Podwale",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Oficjalnie nazwę Podwala zatwierdziła dla niej Rada Miejska w r. 1881 (DRK 1881)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Juliana Dunajewskiego",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "W r. 1907 ulicę przemianowano",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1907 ulicę przemianowano na ul. J. Dunajewskiego (znajdowała się tu długoletnia rezydencja tego polityka)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "1 Maja",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 nadano jej nazwę ul. 1 Maja",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 nadano jej nazwę ul. 1 Maja, a w r. 1990 przywrócono nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Juliana Dunajewskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 4/ ul. 1-go Maja na ul. Juliana Dunajewskiego,"
+      }
+     }
+    ],
+    "flags": [
+     "date_conflict"
+    ],
+    "note": "M1 podaje rok urodzenia 1822, W1 pełną datę 4 czerwca 1821; na karcie 1821, rozbieżność w tekście."
+   }
+  }
+ ]
+}

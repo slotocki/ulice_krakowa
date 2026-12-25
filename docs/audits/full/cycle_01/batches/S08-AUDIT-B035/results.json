@@ -1,0 +1,723 @@
+{
+ "batch": "S08-AUDIT-B035",
+ "objects": [
+  {
+   "ref": "streets:pieninska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Porównano odczytanie nazwy (Pieniny, pasmo w Karpatach) z tekstami EN i DE oraz z polem literal; brak dowodów jest pokazany uczciwie jako odczyt z nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Literal DE to „Pieniny”, choć tekst DE tego samego obiektu używa poprawnego niemieckiego egzonimu: „Der Name leitet sich von den Pieninen ab”.",
+     "evidence": "Pakiet: literal={\"de\": \"Pieniny\"}; TEKST DE: „von den Pieninen”",
+     "fix": "literal: PL null; EN „Pieniny”; DE „Pieninen”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pierzchowka",
+   "aspects": {
+    "identity": "fail",
+    "patronage": "unresolved",
+    "etymology": "not_applicable",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów; „Pochodzenie nieustalone” jest prawidłowe, ale sprawdzono też etykietę kategorii, która wskazuje na lokalne miejsce.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "identity",
+     "problem": "Kategoria „Miejsce w Krakowie” mówi, że nazwa pochodzi od miejsca w Krakowie, a panel obok podaje „Pochodzenie nieustalone”; dla tej klasyfikacji nie ma żadnego dowodu.",
+     "evidence": "DOWODY: (brak); knowledge=unresolved, category=local_place; nota recenzenta: „nazwy nie da się uczciwie odczytać”",
+     "fix": "category: other (PL „Inne”, EN i DE: istniejące etykiety kategorii other)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pijarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano kościół i klasztor Pijarów (1714–1727), nadanie w drugiej połowie XIX w. i nazwę Psia ograniczoną do odcinka; teksty EN i DE zachowują „miał nosić”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek podaje „Data nadania nieustalona”, choć tekst mówi „Nadano ją w drugiej połowie XIX w.”, a oś dziejów pokazuje „1850–1880 · Nadanie nazwy”.",
+     "evidence": "M1: „Obecna nazwa pochodzi z drugiej połowy XIX w. (W 1880)”",
+     "fix": "Nagłówek: PL „Nazwa z drugiej połowy XIX w.”; EN “Named in the second half of the 19th century”; DE „Name aus der zweiten Hälfte des 19. Jahrhunderts”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pilotow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano wytyczenie 1880–1890, nazwę Główna z lat trzydziestych, zmianę w 1951 r. i motywację lotniskiem w Czyżynach; wszystko się zgadza."
+  },
+  {
+   "ref": "streets:piotra_bardowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Biogram 1846–1886 i rola zgodne z W1; hasło M1 o Piotrze Twardowskim (Zakrzówek) słusznie pominięto, a patron pokazany jako prawdopodobny."
+  },
+  {
+   "ref": "streets:piotra_borowego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano daty 1858–1932, rok 1933, delegację z 1919 r. i przedłużenie w 1977 r.; Złota poprawnie przypisana tylko dołączonej ulicy (N1)."
+  },
+  {
+   "ref": "streets:piotra_brzezinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy Józefa Piotra Brzezińskiego, więc nazwie odpowiada tylko drugie imię; panel oddaje to przez „zapewne”, „prawdopodobny patron” i ostrzeżenie o innych osobach."
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano panel z W1 i W2 oraz z pełnym zbiorem aktów; uzasadnienie uchwały o rondzie Piekarza Ochwata (Prądnik Biały) wprost wskazuje patrona ulicy, czego pakiet nie uwzględnił.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje: „Odczytane z nazwy – bez dokumentu nadania”, „Nie znaleźliśmy biogramu tej osoby” i ostrzega, że nazwa „może upamiętniać kogoś innego”, a dokument miejski z zasobu projektu mówi, że ulicę nazwano imieniem wójta Piotra Kluzeka. Pominięto główny fakt, a stopień wiedzy jest błędny (name_only zamiast documented).",
+     "evidence": "data/curation/s05/batches/D055.json, streets:piekarza_ochwata, J1 (uzasadnienie uchwały nr CXXX/3612/24 z 2024-03-20, bip:uchwala:27754): „Warto podkreślić, że w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie.”",
+     "fix": "knowledge=documented, patronage.basis=document, usunąć flagę homonym_risk; rola: PL „wójt”, EN “wójt (village head)”, DE „Wójt (Gemeindevorsteher)”."
+    },
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Tekst „Nazwa odnosi się do osoby o imieniu i nazwisku Piotr Kluzek; jej biogramu nie ustalono.” pomija jedyny znany fakt o patronie: był wójtem.",
+     "evidence": "data/curation/s05/batches/D055.json, streets:piekarza_ochwata, J1 (uzasadnienie uchwały nr CXXX/3612/24 z 2024-03-20, bip:uchwala:27754): „Warto podkreślić, że w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie.”",
+     "fix": "PL: „Nazwa upamiętnia Piotra Kluzeka, wójta. Jego dat życia nie ustalono.” EN: “The name commemorates Piotr Kluzek, a wójt (village head). His dates of birth and death have not been established.” DE: „Der Name erinnert an Piotr Kluzek, einen Wójt (Gemeindevorsteher). Seine Lebensdaten sind nicht ermittelt.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie podaje żadnego źródła, choć istnieje dokument miejski wskazujący patrona.",
+     "evidence": "data/curation/s05/batches/D055.json, streets:piekarza_ochwata, J1 (uzasadnienie uchwały nr CXXX/3612/24 z 2024-03-20, bip:uchwala:27754): „Warto podkreślić, że w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie.”",
+     "fix": "Dodać źródło: uzasadnienie uchwały nr CXXX/3612/24 z 20 marca 2024 r. (bip:uchwala:27754), relacja „wspomina nazwę”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:piotra_michalowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano nazwę Graniczna (od 1895), zmianę w 1913 r. i biogram 1800–1855 (malarz romantyzmu, batalista, portrecista); W2 potwierdza tożsamość ulicy."
+  },
+  {
+   "ref": "streets:piotra_stachiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2002 r. to korekta przebiegu i tak ją pokazano („Zmiana geometrii”, „wspomina nazwę”), bez udawania nadania; daty 1858–1938 zgodne z W1."
+  },
+  {
+   "ref": "streets:piotra_trebacza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1875–1935, zawód mistrza budowlanego i członkostwo w PPS zgodne z W1; Wikipedii nie użyto jako dowodu nadania, zgodnie z regułą."
+  },
+  {
+   "ref": "streets:piotra_wysockiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca z kilkoma Piotrami Wysockimi; panel nie wskazuje żadnego i mówi, że osoby nie ustalono, co jest uczciwym wynikiem."
+  },
+  {
+   "ref": "streets:piotrusia_pana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 17 lipca 1996 r., położenie w Dzielnicy XVII i wcześniejszy brak nazwy porównano z B1; Piotruś Pan opisany jako postać literacka na podstawie samej nazwy."
+  },
+  {
+   "ref": "streets:piusa_welonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1849–1931 i rola rzeźbiarza oraz malarza zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:piwna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano nazwy Wąska (W 1880), Wita Stwosza (1917) i Piwna (1952) oraz szlak od mostu na Wiśle; brak znanej motywacji podano wprost."
+  },
+  {
+   "ref": "streets:pieciu_stawow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Objaśnienie ogranicza się do słów „pięć” i „staw”; dolina tatrzańska z W1 słusznie nie jest podana jako pochodzenie, a panel ostrzega o 9-metrowym odcinku przy granicy."
+  },
+  {
+   "ref": "streets:piekna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od przymiotnika „piękny” porównano z EN “beautiful” i DE „schön”; brak dokumentu zaznaczony."
+  },
+  {
+   "ref": "streets:pilkarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „piłkarski” (piłka nożna) porównano z EN “football” i DE „Fußball”; nie dopisano motywu nadania."
+  },
+  {
+   "ref": "streets:pinczowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwę wywiedziono od Pińczowa bez dat i motywów; nazwa miejscowości poprawna we wszystkich trzech wersjach."
+  },
+  {
+   "ref": "streets:plastusia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Związek z „Plastusiowym pamiętnikiem” (W1) podano z zastrzeżeniem „zapewne”, zachowanym jako “probably” i „wahrscheinlich”."
+  },
+  {
+   "ref": "streets:pleszowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z W1 porównano status dawnej wsi i rok 1951 dla Pleszowa; fakty się zgadzają, usterka dotyczy składni zdania polskiego.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd składni: „Nazwa utworzona od dawnej wsi Pleszów, od 1951 r. część Krakowa.” Dopowiedzenie odnosi się do „wsi” (dopełniacz), a ma formę mianownika.",
+     "evidence": "W1: „Pleszów – dawna wieś, od 1951 część Krakowa”",
+     "fix": "PL: „Nazwa utworzona od Pleszowa, dawnej wsi, która od 1951 r. jest częścią Krakowa.” EN bez zmian: “The name is derived from the former village of Pleszów, part of Kraków since 1951.” DE bez zmian: „Der Name ist vom früheren Dorf Pleszów abgeleitet, das seit 1951 zu Krakau gehört.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pochyla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „pochyły” porównano z EN “sloping, steep” i DE „geneigt, steil”; nie twierdzi się nic o faktycznym nachyleniu ulicy."
+  },
+  {
+   "ref": "streets:pocieszka",
+   "aspects": {
+    "identity": "fail",
+    "patronage": "unresolved",
+    "etymology": "not_applicable",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów i brak tekstu etymologii są spójne; sprawdzono też etykietę kategorii, która mimo to wskazuje na miejsce w Krakowie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "identity",
+     "problem": "Kategoria „Miejsce w Krakowie” mówi, że nazwa pochodzi od miejsca w Krakowie, a panel obok podaje „Pochodzenie nieustalone”; dla tej klasyfikacji nie ma żadnego dowodu.",
+     "evidence": "DOWODY: (brak); knowledge=unresolved, category=local_place; nota recenzenta: „Brak dowodów; […] pochodzenia nie podano”",
+     "fix": "category: other (PL „Inne”, EN i DE: istniejące etykiety kategorii other)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pocztowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do ul. Zamkowej, czyli dawnej Pocztowej na Dębnikach, więc słusznie nie użyto go dla ulicy w dzielnicy IX; odczyt od „pocztowy” poprawny."
+  },
+  {
+   "ref": "streets:pod_debami",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 16 lipca 1997 r. i zwrot o ulicach bez nazw porównano z B1; Dzielnica VIII w akcie to dawny podział, a objaśnienie „pod dębami” jest samym odczytem słów."
+  },
+  {
+   "ref": "streets:pod_fortem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano fort Krowodrza (1863–1865, rozebrany 1958), lata dwudzieste, rok 1928 i powstanie ul. Wybickiego w 1981 r.; wszystkie fakty się zgadzają."
+  },
+  {
+   "ref": "streets:pod_gajem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „gaj” z przyimkiem „pod” (przy) porównano z EN “grove” i DE „Hain”; nie dopisano istnienia konkretnego gaju."
+  },
+  {
+   "ref": "streets:pod_gwiazdami",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 20 czerwca 2001 r. i położenie w Dzielnicy XIII porównano z B1; objaśnienie ogranicza się do znaczenia wyrażenia."
+  },
+  {
+   "ref": "streets:pod_janem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa zawiera samo imię Jan i nie ma dowodów; tekst mówi wprost, że nie wiadomo, kogo lub co oznacza, a EN i DE to powtarzają."
+  },
+  {
+   "ref": "streets:pod_kopcem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano budowę około połowy XIX w., fort Krakus (1849–1855), serpentyny i nadanie nazwy na początku lat dwudziestych; obiekt to właściwa aleja.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek podaje „Data nadania nieustalona”, choć tekst mówi „Nazwę otrzymała na początku lat dwudziestych XX w.”, a oś dziejów pokazuje „1920–1923 · Nadanie nazwy”.",
+     "evidence": "M1: „Nazwę otrzymała na początku lat dwudziestych (DRK 1923).”",
+     "fix": "Nagłówek: PL „Nazwa z początku lat 20. XX w.”; EN “Named in the early 1920s”; DE „Name vom Anfang der 1920er-Jahre”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:pod_pomnikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Bieżanowie nie wspomina pomnika; panel odczytuje tylko słowo „pomnik” i przyznaje, że nie ustalono, o który chodzi."
+  },
+  {
+   "ref": "streets:pod_sikornikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano położenie na obrzeżu Sikornika, lata trzydzieste, nazwę Wolska Boczna i rok 1937; zgodne w PL, EN i DE."
+  },
+  {
+   "ref": "streets:pod_skala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 17 lipca 1996 r. i położenie w Dzielnicy VII porównano z B1; „u podnóża skały” to samo odczytanie wyrażenia."
+  },
+  {
+   "ref": "streets:pod_sowincem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 porównano datę 14 czerwca 1991 r., dawną nazwę Leśna i granice odcinka (Do Kopca – Zakamycze); podane dokładnie jak w akcie."
+  },
+  {
+   "ref": "streets:pod_stokiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 22 kwietnia 1998 r. i Dzielnicę VII porównano z B1; objaśnienie „stok” (zbocze) wiernie oddane jako “hillside, slope” i „Hang”."
+  },
+  {
+   "ref": "streets:pod_struga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Datę 16 lipca 1997 r. porównano z B1, a Dzielnica VIII w akcie to dawny podział; „struga” oddana poprawnie jako “small stream” i „kleiner Bach”."
+  },
+  {
+   "ref": "streets:pod_strzecha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „strzecha” (dach kryty słomą) porównano z EN “thatched roof” i DE „Strohdach”; bez dopisanych faktów."
+  },
+  {
+   "ref": "streets:pod_sulnikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 22 kwietnia 1998 r. nadaje nazwę, ale nie objaśnia słowa „Sulnik”; panel pokazuje datę aktu i uczciwie zostawia pochodzenie jako nieustalone."
+  },
+  {
+   "ref": "streets:pod_szancami",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „szaniec” porównano z EN “earthwork fortification” i DE „Schanze”; fort Olszanica z W1 słusznie nie został podany jako motyw."
+  },
+  {
+   "ref": "streets:pod_wierzbami",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „wierzba” z „pod” porównano z EN “willow” i DE „Weide”; nie twierdzi się, że wierzby tam rosły."
+  },
+  {
+   "ref": "streets:podbagnie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „bagno” z „pod” w znaczeniu „przy” porównano z “a place by a marsh” i „einen Ort am Sumpf”; zgodne."
+  },
+  {
+   "ref": "streets:podbialowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od rośliny „podbiał” porównano z nazwami “coltsfoot” i „Huflattich”; odpowiedniki poprawne."
+  },
+  {
+   "ref": "streets:podbrzezie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano przedmieście Pobrzeże/Podbrzeże nad Starą Wisłą, mylne skojarzenie z brzozami, Miodową i lata osiemdziesiąte XIX w.; teksty zgodne, zastrzeżenie dotyczy roku poświadczenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1881 r.” i zdarzenie „1881 · Poświadczenie nazwy” pomijają wcześniejsze źródło podane w tym samym nawiasie; dla Pijarskiej i Piwnej to samo „W 1880” przyjęto za najwcześniejsze poświadczenie.",
+     "evidence": "M1: „otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)”",
+     "fix": "Zdarzenie name_attested: 1880, label „Podbrzezie”, original_label „W 1880”; nagłówek: PL „Nazwa poświadczona w 1880 r.”; EN “Name attested in 1880”; DE „Name 1880 belegt”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:podchorazych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano rok 1912, rezydencję w Łobzowie, zakup w 1858 r. i Szkołę Kadetów Piechoty; rozbieżne daty z W1 słusznie odrzucono.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Pominięto wcześniejsze określenie drogi, które M1 podaje przy samej dacie nadania nazwy: „Droga przed CK Szkołą Kadecką”.",
+     "evidence": "M1: „Nazwa nadana w r. 1912 (DRK 1912: Droga przed CK Szkołą Kadecką)”",
+     "fix": "Dodać na końcu tekstu. PL: „W wykazie z 1912 r. figuruje jeszcze jako „Droga przed CK Szkołą Kadecką”.” EN: “A register of 1912 still lists it as “Droga przed CK Szkołą Kadecką” (road in front of the Imperial-Royal Cadet School).” DE: „In einem Verzeichnis von 1912 erscheint sie noch als „Droga przed CK Szkołą Kadecką“ (Weg vor der k. k. Kadettenschule).“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:podedworze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „pod dworem” (przy dworze) porównano z “by the manor house” i „beim Herrenhaus”; nie wskazano konkretnego dworu."
+  },
+  {
+   "ref": "streets:podgwiezdna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie przymiotnika „podgwiezdny” porównano z “under the stars” i „unter den Sternen”; bez dopisanego motywu."
+  },
+  {
+   "ref": "streets:podgorki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „górka” z „pod” (u podnóża) porównano z EN i DE; brak dokumentu zaznaczony."
+  },
+  {
+   "ref": "streets:podgorki_tynieckie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Określenie „obszar Krakowa we wschodniej części Tyńca” wynika z W1; Wikipedii użyto tylko do opisu miejsca, nie jako dowodu nadania."
+  },
+  {
+   "ref": "streets:podgorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano Nadwiślańską (1792), Nadwiśle (DRK 1881), zmianę w 1881 r. i bulwar z lat 1907–1912; rok 1447 (kościółek) słusznie nie jest datą ulicy."
+  },
+  {
+   "ref": "streets:podgorski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano panel z W1 i z monografią; hasło „Rynek Podgórski” istnieje, ale zostało doklejone do hasła Rymarska i nie trafiło do dowodów tego obiektu.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, choć monografia ma osobne hasło o tym placu. Pominięto główne fakty: dawne nazwy Rynek i Rynek Główny, obecną nazwę po przyłączeniu Podgórza w 1915 r. oraz powstanie placu; stopień wiedzy powinien być documented.",
+     "evidence": "data/curation/s05/batches/D065.json, streets:rymarska, M1 (doklejone hasło „Rynek Podgórski - Podgórze”): „Pierwotnie nazywany był tylko Rynkiem (W 1880), czasem Rynklem Głównym (P 1900) […] nazwę w obecnej postaci przyjął po przyłączeniu Podgórza do Krakowa w r. 1915.”",
+     "fix": "knowledge=documented. PL: „Nazwa pochodzi od Podgórza. Plac wytyczono na skrzyżowaniu średniowiecznych dróg wiodących od Wisły w kierunku Wieliczki i Skawiny; trójkątny kształt nadano mu w końcu XVIII w., a ostatecznie uformowano go na początku XX w. Pierwotnie nazywano go Rynkiem, czasem Rynkiem Głównym; obecną nazwę przyjął po przyłączeniu Podgórza do Krakowa w 1915 r.” EN: “The name comes from Podgórze. The square was laid out at a crossing of medieval roads leading from the Vistula towards Wieliczka and Skawina; it was given its triangular shape at the end of the 18th century and took its final form at the beginning of the 20th century. It was originally called simply Rynek (“Market Square”), sometimes Rynek Główny (“Main Market Square”); it took its present name after Podgórze was incorporated into Kraków in 1915.” DE: „Der Name geht auf Podgórze zurück. Der Platz wurde an einer Kreuzung mittelalterlicher Wege angelegt, die von der Weichsel in Richtung Wieliczka und Skawina führten; seine dreieckige Form erhielt er Ende des 18. Jahrhunderts, seine endgültige Gestalt Anfang des 20. Jahrhunderts. Ursprünglich hieß er nur Rynek („Marktplatz“), manchmal Rynek Główny („Hauptmarkt“); den heutigen Namen erhielt er nach der Eingemeindung von Podgórze nach Krakau im Jahr 1915.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Brak jakichkolwiek dziejów nazwy i nagłówek „Data nadania nieustalona”, choć dokument podaje dwie dawne nazwy i moment przyjęcia obecnej.",
+     "evidence": "Jak wyżej: „Rynkiem (W 1880)”, „Głównym (P 1900)”, „w r. 1915”",
+     "fix": "Zdarzenia: name_attested 1880 „Rynek”; name_attested 1900 „Rynek Główny”; name_changed 1915 „Rynek Podgórski”. Nagłówek: PL „Nazwa z 1915 r.”; EN “Named in 1915”; DE „Name von 1915”"
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Jako jedyne źródło podano Wikipedię; brakuje monografii, która zawiera hasło o tym placu.",
+     "evidence": "D065.json, streets:rymarska, M1: „Rynek Podgórski - Podgórze. Wytyczony został (podobnie jak Rynek w Krakowie) w miejscu skrzyżowania średniowiecznych jeszcze dróg”",
+     "fix": "Dodać źródło: E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995, hasło: Rynek Podgórski (strona do ustalenia w skanie). Usunąć doklejony fragment z hasła Rymarska."
+    }
+   ]
+  }
+ ]
+}

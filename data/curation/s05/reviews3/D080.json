@@ -1,0 +1,302 @@
+{
+ "batch": "D080",
+ "items": [
+  {
+   "ref": "streets:winowcow",
+   "reason": "Akt nadaje tylko zwykłe słowo bez objaśnienia, więc patronage.basis obniżono do name_only (zgodnie z etymology.basis); cytat zdarzenia obejmuje teraz nazwę ulicy.",
+   "fixed": {
+    "ref": "streets:winowcow",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do winowców, czyli osób zajmujących się uprawą winorośli i wyrobem wina.",
+      "en": "The name refers to winegrowers, that is, people who grow grapevines and make wine.",
+      "de": "Der Name bezieht sich auf Winzer, also Menschen, die Weinreben anbauen und Wein herstellen."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Winegrowers",
+     "de": "Winzer"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Winowców",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Winowców"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wioslarska",
+   "reason": "Powstanie drogi zawężono z całego XIX w. do lat około jego połowy; basis zmieniono na name_only, bo monografia nie mówi, skąd nazwa; poprawiono zapis dekady w EN i DE. Naturalny zapis dekad w wersji EN/DE.",
+   "fixed": {
+    "ref": "streets:wioslarska",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „wioślarski”, czyli związany z wioślarstwem. Ulica była pierwotnie bezimienną drogą, wytyczoną około połowy XIX w. jako dojazd do fortu; nazwę otrzymała dopiero w 1965 r. W połowie lat 90. XX w. prowadziła do brzegu Wisły, gdzie znajdowały się zabudowania klubu wioślarskiego.",
+      "en": "The name is formed from the adjective “wioślarski”, relating to rowing. The street was originally an unnamed road, laid out around the middle of the 19th century as an approach to a fort; it received its name only in 1965. In the mid-1990s it led to the bank of the Vistula, where the buildings of a rowing club stood.",
+      "de": "Der Name ist vom Adjektiv „wioślarski“ (das Rudern betreffend) gebildet. Die Straße war ursprünglich ein namenloser Weg, der um die Mitte des 19. Jahrhunderts als Zufahrt zu einem Fort angelegt wurde; ihren Namen erhielt sie erst 1965. Mitte der 1990er-Jahre führte sie zum Weichselufer, wo sich die Gebäude eines Rudervereins befanden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w. Jako dojazd do tzw. fortu FS 1"
+      },
+      {
+       "id": "M1",
+       "quote": "Prowadzi od ul. Księcia Józefa do brzegu Wisły, gdzie znajdują się zabudowania klubu wioslarskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Rowing",
+     "de": "Rudern"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wioślarska",
+      "precision": "range",
+      "start": 1840,
+      "end": 1860,
+      "original_label": "wytyczona około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie była to bezimienna droga, wytyczona około połowy XIX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wioślarska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "otrzymała nazwę dopiero w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę dopiero w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie mówi, skąd nazwa; podaje jedynie położenie klubu wioślarskiego przy ulicy. „Około połowy XIX w.” przyjęto jako 1840–1860."
+   }
+  },
+  {
+   "ref": "streets:wislisko",
+   "reason": "Zakres przycięty do pewnego roku: 1930–1939 → 1930–1937.",
+   "fixed": {
+    "ref": "streets:wislisko",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Intencją Rady Miejskiej było w tym wypadku zachowanie istniejącej dawniej w tej okolicy nazwy terenowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa terenowa, nawiązująca do wiśliska, czyli dawnego łożyska Wisły. Przeniesiono ją w 1937 r. z sąsiedniej ulicy, którą wtedy przemianowano na al. Ignacego Daszyńskiego; zamiarem Rady Miejskiej było zachowanie dawnej nazwy terenowej tej okolicy.",
+      "en": "A terrain name referring to wiślisko, that is the old bed of the Vistula. In 1937 it was moved from a neighbouring street, which was then renamed al. Ignacego Daszyńskiego; the City Council intended to keep the older local name of the area.",
+      "de": "Ein Geländename, der sich auf das Wiślisko bezieht, also das alte Flussbett der Weichsel. 1937 wurde der Name von einer benachbarten Straße übernommen, die damals in al. Ignacego Daszyńskiego umbenannt wurde; der Stadtrat wollte den älteren Gebietsnamen der Gegend bewahren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę nadaną jej w r. 1937 (DRK 1937) przeniesiono z ulicy sąsiedniej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Old Vistula riverbed",
+     "de": "altes Weichselbett"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wiślisko",
+      "precision": "range",
+      "start": 1930,
+      "end": 1937,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach trzydziestych na terenie dawnego starorzecza wiślanego."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wiślisko",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "Nazwę nadaną jej w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadaną jej w r. 1937 (DRK 1937) przeniesiono z ulicy sąsiedniej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wojciecha_boguslawskiego",
+   "reason": "Zakres przycięty do pewnego roku: 1870–1879 → 1870–1878.",
+   "fixed": {
+    "ref": "streets:wojciecha_boguslawskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wojciech Bogusławski",
+       "birth": 1757,
+       "death": 1829,
+       "wiki": "W1",
+       "role": {
+        "pl": "dramatopisarz, aktor, reżyser, twórca teatru narodowego",
+        "en": "playwright, actor, director, creator of the national theatre",
+        "de": "Dramatiker, Schauspieler, Regisseur, Schöpfer des Nationaltheaters"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WOJCIECH BOGUSŁAWSKI (1757-1829), dramatopisarz"
+        },
+        {
+         "id": "M1",
+         "quote": "aktor, reżyser, twórca teatru narodowego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WOJCIECH BOGUSŁAWSKI (1757-1829), dramatopisarz"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Wojciecha Bogusławskiego (1757–1829), dramatopisarza, aktora i reżysera. Już w 1878 r. ulica nosiła nazwę Jasna, którą oficjalnie zatwierdzono w 1882 r. Nazwa ta prawdopodobnie nawiązywała metaforycznie do charakteru okolicy. Obecną nazwę otrzymała w 1951 r.",
+      "en": "The name commemorates Wojciech Bogusławski (1757–1829), a playwright, actor and director. As early as 1878 the street was called Jasna, a name officially approved in 1882. The name Jasna probably referred metaphorically to the character of the area. The present name was given in 1951.",
+      "de": "Der Name erinnert an Wojciech Bogusławski (1757–1829), Dramatiker, Schauspieler und Regisseur. Schon 1878 hieß die Straße Jasna; der Name wurde 1882 offiziell bestätigt. Der Name Jasna bezog sich wahrscheinlich metaphorisch auf den Charakter der Gegend. Den heutigen Namen erhielt die Straße 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "N a P 1878 ulica nosi już nazwę ul. Jasnej, oficjalnie zatwierdzoną przez Radę Miejską w r. 1882 (DRK 1882)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa prawdopodobnie miała nawiązywać metaforycznie do charakteru okolicy."
+      },
+      {
+       "id": "M1",
+       "quote": "Zmieniona została na obecną w r. 1951."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wojciecha Bogusławskiego",
+      "precision": "range",
+      "start": 1870,
+      "end": 1878,
+      "original_label": "Wytyczona w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w latach siedemdziesiątych XIX w. na terenie tzw. Łąki św. Sebastiana."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Jasna",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "P 1878 ulica nosi już nazwę ul. Jasnej",
+      "ev": {
+       "id": "M1",
+       "quote": "N a P 1878 ulica nosi już nazwę ul. Jasnej, oficjalnie zatwierdzoną przez Radę Miejską w r. 1882 (DRK 1882)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jasna",
+      "precision": "year",
+      "start": 1882,
+      "end": null,
+      "original_label": "oficjalnie zatwierdzoną przez Radę Miejską w r. 1882",
+      "ev": {
+       "id": "M1",
+       "quote": "N a P 1878 ulica nosi już nazwę ul. Jasnej, oficjalnie zatwierdzoną przez Radę Miejską w r. 1882 (DRK 1882)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wojciecha Bogusławskiego",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "Zmieniona została na obecną w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Zmieniona została na obecną w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia podaje rok zatwierdzenia nazwy; dat aktu nie ustalono."
+   }
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "batch": "D056",
+ "items": [
+  {
+   "ref": "streets:pod_fortem",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:pod_fortem",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została w latach dwudziestych naszego wieku w sąsiedztwie dawnego fortu Krowodrza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do sąsiedztwa dawnego fortu Krowodrza, zbudowanego w l. 1863–1865 i rozebranego w 1958 r. Ulicę wytyczono w latach dwudziestych XX w., a nazwę otrzymała w 1928 r. W 1981 r. powstała w tym miejscu nowa arteria, ul. J. Wybickiego, dawną nazwę zachowała więc tylko pozostała niewielka część ulicy.",
+      "en": "The name refers to the nearby former Krowodrza fort, built in 1863–1865 and demolished in 1958. The street was laid out in the twenties of the 20th century and received its name in 1928. In 1981 a new thoroughfare, ulica J. Wybickiego, was built here, so only the small remaining part of the street kept the old name.",
+      "de": "Der Name bezieht sich auf das nahe gelegene ehemalige Fort Krowodrza, das 1863–1865 errichtet und 1958 abgerissen wurde. Die Straße wurde in den Zwanzigerjahren des 20. Jahrhunderts angelegt und erhielt 1928 ihren Namen. 1981 entstand an dieser Stelle eine neue Verkehrsader, die ulica J. Wybickiego, sodass nur der kleine verbliebene Teil der Straße den alten Namen behielt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została w latach dwudziestych naszego wieku w sąsiedztwie dawnego fortu Krowodrza (powstałego w l. 1863-1865, rozebranego w r. 1958)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1981 powstała w tym miejscu nowa arteria, ul. J. Wybickiego, dawną nazwę zachowała więc tylko pozostała niewielka część ulicy"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Fort",
+     "de": "Beim Fort"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Pod Fortem",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została w latach dwudziestych naszego wieku"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Pod Fortem",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Pod Fortem",
+      "precision": "year",
+      "start": 1981,
+      "end": null,
+      "original_label": "W r. 1981",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1981 powstała w tym miejscu nowa arteria, ul. J. Wybickiego, dawną nazwę zachowała więc tylko pozostała niewielka część ulicy"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Od 1981 r. główny ciąg to ul. J. Wybickiego; nazwa dotyczy pozostałego odcinka. Stan z 1995 r."
+   }
+  },
+  {
+   "ref": "streets:pod_sowincem",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:pod_sowincem",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Sowiniec z przyimkiem „pod” (poniżej, u podnóża). Uchwałą Rady Miasta z 14 czerwca 1991 r. zastąpiła nazwę Leśna na odcinku od ul. Do Kopca do ul. Zakamycze.",
+      "en": "The name is formed from the place name Sowiniec and the preposition “pod” (below, at the foot of). By a City Council resolution of 14 June 1991 it replaced the name Leśna on the section from ulica Do Kopca to ulica Zakamycze.",
+      "de": "Der Name ist aus dem Ortsnamen Sowiniec und der Präposition „pod“ (unterhalb, am Fuß) gebildet. Durch Beschluss des Stadtrats vom 14. Juni 1991 ersetzte er den Namen Leśna auf dem Abschnitt von der ulica Do Kopca bis zur ulica Zakamycze."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 67/ ul. Leśna na odcinku od ul. Do Kopca do ul. Zakamycze - na ul. Pod Sowińcem"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Below Sowiniec",
+     "de": "Unterhalb des Sowiniec"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Pod Sowińcem",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 67/ ul. Leśna na odcinku od ul. Do Kopca do ul. Zakamycze - na ul. Pod Sowińcem"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmienia nazwę odcinka dawnej ul. Leśnej na Pod Sowińcem; pochodzenie odczytane z samej nazwy."
+   }
+  }
+ ]
+}

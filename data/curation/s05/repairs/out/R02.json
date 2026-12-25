@@ -1,0 +1,1085 @@
+{
+ "pack": "R02",
+ "items": [
+  {
+   "ref": "streets:barska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: obecną nazwę ulica otrzymała w 1912 r.; wcześniej była bezimienna, a końcowy odcinek nazywał się Podgórska."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bartosza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek. Zapis dekady w EN zmienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "M1: dzisiejszą nazwę nadano w 1890 r.; Wysoka to wcześniejsze, być może omyłkowe oznaczenie."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bartosza_glowackiego",
+   "decision": "kept",
+   "reason": "Treść etykiety jest poprawna (nadanie 1912 z M1, daty życia zgodne). Zmiana źródła biogramu wymaga dołączenia właściwego artykułu do dowodów.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "Audytor ma rację: W2 to strona ujednoznaczniająca, a W1 dotyczy akordeonisty; właściwy biogram jest tylko w dowodach streets:bartosza."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": "D004",
+     "from_ref": "streets:bartosza",
+     "from_id": "W1",
+     "why": "Biogram patrona (Wojciech Bartos Głowacki, ok. 1758–1794) zamiast strony ujednoznaczniającej W2; M1 tej ulicy sam odsyła do hasła „Bartosza, ulica”."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:basztowa",
+   "decision": "fixed",
+   "reason": "Przeredagowano niezrozumiałe zdanie DE o kształcie ulicy; fakty bez zmian.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdanie DE zastąpiono poprawnym składniowo; PL i EN bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "M1: w 1881 r. nazwę jednego z odcinków tylko rozciągnięto na całą ulicę, co nie jest jej nadaniem; najstarsze źródło przytoczone dla nazwy pochodzi z 1880 r. (W 1880), a rok nadania odcinkowi jest nieznany."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:basztowa",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pozostaje ona w związku z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników. Ulica jest częścią średniowiecznej drogi, biegnącej na zewnątrz murów; na początku XIX w. prawie całą ulicę wokół nich nazywano Podwale lub Wałowa. Kształt zbliżony do późniejszego uzyskała po zniesieniu murów i założeniu Plant. Jej odcinki nosiły nazwy Górnych Młynów, Widok i Basztowa; tę ostatnią przeniesiono w 1881 r. na całą ulicę.",
+      "en": "The name is connected with the only surviving fragment of the city walls, with its Stolarska, Ciesielska and Pasamoników towers. The street is part of a medieval road that ran outside the walls; at the beginning of the 19th century almost the entire street around them was called Podwale or Wałowa. It took on a form close to its later one after the walls were demolished and the Planty park was laid out. Its sections were called Górnych Młynów, Widok and Basztowa; the last of these names was extended to the whole street in 1881.",
+      "de": "Der Name hängt mit dem einzigen erhaltenen Abschnitt der Stadtmauer mit den Türmen Stolarska, Ciesielska und Pasamoników zusammen. Die Straße ist Teil eines mittelalterlichen Weges, der außerhalb der Mauern verlief; zu Beginn des 19. Jh. wurde fast die gesamte Straße um die Mauern Podwale oder Wałowa genannt. Eine Gestalt, die der späteren ähnelte, erhielt sie nach dem Abriss der Mauern und der Anlage der Planty. Ihre Abschnitte hießen Górnych Młynów, Widok und Basztowa; der letzte dieser Namen wurde 1881 auf die ganze Straße übertragen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pozostaje ona w związku z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników."
+      },
+      {
+       "id": "M1",
+       "quote": "Tę ostatnią nazwę przeniesiono w r. 1881 na całośc ulicy (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "prawie cała ulica wokół murów nazywana jest ulicą Podwale lub Wałową (Wallgasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w postaci zbliżonej do dzisiejszej ukształtowała się po zniesieniu na początku XIX w. murów miejskich i założeniu plant."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tower",
+     "de": "Turm"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Basztowa",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Tę ostatnią nazwę przeniesiono w r. 1881 na całośc ulicy (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M dotyczy tej samej ulicy (Kleparz to dziś I). Opis W pominięto: W nie dowodzi nazwy."
+   }
+  },
+  {
+   "ref": "streets:batalionu_parasol",
+   "decision": "kept",
+   "reason": "Uchwała B1 podaje pełną nazwę oddziału, więc basis „document” jest właściwe; opis oddziału z W1 zgodny.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:batalionu_skala_ak",
+   "decision": "kept",
+   "reason": "Uchwała B1 podaje pełną nazwę oddziału z dopiskiem AK, więc basis „document” jest właściwe; opis z W1 zgodny.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: uchwałą z 14 czerwca 1991 r. ulicę Stefana Wolasa przemianowano na Batalionu „Skała” AK."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:batalionu_zoska",
+   "decision": "kept",
+   "reason": "Uchwała B1 podaje pełną nazwę oddziału, więc basis „document” jest właściwe; opis oddziału z W1 zgodny.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bawol",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; M1: nazwę placu wymieniono po raz pierwszy w 1880 r. Zapisy z lat 1198–1590 dotyczą wsi i terenu, a utożsamienie zapisu z 1366 r. z placem jest tylko przybliżone."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:beera_meiselsa",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie odróżnia Miedzuch (1878, 1881) od nazwy od Meiselsa (1912); błąd był tylko w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: nazwa z 1912 r.; rok 1878 dotyczy nazwy Miedzuch i zostaje tylko w dziejach nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: w 1912 r. nazwę Miedzuch zmieniono na Rabina Meiselsa; późniejsza wymiana tytułu na imię nie jest nowym nadaniem."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:belwederczykow",
+   "decision": "fixed",
+   "reason": "W tekście PL nazwę członków grupy zapisano małą literą; basis „document” utrzymane, bo B1 wprost podaje nazwę grupy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „belwederczyków” małą literą; EN i DE bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "B1: uchwałą z 27 września 1995 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:belwederczykow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Belwederczyków- położonej w Dzielnicy IV"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do belwederczyków, grupy spiskowców ze Sprzysiężenia Wysockiego, która 29 listopada 1830 r. zaatakowała Belweder, rozpoczynając powstanie listopadowe. Nadano ją w 1995 r. ulicy dotąd bezimiennej.",
+      "en": "The name refers to the Belwederczycy, a group of conspirators from the Wysocki Conspiracy who attacked the Belweder Palace on 29 November 1830, starting the November Uprising. It was given in 1995 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf die Belwederczycy, eine Gruppe von Verschwörern der Wysocki-Verschwörung, die am 29. November 1830 das Belweder angriff und damit den Novemberaufstand auslöste. Er wurde 1995 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Belwederczyków"
+      },
+      {
+       "id": "W1",
+       "quote": "grupa spiskowców, członków Sprzysiężenia Wysockiego, która 29 listopada 1830 zaatakowała Belweder, rozpoczynając powstanie listopadowe"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Belwederczyków",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Belwederczyków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy wskazany wprost w uchwale; krótki opis grupy z W1."
+   }
+  },
+  {
+   "ref": "streets:benedykta_dybowskiego",
+   "decision": "fixed",
+   "reason": "Dodano zapis nazwy z 1977 r. (tekst i zdarzenie); uchwała z 1994 r. to tylko korekta pisowni.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Rok 1994 usunięty z nagłówka; zamiast „data nieustalona” podano poświadczenie z 1977 r., bo B1 je zawiera (tak samo jak 1966 r. przy Czerwieńskim)."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Zapis z 1977 r. dodano w PL, EN i DE oraz jako zdarzenie name_attested."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1977,
+    "reason": "Rok nadania nieznany; B1 przytacza zapis tej samej nazwy (z błędem w nazwisku) z dziennika urzędowego z 1977 r., a akt z 1994 r. tylko poprawia pisownię."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:benedykta_dybowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Benedykt Dybowski",
+       "birth": 1833,
+       "death": 1930,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski przyrodnik, podróżnik, odkrywca i lekarz",
+        "en": "Polish naturalist, traveller, explorer and physician",
+        "de": "polnischer Naturforscher, Reisender, Entdecker und Arzt"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Benedykt Tadeusz Dybowski (ur. 30 kwietnia?/12 maja 1833 w Adamarynie, zm. 30 stycznia 1930 we Lwowie) – polski przyrodnik, podróżnik, odkrywca i lekarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zmienia się na „ul. Benedykta Dybowskiego”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Benedykta Dybowskiego (1833–1930), polskiego przyrodnika, podróżnika i lekarza. W dzienniku urzędowym z 1977 r. ulicę zapisano jako Benedykta Dybońskiego; pisownię poprawiono uchwałą Rady Miasta z 1994 r.",
+      "en": "The name refers to Benedykt Dybowski (1833–1930), a Polish naturalist, traveller and physician. In the official gazette of 1977 the street was listed as Benedykta Dybońskiego; the spelling was corrected by a City Council resolution of 1994.",
+      "de": "Der Name bezieht sich auf Benedykt Dybowski (1833–1930), einen polnischen Naturforscher, Reisenden und Arzt. Im Amtsblatt von 1977 war die Straße als Benedykta Dybońskiego verzeichnet; die Schreibweise wurde 1994 durch Beschluss des Stadtrats berichtigt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "„ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego”"
+      },
+      {
+       "id": "W1",
+       "quote": "polski przyrodnik, podróżnik, odkrywca i lekarz"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Benedykta Dybońskiego",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "Dz. Urz. RN m. Krakowa Nr 22 z 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego”"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Benedykta Dybowskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 6. „ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt koryguje pisownię nazwiska w nazwie ulicy. Biogram z W1 (osoba o tym samym nazwisku i imieniu, wskazana w B1)."
+   }
+  },
+  {
+   "ref": "streets:berdyczowska",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: znaczenie odczytane z nazwy (name_only), zmiana z ul. Herynga z B1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: uchwałą z 14 czerwca 1991 r. ulicę Herynga przemianowano na Berdyczowską."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:berka_joselewicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek. Zapis dekady w EN zmienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "M1: nazwę nadano w 1890 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bernardynska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek. Zapis dekad w EN zmienia skrypt fix_en_decades.py.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; M1: pierwszy znany zapis nazwy pochodzi z 1880 r. (na planie z 1836 r. ulica jest bezimienna)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:biala_droga",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, zastrzeżenie „prawdopodobnie” zachowane; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "M1: obecną nazwę ulica otrzymała w 1951 r., wcześniej nazywała się Szwedzka Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bialoruska",
+   "decision": "fixed",
+   "reason": "Dodano brakujące źródło W1 dla opisu Białorusi i usunięto zbędne dopowiedzenie o przymiotniku, które w EN i DE objaśniało nazwę nią samą.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 2001,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy w dowodach to uchwała z 28 marca 2001 r., która tylko koryguje przebieg istniejącej już ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bialoruska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Białorusi, państwa w Europie Wschodniej.",
+      "en": "The name is derived from Belarus, a country in Eastern Europe.",
+      "de": "Der Name ist von Belarus abgeleitet, einem Staat in Osteuropa."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "państwo w Europie Wschodniej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Belarusian",
+     "de": "Belarussisch"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Białoruska",
+      "precision": "day",
+      "start": "2001-03-28",
+      "end": null,
+      "original_label": "2001-03-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 1. korekty przebiegu niżej wymienionych ulic, ustalając, zgodnie z aktualnie istniejącą sytuacją w terenie, ciąg komunikacyjny: 2/ ul. Białoruskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "B1 koryguje przebieg istniejącej ulicy i nie dowodzi nadania nazwy. Hasło W dotyczy państwa, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:biskupa_franciszka_hodura",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1993,
+    "reason": "B1: uchwałą z 14 grudnia 1993 r. ulicę Czarną przemianowano na Biskupa Franciszka Hodura."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:biskupia",
+   "decision": "fixed",
+   "reason": "Poprawiono dosłowne znaczenie DE na formę podstawową przymiotnika; w EN tylko typograficzny apostrof.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "literal.de: „Bischöflich”."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Rok nadania nieznany; M1: dzisiejsza ulica nosi nazwę Biskupia od początku XIX w. (zapis z 1807 r.), a wcześniejsze zapisy dotyczą ul. Krowoderskiej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:biskupia",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej jurydyki Biskupie, należącej do posiadłości biskupstwa krakowskiego, na której terenie leży ulica. Do końca XVIII w. ulicą Biskupią nazywano dzisiejszą ulicę Krowoderską, a w miejscu obecnej Biskupiej biegła w drugiej połowie XVIII w. bezimienna droga. Nosi ona nazwę Biskupia od początku XIX w.; nazwa obejmowała wówczas także dzisiejszą ulicę Asnyka.",
+      "en": "The name comes from the former jurydyka (separate jurisdiction) of Biskupie, part of the estates of the Kraków bishopric, on whose land the street lies. Until the end of the 18th century the name ulica Biskupia was used for today’s ulica Krowoderska, while an unnamed road ran along the line of the present Biskupia in the second half of the 18th century. It has been called Biskupia since the beginning of the 19th century; at that time the name also covered today’s ulica Asnyka.",
+      "de": "Der Name stammt von der früheren Jurydyka (eigener Gerichtsbezirk) Biskupie, die zu den Besitzungen des Krakauer Bistums gehörte und auf deren Gebiet die Straße liegt. Bis Ende des 18. Jahrhunderts hieß die heutige ulica Krowoderska ulica Biskupia, während an der Stelle der jetzigen Biskupia in der zweiten Hälfte des 18. Jahrhunderts ein namenloser Weg verlief. Den Namen Biskupia trägt sie seit Anfang des 19. Jahrhunderts; damals umfasste er auch die heutige ulica Asnyka."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnej jurydyki Biskupie (stąd jej nazwa), należącej do posiadłości biskupstwa krakowskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "Do końca XVIII w. ul. Biskupią nazywano obecną ul. Krowoderską jako starszą i wcześniej zagospodarowaną"
+      },
+      {
+       "id": "M1",
+       "quote": "w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836). Nazwa ta obejmowała wówczas także obecną ul. Asnyka."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bishop’s",
+     "de": "Bischöflich"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Biskupia",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)",
+      "ev": {
+       "id": "M1",
+       "quote": "Miejsce dzisiejszej ulicy na P 1744 oznaczone jest jako plac goły, w drugiej połowie XVIII w. jako bezimienna droga (P 1783), zaś od początku XIX w. już jako ul. Biskupia (W 1807, P 1836)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Biskupia",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "około r. 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Połączenie z ul. Łobzowską powstało około r. 1880"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od jurydyki, nie od osoby. Odsyłacz X1 wskazuje dawne nazwy innej ulicy; nie został użyty jako dowód nadania."
+   }
+  },
+  {
+   "ref": "streets:biskupinska",
+   "decision": "fixed",
+   "reason": "Dodano brakujące źródło W1 dla opisu Biskupina; tekst bez zmian.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 2000,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy w dowodach to uchwała z 11 października 2000 r., która tylko koryguje przebieg istniejącej już ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:biskupinska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do wsi Biskupin w województwie kujawsko-pomorskim, gdzie znajduje się znane stanowisko archeologiczne.",
+      "en": "The name refers to the village of Biskupin in the Kuyavian-Pomeranian Voivodeship, the location of a well-known archaeological site.",
+      "de": "Der Name bezieht sich auf das Dorf Biskupin in der Woiwodschaft Kujawien-Pommern, wo sich eine bekannte archäologische Stätte befindet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "stanowisko archeologiczne na Pojezierzu Żnińsko-Mogileńskim we wsi Biskupin w województwie kujawsko-pomorskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Biskupin",
+     "de": "Biskupin"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Biskupińska",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 2: 2. Dokonuje się korekty przebiegu ul. Biskupińskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak w pakiecie aktu nadania nazwy; B1 dotyczy wyłącznie korekty przebiegu. Hasło W dotyczy miejscowości, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:blich",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy ulicy, w niemieckiej postaci Bleichgasse, pochodzi z 1807 r.; dzisiejsza forma Blich występuje od 1908 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bochenska",
+   "decision": "fixed",
+   "reason": "Zdarzenie z 1907 r. to zmiana nazwy Pusta na Bocheńska, więc typ name_changed; zdarzenia ułożono chronologicznie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "events: 1907 jako name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1907,
+    "reason": "M1: obecną nazwę ulica otrzymała oficjalnie w 1907 r., wcześniej nazywała się Pusta."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bochenska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Bramy Bocheńskiej, przebitej w murach miejskich około 1512 r. w okolicy dzisiejszej ulicy Gazowej i rozebranej na początku XIX w. Nie jest to nazwa kierunkowa: ulica nie prowadziła do Bochni. Oficjalnie nadano ją w 1907 r. Wcześniejsza nazwa, Pusta, odpowiadająca prawdopodobnie ówczesnemu wyglądowi ulicy, po raz pierwszy pojawiła się na planie z 1878 r. i utrzymywała się w obiegu jeszcze dość długo po oficjalnej zmianie.",
+      "en": "The name refers to the Bocheńska Gate (Brama Bocheńska), opened in the city walls around 1512 near today’s ulica Gazowa and demolished at the beginning of the 19th century. It is not a directional name: the street did not lead to Bochnia. It was officially assigned in 1907. The earlier name, Pusta (“empty”), which probably reflected the street’s appearance at the time, first appeared on a plan of 1878 and remained in use for quite a long time after the official change.",
+      "de": "Der Name bezieht sich auf das Bocheńska-Tor (Brama Bocheńska), das um 1512 nahe der heutigen ulica Gazowa in die Stadtmauer gebrochen und Anfang des 19. Jahrhunderts abgetragen wurde. Es handelt sich nicht um eine Richtungsangabe: Die Straße führte nicht nach Bochnia. Offiziell wurde der Name 1907 vergeben. Der frühere Name Pusta („leer“), der wahrscheinlich dem damaligen Aussehen der Straße entsprach, erschien erstmals auf einem Plan von 1878 und blieb nach der offiziellen Änderung noch recht lange in Gebrauch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Około r. 1512 przebito w murach miejskich w okolicy obecnej ul. Gazowej nową bramę, nazwaną bramą Bocheńską"
+      },
+      {
+       "id": "M1",
+       "quote": "Nie była to nazwa kierunkowa (ulica nie prowadziła do Bochni), a jedynie nawiązująca do nazwy zburzonej już dawno sąsiedniej bramy"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      },
+      {
+       "id": "M1",
+       "quote": "Bramę Bocheńską rozebrano na początku XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Mimo oficjalnej zmiany nazwa poprzednia utrzymywała się jeszcze w obiegu dość długo"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bochnia",
+     "de": "Bochnia"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Pusta",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "po raz pierwszy pojawiła się na P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwa jej - ul. Pusta (odpowiadająca prawdopodobnie jej ówczesnemu wyglądowi) - po raz pierwszy pojawiła się na P 1878"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bocheńska",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "oficjalnie w r. 1907 (DRK 1907)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną ulica otrzymała oficjalnie w r. 1907 (DRK 1907)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od nieistniejącej już bramy, nie od osoby."
+   }
+  },
+  {
+   "ref": "streets:bohaterow_getta",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1948,
+    "reason": "M1: obecną nazwę plac otrzymał w 1948 r., wcześniej nazywał się plac Zgody."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bohaterow_wietnamu",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: znaczenie odczytane z nazwy, B1 dotyczy tylko przebiegu; uzupełniono nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 2000,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy w dowodach to uchwała z 17 maja 2000 r., która tylko ustala przebieg istniejącej już ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bohdana_zaleskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "M1: ulicę wytyczono i nazwano w 1928 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bojanowka",
+   "decision": "kept",
+   "reason": "Pochodzenie nazwy pozostaje nieustalone; etykieta poprawna, a temat „Miejsce w Krakowie” przy nieustalonym pochodzeniu usunięto w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Audytor ma rację co do plakietki; wyświetlanie tematu przy pochodzeniu nieustalonym naprawiono w kodzie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:boleslawa_czerwienskiego",
+   "decision": "kept",
+   "reason": "Etykieta już odróżnia zapis z 1966 r. od korekty pisowni z 1994 r.; błąd był tylko w nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: nazwa poświadczona w 1966 r. zamiast „z 1994 r.”. Opis relacji uchwały („zmienia nazwę”) pochodzi z danych aktu, nie z etykiety, i nie został tu zmieniony."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1966,
+    "reason": "Rok nadania nieznany; B1 przytacza zapis tej samej nazwy (z błędem w nazwisku) z dziennika urzędowego z 1966 r., a akt z 1994 r. tylko poprawia pisownię."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:boleslawa_czuchajowskiego",
+   "decision": "fixed",
+   "reason": "Poprawiono angielskie określenie komisarycznego prezydenta (tekst i rola) oraz składnię zdania DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „appointed mayor (government commissioner) of Kraków in 1939” w tekście i roli."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "DE: zdanie względne zamiast dopowiedzenia w mianowniku; „Der Name wurde…” usuwa niejasne odniesienie „Er”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2009,
+    "reason": "B1: nazwę nadano uchwałą z 3 czerwca 2009 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:boleslawa_czuchajowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław Czuchajowski",
+       "birth": 1896,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "działacz niepodległościowy, doktor praw, sędzia i notariusz, komisaryczny prezydent Krakowa w 1939 r.",
+        "en": "independence activist, doctor of law, judge and notary, appointed mayor (government commissioner) of Kraków in 1939",
+        "de": "Unabhängigkeitsaktivist, Doktor der Rechte, Richter und Notar, kommissarischer Stadtpräsident von Krakau 1939"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław Roman Czuchajowski (ur. 23 lipca 1896 we Lwowie, zm. 3 lipca 1941 w KL Auschwitz) – działacz niepodległościowy, doktor praw, sędzia, notariusz, kapitan rezerwy piechoty Wojska Polskiego, komisaryczny prezydent Krakowa w 1939 roku"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę: ul. Bolesława Czuchajowskiego - /wg PESEL Czuchajowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Bolesława Czuchajowskiego (1896–1941), doktora praw, sędziego i notariusza, komisarycznego prezydenta Krakowa w 1939 r., zmarłego w KL Auschwitz. Nadano ją uchwałą z 3 czerwca 2009 r.",
+      "en": "The name refers to Bolesław Czuchajowski (1896–1941), a doctor of law, judge and notary, appointed mayor (government commissioner) of Kraków in 1939, who died in the Auschwitz concentration camp. It was given by a resolution of 3 June 2009.",
+      "de": "Der Name bezieht sich auf Bolesław Czuchajowski (1896–1941), einen Doktor der Rechte, Richter und Notar, der 1939 kommissarischer Stadtpräsident von Krakau war und im KL Auschwitz starb. Der Name wurde durch Beschluss vom 3. Juni 2009 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę: ul. Bolesława Czuchajowskiego - /wg PESEL Czuchajowskiego/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bolesława Czuchajowskiego",
+      "precision": "day",
+      "start": "2009-06-03",
+      "end": null,
+      "original_label": "2009-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIV/960/09 z dnia 2009-06-03, § 1: Nadaje się nazwę: ul. Bolesława Czuchajowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona z imienia i nazwiska podaje akt B1; biogram z W1, jedynego kandydata o tym imieniu i nazwisku w dowodach."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_komorowskiego",
+   "decision": "kept",
+   "reason": "Fakty zgodne z M1; uzupełniono nagłówek. Jedyna usterka to zapis dekady w EN, który zmienia skrypt fix_en_decades.py; etykieta z „the 1930s” nie przechodzi obecnego walidatora (rok 1930 spoza dowodów i różnica PL/EN).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Audytor ma rację. Skrypt fix_en_decades.py daje „in the 1930s”, ale trzeba go uruchomić z --write; tej etykiety tu nie zmieniono."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "M1: obecną nazwę ulica otrzymała w 1937 r., wcześniej nazywano ją T. Kościuszki Boczną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:boleslawa_limanowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1935,
+    "reason": "M1: dawną nazwę Lwowska zmieniono na obecną w 1935 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:boleslawa_prusa",
+   "decision": "fixed",
+   "reason": "DE: dopowiedzenie po „bezieht sich auf” uzgodniono z biernikiem („den Verfasser” zamiast „Autor”); fakty bez zmian.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1955,
+    "reason": "M1: obecną nazwę nadano w 1955 r., wcześniej ulica nazywała się Słoneczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:boleslawa_prusa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław Prus",
+       "birth": 1847,
+       "death": 1912,
+       "wiki": "W1",
+       "role": {
+        "pl": "powieściopisarz i publicysta doby pozytywizmu",
+        "en": "novelist and journalist of the Positivist era",
+        "de": "Romanschriftsteller und Publizist des Positivismus"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "BOLESŁAW PRUS, właściwie Aleksander Głowacki (1847-1912), wybitny powieściopisarz i publicysta doby pozytywizmu"
+        },
+        {
+         "id": "W1",
+         "quote": "Bolesław Prus, właśc. Aleksander Głowacki (ur. 20 sierpnia 1847 w Hrubieszowie, zm. 19 maja 1912 w Warszawie) – polski pisarz, prozaik, publicysta okresu pozytywizmu"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "BOLESŁAW PRUS, właściwie Aleksander Głowacki (1847-1912), wybitny powieściopisarz i publicysta doby pozytywizmu"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała już na początku XX w. W 1912 r. otrzymała nazwę Słoneczna, która być może odpowiadała jej ówczesnemu charakterowi. W 1955 r. nadano jej obecną nazwę, odnoszącą się do Bolesława Prusa, właściwie Aleksandra Głowackiego (1847–1912), powieściopisarza i publicysty doby pozytywizmu, autora m.in. „Lalki” i „Faraona”.",
+      "en": "The street already existed at the beginning of the 20th century. In 1912 it was named Słoneczna (“Sunny”), which may have matched its character at the time. In 1955 it was given its present name, which refers to Bolesław Prus, real name Aleksander Głowacki (1847–1912), a novelist and journalist of the Positivist era, author of “The Doll” and “Pharaoh”, among other works.",
+      "de": "Die Straße bestand bereits zu Beginn des 20. Jahrhunderts. 1912 erhielt sie den Namen Słoneczna („die Sonnige“), der möglicherweise ihrem damaligen Charakter entsprach. 1955 bekam sie ihren heutigen Namen, der sich auf Bolesław Prus, eigentlich Aleksander Głowacki (1847–1912), bezieht, einen Romanschriftsteller und Publizisten des Positivismus, den Verfasser unter anderem von „Die Puppe“ und „Pharao“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica istniała już początku XX w. W r. 1912 otrzymała nazwę ul. Słonecznej (DRK 1912), być może odpowiadającą jej ówczesnemu charakterowi."
+      },
+      {
+       "id": "M1",
+       "quote": "W r 1955 nadano jej nazwę obecną (W 1956)"
+      },
+      {
+       "id": "M1",
+       "quote": "BOLESŁAW PRUS, właściwie Aleksander Głowacki (1847-1912), wybitny powieściopisarz i publicysta doby pozytywizmu, autor m.in. \"Lalki\" i \"Faraona\""
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Słoneczna",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 otrzymała nazwę ul. Słonecznej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica istniała już początku XX w. W r. 1912 otrzymała nazwę ul. Słonecznej (DRK 1912), być może odpowiadającą jej ówczesnemu charakterowi."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bolesława Prusa",
+      "precision": "year",
+      "start": 1955,
+      "end": null,
+      "original_label": "W r 1955 nadano jej nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r 1955 nadano jej nazwę obecną (W 1956)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bonarka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Rok nadania nieznany; M1: nazwę ulicy zanotowano po raz pierwszy w 1880 r., a zapisy z 1464 i 1577 r. dotyczą rzeczki."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bonerowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, zastrzeżenie „według przekazów historycznych” zachowane; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1907,
+    "reason": "M1: nazwę nadano w 1907 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bonifraterska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1903,
+    "reason": "M1: obecna nazwa obowiązuje od 1903 r., wcześniej ulica nazywała się Przesmyk."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "batch": "S08-AUDIT-B014",
+ "objects": [
+  {
+   "ref": "streets:harcmistrzyni_krystyny_kaplanskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano nazwę, dzień uchwały (19.11.2025) i pełny biogram z J1 (Wilno 1926 – Kraków 2014, ZHP, PTTK, Poczta Główna i Polskie Państwo Podziemne) z panelem oraz EN/DE."
+  },
+  {
+   "ref": "streets:harnasiow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano odczyt „harnaś – przywódca górskich zbójników” z W1 („porwanej przez górskich zbójników… w ich harnasiu”); brak aktu i brak daty pokazane uczciwie."
+  },
+  {
+   "ref": "streets:hektary",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano odczyt od „hektar” (jednostka powierzchni) z tłumaczeniami i literal Hectares/Hektar; W1 o Kościelnikach słusznie niewykorzystany."
+  },
+  {
+   "ref": "streets:helclow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1 dwoje fundatorów i ich daty, ciąg nazw Durchgangstrasse 1807, Przechodowa 1836, Polna 1878, Helclów 1885 oraz motyw Domu Ubogich."
+  },
+  {
+   "ref": "streets:heleny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano samo imię z W1 (postać Sienkiewicza): słusznie nie wskazano konkretnej Heleny, tekst poprzestaje na imieniu."
+  },
+  {
+   "ref": "streets:heleny_chanieckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano daty i zawód aktorki z W1 oraz lata na karcie z latami w opisie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1910 – 1971”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 23 czerwca 1910 w Krasnojarsku, zm. 3 stycznia 1971 w Krakowie”",
+     "fix": "Karta PL/EN/DE: „1910 – 1971” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:heleny_i_leona_patynow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (§ 3 pkt 13, 20.03.1996, Dz. VIII) z opisem i kartami; akt daje wyłącznie dopełniacz „Patynów”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karty podają jako pewne „Helena Patyna” i „Leon Patyna”, chociaż flaga surname_form_uncertain i nota recenzenta mówią, że mianownik jest niepotwierdzony; użytkownik nie widzi tej niepewności.",
+     "evidence": "B1: „ul. Heleny i Leona Patynów” (jedyna forma w dowodach; możliwe też „Patyn”)",
+     "fix": "Pokazać zastrzeżenie przy kartach: PL „Forma nazwiska niepewna: uchwała podaje tylko dopełniacz „Patynów”.”; EN “Form of the surname uncertain: the resolution gives only the genitive “Patynów”.”; DE „Namensform unsicher: Der Beschluss nennt nur den Genitiv „Patynów“.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:heleny_marusarzowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1918–1941 oraz role: narciarka, kurierka tatrzańska, żołnierz ZWZ, a także ich odpowiedniki EN/DE."
+  },
+  {
+   "ref": "streets:heleny_modrzejewskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1840–1909 i specjalizację w rolach szekspirowskich i tragicznych; patronka oznaczona jako prawdopodobna."
+  },
+  {
+   "ref": "streets:heligundy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano imię z legendą o Helgundzie i Walgierzu Wdałym (W1); postać oznaczona jako fikcyjna, bez zmyślonej daty nadania."
+  },
+  {
+   "ref": "streets:henryka_arctowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (26.09.2007, przedłużenie projektowanej ul. Lema od al. Pokoju do Nowohuckiej) i biogram W1 z panelem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1871 – 1958”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 15 lipca 1871 w Warszawie, zm. 21 lutego 1958 w Waszyngtonie”",
+     "fix": "Karta PL/EN/DE: „1871 – 1958” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_barycza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (7.01.2004, przecznica ul. Bunscha, Dz. VIII) i biogram historyka z W1 z kartą i tekstami.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1994”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 26 czerwca 1901 w Starym Sączu, zm. 9 marca 1994 w Krakowie”",
+     "fix": "Karta PL/EN/DE: „1901 – 1994” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_brodatego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 przedział urodzin 1165–1170, śmierć 19.03.1238 i daty panowania (Wrocław, Kraków od 1231).",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „zm. ok. 1238”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. między 1165 a 1170, zm. 19 marca 1238 w Krośnie Odrzańskim”",
+     "fix": "Karta PL/EN/DE: „zm. 1238” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_czeczotta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano mianownik Czeczott, daty i Akademię Górniczą z W1 z kartą oraz EN/DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1875 – ok. 1928”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 18 czerwca 1875 w Petersburgu, zm. 6 czerwca 1928 w Freibergu”",
+     "fix": "Karta PL/EN/DE: „1875 – 1928” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_dabrowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1 dzieje drogi do Płaszowa, nazwę Kraszewskiego i zmianę ok. 1920 oraz tożsamość generała z W2.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1755 – ok. 1818”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 2 sierpnia 1755 w Pierzchowie, zm. 6 czerwca 1818 w Winnej Górze”",
+     "fix": "Karta PL/EN/DE: „1755 – 1818” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć opis i oś czasu tego samego panelu podają zmianę nazwy „ok. 1920” na podstawie monografii.",
+     "evidence": "M1: „nosiła później nazwę ul. J. I. Kraszewskiego, zmienioną na obecną około r. 1920 (DRK 1921)”",
+     "fix": "Nagłówek: PL „Nazwa z ok. 1920 r.”; EN „Named c. 1920”; DE „Benannt um 1920” (uwzględnić precyzję circa przy wyliczaniu roku nazwy)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_flame",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (20.03.1996, przecznica ul. Luzara, Dz. XVIII) i biogram dowódcy NSZ z W1 z panelem i tłumaczeniami."
+  },
+  {
+   "ref": "streets:henryka_hoyera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 (Henryk Ferdynand Hoyer, UJ) daty, specjalności i funkcję rektora; tożsamość podana jako prawdopodobna.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1864 – 1947”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 13 lipca 1864 w Warszawie, zm. 17 października 1947 w Krakowie”",
+     "fix": "Karta PL/EN/DE: „1864 – 1947” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_i_karola_czeczow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (26.05.2010, zmiana z „Braci Czeczów”) i biogram Karola z W1 z panelem; brak biogramu Henryka uczciwie oznaczony.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only i panel „Odczytane z nazwy – bez dokumentu nadania… Nie znaleźliśmy dokumentu, który by je potwierdzał”, „Prawdopodobny patron (z brzmienia nazwy)”, choć uchwała nadająca nazwę wprost podaje imię i nazwisko i jest wymieniona jako źródło 1. Udokumentowana uchwałą jest też sama zmiana nazwy opisana w etymologii; z W pochodzi tylko biogram Karola.",
+     "evidence": "B1: „Zmienia się nazwę - ul. Braci Czeczów na Henryka i Karola Czeczów”",
+     "fix": "patronage.basis = „document” (ev: B1, cytat z pełną nazwą), etymology.basis = „document” (ev: B1 + W1), knowledge = documented; karta z nagłówkiem dla podstawy „document” we wszystkich językach. Tak samo rozstrzygnięto identyczny przypadek Ronda Hipokratesa (reviews2/D023) oraz ul. Barycza i Arctowskiego."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_kulakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (3.06.1998, Dz. IX, przecznica Żywieckiej) z panelem; lekarza z W1 (1808–1890) słusznie nie przypisano, homonimia pokazana."
+  },
+  {
+   "ref": "streets:henryka_niewodniczanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1900–1968 i rolę twórcy oraz dyrektora Instytutu Fizyki Jądrowej w Krakowie."
+  },
+  {
+   "ref": "streets:henryka_pachonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1878–1957 i role historyka, nauczyciela, działacza niepodległościowego; W2 potwierdza tylko położenie ulicy."
+  },
+  {
+   "ref": "streets:henryka_reymana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 przemianowanie części ul. Miechowskiej w 1973 r. między stadionem Wisły a Parkiem Jordana oraz daty piłkarza z M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1897 – 1963”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 28 lipca 1897 w Krakowie, zm. 11 kwietnia 1963 tamże; M1: „HENRYK REYMAN (1897-1963)””",
+     "fix": "Karta PL/EN/DE: „1897 – 1963” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_rodakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty malarza i określenia „realistyczny, portrecista” z kartą oraz EN/DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1823 – 1894”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 9 lipca 1823 we Lwowie, zm. 28 grudnia 1894 w Krakowie”",
+     "fix": "Karta PL/EN/DE: „1823 – 1894” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_rowida",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 z 3.07.2002, który tylko ustala przebieg istniejącej ulicy (słusznie bez roku nadania), i daty pedagoga z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś czasu podaje „3 lipca 2002 · Zmiana geometrii”, a akt nie zmienia przebiegu, tylko porządkowo zapisuje stan istniejący.",
+     "evidence": "B1: „W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi… zgodnie z istniejącą sytuacją w terenie”",
+     "fix": "Usunąć zdarzenie z osi (uchwała zostaje w źródłach) albo dla aktów typu „route” użyć etykiety PL „Opis przebiegu w uchwale”, EN „Course described in a resolution”, DE „Verlauf im Beschluss beschrieben”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_siemiradzkiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano z M1 wytyczenie 1887, nadanie nazwy 1890 i daty malarza 1843–1902; położenie „na Piasku” potwierdza W2.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "„The street on Piasek” i „Die Straße auf dem Piasek” to kalka „na Piasku”; czytelnik nie rozpozna, że Piasek to dawne przedmieście/część miasta.",
+     "evidence": "W2: „ulica w Krakowie, w dzielnicy I Stare Miasto, na Piasku”",
+     "fix": "PL bez zmian („Ulicę na Piasku wytyczono…”). EN: „The street, in the Piasek area, was laid out at the end of the 19th century (in 1887), and the name was given in 1890.” DE: „Die Straße im Stadtteil Piasek wurde am Ende des 19. Jahrhunderts (1887) angelegt, der Name wurde 1890 vergeben.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_sienkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 wytyczenie w latach dwudziestych na terenach pofortecznych (wykup 1906), nazwę z 1925 r. i Nobla 1905."
+  },
+  {
+   "ref": "streets:henryka_sucharskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1898–1946, stopień majora piechoty i dowodzenie składnicą na Westerplatte wraz z tłumaczeniem nazwy placówki."
+  },
+  {
+   "ref": "streets:henryka_uziembly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano akt B1 (11.07.2001, nadanie nazwy ulicy bezimiennej, Dz. XVII) i biogram W1 ze stopniem wiedzy oraz podpisem ilustracji.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only i panel „Odczytane z nazwy – bez dokumentu nadania… Nie znaleźliśmy dokumentu, który by je potwierdzał”, „Prawdopodobny patron (z brzmienia nazwy)”, choć uchwała nadająca nazwę wprost podaje imię i nazwisko i jest wymieniona jako źródło 1.",
+     "evidence": "B1: „Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym… 2/ ul. Henryka Uziembły/wg PESEL ul. Uziembły/”",
+     "fix": "patronage.basis = „document” (ev: B1, cytat z pełną nazwą), etymology.basis = „document” (ev: B1 + W1), knowledge = documented; karta z nagłówkiem dla podstawy „document” we wszystkich językach. Tak samo rozstrzygnięto identyczny przypadek Ronda Hipokratesa (reviews2/D023) oraz ul. Barycza i Arctowskiego."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W polskim panelu angielski podpis: „Ilustracja: Unknown author”.",
+     "evidence": "Panel PL w pakiecie; data/curation/evidence/images.json: \"author\": \"Unknown author\"",
+     "fix": "PL „Ilustracja: autor nieznany”; EN „unknown author”; DE „Urheber unbekannt” (wartość „Unknown author” traktować jak brak autora, wtedy użyty zostanie istniejący klucz author_unknown)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_wieniawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty skrzypka i kompozytora z kartą oraz opisem EN/DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1835 – ok. 1880”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 10 lipca 1835 w Lublinie, zm. 31 marca 1880 w Moskwie”",
+     "fix": "Karta PL/EN/DE: „1835 – 1880” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:henryka_swidzinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty geologa i specjalizację w geologii regionalnej Karpat.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1905 – ok. 1969”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+     "evidence": "W: „ur. 8 września 1905 w Strzyżowie, zm. 23 czerwca 1969 w Naucznoje pod Symferopolem”",
+     "fix": "Karta PL/EN/DE: „1905 – 1969” (bez birth_circa/death_circa). Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słów „czerwca”, „lipca”, „marca”; wymagana granica słowa „\\bca\\.?”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:herbaciana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (26.03.2025) i J1 (propozycja Rady Dzielnicy XIII) z opisem; motyw słusznie niepodany, zastrzeżenie dotyczy tylko etykiety panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 2025 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Nadaje się nazwę ul. Herbaciana dla bezimiennej drogi położonej w Dzielnicy XIII Podgórze”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: „Read from the name alone” / „The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen” / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu; do potwierdzenia w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:herberta_hoovera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (pkt 3, 26.02.2020, ul. Mirowska) i pełne J1 (wniosek towarzystwa Jana Karskiego, biogram Hoovera) z panelem i EN/DE."
+  },
+  {
+   "ref": "streets:herbowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano odczyt przymiotnika „herbowy” z literal Heraldic/Wappen i tłumaczeniami; W1 o Rajsku słusznie niewykorzystany."
+  },
+  {
+   "ref": "streets:hetmana_piotra_konaszewicza_sahajdacznego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (6.07.2022, Jasnogórska/Stawowa) i pełne J1 z biogramem (1570–1622) i motywem współpracy polsko-ukraińskiej."
+  },
+  {
+   "ref": "streets:hetmana_stanislawa_zolkiewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 dawną nazwę Szkolna, nadanie z 1912 r., Kłuszyn 1610 i Cecorę; rozbieżność urodzin (ok. 1550 wobec 1547 w W1) świadomie oznaczona.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Zdarzenie 1912 opisano jako „Nadanie nazwy”, choć ulica miała już nazwę Szkolna, więc była to zmiana nazwy (opis obok sam to podaje).",
+     "evidence": "M1: „nosiła… nazwę ul. Szkolnej. Nazwę obecną (o charakterze pamiątkowym) otrzymała w r. 1912 (DRK 1912)”",
+     "fix": "Typ name_changed: PL „1912 · Zmiana nazwy”, EN „1912 · Name changed”, DE „1912 · Namensänderung”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hetmanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1 wytyczenie w końcu XIX w., nazwę Sobieskiego do 1917 r. i związek z godnością hetmańską Jana III; błąd OCR „Retmanskiej” poprawiony."
+  },
+  {
+   "ref": "streets:hiacyntowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (27.09.1995, § 1 pkt 24, Dz. XII) z rokiem i odczytem nazwy rośliny; zastrzeżenie dotyczy tylko etykiety panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 1995 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 24/ ul. Hiacyntowa”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: „Read from the name alone” / „The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen” / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu; do potwierdzenia w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hieronima_pinocci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (18.09.1996, przecznica Warszewicza, Dz. X) i biogram W1 (1612–1676) ze stopniem wiedzy w panelu.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only i panel „Odczytane z nazwy – bez dokumentu nadania… Nie znaleźliśmy dokumentu, który by je potwierdzał”, „Prawdopodobny patron (z brzmienia nazwy)”, choć uchwała nadająca nazwę wprost podaje imię i nazwisko i jest wymieniona jako źródło 1.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Hieronima Pinocci”",
+     "fix": "patronage.basis = „document” (ev: B1, cytat z pełną nazwą), etymology.basis = „document” (ev: B1 + W1), knowledge = documented; karta z nagłówkiem dla podstawy „document” we wszystkich językach. Tak samo rozstrzygnięto identyczny przypadek Ronda Hipokratesa (reviews2/D023) oraz ul. Barycza i Arctowskiego."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hieronima_wietora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1 ciąg Skawińska Boczna – Fornalskiej (1951) – Wietora (1990), daty drukarza i jego zamieszkanie przy bramie Skawińskiej.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Jedna zmiana nazwy z 1990 r. występuje na osi dwa razy: „1990 · Zmiana nazwy” i „8 września 1990 · Przyjęcie aktu”, co sugeruje dwa zdarzenia.",
+     "evidence": "B1: „Uchwała nr VI/50/90 z dnia 1990-09-08… ul. Małgorzaty Fornalskiej na ul. Hieronima Wietora”; M1: „w r. 1990 nazwę tę zmieniono na ul. Hieronima Wietora”",
+     "fix": "Usunąć zdarzenie name_changed 1990 z M1, zostawić act_adopted 8 września 1990 (PL/EN/DE bez zmiany tekstów)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hipokratesa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (16.07.1997, rondo w Dz. XVI) i daty p.n.e. z W1 z opisem; brak lat na karcie wynika z ograniczenia pola, daty są w tekście."
+  },
+  {
+   "ref": "streets:horodelska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (8.05.2019, pkt 8, Dz. XV) i J1 (wniosek o przywrócenie nazwy) z opisem; zastrzeżenie dotyczy tylko etykiety panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 2019 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Nadaje się następujące nazwy: 8) ul. Horodelska”; J1: „Z wnioskiem o przywrócenie nazwy ulica Horodelska wystąpiła Rady Dzielnicy XV”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: „Read from the name alone” / „The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen” / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu; do potwierdzenia w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hotelarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano odczyt „hotelarz” w dopełniaczu liczby mnogiej z literal Hoteliers i tłumaczeniami; W1 o Czyżynach słusznie niewykorzystany."
+  },
+  {
+   "ref": "streets:holdu_pruskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodów; sprawdzono, że opis daje samo znaczenie wyrażenia bez dopisanej daty i miejsca oraz że literal EN/DE jest poprawny."
+  },
+  {
+   "ref": "streets:hoza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano akt B1 (26.01.2005, przecznica Dzielnej, Dz. IV) z rokiem oraz znaczenie „hoży” z EN/DE; zastrzeżenie dotyczy tylko etykiety panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 2005 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+     "evidence": "B1: „Nadaje się nazwy niżej wymienionym ulicom bezimiennym… 1/ ul. Hoża”",
+     "fix": "PL: „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN: „Read from the name alone” / „The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE: „Nur aus dem Namen erschlossen” / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu; do potwierdzenia w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:hubalczykow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodów; sprawdzono, że opis poprzestaje na przydomku „Hubal” i zbiorowości żołnierzy, bez niepopartego nazwiska dowódcy."
+  },
+  {
+   "ref": "streets:huculska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano odesłanie do Huculszczyzny w Karpatach Wschodnich z W1 oraz formy Hutsul/Huzulisch."
+  },
+  {
+   "ref": "streets:hufcowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodów; sprawdzono oba słownikowe znaczenia „hufca” (wojsko, harcerstwo) i ich oddanie w EN/DE."
+  },
+  {
+   "ref": "streets:hugona_kollataja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1 wytyczenie ok. 1895, nieoficjalną nazwę Poniatowskiego i oficjalne nadanie w 1909 r.; odsyłacz X1 dotyczy innej ulicy i słusznie pominięty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Drugie zdanie opisu nie ma orzeczenia: „Ulica wytyczona pod koniec XIX w. (około 1895), początkowo nieoficjalnie nazywana ul. ks. J. Poniatowskiego.”",
+     "evidence": "M1: „Ulica, wytyczona pod koniec XIX w. (około r. 1895) i początkowo nieoficjalnie nazywana ul. ks. J. Poniatowskiego”",
+     "fix": "PL: „Ulicę wytyczono pod koniec XIX w. (około 1895 r.); początkowo nieoficjalnie nazywano ją ul. ks. J. Poniatowskiego.” EN i DE bez zmian (już są pełnymi zdaniami)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:husarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano określenie husarii jako elitarnej ciężkiej jazdy Rzeczypospolitej Obojga Narodów z W1 oraz EN/DE i literal Hussar/Husaren."
+  },
+  {
+   "ref": "streets:ignacego_chrzanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 daty 1866–1940 i rolę historyka literatury, profesora UJ, z kartą i tłumaczeniami."
+  }
+ ]
+}

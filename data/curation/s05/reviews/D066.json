@@ -1,0 +1,808 @@
+{
+ "batch": "D066",
+ "items": [
+  {
+   "ref": "streets:samorzadowa",
+   "decision": "accepted",
+   "reason": "Akt z 14.05.1997 nadaje tę nazwę ulicy w Dzielnicy XVI, zgodnie z GIS; pochodzenie od przymiotnika jest oczywiste, a niepotwierdzony motyw po 1989 r. słusznie pominięto."
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "decision": "accepted",
+   "reason": "Akt z 19.11.1997 nadaje tę nazwę ulicy w Dzielnicy X, zgodnie z GIS; związku z uzdrowiskiem akt nie podaje i autor słusznie go nie dopisał."
+  },
+  {
+   "ref": "streets:sandomierska",
+   "decision": "corrected",
+   "reason": "Tekst pomijał istnienie ulicy przed przyłączeniem Dębnik, w EN i DE baszta Sandomierska pozostała nieprzetłumaczona, a etymologii brakowało cytatu o baszcie.",
+   "fixed": {
+    "ref": "streets:sandomierska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jej obecna nazwa może być związana z nazwą baszty Sandomierskiej na Wawelu, znajdującej się prawie naprzeciwko, po drugiej stronie Wisły."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała przed przyłączeniem Dębnik do Krakowa i do 1917 r. nosiła pamiątkową nazwę ul. Adama Mickiewicza. Obecna nazwa może być związana z basztą Sandomierską na Wawelu, znajdującą się prawie naprzeciwko, po drugiej stronie Wisły.",
+      "en": "The street existed before Dębniki was incorporated into Kraków and until 1917 bore the commemorative name ul. Adama Mickiewicza. Its present name may be connected with the Sandomierz Tower on Wawel Hill, which stands almost directly opposite, on the other side of the Vistula.",
+      "de": "Die Straße bestand schon vor der Eingemeindung von Dębniki nach Krakau und trug bis 1917 den Gedenknamen ul. Adama Mickiewicza. Der heutige Name hängt möglicherweise mit dem Sandomierz-Turm auf dem Wawel zusammen, der fast genau gegenüber auf der anderen Seite der Weichsel steht."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca przed przyłączeniem Dębnik do Krakowa, do r. 1917 nosiła pamiątkową nazwę ul Adama Mickiewicza (DRK 1917)."
+      },
+      {
+       "id": "M1",
+       "quote": "Jej obecna nazwa może być związana z nazwą baszty Sandomierskiej na Wawelu, znajdującej się prawie naprzeciwko, po drugiej stronie Wisły."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sandomierz",
+     "de": "Sandomierz"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Sandomierska",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "do r. 1917 nosiła pamiątkową nazwę ul Adama Mickiewicza",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, istniejąca przed przyłączeniem Dębnik do Krakowa, do r. 1917 nosiła pamiątkową nazwę ul Adama Mickiewicza (DRK 1917)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M zgodne z nazwą, typem i dzielnicą (Dębniki = VIII). Wzmianka o uchwale 1917 ze starego opisu pominięta."
+   }
+  },
+  {
+   "ref": "streets:sebastiana_klonowica",
+   "decision": "corrected",
+   "reason": "Osoba, akt i daty poprawne, ale w rolach i tekstach EN/DE „Akademia Zamojska” pozostała nieprzetłumaczona, a tekst pomijał podaną w roli działalność kompozytorską.",
+   "fixed": {
+    "ref": "streets:sebastiana_klonowica",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Sebastian Fabian Klonowic",
+       "birth": 1545,
+       "death": 1602,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta, kompozytor, wykładowca w Akademii Zamojskiej",
+        "en": "Polish poet, composer and lecturer at the Zamość Academy",
+        "de": "polnischer Dichter, Komponist und Dozent an der Akademie von Zamość"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Sebastian Fabian Klonowic (niekiedy Klonowicz, łac. Acernus; ur. ok. 1545 w Sulmierzycach, zm. 29 sierpnia 1602 w Lublinie) – polski poeta, kompozytor, wykładowca w Akademii Zamojskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Koryguje się błąd w nazwie ulicy przez wprowadzenie prawidłowej pisowni nazwiska jej patrona zmieniając ul. Sebastiana Klonowicza /Dz. XI/ na ul. Sebastiana Klonowica."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Sebastiana Fabiana Klonowica (ok. 1545–1602), polskiego poetę, kompozytora i wykładowcę Akademii Zamojskiej. Uchwałą z 18 września 1996 r. poprawiono błąd w pisowni nazwiska patrona: wcześniej ulica nosiła nazwę Sebastiana Klonowicza.",
+      "en": "The name commemorates Sebastian Fabian Klonowic (c. 1545–1602), a Polish poet, composer and lecturer at the Zamość Academy. A resolution of 18 September 1996 corrected an error in the spelling of his surname: the street had previously been called ul. Sebastiana Klonowicza.",
+      "de": "Der Name erinnert an Sebastian Fabian Klonowic (ca. 1545–1602), einen polnischen Dichter, Komponisten und Dozenten an der Akademie von Zamość. Mit Beschluss vom 18. September 1996 wurde ein Fehler in der Schreibweise seines Nachnamens berichtigt: Zuvor hieß die Straße ul. Sebastiana Klonowicza."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 2: Koryguje się błąd w nazwie ulicy przez wprowadzenie prawidłowej pisowni nazwiska jej patrona zmieniając ul. Sebastiana Klonowicza /Dz. XI/ na ul. Sebastiana Klonowica."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sebastiana Klonowica",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 2: Koryguje się błąd w nazwie ulicy przez wprowadzenie prawidłowej pisowni nazwiska jej patrona zmieniając ul. Sebastiana Klonowicza /Dz. XI/ na ul. Sebastiana Klonowica."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Akt koryguje tylko pisownię; zmiana formy ujęta w tekście, nie jako osobne zdarzenie."
+   }
+  },
+  {
+   "ref": "streets:semperitowcow",
+   "decision": "corrected",
+   "reason": "EN i DE („in the twenties”, „in the fifties”) nie wskazywały stulecia, które podaje PL; brakowało też zdarzenia z poświadczeniem nazwy Podrzeźnicza (1927) i cytatu o nadaniu obecnej nazwy w etymologii.",
+   "fixed": {
+    "ref": "streets:semperitowcow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała w latach dwudziestych XX w. Początkowo nazywała się Rzeźnicza Boczna (zapis z 1928 r.), sporadycznie też Podrzeźnicza (zapis z 1927 r.). Obecną nazwę nadano jej w latach pięćdziesiątych XX w. dla uczczenia głośnego strajku, który odbył się w 1936 r. w sąsiedniej fabryce Semperit.",
+      "en": "The street came into being in the twenties of the 20th century. It was initially called Rzeźnicza Boczna (recorded in 1928) and occasionally also Podrzeźnicza (recorded in 1927). It was given its present name in the fifties of the 20th century to commemorate a widely publicised strike held in 1936 at the neighbouring Semperit factory.",
+      "de": "Die Straße entstand in den Zwanzigerjahren des 20. Jahrhunderts. Anfangs hieß sie Rzeźnicza Boczna (belegt 1928), vereinzelt auch Podrzeźnicza (belegt 1927). Ihren heutigen Namen erhielt sie in den Fünfzigerjahren des 20. Jahrhunderts zur Erinnerung an einen aufsehenerregenden Streik, der 1936 in der benachbarten Fabrik Semperit stattfand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku, początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928), sporadycznie też Podrzeźnicza (DRK 1927)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Semperitowców",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podrzeźnicza",
+      "precision": "year",
+      "start": 1927,
+      "end": null,
+      "original_label": "Podrzeźnicza (DRK 1927)",
+      "ev": {
+       "id": "M1",
+       "quote": "początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928), sporadycznie też Podrzeźnicza (DRK 1927)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rzeźnicza Boczna",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "Rzeźnicza Boczna (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała w latach dwudziestych naszego wieku, początkowo nazywała się ul. Rzeźnicza Boczna (DRK 1928)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Semperitowców",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956) dla uczczenia głośnego strajku, który odbył się w r. 1936 w sąsiedniej fabryce Semperit."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nagłówek „Senacka” na początku hasła to zapewne błąd OCR; pominięty."
+   }
+  },
+  {
+   "ref": "streets:senacka",
+   "decision": "corrected",
+   "reason": "Nazwa od siedziby Senatu nie ma związku z osobą, więc kind to none, a nie indirect; „nadano najpierw części wschodniej” było nieścisłe (nazwa tylko weszła tam w użycie), a tekst pomijał przedlokacyjny rodowód ulicy i pochodzenie nazwy św. Michała.",
+   "fixed": {
+    "ref": "streets:senacka",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa związana z narożnym budynkiem - ul. Grodzka 52 - ongiś kolegium jezuickim, w l. 1815-1846 siedzibą Senatu Rządzącego Wolnego Miasta Krakowa"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Jedna z przedlokacyjnych ulic Okołu, do XVIII w. właściwie bezimienna, określana tylko jako zaułek. Od końca XVIII w. do 1881 r. część zachodnią nazywano ul. św. Michała, od tamtejszego klasztoru i kościoła. Nazwa Senacka, używana najpierw dla krótszej części wschodniej, wiąże się z narożnym budynkiem przy ul. Grodzkiej 52, dawnym kolegium jezuickim, w latach 1815–1846 siedzibą Senatu Rządzącego Wolnego Miasta Krakowa. Całej ulicy nadano ją oficjalnie w 1881 r.",
+      "en": "One of the streets of Okół that predate the town’s foundation charter, it was effectively nameless until the 18th century and described only as a lane. From the late 18th century until 1881 the western part was called ul. św. Michała, after the monastery and church there. The name Senacka, first used for the shorter eastern part, is connected with the corner building at ul. Grodzka 52, a former Jesuit college that was the seat of the Governing Senate of the Free City of Kraków from 1815 to 1846. It was officially given to the whole street in 1881.",
+      "de": "Die Straße gehört zu den Straßen von Okół, die älter sind als die förmliche Stadtgründung (Lokation); bis zum 18. Jahrhundert war sie eigentlich namenlos und wurde nur als Gasse bezeichnet. Vom Ende des 18. Jahrhunderts bis 1881 hieß der westliche Teil ul. św. Michała, nach dem dortigen Kloster und der Kirche. Der Name Senacka, zunächst für den kürzeren östlichen Teil gebraucht, hängt mit dem Eckgebäude ul. Grodzka 52 zusammen, einem ehemaligen Jesuitenkolleg, das von 1815 bis 1846 Sitz des Regierenden Senats der Freien Stadt Krakau war. Der ganzen Straße wurde er 1881 offiziell verliehen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zaczęto nazywać ul. Senacką (nazwa związana z narożnym budynkiem - ul. Grodzka 52 - ongiś kolegium jezuickim, w l. 1815-1846 siedzibą Senatu Rządzącego Wolnego Miasta Krakowa). Nazwę tę oficjalnie nadano całej ulicy w r. 1881 (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "Bardzo stara, jedna z jeszcze przedlokacyjnych ulic Okołu, mimo to do XVIII w. właściwie bezimienna, w średniowieczu i później określana tylko jako zaułek"
+      },
+      {
+       "id": "M1",
+       "quote": "stąd też ta część ulicy od końca XVIII w. nosiła nazwę ul. sw. Michała (P 1785, W 1807, P 1836, W 1880), używaną do r. 1881."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Senate",
+     "de": "Senat"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Senacka",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "zaczęto nazywać ul. Senacką (nazwa związana z narożnym budynkiem - ul. Grodzka 52 - ongiś kolegium jezuickim, w l. 1815-1846 siedzibą Senatu Rządzącego Wolnego Miasta Krakowa). Nazwę tę oficjalnie nadano całej ulicy w r. 1881 (DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od siedziby Senatu Rządzącego, bez związku z osobą. Daty 1815–1846 dotyczą budynku przy Grodzkiej 52, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:senatorska",
+   "decision": "corrected",
+   "reason": "W 1909 r. ulica miała „już” obecną nazwę, więc to poświadczenie (name_attested), a nie nadanie; w EN i DE dawną nazwę podano w polskim dopełniaczu („ul. Krowiej”), a tekst pomijał motywację nazw Krowia i Łowiecka.",
+   "fixed": {
+    "ref": "streets:senatorska",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zaś w r. 1909, gdy włączano Półwsie do miasta - już obecną nazwę ul. Senatorskiej (od nazwy pospolitej senator, senatorski)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica ukształtowała się pod koniec XIX w. na terenie dawnego folwarku norbertańskiego. Początkowo prawdopodobnie nosiła nazwy Krowia (od sąsiedztwa Błoń, pastwiska dla bydła) i Łowiecka (aluzja do przeszłości Zwierzyńca). W 1909 r., gdy włączano Półwsie do miasta, miała już obecną nazwę, utworzoną od wyrazu pospolitego „senator”, „senatorski”.",
+      "en": "The street took shape at the end of the 19th century on the land of a former Norbertine manor farm. It probably first bore the names Krowia (“Cow Street”, after the nearby Błonia, a cattle pasture) and Łowiecka (“Hunting Street”, an allusion to the past of the Zwierzyniec district). By 1909, when Półwsie was being incorporated into the city, it already had its present name, formed from the common noun “senator” and its adjective “senatorski”.",
+      "de": "Die Straße bildete sich Ende des 19. Jahrhunderts auf dem Gelände eines ehemaligen Gutshofs des Prämonstratenserordens heraus. Anfangs trug sie vermutlich die Namen Krowia („Kuhstraße“, nach den nahen Błonia, einer Viehweide) und Łowiecka („Jagdstraße“, eine Anspielung auf die Vergangenheit des Stadtteils Zwierzyniec). Als Półwsie 1909 in die Stadt eingemeindet wurde, hatte sie bereits ihren heutigen Namen, der vom Gattungswort „senator“ (Senator) und dem Adjektiv „senatorski“ gebildet ist."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, która ukształtowała się pod koniec XIX w. na terenie dawnego folwarku norbertańskiego, prawdopodobnie nosiła początkowo nazwy ul. Krowiej (związaną z sąsiedztwem Błoń - pastwiska dla bydła) i Łowieckiej (aluzja do przeszłości dzielnicy Zwierzyniec)"
+      },
+      {
+       "id": "M1",
+       "quote": "zaś w r. 1909, gdy włączano Półwsie do miasta - już obecną nazwę ul. Senatorskiej (od nazwy pospolitej senator, senatorski)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Senatorial",
+     "de": "Senatorisch"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Senatorska",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś w r. 1909, gdy włączano Półwsie do miasta - już obecną nazwę ul. Senatorskiej (od nazwy pospolitej senator, senatorski)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W 1909 r. nazwa już istniała; roku jej nadania hasło nie podaje."
+   }
+  },
+  {
+   "ref": "streets:seniorow_lotnictwa",
+   "decision": "corrected",
+   "reason": "Dopisek „zapewne dawnych lotników” był domysłem autora bez oparcia w akcie; zastąpiono go słownikowym znaczeniem słowa „senior”.",
+   "fixed": {
+    "ref": "streets:seniorow_lotnictwa",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do seniorów lotnictwa, czyli osób związanych z lotnictwem, starszych wiekiem lub stażem. Uchwałą z 10 stycznia 1996 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to the seniors of aviation, that is, people connected with aviation who are older or have long service behind them. A resolution of 10 January 1996 gave it to a street that had no name until then.",
+      "de": "Der Name bezieht sich auf die Senioren der Luftfahrt, also auf mit der Luftfahrt verbundene Menschen höheren Alters oder mit langer Dienstzeit. Mit Beschluss vom 10. Januar 1996 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Aviation seniors",
+     "de": "Senioren der Luftfahrt"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Seniorów Lotnictwa",
+      "precision": "day",
+      "start": "1996-01-10",
+      "end": null,
+      "original_label": "z dnia 1996-01-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Seniorów Lotnictwa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "GIS podaje dzielnice III i XIV; akt wskazuje dzielnicę III."
+   }
+  },
+  {
+   "ref": "streets:serbska",
+   "decision": "accepted",
+   "reason": "Akt z 2001 r. to tylko opis przebiegu, więc geometry_changed i name_only są właściwe; odniesienie do Serbii wynika z brzmienia nazwy, a klucz bałkański ze starego opisu słusznie pominięto."
+  },
+  {
+   "ref": "streets:sereno_fenna",
+   "decision": "corrected",
+   "reason": "Tekst i rola pomijały najważniejszy fakt z W1 — ufundowanie gmachu YMCA w Krakowie; „od nazwiska Sereno Pecka Fenna” było nieścisłe, a zdanie DE niegramatyczne („Nachnamen Sereno Peck Fenn …, einem”).",
+   "fixed": {
+    "ref": "streets:sereno_fenna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Sereno Peck Fenn",
+       "birth": 1844,
+       "death": 1927,
+       "wiki": "W1",
+       "role": {
+        "pl": "amerykański przemysłowiec, prezes YMCA w Cleveland, fundator gmachu YMCA w Krakowie",
+        "en": "American industrialist, president of the YMCA in Cleveland and funder of the YMCA building in Kraków",
+        "de": "amerikanischer Industrieller, Präsident des YMCA in Cleveland und Stifter des YMCA-Gebäudes in Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Sereno Peck Fenn (ur. 25 kwietnia 1844 w Tallmadge, zm. 3 stycznia 1927 w Cleveland) – amerykański przemysłowiec."
+        },
+        {
+         "id": "W1",
+         "quote": "Jako prezes YMCA w mieście Cleveland w stanie Ohio przez 25 lat ufundował gmach YMCA w Krakowie, przy ulicy Krowoderskiej 8."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Sereno Pecka Fenna (1844–1927), amerykańskiego przemysłowca i prezesa YMCA w Cleveland, który ufundował gmach YMCA w Krakowie przy ul. Krowoderskiej 8. Uchwałą z 8 września 1990 r. przywrócono ulicy tę tradycyjną, historyczną nazwę w miejsce nazwy Stefana Jaracza.",
+      "en": "The name commemorates Sereno Peck Fenn (1844–1927), an American industrialist and president of the YMCA in Cleveland who funded the YMCA building at ul. Krowoderska 8 in Kraków. A resolution of 8 September 1990 restored this traditional, historical name to the street, which until then had been called ul. Stefana Jaracza.",
+      "de": "Der Name erinnert an Sereno Peck Fenn (1844–1927), einen amerikanischen Industriellen und Präsidenten des YMCA in Cleveland, der das YMCA-Gebäude in Krakau in der ul. Krowoderska 8 stiftete. Mit Beschluss vom 8. September 1990 erhielt die Straße, die bis dahin ul. Stefana Jaracza hieß, diesen traditionellen, historischen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sereno Fenn'a",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Daty z W o ulicy (1933–1950 itd.) pominięte: W nie dowodzi nadania nazw ulicy."
+   }
+  },
+  {
+   "ref": "streets:sergiusza_piaseckiego",
+   "decision": "accepted",
+   "reason": "Akt z 14.06.1991 zmienia ul. W. Szmidta na obecną nazwę, W1 to jedyny kandydat o tym imieniu i nazwisku, rok 1899 i rola są w cytacie, a tłumaczenia są wierne."
+  },
+  {
+   "ref": "streets:siarczana",
+   "decision": "corrected",
+   "reason": "Nazwa jest przymiotnikiem znaczącym (od siarki), więc literal nie powinien być pusty; uzupełniono Sulphur/Schwefel, reszta bez zmian.",
+   "fixed": {
+    "ref": "streets:siarczana",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „siarczana”, związanego z siarką.",
+      "en": "The name is formed from the adjective “siarczana”, relating to sulphur.",
+      "de": "Der Name ist vom Adjektiv „siarczana“ abgeleitet, das sich auf Schwefel bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sulphur",
+     "de": "Schwefel"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Siarczana",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 3/ ul. Siarczana"
+      }
+     }
+    ],
+    "flags": [
+     "act_route_only"
+    ],
+    "note": "Uchwała dotyczy przebiegu, nie nadania nazwy; stary opis o kopalni i uzdrowisku pominięty."
+   }
+  },
+  {
+   "ref": "streets:sienna",
+   "decision": "corrected",
+   "reason": "Tekst pomijał dawne nazwy Zagubiona, Bydlna i Nowej Bramy oraz to, że sianem handlowano na tej ulicy; nota błędnie twierdziła, że nazwa Szkolna nie ma daty (hasło podaje 1391), więc dodano poświadczenia 1391 i 1426.",
+   "fixed": {
+    "ref": "streets:sienna",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pochodzenie tej nazwy tłumaczy cytat z rozporządzenia władz miejskich, zabraniającego sprzedaży siana i słomy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica wytyczona podczas lokacji miasta w 1257 r. Początkowo nazywano ją Szkolną, od szkoły parafialnej kościoła Mariackiego, a także Zagubioną, bo budynek szkoły dzielił ją na dwie części; w XVI w. przez pewien czas również Bydlną, od pobliskiej rzeźni. Obecna nazwa, używana od drugiej połowy XVI w., pochodzi od sprzedaży siana na tej ulicy, o której mówi rozporządzenie miejskie z 1614 r. W XIX w. część za Małym Rynkiem nazywano ul. Nowej Bramy lub Pod Nową Bramą. Całej ulicy nadano oficjalnie nazwę Sienna w 1881 r.",
+      "en": "The street was laid out when the town was founded under its charter in 1257. It was at first called Szkolna (“School Street”), after the parish school of St Mary’s Church, and also Zagubiona (“Lost Street”), because the school building split it into two parts; for a time in the 16th century it was also known as Bydlna (“Cattle Street”), after the nearby slaughterhouse. The present name, in use since the second half of the 16th century, comes from the sale of hay in this street, which is mentioned in a municipal ordinance of 1614. In the 19th century the part beyond Mały Rynek was called ul. Nowej Bramy or Pod Nową Bramą. The name Sienna was officially given to the whole street in 1881.",
+      "de": "Die Straße wurde bei der Stadtgründung (Lokation) von 1257 angelegt. Anfangs hieß sie Szkolna („Schulstraße“), nach der Pfarrschule der Marienkirche, und auch Zagubiona („Verlorene Gasse“), weil das Schulgebäude sie in zwei Teile trennte; im 16. Jahrhundert nannte man sie eine Zeit lang auch Bydlna („Viehgasse“), nach dem nahen Schlachthof. Der heutige Name, seit der zweiten Hälfte des 16. Jahrhunderts gebräuchlich, geht auf den Verkauf von Heu in dieser Straße zurück, den eine städtische Verordnung von 1614 erwähnt. Im 19. Jahrhundert hieß der Teil hinter dem Mały Rynek ul. Nowej Bramy oder Pod Nową Bramą. Der Name Sienna wurde 1881 offiziell der ganzen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pochodzenie tej nazwy tłumaczy cytat z rozporządzenia władz miejskich, zabraniającego sprzedaży siana i słomy"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (stosowana już wówczas niekiedy dla całej ulicy) weszła w użycie w drugiej połowie XVI w.: Platea dieta Szyenna 1552 Tomk 47"
+      },
+      {
+       "id": "M1",
+       "quote": "Całej ulicy nadano oficjalnie nazwę ul. Siennej w r. 1881 (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "Początkowo nazywano ją - w związku ze wspomnianą szkołą - ulicą Szkolną"
+      },
+      {
+       "id": "M1",
+       "quote": "Wskutek jej specyficznego położenia (odcięcie i zagubienie jednej części) nazywano ją także ulicą Zagubioną lub Zgubioną"
+      },
+      {
+       "id": "M1",
+       "quote": "zaś z powodu sąsiedztwa rzeźni miejskiej przez pewien czas w XVI w. mówiono o niej jako o ul. Bydlnej"
+      },
+      {
+       "id": "M1",
+       "quote": "krom samych tylko siannikow a miesczan krakowskich, na mieisscu z wyczainym, w Sienne y vlicy przedaiących 1614 PpK II, 835"
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. owa część ulicy nosi odrębną nazwę ul. Nowej Bramy (P 1836, OK) lub ul. Pod Nową Bramą (W 1880, DRK 1881)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hay",
+     "de": "Heu"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Sienna",
+      "precision": "year",
+      "start": 1257,
+      "end": null,
+      "original_label": "w r. 1257",
+      "ev": {
+       "id": "M1",
+       "quote": "Jedna z ulic wytyczonych podczas lokacji miasta w r. 1257"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szkolna",
+      "precision": "year",
+      "start": 1391,
+      "end": null,
+      "original_label": "In plathea scole sancte Marie 1391",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą Szkolną (nazwa zachowała się zresztą jedynie w postaci łacińskiej: In plathea scole sancte Marie 1391 Łk 1382"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Zagubiona",
+      "precision": "year",
+      "start": 1426,
+      "end": null,
+      "original_label": "Platea Scolae alias Verlorne gasse 1426",
+      "ev": {
+       "id": "M1",
+       "quote": "nazywano ją także ulicą Zagubioną lub Zgubioną: Platea Scolae alias Verlorne gasse 1426 Tomk 45"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Sienna",
+      "precision": "year",
+      "start": 1552,
+      "end": null,
+      "original_label": "Platea dieta Szyenna 1552",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecna nazwa (stosowana już wówczas niekiedy dla całej ulicy) weszła w użycie w drugiej połowie XVI w.: Platea dieta Szyenna 1552 Tomk 47"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Sienna",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Całej ulicy nadano oficjalnie nazwę ul. Siennej w r. 1881 (DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X („Sienna” → Gazowa) dotyczy innej ulicy i nie został użyty."
+   }
+  },
+  {
+   "ref": "streets:sierpowa",
+   "decision": "corrected",
+   "reason": "EN „in the seventies” i DE „in den Siebzigerjahren” nie wskazywały stulecia, które podaje PL; brakowało też cytatu o zmianie kształtu ulicy.",
+   "fixed": {
+    "ref": "streets:sierpowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Była ona umotywowana nieregularnym kształtem ulicy, przypominającym rzeczywiście sierp."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa motywowana nieregularnym kształtem ulicy, który przypominał sierp. Bezimienna droga do pól otrzymała tę nazwę w 1912 r. Kształt zmienił się w latach siedemdziesiątych XX w., podczas przedłużania al. Pokoju.",
+      "en": "The name was prompted by the irregular shape of the street, which resembled a sickle. The unnamed track leading to the fields received this name in 1912. The shape changed in the seventies of the 20th century, when al. Pokoju was extended.",
+      "de": "Der Name geht auf die unregelmäßige Form der Straße zurück, die an eine Sichel erinnerte. Der bis dahin namenlose Feldweg erhielt diesen Namen im Jahr 1912. Die Form änderte sich in den Siebzigerjahren des 20. Jahrhunderts, als die al. Pokoju verlängert wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna droga do pól otrzymała nazwę obecną w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Była ona umotywowana nieregularnym kształtem ulicy, przypominającym rzeczywiście sierp."
+      },
+      {
+       "id": "M1",
+       "quote": "Kształt ten uległ zmianie podczas przedłużania w latach siedemdziesiątych al. Pokoju."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sickle",
+     "de": "Sichel"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Sierpowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna droga do pól otrzymała nazwę obecną w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "district_printed_neighbour"
+    ],
+    "note": "M podaje Dąbie, a GIS XIV Czyżyny: sąsiednia dzielnica, ta sama nazwa i typ, więc hasło użyte."
+   }
+  },
+  {
+   "ref": "streets:siostry_faustyny",
+   "decision": "corrected",
+   "reason": "Oczywistą patronkę błędnie uznano za nieustaloną: „Siostra Faustyna” to jednoznaczne określenie św. Faustyny Kowalskiej, jedynej kandydatki w dowodach (W1), więc person z basis name_only i biogramem.",
+   "fixed": {
+    "ref": "streets:siostry_faustyny",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maria Faustyna Kowalska",
+       "birth": 1905,
+       "death": 1938,
+       "wiki": "W1",
+       "role": {
+        "pl": "święta Kościoła katolickiego, zakonnica, mistyczka, głosicielka kultu Miłosierdzia Bożego",
+        "en": "Catholic saint, nun and mystic who spread the devotion to the Divine Mercy",
+        "de": "katholische Heilige, Ordensschwester und Mystikerin, die die Verehrung der Göttlichen Barmherzigkeit verbreitete"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Maria Faustyna Kowalska (właśc. Helena Kowalska; ur. 25 sierpnia 1905 w Głogowcu, zm. 5 października 1938 w Krakowie) – święta Kościoła katolickiego, zakonnica ze Zgromadzenia Sióstr Matki Bożej Miłosierdzia, mistyczka, stygmatyczka i wizjonerka."
+        },
+        {
+         "id": "W1",
+         "quote": "Znana przede wszystkim jako głosicielka kultu Miłosierdzia Bożego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do siostry Marii Faustyny Kowalskiej (1905–1938), świętej Kościoła katolickiego, zakonnicy i mistyczki, głosicielki kultu Miłosierdzia Bożego. Uchwałą z 2 kwietnia 1993 r. zmieniono nazwę ulicy z Wronia na Siostry Faustyny.",
+      "en": "The name refers to Sister Maria Faustyna Kowalska (1905–1938), a Catholic saint, nun and mystic who spread the devotion to the Divine Mercy. A resolution of 2 April 1993 changed the street’s name from Wronia to Siostry Faustyny.",
+      "de": "Der Name bezieht sich auf Schwester Maria Faustyna Kowalska (1905–1938), eine katholische Heilige, Ordensschwester und Mystikerin, die die Verehrung der Göttlichen Barmherzigkeit verbreitete. Mit Beschluss vom 2. April 1993 wurde die Straße von Wronia in Siostry Faustyny umbenannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXX/511/93 z dnia 1993-04-02, § 2: Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sister Faustina",
+     "de": "Schwester Faustina"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Siostry Faustyny",
+      "precision": "day",
+      "start": "1993-04-02",
+      "end": null,
+      "original_label": "z dnia 1993-04-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXX/511/93 z dnia 1993-04-02, § 2: Dokonuje się następującej zmiany nazwy ulicy: ul. Wronia na ul. Siostry Faustyny."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje samo imię zakonne; patronka ustalona z brzmienia nazwy, W1 to jedyna kandydatka."
+   }
+  }
+ ]
+}

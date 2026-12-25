@@ -1,0 +1,1016 @@
+{
+ "batch": "D013",
+ "items": [
+  {
+   "ref": "streets:do_sanktuarium_bozego_milosierdzia",
+   "decision": "accepted",
+   "reason": "Akt B1 z 2001-12-28 dotyczy tej ulicy (Dzielnica IX, Witosa–Myślenicka), a hasło M1 o uliczce na Nowym Świecie i odsyłacz X1 słusznie odrzucono; indirect od sanktuarium i tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:dobrego_pasterza",
+   "decision": "corrected",
+   "reason": "Nazwa jest jednoznacznym określeniem Chrystusa, co stwierdza sama etymologia, więc patronat to indirect/name_only, a nie unknown; EN i DE powtarzały „title… a title”, a cytat zdarzenia urywał się przed nazwą ulicy.",
+   "fixed": {
+    "ref": "streets:dobrego_pasterza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Dobrego Pasterza – określenia Jezusa Chrystusa w tradycji chrześcijańskiej.",
+      "en": "The name refers to the Good Shepherd, a title of Jesus Christ in Christian tradition.",
+      "de": "Der Name bezieht sich auf den Guten Hirten, eine Bezeichnung für Jesus Christus in der christlichen Tradition."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Good Shepherd",
+     "de": "Guter Hirte"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Dobrego Pasterza",
+      "precision": "day",
+      "start": "1999-03-17",
+      "end": null,
+      "original_label": "1999-03-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/103/99 z dnia 1999-03-17, § 2: Wprowadza się korektę przebiegu niżej wymienionych ulic, ustalając ciąg komunikacyjny: 2/ ul. Dobrego Pasterza"
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_act",
+     "religious_title"
+    ],
+    "note": "Dowody nie zawierają aktu nadania nazwy (B1 dotyczy tylko przebiegu); związku nazwy z kościołem z W1 dowody nie potwierdzają."
+   }
+  },
+  {
+   "ref": "streets:dobry_poczatek",
+   "decision": "corrected",
+   "reason": "Zdanie PL było niegramatyczne („ulica leży…, nowo wybudowanym ciągiem komunikacyjnym”), brakowało roku nadania nazwy, a stan z uzasadnienia z 2016 r. podano w czasie teraźniejszym; EN/DE błędnie umieszczały ulicę przy nowej trasie.",
+   "fixed": {
+    "ref": "streets:dobry_poczatek",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa ulicy Dobry Początek oddaje charakter miejsca."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 2016 r. uchwałą Rady Miasta. Według uzasadnienia oddaje ona charakter miejsca: ulica leży nieopodal wjazdu do Krakowa od strony wschodniej, prowadzącego nowo wybudowanym ciągiem komunikacyjnym, na terenie, który wówczas dopiero zaczynał się rozwijać.",
+      "en": "The name was given in 2016 by a resolution of the City Council. According to the justification, it reflects the character of the place: the street lies near the eastern approach to Kraków along a newly built road, in an area that was only just beginning to develop at the time.",
+      "de": "Der Name wurde 2016 durch Beschluss des Stadtrats vergeben. Laut Begründung spiegelt er den Charakter des Ortes wider: Die Straße liegt nahe der östlichen Einfahrt nach Krakau über eine neu gebaute Verkehrsverbindung, in einem Gebiet, das sich damals gerade erst zu entwickeln begann."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa ulicy Dobry Początek oddaje charakter miejsca. Zlokalizowana jest nieopodal wjazdu do Krakowa nowo wybudowanym ciągiem komunikacyjnym od strony wschodniej, w miejscu, które dopiero zaczyna się rozwijać"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 4) ul. Dobry Początek"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Good Beginning",
+     "de": "Guter Anfang"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Dobry Początek",
+      "precision": "day",
+      "start": "2016-06-29",
+      "end": null,
+      "original_label": "2016-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 4) ul. Dobry Początek"
+      }
+     }
+    ],
+    "flags": [
+     "justification_mixed_items"
+    ],
+    "note": "Uzasadnienie zawiera też biogram innej osoby (Marian Pisarek); nie przypisano jej do tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:dojazdowa",
+   "decision": "corrected",
+   "reason": "EN i DE podawały w czasie teraźniejszym, że ulica służy jako dojazd do portu, który istniał do lat 50. XX w.; cytat motywacji był ucięty przed słowem „umotywowana”, a odrzucenie formy rzeczownikowej nie miało cytatu i pominięto oboczność międzywojenną.",
+   "fixed": {
+    "ref": "streets:dojazdowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "umotywowana charakterem ulicy, łączącej ul. Kościuszki z wybrzeżem Wisły i będącej dojazdem do istniejącego tam jeszcze w latach pięćdziesiątych portu rzecznego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. bezimiennej dotąd uliczce. Rada Miejska odrzuciła wtedy proponowaną formę rzeczownikową, a przyjęła przymiotnikową „Dojazdowa”; w okresie międzywojennym spotykano też formę „Dojazd”. Nazwę uzasadnia charakter ulicy, która łączyła ul. Kościuszki z wybrzeżem Wisły i była dojazdem do portu rzecznego, istniejącego tam jeszcze w latach pięćdziesiątych XX w.",
+      "en": "The name was given in 1912 to a previously unnamed little street. The City Council rejected the proposed noun form and adopted the adjectival form “Dojazdowa”; in the interwar period the form “Dojazd” was also in use. The name reflects the character of the street, which linked Kościuszki Street with the Vistula bank and served as the access road to a river port that still existed there in the fifties of the 20th century.",
+      "de": "Der Name wurde 1912 einer bis dahin namenlosen kleinen Straße gegeben. Der Stadtrat lehnte damals die vorgeschlagene substantivische Form ab und nahm die adjektivische Form „Dojazdowa“ an; in der Zwischenkriegszeit kam auch die Form „Dojazd“ vor. Der Name erklärt sich aus dem Charakter der Straße, die die Kościuszki-Straße mit dem Weichselufer verband und als Zufahrt zu einem Flusshafen diente, der dort noch in den Fünfzigerjahren des 20. Jahrhunderts bestand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana bezimiennej dotąd uliczce w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Występujące w okresie międzywojennym wahania co do postaci nazwy (ul. Dojazdowa obok ul. Dojazd, por. P 1924, P 1936)"
+      },
+      {
+       "id": "M1",
+       "quote": "uwidoczniły się już w uchwale Rady Miejskiej z r. 1912, kiedy to odrzucono proponowaną nazwę w formie rzeczownikowej, a zaakceptowano obecnie obowiązującą formę przymiotnikową"
+      },
+      {
+       "id": "M1",
+       "quote": "umotywowana charakterem ulicy, łączącej ul. Kościuszki z wybrzeżem Wisły i będącej dojazdem do istniejącego tam jeszcze w latach pięćdziesiątych portu rzecznego."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Access",
+     "de": "Zufahrt"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Dojazdowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa nadana bezimiennej dotąd uliczce w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "interwar_form_variants"
+    ],
+    "note": "Formy „Dojazd” z okresu międzywojennego (P 1924, P 1936) nie traktowano jako odrębnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:doktora_ludwika_zamenhofa",
+   "decision": "corrected",
+   "reason": "Pominięto powstanie ulicy około 1889 r. na gruntach Jana Łapińskiego i przejęcie jej przez gminę w 1899 r. (w tekście i jako object_created); patron, rok 1931 i dawna nazwa Niecała poprawne.",
+   "fixed": {
+    "ref": "streets:doktora_ludwika_zamenhofa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludwik Zamenhof",
+       "birth": 1859,
+       "death": 1917,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz, twórca języka esperanto",
+        "en": "physician, creator of the Esperanto language",
+        "de": "Arzt, Schöpfer der Sprache Esperanto"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "LUDWIK ZAMENHOF (1859-1917), lekarz. Był znanym poliglotą i twórcą międzynarodowego języka esperanto."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "LUDWIK ZAMENHOF (1859-1917), lekarz. Był znanym poliglotą i twórcą międzynarodowego języka esperanto."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię Ludwika Zamenhofa (1859–1917), lekarza, poligloty i twórcy międzynarodowego języka esperanto. Powstała około 1889 r. na prywatnych gruntach Jana Łapińskiego, a gmina Kraków przejęła ją w 1899 r. Od 1890 r. nazywała się Niecała, ponieważ dochodziła ślepo do toru kolejowego. Obecną nazwę otrzymała w 1931 r. z okazji odbywającego się wówczas w Krakowie Międzynarodowego Zjazdu Esperantystów.",
+      "en": "The street is named after Ludwik Zamenhof (1859–1917), a physician, polyglot and creator of the international language Esperanto. It was created around 1889 on private land belonging to Jan Łapiński and was taken over by the municipality of Kraków in 1899. From 1890 it was called Niecała, because it came to a dead end at the railway track. It received its present name in 1931, on the occasion of the International Congress of Esperantists then being held in Kraków.",
+      "de": "Die Straße ist nach Ludwik Zamenhof (1859–1917) benannt, einem Arzt, Polyglotten und Schöpfer der internationalen Sprache Esperanto. Sie entstand um 1889 auf Privatgrund von Jan Łapiński und wurde 1899 von der Gemeinde Krakau übernommen. Ab 1890 hieß sie Niecała, weil sie als Sackgasse am Bahngleis endete. Ihren heutigen Namen erhielt sie 1931 anlässlich des Internationalen Kongresses der Esperantisten, der damals in Krakau stattfand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "LUDWIK ZAMENHOF (1859-1917), lekarz. Był znanym poliglotą i twórcą międzynarodowego języka esperanto."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała około r. 1889 na prywatnych gruntach niejakiego Jana Łapińskiego, a została przejęta przez gminę Kraków w r. 1899 (DRK 1899)"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwszą nazwę nadano jej w r. 1890. Brzmiała ona ulica Niecała, ponieważ (jak uzasadniano to w W 1890) dochodziła ślepo do toru kolejowego"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę otrzymała w r. 1931 z okazji odbywającego się wówczas w Krakowie Międzynarodowego Zjazdu Esperantystów."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Niecała",
+      "precision": "circa",
+      "start": 1889,
+      "end": null,
+      "original_label": "około r. 1889",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała około r. 1889 na prywatnych gruntach niejakiego Jana Łapińskiego, a została przejęta przez gminę Kraków w r. 1899 (DRK 1899)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Niecała",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwszą nazwę nadano jej w r. 1890. Brzmiała ona ulica Niecała, ponieważ (jak uzasadniano to w W 1890) dochodziła ślepo do toru kolejowego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Doktora Ludwika Zamenhofa",
+      "precision": "year",
+      "start": 1931,
+      "end": null,
+      "original_label": "w r. 1931",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę otrzymała w r. 1931 z okazji odbywającego się wówczas w Krakowie Międzynarodowego Zjazdu Esperantystów."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:doktora_mieczyslawa_owcy_orwicza",
+   "decision": "corrected",
+   "reason": "Brakowało kluczowej zmiany z 1952 r. na nazwę Owcy-Orwicza, a EN/DE zawierały niezrozumiałe polskie dopełniacze „renamed J. Lechonia”/„in J. Lechonia”; osoba i daty poprawne.",
+   "fixed": {
+    "ref": "streets:doktora_mieczyslawa_owcy_orwicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mieczysław Owca-Orwicz",
+       "birth": 1902,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz, społecznik",
+        "en": "physician and social activist",
+        "de": "Arzt und Sozialaktivist"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MIECZYSŁAW OWCA-ORWICZ (1902-1944), lekarz, społecznik, zginął z rąk hitlerowców, schwytany w domu swojej siostry na sąsiedniej ul. Królowej Jadwigi."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MIECZYSŁAW OWCA-ORWICZ (1902-1944), lekarz, społecznik, zginął z rąk hitlerowców, schwytany w domu swojej siostry na sąsiedniej ul. Królowej Jadwigi."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Mieczysława Owcy-Orwicza (1902–1944), lekarza i społecznika, który zginął z rąk hitlerowców, schwytany w domu siostry na sąsiedniej ul. Królowej Jadwigi. Ulicę wytyczono około 1928 r.; do 1952 r. nosiła nazwę Królowej Jadwigi Boczna. W 1991 r. przemianowano ją na ul. Jana Lechonia (poety), ale wkrótce przywrócono nazwę Mieczysława Owcy-Orwicza.",
+      "en": "The name refers to Mieczysław Owca-Orwicz (1902–1944), a physician and social activist who was killed by the Nazis after being seized at his sister’s home on neighbouring Królowej Jadwigi Street. The street was laid out around 1928 and until 1952 was called Królowej Jadwigi Boczna. In 1991 it was renamed after the poet Jan Lechoń, but the name honouring Mieczysław Owca-Orwicz was soon restored.",
+      "de": "Der Name bezieht sich auf Mieczysław Owca-Orwicz (1902–1944), einen Arzt und Sozialaktivisten, der von den Nationalsozialisten ermordet wurde, nachdem man ihn im Haus seiner Schwester in der benachbarten Królowej-Jadwigi-Straße gefasst hatte. Die Straße wurde um 1928 angelegt und hieß bis 1952 Królowej Jadwigi Boczna. 1991 wurde sie nach dem Dichter Jan Lechoń umbenannt, doch bald darauf erhielt sie den Namen von Mieczysław Owca-Orwicz zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r 1928 (DRK 1928), nosiła do r. 1952 nazwę ul. Królowej Jadwigi Bocznej J. W r. 1991 przemianowano ją na ul. J. Lechonia, ale wkrótce przywrócono nazwę ul. M. Owcy-Orwicza."
+      },
+      {
+       "id": "M1",
+       "quote": "MIECZYSŁAW OWCA-ORWICZ (1902-1944), lekarz, społecznik, zginął z rąk hitlerowców, schwytany w domu swojej siostry na sąsiedniej ul. Królowej Jadwigi."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN LECHOŃ, właściwie Leszek Serafmowicz (1899-1956), poeta"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Królowej Jadwigi Boczna",
+      "precision": "circa",
+      "start": 1928,
+      "end": null,
+      "original_label": "wytyczona około r 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r 1928 (DRK 1928), nosiła do r. 1952 nazwę ul. Królowej Jadwigi Bocznej J."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mieczysława Owcy-Orwicza",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "do r. 1952",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r 1928 (DRK 1928), nosiła do r. 1952 nazwę ul. Królowej Jadwigi Bocznej J. W r. 1991 przemianowano ją na ul. J. Lechonia, ale wkrótce przywrócono nazwę ul. M. Owcy-Orwicza."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Jana Lechonia",
+      "precision": "year",
+      "start": 1991,
+      "end": null,
+      "original_label": "W r. 1991",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1991 przemianowano ją na ul. J. Lechonia, ale wkrótce przywrócono nazwę ul. M. Owcy-Orwicza."
+      }
+     }
+    ],
+    "flags": [
+     "restoration_undated"
+    ],
+    "note": "Rok 1952 wynika z formuły „nosiła do r. 1952 nazwę…” i z późniejszego przywrócenia nazwy Owcy-Orwicza; data przywrócenia w dowodzie nieokreślona („wkrótce”)."
+   }
+  },
+  {
+   "ref": "streets:doktora_tadeusza_kudlinskiego",
+   "decision": "corrected",
+   "reason": "Przesadna ostrożność: W1 to jedyny kandydat o tym imieniu i nazwisku, krakowski krytyk i pisarz zmarły w 1990 r., pięć lat przed nadaniem nazwy, więc biogram podaje się z flagą homonym_risk.",
+   "fixed": {
+    "ref": "streets:doktora_tadeusza_kudlinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Kudliński",
+       "birth": 1898,
+       "death": 1990,
+       "wiki": "W1",
+       "role": {
+        "pl": "krytyk teatralny i prozaik związany z Krakowem",
+        "en": "theatre critic and prose writer associated with Kraków",
+        "de": "mit Krakau verbundener Theaterkritiker und Prosaschriftsteller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dr. Tadeusza Kudlińskiego (1898–1990), krytyka teatralnego i prozaika związanego z Krakowem. Nadano ją w 1995 r. uchwałą Rady Miasta ulicy dotąd bezimiennej, łączącej ul. Piastowską z ul. Słonecznikową.",
+      "en": "The name refers to Dr Tadeusz Kudliński (1898–1990), a theatre critic and prose writer associated with Kraków. It was given in 1995 by a resolution of the City Council to a previously unnamed street linking Piastowska Street with Słonecznikowa Street.",
+      "de": "Der Name bezieht sich auf Dr. Tadeusz Kudliński (1898–1990), einen mit Krakau verbundenen Theaterkritiker und Prosaschriftsteller. Er wurde 1995 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße gegeben, die die Piastowska-Straße mit der Słonecznikowa-Straße verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      },
+      {
+       "id": "W1",
+       "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Doktora Tadeusza Kudlińskiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt nie zawiera biogramu, a W1 nie podaje tytułu „dr”; identyfikacja z jedynym kandydatem (krakowianin, zm. 1990, nazwa z 1995 r.), stąd flaga homonym_risk."
+   }
+  },
+  {
+   "ref": "streets:doktora_twardego",
+   "decision": "corrected",
+   "reason": "Wersja PL i EN gubiły istotę nazwy: „Doktor Twardy” to pseudonim z partyzantki AK (tylko DE mówiło o „Decknamen”), a w EN skrót „AK” pozostał nieobjaśniony; osoba, daty i zdarzenia poprawne.",
+   "fixed": {
+    "ref": "streets:doktora_twardego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Julian Aleksandrowicz",
+       "birth": 1908,
+       "death": 1988,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz hematolog, profesor Akademii Medycznej w Krakowie",
+        "en": "haematologist, professor at the Medical Academy in Kraków",
+        "de": "Arzt und Hämatologe, Professor der Medizinischen Akademie in Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "DOKTOR TWARDY, właściwie Julian Aleksandrowicz (1908-1988), słynny lekarz hematolog, profesor Akademii Medycznej w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DOKTOR TWARDY, właściwie Julian Aleksandrowicz (1908-1988), słynny lekarz hematolog, profesor Akademii Medycznej w Krakowie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Juliana Aleksandrowicza (1908–1988), lekarza hematologa i profesora Akademii Medycznej w Krakowie. „Doktor Twardy” to jego pseudonim z czasów II wojny światowej, gdy działał w partyzantce Armii Krajowej. Ulicę wytyczono w 1977 r. i nadano jej wtedy nazwę Wandy Wasilewskiej; w 1991 r. przemianowano ją na ul. Doktora Twardego.",
+      "en": "The name refers to Julian Aleksandrowicz (1908–1988), a haematologist and professor at the Medical Academy in Kraków. “Doktor Twardy” was his pseudonym during the Second World War, when he was active in the partisan forces of the Home Army. The street was laid out in 1977 and named after Wanda Wasilewska; in 1991 it was renamed Doktora Twardego Street.",
+      "de": "Der Name bezieht sich auf Julian Aleksandrowicz (1908–1988), einen Hämatologen und Professor an der Medizinischen Akademie in Krakau. „Doktor Twardy“ war sein Deckname im Zweiten Weltkrieg, als er bei den Partisanen der Heimatarmee aktiv war. Die Straße wurde 1977 angelegt und nach Wanda Wasilewska benannt; 1991 wurde sie in Doktora-Twardego-Straße umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Wandy Wasilewskiej w r. 1977, zaś w r. 1991 przemianowano ją na ul. Doktora Twardego."
+      },
+      {
+       "id": "M1",
+       "quote": "DOKTOR TWARDY, właściwie Julian Aleksandrowicz (1908-1988), słynny lekarz hematolog, profesor Akademii Medycznej w Krakowie."
+      },
+      {
+       "id": "M1",
+       "quote": "Doktor Twardy to jego pseudonim z okresu działalności w partyzantce AK (w oddziale \"Jodła\") w czasie II wojny światowej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Doktora Twardego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 115/ ul. W. Wasilewskiej - na ul. Doktora Twardego"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Wandy Wasilewskiej",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "wytyczono i nadano jej nazwę ul. Wandy Wasilewskiej w r. 1977",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Wandy Wasilewskiej w r. 1977, zaś w r. 1991 przemianowano ją na ul. Doktora Twardego."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wandy Wasilewskiej",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "nadano jej nazwę ul. Wandy Wasilewskiej w r. 1977",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę ul. Wandy Wasilewskiej w r. 1977, zaś w r. 1991 przemianowano ją na ul. Doktora Twardego."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana z 1991 r. jest w M1 i B1; w zdarzeniach zapisano akt B1 (jedna uchwała = jedno zdarzenie)."
+   }
+  },
+  {
+   "ref": "streets:doktora_zygmunta_luczynskiego",
+   "decision": "corrected",
+   "reason": "Zdanie PL było niepoprawne („ulicy… położonej czwartej w prawo”), DE miało błędną hybrydę „Fałęcki-Platz” zamiast nazwy Rynek Fałęcki, a cytat zdarzenia nie obejmował nazwy ulicy; brak biogramu słuszny.",
+   "fixed": {
+    "ref": "streets:doktora_zygmunta_luczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunt Łuczyński",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "12/ ul. Doktora Zygmunta Łuczyńskiego /wg Pesel ul. Doktora Łuczyńskiego/ - położonej w Dzielnicy IX, przecznicy z ul. Żywieckiej, czwartej w prawo od Rynku Fałęckiego, biegnącej w kierunku północno-zachodnim,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do doktora Zygmunta Łuczyńskiego. Nadano ją w 1998 r. uchwałą Rady Miasta bezimiennej dotąd ulicy, czwartej przecznicy ul. Żywieckiej w prawo, licząc od Rynku Fałęckiego.",
+      "en": "The name refers to Doctor Zygmunt Łuczyński. It was given in 1998 by a resolution of the City Council to a previously unnamed street, the fourth side street on the right off Żywiecka Street, counting from Rynek Fałęcki.",
+      "de": "Der Name bezieht sich auf Doktor Zygmunt Łuczyński. Er wurde 1998 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße gegeben, der vierten rechten Seitenstraße der Żywiecka-Straße, vom Rynek Fałęcki aus gezählt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "12/ ul. Doktora Zygmunta Łuczyńskiego /wg Pesel ul. Doktora Łuczyńskiego/ - położonej w Dzielnicy IX, przecznicy z ul. Żywieckiej, czwartej w prawo od Rynku Fałęckiego, biegnącej w kierunku północno-zachodnim,"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Doktora Zygmunta Łuczyńskiego",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 12/ ul. Doktora Zygmunta Łuczyńskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; stary opis (1893–1972) niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:dolnych_mlynow",
+   "decision": "corrected",
+   "reason": "EN i DE zostawiały nieprzetłumaczone „Kamienny and/und Dolny”, przez co znikał związek nazwy z Dolnym Młynem; etymologii brakowało cytatu o młynie, a label poświadczenia z 1807 r. nie oddawał formy ze źródła (Thal Gasse).",
+   "fixed": {
+    "ref": "streets:dolnych_mlynow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Uzasadniano ją tym, że w okolicy dzisiejszego skrzyżowania ul. Krupniczej i Dolnych Młynow istniał (od 1335 r.) młyn na Rudawie, zwany Młynem Bieniasza, później Kamiennym i Dolnym"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Początkowo ulica nosiła nazwę Dolna, związaną z topografią terenu i po raz pierwszy odnotowaną w 1807 r. w niemieckiej formie Thal Gasse. Obecną nazwę nadano w 1858 r. Uzasadniano ją tym, że w okolicy dzisiejszego skrzyżowania z ul. Krupniczą istniał od 1335 r. młyn na Rudawie, zwany Młynem Bieniasza, później Kamiennym i Dolnym. Po wielkim pożarze Krakowa w 1850 r. ulicę uregulowano i wyprostowano jej bieg.",
+      "en": "The street was originally called Dolna (“Lower”), a name tied to the local topography and first recorded in 1807 in the German form Thal Gasse. The present name was given in 1858. The reason cited was a mill on the Rudawa river that had stood since 1335 near today’s junction with Krupnicza Street, known as Bieniasz’s Mill and later as the Stone Mill and the Lower Mill. After the great fire of Kraków in 1850, the street was regulated and straightened.",
+      "de": "Die Straße hieß anfangs Dolna („Untere“), ein Name, der mit der Geländeform zusammenhing und erstmals 1807 in der deutschen Form Thal Gasse verzeichnet ist. Den heutigen Namen erhielt sie 1858. Begründet wurde er damit, dass nahe der heutigen Kreuzung mit der Krupnicza-Straße seit 1335 eine Mühle an der Rudawa bestand, die Bieniasz-Mühle, später Steinerne und Untere Mühle genannt. Nach dem großen Brand Krakaus 1850 wurde die Straße reguliert und begradigt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Początkowo nosiła nazwę ul. Dolnej (związaną z topografią terenu)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta po raz pierwszy pojawiła się w W 1807 (w formie niemieckiej Thal Gasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa nadana została w r. 1858."
+      },
+      {
+       "id": "M1",
+       "quote": "Uzasadniano ją tym, że w okolicy dzisiejszego skrzyżowania ul. Krupniczej i Dolnych Młynow istniał (od 1335 r.) młyn na Rudawie, zwany Młynem Bieniasza, później Kamiennym i Dolnym"
+      },
+      {
+       "id": "M1",
+       "quote": "Po wielkim pożarze Krakowa w r. 1850 (który zaczął się właśnie w Dolnym Młynie) ulicę uregulowano i wyprostowano jej bieg."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lower Mills",
+     "de": "Untere Mühlen"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Thal Gasse",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "pojawiła się w W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ta po raz pierwszy pojawiła się w W 1807 (w formie niemieckiej Thal Gasse)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dolnych Młynów",
+      "precision": "year",
+      "start": 1858,
+      "end": null,
+      "original_label": "Obecna nazwa nadana została w r. 1858",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecna nazwa nadana została w r. 1858."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Regulacja po pożarze 1850 r. pominięta w zdarzeniach (rok regulacji nieznany)."
+   }
+  },
+  {
+   "ref": "streets:dominika_zdziebly_danowskiego",
+   "decision": "corrected",
+   "reason": "EN i DE gubiły człon „Danowski” z nazwy ulicy (PL go miało), ps. „Kordian” oddano jako „znany także jako”, a cytat etymologii nie obejmował trasy Wolbromskiej i odcinka, o których mówi tekst.",
+   "fixed": {
+    "ref": "streets:dominika_zdziebly_danowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Dominik Ździebło-Danowski",
+       "birth": 1914,
+       "death": 1962,
+       "wiki": "W1",
+       "role": {
+        "pl": "żołnierz AK, oficer rezerwy, kawaler Orderu Virtuti Militari",
+        "en": "Home Army soldier, reserve officer, Knight of the Order of Virtuti Militari",
+        "de": "Soldat der Heimatarmee, Reserveoffizier, Ritter des Ordens Virtuti Militari"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Dominik Ździebło, ps. Kordian (ur. 31 lipca 1914 w Pochwaciu, zm. 13 stycznia 1962 w Katowicach) – polski żołnierz Armii Krajowej, oficer rezerwy, kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 7/ ul. Dominika Ździebły-Danowskiego /wg PESEL ul. Ździebły-Danowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Dominika Ździebły-Danowskiego, ps. „Kordian” (1914–1962), żołnierza Armii Krajowej i oficera rezerwy, kawalera Orderu Virtuti Militari. Nadano ją uchwałą Rady Miasta z 26 września 2007 r. projektowanej wówczas tzw. trasie Wolbromskiej na odcinku od ul. Doktora Twardego do ul. Opolskiej.",
+      "en": "The name refers to Dominik Ździebło-Danowski, codename “Kordian” (1914–1962), a Home Army soldier and reserve officer, and Knight of the Order of Virtuti Militari. It was given by a resolution of the City Council of 26 September 2007 to the then planned “Trasa Wolbromska” route, on the section from Doktora Twardego Street to Opolska Street.",
+      "de": "Der Name bezieht sich auf Dominik Ździebło-Danowski, Deckname „Kordian“ (1914–1962), Soldat der Heimatarmee und Reserveoffizier, Ritter des Ordens Virtuti Militari. Er wurde durch Beschluss des Stadtrats vom 26. September 2007 der damals geplanten sogenannten Trasa Wolbromska auf dem Abschnitt von der Doktora-Twardego-Straße bis zur Opolska-Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 7/ ul. Dominika Ździebły-Danowskiego /wg PESEL ul. Ździebły-Danowskiego/ - projektowanej tzw. trasie Wolbromskiej w Dzielnicy IV Prądnik Biały i Dzielnicy V Krowodrza, na odcinku od ul. Doktora Twardego do ul. Opolskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Dominik Ździebło, ps. Kordian (ur. 31 lipca 1914 w Pochwaciu, zm. 13 stycznia 1962 w Katowicach) – polski żołnierz Armii Krajowej, oficer rezerwy, kawaler Orderu Virtuti Militari."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Dominika Ździebły-Danowskiego",
+      "precision": "day",
+      "start": "2007-09-26",
+      "end": null,
+      "original_label": "2007-09-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 7/ ul. Dominika Ździebły-Danowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "name_variant"
+    ],
+    "note": "W1 podaje Dominik Ździebło (ps. Kordian), bez członu „Danowski”; tożsamość przyjęto po imieniu i nazwisku."
+   }
+  },
+  {
+   "ref": "streets:dominikanska",
+   "decision": "corrected",
+   "reason": "original_label powstania ulicy nie zawierał daty, cytat urywał się przed zburzeniem murów, o którym mówi tekst, a literal DE „Dominikanisch” to kalka zamiast naturalnego „Dominikaner”; rok 1824 i związek z kościołem poprawne.",
+   "fixed": {
+    "ref": "streets:dominikanska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to teren dawnego cmentarza otaczającego kościół Dominikanów."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała na terenie dawnego cmentarza otaczającego kościół Dominikanów, a jej nazwa nawiązuje do tego kościoła. Wytyczono ją i nazwano w 1824 r., po zlikwidowaniu cmentarza i wcześniejszym zburzeniu murów miejskich.",
+      "en": "The street runs across the site of a former cemetery surrounding the Dominican church, and its name refers to that church. It was laid out and named in 1824, after the cemetery had been closed and the city walls had earlier been demolished.",
+      "de": "Die Straße entstand auf dem Gelände eines früheren Friedhofs, der die Dominikanerkirche umgab; ihr Name bezieht sich auf diese Kirche. Sie wurde 1824 angelegt und benannt, nachdem der Friedhof aufgelassen und zuvor die Stadtmauern abgetragen worden waren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to teren dawnego cmentarza otaczającego kościół Dominikanów."
+      },
+      {
+       "id": "M1",
+       "quote": "ulica została przeprowadzona i otrzymała nazwę w r. 1824 po zlikwidowaniu cmentarza i wcześniejszym zburzeniu murów miejskich"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dominican",
+     "de": "Dominikaner"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Dominikańska",
+      "precision": "year",
+      "start": 1824,
+      "end": null,
+      "original_label": "została przeprowadzona i otrzymała nazwę w r. 1824",
+      "ev": {
+       "id": "M1",
+       "quote": "ulica została przeprowadzona i otrzymała nazwę w r. 1824 po zlikwidowaniu cmentarza i wcześniejszym zburzeniu murów miejskich"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Dominikańska",
+      "precision": "year",
+      "start": 1824,
+      "end": null,
+      "original_label": "otrzymała nazwę w r. 1824",
+      "ev": {
+       "id": "M1",
+       "quote": "ulica została przeprowadzona i otrzymała nazwę w r. 1824 po zlikwidowaniu cmentarza i wcześniejszym zburzeniu murów miejskich"
+      }
+     }
+    ],
+    "flags": [
+     "origin_inferred"
+    ],
+    "note": "Związek nazwy z kościołem wnioskowany z opisu położenia w M1."
+   }
+  },
+  {
+   "ref": "streets:dominikanski",
+   "decision": "corrected",
+   "reason": "Najstarsze poświadczenia (1434 łac., 1435 niem., 1570 pol.) pominięto, a jako jedyne podano późniejsze z 1599 r.; brakowało roku objęcia kościoła (1223), literal DE był kalką, a kategoria przy nazwie od zakonu powinna być religious, jak przy ul. Dominikańskiej.",
+   "fixed": {
+    "ref": "streets:dominikanski",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dominikanów, którzy w 1223 r. objęli stojący przy placu kościół Świętej Trójcy. Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej; w źródłach pojawiła się ona w XV w., początkowo w formie łacińskiej (1434) i niemieckiej (1435), a w polskiej od XVI w. Na obecną zmieniono ją w latach siedemdziesiątych XIX w.",
+      "en": "The name refers to the Dominicans, who took over the Holy Trinity Church beside the square in 1223. Until the 19th century the square was called Szeroka (“Broad”), a name prompted by its shape; it appeared in the sources in the 15th century, first in Latin (1434) and German (1435) forms, and in Polish from the 16th century. It was changed to the present name in the seventies of the 19th century.",
+      "de": "Der Name bezieht sich auf die Dominikaner, die 1223 die Dreifaltigkeitskirche am Platz übernahmen. Bis ins 19. Jahrhundert trug der Platz wegen seiner Form den Namen Szeroka („Breite“); dieser erscheint in den Quellen im 15. Jahrhundert, zunächst in lateinischer (1434) und deutscher (1435) Form, auf Polnisch ab dem 16. Jahrhundert. In den Siebzigerjahren des 19. Jahrhunderts wurde er durch den heutigen ersetzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      },
+      {
+       "id": "M1",
+       "quote": "Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      },
+      {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dominican",
+     "de": "Dominikaner"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea Lata",
+      "precision": "year",
+      "start": 1434,
+      "end": null,
+      "original_label": "In platea Lata 1434",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Breitengasse",
+      "precision": "year",
+      "start": 1435,
+      "end": null,
+      "original_label": "der Breitengassen 1435",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1570,
+      "end": null,
+      "original_label": "1570",
+      "ev": {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dominikański",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     }
+    ],
+    "flags": [
+     "origin_inferred"
+    ],
+    "note": "Związek z dominikanami wnioskowany z M1 (kościół Św. Trójcy); Wikipedia nie użyta do etymologii."
+   }
+  },
+  {
+   "ref": "streets:domowa",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1996-07-17 dotyczy tej ulicy (Dzielnica VIII, przecznica Skotnickiej), a pochodzenie od przymiotnika „domowy” wynika z brzmienia; niepotwierdzonego opisu o Sidzinie nie użyto."
+  },
+  {
+   "ref": "streets:druhny_hanki",
+   "decision": "corrected",
+   "reason": "„Druhna” objaśniono myląco jako „koleżanka”/„female friend”/„Freundin”, pominięto znaczenie „Hanki”, a cytat zdarzenia urywał się przed nazwą ulicy; brak identyfikacji osoby słuszny.",
+   "fixed": {
+    "ref": "streets:druhny_hanki",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby określanej jako „druhna Hanka”: „druhna” to w harcerstwie tytuł harcerki, a „Hanka” to zdrobnienie imienia Anna lub Hanna. Nie ustalono, o kogo chodzi.",
+      "en": "The name refers to a person known as “druhna Hanka”: in Polish scouting “druhna” is a title for a female scout, and “Hanka” is a diminutive of the name Anna or Hanna. Her identity has not been established.",
+      "de": "Der Name bezieht sich auf eine Person, die „druhna Hanka“ genannt wurde: „druhna“ ist bei den polnischen Pfadfindern eine Anrede für eine Pfadfinderin, „Hanka“ eine Koseform des Vornamens Anna oder Hanna. Um wen es sich handelt, ist nicht geklärt."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Druhny Hanki",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 10/ ul. Druhny Hanki"
+      }
+     }
+    ],
+    "flags": [
+     "patron_unidentified"
+    ],
+    "note": "Przydomek „Druhna Hanka” pojawia się tylko w niepotwierdzonym opisie; nie użyto."
+   }
+  }
+ ]
+}

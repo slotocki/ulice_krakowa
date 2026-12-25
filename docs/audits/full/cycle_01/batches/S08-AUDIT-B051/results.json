@@ -1,0 +1,754 @@
+{
+ "batch": "S08-AUDIT-B051",
+ "objects": [
+  {
+   "ref": "streets:wadol",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie „głębokie zagłębienie w terenie” to samo odczytanie rzeczownika „wądół”, a EN „hollow” i DE „Senke” oddają ten sens."
+  },
+  {
+   "ref": "streets:waska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst porównano z M1: motywacja wyglądem, dawne przedłużenie ul. Jakuba, regulacja 1888 i szkoła się zgadzają; nagłówek 1880 odpowiada „W 1880”, a X1 (Piwna) słusznie pominięto."
+  },
+  {
+   "ref": "streets:wawozowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana wyłącznie jako przymiotnik od wąwozu, bez twierdzeń o terenie, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:wedrownikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (2007) tylko ustala przebieg al. Wędrowników od ul. Księcia Józefa, więc brak daty nadania i zdarzenie geometryczne są właściwe; w geometrii aleja styka się z obiema ulicami z aktu."
+  },
+  {
+   "ref": "streets:wegierska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się rok 1926, zastrzeżenie „być może”, szlak solny na Węgry, dawna nazwa Twardowskiego i wiek obu części ulicy; EN i DE zachowują niepewność."
+  },
+  {
+   "ref": "streets:weglarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie rzeczownika „węglarz” (wypalacz węgla drzewnego, sprzedawca) jest słownikowe, a EN i DE podają oba znaczenia."
+  },
+  {
+   "ref": "streets:wegrzynowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Węgrzynowice jako obszar Krakowa w Dzielnicy XVII, tej samej co ulica; tekst nie dodaje nic ponad to."
+  },
+  {
+   "ref": "streets:weglowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Tekst i tłumaczenia zgodne z M1 (węgieł, XVIII w., plany 1785 i 1844, druga połowa XIX w.), ale nagłówek odnosi rok 1785 do nazwy Węgłowa, a źródło ma błędne hasło.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu „Nazwa poświadczona w 1785 r.” podaje poświadczenie innej nazwy: w dziejach nazwy pod 1785 stoi „Piekarska”, a Węgłowa pojawia się dopiero w 1881. Pole earliest_attestation_year bierze najwcześniejsze poświadczenie bez sprawdzenia etykiety (release_projection.py:36).",
+     "evidence": "M1: „Na P 1785 ulica jest już zaznaczona i traktowana jako przedłużenie ul. Piekarskiej, w związku z czym nosi jej Ilazwę” oraz „Nazwa obecna […] pojawiła się w drugiej połowie XIX w. (DRK 1881)”",
+     "fix": "PL „Nazwa poświadczona w 1881 r.”; EN „Name attested in 1881”; DE „Name 1881 belegt”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Źródło podpisano „hasło: Węglowa, ulica”, czyli formą zniekształconą przez OCR, którą to samo hasło i nasz tekst nazywają błędną.",
+     "evidence": "M1: „Stosunkowo często zapisywano ją błędnie jako ul. Węglową”",
+     "fix": "„s. 190 (hasło: Węgłowa, ulica)”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_belzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1847–1913 i określenie „poeta neoromantyczny” zgodne z W1; patron pokazany jako prawdopodobny, bo brak dokumentu nadania."
+  },
+  {
+   "ref": "streets:wladyslawa_broniewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza 1897–1962 oraz „polski poeta i tłumacz literacki”; W2 opisuje tę samą ulicę w Bieńczycach, a patron ma status prawdopodobnego."
+  },
+  {
+   "ref": "streets:wladyslawa_czaplickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 18.11.2009 i położenie między Wiślicką a Okulickiego się zgadzają; Ferdynanda Władysława Czaplickiego z W1 słusznie nie przypisano, więc osoba pozostaje świadomie nieustalona."
+  },
+  {
+   "ref": "streets:wladyslawa_ekielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 i położenie przy Zakrzowieckiej się zgadzają, architekt z W1 również; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1855 – ok. 1927”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „zm. 23 czerwca 1927 tamże”",
+     "fix": "Usunąć znacznik death_circa; wyświetlać: PL „1855 – 1927”, EN „1855 – 1927”, DE „1855 – 1927”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_iv",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tożsamość króla i panowanie 1632–1648 zgodne z W1, brak daty nadania pokazany uczciwie; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1595 – 1648”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 9 czerwca 1595 w Łobzowie”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1595 – 1648”, EN „1595 – 1648”, DE „1595 – 1648”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_jagielly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Role i dynastia zgodne z W1; niepewny rok urodzenia (ok. 1352 lub ok. 1362) celowo pominięto, lecz „ok.” pokazano przy pewnym roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „zm. ok. 1434”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „zm. 1 czerwca 1434 w Gródku”",
+     "fix": "Usunąć znacznik death_circa; wyświetlać: PL „zm. 1434”, EN „d. 1434”, DE „gest. 1434”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_jarockiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza malarza i lata 1879–1965, patron podany jako prawdopodobny; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1879 – 1965”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 6 czerwca 1879 w Podhajczykach”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1879 – 1965”, EN „1879 – 1965”, DE „1879 – 1965”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_krygowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 21.12.2005 i przebieg od Borkowskiej do Bartla pasują do geometrii; prawnik i działacz turystyczny 1906–1998 zgodny z W1."
+  },
+  {
+   "ref": "streets:wladyslawa_klosinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 6.11.2024, wniosek Małopolskiego Centrum Edukacji i biogram z J1 zgodne z tekstem w trzech językach; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1880 – 1952”, choć pełna data urodzenia jest w dowodzie pewna. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę słowa „czerwca”.",
+     "evidence": "J1: „Władysław Kłosiński (ur. 8 czerwca 1880 r. w Tarnowie, zm. 22 maja 1952 r. w Krakowie)”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1880 – 1952”, EN „1880 – 1952”, DE „1880 – 1952”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_ludwika_anczyca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie ok. 1911, nazwa z 1912, szańce i tablica na kościele zgodne z M1; rok śmierci 1883 słusznie wzięto z pełnej daty W1 zamiast 1863 z M1, ale z błędnym „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1823 – ok. 1883”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „zm. 28 lipca 1883 w Krakowie”",
+     "fix": "Usunąć znacznik death_circa; wyświetlać: PL „1823 – 1883”, EN „1823 – 1883”, DE „1823 – 1883”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_mitkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Radiotechnik i żołnierz AK zgodny z W1, ryzyko innej osoby pokazane w panelu; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1914 – ok. 1942”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „zm. 24 czerwca 1942 tamże”",
+     "fix": "Usunąć znacznik death_circa; wyświetlać: PL „1914 – 1942”, EN „1914 – 1942”, DE „1914 – 1942”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_natansona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fizyk i lata 1864–1937 zgodne z W1, brak dokumentu nadania zaznaczony; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1864 – 1937”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 18 czerwca 1864 w Warszawie”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1864 – 1937”, EN „1864 – 1937”, DE „1864 – 1937”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_orkana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1875–1930 i Młoda Polska zgodne z W1; X1 prowadzi do ul. Rakowickiej, czyli innego obiektu niż ulica w Nowej Hucie, i słusznie go nie użyto."
+  },
+  {
+   "ref": "streets:wladyslawa_podkowinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 19.11.1997 opisuje przecznicę Radzikowskiego, której ulica dotyka w geometrii; malarz i ilustrator 1866–1895 zgodny z W1."
+  },
+  {
+   "ref": "streets:wladyslawa_poturalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.06.1991 (poz. 90) potwierdza zmianę z ul. Pionierów; brak biogramu osoby podano wprost."
+  },
+  {
+   "ref": "streets:wladyslawa_pytlasinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zapaśnik i trener 1863–1933 zgodny z W1, brak dokumentu nadania zaznaczony; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1863 – 1933”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 26 lipca 1863 w Warszawie”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1863 – 1933”, EN „1863 – 1933”, DE „1863 – 1933”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_raczkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.06.1991 (poz. 113) potwierdza zmianę z ul. W. Wadasa, a prezydentura na uchodźstwie 1939–1947 jest w W1; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1885 – ok. 1947”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „zm. 6 czerwca 1947 w Ruthin”",
+     "fix": "Usunąć znacznik death_circa; wyświetlać: PL „1885 – 1947”, EN „1885 – 1947”, DE „1885 – 1947”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_reymonta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie 1923 po bastionie, nazwa z 1926, zasięg do Miechowskiej i Nobel zgodne z M1; Czarną Wieś potwierdza W2, a odsyłacz X1 o ulicy Bocznej pominięto."
+  },
+  {
+   "ref": "streets:wladyslawa_rozena",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podporucznik piechoty i lata 1896–1919 zgodne z W1, DE „Leutnant” to właściwy odpowiednik; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1896 – 1919”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 21 czerwca 1896 w Klikuszowej”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1896 – 1919”, EN „1896 – 1919”, DE „1896 – 1919”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_siwka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca z trzema Władysławami Siwkami, więc zdanie „nie ustalono, o którą osobę chodzi” jest uczciwym wynikiem, wiernym w EN i DE."
+  },
+  {
+   "ref": "streets:wladyslawa_skoczylasa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1883–1934 oraz malarz, grafik, rzeźbiarz i pedagog zgodne z W1; status prawdopodobnego patrona właściwy."
+  },
+  {
+   "ref": "streets:wladyslawa_spasowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata pięćdziesiąte, nazwa Łobzowska Boczna do 1965 i koncepcja szkoły pracy zgodne z M1; rok źródła 1966 nie trafił do zdarzeń, a ulica styka się z Łobzowską."
+  },
+  {
+   "ref": "streets:wladyslawa_syrokomli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie ok. 1911, nazwa z 1918, okopy, bastion i przejściowa nazwa Norbertańska zgodne z M1; 1926 pokazano tylko jako poświadczenie, a daty poety zgadzają się w M1 i W1."
+  },
+  {
+   "ref": "streets:wladyslawa_taklinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 3.11.1999 to korekta przebiegu do ul. Ważewskiego, nie nadanie, i tak ją pokazano; profesor mechaniki 1875–1940 zgodny z W1."
+  },
+  {
+   "ref": "streets:wladyslawa_warnenczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Planty Sokolskie, nazwy Ku Plantom i T. Kościuszki oraz nadanie w 1917 zgodne z M1; lata 1424–1444 i Warna potwierdzone też w W1."
+  },
+  {
+   "ref": "streets:wladyslawa_lokietka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Trakt śląski, Droga do Toń, nazwa z 1912 i korekta z 1994 opisane w tekście zgodnie z M1 i B1, ale nagłówek panelu datuje nazwę na 1994 r.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje datę korekty pisowni jako datę nazwy, choć ulica nosi imię Łokietka od 1912 r., co mówi nasz własny tekst („W 1912 r. nazwano ją ul. Łokietka”). Akt oznaczono relacją „zmienia nazwę” (renames), wbrew zasadzie z release_projection.py:34, że korekta pisowni nie jest nadaniem nazwy.",
+     "evidence": "M1: „nazwę otrzymała w r. 1912”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 12. „ul. Łokietka” […] zmienia się na „ul. Władysława Łokietka””",
+     "fix": "PL „Nazwa z 1912 r.”; EN „Named in 1912”; DE „Name von 1912”; relację uchwały CXII/744/94 oznaczyć jako korektę pisowni, nie nadanie lub zmianę nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_lozinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14.12.1993 opisuje ulicę prostopadłą do Dybowskiego, z którą styka się w geometrii; powieściopisarz i historyk 1843–1913 zgodny z W1."
+  },
+  {
+   "ref": "streets:wladyslawa_luszczkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1828–1900 i role (malarz, pedagog, historyk sztuki, muzeolog, konserwator) zgodne z W1; EN i DE pełne."
+  },
+  {
+   "ref": "streets:wladyslawa_zelenskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kompozytor i pedagog 1837–1921 zgodny z W1, status prawdopodobnego patrona właściwy; błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1837 – 1921”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 6 lipca 1837 w Grodkowicach”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1837 – 1921”, EN „1837 – 1921”, DE „1837 – 1921”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wlodarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „włodarz” objaśniony jako zarządca majątku to samo odczytanie słowa, a „steward” i „Verwalter” są trafne."
+  },
+  {
+   "ref": "streets:wlodzimierza_gruszczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Architekt i profesor Politechniki Krakowskiej 1906–1973 zgodny z W1; drugi Gruszczyński z W2 (filolog, ur. 1953) uwzględniony ostrzeżeniem o zbieżności nazwisk."
+  },
+  {
+   "ref": "streets:wlodzimierza_puchalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 17.05.2000 tylko ustala przebieg przy Dwornej, a biogram i „bezkrwawe łowy” są w W1; błędne są „ok.” przy roku urodzenia i zbyt pewny nagłówek patrona.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1909 – 1979”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+     "evidence": "W1: „ur. 6 marca 1909 w Mostach Wielkich”",
+     "fix": "Usunąć znacznik birth_circa; wyświetlać: PL „1909 – 1979”, EN „1909 – 1979”, DE „1909 – 1979”."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a zaraz potem podaje pewny nagłówek „PATRON NAZWY”. Akt nie wskazuje, kim był patron; przy identycznym rodzaju dowodu (Takliński) panel pokazuje „Prawdopodobny patron”.",
+     "evidence": "B1: „ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych […] ul. Włodzimierza Puchalskiego”; brak nadania i opisu osoby",
+     "fix": "patronage.basis = name_only; nagłówek: PL „Prawdopodobny patron (z brzmienia nazwy)”, EN „Probably named after (inferred from the name)”, DE „Vermutlich benannt nach (aus dem Namen erschlossen)”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wlodzimierza_tetmajera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarz i grafik Młodej Polski, 1861–1923, zgodny z W1; X1 odsyła do ul. Chmiela, czyli dawnej nazwy innej ulicy, i nie został użyty."
+  },
+  {
+   "ref": "streets:wloska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 28.03.2001 koryguje tylko przebieg między Białoruską a Nowosądecką, co zgadza się z geometrią; nazwę odczytano od Włoch bez dopisywania motywu."
+  },
+  {
+   "ref": "streets:wloscianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywód od „włościanin”, czyli chłop, jest słownikowy, a EN „peasant” i DE „Bauer” są trafne."
+  },
+  {
+   "ref": "streets:wloczkow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bractwo włóczków, spław drewna, Zwierzyniec i Smoleńsk, lajkonik oraz zatwierdzenie nazwy w 1912 zgodne z M1; wcześniejsze używanie nazwy na początku XX w. pokazano osobno."
+  },
+  {
+   "ref": "streets:xawerego_dunikowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rzeźbiarz, malarz i pedagog 1875–1964 zgodny z W1; patron pokazany jako prawdopodobny, bo brak aktu."
+  },
+  {
+   "ref": "streets:xx_pijarow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza zakon pijarów jako Zakon Szkół Pobożnych; skrót „XX” (księża) to odczytanie zapisu nazwy, poprawnie objaśnione w EN i DE."
+  },
+  {
+   "ref": "streets:za_gora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „za górą” objaśniono jako „za wzniesieniem” bez wskazywania konkretnego wzgórza, literal EN i DE zgodne."
+  },
+  {
+   "ref": "streets:za_lipkami",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „lipki” odczytano jako młode lipy, a „lime trees” i „Linden” wiernie to oddają."
+  },
+  {
+   "ref": "streets:za_ogrodem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyrażenie „za ogrodem” odczytano dosłownie i tak samo przełożono na EN i DE."
+  },
+  {
+   "ref": "streets:za_sklonem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skłon” objaśniono jako zbocze lub stok, a „slope” i „Hang” są właściwymi odpowiednikami."
+  }
+ ]
+}

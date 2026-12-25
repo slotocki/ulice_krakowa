@@ -1,0 +1,2200 @@
+{
+ "pack": "R28",
+ "items": [
+  {
+   "ref": "landmarks:planty_nowackiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna; rok w nagłówku ustala decyzja header: obecną nazwę nadano w 1991 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 1991. Uchwała z 2023 r. dodała tylko słowo „Park”; zdarzenie zostaje na osi."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. nadała nazwę Planty Floriana Nowackiego; akt z 2023 r. jedynie poprzedził ją słowem „Park”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:park_jordana",
+   "decision": "kept",
+   "reason": "Etykieta ma rok 1842 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:park_lotnikow_polskich",
+   "decision": "fixed",
+   "reason": "Uchwała tylko nadaje nazwę złożoną ze zwykłych słów i nie objaśnia, kogo upamiętnia; znaczenie odczytano z brzmienia, więc oba pola basis to name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2022,
+    "reason": "Uchwała z 14 września 2022 r. nadała parkowi nazwę Park Lotników Polskich."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_lotnikow_polskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nadana uchwałą w 2022 r. odnosi się do polskich lotników. Wcześniej park nosił nazwę Park Kultury i Wypoczynku.",
+      "en": "The name, given by resolution in 2022, refers to Polish airmen. The park was previously called Park Kultury i Wypoczynku.",
+      "de": "Der 2022 durch Beschluss vergebene Name bezieht sich auf polnische Flieger. Der Park hieß zuvor Park Kultury i Wypoczynku."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      },
+      {
+       "id": "W1",
+       "quote": "(dawniej Park Kultury i Wypoczynku"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polish Airmen",
+     "de": "Polnische Flieger"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Lotników Polskich",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2591/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XIV Czyżyny"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:park_kosciuszki",
+   "decision": "kept",
+   "reason": "Uchwała podaje patrona z imienia i nazwiska, a tekst i poziom wiedzy są zgodne z dowodami; dodano tylko rok nagłówka.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2023,
+    "reason": "Jedyny akt nadający parkowi nazwę pochodzi z 28 czerwca 2023 r.; dowody nie podają wcześniejszego użycia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:park_ratuszowy",
+   "decision": "fixed",
+   "reason": "Akty tylko nadają nazwę, a W1 mówi o jej wcześniejszym użyciu, nie o pochodzeniu; znaczenie „ratuszowy” odczytano z brzmienia, stąd name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 2003. Uchwała z 2023 r. powtórzyła identyczną nazwę."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "Uchwała z 2 lipca 2003 r. nadała nazwę park Ratuszowy; akt z 2023 r. tylko ją powtórzył."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_ratuszowy",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ratuszowy” (związany z ratuszem). Uchwała Rady Miasta Krakowa z 2 lipca 2003 r. jedynie usankcjonowała nazwę, której wcześniej powszechnie używali okoliczni mieszkańcy.",
+      "en": "The name is formed from the adjective “ratuszowy” (relating to the town hall). A Kraków City Council resolution of 2 July 2003 merely made official a name that local residents had already commonly used.",
+      "de": "Der Name ist vom Adjektiv „ratuszowy“ (das Rathaus betreffend) abgeleitet. Ein Beschluss des Krakauer Stadtrats vom 2. Juli 2003 machte lediglich einen Namen amtlich, den die Anwohner bereits allgemein verwendeten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "uchwała Rady Miasta Krakowa z 2 lipca 2003 jedynie usankcjonowała prawnie nazwę używaną powszechnie przez okolicznych mieszkańców"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Town Hall",
+     "de": "Rathaus"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Ratuszowy",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "Uchwała nr XX/173/03 z dnia 2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/173/03 z dnia 2003-07-02, § 1: 2. Nadaje się nazwę park Ratuszowy /wg PESEL park Ratuszowy/ - terenowi zieleni w Dzielnicy XVIII"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Ratuszowy",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "Uchwała nr CXIII/3063/23 z dnia 2023-06-28",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr CXIII/3063/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta na os. Szklane Domy"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pierwsze użycie nazwy nieznane z dowodów (W1 podaje tylko, że była używana przed 2003 r.). Stary opis nie użyty."
+   }
+  },
+  {
+   "ref": "landmarks:park_szwedzki",
+   "decision": "fixed",
+   "reason": "Akty nadają nazwę będącą zwykłym przymiotnikiem i nie objaśniają jej związku z Blokiem Szwedzkim; stąd name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 2004. Uchwała z 2023 r. powtórzyła identyczną nazwę."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2004,
+    "reason": "Uchwała z 17 listopada 2004 r. nadała nazwę park Szwedzki; akt z 2023 r. tylko ją powtórzył."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_szwedzki",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „szwedzki” (dotyczący Szwecji). Nadano ją uchwałą z 17 listopada 2004 r. i ponownie uchwałą z 28 czerwca 2023 r. Park graniczy z Blokiem Szwedzkim.",
+      "en": "The name is formed from the adjective “szwedzki” (relating to Sweden). It was given by a resolution of 17 November 2004 and again by a resolution of 28 June 2023. The park borders the Blok Szwedzki (“Swedish Block”).",
+      "de": "Der Name ist vom Adjektiv „szwedzki“ (Schweden betreffend) abgeleitet. Er wurde durch einen Beschluss vom 17. November 2004 und erneut durch einen Beschluss vom 28. Juni 2023 verliehen. Der Park grenzt an den Blok Szwedzki („Schwedischer Block“)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXV/599/04 z dnia 2004-11-17, § 1: 3. Nadaje się nazwę park Szwedzki /wg PESEL park Szwedzki/ - obszarowi zieleni położonemu w Dzielnicy XVIII"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta na os. Szklane Domy graniczący z Aleją Przyjaźni, Aleją Solidarności oraz Blokiem Szwedzkim, zwanemu dalej Parkiem, nadaje się nazwę Park Szwedzki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Swedish",
+     "de": "Schwedisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Szwedzki",
+      "precision": "day",
+      "start": "2004-11-17",
+      "end": null,
+      "original_label": "Uchwała nr LXV/599/04 z dnia 2004-11-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXV/599/04 z dnia 2004-11-17, § 1: 3. Nadaje się nazwę park Szwedzki /wg PESEL park Szwedzki/ - obszarowi zieleni położonemu w Dzielnicy XVIII"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Szwedzki",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr CXIII/3067/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta na os. Szklane Domy graniczący z Aleją Przyjaźni, Aleją Solidarności oraz Blokiem Szwedzkim, zwanemu dalej Parkiem, nadaje się nazwę Park Szwedzki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody wymieniają sąsiedni Blok Szwedzki, ale nie mówią wprost, że park wziął od niego nazwę; tekst podaje samo sąsiedztwo."
+   }
+  },
+  {
+   "ref": "landmarks:park_wisniowy_sad",
+   "decision": "fixed",
+   "reason": "Akt wymienia ulicę Wiśniowy Sad tylko jako położenie parku; pochodzenia nazwy nie podaje, a znaczenie odczytano z brzmienia, stąd name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2022,
+    "reason": "Uchwała z 14 września 2022 r. nadała parkowi nazwę Park Wiśniowy Sad."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_wisniowy_sad",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa parku odpowiada nazwie ulicy Wiśniowy Sad (czyli sad wiśniowy), w rejonie której leży teren parku. Nazwę nadano uchwałą z 14 września 2022 r.",
+      "en": "The park's name matches that of Wiśniowy Sad Street (meaning cherry orchard), in whose area the park lies. The name was given by a resolution of 14 September 2022.",
+      "de": "Der Parkname entspricht dem Namen der Straße Wiśniowy Sad (Kirschgarten), in deren Umgebung der Park liegt. Den Namen verlieh ein Beschluss vom 14. September 2022."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta w rejonie ulicy Wiśniowy Sad, w sąsiedztwie osiedla Kolorowego i osiedla Spółdzielczego, zwanemu dalej Parkiem, nadaje się nazwę Park Wiśniowy Sad"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cherry Orchard",
+     "de": "Kirschgarten"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Wiśniowy Sad",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2587/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XVIII Nowa Huta w rejonie ulicy Wiśniowy Sad, w sąsiedztwie osiedla Kolorowego i osiedla Spółdzielczego, zwanemu dalej Parkiem, nadaje się nazwę Park Wiśniowy Sad"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa zbieżna z nazwą ulicy; kierunku zależności dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:park_bagry_wielkie",
+   "decision": "fixed",
+   "reason": "DE: „Stausee” sugerował zaporę, której dowody nie podają; zastąpiono słowem „Gewässer”. Nagłówek wskazuje pierwsze nadanie nazwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 2016; ponowne nadanie z 2020 r. zostaje na osi."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "DE: „des Gewässers Bagry Wielkie, das der Park … umfasst”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2016,
+    "reason": "Uchwała z 14 września 2016 r. nadała nazwę Park Miejski Bagry Wielkie; akt z 2020 r. nadał tę samą nazwę ponownie."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_bagry_wielkie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa parku odpowiada nazwie zalewu Bagry Wielkie, który park obejmuje wraz z terenami przyległymi. Nazwę Park Miejski Bagry Wielkie nadano uchwałą Rady Miasta Krakowa z 14 września 2016 r. i ponownie uchwałą z 8 lipca 2020 r.",
+      "en": "The park’s name matches that of the Bagry Wielkie reservoir, which the park encompasses together with the adjacent land. The name Park Miejski Bagry Wielkie was given by a resolution of the Kraków City Council of 14 September 2016 and again by a resolution of 8 July 2020.",
+      "de": "Der Name des Parks entspricht dem des Gewässers Bagry Wielkie, das der Park samt den angrenzenden Flächen umfasst. Den Namen Park Miejski Bagry Wielkie verlieh der Krakauer Stadtrat durch einen Beschluss vom 14. September 2016 und erneut durch einen Beschluss vom 8. Juli 2020."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Zalew Bagry Wielkie (dalej: Zalew) jest największym zbiornikiem wodnym Krakowa"
+      },
+      {
+       "id": "J1",
+       "quote": "Ustanowienie Parku Miejskiego Bagry Wielkie, obejmującego Zalew oraz tereny przyległe"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LII/980/16 z dnia 2016-09-14, § 1: Nadaje się nazwę Park Miejski Bagry Wielkie terenowi zieleni wraz ze zbiornikiem wodnym"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr XLII/1142/20 z dnia 2020-07-08, § 1: Parkowi Miejskiemu stanowiącemu teren zieleni wraz ze zbiornikiem wodnym Zalew Bagry, położonemu w Dzielnicy XIII Podgórze pomiędzy ulicami Żołnierską, Kaczą, Bagrową, a linią kolejową, zwanemu dalej Parkiem, nadaje się nazwę Park Miejski Bagry Wielkie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Miejski Bagry Wielkie",
+      "precision": "day",
+      "start": "2016-09-14",
+      "end": null,
+      "original_label": "Uchwała nr LII/980/16 z dnia 2016-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LII/980/16 z dnia 2016-09-14, § 1: Nadaje się nazwę Park Miejski Bagry Wielkie terenowi zieleni wraz ze zbiornikiem wodnym"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Miejski Bagry Wielkie",
+      "precision": "day",
+      "start": "2020-07-08",
+      "end": null,
+      "original_label": "Uchwała nr XLII/1142/20 z dnia 2020-07-08",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr XLII/1142/20 z dnia 2020-07-08, § 1: Parkowi Miejskiemu stanowiącemu teren zieleni wraz ze zbiornikiem wodnym Zalew Bagry, położonemu w Dzielnicy XIII Podgórze pomiędzy ulicami Żołnierską, Kaczą, Bagrową, a linią kolejową, zwanemu dalej Parkiem, nadaje się nazwę Park Miejski Bagry Wielkie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2020 r. zastąpił akt z 2016 r. (wg J2). Pochodzenia samej nazwy Bagry dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:park_zakrzowek",
+   "decision": "fixed",
+   "reason": "Akt tylko nadaje nazwę i nie mówi, że pochodzi ona od Zakrzówka; związek z nazwą miejscową odczytano z brzmienia, stąd name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2022,
+    "reason": "Uchwała z 29 czerwca 2022 r. nadała parkowi nazwę Park Zakrzówek."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_zakrzowek",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa parku odnosi się do nazwy miejscowej Zakrzówek. Nadano ją uchwałą Rady Miasta Krakowa z 29 czerwca 2022 r. parkowi położonemu w Dzielnicy VIII Dębniki.",
+      "en": "The park’s name refers to the place name Zakrzówek. It was given by a resolution of the Kraków City Council of 29 June 2022 to the park located in District VIII Dębniki.",
+      "de": "Der Name des Parks bezieht sich auf den Ortsnamen Zakrzówek. Er wurde dem im Stadtbezirk VIII Dębniki gelegenen Park durch einen Beschluss des Krakauer Stadtrats vom 29. Juni 2022 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XC/2455/22 z dnia 2022-06-29, § 1: Parkowi Miejskiemu stanowiącemu teren położony w dzielnicy VIII Dębniki"
+      },
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Zakrzówek"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Zakrzówek",
+      "precision": "day",
+      "start": "2022-06-29",
+      "end": null,
+      "original_label": "Uchwała nr XC/2455/22 z dnia 2022-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XC/2455/22 z dnia 2022-06-29, § 1: Parkowi Miejskiemu stanowiącemu teren położony w dzielnicy VIII Dębniki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pochodzenia samego toponimu Zakrzówek dowody nie podają."
+   }
+  },
+  {
+   "ref": "landmarks:park_kurdwanow",
+   "decision": "fixed",
+   "reason": "Jedyny dowód (W1) opisuje położenie parku, a nie pochodzenie jego nazwy; etymology.basis zmieniono na name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only; W1 zostaje jako źródło położenia."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_kurdwanow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa parku odnosi się do nazwy miejscowej Kurdwanów; park leży na osiedlu Kurdwanów Nowy.",
+      "en": "The park’s name refers to the place name Kurdwanów; the park lies in the Kurdwanów Nowy housing estate.",
+      "de": "Der Name des Parks bezieht sich auf den Ortsnamen Kurdwanów; der Park liegt in der Wohnsiedlung Kurdwanów Nowy."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Park Kurdwanów – park miejski w Krakowie, znajdujący się w Dzielnicy XI Podgórze Duchackie, na osiedlu Kurdwanów Nowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dowodu nadania nazwy; W1 opisuje tylko lokalizację. Stary opis nie użyty."
+   }
+  },
+  {
+   "ref": "landmarks:park_zaczarowana_dorozka",
+   "decision": "fixed",
+   "reason": "Nazwa urzędowa brzmi Park Zaczarowanej Dorożki; tytuł jest już poprawiony w display_names.json, więc z tekstu usunięto zbędną uwagę o formie nazwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto „w formie…” w PL, EN i DE; sam tytuł poprawia już evidence/geometry/display_names.json."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Nagłówek: 2018."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2018,
+    "reason": "Uchwała z 7 listopada 2018 r. nadała nazwę Park Zaczarowanej Dorożki."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_zaczarowana_dorozka",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa Parku nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”, którego bohater „zaczarowany dorożkarz” Pan Jan Kaczara mieszkał w pobliżu obecnego Parku."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”. Jego bohater, „zaczarowany dorożkarz” Jan Kaczara, mieszkał w pobliżu obecnego parku. Nazwę nadano uchwałą z 2018 r.",
+      "en": "The name refers to Konstanty Ildefons Gałczyński’s poem “Zaczarowana dorożka” (“The Enchanted Cab”). Its hero, the “enchanted cabman” Jan Kaczara, lived near the present park. The name was given by a resolution of 2018.",
+      "de": "Der Name bezieht sich auf Konstanty Ildefons Gałczyńskis Gedicht „Zaczarowana dorożka“ („Die verzauberte Droschke“). Dessen Held, der „verzauberte Droschkenkutscher“ Jan Kaczara, wohnte in der Nähe des heutigen Parks. Der Name wurde durch einen Beschluss von 2018 verliehen."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Nazwa Parku nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka”, którego bohater „zaczarowany dorożkarz” Pan Jan Kaczara mieszkał w pobliżu obecnego Parku."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXV/3013/18 z dnia 2018-11-07, § 1: Nadaje się Parkowi Miejskiemu nazwę Park Zaczarowanej Dorożki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Enchanted Cab",
+     "de": "Verzauberte Droschke"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Zaczarowanej Dorożki",
+      "precision": "day",
+      "start": "2018-11-07",
+      "end": null,
+      "original_label": "2018-11-07",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXV/3013/18 z dnia 2018-11-07, § 1: Nadaje się Parkowi Miejskiemu nazwę Park Zaczarowanej Dorożki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:park_macka_i_doroty",
+   "decision": "fixed",
+   "reason": "W1 to artykuł o parku, a nie biogram patronów, dlatego people[].wiki = null; cytaty o patronach zostają. Nagłówek wskazuje pierwsze nadanie nazwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 2004; w 2023 r. odpadło tylko „im.”."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "people[].wiki = null u obojga; znika też zdjęcie parku jako portret."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2004,
+    "reason": "Uchwała z 30 czerwca 2004 r. nadała parkowi imię Maćka i Doroty; akt z 2023 r. zmienił tylko zapis nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_macka_i_doroty",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maciej Szumowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "redaktor Gazety Krakowskiej",
+        "en": "editor of the Gazeta Krakowska",
+        "de": "Redakteur der Gazeta Krakowska"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "16 października 2010 odsłonięto tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej."
+        }
+       ]
+      },
+      {
+       "name": "Dorota Terakowska",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "redaktorka Gazety Krakowskiej",
+        "en": "editor of the Gazeta Krakowska",
+        "de": "Redakteurin der Gazeta Krakowska"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "16 października 2010 odsłonięto tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B2",
+       "quote": "nadaje się nazwę Park Maćka i Doroty"
+      },
+      {
+       "id": "W1",
+       "quote": "patronami parku są Maciej Szumowski i Dorota Terakowska"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Patronami parku są Maciej Szumowski i Dorota Terakowska, wybitni redaktorzy „Gazety Krakowskiej”. W 2004 r. uchwałą nadano nazwę park im. Maćka i Doroty, a uchwałą z 2023 r. – Park Maćka i Doroty. Dla patronów zasadzono w parku dwa drzewa: jarzębinę dla Doroty i wiąz dla Maćka.",
+      "en": "The park is named after Maciej Szumowski and Dorota Terakowska, distinguished editors of the “Gazeta Krakowska”. A resolution of 2004 gave it the name park im. Maćka i Doroty, and a resolution of 2023 the name Park Maćka i Doroty. Two trees were planted in the park in their honour: a rowan for Dorota and an elm for Maciek.",
+      "de": "Namensgeber des Parks sind Maciej Szumowski und Dorota Terakowska, herausragende Redakteure der „Gazeta Krakowska“. Durch einen Beschluss von 2004 erhielt er den Namen park im. Maćka i Doroty, durch einen Beschluss von 2023 den Namen Park Maćka i Doroty. Für die beiden wurden im Park zwei Bäume gepflanzt: eine Eberesche für Dorota und eine Ulme für Maciek."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Od 2004 nosi imię Maćka i Doroty – patronami parku są Maciej Szumowski i Dorota Terakowska dla których w parku zasadzono dwa drzewa – jarzębinę dla Doroty, wiąz dla Maćka."
+      },
+      {
+       "id": "W1",
+       "quote": "tablicę pamiątkową poświęconą Dorocie Terakowskiej i Maciejowi Szumowskiemu, wybitnym redaktorom Gazety Krakowskiej"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LII/502/04 z dnia 2004-06-30, § 1: 2. Nadaje się nazwę park im. Maćka i Doroty"
+      },
+      {
+       "id": "B2",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy X Swoszowice pomiędzy ul. Wichrową, ul. Borkowską, od południa graniczący z zabudową mieszkaniową usytuowaną przy ul. Jana Kulka i ul. Narvik, zwanemu dalej Parkiem, nadaje się nazwę Park Maćka i Doroty."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "park im. Maćka i Doroty",
+      "precision": "day",
+      "start": "2004-06-30",
+      "end": null,
+      "original_label": "2004-06-30",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LII/502/04 z dnia 2004-06-30, § 1: 2. Nadaje się nazwę park im. Maćka i Doroty"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Maćka i Doroty",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B2",
+       "quote": "z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy X Swoszowice pomiędzy ul. Wichrową, ul. Borkowską, od południa graniczący z zabudową mieszkaniową usytuowaną przy ul. Jana Kulka i ul. Narvik, zwanemu dalej Parkiem, nadaje się nazwę Park Maćka i Doroty."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patroni wg W1 (artykuł o parku, nie biogramy, dlatego wiki = null); daty urodzenia i śmierci nie występują w dowodach."
+   }
+  },
+  {
+   "ref": "landmarks:park_szymborskiej_karmelicka",
+   "decision": "kept",
+   "reason": "Etykieta ma rok 1923 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_rysiewicza",
+   "decision": "fixed",
+   "reason": "DE „unabhängigkeitspolitischer Aktivist” było kalką; poprawiono rolę i tekst.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "DE: „Sozialist und Unabhängigkeitskämpfer” w roli i w tekście."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:adama_rysiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Adam Rysiewicz",
+       "birth": 1918,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "działacz socjalistyczny i niepodległościowy",
+        "en": "socialist and independence activist",
+        "de": "Sozialist und Unabhängigkeitskämpfer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adam Michał Rysiewicz ps. „Teodor”, „Skiba” (ur. 24 lutego 1918 w Wilczyskach-Jeżowie, zm. 24 czerwca 1944 Ryczów) – działacz socjalistyczny i niepodległościowy."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Adama Rysiewicza (1918–1944), działacza socjalistycznego i niepodległościowego.",
+      "en": "The name refers to Adam Rysiewicz (1918–1944), a socialist and independence activist.",
+      "de": "Der Name bezieht sich auf Adam Rysiewicz (1918–1944), einen Sozialisten und Unabhängigkeitskämpfer."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:adolfa_dygasinskiego",
+   "decision": "kept",
+   "reason": "Etykieta ma lata 1839 i 1902 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_gryglewskiego",
+   "decision": "kept",
+   "reason": "Etykieta ma lata 1833 i 1879 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_zelwerowicza",
+   "decision": "kept",
+   "reason": "Etykieta ma lata 1877 i 1955 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:alojzego_horaka",
+   "decision": "fixed",
+   "reason": "Rola PL zawierała słowo „dyplomowany”, którego nie było w EN, DE ani w tekście etymologii; ujednolicono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Rola PL bez „dyplomowany”; EN i DE bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:alojzego_horaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Alojzy Horak",
+       "birth": 1891,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik piechoty Wojska Polskiego, działacz niepodległościowy",
+        "en": "colonel of the Polish Army infantry, independence activist",
+        "de": "Oberst der Infanterie der polnischen Armee, Unabhängigkeitsaktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 10 sierpnia 1891 w Krakowie, zm. 12 lutego 1943 w Lasach Chojnowskich pod Stefanowem) – pułkownik dyplomowany piechoty Wojska Polskiego, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Alojzego Horaka (1891–1943), pułkownika piechoty Wojska Polskiego i działacza niepodległościowego.",
+      "en": "The name refers to Alojzy Horak (1891–1943), an infantry colonel of the Polish Army and independence activist.",
+      "de": "Der Name bezieht sich auf Alojzy Horak (1891–1943), einen Obersten der polnischen Infanterie sowie einen Aktivisten der Unabhängigkeitsbewegung."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:anieli_krzywon",
+   "decision": "fixed",
+   "reason": "W1 w tym samym zdaniu podaje najważniejszy wyróżnik patronki; dodano go do roli, cytatu i tekstu, poprawiono też nazwę dywizji w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Rola i tekst uzupełnione o tytuł Bohatera Związku Radzieckiego (W1)."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:anieli_krzywon",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Aniela Krzywoń",
+       "birth": 1925,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "żołnierka 1 Dywizji Piechoty im. Tadeusza Kościuszki, jedyna Polka odznaczona tytułem Bohatera Związku Radzieckiego",
+        "en": "soldier of the 1st Tadeusz Kościuszko Infantry Division, the only Polish woman awarded the title of Hero of the Soviet Union",
+        "de": "Soldatin der 1. Tadeusz-Kościuszko-Infanteriedivision, einzige mit dem Titel „Held der Sowjetunion“ ausgezeichnete Polin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Anna Aniela Krzywoń (ur. 27 kwietnia 1925 w Puźnikach, zm. 12 października 1943 pod Lenino) – żołnierz 1 Dywizji Piechoty im. Tadeusza Kościuszki, jedyna Polka odznaczona tytułem Bohatera Związku Radzieckiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Anieli Krzywoń (1925–1943), żołnierki 1 Dywizji Piechoty im. Tadeusza Kościuszki, jedynej Polki odznaczonej tytułem Bohatera Związku Radzieckiego.",
+      "en": "The name refers to Aniela Krzywoń (1925–1943), a soldier of the 1st Tadeusz Kościuszko Infantry Division and the only Polish woman awarded the title of Hero of the Soviet Union.",
+      "de": "Der Name bezieht sich auf Aniela Krzywoń (1925–1943), eine Soldatin der 1. Tadeusz-Kościuszko-Infanteriedivision und die einzige Polin, die mit dem Titel „Held der Sowjetunion“ ausgezeichnet wurde."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:armatury",
+   "decision": "fixed",
+   "reason": "DE podawało niemiecki wyraz jako podstawę polskiej nazwy; wprowadzono „armatura” i ujednolicono cudzysłowy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL, EN i DE cytują polskie słowo „armatura”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:armatury",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „armatura”, oznaczającego urządzenia instalacyjne, np. zawory i kurki.",
+      "en": "The name is formed from the noun “armatura” (fittings), meaning installation devices such as valves and taps.",
+      "de": "Der Name ist vom polnischen Substantiv „armatura“ (Armatur) abgeleitet, das Installationsteile wie Ventile und Hähne bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Fittings",
+     "de": "Armaturen"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:armii_krakow",
+   "decision": "fixed",
+   "reason": "Opis armii pochodzi z W1, a etykieta go nie cytowała; dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev; tekst bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:armii_krakow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Armii „Kraków”, związku operacyjnego Wojska Polskiego z 1939 r.",
+      "en": "The name refers to the Kraków Army (Armia “Kraków”), an operational formation of the Polish Army from 1939.",
+      "de": "Der Name bezieht sich auf die Armee „Kraków“, einen Operationsverband der polnischen Armee aus dem Jahr 1939."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Armia „Kraków” – związek operacyjny Wojska Polskiego II RP utworzony 23 marca 1939 roku"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kraków Army",
+     "de": "Armee Krakau"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:astronautow",
+   "decision": "fixed",
+   "reason": "„Grupa astronautów” sugerowała konkretne osoby; tekst mówi teraz o astronautach w ogóle, bez dopisywania „grupy zawodowej”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto „grupę astronautów”; podano słownikowe znaczenie słowa."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE bez „a group of” / „eine Gruppe von”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:astronautow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do astronautów, czyli uczestników lotów kosmicznych.",
+      "en": "The name refers to astronauts, people who take part in space flights.",
+      "de": "Der Name bezieht sich auf Astronauten, also auf Teilnehmer an Raumflügen."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Astronauts",
+     "de": "Astronauten"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:bogucicka",
+   "decision": "fixed",
+   "reason": "Żaden dowód nie umieszcza Bogucic w Krakowie; kategorię zmieniono na „Miejscowość lub region”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category = remote_place; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bogucicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Bogucice.",
+      "en": "The name is derived from the place name Bogucice.",
+      "de": "Der Name ist vom Ortsnamen Bogucice abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Bogucice",
+     "de": "Bogucice"
+    },
+    "events": [],
+    "flags": [
+     "wiki_other_object"
+    ],
+    "note": "Artykuł W dotyczy wsi Bogucice w pow. bocheńskim; nie użyto."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_smialego",
+   "decision": "fixed",
+   "reason": "Dowody nie mówią o dynastii Piastów; usunięto to i podano lata panowania jako króla z W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto dynastię, dodano lata 1076–1079 w PL, EN i DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:boleslawa_smialego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Bolesław II Szczodry",
+       "birth": 1042,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę, a w latach 1076–1079 król Polski",
+        "en": "Duke, and in 1076–1079 King of Poland",
+        "de": "Herzog, 1076–1079 König von Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław II zwany Szczodrym, bądź Śmiałym (ur. ok. 1042, zm. 2 a. 3 kwietnia 1081 a. 1082) – książę w 1058–1076, następnie król Polski w 1076–1079"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Bolesława II Szczodrego, zwanego także Śmiałym (ok. 1042–1081/1082), księcia, a w latach 1076–1079 króla Polski.",
+      "en": "The name refers to Bolesław II the Generous, also called the Bold (c. 1042–1081/1082), duke and, in 1076–1079, King of Poland.",
+      "de": "Der Name bezieht sich auf Bolesław II. den Freigebigen, auch der Kühne genannt (um 1042–1081/1082), Herzog und 1076–1079 König von Polen."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Zgon w W podany w dwóch wersjach (1081 lub 1082), dlatego death null."
+   }
+  },
+  {
+   "ref": "streets:branicka",
+   "decision": "fixed",
+   "reason": "Informacje o Branicach pochodzą z W1, a etykieta go nie cytowała; dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:branicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Branic, dawnej wsi, obecnie części Nowej Huty.",
+      "en": "The name is derived from Branice, a former village, now part of Nowa Huta.",
+      "de": "Der Name ist von Branice abgeleitet, einem ehemaligen Dorf, heute Teil von Nowa Huta."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Branice – część Krakowa wchodząca w skład Dzielnicy XVIII Nowa Huta, dawna wieś"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Branice",
+     "de": "Branice"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bronowicka",
+   "decision": "fixed",
+   "reason": "Hasło monografii istnieje (nagłówek zniekształcony w OCR: „Bronowieka”), ale brak go w dowodach obiektu; do czasu dopisania pozostaje name_only, z dodanym cytatem W1 dla dzielnicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "Audytor ma rację, hasło s04c:corrected:0069 dotyczy tej ulicy, ale nie ma go w evidence obiektu, więc nie można go cytować."
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "Audytor ma rację, hasło s04c:corrected:0069 dotyczy tej ulicy, ale nie ma go w evidence obiektu, więc nie można go cytować."
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "Audytor ma rację, hasło s04c:corrected:0069 dotyczy tej ulicy, ale nie ma go w evidence obiektu, więc nie można go cytować."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": null,
+     "from_ref": "s04c:corrected:0069",
+     "from_id": null,
+     "why": "Hasła nie ma w żadnej partii: „Bronowieka [Bronowicka], ulica”, Łobzów, plik s. 34, druk s. 32, w data/curation/patches/S04-C/r03/corrected_source_heading_index.json. Podaje drogę do Bronowic Wielkich i Małych, nazwę Trakt Pruski w XIX w. i urzędowe nadanie nazwy w 1912 r.; potrzebne do pochodzenia, zdarzeń, poziomu document i nagłówka named 1912."
+    }
+   ],
+   "fixed": {
+    "ref": "streets:bronowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Bronowice, dziś dzielnicy VI Krakowa.",
+      "en": "The name is derived from Bronowice, now District VI of Kraków.",
+      "de": "Der Name ist von Bronowice abgeleitet, heute Stadtbezirk VI von Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Ulica Bronowicka – ulica w Krakowie, w dzielnicy VI Bronowice"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bronowice",
+     "de": "Bronowice"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Hasło monografii o tej ulicy (s. 32, w OCR „Bronowieka”) nie zostało dopasowane; po dopisaniu dowodu opisać na nowo: dawna droga do Bronowic, Trakt Pruski, nazwa z 1912 r."
+   }
+  },
+  {
+   "ref": "streets:christo_botewa",
+   "decision": "fixed",
+   "reason": "W tekście EN zastosowano przyjętą po angielsku transliterację nazwiska z bułgarskiego (Христо Ботев).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „Hristo Botev”; PL i DE bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:christo_botewa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Christo Botew",
+       "birth": 1848,
+       "death": 1876,
+       "wiki": "W1",
+       "role": {
+        "pl": "bułgarski poeta i działacz odrodzenia narodowego",
+        "en": "Bulgarian poet and activist of the national revival",
+        "de": "bulgarischer Dichter und Aktivist der nationalen Wiedergeburt"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 25 grudnia 1847?/6 stycznia 1848 w Kałoferze, zm. 20 maja?/1 czerwca 1876 w górach Starej Płaniny) – bułgarski poeta, przez wielu uznawany za wieszcza narodowego, jeden z czołowych działaczy odrodzenia narodowego Bułgarów"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Christo Botewa (1848–1876), bułgarskiego poety i działacza odrodzenia narodowego.",
+      "en": "The name refers to Hristo Botev (1848–1876), a Bulgarian poet and activist of the national revival.",
+      "de": "Der Name bezieht sich auf Christo Botew (1848–1876), einen bulgarischen Dichter und Aktivisten der nationalen Wiedergeburt."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Data urodzenia w W podana w dwóch kalendarzach (1847/1848); przyjęto 1848."
+   }
+  },
+  {
+   "ref": "streets:ciechocinska",
+   "decision": "fixed",
+   "reason": "Dodano cytat W1 dla położenia miasta i usunięto kalkę „formed from the town”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: „derived from the name of the town of…”; wygładzono też DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ciechocinska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od miejscowości Ciechocinek w województwie kujawsko-pomorskim.",
+      "en": "The name is derived from the name of the town of Ciechocinek in the Kuyavian-Pomeranian Voivodeship.",
+      "de": "Der Name leitet sich von Ciechocinek ab, einer Stadt in der Woiwodschaft Kujawien-Pommern."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Ciechocinek – miasto w Polsce położone w województwie kujawsko-pomorskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Ciechocinek",
+     "de": "Ciechocinek"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:combrowa",
+   "decision": "fixed",
+   "reason": "DE „ein Rückenstück vom Fleisch” było niepoprawne; zastąpiono poprawnym określeniem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „das Rückenstück eines geschlachteten Tieres”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:combrowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „comber”, który oznacza część tuszy zwierzęcej (mięso z grzbietu) albo dawną ludową zabawę zapustną; nie ustalono, o które znaczenie chodzi.",
+      "en": "The name is formed from the noun “comber”, which means either a saddle of meat or a former folk carnival festivity; it has not been established which meaning is intended.",
+      "de": "Der Name ist vom Substantiv „comber“ abgeleitet, das entweder das Rückenstück eines geschlachteten Tieres oder ein früheres volkstümliches Fastnachtsvergnügen bezeichnet; es ist nicht geklärt, welche Bedeutung gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Comber – wywodząca się ze średniowiecza ludowa zabawa zapustna"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "ambiguous_origin"
+    ],
+    "note": "Odczytanie językowe; brak dokumentu o motywacji nazwy."
+   }
+  },
+  {
+   "ref": "streets:cyganska",
+   "decision": "fixed",
+   "reason": "Usunięto niezgodność rodzaju; przymiotnik podano w formie słownikowej we wszystkich językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zamiast mieszać rodzaje, użyto formy podstawowej „cygański, odnoszącego się do…”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:cyganska",
+    "category": "people_group",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „cygański”, odnoszącego się do Cyganów, czyli Romów.",
+      "en": "The name is formed from the adjective “cygański” (relating to the Roma people).",
+      "de": "Der Name ist vom Adjektiv „cygański“ (die Roma betreffend) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Romani",
+     "de": "Roma"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:czarnochowicka",
+   "decision": "fixed",
+   "reason": "Dodano cytat W1 dla położenia wsi, usunięto kalkę „formed from the village” i ujednolicono „wieś” w trzech językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: „derived from the name of the village of…”; PL i DE dostosowane."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czarnochowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy wsi Czarnochowice w gminie Wieliczka.",
+      "en": "The name is derived from the name of the village of Czarnochowice in the Wieliczka commune.",
+      "de": "Der Name leitet sich von Czarnochowice ab, einem Dorf in der Gemeinde Wieliczka."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Czarnochowice – wieś w Polsce położona w województwie małopolskim, w powiecie wielickim, w gminie Wieliczka"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Czarnochowice",
+     "de": "Czarnochowice"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:czarnolaska",
+   "decision": "fixed",
+   "reason": "Dodano cytat W1 dla położenia wsi i usunięto kalkę „formed from the village”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: „derived from the name of the village of…”; wygładzono też DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czarnolaska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wsi Czarnolas w powiecie zwoleńskim (województwo mazowieckie).",
+      "en": "The name is derived from the name of the village of Czarnolas in Zwoleń County (Masovian Voivodeship).",
+      "de": "Der Name leitet sich von Czarnolas ab, einem Dorf im Kreis Zwoleń (Woiwodschaft Masowien)."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Czarnolas – wieś w Polsce położona w województwie mazowieckim, w powiecie zwoleńskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Czarnolas",
+     "de": "Czarnolas"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:czerwonego_pradnika",
+   "decision": "fixed",
+   "reason": "Dodano cytat W1 i usunięto kalki „urban unit” oraz „städtische Einheit”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN „planning units”, DE „städtebauliche Einheit”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czerwonego_pradnika",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od dawnej podkrakowskiej wsi Prądnik Czerwony, obecnie jednostki urbanistycznej w Krakowie.",
+      "en": "The name is derived from Prądnik Czerwony, a former village near Kraków and now one of the city’s planning units.",
+      "de": "Der Name leitet sich von Prądnik Czerwony ab, einem früheren Dorf bei Krakau, das heute eine städtebauliche Einheit der Stadt bildet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Prądnik Czerwony",
+     "de": "Prądnik Czerwony"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:czeslawa_tanskiego",
+   "decision": "kept",
+   "reason": "Etykieta ma lata 1862 i 1942 bez znacznika przybliżenia; błąd leżał w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” pochodzi ze wzorca w projekcji (miesiąc zakończony na „ca”), naprawionego w kodzie; etykieta ma właściwe lata."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:danalowka",
+   "decision": "kept",
+   "reason": "Brak dowodów; pochodzenie pozostaje nieustalone, a tematu „Miejsce w Krakowie” kod już nie pokazuje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:do_luboni",
+   "decision": "kept",
+   "reason": "Brak dowodów; pochodzenie pozostaje nieustalone, a tematu „Miejsce w Krakowie” kod już nie pokazuje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:droznicka",
+   "decision": "fixed",
+   "reason": "Przy nieustalonym pochodzeniu nie można twierdzić, że nazwa nikogo nie upamiętnia; patronage = unknown/none.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = unknown. Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:droznicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "etymology_unknown"
+    ],
+    "note": "Brak dowodu pochodzenia nazwy; stary opis niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:drozyska",
+   "decision": "fixed",
+   "reason": "Przy nieustalonym pochodzeniu nie można twierdzić, że nazwa nikogo nie upamiętnia (W1 dotyczy tylko Pleszowa); patronage = unknown/none.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = unknown. Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:drozyska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "etymology_unknown"
+    ],
+    "note": "Brak dowodu pochodzenia nazwy; stary opis niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:dziekanowicka",
+   "decision": "fixed",
+   "reason": "Żaden dowód nie umieszcza Dziekanowic w Krakowie; kategorię zmieniono na „Miejscowość lub region”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category = remote_place; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dziekanowicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy „Dziekanowice” (zapewne miejscowości).",
+      "en": "The name is derived from the name “Dziekanowice” (probably a settlement).",
+      "de": "Der Name ist vom Namen „Dziekanowice“ (vermutlich einer Ortschaft) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Dziekanowice",
+     "de": "Dziekanowice"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:debnicki",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 podaje dzieje nazwy; opis i zdarzenia oparto na nim, a informację o dawnej wsi na W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano name_changed 1912 i object_created; nagłówek 1912."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst podaje rok 1912, włączenie Dębnik i nieoficjalność nazwy Plac Dębnicki."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Źródłem jest hasło M1 „Rynek Dębnicki” (s. 141) i W1; odsyłacz X1 usunięto."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. nieoficjalną nazwę Plac Dębnicki zmieniono na Rynek Dębnicki."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:debnicki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Dębnik, dawnej wsi, której plac był głównym placem. Ukształtował się pod koniec XIX lub na początku XX w. i pierwotnie nazywano go nieoficjalnie Placem Dębnickim. Nazwę zmieniono na Rynek Dębnicki w 1912 r., po włączeniu Dębnik do Krakowa.",
+      "en": "The name comes from Dębniki, a former village whose main square this was. The square took shape at the end of the 19th or the beginning of the 20th century and was at first unofficially called Plac Dębnicki. The name was changed to Rynek Dębnicki in 1912, after Dębniki had been incorporated into Kraków.",
+      "de": "Der Name leitet sich von Dębniki ab, einem ehemaligen Dorf, dessen Hauptplatz dies war. Der Platz entstand Ende des 19. oder Anfang des 20. Jahrhunderts und wurde zunächst inoffiziell Plac Dębnicki genannt. 1912, nach der Eingemeindung von Dębniki nach Krakau, wurde der Name in Rynek Dębnicki geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był nieoficjalnie Placem Dębnickim; nazwę tę zmieniono na Rynek Dębnicki w r. 1912 (DRK 1912), po włączeniu Dębnik do Krakowa."
+      },
+      {
+       "id": "M1",
+       "quote": "Ukształtował się pod koniec XIX lub na początku XX w."
+      },
+      {
+       "id": "W1",
+       "quote": "Rynek Dębnicki – główny plac dawnej wsi Dębniki stanowiącej obecnie część Krakowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Rynek Dębnicki",
+      "precision": "range",
+      "start": 1890,
+      "end": 1910,
+      "original_label": "pod koniec XIX lub na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ukształtował się pod koniec XIX lub na początku XX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Dębnicki",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912 (DRK 1912)",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywany był nieoficjalnie Placem Dębnickim; nazwę tę zmieniono na Rynek Dębnicki w r. 1912 (DRK 1912), po włączeniu Dębnik do Krakowa."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nieoficjalna nazwa Plac Dębnicki nie ma w dowodach daty, więc jest tylko w tekście."
+   }
+  },
+  {
+   "ref": "streets:estakada_generala_tadeusza_rozwadowskiego",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała z 2001 r. nadaje imię gen. Tadeusza Rozwadowskiego; poziom zmieniono na document, dodano zdarzenie i opis nadania.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2001,
+    "reason": "Uchwała z 28 grudnia 2001 r. nadała estakadzie imię gen. Tadeusza Rozwadowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:estakada_generala_tadeusza_rozwadowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Rozwadowski",
+       "birth": 1866,
+       "death": 1928,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski wojskowy, generał broni Wojska Polskiego",
+        "en": "Polish military officer, general (generał broni) of the Polish Army",
+        "de": "polnischer Offizier, General (generał broni) der Polnischen Armee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Samuel Szymon Jordan Rozwadowski (ur. 19 maja lub 20 maja 1866 w Babinie, zm. 18 października 1928 w Warszawie) – polski wojskowy, Feldmarschalleutnant cesarskiej i królewskiej Armii, generał broni Wojska Polskiego,"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/903/01 z dnia 2001-12-28, § 1: 1. Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Tadeusza Rozwadowskiego (1866–1928), generała broni Wojska Polskiego. Nadano ją w 2001 r. budowanej wówczas estakadzie w ciągu ulic Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada.",
+      "en": "The name refers to Tadeusz Rozwadowski (1866–1928), a general (generał broni) of the Polish Army. It was given in 2001 to the flyover then under construction along ulica Opolska and ulica Lublańska, running over Aleja 29 Listopada.",
+      "de": "Der Name bezieht sich auf Tadeusz Rozwadowski (1866–1928), einen General (generał broni) der Polnischen Armee. Er wurde 2001 der damals im Bau befindlichen Hochstraße im Zuge der ulica Opolska und der ulica Lublańska verliehen, die über die Aleja 29 Listopada führt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/903/01 z dnia 2001-12-28, § 1: 1. Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Estakada gen. Tadeusza Rozwadowskiego",
+      "precision": "day",
+      "start": "2001-12-28",
+      "end": null,
+      "original_label": "2001-12-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVI/903/01 z dnia 2001-12-28, § 1: 1. Nadaje się imię gen. Tadeusza Rozwadowskiego - realizowanej w Dzielnicy III estakadzie w ciągu komunikacyjnym ul. Opolskiej i Lublańskiej, biegnącej nad al. 29 Listopada."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:estakada_obroncow_lwowa",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała z 2002 r. nadaje estakadzie imię Obrońców Lwowa, czyli wprost wskazuje upamiętnioną grupę; poziom document, dodano zdarzenie i opis nadania.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "Uchwała z 26 czerwca 2002 r. nadała estakadzie imię Obrońców Lwowa."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:estakada_obroncow_lwowa",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Lwowa. Nadano ją w 2002 r. projektowanej wówczas estakadzie nad ul. Wielicką, która miała połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich.",
+      "en": "The name refers to the defenders of Lwów. It was given in 2002 to the flyover then planned over ulica Wielicka, intended to link Aleja Powstańców Śląskich with ulica Powstańców Wielkopolskich.",
+      "de": "Der Name bezieht sich auf die Verteidiger von Lwów. Er wurde 2002 der damals geplanten Hochstraße über der ulica Wielicka verliehen, die die Aleja Powstańców Śląskich mit der ulica Powstańców Wielkopolskich verbinden sollte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Lwów",
+     "de": "Verteidiger von Lwów"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Estakada Obrońców Lwowa",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:estakada_im_jacka_kaczmarskiego",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała z 2007 r. nadaje imię Jacka Kaczmarskiego; poziom zmieniono na document, dodano zdarzenie i opis nadania.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "B1 cytowane jako dowód patrona i nadania; oba pola basis = document."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Dodano act_adopted 2007-10-24 i nagłówek 2007."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Tekst w trzech językach opisuje nadanie nazwy."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2007,
+    "reason": "Uchwała z 24 października 2007 r. nadała estakadzie imię Jacka Kaczmarskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:estakada_im_jacka_kaczmarskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Kaczmarski",
+       "birth": 1957,
+       "death": 2004,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski bard, poeta, prozaik i kompozytor",
+        "en": "Polish bard, poet, prose writer and composer",
+        "de": "polnischer Liedermacher, Dichter, Prosaiker und Komponist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jacek Marcin Kaczmarski (ur. 22 marca 1957 w Warszawie, zm. 10 kwietnia 2004 w Gdańsku) – polski bard, poeta, prozaik, kompozytor, i piosenkarz."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXIV/303/07 z dnia 2007-10-24, § 1: Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Jacka Kaczmarskiego (1957–2004), polskiego barda, poety i kompozytora. Nadano ją w 2007 r. projektowanej wówczas estakadzie w ciągu al. Powstańców Wielkopolskich i ul. Nowohuckiej.",
+      "en": "The name refers to Jacek Kaczmarski (1957–2004), a Polish bard, poet and composer. It was given in 2007 to the flyover then planned along Aleja Powstańców Wielkopolskich and ulica Nowohucka.",
+      "de": "Der Name bezieht sich auf Jacek Kaczmarski (1957–2004), einen polnischen Liedermacher, Dichter und Komponisten. Er wurde 2007 der damals geplanten Hochstraße im Zuge der Aleja Powstańców Wielkopolskich und der ulica Nowohucka verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXIV/303/07 z dnia 2007-10-24, § 1: Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Estakada im. Jacka Kaczmarskiego",
+      "precision": "day",
+      "start": "2007-10-24",
+      "end": null,
+      "original_label": "2007-10-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXIV/303/07 z dnia 2007-10-24, § 1: Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:estreicherow",
+   "decision": "fixed",
+   "reason": "Opis rodziny pochodzi z W1, a etykieta go nie cytowała; dodano cytat i usunięto powtórzenia oraz kalkę „mit Bezug zu”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodane do etymology.ev."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:estreicherow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Estreicherów, rodziny naukowców i humanistów związanej z Krakowem.",
+      "en": "The name refers to the Estreichers, a family of scholars and humanists associated with Kraków.",
+      "de": "Der Name bezieht sich auf die Estreichers, eine mit Krakau verbundene Familie von Gelehrten und Humanisten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Estreicherowie – rodzina naukowców i humanistów osiadła od 1781 w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:gminna",
+   "decision": "fixed",
+   "reason": "DE odnosiło do gminy samą nazwę ulicy, a nie znaczenie przymiotnika; poprawiono i ujednolicono cudzysłowy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE objaśnia tylko przymiotnik „gminny”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:gminna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „gminny”, odnoszącego się do gminy.",
+      "en": "The name is formed from the adjective “gminny” (communal), relating to the gmina (commune).",
+      "de": "Der Name ist vom Adjektiv „gminny“ (gemeindlich, die Gmina, also die Gemeinde, betreffend) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Communal",
+     "de": "Gemeindlich"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:golikowka",
+   "decision": "kept",
+   "reason": "Brak dowodów; pochodzenie pozostaje nieustalone, a tematu „Miejsce w Krakowie” kod już nie pokazuje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:golaska",
+   "decision": "kept",
+   "reason": "W1 nie mówi o pochodzeniu nazwy; pozostaje nieustalone, a tematu „Miejsce w Krakowie” kod już nie pokazuje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Kategorię przy nieustalonym pochodzeniu ukrywa już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

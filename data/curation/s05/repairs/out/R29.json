@@ -1,0 +1,2572 @@
+{
+ "pack": "R29",
+ "items": [
+  {
+   "ref": "streets:grebalowska",
+   "decision": "fixed",
+   "reason": "Opis podaje fakt z W1 (dawna wieś, osiedle), a etymology.ev było puste; dodano cytat i wygładzono EN.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:grebalowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Grębałów, dawnej wsi, obecnie osiedla w Krakowie.",
+      "en": "The name is formed from the name of Grębałów, a former village, now a housing estate in Kraków.",
+      "de": "Der Name ist vom Ortsnamen Grębałów abgeleitet, einem ehemaligen Dorf, heute eine Wohnsiedlung in Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Grębałów – obszar Krakowa wchodzący w skład Dzielnicy XVII Wzgórza Krzesławickie. Dawna wieś, obecnie osiedle mieszkaniowe."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grębałów",
+     "de": "Grębałów"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:gorka_narodowa",
+   "decision": "fixed",
+   "reason": "Położenie osiedla pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:gorka_narodowa",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy osiedla Górka Narodowa, położonego na północnym skraju Krakowa.",
+      "en": "The name is formed from the name of the Górka Narodowa estate, located on the northern edge of Kraków.",
+      "de": "Der Name ist vom Namen der Siedlung Górka Narodowa abgeleitet, die am nördlichen Stadtrand Krakaus liegt."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Górka Narodowa – osiedle znajdujące się na północnym skraju Krakowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Górka Narodowa",
+     "de": "Górka Narodowa"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:glogowska",
+   "decision": "fixed",
+   "reason": "Wzmianka o mieście na Dolnym Śląsku pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:glogowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowości Głogów; nie ustalono, czy chodzi o miasto na Dolnym Śląsku.",
+      "en": "The name is formed from the place name Głogów; it has not been established whether the town in Lower Silesia is meant.",
+      "de": "Der Name ist vom Ortsnamen Głogów abgeleitet; es ist nicht geklärt, ob die Stadt in Niederschlesien gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "miasto w zachodniej Polsce, w województwie dolnośląskim, położone na Dolnym Śląsku"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Głogów",
+     "de": "Głogów"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Brak dokumentu; W2 wymienia także wieś Głogów w woj. mazowieckim."
+   }
+  },
+  {
+   "ref": "streets:glowny",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 dotyczy tego placu i wyjaśnia, skąd i kiedy przymiotnik „Główny”; przepisano opis i dodano zdarzenia, a DE używa teraz „bezeichnet”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „Der Name bezeichnet den Hauptmarktplatz der Stadt.”"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1900,
+    "reason": "M1: „Rynkiem Głównym” plac stał się pod koniec XIX w., po raz pierwszy w źródle z 1900 r.; daty urzędowego nadania brak, a wcześniej nosił inną nazwę (sam Rynek)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:glowny",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa oznacza główny rynek miasta. Plac wytyczono podczas lokacji Krakowa w 1257 r.; w źródłach występuje od 1300 r., najpierw po niemiecku („an dem ringe”), później po łacinie. Aż do końca XIX w. nazywano go po prostu Rynkiem. Rynkiem Głównym stał się, gdy trzeba go było wyraźnie odróżnić od sąsiednich rynków, leżących wcześniej w odrębnych jednostkach administracyjnych; nazwa ta pojawia się po raz pierwszy w 1900 r. Poszczególne części placu miały dawniej własne nazwy, m.in. targ solny, węglowy i kurzy.",
+      "en": "The name means the main market square of the city. The square was laid out when Kraków received its town charter in 1257; it appears in the sources from 1300, first in German (“an dem ringe”) and later in Latin. Until the end of the 19th century it was simply called Rynek (Market Square). It became Rynek Główny (Main Market Square) when it had to be clearly distinguished from neighbouring market squares that had previously belonged to separate administrative units; this name first appears in 1900. Individual parts of the square once had names of their own, including the salt, coal and poultry markets.",
+      "de": "Der Name bezeichnet den Hauptmarktplatz der Stadt. Der Platz wurde 1257 bei der Lokation Krakaus angelegt; in den Quellen erscheint er seit 1300, zuerst auf Deutsch („an dem ringe“), später auf Latein. Bis zum Ende des 19. Jahrhunderts hieß er einfach Rynek (Marktplatz). Zum Rynek Główny (Hauptmarkt) wurde er, als man ihn deutlich von benachbarten Marktplätzen unterscheiden musste, die zuvor zu eigenen Verwaltungseinheiten gehört hatten; dieser Name erscheint erstmals 1900. Einzelne Teile des Platzes trugen früher eigene Namen, darunter Salz-, Kohlen- und Hühnermarkt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Rynkiem Głównyrn stał się wtedy (po raz pierwszy w W 1900), gdy zaszła potrzeba wyraźnego odróżnienia go od innych, sąsiednich rynków"
+      },
+      {
+       "id": "M1",
+       "quote": "Aż do końca XIX w. nazywano go tylko Rynkiem."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Main Market",
+     "de": "Hauptmarkt"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Rynek Główny",
+      "precision": "year",
+      "start": 1257,
+      "end": null,
+      "original_label": "w r. 1257",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczony podczas lokacji miasta w r. 1257"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "an dem ringe",
+      "precision": "year",
+      "start": 1300,
+      "end": null,
+      "original_label": "1300",
+      "ev": {
+       "id": "M1",
+       "quote": "po niemiecku (Den hof an dem ringe 1300 RmK I, 5"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "In Circulo",
+      "precision": "year",
+      "start": 1314,
+      "end": null,
+      "original_label": "1314",
+      "ev": {
+       "id": "M1",
+       "quote": "nieco później po łacinie (In Circulo 1314 RmK I, 303)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rynek Główny",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "po raz pierwszy w W 1900",
+      "ev": {
+       "id": "M1",
+       "quote": "Rynkiem Głównyrn stał się wtedy (po raz pierwszy w W 1900)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 („Główny, plac”) dotyczy dzisiejszego placu Matejki, nie użyto. Nazwa z przymiotnikiem „Główny” dopiero od końca XIX w.; wcześniej sam „Rynek”."
+   }
+  },
+  {
+   "ref": "streets:halki",
+   "decision": "fixed",
+   "reason": "Informacja o operze pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:halki",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Halki, tytułowej bohaterki polskiej opery narodowej Stanisława Moniuszki.",
+      "en": "The name refers to Halka, the title heroine of the Polish national opera by Stanisław Moniuszko.",
+      "de": "Der Name bezieht sich auf Halka, die Titelheldin der polnischen Nationaloper von Stanisław Moniuszko."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Halka – polska opera narodowa z muzyką Stanisława Moniuszki do libretta Włodzimierza Wolskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:jakuba_bojki",
+   "decision": "fixed",
+   "reason": "„Ludowy” oznacza tu ruch chłopski, co potwierdza W1 („pionierów ruchu ludowego”); poprawiono role EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "role EN i DE uzgodnione z opisem"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jakuba_bojki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Jakub Bojko",
+       "birth": 1857,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji",
+        "en": "Polish peasant-movement activist, journalist and writer, one of the pioneers of the movement in Galicia",
+        "de": "polnischer Aktivist der Bauernbewegung, Publizist und Schriftsteller, einer der Pioniere dieser Bewegung in Galizien"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jakub Bojko (ur. 7 lipca 1857 w Gręboszowie, zm. 7 kwietnia 1943 tamże) – polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Jakuba Bojki (1857–1943), polskiego działacza ludowego, publicysty i pisarza.",
+      "en": "The name refers to Jakub Bojko (1857–1943), a Polish peasant-movement activist, journalist and writer.",
+      "de": "Der Name bezieht sich auf Jakub Bojko (1857–1943), einen polnischen Aktivisten der Bauernbewegung, Publizisten und Schriftsteller."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:jana_strozeckiego",
+   "decision": "fixed",
+   "reason": "Usunięto kalkę „unabhängigkeitspolitisch” w opisie i roli DE; nazwisko na karcie uzgodniono z opisem (wariant z W1).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „Aktivist der polnischen Unabhängigkeitsbewegung”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_strozeckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Jan Stróżecki",
+       "birth": 1869,
+       "death": 1918,
+       "wiki": "W1",
+       "role": {
+        "pl": "działacz socjalistyczny i niepodległościowy",
+        "en": "socialist and independence activist",
+        "de": "Sozialist und Aktivist der polnischen Unabhängigkeitsbewegung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 21 czerwca 1869 w Chmielniku, zm. 3 sierpnia 1918 w Privas) – działacz socjalistyczny i niepodległościowy, pierwszy redaktor pisma PPS „Robotnik”."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Jana Stróżeckiego (1869–1918), działacza socjalistycznego i niepodległościowego.",
+      "en": "The name refers to Jan Stróżecki (1869–1918), a socialist and independence activist.",
+      "de": "Der Name bezieht sich auf Jan Stróżecki (1869–1918), einen Sozialisten und Aktivisten der polnischen Unabhängigkeitsbewegung."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "W1 podaje obie formy nazwiska: „Strożecki a. Stróżecki”; użyto formy z nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:jana_woronicza",
+   "decision": "fixed",
+   "reason": "W1 podaje godności biskupa krakowskiego i arcybiskupa warszawskiego, prymasa; uzupełniono opis, rolę i cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano godności kościelne z cytatem W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_woronicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Jan Paweł Woronicz",
+       "birth": 1757,
+       "death": 1829,
+       "wiki": "W1",
+       "role": {
+        "pl": "duchowny rzymskokatolicki, kaznodzieja i poeta, biskup krakowski, arcybiskup warszawski i prymas Królestwa Polskiego",
+        "en": "Roman Catholic clergyman, preacher and poet, Bishop of Kraków, Archbishop of Warsaw and Primate of the Kingdom of Poland",
+        "de": "römisch-katholischer Geistlicher, Prediger und Dichter, Bischof von Krakau, Erzbischof von Warschau und Primas des Königreichs Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 28 czerwca 1757 w Tajkurach lub Brodowie pod Ostrogiem, zm. 6/7 grudnia 1829 w Wiedniu) – polski duchowny rzymskokatolicki, kaznodzieja, jezuita do 1772, poeta, mówca"
+        },
+        {
+         "id": "W1",
+         "quote": "biskup diecezjalny krakowski w latach 1816–1829, arcybiskup metropolita warszawski i prymas Królestwa Polskiego w latach 1828–1829"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Jana Pawła Woronicza (1757–1829), polskiego duchownego rzymskokatolickiego, kaznodziei i poety, biskupa krakowskiego, a następnie arcybiskupa warszawskiego i prymasa Królestwa Polskiego.",
+      "en": "The name refers to Jan Paweł Woronicz (1757–1829), a Polish Roman Catholic clergyman, preacher and poet, Bishop of Kraków and later Archbishop of Warsaw and Primate of the Kingdom of Poland.",
+      "de": "Der Name bezieht sich auf Jan Paweł Woronicz (1757–1829), einen polnischen römisch-katholischen Geistlichen, Prediger und Dichter, der Bischof von Krakau und später Erzbischof von Warschau und Primas des Königreichs Polen war."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:jana_i_jedrzeja_sniadeckich",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano tylko decyzję o nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1909,
+    "reason": "M1: „nazwę nadano jej w r. 1909”; późniejsze dodanie imion nie jest nowym nadaniem."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:janiny_porazinskiej",
+   "decision": "fixed",
+   "reason": "W1 podkreśla twórczość dla dzieci; uzupełniono opis, rolę i cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano literaturę dziecięcą z cytatem W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:janiny_porazinskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Janina Porazińska",
+       "birth": 1882,
+       "death": 1971,
+       "wiki": "W1",
+       "role": {
+        "pl": "prozaiczka, autorka utworów dla dzieci, redaktorka i tłumaczka",
+        "en": "prose writer and children’s author, editor and translator",
+        "de": "Prosaschriftstellerin und Kinderbuchautorin, Redakteurin und Übersetzerin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 29 września 1882 w Lublinie, zm. 2 listopada 1971 w Warszawie) – polska prozaiczka, redaktorka, tłumaczka literatury skandynawskiej i literatury szwedzkojęzycznej."
+        },
+        {
+         "id": "W1",
+         "quote": "Swoją twórczość szczególnie poświęciła literaturze dziecięcej."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Janiny Porazińskiej (1882–1971), polskiej prozaiczki piszącej szczególnie dla dzieci, redaktorki i tłumaczki literatury skandynawskiej.",
+      "en": "The name refers to Janina Porazińska (1882–1971), a Polish prose writer known especially for her children’s literature, an editor, and a translator of Scandinavian literature.",
+      "de": "Der Name bezieht sich auf Janina Porazińska (1882–1971), eine polnische Prosaschriftstellerin, die vor allem für Kinder schrieb, Redakteurin und Übersetzerin skandinavischer Literatur."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:janusza_meissnera",
+   "decision": "fixed",
+   "reason": "W1 i W2 wymieniają służbę lotniczą; uzupełniono opis, rolę i cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano „kapitan pilot Wojska Polskiego” z cytatem W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:janusza_meissnera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Janusz Meissner",
+       "birth": 1901,
+       "death": 1978,
+       "wiki": "W1",
+       "role": {
+        "pl": "pisarz i dziennikarz, kapitan pilot Wojska Polskiego",
+        "en": "writer and journalist, captain and pilot in the Polish Army",
+        "de": "Schriftsteller und Journalist, Hauptmann und Pilot der Polnischen Armee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 21 stycznia 1901 w Warszawie, zm. 28 lutego 1978 w Krakowie) – polski pisarz, dziennikarz, działacz niepodległościowy, kapitan pilot Wojska Polskiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Janusza Meissnera (1901–1978), polskiego pisarza i dziennikarza, kapitana pilota Wojska Polskiego.",
+      "en": "The name refers to Janusz Meissner (1901–1978), a Polish writer and journalist, and a captain and pilot in the Polish Army.",
+      "de": "Der Name bezieht sich auf Janusz Meissner (1901–1978), einen polnischen Schriftsteller und Journalisten, Hauptmann und Piloten der Polnischen Armee."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Nadanie nazwy nieudokumentowane w dowodach; wzmianka W o ulicy nie dowodzi nadania."
+   }
+  },
+  {
+   "ref": "streets:jaroslawska",
+   "decision": "fixed",
+   "reason": "EN tworzyło nazwę od miasta zamiast od jego nazwy; poprawiono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “formed from the name of the town of Jarosław”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jaroslawska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od miasta Jarosław.",
+      "en": "The name is formed from the name of the town of Jarosław.",
+      "de": "Der Name ist von der Stadt Jarosław abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Jarosław",
+     "de": "Jarosław"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:jasielska",
+   "decision": "fixed",
+   "reason": "EN tworzyło nazwę od miasta zamiast od jego nazwy; poprawiono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “formed from the name of the town of Jasło”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jasielska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od miasta Jasło.",
+      "en": "The name is formed from the name of the town of Jasło.",
+      "de": "Der Name ist von der Stadt Jasło abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Jasło",
+     "de": "Jasło"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:kaktusowa",
+   "decision": "fixed",
+   "reason": "DE cytowało niemieckie słowo „Kaktus” jako podstawę polskiej nazwy; podano polskie z tłumaczeniem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: polski rzeczownik „kaktus” i jego znaczenie"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kaktusowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „kaktus” (roślina sukulentowa).",
+      "en": "The name is derived from the noun “kaktus” (cactus, a succulent plant).",
+      "de": "Der Name ist vom Substantiv „kaktus“ (Kaktus, eine sukkulente Pflanze) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Cactus",
+     "de": "Kaktus"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:klasztorna",
+   "decision": "fixed",
+   "reason": "Nazwa pochodzi od przymiotnika i nie wskazuje żadnego patrona, nawet pośredniego; kind zmieniono na none.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind: none"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:klasztorna",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „klasztorna” (związana z klasztorem).",
+      "en": "The name derives from the adjective “klasztorna” (related to a monastery).",
+      "de": "Der Name leitet sich vom Adjektiv „klasztorna“ ab (zum Kloster gehörig)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Monastic",
+     "de": "Klösterlich"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa od przymiotnika „klasztorna”, bez osoby. Wzmianki o opactwie i o 1222 r. z W2 dotyczą miejsca, nie nazewnictwa ulicy; pominięte."
+   }
+  },
+  {
+   "ref": "streets:klemensa_janickiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: rok śmierci z flagą circa_life_dates, zastrzeżenie w opisie i dosłowny cytat; brak „ok.” na karcie wynika z wzorca w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "wzorzec ca() w release_projection.py nadal nie obejmuje „prawdopodobnie w 1543” (przyimek przed rokiem)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:kleparski",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 dotyczy tego placu: przepisano opis (Kleparz, dawne nazwy, podział rynku, 1880) i dodano zdarzenia.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1880,
+    "reason": "M1: „obecna nazwa funkcjonuje oficjalnie od r 1880”, wcześniej Targ Koński."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kleparski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Kleparza, miasta lokowanego w 1366 r. przez Kazimierza Wielkiego; był to jego rynek, obejmujący też teren dzisiejszego placu Matejki. W źródłach wymieniono go po raz pierwszy na początku XV w. (1405). Na początku XIX w. nosił nazwę Targu Końskiego, a jego zachodnią stronę nazywano ul. Piwną, zapewne dlatego, że Kleparz słynął z browarów. W drugiej połowie XIX w. nowe budynki podzieliły go na plac Matejki i Rynek Kleparski. Obecna nazwa funkcjonuje oficjalnie od 1880 r.",
+      "en": "The name comes from Kleparz, a town founded in 1366 by Casimir the Great; this was its market square, which also took in the area of today’s plac Matejki. It is first mentioned in the sources in the early 15th century (1405). In the early 19th century it was called Targ Koński (Horse Market), and its western side was known as ulica Piwna (Beer Street), probably because Kleparz was known for its breweries. In the second half of the 19th century new buildings divided it into plac Matejki and Rynek Kleparski. The present name has been in official use since 1880.",
+      "de": "Der Name geht auf Kleparz zurück, eine 1366 von Kasimir dem Großen gegründete Stadt; dies war ihr Marktplatz, der auch das Gelände des heutigen plac Matejki umfasste. In den Quellen wird er erstmals Anfang des 15. Jahrhunderts (1405) erwähnt. Anfang des 19. Jahrhunderts hieß er Targ Koński (Pferdemarkt), und seine Westseite nannte man ulica Piwna (Bierstraße), wohl weil Kleparz für seine Brauereien bekannt war. In der zweiten Hälfte des 19. Jahrhunderts teilten neue Gebäude ihn in den plac Matejki und den Rynek Kleparski. Der heutige Name ist seit 1880 offiziell in Gebrauch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ukształtował się rynek lokowanego w 1366 r. przez Kazimierza Wielkiego miasta"
+      },
+      {
+       "id": "M1",
+       "quote": "Rynek (którego obecna nazwa funkcjonuje oficjalnie od r 1880) wymieniony jest w źródłach po raz pierwszy na początku XV w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kleparz",
+     "de": "Kleparz"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Circulus",
+      "precision": "year",
+      "start": 1405,
+      "end": null,
+      "original_label": "1405",
+      "ev": {
+       "id": "M1",
+       "quote": "Domum ligneam ... sitam in acie Circuli ... eundo de Cracovia ad ecclesiam s. Floriani (1405)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Targ Koński (Pferdemarkt)",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "Jeszcze na początku XIX w. nosił nazwę Targu końskiego (Pferdemarkt W 1807)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rynek Kleparski",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "od r 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Rynek (którego obecna nazwa funkcjonuje oficjalnie od r 1880)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Ul. Piwna to nazwa zachodniej strony placu (na początku XIX w.), dlatego jest tylko w opisie, nie w zdarzeniach. Daty 1366 (lokacja miasta) nie podano jako powstania placu."
+   }
+  },
+  {
+   "ref": "streets:konopna",
+   "decision": "fixed",
+   "reason": "DE pomijało informację o roślinie włóknistej; uzupełniono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „zum Hanf, einer Faserpflanze, gehörig”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:konopna",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „konopna” (związana z konopiami, rośliną włóknistą).",
+      "en": "The name derives from the adjective “konopna” (hempen), related to hemp, a fibre plant.",
+      "de": "Der Name leitet sich vom Adjektiv „konopna“ ab (zum Hanf, einer Faserpflanze, gehörig)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Hemp",
+     "de": "Hanf"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Uprawa z hasła nieweryfikowana, pominięta."
+   }
+  },
+  {
+   "ref": "streets:konrada_wallenroda",
+   "decision": "fixed",
+   "reason": "W1 wskazuje realną osobę o podobnym nazwisku, a zastrzeżenia nie było w opisie; dodano je w trzech językach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano „najprawdopodobniej” i zdanie o wielkim mistrzu z cytatem W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:konrada_wallenroda",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Konrada Wallenroda, tytułowej postaci powieści poetyckiej Adama Mickiewicza. Podobnie nazywał się wielki mistrz zakonu krzyżackiego Konrad von Wallenrode.",
+      "en": "The name most probably refers to Konrad Wallenrod, the title character of a narrative poem by Adam Mickiewicz. A Grand Master of the Teutonic Order, Konrad von Wallenrode, bore a similar name.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Konrad Wallenrod, die Titelfigur einer Verserzählung von Adam Mickiewicz. Einen ähnlichen Namen trug der Hochmeister des Deutschen Ordens Konrad von Wallenrode."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Konrad Wallenrod – powieść poetycka Adama Mickiewicza."
+      },
+      {
+       "id": "W1",
+       "quote": "Konrad IV von Wallenrode – wielki mistrz zakonu krzyżackiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Strona ujednoznaczniająca W1: obok utworu Mickiewicza jest też historyczny wielki mistrz zakonu krzyżackiego o podobnym imieniu i nazwisku; biogram pominięty."
+   }
+  },
+  {
+   "ref": "streets:koszutki",
+   "decision": "kept",
+   "reason": "Pochodzenie pozostaje nieustalone; temat „Miejsce w Krakowie” przy takich nazwach ukrywa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "kategoria local_place nie jest pokazywana przy pochodzeniu nieustalonym"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:krowoderskich_zuchow",
+   "decision": "kept",
+   "reason": "Uwaga słuszna, ale jedyny dowód na wodewil „Krowoderskie zuchy” to hasło „Gzymsików” (D021), którego nie ma w dowodach tej encji; obecny opis nie zawiera błędu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "potrzebny M1 encji streets:gzymsikow z D021"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": "D021",
+     "from_ref": "streets:gzymsikow",
+     "from_id": "M1",
+     "why": "Poświadcza „Krowoderskie zuchy” jako tytuł popularnego w Krakowie wodewilu Stefana Turskiego z 1910 r. Po dopisaniu: zdanie o wodewilu z zastrzeżeniem, że związku z nazwą ulicy nie potwierdza żaden dokument; basis bez zmian (name_only)."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksawerego_pruszynskiego",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiecia_jozefa",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: hasło s04c:corrected:0374 wskazuje Józefa Poniatowskiego i rok 1912, lecz brak go w dowodach. Na razie patrona podano z brzmienia nazwy i biogramu W1 (jedyny książę w W2), resztę zgłoszono w needs_evidence.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "patron już wpisany (name_only, W1); poziom document wymaga hasła s04c:corrected:0374"
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "rok nadania i dawne nazwy są tylko w haśle s04c:corrected:0374"
+    },
+    {
+     "i": 2,
+     "result": "needs_evidence",
+     "note": "zdarzenia 1900 i 1912 oraz nagłówek po dopisaniu hasła"
+    },
+    {
+     "i": 3,
+     "result": "needs_evidence",
+     "note": "cytat monografii możliwy dopiero po dopisaniu hasła; W1 jest już cytowany"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Dowody encji nie podają roku nazwy; po dopisaniu hasła s04c:corrected:0374 należy ustawić named 1912."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "patches/S04-C/r03/corrected_source_heading_index.json",
+     "from_ref": "s04c:corrected:0374",
+     "from_id": "s04c:corrected:0374",
+     "why": "Hasło „Księcia Józefa, ulica” (Zwierzyniec, page_file 89–90, OCR nagłówka „cia Józefa, ulica”); nie ma go w żadnej partii. Podaje wprost patrona, dawne nazwy (Droga do Bielan, P 1900; ul. Tadeusza Kościuszki) i „Nazwę obecną nadano jej w r. 1912 (DRK 1912)”. Po dopisaniu jako M2: basis=document, zdarzenia 1900 i 1912, nagłówek named 1912, bez flagi no_document."
+    }
+   ],
+   "fixed": {
+    "ref": "streets:ksiecia_jozefa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "ev": [],
+     "people": [
+      {
+       "name": "Józef Poniatowski",
+       "birth": 1763,
+       "death": 1813,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę, bratanek króla Stanisława Augusta, naczelny wódz wojsk polskich Księstwa Warszawskiego, marszałek Francji",
+        "en": "prince, nephew of King Stanisław August, commander-in-chief of the Polish forces of the Duchy of Warsaw, Marshal of France",
+        "de": "Fürst, Neffe des Königs Stanisław August, Oberbefehlshaber der polnischen Truppen des Herzogtums Warschau, Marschall von Frankreich"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef Antoni Poniatowski zwany Pepi książę herbu Ciołek (ur. 7 maja 1763 w Wiedniu, zm. 19 października 1813 k. Lipska) – polski generał, dowódca armii koronnej Rzeczypospolitej, minister wojny i naczelny wódz wojsk polskich Księstwa Warszawskiego, członek Rady Stanu, marszałek Francji"
+        },
+        {
+         "id": "W1",
+         "quote": "bratanek króla Stanisława Augusta Poniatowskiego"
+        }
+       ]
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [],
+     "text": {
+      "pl": "Nazwa odnosi się do księcia Józefa Poniatowskiego (1763–1813), bratanka króla Stanisława Augusta, naczelnego wodza wojsk polskich Księstwa Warszawskiego i marszałka Francji.",
+      "en": "The name refers to Prince Józef Poniatowski (1763–1813), nephew of King Stanisław August, commander-in-chief of the Polish forces of the Duchy of Warsaw and Marshal of France.",
+      "de": "Der Name bezieht sich auf Fürst Józef Poniatowski (1763–1813), den Neffen des Königs Stanisław August, Oberbefehlshaber der polnischen Truppen des Herzogtums Warschau und Marschall von Frankreich."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "no_document"
+    ],
+    "note": "M1 dotyczy ulicy Józefa na Kazimierzu. Właściwe hasło „Księcia Józefa, ulica” (s04c:corrected:0374) potwierdza Poniatowskiego i rok 1912, ale nie ma go w dowodach encji; po dopisaniu podnieść do document i dodać zdarzenia oraz nagłówek."
+   }
+  },
+  {
+   "ref": "streets:kubusia_puchatka",
+   "decision": "fixed",
+   "reason": "Informacja o postaci i autorze pochodzi z W1, więc cytat dodano do etymology.ev; w DE poprawiono zapis „Winnie Puuh”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kubusia_puchatka",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Kubusia Puchatka, fikcyjnego pluszowego misia z książek dla dzieci Alana Alexandra Milne’a.",
+      "en": "The name refers to Winnie-the-Pooh, a fictional toy bear from children’s books by Alan Alexander Milne.",
+      "de": "Der Name bezieht sich auf Winnie Puuh, einen fiktiven Plüschbären aus Kinderbüchern von Alan Alexander Milne."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "fikcyjna postać z literatury dziecięcej, pluszowy miś stworzony przez brytyjskiego pisarza Alana Alexandra Milne’a"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:kuznicy_kollatajowskiej",
+   "decision": "fixed",
+   "reason": "Daty, skład i związek z Kołłątajem pochodzą z W1, więc cytaty dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano dwa cytaty W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kuznicy_kollatajowskiej",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Kuźnicy Kołłątajowskiej, grupy działaczy, publicystów i literatów skupionej wokół Hugona Kołłątaja, działającej w latach 1789–1792, w okresie Sejmu Czteroletniego.",
+      "en": "The name refers to the Kuźnica Kołłątajowska, a group of activists, political writers and men of letters centred on Hugo Kołłątaj, active in 1789–1792, during the Four-Year Sejm.",
+      "de": "Der Name bezieht sich auf die Kuźnica Kołłątajowska, eine Gruppe von Aktivisten, Publizisten und Literaten um Hugo Kołłątaj, die 1789–1792, zur Zeit des Vierjährigen Sejms, tätig war."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Kuźnica Kołłątajowska (1789–1792) – grupa działaczy społecznych i politycznych oraz publicystów i literatów z okresu Sejmu Czteroletniego"
+      },
+      {
+       "id": "W1",
+       "quote": "grupa ta była skupiona wokół osoby Hugona Kołłątaja"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:kwartowa",
+   "decision": "fixed",
+   "reason": "Wiadomość o podatku z 1563 r. pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kwartowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „kwarta”, który oznacza dawną miarę objętości, a także dawny podatek z dóbr królewskich, ustanowiony w 1563 r. Nie ustalono, które znaczenie jest właściwe.",
+      "en": "The name is formed from the noun “kwarta”, which denotes an old measure of volume (quart) and also a former tax on royal estates introduced in 1563. It has not been established which meaning applies.",
+      "de": "Der Name ist vom Substantiv „kwarta“ abgeleitet, das ein altes Hohlmaß (Quart) und auch eine frühere, 1563 eingeführte Abgabe auf königliche Güter bezeichnet. Es ist nicht geklärt, welche Bedeutung zutrifft."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nazwa dawnego podatku ustanowionego w 1563 roku naliczanego dzierżawcom w wysokości 1/4, a od 1567 1/5 dochodów z dóbr królewskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document",
+     "etymology_unclear"
+    ]
+   }
+  },
+  {
+   "ref": "streets:kwiatow_polskich",
+   "decision": "fixed",
+   "reason": "Opis mówi, że związku z poematem nie ustalono, więc kategoria „Literatura i kultura” była zbyt pewna.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category: other"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kwiatow_polskich",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa oznacza dosłownie „polskie kwiaty”; tytuł „Kwiaty polskie” nosi też poemat dygresyjny Juliana Tuwima. Nie ustalono, czy nazwa ulicy nawiązuje do tego utworu.",
+      "en": "The name literally means “Polish flowers”; “Kwiaty polskie” is also the title of a digressive poem by Julian Tuwim. It has not been established whether the street name refers to this work.",
+      "de": "Der Name bedeutet wörtlich „polnische Blumen“; „Kwiaty polskie“ ist auch der Titel eines digressiven Poems von Julian Tuwim. Es ist nicht geklärt, ob sich der Straßenname auf dieses Werk bezieht."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Kwiaty polskie – poemat dygresyjny autorstwa Juliana Tuwima"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polish Flowers",
+     "de": "Polnische Blumen"
+    },
+    "events": [],
+    "flags": [
+     "no_document",
+     "fiction_candidate_unverified"
+    ],
+    "note": "Tytuł zgodny z poematem Tuwima „Kwiaty polskie” (W1), ale brak dokumentu wiążącego ulicę z utworem; pochodzenie nieustalone."
+   }
+  },
+  {
+   "ref": "streets:lechicka",
+   "decision": "fixed",
+   "reason": "Wiadomość o językach plemion lechickich pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lechicka",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „lechicka”, nawiązującego do plemion lechickich, które posługiwały się językami z północnej grupy języków zachodniosłowiańskich.",
+      "en": "The name is derived from the adjective “lechicka”, referring to the Lechitic tribes, who spoke languages of the northern group of West Slavic languages.",
+      "de": "Der Name ist vom Adjektiv „lechicka“ abgeleitet, das sich auf die lechischen Stämme bezieht, die Sprachen der nördlichen Gruppe der westslawischen Sprachen sprachen."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "określenie północnej grupy języków zachodniosłowiańskich, posiadających pewne wspólne cechy w zakresie fonetyki, którymi posługiwały się plemiona lechickie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lechitic",
+     "de": "Lechisch"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Nazwa grupy plemiennej; brak dokumentu o ulicy."
+   }
+  },
+  {
+   "ref": "streets:lewkowa",
+   "decision": "fixed",
+   "reason": "Dopisane hasło M1 („Ciemna”) wprost nazywa patrona, motyw i dzieje nazwy odcinka; etykieta przepisana na poziom dokumentu ze zdarzeniami.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "basis=document w obu polach; rok śmierci na karcie czeka na notę N1 z D011"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "dodano motyw, czas nadania i dawne nazwy"
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "dodano cztery zdarzenia z M1"
+    },
+    {
+     "i": 3,
+     "result": "fixed",
+     "note": "monografia jest teraz cytowana (M1)"
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1929,
+    "reason": "M1: „Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową”; dokładnego roku nadania brak."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "D011",
+     "from_ref": "streets:ciemna",
+     "from_id": "N1",
+     "why": "Nota rozstrzyga OCR „tok. 1395” w M1 jako znak śmierci i „ok. 1395”. Po jej dopisaniu: people[0].death=1395 z cytatem z N1 i flaga circa_life_dates; do tego czasu rok śmierci jest tylko w opisie, bo karta pokazałaby go bez „ok.”."
+    }
+   ],
+   "fixed": {
+    "ref": "streets:lewkowa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Lewko",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "żydowski bankier czterech kolejnych władców Polski, żupnik bocheński i wielicki",
+        "en": "Jewish banker to four successive rulers of Poland, administrator of the Bochnia and Wieliczka salt mines",
+        "de": "jüdischer Bankier von vier aufeinanderfolgenden Herrschern Polens, Verwalter der Salzbergwerke in Bochnia und Wieliczka"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski"
+        },
+        {
+         "id": "M1",
+         "quote": "Król Kazimierz Wielki mianował go żupnikiem bocheńskim i wielickim"
+        },
+        {
+         "id": "W1",
+         "quote": "Lewko (XIV w.) – żydowski bankier i osobisty faktor królów Polski."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową. Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Lewka (zm. ok. 1395), żydowskiego bankiera czterech kolejnych władców Polski, którego Kazimierz Wielki mianował żupnikiem bocheńskim i wielickim. Od lat dwudziestych XX w. nazywano tak najdłuższą, środkową część ul. Ciemnej. W drugiej połowie XIX w. odcinek ten nosił nazwę Pod Kierkowem (od cmentarza żydowskiego); w 1912 r. przemianowano go na Kącik, a w 1915 r. przywrócono poprzednią nazwę.",
+      "en": "The name commemorates Lewko (died c. 1395), a Jewish banker to four successive rulers of Poland, whom Casimir the Great appointed administrator of the Bochnia and Wieliczka salt mines. From the 1920s it was used for the longest, middle part of ulica Ciemna. In the second half of the 19th century this section was called Pod Kierkowem (after the Jewish cemetery); in 1912 it was renamed Kącik, and in 1915 the previous name was restored.",
+      "de": "Der Name erinnert an Lewko (gest. um 1395), einen jüdischen Bankier von vier aufeinanderfolgenden Herrschern Polens, den Kasimir der Große zum Verwalter der Salzbergwerke in Bochnia und Wieliczka ernannte. Seit den 1920er-Jahren hieß so der längste, mittlere Teil der ulica Ciemna. In der zweiten Hälfte des 19. Jahrhunderts trug dieser Abschnitt den Namen Pod Kierkowem (nach dem jüdischen Friedhof); 1912 wurde er in Kącik umbenannt, und 1915 erhielt er seinen früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Pod Kierkowem",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana najdłuższa część środkowa nazywana była w drugiej połowie XIX w. ulicq Cybulskiego Napoleona Pod Kierkowem (W 1880, P 1885"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Kącik",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Pod Kierkowem",
+      "precision": "year",
+      "start": 1915,
+      "end": null,
+      "original_label": "w r. 1915",
+      "ev": {
+       "id": "M1",
+       "quote": "przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lewkowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Od lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 to hasło „Ciemna” (cel odsyłacza X1); nazwa Lewkowa dotyczyła środkowego odcinka i figurowała jeszcze na planach z 1977 i 1987 r. „tok. 1395” to OCR znaku śmierci i „ok. 1395” (nota N1 w D011, streets:ciemna)."
+   }
+  },
+  {
+   "ref": "streets:ludmily_korbutowej",
+   "decision": "fixed",
+   "reason": "DE było kalką i nie objaśniało nazwy partii; poprawiono opis i rolę.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE przeredagowane, nazwa partii objaśniona"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ludmily_korbutowej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Ludmiła Korbuttowa",
+       "birth": 1882,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska działaczka społeczna i polityczna, członek Stronnictwa Demokratycznego",
+        "en": "Polish social and political activist, member of the Stronnictwo Demokratyczne (Democratic Party)",
+        "de": "gesellschaftlich und politisch engagierte Polin, Mitglied der Demokratischen Partei (Stronnictwo Demokratyczne)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludmiła Korbuttowa z domu Jakubowska, ps. „Grenada”, „Katarzyna”, „Doktorowa” (ur. 12 listopada 1882, zm. 27 grudnia 1943 w KL Auschwitz) – polska działaczka społeczna i polityczna, członek Stronnictwa Demokratycznego."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Ludmiły Korbutowej (1882–1943), polskiej działaczki społecznej i politycznej, członkini Stronnictwa Demokratycznego.",
+      "en": "The name refers to Ludmiła Korbutowa (1882–1943), a Polish social and political activist and member of the Stronnictwo Demokratyczne (Democratic Party).",
+      "de": "Der Name bezieht sich auf Ludmiła Korbutowa (1882–1943), eine gesellschaftlich und politisch engagierte Polin und Mitglied der Demokratischen Partei (Stronnictwo Demokratyczne)."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "spelling_variant"
+    ],
+    "note": "W1 pisze „Korbuttowa”, ulica „Korbutowa”; jedyny kandydat W."
+   }
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "decision": "fixed",
+   "reason": "W1 podaje tylko granicę daty śmierci; w opisie zapisano ją dosłownie zamiast nieścisłego „ok. 1926”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "opis PL/EN/DE poprawiony; „ok.” na karcie wymaga obsługi zwrotu „przed” w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ludomira_benedyktowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Ludomir Benedyktowicz",
+       "birth": 1844,
+       "death": 1926,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski leśnik, malarz, uczestnik powstania styczniowego",
+        "en": "Polish forester and painter, participant in the January Uprising",
+        "de": "polnischer Förster, Maler, Teilnehmer des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludomir Benedyktowicz właśc. Ludwik Dominik Benedyktowicz (ur. 5 sierpnia 1844 w Świniarach, zm. przed 2 grudnia 1926 we Lwowie) – polski leśnik, malarz, uczestnik powstania styczniowego."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Ludomira Benedyktowicza (ur. 1844, zm. przed 2 grudnia 1926 r.), polskiego leśnika i malarza, uczestnika powstania styczniowego.",
+      "en": "The name refers to Ludomir Benedyktowicz (born 1844, died before 2 December 1926), a Polish forester and painter who took part in the January Uprising.",
+      "de": "Der Name bezieht sich auf Ludomir Benedyktowicz (geb. 1844, gest. vor dem 2. Dezember 1926), einen polnischen Förster und Maler, der am Januaraufstand teilnahm."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Data śmierci znana tylko jako „przed 2 grudnia 1926”; opis podaje ją dosłownie, karta patrona nie rozpoznaje zwrotu „przed”."
+   }
+  },
+  {
+   "ref": "streets:ludwika_bierkowskiego",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_idzikowskiego",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_krzywickiego",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_rydygiera",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:macieja_debskiego",
+   "decision": "fixed",
+   "reason": "Dowody nie wskazują żadnej innej osoby o tym imieniu i nazwisku, więc flaga homonym_risk była bez podstaw.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "usunięto homonym_risk, zostaje no_biography"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:macieja_debskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maciej Dębski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Macieja Dębskiego.",
+      "en": "The name refers to Maciej Dębski.",
+      "de": "Der Name bezieht sich auf Maciej Dębski."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak dowodów w pakiecie; znane tylko imię i nazwisko z nazwy ulicy."
+   }
+  },
+  {
+   "ref": "streets:maciejkowa",
+   "decision": "fixed",
+   "reason": "Nazwa łacińska była tylko w EN i DE; dodano ją w PL i wskazano źródło W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL uzupełnione o Matthiola longipetala, dodano cytat W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:maciejkowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od maciejki, czyli lewkonii długopłatkowej (Matthiola longipetala), rośliny jednorocznej.",
+      "en": "The name derives from maciejka, i.e. the stock flower (Matthiola longipetala), an annual plant.",
+      "de": "Der Name leitet sich von der Maciejka ab, der Levkoje (Matthiola longipetala), einer einjährigen Pflanze."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Lewkonia długopłatkowa (Matthiola longipetala (Vent.) DC.) – gatunek rośliny jednorocznej z rodziny kapustowatych. Popularnie nazywana jest maciejką"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Stock flower",
+     "de": "Levkoje"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:marcina_bielskiego",
+   "decision": "fixed",
+   "reason": "W1 mówi o poecie satyrycznym; DE „renaissancezeitlicher Satiriker” gubiło tę informację.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „satirischer Dichter der Renaissance” w opisie i roli"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marcina_bielskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Marcin Bielski",
+       "birth": 1495,
+       "death": 1575,
+       "wiki": "W1",
+       "role": {
+        "pl": "żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz",
+        "en": "soldier, historian, Renaissance satirical poet, writer and translator",
+        "de": "Soldat, Historiker, satirischer Dichter der Renaissance, Schriftsteller und Übersetzer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. ok. 1495 w Białej, zm. 18 grudnia 1575 tamże) – żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Marcina Bielskiego (ok. 1495–1575), żołnierza, historyka i renesansowego poety satyrycznego.",
+      "en": "The name refers to Marcin Bielski (c. 1495–1575), a soldier, historian and Renaissance satirical poet.",
+      "de": "Der Name bezieht sich auf Marcin Bielski (um 1495–1575), einen Soldaten, Historiker und satirischen Dichter der Renaissance."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ]
+   }
+  },
+  {
+   "ref": "streets:marii_bobrzeckiej",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marii_jasnorzewskiej",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marii_i_boleslawa_wyslouchow",
+   "decision": "fixed",
+   "reason": "W1 mówi o współorganizatorze, nie współzałożycielu ruchu ludowego; poprawiono DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „Mitorganisator der Bauernbewegung”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marii_i_boleslawa_wyslouchow",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Bolesław Wysłouch",
+       "birth": 1855,
+       "death": 1937,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski publicysta, współorganizator ruchu ludowego w Galicji",
+        "en": "Polish political writer, co-organizer of the peasant movement in Galicia",
+        "de": "polnischer Publizist, Mitorganisator der Bauernbewegung in Galizien"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław Ignacy Wysłouch (ur. 22 listopada 1855 w majątku Socha, zm. 13 września 1937 we Lwowie) – polski współorganizator ruchu ludowego w Galicji i publicysta"
+        }
+       ]
+      },
+      {
+       "name": "Maria Wysłouchowa",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Marii i Bolesława Wysłouchów. Bolesław Wysłouch (1855–1937) był polskim publicystą i współorganizatorem ruchu ludowego w Galicji.",
+      "en": "The name refers to Maria and Bolesław Wysłouch. Bolesław Wysłouch (1855–1937) was a Polish political writer and co-organizer of the peasant movement in Galicia.",
+      "de": "Der Name bezieht sich auf Maria und Bolesław Wysłouch. Bolesław Wysłouch (1855–1937) war ein polnischer Publizist und Mitorganisator der Bauernbewegung in Galizien."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Biogram Marii Wysłouchowej nieodnaleziony w pakiecie."
+   }
+  },
+  {
+   "ref": "streets:mierzeja_wislana",
+   "decision": "fixed",
+   "reason": "„Mierzeja Wiślana” to nazwa własna miejsca, nie zestaw dwóch słów; opis i kategoria teraz to mówią, bez faktów spoza dowodów (nazwa zalewu z propozycji pominięta).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL mówi o nazwie własnej i objaśnia słowo „mierzeja”"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE zgodne z literal (Vistula Spit, Weichselnehrung)"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mierzeja_wislana",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Mierzei Wiślanej; „mierzeja” to wąski, piaszczysty wał lądu oddzielający zalew od otwartego morza.",
+      "en": "The name refers to the Vistula Spit (in Polish: Mierzeja Wiślana); “mierzeja” means a narrow, sandy strip of land separating a lagoon from the open sea.",
+      "de": "Der Name bezieht sich auf die Weichselnehrung (polnisch: Mierzeja Wiślana); „mierzeja“ bezeichnet einen schmalen, sandigen Landstreifen, der ein Haff vom offenen Meer trennt."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Vistula Spit",
+     "de": "Weichselnehrung"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Odsyłacz X1 („Wiślana, ulica”) dotyczy innej ulicy, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:mokra",
+   "decision": "fixed",
+   "reason": "„Durchnässt” znaczy „przemoczony”, nie „podmokły”; poprawiono DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „feucht, sumpfig”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mokra",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „mokry” (wilgotny, podmokły).",
+      "en": "The name is formed from the adjective “mokry” (damp, waterlogged).",
+      "de": "Der Name ist vom Adjektiv „mokry“ (feucht, sumpfig) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Wet",
+     "de": "Nass"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:most_debnicki",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała B1 nadaje nazwę mostowi: dodano zdarzenie i datę w opisie; motywu nie podaje, więc basis pozostaje name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "B1: uchwałą z 2003-07-02 „Nadaje się nazwy: … most Dębnicki”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:most_debnicki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „dębnicki” (od nazwy Dębniki). Nadano ją uchwałą z 2 lipca 2003 r. przeprawie łączącej al. Zygmunta Krasińskiego z ul. Marii Konopnickiej, leżącą w Dębnikach.",
+      "en": "The name is formed from the adjective “dębnicki” (from the name Dębniki). It was given by a resolution of 2 July 2003 to the bridge linking aleja Zygmunta Krasińskiego with ulica Marii Konopnickiej, which lies in Dębniki.",
+      "de": "Der Name ist vom Adjektiv „dębnicki“ (zum Namen Dębniki) abgeleitet. Er wurde durch einen Beschluss vom 2. Juli 2003 der Brücke verliehen, die die aleja Zygmunta Krasińskiego mit der in Dębniki gelegenen ulica Marii Konopnickiej verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 2/ most Dębnicki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle, łączącej al. Zygmunta Krasińskiego /Dz. VII/ z ul. Marii Konopnickiej /Dz. VIII/"
+      },
+      {
+       "id": "W1",
+       "quote": "Dzielnica VIII Dębniki (ul. Marii Konopnickiej)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "most Dębnicki",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 2/ most Dębnicki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle, łączącej al. Zygmunta Krasińskiego /Dz. VII/ z ul. Marii Konopnickiej /Dz. VIII/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz X1 dotyczy placu (Rynek Dębnicki), a nie mostu. Uchwała nadaje nazwę bez objaśnienia, dlatego znaczenie pozostaje odczytane z brzmienia (name_only)."
+   }
+  },
+  {
+   "ref": "streets:most_kotlarski",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała B1 nadaje nazwę mostowi: dodano zdarzenie i datę w opisie; motywu nie podaje, więc basis pozostaje name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "B1: uchwałą z 2003-07-02 „Nadaje się nazwy: … most Kotlarski”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:most_kotlarski",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kotlarski” (od rzeczownika „kotlarz”, rzemieślnik wyrabiający i naprawiający kotły). Nadano ją uchwałą z 2 lipca 2003 r. przeprawie łączącej ul. Kotlarską z ul. Gustawa Herlinga-Grudzińskiego.",
+      "en": "The name is formed from the adjective “kotlarski” (from the noun “kotlarz”, a craftsman who makes and repairs boilers and cauldrons). It was given by a resolution of 2 July 2003 to the bridge linking ulica Kotlarska with ulica Gustawa Herlinga-Grudzińskiego.",
+      "de": "Der Name ist vom Adjektiv „kotlarski“ abgeleitet (vom Substantiv „kotlarz“: Kesselschmied, ein Handwerker, der Kessel herstellt und repariert). Er wurde durch einen Beschluss vom 2. Juli 2003 der Brücke verliehen, die die ulica Kotlarska mit der ulica Gustawa Herlinga-Grudzińskiego verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 3/ most Kotlarski - położonej w Dzielnicy II i XIII przeprawie mostowej na rzece Wiśle, łączącej ul. Kotlarską /Dz. II/ z ul. Gustawa Herlinga-Grudzińskiego /Dz. XIII/"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Boilermaker",
+     "de": "Kesselschmied"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "most Kotlarski",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 3/ most Kotlarski - położonej w Dzielnicy II i XIII przeprawie mostowej na rzece Wiśle, łączącej ul. Kotlarską /Dz. II/ z ul. Gustawa Herlinga-Grudzińskiego /Dz. XIII/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę bez objaśnienia, dlatego znaczenie pozostaje odczytane z brzmienia (name_only)."
+   }
+  },
+  {
+   "ref": "streets:most_zwierzyniecki",
+   "decision": "fixed",
+   "reason": "Dopisana uchwała B1 nadaje nazwę mostowi: dodano zdarzenie i datę w opisie; motywu nie podaje, więc basis pozostaje name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "B1: uchwałą z 2003-07-02 „Nadaje się nazwy: … most Zwierzyniecki”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:most_zwierzyniecki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zwierzyniecki” (od nazwy Zwierzyniec). Nadano ją uchwałą z 2 lipca 2003 r. przeprawie łączącej ul. Generała Bohdana Zielińskiego z ul. Księcia Józefa.",
+      "en": "The name is formed from the adjective “zwierzyniecki” (from the name Zwierzyniec). It was given by a resolution of 2 July 2003 to the bridge linking ulica Generała Bohdana Zielińskiego with ulica Księcia Józefa.",
+      "de": "Der Name ist vom Adjektiv „zwierzyniecki“ (zum Namen Zwierzyniec) abgeleitet. Er wurde durch einen Beschluss vom 2. Juli 2003 der Brücke verliehen, die die ulica Generała Bohdana Zielińskiego mit der ulica Księcia Józefa verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 1/ most Zwierzyniecki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle, łączącej ul. Generała Bohdana Zielińskiego /Dz. VIII/ z ul. Księcia Józefa /Dz. VII/"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Zwierzyniec",
+     "de": "Zwierzyniec"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "most Zwierzyniecki",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 1/ most Zwierzyniecki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle, łączącej ul. Generała Bohdana Zielińskiego /Dz. VIII/ z ul. Księcia Józefa /Dz. VII/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę bez objaśnienia, dlatego znaczenie pozostaje odczytane z brzmienia (name_only)."
+   }
+  },
+  {
+   "ref": "streets:mlodziezy",
+   "decision": "fixed",
+   "reason": "DE pomijało „młode pokolenie”, a EN miało źle dołączone wyliczenie; poprawiono oba.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN i DE: ta sama treść co w PL"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mlodziezy",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „młodzież” (ludzie młodzi, młode pokolenie).",
+      "en": "The name is formed from the noun “młodzież” (youth: young people, the young generation).",
+      "de": "Der Name ist vom Substantiv „młodzież“ (Jugend: junge Menschen, die junge Generation) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Youth",
+     "de": "Jugend"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:na_grzadkach",
+   "decision": "fixed",
+   "reason": "Samo “Beds” czyta się jako łóżka; doprecyzowano literal EN.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "literal EN: “Garden Beds”"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:na_grzadkach",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „grządka” (wąski pas uprawny w ogrodzie lub na polu).",
+      "en": "The name is formed from the noun “grządka” (a narrow cultivated bed in a garden or field).",
+      "de": "Der Name ist vom Substantiv „grządka“ (ein schmales Beet im Garten oder auf dem Feld) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Garden Beds",
+     "de": "Beete"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:niepokalanej_marii_panny",
+   "decision": "fixed",
+   "reason": "Nazwa wprost wymienia Maryję Pannę, a dowody nie wspominają o kościele ani innym obiekcie pośredniczącym.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind: person (name_only) z biogramem W1"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:niepokalanej_marii_panny",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maryja (Maria z Nazaretu)",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "matka Jezusa Chrystusa",
+        "en": "mother of Jesus Christ",
+        "de": "Mutter Jesu Christi"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "matka Jezusa Chrystusa, żona Józefa z Nazaretu, jedna z głównych osób w wierze wielu wyznań chrześcijańskich"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Maryi Panny, czczonej jako Niepokalana.",
+      "en": "The name refers to the Virgin Mary, venerated as the Immaculate.",
+      "de": "Der Name bezieht sich auf die Jungfrau Maria, die als die Unbefleckte verehrt wird."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "matka Jezusa Chrystusa, żona Józefa z Nazaretu"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Immaculate Virgin Mary",
+     "de": "Unbefleckte Jungfrau Maria"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:niewiernego_tomasza",
+   "decision": "fixed",
+   "reason": "Nazwa wprost wskazuje apostoła z jego przydomkiem; dowody nie mówią o pośrednictwie kościoła ani obiektu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind: person (name_only) z biogramem W2"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:niewiernego_tomasza",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tomasz Apostoł",
+       "birth": null,
+       "death": null,
+       "wiki": "W2",
+       "role": {
+        "pl": "postać biblijna, jeden z dwunastu apostołów",
+        "en": "biblical figure, one of the twelve apostles",
+        "de": "biblische Gestalt, einer der zwölf Apostel"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "postać biblijna, jeden z 12 apostołów Chrystusa"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nawiązuje do apostoła Tomasza i jego przydomka „niewierny”.",
+      "en": "The name refers to the apostle Thomas and his epithet “Doubting”.",
+      "de": "Der Name bezieht sich auf den Apostel Thomas und seinen Beinamen „der Ungläubige“."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "postać biblijna, jeden z 12 apostołów Chrystusa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Doubting Thomas",
+     "de": "Ungläubiger Thomas"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło monografii dotyczy ul. św. Tomasza, a nie tego zaułka."
+   }
+  },
+  {
+   "ref": "streets:norberta_barlickiego",
+   "decision": "kept",
+   "reason": "Lata życia w etykiecie są zgodne z W1; błąd „ok.” na karcie powstał w kodzie i jest tam naprawiony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” z końcówki nazwy miesiąca, naprawione w release_projection.ca()"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:nowolipki",
+   "decision": "fixed",
+   "reason": "Pochodzenia nie ustalono i nie ma żadnych dowodów, więc ani kategoria „miejsce w Krakowie”, ani wniosek o patronacie nie mają podstaw.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category: other, patronage: unknown/none"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:nowolipki",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Brak dowodu; pochodzenia nazwy nie da się uczciwie odczytać."
+   }
+  },
+  {
+   "ref": "streets:obroncow_poczty_gdanskiej",
+   "decision": "fixed",
+   "reason": "Opis podaje datę i przebieg obrony z W1, a etymology.ev było puste; dodano ten sam cytat co przy patronacie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano cytat W1 do etymology.ev"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:obroncow_poczty_gdanskiej",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "obrona gmachu Poczty Polskiej w Wolnym Mieście Gdańsku przez zorganizowaną grupę polskich pocztowców, trwała od rana do wieczora 1 września 1939"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Poczty Polskiej w Gdańsku, czyli polskich pocztowców, którzy 1 września 1939 r. bronili gmachu poczty.",
+      "en": "The name refers to the defenders of the Polish Post Office in Gdańsk, that is, Polish postal workers who defended the post office building on 1 September 1939.",
+      "de": "Der Name bezieht sich auf die Verteidiger der Polnischen Post in Gdańsk, also auf polnische Postangestellte, die am 1. September 1939 das Postgebäude verteidigten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "obrona gmachu Poczty Polskiej w Wolnym Mieście Gdańsku przez zorganizowaną grupę polskich pocztowców, trwała od rana do wieczora 1 września 1939"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of the Gdańsk Post Office",
+     "de": "Verteidiger der Post in Gdańsk"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:obroncow_warszawy",
+   "decision": "fixed",
+   "reason": "Nazwa nie wskazuje roku, a W1 nie wiąże bitwy z ulicą; odniesienie do 1939 r. podano z zastrzeżeniem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano „najprawdopodobniej” w PL/EN/DE"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:obroncow_warszawy",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Warszawy, najprawdopodobniej żołnierzy Wojska Polskiego i wspierającej ich ludności cywilnej, którzy bronili miasta we wrześniu 1939 r.",
+      "en": "The name refers to the defenders of Warsaw, most probably the soldiers of the Polish Army and the civilians supporting them who defended the city in September 1939.",
+      "de": "Der Name bezieht sich auf die Verteidiger Warschaus, höchstwahrscheinlich auf die Soldaten der Polnischen Armee und die sie unterstützenden Zivilisten, die die Stadt im September 1939 verteidigten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Obrona Warszawy – bitwa powietrzno-lądowa stoczona w obronie Warszawy podczas kampanii wrześniowej, w dniach 1–28 września 1939 roku, przez Wojsko Polskie, wspierane przez ludność cywilną"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Warsaw",
+     "de": "Verteidiger Warschaus"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa nie podaje roku obrony; W1 opisuje tylko 1939 r., stąd zastrzeżenie."
+   }
+  },
+  {
+   "ref": "streets:ochota",
+   "decision": "fixed",
+   "reason": "DE pomijało znaczenie „chęć”, a literal „Bereitschaft” sugerował dyżur; poprawiono oba.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „Lust oder Bereitschaft”; literal „Bereitwilligkeit”, bo samo „Lust” jest bez kontekstu dwuznaczne"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ochota",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „ochota” (chęć, gotowość do czegoś).",
+      "en": "The name is derived from the noun “ochota”, meaning willingness or eagerness to do something.",
+      "de": "Der Name leitet sich vom Substantiv „ochota“ ab, das Lust oder Bereitschaft zu etwas bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Eagerness",
+     "de": "Bereitwilligkeit"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:odmogile",
+   "decision": "kept",
+   "reason": "Pochodzenie pozostaje nieustalone; temat „Miejsce w Krakowie” przy takich nazwach ukrywa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "kategoria local_place nie jest pokazywana przy pochodzeniu nieustalonym"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ogrodniki",
+   "decision": "fixed",
+   "reason": "Forma mianownika „Ogrodniki” nie dowodzi upamiętnienia ogrodników; usunięto patronat zbiorowy i zapisano niepewność.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind: none, opis z zastrzeżeniem"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ogrodniki",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma postać liczby mnogiej rzeczownika „ogrodnik”; nie ustalono, czy odnosi się do ogrodników, czy do nazwy miejsca.",
+      "en": "The name has the form of the plural of the noun “ogrodnik” (gardener); it has not been established whether it refers to gardeners or to a place name.",
+      "de": "Der Name hat die Form des Plurals des Substantivs „ogrodnik“ (Gärtner); es ist nicht geklärt, ob er sich auf Gärtner oder auf einen Ortsnamen bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Gardeners",
+     "de": "Gärtner"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Mianownik liczby mnogiej może być też nazwą miejsca; brak dowodów."
+   }
+  },
+  {
+   "ref": "streets:ogleczyzna",
+   "decision": "kept",
+   "reason": "Pochodzenie pozostaje nieustalone; temat „Miejsce w Krakowie” przy takich nazwach ukrywa już kod.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "kategoria local_place nie jest pokazywana przy pochodzeniu nieustalonym"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

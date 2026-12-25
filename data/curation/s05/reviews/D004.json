@@ -1,0 +1,844 @@
+{
+ "batch": "D004",
+ "items": [
+  {
+   "ref": "streets:arianska",
+   "decision": "corrected",
+   "reason": "Nazwa jest czytelna słownikowo (przymiotnik od „arianie”), więc unknown/none i zdanie „pochodzenia w źródle nie wyjaśniono” są błędne; dodano znaczenie nazwy, literal i kategorię, bez twierdzeń o związku miejsca z arianami.",
+   "fixed": {
+    "ref": "streets:arianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ariański”, czyli odnoszący się do arian, wyznawców arianizmu. Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. Do 1912 r. nazwa ta obejmowała także obecną ulicę Botaniczną.",
+      "en": "The name comes from the Polish adjective “ariański”, meaning “relating to the Arians”, the followers of Arianism. The street came into being and received its name in the seventies of the 19th century. Until 1912 the name also covered what is now Botaniczna Street.",
+      "de": "Der Name ist vom polnischen Adjektiv „ariański“ abgeleitet, das sich auf die Arianer, die Anhänger des Arianismus, bezieht. Die Straße entstand in den siebziger Jahren des 19. Jahrhunderts und erhielt damals auch ihren Namen. Bis 1912 umfasste er auch die heutige Botaniczna-Straße."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878. Nazwa ta obejmowała do r. 1912 także obecną ul. Botaniczną."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Arian",
+     "de": "Arianisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ariańska",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ariańska",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ariańska",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie podaje motywacji nazwy; odniesienie do arian wynika wyłącznie z jej brzmienia."
+   }
+  },
+  {
+   "ref": "streets:armii_krajowej",
+   "decision": "corrected",
+   "reason": "Patronat wynika wprost z M1 i B1 (basis document, nie name_only), a w tekście brakowało roku wytyczenia, ulicy Fizyków objętej tą samą zmianą i wyjaśnienia patrona dawnej nazwy; dodano też literal.",
+   "fixed": {
+    "ref": "streets:armii_krajowej",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 50/ ul. I. Koniewa i ul. Fizyków - na ul. Armii Krajowej"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1991 nazwę zmieniono na obecną, typu pamiątkowego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Pamiątkowa nazwa na cześć Armii Krajowej, nadana w 1991 r. Ulicę wytyczono około 1975 r. i nazwano wtedy od Iwana Koniewa, dowódcy wojsk radzieckich, które w 1945 r. wkroczyły do Krakowa. Uchwała z 1991 r. objęła obecną nazwą ulicę Koniewa i ulicę Fizyków.",
+      "en": "A commemorative name in honour of the Home Army (Armia Krajowa), given in 1991. The street was laid out around 1975 and was then named after Ivan Konev, commander of the Soviet troops that entered Kraków in 1945. The 1991 resolution gave the present name to both Koniewa Street and Fizyków Street.",
+      "de": "Gedenkname zu Ehren der Heimatarmee (Armia Krajowa), der 1991 vergeben wurde. Die Straße wurde um 1975 angelegt und damals nach Iwan Konew benannt, dem Befehlshaber der sowjetischen Truppen, die 1945 in Krakau einrückten. Mit dem Beschluss von 1991 erhielten die Koniewa-Straße und die Fizyków-Straße den heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa arteria, wytyczona około 1975 r., otrzymała wtedy nazwę ul. Iwana Koniewa. W r. 1991 nazwę zmieniono na obecną, typu pamiątkowego."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 50/ ul. I. Koniewa i ul. Fizyków - na ul. Armii Krajowej"
+      },
+      {
+       "id": "M1",
+       "quote": "IWAN KONIEW (1897-1973), dowódca wojsk radzieckich, które w r. 1945 wkroczyły do Krakowa."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Home Army",
+     "de": "Heimatarmee"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Iwana Koniewa",
+      "precision": "circa",
+      "start": 1975,
+      "end": null,
+      "original_label": "około 1975 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nowa arteria, wytyczona około 1975 r., otrzymała wtedy nazwę ul. Iwana Koniewa."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Iwana Koniewa",
+      "precision": "circa",
+      "start": 1975,
+      "end": null,
+      "original_label": "około 1975 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nowa arteria, wytyczona około 1975 r., otrzymała wtedy nazwę ul. Iwana Koniewa."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Armii Krajowej",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 50/ ul. I. Koniewa i ul. Fizyków - na ul. Armii Krajowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:arsenal",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tej ulicy w Dzielnicy IV, a artykuł W1 o Arsenale Miejskim na Starym Mieście słusznie pominięto; objaśnienie słownikowe nie przesądza, o który arsenał chodzi."
+  },
+  {
+   "ref": "streets:artura_grottgera",
+   "decision": "accepted",
+   "reason": "M1 dotyczy tej alei; rok nadania 1925, daty 1837–1867 i rola zgodne z cytatami M1/W1, a zasklepienie Młynówki i nazwę dróżki z 1991 r. słusznie pominięto w zdarzeniach."
+  },
+  {
+   "ref": "streets:augustianska",
+   "decision": "corrected",
+   "reason": "Tekst pomijał średniowieczne nazwy ulicy (1369, 1385) i wytyczenie odcinka do ul. Dietla, dodawał nieobecne w źródle „prawdopodobnie”, a EN „church of St Katarzyna” i DE „Augustinisch” były nienaturalne; uzupełniono tekst i zdarzenia z M1.",
+   "fixed": {
+    "ref": "streets:augustianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywowane były one sąsiedztwem kościoła św. Stanisława i św. Michała na Skałce (pochodzącego z XI w.) i należącego do zakonu augustianów kościoła św. Katarzyny (zakonników sprowadził z Pragi Kazimierz Wielki w 1363 r., budowę kościoła ukończono w r. 1399)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z sąsiedztwem kościoła św. Katarzyny, należącego do zakonu augustianów, których w 1363 r. sprowadził z Pragi Kazimierz Wielki. Ulicę zapisano w 1369 r. jako Platea sancti Stanislai, a w 1385 r. jako Platea sancti Stanislai et sancte Katherine. Augustiańską nazwano ją dopiero w źródle z 1880 r.; wcześniej nazwę tę nosiły także sąsiednie ulice Skałeczna i św. Katarzyny. Odcinek między ul. Paulińską a ul. Dietla wytyczono w latach osiemdziesiątych XIX w., po zasypaniu Starej Wisły.",
+      "en": "The name relates to the nearby St Catherine’s Church, which belonged to the Augustinians, brought from Prague by Casimir the Great in 1363. The street was recorded in 1369 as Platea sancti Stanislai and in 1385 as Platea sancti Stanislai et sancte Katherine. It is first called Augustiańska in a source from 1880; earlier the neighbouring streets Skałeczna and św. Katarzyny had also borne this name. The section between Paulińska and Dietla Streets was laid out in the eighties of the 19th century, after the Old Vistula had been filled in.",
+      "de": "Der Name geht auf die nahe Katharinenkirche zurück, die den Augustinern gehörte; Kasimir der Große hatte sie 1363 aus Prag geholt. Die Straße ist 1369 als Platea sancti Stanislai und 1385 als Platea sancti Stanislai et sancte Katherine belegt. Augustiańska heißt sie erstmals in einer Quelle von 1880; zuvor trugen auch die Nachbarstraßen Skałeczna und św. Katarzyny diesen Namen. Der Abschnitt zwischen den Straßen Paulińska und Dietla wurde in den achtziger Jahren des 19. Jahrhunderts nach der Zuschüttung der Alten Weichsel angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywowane były one sąsiedztwem kościoła św. Stanisława i św. Michała na Skałce (pochodzącego z XI w.) i należącego do zakonu augustianów kościoła św. Katarzyny (zakonników sprowadził z Pragi Kazimierz Wielki w 1363 r., budowę kościoła ukończono w r. 1399)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      },
+      {
+       "id": "M1",
+       "quote": "dopiero w W 1880 nazwana jest ul. Augustiańską (tę nazwę nosiły także wcześniej sąsiednie ulice Skałeczna i św. Katarzyny)"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszy odcinek ulicy pomiędzy ul. Paulińską a ul. J. Dietla wytyczony został w latach osiemdziesiątych XIX w., po zasypaniu. Starej Wisły."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Augustinian",
+     "de": "Augustiner"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea sancti Stanislai",
+      "precision": "year",
+      "start": 1369,
+      "end": null,
+      "original_label": "1369",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Platea sancti Stanislai et sancte Katherine",
+      "precision": "year",
+      "start": 1385,
+      "end": null,
+      "original_label": "1385",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Augustiańska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "dopiero w W 1880 nazwana jest ul. Augustiańską (tę nazwę nosiły także wcześniej sąsiednie ulice Skałeczna i św. Katarzyny)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Augustiańska",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszy odcinek ulicy pomiędzy ul. Paulińską a ul. J. Dietla wytyczony został w latach osiemdziesiątych XIX w., po zasypaniu. Starej Wisły."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:augustyna_kordeckiego",
+   "decision": "corrected",
+   "reason": "W DE błędny rodzaj i przyimek („auf dem Jasna Góra”, „auf dem Skałka”), a w tekście brakowało głównego powodu sławy patrona, czyli obrony Jasnej Góry w 1655 r., podanej w M1.",
+   "fixed": {
+    "ref": "streets:augustyna_kordeckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Augustyn Kordecki",
+       "birth": 1603,
+       "death": 1673,
+       "wiki": "W1",
+       "role": {
+        "pl": "paulin, przeor klasztoru na Jasnej Górze, dowódca obrony klasztoru",
+        "en": "Pauline friar, prior of the Jasna Góra monastery, commander of its defence",
+        "de": "Paulinermönch, Prior des Klosters Jasna Góra und Befehlshaber bei dessen Verteidigung"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KLEMENS (imię zakonne AUGUSTYN) KORDECKI (1603-1673), jako przeor klasztoru Paulinów na Jasnej Górze w Częstochowie odegrał decydującą rolę w jego obronie podczas najazdu szwedzkiego w r. 1655"
+        },
+        {
+         "id": "W1",
+         "quote": "Augustyn Kordecki (właśc. Klemens Kordecki, herbu Ślepowron; ur. 16 listopada 1603 w Iwanowicach, zm. 20 marca 1673 w Wieruszowie) – zakonnik, prezbiter, paulin, przeor klasztoru paulinów na Jasnej Górze i dowódca obrony klasztoru podczas jego oblężenia (1655)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KLEMENS (imię zakonne AUGUSTYN) KORDECKI (1603-1673)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano w 1912 r. na cześć Augustyna Kordeckiego (1603–1673), przeora klasztoru paulinów na Jasnej Górze, który odegrał decydującą rolę w jego obronie podczas najazdu szwedzkiego w 1655 r. Nazwę wybrano prawdopodobnie ze względu na sąsiedztwo klasztoru paulinów na Skałce. Ulica powstała w latach dziewięćdziesiątych XIX w., po zasypaniu koryta Starej Wisły.",
+      "en": "The street was named in 1912 after Augustyn Kordecki (1603–1673), prior of the Pauline monastery at Jasna Góra, who played a decisive role in its defence during the Swedish invasion in 1655. The name was probably chosen because of the neighbouring Pauline monastery at Skałka. The street came into being in the nineties of the 19th century, after the bed of the Old Vistula had been filled in.",
+      "de": "Die Straße wurde 1912 nach Augustyn Kordecki (1603–1673) benannt, dem Prior des Paulinerklosters Jasna Góra, der bei dessen Verteidigung während des schwedischen Einfalls 1655 eine entscheidende Rolle spielte. Der Name wurde vermutlich wegen des benachbarten Paulinerklosters an der Skałka gewählt. Die Straße entstand in den neunziger Jahren des 19. Jahrhunderts, nachdem das Bett der Alten Weichsel zugeschüttet worden war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę swą otrzymała w r. 1912 (DRK 1912), prawdopodobnie dlatego, że znajduje się w sąsiedztwie klasztoru Paulinów na Skałce."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dziewięćdziesiątych XIX w., gdy po zasypaniu koryta Starej Wisły zagospodarowywano tereny, położone pomiędzy nią a dawnymi murami Kazimierza."
+      },
+      {
+       "id": "M1",
+       "quote": "KLEMENS (imię zakonne AUGUSTYN) KORDECKI (1603-1673), jako przeor klasztoru Paulinów na Jasnej Górze w Częstochowie odegrał decydującą rolę w jego obronie podczas najazdu szwedzkiego w r. 1655"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Augustyna Kordeckiego",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "w latach dziewięćdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dziewięćdziesiątych XIX w., gdy po zasypaniu koryta Starej Wisły zagospodarowywano tereny, położone pomiędzy nią a dawnymi murami Kazimierza."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Augustyna Kordeckiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę swą otrzymała w r. 1912 (DRK 1912), prawdopodobnie dlatego, że znajduje się w sąsiedztwie klasztoru Paulinów na Skałce."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:azaliowa",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1996 r. dotyczy tej ulicy w Dzielnicy IV, a objaśnienie słownikowe od azalii jest poprawne we wszystkich językach."
+  },
+  {
+   "ref": "streets:babinicza",
+   "decision": "accepted",
+   "reason": "Samo nazwisko bez imienia i dokumentu, a W1 nie wspomina przydomka Babinicz, więc zgodnie z regułami unknown; akt z 1999 r. poprawny (dawna Dzielnica VIII, dziś X)."
+  },
+  {
+   "ref": "streets:bajeczna",
+   "decision": "corrected",
+   "reason": "„Początek lat sześćdziesiątych” zapisano jako cały zakres 1960–1969 mimo nadania nazwy w 1965 r.; w EN/DE brakowało stulecia, DE miało błędne „auf Dąbie”, a kategoria bajkowej nazwy to fiction_culture.",
+   "fixed": {
+    "ref": "streets:bajeczna",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Sąsiednie ulice noszą także konwencjonalne, zbliżone tematycznie bajkowe nazwy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa konwencjonalna, utworzona od przymiotnika „bajeczny” i zbliżona tematycznie do bajkowych nazw sąsiednich ulic (np. Skrzatów, Żółtej Ciżemki). Ulicę wytyczono na początku lat sześćdziesiątych XX w., a nazwę otrzymała w 1965 r.",
+      "en": "A conventional name formed from the Polish adjective “bajeczny” (fairy-tale, fabulous), similar in theme to the fairy-tale names of neighbouring streets (e.g. Skrzatów, Żółtej Ciżemki). The street was laid out in the early sixties of the 20th century and received its name in 1965.",
+      "de": "Ein konventioneller Name, der vom polnischen Adjektiv „bajeczny“ (märchenhaft) abgeleitet ist und thematisch zu den märchenhaften Namen der Nachbarstraßen passt (z. B. Skrzatów, Żółtej Ciżemki). Die Straße wurde Anfang der sechziger Jahre des 20. Jahrhunderts angelegt und erhielt ihren Namen 1965."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Sąsiednie ulice noszą także konwencjonalne, zbliżone tematycznie bajkowe nazwy (np. Skrzatów, Żółtej Ciżemki)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Fairy-tale",
+     "de": "Märchenhaft"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Bajeczna",
+      "precision": "range",
+      "start": 1960,
+      "end": 1964,
+      "original_label": "na początku lat sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została na początku lat sześćdziesiątych XX w., nazwę otrzymała w r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bajeczna",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została na początku lat sześćdziesiątych XX w., nazwę otrzymała w r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Bajeczna",
+      "precision": "day",
+      "start": "2000-05-17",
+      "end": null,
+      "original_label": "2000-05-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LI/395/00 z dnia 2000-05-17, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1) ul. Bajecznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała z 2000 r. dotyczy tylko opisu przebiegu, nie nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:bakalarzy",
+   "decision": "corrected",
+   "reason": "Bakałarz to osoba, nie stopień naukowy (W1: tytuł „otrzymującego go bakałarza”), a nazwa w dopełniaczu liczby mnogiej oznacza grupę osób, więc collective/people_group; EN „Bachelors’” sugerowało kawalerów, a DE „Bakkalare” poprawiono na „Bakkalaurei”.",
+   "fixed": {
+    "ref": "streets:bakalarzy",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do bakałarzy, czyli osób z niższym stopniem naukowym, bakalaureatem.",
+      "en": "The name refers to “bakałarze”, holders of the baccalaureate, a lower academic degree.",
+      "de": "Der Name bezieht sich auf die „bakałarze“, die Bakkalaurei, also Inhaber des Bakkalaureats, eines niedrigeren akademischen Grades."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "niższy tytuł lub stopień wprowadzający otrzymującego go bakałarza do kariery naukowej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bachelors of Arts",
+     "de": "Bakkalaurei"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bakałarzy",
+      "precision": "day",
+      "start": "2004-01-07",
+      "end": null,
+      "original_label": "2004-01-07",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXXV/304/04 z dnia 2004-01-07, § 1: Nadaje się następujące nazwy: 1/ ul. Bakałarzy"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:balanowka",
+   "decision": "accepted",
+   "reason": "Nieznany mikrotoponim: ani B1, ani W1 o Skotnikach nie wyjaśniają pochodzenia, a wersja o rodzinie Balanów jest niepotwierdzona; akt z 2000 r. zapisany poprawnie."
+  },
+  {
+   "ref": "streets:barbary_radziwillowny",
+   "decision": "corrected",
+   "reason": "DE miało błędny dopełniacz „Sigismund II. Augusts”, a oficjalną nazwę osiedla Jagiellońskiego przetłumaczono jak opis; fakty, akt i brak daty urodzenia (1520–1523) poprawne.",
+   "fixed": {
+    "ref": "streets:barbary_radziwillowny",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Barbara Radziwiłłówna",
+       "birth": null,
+       "death": 1551,
+       "wiki": "W1",
+       "role": {
+        "pl": "druga żona Zygmunta II Augusta, królowa Polski i wielka księżna litewska",
+        "en": "second wife of Sigismund II Augustus, Queen of Poland and Grand Duchess of Lithuania",
+        "de": "zweite Ehefrau Sigismunds II. August, Königin von Polen und Großfürstin von Litauen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Barbara Radziwiłłówna (ur. 6 grudnia 1520–1523 w Wilnie, zm. 8 maja 1551 w Krakowie) – druga małżonka Zygmunta II Augusta, królowa polska, wielka księżna litewska"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "20/ ul. Barbary Radziwiłłówny /wg Pesel ul. Barbary Radziwiłłówny /"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano w 1998 r. od Barbary Radziwiłłówny, drugiej żony Zygmunta II Augusta, królowej Polski i wielkiej księżnej litewskiej (zm. 1551). Leży na osiedlu Jagiellońskim.",
+      "en": "The street was named in 1998 after Barbara Radziwiłłówna, the second wife of Sigismund II Augustus, Queen of Poland and Grand Duchess of Lithuania (d. 1551). It lies in the Jagiellońskie housing estate.",
+      "de": "Die Straße wurde 1998 nach Barbara Radziwiłłówna (gest. 1551) benannt, der zweiten Ehefrau Sigismunds II. August, Königin von Polen und Großfürstin von Litauen. Sie liegt in der Siedlung Jagiellońskie."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "20/ ul. Barbary Radziwiłłówny /wg Pesel ul. Barbary Radziwiłłówny /"
+      },
+      {
+       "id": "W1",
+       "quote": "Barbara Radziwiłłówna (ur. 6 grudnia 1520–1523 w Wilnie, zm. 8 maja 1551 w Krakowie) – druga małżonka Zygmunta II Augusta, królowa polska, wielka księżna litewska"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Barbary Radziwiłłówny",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 20/ ul. Barbary Radziwiłłówny"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W podaje urodzenie jako przedział 1520–1523, więc data urodzenia nie została wpisana."
+   }
+  },
+  {
+   "ref": "streets:barska",
+   "decision": "corrected",
+   "reason": "Zgubiono zastrzeżenie źródła, że w latach 1849–1855 powstała „przynajmniej” początkowa część ulicy, i jej późniejsze przedłużanie; poprawiono też tautologię „konfederacja, której konfederaci” i etykietę zdarzenia wytyczenia.",
+   "fixed": {
+    "ref": "streets:barska",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związana jest ona z konfederacją barską"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. w związku z konfederacją barską: teren Dębnik i pobliskich Krzemionek Podgórskich był rejonem działań konfederatów podczas ich walk w Krakowie w latach 1768–1772. Ulica, przynajmniej w początkowej części, powstała w latach 1849–1855 jako bezimienna droga do budowanych fortyfikacji. Stopniowo ją przedłużano; na początku XX w. sięgała granicy Podgórza, a jej końcowy odcinek nosił nazwę Podgórska.",
+      "en": "The name was given in 1912 in connection with the Bar Confederation: Dębniki and the nearby Krzemionki Podgórskie were an area where the confederates operated during their fighting in Kraków in 1768–1772. At least the initial part of the street came into being in 1849–1855 as an unnamed road to fortifications then under construction. It was gradually extended; at the beginning of the 20th century it reached the boundary of Podgórze, and its final section was called Podgórska.",
+      "de": "Der Name wurde 1912 im Zusammenhang mit der Konföderation von Bar vergeben: Dębniki und die nahen Krzemionki Podgórskie gehörten während der Kämpfe in Krakau in den Jahren 1768–1772 zum Einsatzgebiet der Konföderierten. Zumindest der Anfangsteil der Straße entstand 1849–1855 als namenloser Weg zu den damals im Bau befindlichen Befestigungen. Sie wurde schrittweise verlängert; Anfang des 20. Jahrhunderts reichte sie bis an die Grenze von Podgórze, und ihr Endabschnitt hieß Podgórska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związana jest ona z konfederacją barską"
+      },
+      {
+       "id": "M1",
+       "quote": "Teren Dębnik i pobliskich Krzemionek Podgórskich był rejonem działań konfederatów podczas ich pobytu i walk w Krakowie w l. 1768-1772."
+      },
+      {
+       "id": "M1",
+       "quote": "Stopniowo przedłużana, na początku XX w. sięgała granicy Podgórza, w związku z czym końcowy jej odcinek nosił nazwę ul. Podgórskiej."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bar",
+     "de": "Bar"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Barska",
+      "precision": "range",
+      "start": 1849,
+      "end": 1855,
+      "original_label": "w l. 1849-1855",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała - przynajmniej w początkowej części - w l. 1849-1855 jako bezimienna droga prowadząca do budowanych na ówczesnych przedpolach miasta fortyfikacji."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Barska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r 1912 (DRK 1912), Związana jest ona z konfederacją barską"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bartosza",
+   "decision": "corrected",
+   "reason": "Źródła nie nazywają „Bartosza” przydomkiem (W1: Wojciech Bartos/Bartosz, od 1794 z nazwiskiem Głowacki); w tekście brakowało też bitwy pod Racławicami, zaułka z planu XVIII-wiecznego, regulacji z 1871 i 1883 r. i oznaczenia „Wysoka”.",
+   "fixed": {
+    "ref": "streets:bartosza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wojciech Bartosz Głowacki",
+       "birth": 1758,
+       "death": 1794,
+       "wiki": "W1",
+       "role": {
+        "pl": "chłop, kosynier insurekcji kościuszkowskiej, chorąży grenadierów krakowskich",
+        "en": "peasant, scytheman in the Kościuszko Uprising, ensign of the Kraków grenadiers",
+        "de": "Bauer, Sensenkämpfer im Kościuszko-Aufstand, Fähnrich der Krakauer Grenadiere"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WOJCIECH GŁOWACKI (Bartosz) (ok. 1758-1794), chłop z podkrakowskiej wsi Rzędowice, bohater powstania kościuszkowskiego, odznaczył się w bitwie pod Racławicami"
+        },
+        {
+         "id": "W1",
+         "quote": "Wojciech Bartos (Bartosz, Kuman), od 1794 z nazwiskiem Głowacki (ur. ok. 1758 w Zakrzowie niedaleko Skalbmierza albo w Rzędowicach, zm. 9 czerwca 1794 w Kielcach) – polski chłop, kosynier w czasie insurekcji kościuszkowskiej, chorąży grenadierów krakowskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WOJCIECH GŁOWACKI (Bartosz) (ok. 1758-1794), chłop z podkrakowskiej wsi Rzędowice, bohater powstania kościuszkowskiego, odznaczył się w bitwie pod Racławicami"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1890 r. na cześć Wojciecha Bartosza Głowackiego (ok. 1758–1794), chłopa z Rzędowic, bohatera powstania kościuszkowskiego, który odznaczył się w bitwie pod Racławicami. Na planie z XVIII w. widnieje tu bezimienny zaułek; obecną postać przybrał po regulacjach w 1871 i 1883 r. W latach osiemdziesiątych XIX w. ulicę oznaczano czasem, być może omyłkowo, jako Wysoką; wcześniejsze nazwy nie są znane.",
+      "en": "The name was given in 1890 in honour of Wojciech Bartosz Głowacki (c. 1758–1794), a peasant from Rzędowice and hero of the Kościuszko Uprising who distinguished himself at the Battle of Racławice. An 18th-century plan shows an unnamed lane here; it took its present form after alterations in 1871 and 1883. In the eighties of the 19th century the street was sometimes marked, perhaps by mistake, as Wysoka; earlier names are not known.",
+      "de": "Der Name wurde 1890 zu Ehren von Wojciech Bartosz Głowacki (um 1758–1794) vergeben, einem Bauern aus Rzędowice und Helden des Kościuszko-Aufstands, der sich in der Schlacht bei Racławice auszeichnete. Ein Plan aus dem 18. Jahrhundert zeigt hier eine namenlose Gasse; ihre heutige Gestalt erhielt sie nach Regulierungen in den Jahren 1871 und 1883. In den achtziger Jahren des 19. Jahrhunderts wurde die Straße manchmal, vielleicht irrtümlich, als Wysoka bezeichnet; frühere Namen sind nicht bekannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WOJCIECH GŁOWACKI (Bartosz) (ok. 1758-1794), chłop z podkrakowskiej wsi Rzędowice, bohater powstania kościuszkowskiego, odznaczył się w bitwie pod Racławicami"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę nadano jej w r. 1890 (W 1892)."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną postac przybrał on po regulacjach w r. 1871 i 1883. Wcześniejszych nazw ulicy nie znamy. W latach osiemdziesiątych XIX w. czasem oznaczano ją - być może omyłkowo - jako ul. Wysoką (P 1885)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Bartosza",
+      "precision": "year",
+      "start": 1871,
+      "end": null,
+      "original_label": "w r. 1871",
+      "ev": {
+       "id": "M1",
+       "quote": "Na XVIII-wiecznym Planie Kołłątajowskim (P 1785) widnieje w tym miejscu bezimienny zaułek. Obecną postac przybrał on po regulacjach w r. 1871 i 1883."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Bartosza",
+      "precision": "year",
+      "start": 1883,
+      "end": null,
+      "original_label": "i 1883",
+      "ev": {
+       "id": "M1",
+       "quote": "Na XVIII-wiecznym Planie Kołłątajowskim (P 1785) widnieje w tym miejscu bezimienny zaułek. Obecną postac przybrał on po regulacjach w r. 1871 i 1883."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bartosza",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę nadano jej w r. 1890 (W 1892)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bartosza_glowackiego",
+   "decision": "corrected",
+   "reason": "M1 odsyła po biogram do hasła „Bartosza, ulica”, więc chodzi o bohatera insurekcji, a nie o akordeonistę; W2 zawiera cytowalny biogram (1758–1794, chłop, uczestnik insurekcji), dlatego uzupełniono daty i rolę oraz usunięto flagi homonym_risk i no_biography.",
+   "fixed": {
+    "ref": "streets:bartosza_glowackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bartosz Głowacki",
+       "birth": 1758,
+       "death": 1794,
+       "wiki": null,
+       "role": {
+        "pl": "chłop, uczestnik insurekcji kościuszkowskiej",
+        "en": "peasant, participant in the Kościuszko Uprising",
+        "de": "Bauer, Teilnehmer am Kościuszko-Aufstand"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Bartosz Głowacki (1758–1794) – polski chłop, uczestnik insurekcji kościuszkowskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1912 (DRK 1912). Nazwa pamiątkowa (biogram por. Bartosza, ulica)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę pamiątkową na cześć Bartosza Głowackiego (ok. 1758–1794), chłopa i uczestnika insurekcji kościuszkowskiej, nadano w 1912 r. Wcześniej była to bezimienna droga za c.k. Szkołą Kadecką, prowadząca do kolei.",
+      "en": "The commemorative name in honour of Bartosz Głowacki (c. 1758–1794), a peasant who took part in the Kościuszko Uprising, was given in 1912. Before that it was an unnamed road behind the Imperial and Royal Cadet School, leading to the railway.",
+      "de": "Der Gedenkname zu Ehren von Bartosz Głowacki (um 1758–1794), einem Bauern und Teilnehmer am Kościuszko-Aufstand, wurde 1912 vergeben. Zuvor war es ein namenloser Weg hinter der k. k. Kadettenschule, der zur Eisenbahn führte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej droga za CK Szkołą Kadecką do kolei nazwę otrzymała w r. 1912 (DRK 1912). Nazwa pamiątkowa (biogram por. Bartosza, ulica)."
+      },
+      {
+       "id": "W2",
+       "quote": "Bartosz Głowacki (1758–1794) – polski chłop, uczestnik insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Bartosza Głowackiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej droga za CK Szkołą Kadecką do kolei nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Rok urodzenia przybliżony: hasło „Bartosza, ulica”, do którego odsyła monografia, podaje „ok. 1758”. W2 to strona ujednoznaczniająca, dlatego użyto z niej tylko cytatu biograficznego; W1 dotyczy akordeonisty."
+   }
+  }
+ ]
+}

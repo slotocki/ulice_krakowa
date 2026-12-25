@@ -1,0 +1,722 @@
+{
+ "batch": "S08-AUDIT-B032",
+ "objects": [
+  {
+   "ref": "streets:nawloci",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 i J1: data 2026-03-19, Dzielnica XVIII i wniosek mieszkańców zgodne; znaczenie „nawłoć” to samo odczytanie słowa, nie treść aktu.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=documented („Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”), a ani uchwała, ani uzasadnienie nie mówią, od czego pochodzi nazwa; „Nazwa utworzona od rzeczownika »nawłoć«” jest odczytaniem z nazwy.",
+     "evidence": "B1: „Nadaje się nazwę ul. Nawłoci dla drogi położonej w Dzielnicy XVIII Nowa Huta”; J1: „Z wnioskiem o nazwanie drogi nazwą Nawłoci wystąpili mieszkańcy Krakowa” (brak motywacji lub znaczenia)",
+     "fix": "etymology.basis: „document” → „name_only” (knowledge=name_only); teksty PL/EN/DE, zdarzenie i źródła bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:nazaretanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono, że tekst ogranicza się do odczytania przymiotnika od Nazaretu, a EN „Of Nazareth” i DE „Aus Nazaret” są poprawne."
+  },
+  {
+   "ref": "streets:nazertanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; forma „Nazertańska” bliska Nazaretańskiej, lecz pochodzenie uczciwie pozostawiono jako nieustalone, z kategorią „Inne”."
+  },
+  {
+   "ref": "streets:naleczowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: 27 września 1995 r., Dzielnica X i przecznica ul. Leczniczej zgodne; związek z Nałęczowem nie pada w akcie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=documented („Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”), choć „Nazwa utworzona od miejscowości Nałęczów” to wyłącznie odczytanie z brzmienia. Przy identycznym rodzaju dowodu ul. Normandzka, Nefrytowa i Norymberska mają name_only.",
+     "evidence": "B1: „22/ ul. Nałęczowska - położonej w Dzielnicy X, przecznicy z ulicy Leczniczej, pierwszej w lewo od ulicy Myślenickiej” (sama nazwa i położenie, bez pochodzenia)",
+     "fix": "etymology.basis: „document” → „name_only” (knowledge=name_only); teksty PL/EN/DE, zdarzenie i źródło bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:nefrytowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: uchwała LXI/602/96 z 16 października 1996 r., Dzielnica XII; nefryt jako minerał to odczytanie słowa, stopień name_only uczciwy."
+  },
+  {
+   "ref": "streets:niebieska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyjaśnienie przymiotnika „niebieska” i literal Blue/Blau są poprawne, nic nie dopowiedziano o miejscu."
+  },
+  {
+   "ref": "streets:niebyla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: 14 maja 1997 r., Dzielnica XVII, przecznica Kantorowickiej; objaśniono tylko słowo „niebyły”, bez zmyślania motywacji."
+  },
+  {
+   "ref": "streets:niecala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do ul. Zamenhofa Ludwika (dawna nazwa innej ulicy), więc słusznie nie użyto go dla ul. Niecałej w Dzielnicy IX; odczytanie słowa poprawne."
+  },
+  {
+   "ref": "streets:nieduza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „nieduża” objaśniona jako niewielka, EN „not large, small” i DE „nicht groß, klein” zgodne."
+  },
+  {
+   "ref": "streets:niedzicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik jednoznacznie prowadzi do Niedzicy, tekst nie dodaje faktów ponad nazwę miejscowości."
+  },
+  {
+   "ref": "streets:niedzwiedziny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: korekta z 11 lipca 2001 r. zapisu z uchwały z 24 października 1977 r. „Niedźwiedziany” na „Niedźwiedziny” oddana wiernie i nie pokazana jako nadanie nazwy."
+  },
+  {
+   "ref": "streets:niepokalanej_marii_panny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Marię z Nazaretu i wspiera wskazanie osoby; nic w dowodach nie mówi o kościele ani innym obiekcie pośredniczącym.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel twierdzi: „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt”, chociaż nie ma na to dowodu, a etymologia mówi, że nazwa „odnosi się do Maryi Panny” wprost.",
+     "evidence": "W1: „Maria z Nazaretu […] matka Jezusa Chrystusa” (jedyny dowód; brak wzmianki o kościele, parafii lub innym obiekcie)",
+     "fix": "patronage.kind: „indirect” → „person” (basis name_only), aby zniknęło zdanie o pośrednim odniesieniu; tekst etymologii PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:niepolomska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (dzielnica drukowana Dąbie): 1912 r., droga wzdłuż wału Białuchy, kierunek Niepołomice i forma „Niepołomicka” (DRK 1928) zgodne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "W widocznym opisie źródła jest niepoprawiony błąd OCR: „hasło: Niep ołom ska, ulica”.",
+     "evidence": "M1, tytuł hasła: „Niep ołom ska, ulica” (s. 111), właściwie „Niepołomska, ulica”",
+     "fix": "Opis źródła: „s. 111 (hasło: Niepołomska, ulica)”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:nierowna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „nierówna” objaśniona słownikowo, EN „uneven, undulating” i DE „uneben, wellig” oddają sens."
+  },
+  {
+   "ref": "streets:nieszawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia trzy miejscowości Nieszawa; tekst mówi ogólnie o „miejscowości Nieszawa”, nie wybiera żadnej i nie cytuje W1, a homonim jest oflagowany."
+  },
+  {
+   "ref": "streets:nietoperzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa to dopełniacz l. mn. od „nietoperz”, literal Bats/Fledermäuse trafne."
+  },
+  {
+   "ref": "streets:niewielka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „niewielka” = mała, tłumaczenia small/klein wierne."
+  },
+  {
+   "ref": "streets:niewiernego_tomasza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i W1 dotyczą ul. św. Tomasza i słusznie ich nie użyto; W2 potwierdza apostoła Tomasza, lecz nie pośredni charakter nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel twierdzi: „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt”, choć żaden dowód nie dotyczy pochodzenia nazwy zaułka, a etymologia wskazuje wprost apostoła i jego przydomek.",
+     "evidence": "W2: „Tomasz Apostoł […] postać biblijna, jeden z 12 apostołów Chrystusa” (brak informacji o pośrednictwie kościoła lub obiektu)",
+     "fix": "patronage.kind: „indirect” → „person” (basis name_only), aby zniknęło zdanie o pośrednim odniesieniu; tekst etymologii PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:niezapominajek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie nazwy rośliny poprawne, literal Forget-me-nots/Vergissmeinnicht trafne."
+  },
+  {
+   "ref": "streets:nieznana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „nieznana” objaśniona tylko słownikowo, tłumaczenia unknown/unbekannt poprawne."
+  },
+  {
+   "ref": "streets:nikifora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 (Nikifor Krynicki) jest tylko kandydatem; panel uczciwie mówi, że nie ustalono, o którą osobę chodzi, i nie podaje dat malarza."
+  },
+  {
+   "ref": "streets:niska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie przymiotnika „niska” nie twierdzi, że ulica faktycznie leży nisko, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:niwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: przeniesiona nazwa terenowa, powstanie w latach dwudziestych i nazwa około 1928 r. oddane wiernie; niespójny jest tylko nagłówek.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, a ten sam panel niżej: „nazwę otrzymała około 1928 r.” i „ok. 1928 · Nadanie nazwy”. Data przybliżona jest znana.",
+     "evidence": "M1: „nazwę otrzymała około r. 1928 (DRK 1928)”",
+     "fix": "Nagłówek przy zdarzeniu circa: PL „Nazwa z ok. 1928 r.”; EN „Named c. 1928”; DE „Name um 1928 vergeben“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:nizinna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: droga rokadowa 1880–1890, Ojcowska z lat dwudziestych, przemianowanie w 1951 r. i położenie nad Białym Prądnikiem zgodne we wszystkich językach."
+  },
+  {
+   "ref": "streets:noblistow_polskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 i J1: 7 lutego 2024 r., przedłużenie ul. Sosabowskiego i „godne ich uhonorowanie” zgodne; patronat zbiorowy udokumentowany."
+  },
+  {
+   "ref": "streets:norberta_barlickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: rola działacza i przywódcy PPS zgodna, tekst podaje 1880–1941, ale karta patrona pokazuje „ok. 1880”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1880 – 1941”, choć data urodzenia jest dokładna; to fałszywa niepewność, sprzeczna z tekstem „(1880–1941)”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” w funkcji ca() dopasowuje końcówkę słowa „czerwCA 1880” (tak samo „marca”, „lipca”). Błąd systemowy: w wydaniu 2026-12-24 ma go 343 z 376 dat ulic oznaczonych jako przybliżone.",
+     "evidence": "W1: „Norbert Stanisław Barlicki (ur. 6 czerwca 1880 w Sieciechowie, zm. 6 sierpnia lub 27 września 1941 w Auschwitz-Birkenau)”",
+     "fix": "birth_circa=false; karta: PL/EN/DE „1880 – 1941”. We wzorcu wymagać granicy słowa, np. „(?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie|\\?)\\s*”, i ponownie wygenerować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:normandzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: uchwała LXXXVI/821/97 z 16 lipca 1997 r., Dzielnica VIII; odniesienie do Normandii uczciwie oznaczone jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:norymberska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: 17 listopada 2004 r., końcowy odcinek ul. Ruczaj; motywacji z W1 (partnerstwo miast) zgodnie z regułą nie podano jako faktu."
+  },
+  {
+   "ref": "streets:nowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: związek z pl. Nowym, plan 1785 bez nazwy, Rybna w 1844 r., obecna nazwa z 1881 r. i zastrzeżenia „prawdopodobnie/zapewne” zachowane także w EN i DE."
+  },
+  {
+   "ref": "streets:nowa_gorka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: uchwała LVII/456/00 z 12 lipca 2000 r., os. Witkowice II w Dzielnicy IV; objaśniono tylko oba człony nazwy."
+  },
+  {
+   "ref": "streets:nowogrodzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: 14 czerwca 1991 r., zmiana z M. Buczka; rozbieżność zapisu „Nowogrodzka”/„Nowogródzka” ujawniono, a Nowogródek wynika z formy miejskiej (name_only)."
+  },
+  {
+   "ref": "streets:nowohucka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: wytyczenie i nazwa w 1965 r., przedłużenie ul. Powstańców Wielkopolskich (dawnej Płaszowskiej) oraz połączenie Nowej Huty z Podgórzem zgodne."
+  },
+  {
+   "ref": "streets:nowolipki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów i pochodzenie uczciwie nieustalone, lecz kategoria sugeruje rozstrzygnięcie, którego nie ma.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje kategorię „Miejsce w Krakowie”, a zaraz pod nią „Pochodzenie nieustalone”; żaden dowód nie wskazuje, że nazwa pochodzi od miejsca w Krakowie.",
+     "evidence": "DOWODY: (brak); nota: „Brak dowodu; pochodzenia nazwy nie da się uczciwie odczytać.”",
+     "fix": "category: „local_place” → „other” (PL „Inne”, EN „Other”, DE „Sonstiges”); patronage.kind: „none” → „unknown”, basis „none”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:nowoorawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst rozkłada nazwę na „nowo-” i „orawska” (od Orawy) i nie dodaje żadnych faktów o ulicy."
+  },
+  {
+   "ref": "streets:nowosadecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje tylko przebieg ulicy i słusznie nie służy za źródło pochodzenia; przymiotnik od Nowego Sącza odczytano poprawnie w trzech językach."
+  },
+  {
+   "ref": "streets:nowotarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „nowotarska” jednoznacznie od miasta Nowy Targ, EN i DE wierne."
+  },
+  {
+   "ref": "streets:nowowiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: Nowa Wieś, dokument z 1367 r., włączenie w 1909 r., dawne nazwy części południowej i północnej oraz nazwa z 1912 r. zgodne."
+  },
+  {
+   "ref": "streets:nowy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: Libuszhof, powstanie około połowy XIX w., plac Kupa i nazwa około 1880 r. zgodne; niespójny jest tylko nagłówek.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, a ten sam panel niżej: „nazwę Plac Nowy przyjął około 1880 r.” i „ok. 1880 · Zmiana nazwy”. Data przybliżona jest znana.",
+     "evidence": "M1: „Nazwę obecną przyjął około r. 1880 (W 1880: Plac Nowy, dawniej Kupa)”",
+     "fix": "Nagłówek przy zdarzeniu circa: PL „Nazwa z ok. 1880 r.”; EN „Named c. 1880”; DE „Name um 1880 vergeben”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:obopolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: lata dwudzieste, wcześniejsza nazwa zwyczajowa i niepewna motywacja z „podobno” zachowane; rok 1927 pochodzi z oznaczenia Dziennika, nie z opisu otwarcia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "„w 1927 r. została w Łobzowie otwarta i uregulowana” podaje rok publikacji źródła jako pewną datę otwarcia ulicy; monografia datuje ulicę tylko na lata dwudzieste.",
+     "evidence": "M1: „Istnieje od lat dwudziestych. […] (Otwarcie i uregulowanie w Łobzowie ulicy tzw. Obopólnej DRK 1927)”",
+     "fix": "PL: „Ulica istnieje od lat dwudziestych XX w.; w aktach miejskich z 1927 r. odnotowano otwarcie i uregulowanie w Łobzowie ulicy „tzw. Obopólnej”.” EN: “The street has existed since the 1920s; municipal records from 1927 note the opening and regulation of the “so-called Obopólna” street in Łobzów.” DE: „Die Straße besteht seit den 1920er Jahren; städtische Akten von 1927 vermerken die Eröffnung und Regulierung der „sogenannten Obopólna“ in Łobzów.“ (zastępuje pierwsze zdanie; dalszy ciąg bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:obozowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 (Stalag 369) nie dowodzi związku z ulicą i słusznie go nie użyto; tekst mówi tylko o przymiotniku od „obóz”."
+  },
+  {
+   "ref": "streets:obozna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: droga do szańca FS 10 z l. 1850–1855, przekaz ustny o obozie, Miechowska 1912 i Oboźna 1917 zgodne, zastrzeżenie przekazu ustnego zachowane."
+  },
+  {
+   "ref": "streets:obronna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „obronna” objaśniona jako służąca obronie, literal Defensive/Defensiv poprawne."
+  },
+  {
+   "ref": "streets:obrony_tynca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 (konfederacja barska) w dostępnym fragmencie nie wspomina Tyńca, więc uczciwie napisano, że nie ustalono, o które wydarzenie chodzi."
+  },
+  {
+   "ref": "streets:obroncow_helu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: obrona Helu przez polskie oddziały w 1939 r.; tekst i źródło zgodne, patronat zbiorowy oznaczony jako odczytany z nazwy."
+  },
+  {
+   "ref": "streets:obroncow_krzyza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: 26 kwietnia 1991 r., odcinek ul. W. Majakowskiego od Żeromskiego do Broniewskiego zgodny; M1 i M2 (Św. Krzyża) słusznie odrzucone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel mówi „Potwierdzone w źródle” i „Nazwa odnosi się do obrońców krzyża”, ale nie ujawnia, że nie wiadomo, o jakich obrońców i jakie wydarzenie chodzi; akt podaje samą nazwę. Przy ul. Obrony Tyńca taką niewiadomą pokazano.",
+     "evidence": "B1: „Zmienia się dotychczasowa nazwę ulicy W. Majakowskiego na odcinku od ulicy S. Żeromskiego do ulicy W. Broniewskiego na ulicę Obrońców Krzyża” (brak motywacji)",
+     "fix": "Pierwsze zdanie: PL „Nazwa odnosi się do obrońców krzyża; nie ustalono, do jakiego wydarzenia nawiązuje.” EN “The name refers to the defenders of the cross; it has not been established which event is meant.” DE „Der Name bezieht sich auf die Verteidiger des Kreuzes; es ist nicht geklärt, welches Ereignis gemeint ist.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:estakada_obroncow_lwowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do odczytania „obrońcy Lwowa” bez wskazywania konkretnych walk, stopień name_only uczciwy."
+  },
+  {
+   "ref": "streets:obroncow_modlina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: obrona Twierdzy Modlin 14–29 września 1939 r.; tekst podaje rok 1939 i twierdzę zgodnie ze źródłem."
+  },
+  {
+   "ref": "streets:obroncow_poczty_gdanskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: polscy pocztowcy i data 1 września 1939 r. zgodne, lecz panel nie wymienia źródła tych informacji.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel nie ma sekcji „Źródła”, choć tekst podaje fakty z W1 („polskich pocztowców, którzy 1 września 1939 r. bronili gmachu poczty”). Obrońców Helu, Modlina, Tobruku i Warszawy mają odpowiednie źródło; tu etymology.ev jest puste, a cytat W1 trafił do patronage.ev.",
+     "evidence": "W1: „obrona gmachu Poczty Polskiej w Wolnym Mieście Gdańsku przez zorganizowaną grupę polskich pocztowców, trwała od rana do wieczora 1 września 1939”",
+     "fix": "Dodać W1 z tym cytatem do etymology.ev, aby panel pokazał źródło „Wikipedia: Obrona Poczty Polskiej w Gdańsku”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:obroncow_tobruku",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: siły alianckie oblężone w libijskim porcie w 1941 r.; tekst nie wychodzi poza ten opis, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:obroncow_warszawy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis obrony z września 1939 r. zgodny z W1, ale sama nazwa nie wskazuje roku, a dokumentu nadania brak.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "„…czyli żołnierzy Wojska Polskiego i wspierającej ich ludności cywilnej, którzy bronili miasta we wrześniu 1939 r.” podaje jedno wydarzenie jako pewne, choć nazwa „Obrońców Warszawy” go nie określa, a miasta broniono też w innych latach. Niepewność nie jest pokazana.",
+     "evidence": "W1: „Obrona Warszawy (1939) […] w dniach 1–28 września 1939 roku” (artykuł o bitwie, bez związku z ulicą; dokumentu nadania brak)",
+     "fix": "PL „Nazwa odnosi się do obrońców Warszawy, prawdopodobnie żołnierzy Wojska Polskiego i wspierającej ich ludności cywilnej, którzy bronili miasta we wrześniu 1939 r.” EN “The name refers to the defenders of Warsaw, probably the soldiers of the Polish Army and the civilians supporting them who defended the city in September 1939.” DE „Der Name bezieht sich auf die Verteidiger Warschaus, wahrscheinlich auf die Soldaten der Polnischen Armee und die sie unterstützenden Zivilisten, die die Stadt im September 1939 verteidigten.“"
+    }
+   ]
+  }
+ ]
+}

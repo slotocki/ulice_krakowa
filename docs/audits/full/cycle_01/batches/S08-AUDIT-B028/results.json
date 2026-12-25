@@ -1,0 +1,766 @@
+{
+ "batch": "S08-AUDIT-B028",
+ "objects": [
+  {
+   "ref": "streets:mariana_langiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano M1 i W1 (1827–1887, dyktator powstania) z panelem: wytyczenie w latach 30. i nazwa z 1937 r. zgodne, więzienie na Wawelu i emigracja do Szwajcarii wiernie oddane w EN i DE."
+  },
+  {
+   "ref": "streets:mariana_markowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995) dowodzi nadania, W1 wymienia trzech Marianów Markowskich; panel uczciwie pisze, że nie ustalono osoby. Plakietka „bez dokumentu nadania” z pakietu jest już zmieniona w bieżącym js/i18n.js, więc jej nie zgłoszono."
+  },
+  {
+   "ref": "streets:mariana_raciborskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i W1 zgodne co do botanika, nazwy J. Brodowicza Boczna do 1951 r. i dyrekcji Ogrodu od 1912 r.; błędny jest tylko zapis roku śmierci na karcie patrona.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „1863 – ok. 1917”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "W1: „zm. 17 marca 1917 w Zakopanem”; M1: „(1863-1917)”",
+     "fix": "Karta patrona: „1863 – 1917” (EN/DE tak samo: „1863 – 1917”, bez „c.”/„um”); usunąć death_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mariana_smoluchowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie pod koniec lat 50., nazwa z 1960 r., profesura we Lwowie i od 1913 r. na UJ; panel, EN i DE podają to samo, daty 1872–1917 zgodne z W1."
+  },
+  {
+   "ref": "streets:mariana_sloneckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jedyny dowód W1 (malarz i konserwator, 1886–1969) użyty tylko jako biogram; brak dokumentu nadania pokazany jako nieustalona data i „prawdopodobny patron”."
+  },
+  {
+   "ref": "streets:marii_bobrzeckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza farmaceutkę z konspiracyjnej grupy PPS i daty 1898–1957; karta patronki zniekształca rok śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „1898 – ok. 1957”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "W1: „zm. 23 lipca 1957 w Krakowie”",
+     "fix": "Karta patrona: „1898 – 1957” (EN/DE tak samo: „1898 – 1957”, bez „c.”/„um”); usunąć death_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_dabrowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pisarka (1889–1965) z W1 podana z „najprawdopodobniej”, a W2 uzasadnia ostrzeżenie o innych Mariach Dąbrowskich; tytuł „Noce i dnie” poprawnie objaśniony w EN i DE."
+  },
+  {
+   "ref": "streets:marii_grzegorzewskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1887–1967 oraz „twórczyni pedagogiki specjalnej w Polsce” zgodne z W1; nazwa opisana jako odczytana z brzmienia, EN i DE bez dodatków."
+  },
+  {
+   "ref": "streets:marii_i_boleslawa_wyslouchow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Biogram Bolesława (1855–1937) zgodny z W1, brak biogramu Marii jawnie zaznaczony; w DE zmieniono rolę współorganizatora na współzałożyciela.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE (tekst i rola): „Mitbegründer der bäuerlichen Bewegung” znaczy „współzałożyciel”, a PL i EN mówią o współorganizatorze ruchu ludowego.",
+     "evidence": "W1: „polski współorganizator ruchu ludowego w Galicji”",
+     "fix": "PL bez zmian: „…był polskim publicystą i współorganizatorem ruchu ludowego w Galicji.” EN bez zmian: “…was a Polish political writer and co-organizer of the peasant movement in Galicia.” DE: „Der Name bezieht sich auf Maria und Bolesław Wysłouch. Bolesław Wysłouch (1855–1937) war ein polnischer Publizist und Mitorganisator der Bauernbewegung in Galizien.“ Rola DE: „polnischer Publizist, Mitorganisator der Bauernbewegung in Galizien“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_jaremy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarka, rzeźbiarka i scenografka (1908–1958) dokładnie jak w W1; „Bühnenbildnerin” i „stage designer” poprawnie oddają scenografkę."
+  },
+  {
+   "ref": "streets:marii_jasnorzewskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozwinięcie nazwiska do Pawlikowska-Jasnorzewska i opis poetki zgodne z W1; karta patronki błędnie przybliża rok śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „1891 – ok. 1945”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "W1: „zm. 9 lipca 1945 w Manchesterze”",
+     "fix": "Karta patrona: „1891 – 1945” (EN/DE tak samo: „1891 – 1945”, bez „c.”/„um”); usunąć death_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_konopnickiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono z M1 etapy 1911, 1912, 1922, 1929 i lata 70.; daty zdarzeń zgodne, lecz nazwa Podgórska trafiła w tekście do niewłaściwego etapu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie „…a w 1929 r. okolic Matecznego; jej prowizoryczny dalszy ciąg nazywano nieoficjalnie ul. Podgórską” sugeruje przedłużenie za Matecznym z 1929 r. Źródło odnosi tę nazwę do wcześniejszego, prowizorycznego ciągu z planu z 1916 r. Ten sam układ w EN i DE.",
+     "evidence": "M1: „Jej prowizoryczny ciąg dalszy pierwotnie (P 1916) nosił nieoficjalną nazwę ul. Podgórskiej (prowadził w kierunku Podgórza). W r. 1929 ulica dochodziła już w okolicę Matecznego”",
+     "fix": "PL: „W budowie przeszkodziła I wojna światowa; prowizoryczny dalszy ciąg ulicy nosił pierwotnie (plan z 1916 r.) nieoficjalną nazwę ul. Podgórska. W 1922 r. ulica sięgała dzisiejszego Ronda Grunwaldzkiego, a w 1929 r. okolic Matecznego.” EN: “The First World War hindered construction; the street’s provisional continuation at first bore the unofficial name Podgórska Street (plan of 1916). In 1922 the street reached today’s Rondo Grunwaldzkie, and in 1929 the Mateczny area.” DE: „Der Erste Weltkrieg behinderte den Bau; die provisorische Fortsetzung der Straße trug zunächst (Plan von 1916) den inoffiziellen Namen ul. Podgórska. 1922 reichte die Straße bis zum heutigen Rondo Grunwaldzkie, 1929 bis in die Gegend von Mateczny.“ Pozostałe zdania bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_kownackiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.04.1995) nazywa przedłużenie ul. Hanny Mortkowicz-Olczakowej w Dzielnicy XVII; opis i daty pisarki 1894–1982 zgodne z W1, tłumaczenia pełne."
+  },
+  {
+   "ref": "streets:marii_orwid",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.07.2021) i J1 potwierdzają łącznik Wielicka–Jakubowskiego przy Szpitalu Uniwersyteckim oraz patronkę; błędnie pokazano rok urodzenia, zgodny w J1 i W1.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „ok. 1930 – 2009”, choć rok urodzenia jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "J1: „ur. 23 lipca 1930 roku w Przemyślu”; W1: „ur. 23 lipca 1930 we Lwowie”",
+     "fix": "Karta patrona: „1930 – 2009” (EN/DE tak samo: „1930 – 2009”, bez „c.”/„um”); usunąć birth_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_sklodowskiej_curie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (1890, Pańska 1892, przemianowanie 1951) i B1 (korekta pisowni 1994) dobrze streszczone w tekście; błędne są rok śmierci na karcie i rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „1867 – ok. 1934”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "W1: „zm. 4 lipca 1934 w Passy”; M1: „(1867-1934)”",
+     "fix": "Karta patrona: „1867 – 1934” (EN/DE tak samo: „1867 – 1934”, bez „c.”/„um”); usunąć death_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje rok korekty pisowni jako rok nazwy, choć ulica nosi imię uczonej od 1951 r.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic”; M1: „Ulicę przemianowano w r. 1951.”",
+     "fix": "Nagłówek PL: „Nazwa z 1951 r.”, EN: “Named in 1951”, DE: „Name von 1951“ (year = 1951). Zdarzenie z 13 maja 1994 r. pozostaje w dziejach nazwy jako korekta pisowni."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mariusza_zaruskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (16.10.1996) opisuje przecznicę ul. Chałubińskiego w Dzielnicy X; generał, taternik i pionier żeglarstwa (1867–1941) zgodny z W1."
+  },
+  {
+   "ref": "streets:marka_eminowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 zmienia ul. Emila Dziedzica 30.08.2017, J1 opisuje nauczyciela V LO; pominięto słusznie biogram Szwai z tego samego uzasadnienia, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:marka_kublinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.02.1997) wskazuje przecznicę ul. Zagłoby w Dzielnicy XVIII; daty 1931–1950 i rola ofiary represji stalinowskich zgodne z W1."
+  },
+  {
+   "ref": "streets:marka_nawary",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 zmienia ul. Zygmunta Młynarskiego 30.08.2017; J1 i W1 zgodnie podają 1956–2011 i urząd marszałka województwa, co panel powtarza."
+  },
+  {
+   "ref": "streets:marszalka_ferdinanda_focha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1 potwierdzają ciąg 1932 – Puszkina 1951 – przywrócenie 1990, a rok 1990 w nagłówku ma sens; na karcie patrona zniekształcono rok śmierci.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel podaje „1851 – ok. 1929”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+     "evidence": "W1: „zm. 20 marca 1929 w Paryżu”; M1: „(1851-1929)”",
+     "fix": "Karta patrona: „1851 – 1929” (EN/DE tak samo: „1851 – 1929”, bez „c.”/„um”); usunąć death_circa. Przyczyna: wyrażenie „ca\\.?\\s*” + rok w scripts/curation2/release_projection.py trafia w końcówkę nazwy miesiąca (marca, czerwca, lipca); potrzebna granica słowa przed „ca”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marszalka_jozefa_pilsudskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i B1 cały ciąg: Wolska 1807, przedłużenie w latach 60. XIX w., 1933, Manifestu Lipcowego 1948, przywrócenie 1990; zachowano „przypuszczalnie” przy Oleandrach."
+  },
+  {
+   "ref": "streets:most_marszalka_jozefa_pilsudskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 dotyczy ulicy i dobrze posłużyło tylko za biogram, ale lokalny tekst uchwały VI/50/90 (bip/text/11068.txt) zawiera zmianę nazwy właśnie tego mostu, której panel nie zna.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "„Data nadania nieustalona” i brak dziejów nazwy, mimo że uchwała nr VI/50/90 z 8 września 1990 r. zmienia nazwę mostu. W naming_acts.json akt przypięto wyłącznie do bliźniaczego rekordu landmarks:most_pilsudskiego (krk:002792).",
+     "evidence": "data/curation/evidence/bip/naming_acts.json, bip:uchwala:11068, § 1 ust. 1 pkt 13: „Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego,”",
+     "fix": "Dodać zdarzenie act_adopted 1990-09-08, nazwa „Marszałka Józefa Piłsudskiego”, i nagłówek „Nazwa z 1990 r.” (EN “Named in 1990”, DE „Name von 1990“)."
+    },
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Pominięto główny fakt: do 1990 r. most nazywał się Mostem Tadeusza Kościuszki. Stopień wiedzy „odczytane z nazwy” jest zaniżony, bo akt wprost podaje nazwę z imieniem i nazwiskiem patrona.",
+     "evidence": "bip:uchwala:11068, § 1: „Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy:”, pkt 13: „Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego,”",
+     "fix": "knowledge = documented. PL: „Nazwa upamiętnia Józefa Piłsudskiego (1867–1935), dowódcę w Legionach Polskich, Tymczasowego Naczelnika Państwa, Naczelnego Wodza i Marszałka Polski. Uchwałą Rady Miasta z 8 września 1990 r. Most Tadeusza Kościuszki przemianowano na Most Marszałka Józefa Piłsudskiego, wracając do nazwy tradycyjnej.” EN: “The name honours Józef Piłsudski (1867–1935), a commander in the Polish Legions, Provisional Chief of State, Commander-in-Chief and Marshal of Poland. By a City Council resolution of 8 September 1990, Most Tadeusza Kościuszki (Tadeusz Kościuszko Bridge) was renamed Most Marszałka Józefa Piłsudskiego, a return to its traditional name.” DE: „Der Name ehrt Józef Piłsudski (1867–1935), einen Kommandeur in den Polnischen Legionen, Provisorischen Staatschef, Oberbefehlshaber und Marschall von Polen. Mit Beschluss des Stadtrats vom 8. September 1990 wurde die Brücke Most Tadeusza Kościuszki (Tadeusz-Kościuszko-Brücke) in Most Marszałka Józefa Piłsudskiego umbenannt und erhielt damit ihren traditionellen Namen zurück.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "sources",
+     "problem": "Jedynym źródłem mostu jest hasło o ulicy Piłsudskiego; brakuje aktu, który nadał mostowi obecną nazwę.",
+     "evidence": "bip:uchwala:11068: „w sprawie zmiany nazw ulic, placów i mostów.”",
+     "fix": "Dodać jako pierwsze źródło: Uchwała nr VI/50/90 z dnia 8 września 1990 r. (zmienia nazwę); monografię zostawić jako źródło biogramu."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marszalka_mikolaja_wolskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.03.2003) nadaje nazwę bez biogramu; z osób w W1 tylko Wolski 1553–1630 był marszałkiem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta mówi „Prawdopodobny patron” i ostrzega, że nazwa „może upamiętniać kogoś innego”, a etymologia (PL, EN, DE) podaje tę samą osobę jako pewną: „Nazwa upamiętnia Mikołaja Wolskiego (1553–1630)”. Tożsamość jest wnioskiem z tytułu „Marszałek”, nie treścią aktu.",
+     "evidence": "B1: „ul. Marszałka Mikołaja Wolskiego” (bez dat i roli); W1 (strona ujednoznaczniająca): „Mikołaj Wolski (1553–1630) z Podhajec, h. Półkozic – marszałek wielki koronny”",
+     "fix": "PL: „Nazwa odnosi się najprawdopodobniej do Mikołaja Wolskiego (1553–1630), marszałka wielkiego koronnego.” EN: “The name most probably refers to Mikołaj Wolski (1553–1630), Grand Marshal of the Crown of Poland.” DE: „Der Name bezieht sich höchstwahrscheinlich auf Mikołaj Wolski (1553–1630), Großmarschall der polnischen Krone.“ Drugie zdanie bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:martenowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do odczytania słowa (piec martenowski do wytopu stali), a „open-hearth furnace” i „Martinofen” to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:marynarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie przymiotnika przez marynarzy i żeglugę jest samym odczytaniem słowa, literal „Sailors’” / „Matrosen” poprawny."
+  },
+  {
+   "ref": "streets:marzanny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; panel podaje dwa odczytania (imię i kukła obrzędowa) i jawnie nie rozstrzyga, EN i DE zachowują to zastrzeżenie."
+  },
+  {
+   "ref": "streets:masarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza zawód masarza, powstanie około 1916 r. i sąsiedztwo rzeźni z lat 1877–1878; nagłówek przeczy jednak znanemu przybliżonemu rokowi nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona”, choć ten sam panel podaje niżej „ok. 1920 · Nadanie nazwy” i „nazwę otrzymała około 1920 r.”.",
+     "evidence": "M1: „nazwę typu odzawodowego […] otrzymała około r. 1920 (DRK 1920)”",
+     "fix": "Nagłówek PL: „Nazwa z ok. 1920 r.”, EN: “Named c. 1920”, DE: „Name von um 1920“ lub „Benannt um 1920“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:matematykow_krakowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 o krakowskiej szkole matematycznej nie dowodzi nadania i słusznie go nie użyto; tekst poprzestaje na odczytaniu „matematycy krakowscy”, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:mateusza_birkuta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (16.07.1997, Dzielnica XVII) i W2 potwierdzają fikcyjnego murarza z filmu Wajdy z 1976 r.; tytuły „Man of Marble” i „Der Mann aus Marmor” poprawne."
+  },
+  {
+   "ref": "streets:matki_pauli_zofii_tajber",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "B1 (11.10.2000) zmienia nazwę odcinka ul. Glogera i panel to oddaje, brak biogramu jawny; opis odcinka jest niezrozumiały tylko w EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN: „between ulica Piaszczysta and ulica Białoprądnicka and the PKP railway viaduct” – nie wiadomo, co jest początkiem, a co końcem odcinka; PL i DE to rozróżniają.",
+     "evidence": "B1: „/pomiędzy ul. Piaszczystą i Białoprądnicką a wiaduktem PKP/”",
+     "fix": "PL bez zmian. EN: “By a City Council resolution of 11 October 2000 it was given to the section of ulica Zygmunta Glogera running from ulica Piaszczysta and ulica Białoprądnicka to the PKP railway viaduct.” DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:maurycego_beniowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: ok. 1746–1786, nazwa Koniecznego 1937, obecna 1952; tu „ok.” przy roku urodzenia jest prawdziwe, bo tak podaje monografia, a „zdobywca Madagaskaru” to jej określenie."
+  },
+  {
+   "ref": "streets:maurycego_mochnackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Publicysta i jeden z przywódców powstania listopadowego (1803–1834) zgodny z W1; brak dokumentu nadania pokazany uczciwie, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:mazowiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza Mazowsze, Drogę do Łobzowa (P 1900), Krowoderską i nazwę z 1912 r.; EN i DE poprawne, w PL drugie zdanie ma zły podmiot.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "PL: „Nazwa pochodzi od Mazowsza… Na planach z XVIII w. widoczna jest jako bezimienna droga” – brak podmiotu „ulica”, więc gramatycznie drogą jest nazwa.",
+     "evidence": "M1: „Jako bezimienna droga w kierunku podmiejskich osad Krowodrzy i Łobzowa widoczna jest na XVIII-wiecznych planach”",
+     "fix": "PL: „Na planach z XVIII w. ulica widoczna jest jako bezimienna droga w kierunku Krowodrzy i Łobzowa.” EN i DE bez zmian (mają już „the street” / „die Straße”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mazurska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik poprawnie wywiedziony od Mazur, a literal „Masurian” / „Masurisch” zgodny."
+  },
+  {
+   "ref": "streets:macka_z_bogdanca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 potwierdza fikcyjną postać z „Krzyżaków” Sienkiewicza; EN i DE używają właściwych tytułów przekładów powieści."
+  },
+  {
+   "ref": "streets:mackowa_gora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.03.2003) tylko ustala przebieg, co panel oddaje bez roku nadania i z relacją „wspomina nazwę”; słowotwórstwo Maćkowa + góra poprawne, osoba nieustalona."
+  },
+  {
+   "ref": "streets:mala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (przecznica Smoleńska, nazwa z 1881, plan z 1885) zgodne z panelem; słusznie pominięto odsyłacz X1 dotyczący innych ulic."
+  },
+  {
+   "ref": "streets:mala_gora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 o Bieżanowie nie mówi o ulicy i nie został użyty; tekst to samo odczytanie wyrażenia „mała góra”, literal poprawny."
+  },
+  {
+   "ref": "streets:maly_plaszow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.02.1997, przecznica Golikówki w Dzielnicy XIII) i W1 (Płaszów włączony w 1912 r.) zgodne z tekstem. Plakietka „bez dokumentu nadania” z pakietu jest już zmieniona w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:maly_rynek",
+   "aspects": {
+    "identity": "fail",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 dowodzi tylko korekty zapisu z 1994 r.; pełne hasło monografii „Mały Rynek” leży w projekcie jako X1 obiektu streets:mala (D047) i nie trafiło do panelu.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Pominięto główny fakt: obecna nazwa jest w użyciu od pierwszej połowy XIX w. jako przeciwstawienie Rynkowi Głównemu, a wcześniej plac miał inne nazwy. Panel wywodzi ją tylko z brzmienia („odczytane z nazwy”) i zaczyna historię od 1966 r.",
+     "evidence": "D047, streets:mala X1 (monografia, s. 98): „Obecna nazwa weszła w użycie w pierwszej połowie XIX w.: Mały Rynek (po raz pierwszy na P 1836)”; „Stworzona została w opozycji do sąsiedniego wielkiego rynku - Rynku Głównego.”",
+     "fix": "knowledge = documented, źródło: monografia s. 98 (hasło: Mały Rynek). PL: „Obecna nazwa weszła w użycie w pierwszej połowie XIX w. (po raz pierwszy na planie z 1836 r.), w opozycji do sąsiedniego wielkiego rynku – Rynku Głównego. Wcześniejsze określenia, notowane od początku XVI w., wskazywały głównie na targ starzyzną (m.in. „tandeta”, „wendeta”). W XVIII w. pojawiła się nazwa Rynek Rzeźniczy, związana z handlem mięsem. W 1994 r. Rada Miasta zmieniła zapis „Rynek Mały” na „Mały Rynek”.” EN: “The present name came into use in the first half of the 19th century (first recorded on a plan of 1836), in contrast to the neighbouring large square, Rynek Główny (Main Market Square). Earlier terms, recorded from the early 16th century, mostly pointed to a market in second-hand goods (including “tandeta” and “wendeta”). In the 18th century the name Rynek Rzeźniczy (Butchers’ Market) appeared, linked to the meat trade. In 1994 the City Council changed the form “Rynek Mały” to “Mały Rynek”.” DE: „Der heutige Name kam in der ersten Hälfte des 19. Jahrhunderts in Gebrauch (erstmals auf einem Plan von 1836), im Gegensatz zum benachbarten großen Markt, dem Rynek Główny (Hauptmarkt). Frühere Bezeichnungen, seit Anfang des 16. Jahrhunderts belegt, verwiesen vor allem auf den Handel mit Trödel (u. a. „tandeta“, „wendeta“). Im 18. Jahrhundert kam der Name Rynek Rzeźniczy (Fleischmarkt) auf, der mit dem Fleischhandel zusammenhing. 1994 änderte der Stadtrat die Schreibweise „Rynek Mały“ in „Mały Rynek“.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” podaje rok korekty zapisu jako rok nazwy; w dziejach brak poświadczenia z 1836 r. i dawnej nazwy Rynek Rzeźniczy.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic”; streets:mala X1: „Rynek Rzeźniczy (P 1785)”, „Mały Rynek (po raz pierwszy na P 1836)”",
+     "fix": "Usunąć rok 1994 z nagłówka; pokazać PL „Nazwa poświadczona w 1836 r.” (EN i DE: odpowiednik klucza year_attested z rokiem 1836). Dodać zdarzenia name_attested: 1785 „Rynek Rzeźniczy”, 1836 „Mały Rynek”; akt z 13 maja 1994 r. zostaje jako korekta zapisu."
+    },
+    {
+     "severity": "P2",
+     "aspect": "identity",
+     "problem": "Obiekt nazwano „ulica Mały Rynek” (w danych EN „Mały Rynek Street”, DE „Mały Rynek-Straße”), choć to plac, a uchwała ustaliła nazwę bez „ul.”.",
+     "evidence": "B1: „ul. Rynek Mały” […] zmienia się na „Mały Rynek”; streets:mala X1: „określają charakter placu jako targowiska”",
+     "fix": "Pełna nazwa PL: „Mały Rynek”; EN: “Mały Rynek (Small Market Square)”; DE: „Mały Rynek (Kleiner Markt)“; typ: plac/rynek zamiast ulica."
+    }
+   ]
+  },
+  {
+   "ref": "streets:medalionow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano tylko znaczenie słowa „medalion” i wprost napisano, że powodu nadania nie ustalono, literal „Medallions” / „Medaillons” zgodny."
+  },
+  {
+   "ref": "streets:medyczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik odniesiony wyłącznie do medycyny, bez domysłów o pobliskich szpitalach, tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:melchiora_wankowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (14.06.1991) zmienia ul. Leona Kruczkowskiego; niepewny rok urodzenia z W1 (1891 lub 1892) uczciwie pokazany w tekście i pominięty na karcie."
+  },
+  {
+   "ref": "streets:merkuriusza_polskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza gazetę wydaną w Krakowie 3 stycznia 1661 r.; związek z ulicą opatrzono słowem „zapewne”, zachowanym jako „probably” i „vermutlich”."
+  },
+  {
+   "ref": "streets:metalowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata 30., zmiana w 1951 r. i związek z zakładami Zieleniewskiego z „zapewne”; odczyt „Wiślisko Boczna” potwierdza odsyłacz X2 przy streets:wislisko."
+  },
+  {
+   "ref": "streets:miarowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; znaczenie przymiotnika „miarowy” (regularny, rytmiczny) podane słownikowo, „Rhythmic” / „Rhythmisch” mieści się w tym znaczeniu."
+  },
+  {
+   "ref": "streets:michala_baluckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Polna w chwili włączenia Dębnik w 1909 r., obecna nazwa z 1951 r.; komediopisarz 1837–1901 zgodny z M1 i W1, zdanie o charakterze ulicy wiernie przetłumaczone."
+  },
+  {
+   "ref": "streets:michala_drzymaly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Spór z administracją pruską 1904–1909 o budowę domu i daty 1857–1937 zgodne z W1; panel nie twierdzi, że zna dokument nadania."
+  },
+  {
+   "ref": "streets:michala_hutnika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; panel podaje samo imię i nazwisko i zaznacza brak biogramu, niczego nie dopowiadając o osobie."
+  },
+  {
+   "ref": "streets:michala_i_stanislawa_jaglarzow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy tylko Bieżanowa i nie został użyty; obaj patroni wymienieni z nazwy z jawnym brakiem biogramów, liczba mnoga poprawna w EN i DE."
+  }
+ ]
+}

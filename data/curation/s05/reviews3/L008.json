@@ -1,0 +1,142 @@
+{
+ "batch": "L008",
+ "items": [
+  {
+   "ref": "landmarks:planty_krakowskie",
+   "reason": "Akt z 2023 r. nadał rozszerzoną formę „Park Planty Krakowskie”, więc nie datuje nazwy; dowody nie podają też jej pochodzenia, stąd name_only i pełniejszy odczyt obu członów.",
+   "fixed": {
+    "ref": "landmarks:planty_krakowskie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa łączy rzeczownik „planty” (miejski pas zieleni) z przymiotnikiem od nazwy Krakowa. Park miejski otaczający Stare Miasto założono w latach 1822–1830; ma 21 ha powierzchni i ok. 4 km długości. Uchwałą z 2023 r. nadano mu nazwę Park Planty Krakowskie.",
+      "en": "The name combines the Polish noun “planty” (a belt of urban greenery) with an adjective formed from the name of Kraków. The city park encircling the Old Town was laid out between 1822 and 1830; it covers 21 ha and is about 4 km long. A resolution of 2023 gave it the name Park Planty Krakowskie.",
+      "de": "Der Name verbindet das polnische Substantiv „planty“ (städtischer Grüngürtel) mit einem vom Stadtnamen Kraków (Krakau) abgeleiteten Adjektiv. Der Stadtpark, der die Altstadt umgibt, wurde in den Jahren 1822–1830 angelegt; er ist 21 ha groß und etwa 4 km lang. Durch einen Beschluss von 2023 erhielt er den Namen Park Planty Krakowskie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "zabytkowy park miejski w Krakowie otaczający Stare Miasto. Został założony w latach 1822–1830, ma powierzchnię 21 ha i ok. 4 km długości."
+      },
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Planty Krakowskie."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kraków",
+     "de": "Krakau"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Planty Krakowskie",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/3059/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Planty Krakowskie",
+      "precision": "range",
+      "start": 1822,
+      "end": 1830,
+      "original_label": "Został założony w latach 1822–1830",
+      "ev": {
+       "id": "W1",
+       "quote": "Został założony w latach 1822–1830"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie datują nazwy Planty Krakowskie i nie objaśniają jej; akt z 2023 r. dotyczy formy „Park Planty Krakowskie”."
+   }
+  },
+  {
+   "ref": "landmarks:park_lotnikow_polskich",
+   "reason": "Dopisany akt B2 z 2005 r. używa już dzisiejszej nazwy, więc uchwała z 2022 r. tylko ją sformalizowała; poprawiono tekst, oś i nagłówek.",
+   "fixed": {
+    "ref": "landmarks:park_lotnikow_polskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do polskich lotników. Dawniej park nosił nazwę Park Kultury i Wypoczynku; nie ustalono, kiedy ją zmieniono. Obecna nazwa występuje już w uchwale Rady Miasta Krakowa z 13 kwietnia 2005 r., a formalnie nadano ją uchwałą z 14 września 2022 r.",
+      "en": "The name refers to Polish airmen. The park was formerly called Park Kultury i Wypoczynku; it has not been established when the name was changed. The present name already appears in a Kraków City Council resolution of 13 April 2005 and was formally conferred by a resolution of 14 September 2022.",
+      "de": "Der Name bezieht sich auf polnische Flieger. Früher trug der Park den Namen Park Kultury i Wypoczynku; wann er umbenannt wurde, ist nicht geklärt. Der heutige Name erscheint bereits in einem Beschluss des Krakauer Stadtrats vom 13. April 2005 und wurde durch einen Beschluss vom 14. September 2022 förmlich verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      },
+      {
+       "id": "W1",
+       "quote": "(dawniej Park Kultury i Wypoczynku"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr LXXV/736/05 z dnia 2005-04-13: Przyjmuje się „Regulamin Parku Lotników Polskich”"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polish Airmen",
+     "de": "Polnische Flieger"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Park Lotników Polskich",
+      "precision": "day",
+      "start": "2005-04-13",
+      "end": null,
+      "original_label": "2005-04-13",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr LXXV/736/05 z dnia 2005-04-13: Przyjmuje się „Regulamin Parku Lotników Polskich”"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Lotników Polskich",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2591/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XIV Czyżyny"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "B2 (2005) dowodzi, że nazwa była w użyciu przed aktem z 2022 r.; data zmiany z Parku Kultury i Wypoczynku nie wynika z dowodów."
+   }
+  }
+ ]
+}

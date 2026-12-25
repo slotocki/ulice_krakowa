@@ -1,0 +1,235 @@
+{
+ "batch": "D068",
+ "items": [
+  {
+   "ref": "streets:solna",
+   "reason": "Nagłówek dostaje dekadę nadania podaną w haśle; poprawiono zapis dekady w EN.",
+   "fixed": {
+    "ref": "streets:solna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z istniejącym tu od średniowiecza portem solnym, gdzie na wiślane statki ładowano sól dostarczaną z Wieliczki i gdzie jeszcze w XX w. istniały tzw. składy solne. Ulicę Solną utworzono w latach dwudziestych XX w. przez przemianowanie części ulicy Targowej.",
+      "en": "The name refers to the salt port that had existed here since the Middle Ages, where salt brought from Wieliczka was loaded onto Vistula boats and where salt warehouses still stood in the 20th century. In the 1920s part of ulica Targowa was renamed Solna.",
+      "de": "Der Name bezieht sich auf den hier seit dem Mittelalter bestehenden Salzhafen, in dem aus Wieliczka geliefertes Salz auf Weichselschiffe verladen wurde und wo es noch im 20. Jahrhundert Salzlager gab. In den 1920er-Jahren wurde ein Teil der ulica Targowa in Solna umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      },
+      {
+       "id": "M1",
+       "quote": "gdzie istniały jeszcze w XX w. tzw. składy solne (W 1880, P 1921)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Salt",
+     "de": "Salz"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Solna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:spokojna",
+   "reason": "Nagłówek dostaje okres nadania podany w haśle; poprawiono zapis dekady w EN. Jednolity zapis: 1935–1939 → 1930–1939; 1935–1939 → 1930–1939. Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:spokojna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę (prawdopodobnie odpowiadającą wtedy jej charakterowi) otrzymała w drugiej połowie lat trzydziestych (P 1938)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała i otrzymała nazwę w drugiej połowie lat trzydziestych XX w. Nazwa, utworzona od przymiotnika „spokojny”, prawdopodobnie odpowiadała ówczesnemu charakterowi ulicy.",
+      "en": "The street was laid out and named in the second half of the 1930s. The name, from the adjective “spokojny” (quiet, peaceful), probably matched the character of the street at that time.",
+      "de": "Die Straße entstand in der zweiten Hälfte der 1930er-Jahre und erhielt damals auch ihren Namen. Der vom Adjektiv „spokojny“ (ruhig) abgeleitete Name entsprach wahrscheinlich dem damaligen Charakter der Straße."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę (prawdopodobnie odpowiadającą wtedy jej charakterowi) otrzymała w drugiej połowie lat trzydziestych (P 1938)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Quiet",
+     "de": "Ruhig"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Spokojna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1938,
+      "original_label": "w drugiej połowie lat trzydziestych (P 1938)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę (prawdopodobnie odpowiadającą wtedy jej charakterowi) otrzymała w drugiej połowie lat trzydziestych (P 1938)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Spokojna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1938,
+      "original_label": "otrzymała w drugiej połowie lat trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę (prawdopodobnie odpowiadającą wtedy jej charakterowi) otrzymała w drugiej połowie lat trzydziestych (P 1938)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres 1935–1939 wynika ze słów „w drugiej połowie lat trzydziestych”; plan z 1938 r. jest źródłem, nie datą nadania."
+   }
+  },
+  {
+   "ref": "streets:srebrna",
+   "reason": "Podano podstawową formę przymiotnika zamiast objaśniania nazwy nią samą; w DE nawias stoi przy przymiotniku.",
+   "fixed": {
+    "ref": "streets:srebrna",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „srebrny” (wykonany ze srebra).",
+      "en": "The name is derived from the adjective “srebrny” (made of silver).",
+      "de": "Der Name ist vom Adjektiv „srebrny“ (silbern, aus Silber) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Silver",
+     "de": "Silber"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Srebrna",
+      "precision": "day",
+      "start": "2016-06-29",
+      "end": null,
+      "original_label": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 3) ul. Srebrna /wg. PESEL ul. Srebrna/ położonej w Dzielnicy VIII Dębniki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:stanislawa_balickiego",
+   "reason": "Usunięto flagę homonym_risk, bo dowody nie wskazują innej osoby o tym imieniu i nazwisku; brak biogramu pozostaje oznaczony.",
+   "fixed": {
+    "ref": "streets:stanislawa_balickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Balicki",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "83/ ul. Obrońców Pokoju - na ul. Stanisława Balickiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stanisława Balickiego. Nadano ją w 1991 r. w miejsce dotychczasowej nazwy Obrońców Pokoju.",
+      "en": "The name commemorates Stanisław Balicki. It was given in 1991, replacing the previous name Obrońców Pokoju (Defenders of Peace).",
+      "de": "Der Name erinnert an Stanisław Balicki. Er wurde 1991 anstelle des bisherigen Namens Obrońców Pokoju (Verteidiger des Friedens) vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 83/ ul. Obrońców Pokoju - na ul. Stanisława Balickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Stanisława Balickiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 83/ ul. Obrońców Pokoju - na ul. Stanisława Balickiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Uchwała podaje imię i nazwisko patrona; brak biogramu w dowodach."
+   }
+  }
+ ]
+}

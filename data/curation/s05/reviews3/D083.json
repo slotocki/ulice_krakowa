@@ -1,0 +1,399 @@
+{
+ "batch": "D083",
+ "items": [
+  {
+   "ref": "streets:wlodzimierza_puchalskiego",
+   "reason": "Akt B1 podaje pełne imię i nazwisko, więc pochodzenie i patronat mają podstawę „document”; znika sprzeczność między oboma polami.",
+   "fixed": {
+    "ref": "streets:wlodzimierza_puchalskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Włodzimierz Puchalski",
+       "birth": 1909,
+       "death": 1979,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski agronom, przyrodnik, myśliwy, fotografik, reżyser filmów przyrodniczych",
+        "en": "Polish agronomist, naturalist, hunter, photographer and director of nature films",
+        "de": "polnischer Agronom, Naturforscher, Jäger, Fotograf und Regisseur von Naturfilmen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Włodzimierz Puchalski (ur. 6 marca 1909 w Mostach Wielkich, zm. 19 stycznia 1979 na Wyspie Króla Jerzego, Antarktyka) – polski agronom, przyrodnik, myśliwy, fotografik, reżyser filmów przyrodniczych"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Włodzimierza Puchalskiego /wg PESEL ul. Puchalskiego/ - jako położonej w Dzielnicy VII przecznicy z ul. Dwornej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Włodzimierza Puchalskiego (1909–1979), polskiego agronoma, przyrodnika, fotografika i reżysera filmów przyrodniczych, autora określenia „bezkrwawe łowy” oznaczającego fotografowanie przyrody.",
+      "en": "The name refers to Włodzimierz Puchalski (1909–1979), a Polish agronomist, naturalist, photographer and director of nature films, who coined the term “bezkrwawe łowy” (bloodless hunting) for nature photography.",
+      "de": "Der Name bezieht sich auf Włodzimierz Puchalski (1909–1979), einen polnischen Agronomen, Naturforscher, Fotografen und Regisseur von Naturfilmen, der den Ausdruck „bezkrwawe łowy“ (unblutige Jagd) für das Fotografieren der Natur prägte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Włodzimierza Puchalskiego /wg PESEL ul. Puchalskiego/ - jako położonej w Dzielnicy VII przecznicy z ul. Dwornej"
+      },
+      {
+       "id": "W1",
+       "quote": "Włodzimierz Puchalski jest autorem określenia bezkrwawe łowy, odnoszącego się do fotografowania przyrody"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Włodzimierza Puchalskiego",
+      "precision": "day",
+      "start": "2000-05-17",
+      "end": null,
+      "original_label": "z dnia 2000-05-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LI/395/00 z dnia 2000-05-17, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 6) ul. Włodzimierza Puchalskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje pełne imię i nazwisko patrona, ale ustala tylko przebieg ulicy; data nadania nazwy nieznana."
+   }
+  },
+  {
+   "ref": "streets:za_targiem",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1955–1959 → 1950–1959; 1955–1959 → 1950–1959.",
+   "fixed": {
+    "ref": "streets:za_targiem",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, znajdująca się za placem Nowowiejskim (gdzie umIejscowione jest targowisko)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa topograficzna: ulica leży za placem Nowowiejskim, gdzie znajdowało się targowisko. Wytyczono ją i nazwano pod koniec lat pięćdziesiątych XX w.",
+      "en": "A topographic name: the street lies behind Plac Nowowiejski, where there was a market. It was laid out and named in the late 1950s.",
+      "de": "Ein topografischer Name: Die Straße liegt hinter dem Platz Nowowiejski, auf dem sich ein Markt befand. Sie wurde Ende der fünfziger Jahre des 20. Jahrhunderts angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, znajdująca się za placem Nowowiejskim (gdzie umIejscowione jest targowisko)"
+      },
+      {
+       "id": "M1",
+       "quote": "wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Behind the Market",
+     "de": "Hinter dem Markt"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Za Targiem",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Za Targiem",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:za_torem",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:za_torem",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "otrzymała nazwę, charakteryzującą jej położenie (od Podgórza oddzielała ją linia kolejowa z Bonarki do Płaszowa)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa opisuje położenie ulicy: od Podgórza oddzielała ją linia kolejowa z Bonarki do Płaszowa. Pierwotnie była to droga łącząca Podgórze z wybudowanym w 1850 r. fortem Krakus, otaczającym kopiec Kraka. Ulicą stała się i nazwę otrzymała w latach dwudziestych XX w.",
+      "en": "The name describes the street’s location: the railway line from Bonarka to Płaszów separated it from Podgórze. Originally it was a road linking Podgórze with Fort Krakus, built in 1850 around the Krakus Mound. It became a street and received its name in the 1920s.",
+      "de": "Der Name beschreibt die Lage der Straße: Die Bahnlinie von Bonarka nach Płaszów trennte sie von Podgórze. Ursprünglich war sie ein Weg, der Podgórze mit dem 1850 erbauten Fort Krakus rund um den Krakus-Hügel verband. Zur Straße wurde sie in den zwanziger Jahren des 20. Jahrhunderts; damals erhielt sie auch ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę, charakteryzującą jej położenie (od Podgórza oddzielała ją linia kolejowa z Bonarki do Płaszowa), w latach dwudziestych XX w. (DRK 1928)"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie była to droga łącząca Podgórze z wybudowanym w r. 1850 fortem Krakus"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Beyond the Tracks",
+     "de": "Jenseits der Gleise"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Za Torem",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się i otrzymała nazwę, charakteryzującą jej położenie (od Podgórza oddzielała ją linia kolejowa z Bonarki do Płaszowa), w latach dwudziestych XX w. (DRK 1928)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zacisze",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:zacisze",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "otrzymała nazwę odpowiadającą jej ówczesnemu, rzeczywiście zacisznemu położeniu"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odpowiadała ówczesnemu, rzeczywiście zacisznemu położeniu ulicy. W XVIII w. była to droga pomiędzy gruntem kasztelańskim a ogrodem Pernusowskim; ulicą stała się i nazwę otrzymała w latach siedemdziesiątych XIX w. Poprzednio tę samą nazwę nosiła sąsiednia ulica Pawia.",
+      "en": "The name reflected the street’s location, which at the time was genuinely quiet and secluded. In the 18th century it was a road between the castellan’s land and the Pernusowski garden; it became a street and received its name in the 1870s. Previously the neighbouring Pawia Street had borne the same name.",
+      "de": "Der Name entsprach der damals tatsächlich ruhigen, abgeschiedenen Lage der Straße. Im 18. Jahrhundert war sie ein Weg zwischen dem Kastellansgrund und dem Garten Pernusowski; in den siebziger Jahren des 19. Jahrhunderts wurde sie zur Straße und erhielt ihren Namen. Zuvor hatte die benachbarte Straße Pawia denselben Namen getragen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach siedemdziesiątych XIX w. i otrzymała nazwę odpowiadającą jej ówczesnemu, rzeczywiście zacisznemu położeniu"
+      },
+      {
+       "id": "M1",
+       "quote": "Poprzednio tę samą nazwę nosiła sąsiednia ul. Pawia."
+      },
+      {
+       "id": "M1",
+       "quote": "Istniała już w XVIII w. jako droga pomiędzy gruntem kasztelańskim a ogrodem Pernusowskim (P 1744)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Secluded Spot",
+     "de": "Ruhiger Winkel"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zacisze",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach siedemdziesiątych XIX w. i otrzymała nazwę odpowiadającą jej ówczesnemu, rzeczywiście zacisznemu położeniu"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zagonow",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1955–1959 → 1950–1959; 1955–1959 → 1950–1959.",
+   "fixed": {
+    "ref": "streets:zagonow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę (prawdopodobnie mającą związek z sąsiedztwem ogrodu działkowego) pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od słowa „zagon” (wąski pas uprawnej ziemi) i prawdopodobnie ma związek z sąsiedztwem ogrodu działkowego. Ulica została wytyczona i nazwana pod koniec lat pięćdziesiątych XX w.",
+      "en": "The name comes from the word “zagon” (a narrow strip of cultivated land) and is probably connected with a nearby allotment garden. The street was laid out and named in the late 1950s.",
+      "de": "Der Name kommt vom Wort „zagon“ (schmaler Streifen Ackerland) und hängt wahrscheinlich mit einer benachbarten Kleingartenanlage zusammen. Die Straße wurde Ende der fünfziger Jahre des 20. Jahrhunderts angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę (prawdopodobnie mającą związek z sąsiedztwem ogrodu działkowego) pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Field Strips",
+     "de": "Ackerstreifen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zagonów",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę (prawdopodobnie mającą związek z sąsiedztwem ogrodu działkowego) pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zagonów",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę (prawdopodobnie mającą związek z sąsiedztwem ogrodu działkowego) pod koniec lat pięćdziesiątych (W 1961)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:zablocie",
+   "reason": "W DE poprawiono odniesienie zaimka. Zapis nazwy z 1880 r. w M1 ogranicza nadanie do lat 1851–1880, więc uzgodniono oś i nagłówek.",
+   "fixed": {
+    "ref": "streets:zablocie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to przeniesiona nazwa dawnej wsi, będącej od 1357 r. własnością miasta Kazim rza i należącej do kazimierskiej parafii św Jakuba"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa przeniesiona z dawnej wsi Zabłocie, która od 1357 r. była własnością miasta Kazimierza i należała do kazimierskiej parafii św. Jakuba. Pierwotnie była to droga do tej wsi od przeprawy na Wiśle, istniejąca już w średniowieczu. Ulicą stała się i obecną nazwę otrzymała w drugiej połowie XIX w., w okresie intensywnego rozwoju Podgórza. Przedłużenie do ulicy Płaszowskiej wytyczono po II wojnie światowej.",
+      "en": "The name was transferred from the former village of Zabłocie, which had been owned by the town of Kazimierz since 1357 and belonged to the Kazimierz parish of St James. Originally this was a road to the village from the Vistula crossing, already in existence in the Middle Ages. It became a street and received its present name in the second half of the 19th century, during the rapid development of Podgórze. The extension to Płaszowska Street was laid out after the Second World War.",
+      "de": "Der Name wurde vom ehemaligen Dorf Zabłocie übernommen, das seit 1357 im Besitz der Stadt Kazimierz war und zur dortigen Pfarrei St. Jakob gehörte. Ursprünglich war dies ein Weg vom Weichselübergang zu diesem Dorf, der schon im Mittelalter bestand. Zur Straße wurde er in der zweiten Hälfte des 19. Jahrhunderts, in der Zeit der raschen Entwicklung von Podgórze; damals erhielt er auch seinen heutigen Namen. Die Verlängerung bis zur ulica Płaszowska wurde nach dem Zweiten Weltkrieg angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to przeniesiona nazwa dawnej wsi, będącej od 1357 r. własnością miasta Kazim rza i należącej do kazimierskiej parafii św Jakuba"
+      },
+      {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie droga prowadząca od przeprawy na Wiśle do wsi Zabłocie (i dalej do Niepołomic i Mogiły) wzdłuż linii dzisiejszych ulic Piwnej i Zabłocie, istniejąca już w średniowieczu"
+      },
+      {
+       "id": "M1",
+       "quote": "przedłużenie do ul. Płaszowskiej wytyczono już po II wojnie światowej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zabłocie",
+      "precision": "range",
+      "start": 1851,
+      "end": 1880,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Zabłocie",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres nadania kończy się w 1880 r., bo z tego roku pochodzi zapis przytoczony w M1 („W 1880”)."
+   }
+  }
+ ]
+}

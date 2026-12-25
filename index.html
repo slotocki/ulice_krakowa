@@ -45,7 +45,7 @@
           spellcheck="false"
           class="w-full bg-transparent text-slate-800 placeholder-slate-400 font-medium text-xs sm:text-sm outline-none"
         >
-        <button id="clear-search-btn" class="hidden text-slate-400 hover:text-slate-600 p-0.5 mr-1">
+        <button id="clear-search-btn" type="button" data-i18n-aria-label="clear_search" aria-label="Wyczyść" class="hidden text-slate-400 hover:text-slate-600 p-0.5 mr-1">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
           </svg>
@@ -94,10 +94,16 @@
           <span data-i18n="streets_network">Siatka ulic</span>
         </button>
         <span class="text-slate-300">|</span>
-        <button id="toggle-landmarks-btn" data-i18n-title="landmarks_title" aria-pressed="true" title="Włącz / wyłącz widok 151 osiedli, parków i mostów Krakowa" class="flex items-center gap-1.5 text-amber-700 font-bold transition-colors cursor-pointer">
+        <button id="toggle-landmarks-btn" data-i18n-title="landmarks_title" aria-pressed="true" title="Włącz / wyłącz widok osiedli, parków i mostów Krakowa" class="flex items-center gap-1.5 text-amber-700 font-bold transition-colors cursor-pointer">
           <span id="landmarks-indicator-dot" class="w-2 h-2 rounded-full bg-amber-500"></span>
           <span data-i18n="landmarks">Miejsca i Osiedla</span>
         </button>
+        <select id="landmark-group-filter" data-i18n-title="landmark_group_filter" data-i18n-aria-label="landmark_group_filter" aria-label="Grupa miejsc" class="max-w-36 rounded border border-slate-200 bg-white text-xs text-slate-700">
+          <option value="all" data-i18n="all_landmark_groups">Wszystkie miejsca</option>
+          <option value="parks" data-i18n="group_parks">Park / Teren zielony</option>
+          <option value="estates" data-i18n="group_estates">Osiedle</option>
+          <option value="bridges" data-i18n="group_bridges">Most / Kładka</option>
+        </select>
         <span class="text-slate-300">|</span>
         <button id="toggle-expansion-btn" data-i18n-title="growth_title" aria-pressed="false" title="Otwórz oś rozwoju terytorialnego Krakowa" class="flex items-center gap-1 text-slate-700 hover:text-blue-700 font-semibold transition-colors cursor-pointer">
           <span data-i18n="city_growth">Rozwój 1910–Dziś</span>
@@ -132,57 +138,88 @@
       <a href="sources.html" class="text-xs bg-white hover:bg-slate-50 text-slate-700 font-bold px-2.5 py-1 rounded-lg shadow-xs border border-slate-200 backdrop-blur-md transition-all whitespace-nowrap flex items-center cursor-pointer no-underline" title="Cyfrowe Archiwum Aktów Toponimicznych Krakowa">
         <span data-i18n="digital_archive_nav">Cyfrowe Archiwum</span>
       </a>
-      <button onclick="window.krakowApp?.selectStreetById('os_wandy')" data-i18n="chip_wandy" class="text-xs bg-amber-50 hover:bg-amber-100 text-amber-900 border-amber-300 font-semibold px-2.5 py-1 rounded-lg shadow-xs border backdrop-blur-md transition-all whitespace-nowrap">
+      <button id="about-data-btn" type="button" data-i18n="about_button" aria-haspopup="dialog" class="hidden text-xs bg-white hover:bg-slate-50 text-slate-700 font-bold px-2.5 py-1 rounded-lg shadow-xs border border-slate-200 transition-all whitespace-nowrap">
+        O danych
+      </button>
+      <button data-select-street="os_wandy" data-i18n="chip_wandy" class="text-xs bg-amber-50 hover:bg-amber-100 text-amber-900 border-amber-300 font-semibold px-2.5 py-1 rounded-lg shadow-xs border backdrop-blur-md transition-all whitespace-nowrap">
         os. Wandy (Nowa Huta)
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('florianska')" data-i18n="chip_florianska" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="florianska" data-i18n="chip_florianska" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         ul. Floriańska
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('szewska')" data-i18n="chip_szewska" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="szewska" data-i18n="chip_szewska" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         ul. Szewska
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('kwiatowa')" data-i18n="chip_kwiatowa" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="kwiatowa" data-i18n="chip_kwiatowa" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         ul. Kwiatowa
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('szymborskiej')" data-i18n="chip_szymborskiej" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="szymborskiej" data-i18n="chip_szymborskiej" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         Park Szymborskiej
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('lema')" data-i18n="chip_lema" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="lema" data-i18n="chip_lema" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         ul. Lema
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('slowackiego')" data-i18n="chip_slowackiego" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="slowackiego" data-i18n="chip_slowackiego" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         al. Słowackiego
       </button>
-      <button onclick="window.krakowApp?.selectStreetById('dietla')" data-i18n="chip_dietla" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
+      <button data-select-street="dietla" data-i18n="chip_dietla" class="text-xs bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 font-medium px-2.5 py-1 rounded-lg shadow-xs border border-slate-200/80 backdrop-blur-md transition-all whitespace-nowrap">
         ul. Dietla
       </button>
     </div>
 
     <!-- Pływający pasek rozwoju terytorialnego Krakowa (Opcjonalny) -->
-    <div id="territory-expansion-panel" class="hidden absolute bottom-5 left-1/2 -translate-x-1/2 z-20 w-[95%] max-w-2xl glass-panel rounded-2xl shadow-xl p-3.5 sm:p-4 border border-slate-200/90 transition-all">
-      <div class="flex items-center justify-between gap-2 mb-2 pb-2 border-b border-slate-200/60">
-        <div class="flex items-center gap-2 flex-wrap">
-          <span data-i18n="growth_title" class="text-xs font-extrabold uppercase tracking-wider text-slate-700">Rozwój terytorialny Krakowa</span>
-          <span id="expansion-stage-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800">1910–1915 • 46,9 km²</span>
+    <div id="territory-expansion-panel" class="hidden absolute bottom-5 left-1/2 -translate-x-1/2 z-20 w-[95%] max-w-2xl glass-panel rounded-2xl shadow-xl p-3 sm:p-4 border border-slate-200/90 transition-all duration-300">
+      <!-- Belka nagłówkowa panelu -->
+      <div id="expansion-panel-header" class="flex items-center justify-between gap-2 select-none">
+        <div id="expansion-title-area" class="flex items-center gap-1.5 sm:gap-2 flex-wrap min-w-0 cursor-pointer" title="Kliknij, aby zwinąć lub rozwinąć panel">
+          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse flex-shrink-0"></span>
+          <span data-i18n="growth_title" class="text-xs font-extrabold uppercase tracking-wider text-slate-700 truncate">Rozwój terytorialny Krakowa</span>
+          <span id="expansion-stage-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800 whitespace-nowrap">1910–1915 • 46,9 km²</span>
         </div>
-        <button id="close-expansion-btn" data-i18n-title="close_growth" class="text-slate-400 hover:text-slate-700 p-1 rounded-lg hover:bg-slate-100 transition-colors" title="Zamknij oś rozwoju">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
+        
+        <!-- Narzędzia kontrolne -->
+        <div class="flex items-center gap-1 flex-shrink-0">
+          <!-- Szybka nawigacja etapów w trybie zwiniętym -->
+          <div id="expansion-compact-nav" class="hidden items-center gap-0.5 mr-0.5">
+            <button id="expansion-prev-btn" class="p-1 rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-200/70 disabled:opacity-30 disabled:pointer-events-none transition-colors" data-i18n-title="prev_stage" title="Poprzedni etap">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button id="expansion-next-btn" class="p-1 rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-200/70 disabled:opacity-30 disabled:pointer-events-none transition-colors" data-i18n-title="next_stage" title="Następny etap">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <!-- Przycisk Zwiń / Rozwiń (ukrywa panel bez utraty podświetlenia mapy) -->
+          <button id="collapse-expansion-btn" data-i18n-title="collapse_growth_title" class="flex items-center gap-1 px-2 py-1 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 text-xs font-semibold transition-colors cursor-pointer" title="Zwiń / Rozwiń panel (pozostaw zaznaczony obszar na mapie)">
+            <span id="collapse-expansion-label" data-i18n="collapse_growth" class="text-[11px] font-bold">Zwiń</span>
+            <svg id="collapse-expansion-icon" class="w-3.5 h-3.5 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <!-- Przycisk Wyłącz (X) - wyłącza podświetlenie i warstwę -->
+          <button id="close-expansion-btn" data-i18n-title="close_growth" class="text-slate-400 hover:text-red-600 p-1 rounded-lg hover:bg-slate-100 transition-colors cursor-pointer" title="Zamknij i wyłącz rozwój terytorialny">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
       </div>
 
-      <!-- Przyciski etapów rozwoju -->
-      <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 mb-2" id="expansion-milestones-container">
-        <!-- Generowane dynamicznie przez app.js -->
-      </div>
+      <!-- Rozwijane ciało panelu (przyciski etapów + opis) -->
+      <div id="expansion-panel-body" class="mt-2.5 pt-2 border-t border-slate-200/60 transition-all duration-300">
+        <!-- Przyciski etapów rozwoju -->
+        <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 mb-2" id="expansion-milestones-container">
+          <!-- Generowane dynamicznie przez app.js -->
+        </div>
 
-      <!-- Opis wybranego etapu -->
-      <p id="expansion-stage-desc" class="text-xs text-slate-600 leading-relaxed bg-slate-50/70 p-2.5 rounded-xl border border-slate-200/50"></p>
+        <!-- Opis wybranego etapu -->
+        <p id="expansion-stage-desc" class="text-xs text-slate-600 leading-relaxed bg-slate-50/70 p-2.5 rounded-xl border border-slate-200/50"></p>
+      </div>
     </div>
 
     <!-- Boczny panel szczegółów ulicy (Drawer / Sheet) -->
-    <aside id="street-drawer" class="absolute bottom-0 md:bottom-3 md:top-3 md:right-4 z-30 w-full md:w-[420px] max-h-[75vh] md:max-h-[calc(100%-1.5rem)] glass-panel md:rounded-2xl rounded-t-2xl shadow-2xl flex flex-col transition-drawer overflow-hidden translate-y-full md:translate-x-full md:translate-y-0">
+    <aside id="street-drawer" inert data-i18n-aria-label="drawer_title" aria-label="Szczegóły obiektu" class="absolute bottom-0 md:bottom-3 md:top-3 md:right-4 z-30 w-full md:w-[420px] max-h-[75vh] md:max-h-[calc(100%-1.5rem)] glass-panel md:rounded-2xl rounded-t-2xl shadow-2xl flex flex-col transition-drawer overflow-hidden translate-y-full md:translate-x-full md:translate-y-0">
     
     <!-- Belka nagłówkowa panelu -->
     <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200/80 bg-white/40">
@@ -192,7 +229,7 @@
         <span data-i18n="drawer_title" class="text-xs font-bold uppercase tracking-wider text-slate-500">Szczegóły Ulicy</span>
       </div>
       <div class="flex items-center gap-2">
-        <button id="close-drawer-btn" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors">
+        <button id="close-drawer-btn" type="button" data-i18n-aria-label="close" aria-label="Zamknij" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
           </svg>
@@ -212,7 +249,7 @@
     </div>
 
     <!-- Treść po wybraniu ulicy -->
-    <div id="drawer-content" class="hidden p-6 overflow-y-auto space-y-5">
+    <div id="drawer-content" class="hidden p-5 sm:p-6 overflow-y-auto space-y-5 select-text">
       
       <!-- Nagłówek ulicy i lokalizacja -->
       <div class="border-b border-slate-100 pb-4">
@@ -222,19 +259,16 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
             </svg>
-            <span id="drawer-district">Stare Miasto</span>
+            <span id="drawer-district"></span>
           </div>
-          <span id="drawer-category" class="text-[11px] font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
-            Kategoria
-          </span>
+          <span id="drawer-category" data-i18n-title="category_title" class="text-[11px] font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md"></span>
         </div>
+        <p id="drawer-districts-also" class="hidden text-[11px] text-slate-500 -mt-1 mb-2"></p>
         
-        <h2 id="drawer-name" class="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          ulica Floriańska
-        </h2>
+        <h2 id="drawer-name" class="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight break-words"></h2>
 
         <!-- Dosłowne znaczenie dla obcokrajowców (np. Shoemakers' Street / Schustergasse) -->
-        <div id="drawer-meaning-box" class="hidden mt-2 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-indigo-50 border border-indigo-100 text-indigo-900 text-xs font-medium">
+        <div id="drawer-meaning-box" class="hidden mt-2 flex w-fit flex-wrap items-center gap-x-1.5 px-2.5 py-1 rounded-lg bg-indigo-50 border border-indigo-100 text-indigo-900 text-xs font-medium">
           <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-500" data-i18n="literal_meaning_label">Dosłowne znaczenie:</span>
           <span id="drawer-meaning-text" class="font-bold text-indigo-700"></span>
         </div>
@@ -244,40 +278,21 @@
             <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
-            <span id="drawer-year" class="font-medium text-slate-700">1257 r.</span>
+            <span id="drawer-year" class="font-medium text-slate-700"></span>
           </div>
-          <span class="text-slate-300">•</span>
-          <div class="flex items-center gap-1.5">
+          <div id="drawer-length-item" class="flex items-center gap-1.5">
+            <span class="text-slate-300 mr-1.5">•</span>
             <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
             </svg>
-            <span id="drawer-length" class="text-slate-600">335 m</span>
+            <span id="drawer-length" class="text-slate-600"></span>
           </div>
         </div>
       </div>
 
-      <!-- Karta Patrona Ulicy (jeśli istnieje) -->
-      <div id="drawer-patron-card" class="hidden p-4 rounded-xl bg-slate-50/80 border border-slate-200/80 shadow-sm transition-all">
-        <div class="text-[10px] font-bold uppercase tracking-wider text-blue-800 mb-3 flex items-center gap-1.5">
-          <svg class="w-3.5 h-3.5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-          </svg>
-          <span data-i18n="patron_title">Patron ulicy</span>
-        </div>
-        <div class="flex items-start gap-3.5">
-          <img id="drawer-patron-img" class="w-16 h-20 rounded-xl object-cover shadow-md border-2 border-white flex-shrink-0 bg-slate-200" src="" alt="Patron" referrerpolicy="no-referrer">
-          <div class="flex-1 min-w-0">
-            <h4 id="drawer-patron-name" class="text-sm font-bold text-slate-900 leading-tight">Imię patrona</h4>
-            <p id="drawer-patron-role" class="text-xs text-slate-600 mt-1 leading-relaxed"></p>
-            <a id="drawer-patron-wiki" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-800 mt-2.5 transition-colors">
-              <span data-i18n="wiki_bio_link">Zobacz biogram w Wikipedii</span>
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </div>
+      <!-- Sekcje poniżej wypełnia js/drawer.js; puste pozostają ukryte -->
+      <div id="drawer-knowledge" class="hidden"></div>
+      <div id="drawer-patrons" class="hidden space-y-3"></div>
 
       <!-- Etymologia i historia nazwy -->
       <div>
@@ -287,20 +302,12 @@
           </svg>
           <span data-i18n="etymology_title">Pochodzenie nazwy i etymologia</span>
         </h3>
-        <p id="drawer-etymology" class="text-sm text-slate-700 leading-relaxed bg-white/70 p-4 rounded-xl border border-slate-200/80 shadow-sm">
-          Opis etymologii...
-        </p>
+        <div id="drawer-etymology" class="text-sm text-slate-700 leading-relaxed bg-white/70 p-4 rounded-xl border border-slate-200/80 shadow-sm"></div>
       </div>
 
-      <!-- Karta DRK 1912 (Dziennik Rozporządzeń dla m. Krakowa z 1912 r.) -->
-      <div id="drawer-drk-box" class="hidden">
-        <!-- Renderowane przez app.js -->
-      </div>
-
-      <!-- Karta Uchwały RMK / Podstawy prawnej -->
-      <div id="drawer-resolution-box">
-        <!-- Renderowane przez app.js -->
-      </div>
+      <section id="drawer-timeline" class="hidden"></section>
+      <section id="drawer-sources" class="hidden"></section>
+      <div id="drawer-alternatives" class="hidden text-xs"></div>
     </div>
   </aside>
 
@@ -318,8 +325,24 @@
 
   </main>
 
+  <!-- Okno „O danych” (widoczne, gdy istnieje data/release_summary.json) -->
+  <dialog id="about-data-dialog" aria-labelledby="about-data-title" class="about-dialog rounded-2xl shadow-2xl border border-slate-200 text-slate-800">
+    <div class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-200">
+      <h2 id="about-data-title" data-i18n="about_title" class="text-base font-extrabold">O danych</h2>
+      <button id="about-data-close" type="button" data-i18n-aria-label="close" aria-label="Zamknij" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div id="about-data-body" class="p-5 space-y-4 select-text"></div>
+  </dialog>
+
   <!-- Skrypty aplikacji -->
+  <script src="js/render_utils.js"></script>
   <script src="js/i18n.js"></script>
+  <script src="js/drawer.js"></script>
+  <script src="js/about.js"></script>
   <script src="js/search.js"></script>
   <script src="js/location.js"></script>
   <script src="js/app.js"></script>

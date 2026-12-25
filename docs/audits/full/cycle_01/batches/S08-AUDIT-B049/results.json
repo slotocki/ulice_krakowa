@@ -1,0 +1,799 @@
+{
+ "batch": "S08-AUDIT-B049",
+ "objects": [
+  {
+   "ref": "streets:wiarusa",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „wiarus” = doświadczony żołnierz jest poprawne w PL/EN/DE, patron słusznie nieustalony; odcinka 9 m nie ma w rejestrze MSIP (jest tylko ul. Starego Wiarusa), ale panel uczciwie ostrzega, że może to być ulica sąsiedniej gminy."
+  },
+  {
+   "ref": "streets:wiatraczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano samo odczytanie: „wiatrak” = młyn napędzany wiatrem, EN windmill i DE Windmühle zgodne; brak daty pokazano jako nieustalony."
+  },
+  {
+   "ref": "streets:wichrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano odczytanie przymiotnika „wichrowy” od wichru z EN “gale” i DE „Sturmwind“ oraz literal Stormy/Stürmisch; sens zgodny, bez dopisanych faktów."
+  },
+  {
+   "ref": "streets:widna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "„Widny” = jasny, dobrze oświetlony; EN bright/well lit i DE hell/gut beleuchtet oddają to samo, a data pozostaje nieustalona."
+  },
+  {
+   "ref": "streets:widnokrag",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "„Widnokrąg” = linia horyzontu; literal Horizon/Horizont i oba tłumaczenia zgodne, bez twierdzeń o widoku z ulicy."
+  },
+  {
+   "ref": "streets:widok",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano hasło M1 (Dąbie; wytyczenie i nazwa w 1965 r. w miejscu drogi wojskowej, nazwa uzasadniona położeniem) z tekstem i osią: zgodne; odsyłacz X1 słusznie pominięto, bo dotyczy innych ulic."
+  },
+  {
+   "ref": "streets:widlakowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "„Widłak” jako roślina zarodnikowa oraz EN club moss i DE Bärlapp są poprawne; dowodów nadania brak i panel to mówi."
+  },
+  {
+   "ref": "streets:wiedenska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Z aktem B1 z 14.06.1991 zgadzają się poprzednia nazwa (Kongresu Zjednoczeniowego), rok i nowa nazwa; błędna jest tylko etykieta „bez dokumentu nadania”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+     "evidence": "B1: „49/ ul. Kongresu Zjednoczeniowego - na ul. Wiedeńska” (uchwała nr XXV/170/91 z 1991-06-14); panel: „Nazwa z 1991 r.”",
+     "fix": "PL „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; wystarczy je utrzymać w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „wiejski” = dotyczący wsi i tłumaczenia są poprawne, ale plakietka tematu nie wynika z tego odczytania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Plakietka tematu „Miejsce w Krakowie” przeczy opisowi: nazwę wyprowadzono od przymiotnika pospolitego „wiejski” (dotyczący wsi), a nie od miejsca w Krakowie; żaden dowód takiego miejsca nie wskazuje.",
+     "evidence": "Dowody: (brak); tekst panelu: „Nazwa utworzona od przymiotnika „wiejski” (dotyczący wsi).”",
+     "fix": "category: „other” zamiast „local_place” (PL „Inne”, EN “Other”, DE „Sonstiges“); teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wielicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z hasłem M1 porównano przebieg szlaku solnego przez Wieliczkę i Bochnię na Węgry, pojawienie się nazwy „pod sam koniec XIX w. (W 1900)” i rozszerzanie jej na dalsze odcinki: zgodne; rok 1900 pokazano jako poświadczenie, nie nadanie."
+  },
+  {
+   "ref": "streets:wielkanocna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 19.11.1997 (Dzielnica VIII, przecznica Widłakowej) zgadza się z położeniem i osią, odczytanie od Wielkanocy poprawne w trzech językach; błędna jest tylko etykieta „bez dokumentu nadania”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Wielkanocna” (uchwała nr XCVII/914/97 z 1997-11-19); panel: „Nazwa z 1997 r.”",
+     "fix": "PL „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; wystarczy je utrzymać w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wielkie_kolo",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Wyjaśnienie obu słów i tłumaczenia (circle/wheel, Kreis/Rad) są poprawne i nie podają motywu, ale plakietka tematu rozstrzyga więcej niż opis.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Plakietka tematu „Miejsce w Krakowie” sugeruje, że nazwa pochodzi od krakowskiego miejsca, choć opis objaśnia tylko znaczenie słów „wielki” i „koło”, a motywacji nie ustalono.",
+     "evidence": "Dowody: (brak); nota recenzenta: „Znaczenie słów; motywacja nazwy nieustalona.”",
+     "fix": "category: „other” zamiast „local_place” (PL „Inne”, EN “Other”, DE „Sonstiges“); teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wielkiej_armii_napoleona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 10.10.2012 zgadza się z typem obiektu (plac przy Powiślu), datą i nazwą; porównanie ze stopniem wiedzy ujawnia, że udokumentowane nadanie oznaczono jako odczytane z nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: knowledge=name_only i komunikat „Odczytane z nazwy – bez dokumentu nadania… Nie znaleźliśmy dokumentu, który by je potwierdzał”, choć uchwała wprost nadaje placowi pełną, jednoznaczną nazwę „Plac Wielkiej Armii Napoleona”, a tekst tuż niżej mówi „nadano ją uchwałą Rady Miasta w 2012 r.”. Panel przeczy sam sobie.",
+     "evidence": "B1: „Nadaje się nazwę Plac Wielkiej Armii Napoleona /wg PESEL: Plac Wielkiej Armii Napoleona/ placowi położonemu w Dzielnicy I Stare Miasto przy ulicy Powiśle”",
+     "fix": "patronage.basis = „document”, etymology.basis = „document” (ev: B1), knowledge = documented, czyli PL „Potwierdzone w źródle”, EN “Confirmed in a source”, DE według istniejącej etykiety knowledge_documented; teksty etymologii PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wielkotyrnowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od miasta Wielkie Tyrnowo oraz nazwy Veliko Tarnovo i Weliko Tarnowo są poprawne; data uczciwie nieustalona."
+  },
+  {
+   "ref": "streets:wielogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów i pochodzenie uczciwie nieustalone, tekstów do tłumaczenia nie ma; plakietka tematu przeczy jednak tej niewiadomej.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel pokazuje temat „Miejsce w Krakowie”, a niżej „Pochodzenie nieustalone” i „Nie wiemy jeszcze, skąd wzięła się ta nazwa”; plakietka rozstrzyga pochodzenie bez dowodu.",
+     "evidence": "Dowody: (brak); nota recenzenta: „Bez dokumentu nie da się uczciwie odczytać, od czego nazwa pochodzi.”",
+     "fix": "category: „other” zamiast „local_place” (PL „Inne”, EN “Other”, DE „Sonstiges“)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wielopole",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano przeniesienie nazwy terenowej, kolejność właścicieli (Guteterowie, od 1619 r. jezuici, Wielopolscy), nadanie w 2. połowie XIX w. i część ul. Dietla do 1890 r.: treść i tłumaczenia zgodne; nie zgadza się nagłówek.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” przeczy temu samemu panelowi: tekst mówi „Ulicy nadano tę nazwę w drugiej połowie XIX w.”, a oś „1851–1900 · Nadanie nazwy”.",
+     "evidence": "M1: „Nazwę - będącą przeniesieniem nazwy terenowej Wielopole - nadano jej w drugiej połowie XIX w. (W 1880, DRK 1881).”",
+     "fix": "Nagłówek: PL „Nazwa z drugiej połowy XIX w.”; EN “Name from the second half of the 19th century”; DE „Name aus der zweiten Hälfte des 19. Jahrhunderts“ (projekcja powinna uwzględniać zdarzenia name_assigned o precyzji zakresu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wierchowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 10.01.1996 (północny odcinek ul. Wróblowickiej, Dzielnica X) zgadza się z tekstem, osią i tłumaczeniami, a „wierch” objaśniono poprawnie; błędna jest tylko etykieta „bez dokumentu nadania”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+     "evidence": "B1: „Zmienia się następujące nazwy ulic: 3/ północnego odcinka ul. Wróblowickiej […] na - ul. Wierchowa” (uchwała nr XL/384/96 z 1996-01-10); panel: „Nazwa z 1996 r.”",
+     "fix": "PL „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; wystarczy je utrzymać w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wierzbowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano rok 1912, wcześniejszą bezimienność i zastrzeżenie „prawdopodobnie” o wierzbach; wszystko zachowano także w EN (probably) i DE (vermutlich)."
+  },
+  {
+   "ref": "streets:wieslawa_wody",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 i J1 porównano datę uchwały 3.11.2021, położenie w Dzielnicy VIII, lata 1946–2010 i rolę posła, urzędnika i inżyniera rolnika: zgodne we wszystkich językach."
+  },
+  {
+   "ref": "streets:wieslawa_zarzyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1886–1949 i rola pejzażysty zgodne z W1; patron pokazany jako prawdopodobny, z zastrzeżeniem, że biogram nie dowodzi nadania."
+  },
+  {
+   "ref": "streets:wiewiorcza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pochodzenie od „wiewiórka” oraz Squirrel/Eichhörnchen poprawne; panel nie twierdzi, że zwierzęta tam żyły."
+  },
+  {
+   "ref": "streets:wiklinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "„Wiklina” = pędy wierzby do plecenia; EN flexible willow shoots i DE Weidenruten zum Flechten oddają ten sens, dokumentu brak i to zaznaczono."
+  },
+  {
+   "ref": "streets:wiktora_heltmana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z W1 porównano daty (23.12.1796 – 16.07.1874) i rolę działacza oraz publicysty: tekst zgodny, ale karta patrona niesłusznie dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1796 – ok. 1874”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „ur. 23 grudnia 1796 w Wierzchowicach pod Brześciem Litewskim, zm. 16 lipca 1874”",
+     "fix": "PL „1796 – 1874”; EN “1796 – 1874”; DE „1796 – 1874“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wiktora_zina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 i J1 porównano zmianę nazwy ul. Janka Szumca uchwałą z 30.08.2017, lata 1925–2007, profesurę Politechniki Krakowskiej i urząd generalnego konserwatora zabytków: zgodne także w EN i DE."
+  },
+  {
+   "ref": "streets:wilcza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pochodzenie od „wilk” i literal Wolf w obu językach poprawne; brak daty podany wprost."
+  },
+  {
+   "ref": "streets:wilczy_stok",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Rozbiór na „wilczy” i „stok” oraz Wolf Slope/Wolfshang jest poprawny i nie dopisuje motywacji."
+  },
+  {
+   "ref": "streets:wilenska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano rok 1912, bezimienność wcześniej i konwencjonalny charakter nazwy od Wilna: zgodne; różnica dawnej i dzisiejszej dzielnicy została uzasadniona i nie przeczy tożsamości."
+  },
+  {
+   "ref": "streets:wilenski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 14.06.1991 (ul. A. Langego na Zaułek Wileński) zgadza się z typem obiektu, tekstem i tłumaczeniami; błędna jest tylko etykieta „bez dokumentu nadania”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+     "evidence": "B1: „59/ ul. A. Langego - na Zaułek Wileński” (uchwała nr XXV/170/91 z 1991-06-14); panel: „Nazwa z 1991 r.”",
+     "fix": "PL „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; wystarczy je utrzymać w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wilgotna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "„Wilgotny” = zawierający wilgoć; Damp/Feucht zgodne, bez twierdzenia, że teren jest podmokły."
+  },
+  {
+   "ref": "streets:wilhelma_feldmana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 i N1 porównano wytyczenie w 1936 r., nazwę Kremerowska Boczna do 1952 r., lata 1868–1919 i związek z Krakowem od 1889 r.; roku nadania obecnej nazwy słusznie nie wywiedziono z samego 1952 r."
+  },
+  {
+   "ref": "streets:wilhelma_i_jana_ripperow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 7.07.1999 potwierdza obu patronów, a brak biogramu Wilhelma pokazano uczciwie; przy Janie karta niesłusznie dodaje „ok.” do dokładnego roku urodzenia z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1903 – 1987”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „Jan Ripper (ur. 13 lipca 1903 w Krakowie, zm. 24 maja 1987 w Zakopanem)”",
+     "fix": "PL „1903 – 1987”; EN “1903 – 1987”; DE „1903 – 1987“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wilhelma_wilka_wyrwinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 i B1 zgadzają się: wytyczenie ok. połowy lat 60., nazwa Szadkowskiego od 1965 r. i zmiana w 1991 r.; rok urodzenia w M1 (1884) różni się od podanego w panelu (1882).",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Rok urodzenia 1882 podano jako pewny, choć monografia, przytoczona w tym samym panelu jako źródło 2, podaje 1884. Rozbieżność zapisano tylko w wewnętrznej fladze birth_year_conflict, użytkownik jej nie widzi.",
+     "evidence": "M1: „WILHELMWYRWIŃSKI-WILK (1884-1918), malarz”; W1: „ur. 30 grudnia 1882 w Kętach, zm. 28 grudnia 1918”",
+     "fix": "Dodać na końcu tekstu: PL „Źródła różnią się co do roku urodzenia: biogram podaje 1882, monografia nazw ulic 1884.” EN “The sources differ on his year of birth: the biography gives 1882, the monograph on street names 1884.” DE „Die Quellen nennen unterschiedliche Geburtsjahre: die Biografie 1882, die Monografie über die Straßennamen 1884.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wincentego_bogdanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1894–1982 i rola prawnika oraz działacza społecznego zgodne z W1; patron oznaczony jako prawdopodobny, data nadania nieustalona."
+  },
+  {
+   "ref": "streets:wincentego_danka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dopełniacz „Danka” słusznie połączono z Wincentym Dankiem; lata 1907–1976 i role polonisty oraz historyka literatury zgodne z W1, także w EN i DE."
+  },
+  {
+   "ref": "streets:wincentego_kadlubka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z W1 porównano „ur. ok. 1150” (słuszne „ok.”) i dokładną datę śmierci 8.03.1223, której karta niesłusznie nadaje „ok.”; rola biskupa i kronikarza zgodna.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1150 – ok. 1223”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „ur. ok. 1150 w Kargowie lub Karwowie, zm. 8 marca 1223 w Jędrzejowie”",
+     "fix": "PL „ok. 1150 – 1223”; EN “c. 1150 – 1223”; DE „um 1150 – 1223“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wincentego_kirchmajera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 11.10.2000 i Dzielnica XVII zgadzają się z obiektem, rola kupca i bankiera z W1; karta niesłusznie oznacza rok śmierci jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1820 – ok. 1893”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „ur. 12 listopada 1820 w Krakowie, zm. 28 lipca 1893 tamże”",
+     "fix": "PL „1820 – 1893”; EN “1820 – 1893”; DE „1820 – 1893“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wincentego_oszustowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 porównano, że akt z 17.07.1996 nadaje nowe brzmienie punktowi uchwały z 11.12.1985: pokazano go słusznie jako poświadczenie, bez zmyślonej daty nadania; lata 1903–1974 i zawód zgodne z W1."
+  },
+  {
+   "ref": "streets:wincentego_pola",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano nieoficjalną nazwę od fabryki Muranyiego do 1912 r., nadanie obecnej w 1912 r., lata 1807–1872 i udział w powstaniu listopadowym: zgodne w trzech językach."
+  },
+  {
+   "ref": "streets:wincentego_weryhy_darowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 i B2 zgadzają się obie daty (7.07 i 25.08.2004) oraz poprawka brzmienia nazwy, z W1 rok 1787 i rola; rok śmierci na karcie niesłusznie oznaczono „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1787 – ok. 1862”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „ur. 1787 w Krakowie, zm. 20 czerwca 1862 w Mydlnikach”",
+     "fix": "PL „1787 – 1862”; EN “1787 – 1862”; DE „1787 – 1862“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:wincentego_witosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1874–1945 i trzykrotne premierostwo zgodne z W1, a rok 2002 słusznie nie trafił do nagłówka; typ zdarzenia z B1 opisano jednak myląco.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „3 lipca 2002 · Zmiana geometrii”, a uchwała niczego w przebiegu nie zmieniła: ustaliła go zgodnie ze stanem istniejącym.",
+     "evidence": "B1: „ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 1/ ul. Wincentego Witosa”",
+     "fix": "Etykieta zdarzenia: PL „Urzędowy opis przebiegu ulicy”; EN “Official description of the street’s course”; DE „Amtliche Beschreibung des Straßenverlaufs“ (albo usunąć zdarzenie z osi, zostawiając uchwałę w źródłach)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wincentego_wodzinowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok urodzenia 1866 i zawód malarza zgodne z W1; dokładną datę śmierci 5.07.1940 karta niesłusznie pokazuje jako przybliżoną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1866 – ok. 1940”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+     "evidence": "W1: „ur. 1866 w Igołomi, zm. 5 lipca 1940 w Krakowie”",
+     "fix": "PL „1866 – 1940”; EN “1866 – 1940”; DE „1866 – 1940“; poprawić wzorzec na (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:winnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dwa możliwe odczytania (winnica albo miejscowość Winnica) podano jako nierozstrzygnięte, tak samo w EN i DE; to prawidłowa niewiadoma."
+  },
+  {
+   "ref": "streets:winowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 20.03.1996 (Dzielnica VII, przecznica Kamedulskiej) zgadza się z obiektem i osią, sens „winowców” oddano poprawnie w EN i DE; błędna jest tylko etykieta „bez dokumentu nadania”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Winowców” (uchwała nr XLIV/413/96 z 1996-03-20); panel: „Nazwa z 1996 r.”",
+     "fix": "PL „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“ (takie brzmienie jest już w roboczym js/i18n.js; wystarczy je utrzymać w wydaniu)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wiosenna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pochodzenie od „wiosna” (pora roku) poprawne; EN doprecyzowuje spring jako porę roku, DE Frühling, bez dopisków."
+  },
+  {
+   "ref": "streets:wioslarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano drogę do fortu z połowy XIX w., nadanie nazwy w 1965 r. i klub wioślarski nad Wisłą: tekst i tłumaczenia zgodne, klubu nie podano jako dowiedzionego powodu nazwy; oś zgubiła dokładność datowania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś pokazuje „XIX w. · Powstanie obiektu” (zakres 1801–1900), choć źródło i tekst tego samego panelu mówią „około połowy XIX w.”.",
+     "evidence": "M1: „bezimienna droga, wytyczona około połowy XIX w. Jako dojazd do tzw. fortu FS 1”",
+     "fix": "Zdarzenie: PL „ok. połowy XIX w.”; EN “c. mid-19th century”; DE „um die Mitte des 19. Jahrhunderts“ (precision „circa”, start 1850, zamiast „century”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:szymborskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Opis położenia w W1 (Karmelicka, Dolnych Młynów, Rajska) porównano z zebranym korpusem projektu: tożsamość parku pewna, ale uchwała nadająca mu nazwę i biogram Szymborskiej są w korpusie, a panel twierdzi, że ich nie znaleziono.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "sources",
+     "problem": "Zły stopień wiedzy i brak głównego źródła: panel podaje „bez dokumentu nadania”, „Nie znaleźliśmy dokumentu” i „Prawdopodobny patron”, choć uchwała nadająca parkowi tę nazwę jest w zebranym korpusie. Nie trafiła do pakietu, bo dopasowanie uznano za niejednoznaczne (ten sam park występuje też jako landmark).",
+     "evidence": "Uchwała nr CXIII/3060/23 z 28.06.2023 w data/curation/evidence/bip/naming_acts.json (bip:uchwala:27176, § 1): „Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto w rejonie ul. Dolnych Młynów, ul. Rajskiej i ul. Karmelickiej […] nadaje się nazwę Park im. Wisławy Szymborskiej.”; match_reason: „ambiguous: streets:szymborskiej, landmarks:park_szymborskiej_karmelicka”",
+     "fix": "Dodać źródło „Uchwała nr CXIII/3060/23 z dnia 28 czerwca 2023 r.” (nadaje nazwę); knowledge = documented, patronage.basis i etymology.basis = document. Tekst: PL „Nazwę nadano uchwałą Rady Miasta Krakowa z 28 czerwca 2023 r. Upamiętnia Wisławę Szymborską (1923–2012), poetkę i laureatkę Nagrody Nobla w dziedzinie literatury z 1996 r.” EN “The name was given by a resolution of the Kraków City Council of 28 June 2023. It commemorates Wisława Szymborska (1923–2012), a poet and winner of the 1996 Nobel Prize in Literature.” DE „Der Name wurde durch Beschluss des Stadtrats von Krakau vom 28. Juni 2023 vergeben. Er erinnert an Wisława Szymborska (1923–2012), Dichterin und Trägerin des Nobelpreises für Literatur 1996.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Data nadania nieustalona” i brak dziejów nazwy, choć data nadania jest znana z uchwały, której zabrakło w pakiecie (skutek tego samego braku co w ustaleniu o źródłach).",
+     "evidence": "Uchwała nr CXIII/3060/23 z 28.06.2023 w data/curation/evidence/bip/naming_acts.json (bip:uchwala:27176, § 1): „Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto w rejonie ul. Dolnych Młynów, ul. Rajskiej i ul. Karmelickiej […] nadaje się nazwę Park im. Wisławy Szymborskiej.”; match_reason: „ambiguous: streets:szymborskiej, landmarks:park_szymborskiej_karmelicka”",
+     "fix": "Nagłówek PL „Nazwa z 2023 r.” (EN i DE według istniejącego wzoru) i zdarzenie act_adopted 2023-06-28: PL „28 czerwca 2023 · Przyjęcie aktu”, EN “28 June 2023”, DE „28. Juni 2023“, label „Park im. Wisławy Szymborskiej”."
+    },
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Panel twierdzi „Nie znaleźliśmy biogramu tej osoby”, a opis nie mówi, kim była patronka („Nazwa odnosi się do Wisławy Szymborskiej.”). Pominięto główny fakt, mimo że jej biogram jest w zebranym korpusie.",
+     "evidence": "data/curation/evidence/wiki/pages.json, „Wisława Szymborska” (Q42552, revid 81352057): „ur. 2 lipca 1923 w Prowencie, obecnie część Kórnika, zm. 1 lutego 2012 w Krakowie) – polska poetka, eseistka, krytyczka, tłumaczka, felietonistka; laureatka Nagrody Nobla w dziedzinie literatury (1996)”",
+     "fix": "Karta: Wisława Szymborska, 1923 – 2012; rola PL „polska poetka, eseistka i tłumaczka, laureatka Nagrody Nobla w dziedzinie literatury”; EN “Polish poet, essayist and translator, winner of the Nobel Prize in Literature”; DE „polnische Dichterin, Essayistin und Übersetzerin, Trägerin des Nobelpreises für Literatur“; dodać źródło Wikipedia: Wisława Szymborska i usunąć flagę no_biography."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wita_stwosza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 (26.06.2002, ulica na wschód od Dworca Głównego) i W1 (ur. ok. 1448, zm. 1533) porównano obiekt, datę i patrona: zgodne, „ok.” tylko przy urodzeniu; odsyłacze X do ul. Piwnej i pl. św. Marii Magdaleny słusznie pominięte."
+  },
+  {
+   "ref": "streets:witkowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z W1 porównano Witkowice jako dawną wieś i obszar Dzielnicy IV, w której leży też ulica: zgodne; źródło opisuje miejsce i nie jest podane jako dowód nadania."
+  },
+  {
+   "ref": "streets:witolda_budryka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1891–1958 i zawód inżyniera górnictwa oraz naukowca zgodne z W1; patron pokazany jako prawdopodobny, bez wymyślonej daty nadania."
+  },
+  {
+   "ref": "streets:witolda_doroszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 16.10.1996 (Dzielnica X) i W1 (1899–1976, językoznawca) zgodne z panelem; wątpliwość źródła dotyczy tylko dnia urodzenia, nie roku."
+  }
+ ]
+}

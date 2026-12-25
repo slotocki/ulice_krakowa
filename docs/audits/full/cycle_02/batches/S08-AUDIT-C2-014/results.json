@@ -1,0 +1,579 @@
+{
+ "batch": "S08-AUDIT-C2-014",
+ "objects": [
+  {
+   "ref": "streets:tadeusza_lehra_splawinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek mówi teraz „poświadczona w 1977 r.”, a B1 (1994) opisano jako poprawę zapisu „Lehra Spławińskiego” na „Lehra-Spławińskiego”; lata 1891–1965 i role zgodne z W1, poprzedni błąd usunięty."
+  },
+  {
+   "ref": "streets:tadeusza_ochlewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1894–1975 bez „ok.” zgodne z W1; tekst we wszystkich językach ujawnia zapis „Ochlawskiego” z B1 i dawną nazwę C. Wojnarowskiej, oba poprzednie ustalenia usunięte."
+  },
+  {
+   "ref": "streets:tadeusza_pawlikowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata trzydzieste, nazwa A. Grabowskiego Boczna, zmiana w 1951 r. i dyrekcja teatru 1893–1899 oraz 1913–1915 zgodne z M1; W1 potwierdza lata życia."
+  },
+  {
+   "ref": "streets:tadeusza_rejtana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Powstanie i nadanie „pod koniec XIX w.” oraz poświadczenie 1900 zgodne z M1; rok urodzenia 1742 z W1 różni się od 1746 w cytowanej M1, a w zdaniu DE jest błąd przypadka.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta i tekst podają rok urodzenia 1742 jako pewny, choć monografia, przytoczona w tym samym panelu jako źródło 1, podaje 1746. Rozbieżność zapisano tylko w wewnętrznej fladze source_date_conflict; przy ul. Wilka-Wyrwińskiego taki sam przypadek objaśniono użytkownikowi.",
+     "evidence": "M1: „TADEUSZ REJTAN (1746-1780)”; W1: „ur. 20 sierpnia 1742 w Hruszówce, zm. 8 sierpnia 1780”",
+     "fix": "Zostawić 1742 w karcie i dodać po pierwszym zdaniu etymologii: PL „Źródła różnią się co do roku jego urodzenia: podają 1742 albo 1746.” EN “The sources differ on his year of birth, giving either 1742 or 1746.” DE „Die Quellen nennen unterschiedliche Geburtsjahre: 1742 oder 1746.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Błąd przypadka w DE: „Der Name ehrt Tadeusz Rejtan (1742–1780), Abgeordneter der Woiwodschaft Nowogródek, der 1773…”; dopowiedzenie do biernika wymaga biernika.",
+     "evidence": "etymology.de; por. poprawne „Der Name ehrt Tadeusz Romanowicz (1843–1904), einen Journalisten…” w tej samej partii",
+     "fix": "DE: „Der Name ehrt Tadeusz Rejtan (1742–1780), den Abgeordneten der Woiwodschaft Nowogródek, der 1773 heldenhaften Widerstand gegen die Entscheidung über die Erste Teilung Polens leistete.“ PL i EN bez zmian w tym zdaniu."
+    }
+   ]
+  },
+  {
+   "ref": "streets:tadeusza_romanowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Około 1920”, wytyczenie w miejscu rozebranych fortyfikacji oraz „Reforma” i „Słowo Polskie” zgodne z M1; lata 1843–1904 i rola polityka zgodne z W1."
+  },
+  {
+   "ref": "streets:tadeusza_starca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 z 22.04.1998 nadaje pełne imię i nazwisko, stopień wiedzy jest teraz „Potwierdzone w źródle”, a lata 1918–1944 z W1 pokazano bez „ok.”; oba poprzednie ustalenia usunięte."
+  },
+  {
+   "ref": "streets:tadeusza_wyrwy_furgalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Ciąg Wolska Boczna (1947), Jana Tyszki (1951), nazwa obecna (1991) zgodny z M1 i B1; lata 1890–1916 bez „ok.”, asystentura w geologii UJ i Kostiuchnówka według M1."
+  },
+  {
+   "ref": "streets:tadeusza_sliwiaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała B1 z 26.09.2007 nadaje nazwę z pełnym imieniem i nazwiskiem, etykieta wiedzy już temu nie przeczy; lata 1928–1994 oraz „poeta i aktor” zgodne z W1."
+  },
+  {
+   "ref": "streets:targowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Plac targowy przy dawnym porcie solnym, połączenie z Józefińską, nazwy rynek targowy i Mały Rynek oraz datowanie „pod koniec pierwszej połowy XIX w.” zgodne z M1."
+  },
+  {
+   "ref": "streets:tatrzanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Na Zbóju (1921), miejsce straceń na Krzemionkach i zmiana w 1932 r. zgodne z M1; skojarzenie z Tatrami zachowuje „być może” we wszystkich językach."
+  },
+  {
+   "ref": "streets:teodora_parnickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (24.05.1995) nadaje nazwę, B2 (10.01.1996) tylko przedłuża ulicę i tak jest opisany; zniknęły „zapewne”, „prawdopodobny patron” i „ok. 1908”, lata 1908–1988 zgodne z W1."
+  },
+  {
+   "ref": "streets:teofila_lenartowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie 1893, nazwa 1894 i przedłużenie do Sienkiewicza w latach trzydziestych zgodne z M1/N1; rok śmierci 1893 z W1 różni się od 1892 w cytowanej M1 i N1, czego panel nie mówi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta i tekst podają rok śmierci 1893 jako pewny, choć monografia, przytoczona w tym samym panelu jako źródło 1, podaje 1892. Rozbieżność zapisano tylko w wewnętrznej fladze source_date_conflict; przy ul. Wilka-Wyrwińskiego taki sam przypadek objaśniono użytkownikowi.",
+     "evidence": "M1: „TEOFIL LENARTOWICZ (1822-1892)”; W1: „zm. 3 lutego 1893 we Florencji”",
+     "fix": "Zostawić 1893 w karcie i dodać po pierwszym zdaniu etymologii: PL „Źródła różnią się co do roku jego śmierci: podają 1892 albo 1893.” EN “The sources differ on the year of his death, giving either 1892 or 1893.” DE „Die Quellen nennen unterschiedliche Todesjahre: 1892 oder 1893.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:topazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 16.10.1996 nadaje nazwę bez uzasadnienia; nowa etykieta „Odczytane z samej nazwy” nie przeczy już cytowanej uchwale, a „topaz” objaśniono poprawnie po EN i DE."
+  },
+  {
+   "ref": "streets:topolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Topole przy drodze na Cmentarz Rakowicki (1802), dawna ul. Mogilska i nazwanie ok. 1880 r. zgodne z M1; nagłówek „Nazwa z ok. 1880 r.” zgadza się teraz z osią."
+  },
+  {
+   "ref": "streets:torunska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Koniec lat czterdziestych, nazwa Kawiory Boczna do 1951 r., sąsiednie Bydgoska i Elbląska oraz skrócenie ulicy zgodne z M1; etykieta „Toruńska” przy powstaniu mieści się w przyjętej regule."
+  },
+  {
+   "ref": "streets:trybuny_ludow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel cytuje teraz W1 jako źródło faktów o dzienniku z 1849 r. w Paryżu; brak dokumentu nadania jest pokazany („Odczytane z samej nazwy”, data nieustalona)."
+  },
+  {
+   "ref": "streets:trynitarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zdarzenie „1335 · Powstanie obiektu” usunięto, a plan lokacyjny z 1335 r. pozostał tylko w opisie; pochodzenie od klasztoru trynitarzy, „być może” Różana, druga połowa XIX w. i ul. Rybna zgodne z M1."
+  },
+  {
+   "ref": "streets:twardowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Błąd „jako droga dojazdowa” poprawiono na „jako drogę dojazdową”; lata 1849–1855, Główna Zakrzowiecka, oficjalne nadanie w 1912 r. i legendarność postaci zgodne z M1."
+  },
+  {
+   "ref": "streets:tytusa_czyzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „z lat 1960–1969” zgadza się teraz z osią i z M1/N1 (lata sześćdziesiąte, bez dokładnego roku); lata 1880–1945 i „Formiści” zgodne z M1."
+  },
+  {
+   "ref": "streets:ujastek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 podaje tylko położenie w dzielnicach XVII i XVIII, więc „Pochodzenie nieustalone” i „Data nadania nieustalona” są uczciwe; komunikaty EN i DE mówią to samo."
+  },
+  {
+   "ref": "streets:ujastek_mogilski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 zmienia nazwę odcinka Ujastka między al. Solidarności a ul. Ptaszyckiego, co panel oddaje dokładnie; „mogilski” od Mogiły jest odczytaniem słowa."
+  },
+  {
+   "ref": "streets:uniwersalu_polanieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zdanie o akcie prawnym Kościuszki ma teraz podane źródło W1; stopień „Odczytane z samej nazwy” i nieustalona data odpowiadają brakowi dokumentu nadania."
+  },
+  {
+   "ref": "streets:urzednicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, Towarzystwo Urzędników i nieoficjalna nazwa Lea zgodne z M1 (hasło ucięte także w partii źródłowej N049); M1 nie podaje wprost powodu nazwy, więc odczytanie z samej nazwy jest uczciwe."
+  },
+  {
+   "ref": "streets:vlastimila_hofmana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Formę „na Spadzista” poprawiono na „na Spadzistą”; Lasoty 1912, Spadzista 1926, jedyny dom malarza i nadanie w 1973 r. zgodne z M1/N1, lata 1881–1970 także."
+  },
+  {
+   "ref": "streets:waclawa_poplawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2001 r. zamienia zapis „Popławskiego” ze skorowidzów z 1961 i 1966 r. na „Popławskiego Wacława”; panel opisuje to jako korektę i przyznaje, że tożsamości patrona nie ustalono."
+  },
+  {
+   "ref": "streets:wadowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Trakt na Orawę i Węgry, wytyczenie 1787–1788, trakt izdebnicki, gościniec wiedeński i zapis Wadowska z 1880 r. zgodne z M1; różnicę formy podano w tekście."
+  },
+  {
+   "ref": "streets:wapienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Lata dwudzieste, wapiennik i kamieniołom miejski zgodne z M1, nagłówek zgadza się z osią, a EN ma teraz „in the 1920s”; w wersji DE zniknęła kropka między zdaniami.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W tekście DE brakuje kropki między zdaniami: „…ihren Namen in den 1920er-Jahren Der Name stand im Zusammenhang…”.",
+     "evidence": "etymology.de w wydaniu release-2026-12-24; PL i EN mają tu dwa osobne zdania",
+     "fix": "DE: „Die Straße entstand und erhielt ihren Namen in den 1920er-Jahren. Der Name stand im Zusammenhang mit dem benachbarten Kalkofen und dem städtischen Steinbruch.“ PL i EN bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:warszawska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek podaje teraz 1807 r., czyli najstarszy zapis nazwy Warszawska w M1; 1564 (Ku Promnikowi), 1574 (Na Szlaku) i XVIII w. (Szlak) pozostały na osi przy właściwych nazwach."
+  },
+  {
+   "ref": "streets:walowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Początek lat sześćdziesiątych, nieoficjalna nazwa pobliskiej Lipowej i wał kolejowy zgodne z M1; nagłówek „z ok. 1961 r.” zgadza się z osią, a dekady w EN zapisano naturalnie."
+  },
+  {
+   "ref": "streets:wenecja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dworek Wenecja nad Rudawą, własność jezuitów w XVIII w., koryto Młynówki i przedłużenie ok. 1926 r. zgodne z M1; nagłówek „z lat 1890–1899” nie przeczy już osi."
+  },
+  {
+   "ref": "streets:wernyhory",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kategorię „postać fikcyjna” zastąpiono osobą legendarną ze zdaniem o niepewnej autentyczności, zgodnie z W1; „lirnik” oddano jako “hurdy-gurdy player” i „Drehleierspieler”."
+  },
+  {
+   "ref": "streets:wiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów, więc panel podaje tylko znaczenie przymiotnika „wiejski”; temat zmieniono z „Miejsce w Krakowie” na „Cecha lub wygląd”, co usuwa poprzednią sprzeczność."
+  },
+  {
+   "ref": "streets:wielkie_kolo",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów objaśniono tylko słowa „wielki” i „koło” (okrąg albo koło pojazdu); temat „Inne” nie sugeruje już krakowskiego miejsca, a EN i DE zachowują oba znaczenia."
+  },
+  {
+   "ref": "streets:wielkiej_armii_napoleona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 10.10.2012 nadaje placowi przy Powiślu pełną nazwę; stopień wiedzy podniesiono do „Potwierdzone w źródle”, więc panel nie przeczy już cytowanej uchwale."
+  },
+  {
+   "ref": "streets:wielogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów w pakiecie; plakietkę „Miejsce w Krakowie” usunięto i panel konsekwentnie mówi „Pochodzenie nieustalone” w trzech językach."
+  },
+  {
+   "ref": "streets:wielopole",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Folwark Wielopole od nazwiska Wielopolskich, wcześniejsi właściciele (Guteterowie, od 1619 r. jezuici) i końcówka ul. Dietla do 1890 r. zgodne z M1; nagłówek „z lat 1851–1900” zgadza się z osią."
+  },
+  {
+   "ref": "streets:wilhelma_feldmana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie w 1936 r. i nazwa Kremerowska Boczna do 1952 r. zgodne z M1; tekst nie przypisuje roku 1952 żadnemu aktowi, a lata 1868–1919 i role zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:wilhelma_wilka_wyrwinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano jawne zdanie o rozbieżności roku urodzenia (1882 w W1, 1884 w M1), co usuwa poprzednie ustalenie; nazwa Szadkowskiego od 1965 r. i zmiana w 1991 r. zgodne z M1 i B1."
+  },
+  {
+   "ref": "streets:wincentego_witosa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 3.07.2002 tylko ustala istniejący przebieg i na osi jest teraz „Poświadczeniem nazwy”; lata 1874–1945 i trzykrotne premierostwo zgodne z W1."
+  },
+  {
+   "ref": "streets:wioslarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Powstanie zawężono z całego XIX w. do lat 1840–1860, co odpowiada „około połowy XIX w.” w M1; nazwa z 1965 r. i klub wioślarski nad Wisłą zgodne z M1, bez twierdzenia o motywacji."
+  },
+  {
+   "ref": "streets:szymborskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodano uchwałę B1 z 28.06.2023 o tym samym parku (Dolnych Młynów, Rajska, Karmelicka), rok nadania w nagłówku i biogram z W2 (1923–2012, Nobel 1996, debiut 1945); wszystkie trzy poprzednie P1 usunięte."
+  },
+  {
+   "ref": "streets:wodociagowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa z 1932 r. dla bezimiennej ulicy obok zbiornika wodociągu miejskiego zgodna z M1; EN i DE podają te same fakty."
+  },
+  {
+   "ref": "streets:wolnica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek podaje teraz 1578 r. („Wolnicza appellato” w M1) zamiast 1369 r., który dotyczy tylko „In Circulo”; przywilej sprzedaży mięsa w soboty i ustalenie nazwy pod koniec XIX w. zgodne z M1."
+  },
+  {
+   "ref": "streets:wolska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacze X1 i X2 dotyczą dawnych nazw innych ulic i słusznie ich nie użyto; temat „Miejscowość lub region” oraz „nie ustalono, o którą miejscowość chodzi” usuwają poprzednią nadinterpretację."
+  },
+  {
+   "ref": "streets:wszystkich_swietych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dodana M1 wprost mówi, że plac nazwano na pamiątkę kościoła zburzonego w 1837 r., więc stopień „Potwierdzone w źródle” ma podstawę; Psi Rynek, plac Franciszkański, 1955 i przywrócenie w 1990 r. (B1) zgodne."
+  }
+ ]
+}

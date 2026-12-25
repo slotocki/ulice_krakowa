@@ -1,0 +1,216 @@
+{
+ "batch": "N035",
+ "items": [
+  {
+   "ref": "streets:pana_tadeusza",
+   "reason": "Tekst podaje autora i rok wydania poematu z W1, więc W1 musi być zacytowany w etymology.ev.",
+   "fixed": {
+    "ref": "streets:pana_tadeusza",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od tytułu poematu Adama Mickiewicza „Pan Tadeusz”, wydanego w 1834 r.",
+      "en": "The name is derived from the title of Adam Mickiewicz’s epic poem “Pan Tadeusz”, published in 1834.",
+      "de": "Der Name leitet sich vom Titel des Versepos „Pan Tadeusz“ von Adam Mickiewicz ab, das 1834 veröffentlicht wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Pan Tadeusz, czyli ostatni zajazd na Litwie – poemat epicki Adama Mickiewicza wydany w dwóch tomach w 1834 w Paryżu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "patron_not_documented"
+    ],
+    "note": "Strona ujednoznaczniająca W2 pominięta; poemat jako źródło nazwy, bez dowodu, komu ulica została poświęcona."
+   }
+  },
+  {
+   "ref": "streets:panienskich_skal",
+   "reason": "Położenie skał, wapień i rezerwat pochodzą z W1, dodano dwa cytaty jako źródło objaśnienia.",
+   "fixed": {
+    "ref": "streets:panienskich_skal",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Panieńskich Skał, wapiennych skał w Lesie Wolskim w zachodniej części Krakowa, objętych rezerwatem przyrody.",
+      "en": "The name refers to the Panieńskie Skały (Maidens’ Rocks), limestone rocks in the Las Wolski forest in the western part of Kraków, protected as a nature reserve.",
+      "de": "Der Name bezieht sich auf die Panieńskie Skały (Jungfernfelsen), Kalksteinfelsen im Wald Las Wolski im Westen von Krakau, die als Naturreservat geschützt sind."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Rezerwat przyrody Panieńskie Skały – krajobrazowy rezerwat przyrody o powierzchni 6,41 ha, założony w 1953 roku. Znajduje się w zachodniej części Krakowa, w północnej części Pasma Sowińca na terenie Lasu Wolskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "fragmentu lasu naturalnego z malowniczymi, występującymi na powierzchni skałami wapiennymi"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Maidens’ Rocks",
+     "de": "Jungfernfelsen"
+    },
+    "events": [],
+    "flags": [
+     "no_naming_date"
+    ],
+    "note": "Aleja prowadzi w stronę rezerwatu; związek ulicy z rezerwatem nie jest udokumentowany."
+   }
+  },
+  {
+   "ref": "streets:pawla_wlodkowica",
+   "reason": "W1 zna tylko datę graniczną („zm. po 9 października 1435”), więc 1435 nie może stać na karcie jako pewny rok śmierci; pełne określenie dat pozostaje w tekście.",
+   "fixed": {
+    "ref": "streets:pawla_wlodkowica",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Paweł Włodkowic",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski kapłan katolicki, uczony i prawnik",
+        "en": "Polish Catholic priest, scholar and jurist",
+        "de": "polnischer katholischer Priester, Gelehrter und Jurist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. pomiędzy 1370 a 1373 w Brudzeniu Dużym, zm. po 9 października 1435 r. w Krakowie) – polski kapłan katolicki, uczony, prawnik, pisarz religijny i prawno-polityczny, rektor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Pawła Włodkowica (ur. między 1370 a 1373, zm. po 9 października 1435), polskiego kapłana, uczonego i prawnika, rektora Uniwersytetu Jagiellońskiego.",
+      "en": "The name refers to Paweł Włodkowic (born between 1370 and 1373, died after 9 October 1435), a Polish priest, scholar and jurist, rector of the Jagiellonian University.",
+      "de": "Der Name bezieht sich auf Paweł Włodkowic (geb. zwischen 1370 und 1373, gest. nach dem 9. Oktober 1435), einen polnischen Priester, Gelehrten und Juristen sowie Rektor der Jagiellonen-Universität."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W1 podaje tylko granice dat: ur. między 1370 a 1373, zm. po 9 października 1435 r.; dlatego birth i death puste, a pełne określenia są w tekście."
+   }
+  },
+  {
+   "ref": "streets:pieninska",
+   "reason": "Niemiecka nazwa gór to „Pieninen”, tak też mówi tekst DE.",
+   "fixed": {
+    "ref": "streets:pieninska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Pienin, pasma górskiego w Karpatach.",
+      "en": "The name is derived from the Pieniny, a mountain range in the Carpathians.",
+      "de": "Der Name leitet sich von den Pieninen ab, einem Gebirgszug in den Karpaten."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Pieniny",
+     "de": "Pieninen"
+    },
+    "events": [],
+    "flags": [
+     "no_document_etymology"
+    ],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "reason": "J1 wprost mówi, że ulicę nazwano imieniem wójta Piotra Kluzeka; podstawa document, dodano rolę, usunięto homonym_risk.",
+   "fixed": {
+    "ref": "streets:piotra_kluzeka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Kluzek",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "wójt",
+        "en": "wójt (head of a rural commune)",
+        "de": "Wójt (Gemeindevorsteher)"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "w okolicy wójtowie byli pamiętani - imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia wójta Piotra Kluzeka. Dat jego życia nie ustalono.",
+      "en": "The name commemorates Piotr Kluzek, a wójt (head of a rural commune). The dates of his life have not been established.",
+      "de": "Der Name erinnert an den Wójt (Gemeindevorsteher) Piotr Kluzek. Seine Lebensdaten sind nicht ermittelt."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "imieniem wójta Piotra Kluzeka nazwano ulicę w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "J1 to uzasadnienie uchwały o rondzie Piekarza Ochwata; o tej ulicy mówi jedno zdanie, bez daty nadania i bez nazwy gminy wójta. W2 dotyczy piłkarza ur. w 1975 r.; pominięty."
+   }
+  }
+ ]
+}

@@ -1,0 +1,3917 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cracoscope:contract:1.0.0",
+  "$defs": {
+    "date": {
+      "type": "object",
+      "properties": {
+        "precision": {
+          "enum": [
+            "day",
+            "year",
+            "range",
+            "circa",
+            "century",
+            "unknown"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "string",
+            "null"
+          ]
+        },
+        "end": {
+          "type": [
+            "integer",
+            "string",
+            "null"
+          ]
+        },
+        "original_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "precision",
+        "start",
+        "end",
+        "original_label"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "precision": {
+              "const": "unknown"
+            },
+            "start": {
+              "type": "null"
+            },
+            "end": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "properties": {
+            "precision": {
+              "const": "day"
+            },
+            "start": {
+              "type": "string",
+              "format": "date"
+            },
+            "end": {
+              "type": "null"
+            },
+            "original_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "properties": {
+            "precision": {
+              "enum": [
+                "year",
+                "circa"
+              ]
+            },
+            "start": {
+              "type": "integer"
+            },
+            "end": {
+              "type": "null"
+            },
+            "original_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "properties": {
+            "precision": {
+              "enum": [
+                "range",
+                "century"
+              ]
+            },
+            "start": {
+              "type": "integer"
+            },
+            "end": {
+              "type": "integer"
+            },
+            "original_label": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "locator": {
+      "type": "object",
+      "properties": {
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_printed": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page_file": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "page_file_indexing": {
+          "const": "one_based"
+        }
+      },
+      "required": [
+        "section",
+        "page_printed",
+        "page_file",
+        "page_file_indexing"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "$ref": "#/$defs/locator"
+        },
+        "excerpt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "representation": {
+          "enum": [
+            "quote",
+            "paraphrase",
+            "negative_search"
+          ]
+        },
+        "method": {
+          "enum": [
+            "original",
+            "scan",
+            "ocr_candidate",
+            "catalogue",
+            "search"
+          ]
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "search_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "locator",
+        "excerpt",
+        "representation",
+        "method",
+        "accessed_at",
+        "search_scope"
+      ],
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "enum": [
+            "unreviewed",
+            "accepted",
+            "needs_changes",
+            "rejected"
+          ]
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_read": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "decision",
+        "author_id",
+        "reviewer_id",
+        "reviewed_at",
+        "reason",
+        "evidence_read"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "decision": {
+                "const": "accepted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reviewer_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewed_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "evidence_read": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "stage_receipt": {
+      "type": "object",
+      "properties": {
+        "decision": {
+          "enum": [
+            "unreviewed",
+            "accepted",
+            "needs_changes",
+            "rejected"
+          ]
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_read": {
+          "type": "boolean"
+        },
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "minProperties": 1
+        },
+        "input_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "gates": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "enum": [
+              "accepted",
+              "needs_changes",
+              "deferred"
+            ]
+          }
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reasoning_effort": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "reasoning_effort"
+          ],
+          "additionalProperties": false
+        },
+        "required_access": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "decision",
+        "author_id",
+        "reviewer_id",
+        "reviewed_at",
+        "reason",
+        "evidence_read",
+        "task_id",
+        "review_task_id",
+        "revision",
+        "artifact_hashes",
+        "input_hashes",
+        "gates",
+        "model",
+        "required_access"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "decision": {
+                "const": "accepted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reviewer_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewed_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "evidence_read": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "revision_manifest": {
+      "type": "object",
+      "properties": {
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "ready_for_review"
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifacts": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "bytes",
+              "sha256"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "task_id",
+        "revision",
+        "status",
+        "author_id",
+        "artifacts"
+      ],
+      "additionalProperties": true
+    },
+    "legacy_ref": {
+      "type": "object",
+      "properties": {
+        "collection": {
+          "enum": [
+            "streets",
+            "landmarks"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "collection",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "entity": {
+      "type": "object",
+      "properties": {
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "legacy_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/legacy_ref"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "object_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "unreviewed",
+            "verified",
+            "uncertain",
+            "disputed",
+            "unresolved",
+            "rejected"
+          ]
+        },
+        "merged_into": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "same_entity",
+                  "part_of",
+                  "successor_of",
+                  "split_from"
+                ]
+              },
+              "entity_key": {
+                "type": "string",
+                "pattern": "^krk:[0-9]{6,}$"
+              },
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "entity_key",
+              "claim_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "initial_record_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "required": [
+        "entity_key",
+        "legacy_refs",
+        "aliases",
+        "object_type",
+        "status",
+        "merged_into",
+        "relations",
+        "initial_record_hashes"
+      ],
+      "additionalProperties": false
+    },
+    "registry": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "baseline_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "next_key": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entity"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "legacy_map": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^krk:[0-9]{6,}$"
+          }
+        },
+        "additional_map": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^krk:[0-9]{6,}$"
+          }
+        },
+        "legacy_links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "preferred": {
+                "type": "string",
+                "pattern": "^krk:[0-9]{6,}$"
+              },
+              "choices": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^krk:[0-9]{6,}$"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "preferred",
+              "choices"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "case_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "legacy_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entity_keys": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^krk:[0-9]{6,}$"
+                },
+                "minItems": 2,
+                "uniqueItems": true
+              },
+              "status": {
+                "const": "unresolved"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "case_id",
+              "legacy_id",
+              "entity_keys",
+              "status",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "baseline_hashes",
+        "next_key",
+        "entities",
+        "legacy_map",
+        "additional_map",
+        "legacy_links",
+        "cases"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author_or_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_date": {
+          "$ref": "#/$defs/date"
+        },
+        "document_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "pdf_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "document_kind": {
+          "enum": [
+            "adopted_act",
+            "draft",
+            "opinion",
+            "petition",
+            "amendment",
+            "repeal",
+            "book",
+            "scan",
+            "registry",
+            "image",
+            "other",
+            "unknown"
+          ]
+        },
+        "authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "access_status": {
+          "enum": [
+            "available",
+            "unavailable",
+            "not_checked"
+          ]
+        },
+        "rights": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "verified",
+                "unknown"
+              ]
+            },
+            "license_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "license_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^https://[^/@]+(?:/.*)?$"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "license_id",
+            "license_url",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "content_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "unreviewed",
+            "verified",
+            "uncertain",
+            "disputed",
+            "unresolved",
+            "rejected"
+          ]
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "dates": {
+          "type": "object",
+          "properties": {
+            "adopted": {
+              "$ref": "#/$defs/date"
+            },
+            "published": {
+              "$ref": "#/$defs/date"
+            },
+            "effective": {
+              "$ref": "#/$defs/date"
+            }
+          },
+          "required": [
+            "adopted",
+            "published",
+            "effective"
+          ],
+          "additionalProperties": false
+        },
+        "entity_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^krk:[0-9]{6,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "amends",
+                  "repeals",
+                  "replaces"
+                ]
+              },
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "source_id",
+              "claim_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "source_id",
+        "title",
+        "author_or_authority",
+        "edition",
+        "publication_date",
+        "document_url",
+        "pdf_url",
+        "document_kind",
+        "authority",
+        "number",
+        "access_status",
+        "rights",
+        "content_sha256",
+        "status",
+        "review",
+        "dates",
+        "entity_keys",
+        "relations"
+      ],
+      "additionalProperties": false
+    },
+    "sources_registry": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "patronage": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "person",
+            "multiple_people",
+            "family",
+            "fictional",
+            "collective",
+            "indirect",
+            "none",
+            "unknown"
+          ]
+        },
+        "people": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "person_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "birth": {
+                "$ref": "#/$defs/date"
+              },
+              "death": {
+                "$ref": "#/$defs/date"
+              },
+              "claim_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "person_id",
+              "name",
+              "birth",
+              "death",
+              "claim_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "identity_claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "people",
+        "identity_claim_ids",
+        "label"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "person"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "people": {
+                "minItems": 1,
+                "maxItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "multiple_people"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "people": {
+                "minItems": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    "patronage_dedication": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "person",
+            "multiple_people",
+            "family",
+            "fictional",
+            "collective",
+            "indirect",
+            "none",
+            "unknown"
+          ]
+        },
+        "person_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "person_ids",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "person_identity": {
+      "type": "object",
+      "properties": {
+        "person_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "person_id",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "person_biography": {
+      "type": "object",
+      "properties": {
+        "person_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "object",
+          "properties": {
+            "pl": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "en": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "de": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "pl",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false
+        },
+        "birth": {
+          "$ref": "#/$defs/date"
+        },
+        "death": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "person_id",
+        "text",
+        "birth",
+        "death"
+      ],
+      "additionalProperties": false
+    },
+    "illustration": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "portrait",
+            "sculpture",
+            "grave",
+            "other"
+          ]
+        },
+        "image_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "file_page_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "credit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "modifications": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "identity_claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rights_claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caption": {
+          "type": "object",
+          "properties": {
+            "pl": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "en": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "de": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "pl",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "kind",
+        "image_url",
+        "file_page_url",
+        "author",
+        "license_id",
+        "license_url",
+        "credit",
+        "modifications",
+        "identity_claim_id",
+        "rights_claim_id",
+        "caption"
+      ],
+      "additionalProperties": false
+    },
+    "illustration_identity": {
+      "type": "object",
+      "properties": {
+        "image_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "kind": {
+          "enum": [
+            "portrait",
+            "sculpture",
+            "grave",
+            "other"
+          ]
+        }
+      },
+      "required": [
+        "image_url",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "illustration_rights": {
+      "type": "object",
+      "properties": {
+        "image_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "file_page_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://[^/@]+(?:/.*)?$"
+        },
+        "credit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "modifications": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "image_url",
+        "file_page_url",
+        "author",
+        "license_id",
+        "license_url",
+        "credit",
+        "modifications"
+      ],
+      "additionalProperties": false
+    },
+    "identity_relation": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "same_entity",
+            "part_of",
+            "successor_of",
+            "split_from"
+          ]
+        },
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        }
+      },
+      "required": [
+        "kind",
+        "entity_key"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "event_type": {
+          "enum": [
+            "object_created",
+            "name_attested",
+            "name_assigned",
+            "name_changed",
+            "act_adopted",
+            "act_published",
+            "act_effective",
+            "geometry_changed"
+          ]
+        },
+        "claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "event_type",
+        "claim_id",
+        "subject_label",
+        "date"
+      ],
+      "additionalProperties": false
+    },
+    "document_link": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation": {
+          "enum": [
+            "names",
+            "renames",
+            "constructs",
+            "amends",
+            "repeals",
+            "mentions"
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "relation"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_key": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^krk:[0-9]{6,}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claim_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {},
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "status": {
+          "enum": [
+            "unreviewed",
+            "verified",
+            "uncertain",
+            "disputed",
+            "unresolved",
+            "rejected"
+          ]
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "supersedes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "claim_id",
+        "entity_key",
+        "source_id",
+        "claim_type",
+        "value",
+        "evidence",
+        "status",
+        "review",
+        "supersedes",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "chronology_event"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/event"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "patronage"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/patronage"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "illustration"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/illustration"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "document_link"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/document_link"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "patronage_dedication"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/patronage_dedication"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "person_identity"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/person_identity"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "person_biography"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/person_biography"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "illustration_identity"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/illustration_identity"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "illustration_rights"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/illustration_rights"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "identity_relation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/identity_relation"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "metric_measurement"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/metric_measurement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "district_measurement"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/district_measurement"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "const": "historical_district"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/historical_district"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "claim_type": {
+                "enum": [
+                  "biography",
+                  "etymology",
+                  "literal_meaning",
+                  "summary",
+                  "category"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "object",
+                "properties": {
+                  "pl": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "en": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "de": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "pl",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        }
+      ],
+      "oneOf": [
+        {
+          "properties": {
+            "entity_key": {
+              "type": "string",
+              "pattern": "^krk:[0-9]{6,}$"
+            },
+            "source_id": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "properties": {
+            "entity_key": {
+              "type": "null"
+            },
+            "source_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "geometry": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "Point",
+            "MultiPoint",
+            "LineString",
+            "MultiLineString",
+            "Polygon",
+            "MultiPolygon"
+          ]
+        },
+        "coordinates": {
+          "type": "array",
+          "minItems": 1
+        }
+      },
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "additionalProperties": false
+    },
+    "metric_measurement": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "const": "length_meters"
+        },
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric_crs": {
+          "type": "string",
+          "minLength": 1
+        },
+        "geometry": {
+          "$ref": "#/$defs/geometry"
+        }
+      },
+      "required": [
+        "metric",
+        "value",
+        "method",
+        "metric_crs",
+        "geometry"
+      ],
+      "additionalProperties": false
+    },
+    "district_measurement": {
+      "type": "object",
+      "properties": {
+        "district_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boundary_layer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "basis": {
+          "enum": [
+            "length",
+            "area"
+          ]
+        },
+        "share": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric_crs": {
+          "type": "string",
+          "minLength": 1
+        },
+        "geometry": {
+          "$ref": "#/$defs/geometry"
+        }
+      },
+      "required": [
+        "district_id",
+        "boundary_layer",
+        "basis",
+        "share",
+        "method",
+        "metric_crs",
+        "geometry"
+      ],
+      "additionalProperties": false
+    },
+    "historical_district": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "period": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "label",
+        "period"
+      ],
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "properties": {
+        "record_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "collection": {
+          "enum": [
+            "streets",
+            "landmarks"
+          ]
+        },
+        "legacy_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "landmark_group": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_landmark": {
+          "type": "boolean"
+        },
+        "geometry": {
+          "$ref": "#/$defs/geometry"
+        },
+        "metadata": {
+          "type": "object"
+        },
+        "structural": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "object",
+              "properties": {
+                "pl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "en": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "de": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "pl",
+                "en",
+                "de"
+              ],
+              "additionalProperties": false
+            },
+            "prefix": {
+              "type": "object",
+              "properties": {
+                "pl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "en": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "de": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "pl",
+                "en",
+                "de"
+              ],
+              "additionalProperties": false
+            },
+            "full_name": {
+              "type": "object",
+              "properties": {
+                "pl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "en": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "de": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "pl",
+                "en",
+                "de"
+              ],
+              "additionalProperties": false
+            },
+            "district": {
+              "type": "object",
+              "properties": {
+                "pl": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "en": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "de": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "pl",
+                "en",
+                "de"
+              ],
+              "additionalProperties": false
+            },
+            "length_meters": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "length_measurement_claim_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "districts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "district_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "boundary_layer": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "share": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "basis": {
+                    "enum": [
+                      "length",
+                      "area",
+                      "point",
+                      "unknown"
+                    ]
+                  },
+                  "measurement_claim_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "district_id",
+                  "boundary_layer",
+                  "share",
+                  "basis"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0,
+              "uniqueItems": false
+            },
+            "primary_district": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "district_status": {
+              "enum": [
+                "assigned",
+                "boundary",
+                "no_intersection",
+                "missing_geometry",
+                "unknown"
+              ]
+            },
+            "metric_crs": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "historical_district_claim_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0,
+              "uniqueItems": false
+            }
+          },
+          "required": [
+            "name",
+            "prefix",
+            "full_name",
+            "district",
+            "length_meters",
+            "districts",
+            "primary_district",
+            "district_status",
+            "metric_crs",
+            "historical_district_claim_ids"
+          ],
+          "additionalProperties": false
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "record_ref",
+        "entity_key",
+        "collection",
+        "legacy_id",
+        "landmark_group",
+        "is_landmark",
+        "geometry",
+        "metadata",
+        "structural",
+        "claim_ids"
+      ],
+      "additionalProperties": false
+    },
+    "additional": {
+      "type": "object",
+      "properties": {
+        "input_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "record_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "data": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "input_ref",
+        "entity_key",
+        "record_ref",
+        "group",
+        "legacy_id",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    "identity_decision": {
+      "type": "object",
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "change",
+            "merge",
+            "split",
+            "delete",
+            "move",
+            "add"
+          ]
+        },
+        "before_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "after_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "entity_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^krk:[0-9]{6,}$"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        }
+      },
+      "required": [
+        "decision_id",
+        "kind",
+        "before_hashes",
+        "after_hashes",
+        "entity_keys",
+        "claim_ids",
+        "reason",
+        "review"
+      ],
+      "additionalProperties": false
+    },
+    "dependency": {
+      "type": "object",
+      "properties": {
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "task_id",
+        "review_path",
+        "review_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "bundle": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "baseline_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "registry": {
+          "$ref": "#/$defs/registry"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/record"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "additional": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/additional"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "additional_metadata": {
+          "type": "object"
+        },
+        "identity_decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identity_decision"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "applied_packages": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "package_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "package_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "review_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "package_id",
+              "package_sha256",
+              "review_sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "baseline_hashes",
+        "registry",
+        "sources",
+        "claims",
+        "records",
+        "additional",
+        "additional_metadata",
+        "identity_decisions",
+        "applied_packages",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "operation": {
+      "type": "object",
+      "properties": {
+        "op_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "enum": [
+            "entity",
+            "source",
+            "claim",
+            "record",
+            "additional"
+          ]
+        },
+        "action": {
+          "enum": [
+            "put",
+            "delete"
+          ]
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "before_hash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "before": {},
+        "after": {}
+      },
+      "required": [
+        "op_id",
+        "target",
+        "action",
+        "key",
+        "before_hash",
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "package_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "evidence_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "entity_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^krk:[0-9]{6,}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "claim_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "allowed_targets": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "entity",
+              "source",
+              "claim",
+              "record",
+              "additional"
+            ]
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dependency"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "files_sha256": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "package_id",
+        "task_id",
+        "author_id",
+        "baseline_hashes",
+        "entity_keys",
+        "claim_types",
+        "source_ids",
+        "allowed_targets",
+        "depends_on",
+        "files_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "package_review": {
+      "type": "object",
+      "properties": {
+        "package_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "package_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "enum": [
+            "accepted",
+            "needs_changes",
+            "rejected"
+          ]
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "op_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decision": {
+                "enum": [
+                  "accepted",
+                  "needs_changes",
+                  "rejected"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "op_id",
+              "decision",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "package_id",
+        "package_sha256",
+        "reviewer_id",
+        "decision",
+        "reviewed_at",
+        "operations",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "proposals": {
+      "type": "object",
+      "properties": {
+        "operations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/operation"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "identity_decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identity_decision"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "operations",
+        "identity_decisions"
+      ],
+      "additionalProperties": false
+    },
+    "package_evidence": {
+      "type": "object",
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "claims",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "task_registry": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "updated_at": {
+          "type": "string",
+          "minLength": 1
+        },
+        "total_tasks": {
+          "type": "integer"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "task_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "not_ready",
+                  "not_started",
+                  "in_progress",
+                  "ready_for_review",
+                  "accepted",
+                  "integrated",
+                  "needs_changes",
+                  "blocked"
+                ]
+              },
+              "depends_on": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": false
+              },
+              "input_hashes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "entity_keys": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^krk:[0-9]{6,}$"
+                },
+                "minItems": 0,
+                "uniqueItems": false
+              },
+              "model": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "reasoning_effort": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "id",
+                  "reasoning_effort"
+                ],
+                "additionalProperties": false
+              },
+              "required_access": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": false
+              }
+            },
+            "required": [
+              "task_id",
+              "status",
+              "depends_on",
+              "input_hashes",
+              "entity_keys"
+            ],
+            "additionalProperties": true
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "version",
+        "run_id",
+        "updated_at",
+        "total_tasks",
+        "tasks"
+      ],
+      "additionalProperties": true
+    },
+    "fingerprints": {
+      "type": "object",
+      "properties": {
+        "record": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "entity": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sources": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "renderer": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "additional": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "required": [
+        "record",
+        "entity",
+        "sources",
+        "renderer",
+        "additional"
+      ],
+      "additionalProperties": false
+    },
+    "audit_item": {
+      "type": "object",
+      "properties": {
+        "record_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "collection": {
+          "enum": [
+            "streets",
+            "landmarks"
+          ]
+        },
+        "group": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "additional_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "fingerprints": {
+          "$ref": "#/$defs/fingerprints"
+        }
+      },
+      "required": [
+        "record_ref",
+        "entity_key",
+        "collection",
+        "group",
+        "additional_refs",
+        "fingerprints"
+      ],
+      "additionalProperties": false
+    },
+    "scope_manifest": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "audit_cycle_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "staging_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "ordering_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/audit_item"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "assignments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "batch_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "collection": {
+                "enum": [
+                  "streets",
+                  "landmarks"
+                ]
+              },
+              "record_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "batch_id",
+              "collection",
+              "record_refs"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "audit_cycle_id",
+        "release_id",
+        "staging_sha256",
+        "ordering_rule",
+        "items",
+        "assignments"
+      ],
+      "additionalProperties": false
+    },
+    "batch_manifest": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scope_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reasoning_effort": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "reasoning_effort"
+          ],
+          "additionalProperties": false
+        },
+        "required_access": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/audit_item"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "dependencies": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "required": [
+        "batch_id",
+        "audit_revision",
+        "release_id",
+        "scope_sha256",
+        "scope_path",
+        "author_id",
+        "model",
+        "required_access",
+        "items",
+        "dependencies"
+      ],
+      "additionalProperties": false
+    },
+    "aspect": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "unresolved",
+            "not_applicable",
+            "not_checked"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "checked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "status",
+        "reason",
+        "evidence",
+        "checked_at",
+        "tools"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "type": "object",
+      "properties": {
+        "record_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_key": {
+          "type": "string",
+          "pattern": "^krk:[0-9]{6,}$"
+        },
+        "fingerprints": {
+          "$ref": "#/$defs/fingerprints"
+        },
+        "card_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "card_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "aspects": {
+          "type": "object",
+          "properties": {
+            "identity": {
+              "$ref": "#/$defs/aspect"
+            },
+            "patronage_biography": {
+              "$ref": "#/$defs/aspect"
+            },
+            "etymology_literal": {
+              "$ref": "#/$defs/aspect"
+            },
+            "chronology_names": {
+              "$ref": "#/$defs/aspect"
+            },
+            "acts_sources_quotes": {
+              "$ref": "#/$defs/aspect"
+            },
+            "illustration_rights": {
+              "$ref": "#/$defs/aspect"
+            },
+            "translations": {
+              "$ref": "#/$defs/aspect"
+            },
+            "geometry_districts": {
+              "$ref": "#/$defs/aspect"
+            },
+            "ui_drawer": {
+              "$ref": "#/$defs/aspect"
+            },
+            "ui_search": {
+              "$ref": "#/$defs/aspect"
+            },
+            "ui_map": {
+              "$ref": "#/$defs/aspect"
+            },
+            "ui_sources_links": {
+              "$ref": "#/$defs/aspect"
+            },
+            "landmark_group_filters": {
+              "$ref": "#/$defs/aspect"
+            },
+            "additional_inputs": {
+              "$ref": "#/$defs/aspect"
+            },
+            "legacy_links": {
+              "$ref": "#/$defs/aspect"
+            }
+          },
+          "required": [
+            "identity",
+            "patronage_biography",
+            "etymology_literal",
+            "chronology_names",
+            "acts_sources_quotes",
+            "illustration_rights",
+            "translations",
+            "geometry_districts",
+            "ui_drawer",
+            "ui_search",
+            "ui_map",
+            "ui_sources_links",
+            "landmark_group_filters",
+            "additional_inputs",
+            "legacy_links"
+          ],
+          "additionalProperties": false
+        },
+        "finding_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "unconfirmed_fact_as_certain": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "record_ref",
+        "entity_key",
+        "fingerprints",
+        "card_path",
+        "card_sha256",
+        "aspects",
+        "finding_ids",
+        "unconfirmed_fact_as_certain"
+      ],
+      "additionalProperties": false
+    },
+    "results": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/result"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "batch_id",
+        "audit_revision",
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "finding_evidence": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "record_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "record_refs",
+        "locator"
+      ],
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "finding_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": false
+              },
+              "priority": {
+                "enum": [
+                  "P0",
+                  "P1",
+                  "P2"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "open",
+                  "closed"
+                ]
+              },
+              "aspect": {
+                "enum": [
+                  "identity",
+                  "patronage_biography",
+                  "etymology_literal",
+                  "chronology_names",
+                  "acts_sources_quotes",
+                  "illustration_rights",
+                  "translations",
+                  "geometry_districts",
+                  "ui_drawer",
+                  "ui_search",
+                  "ui_map",
+                  "ui_sources_links",
+                  "landmark_group_filters",
+                  "additional_inputs",
+                  "legacy_links"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/finding_evidence"
+                },
+                "minItems": 1,
+                "uniqueItems": false
+              },
+              "affected_class": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "followup_task_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "finding_id",
+              "record_refs",
+              "priority",
+              "status",
+              "aspect",
+              "reason",
+              "evidence",
+              "affected_class",
+              "followup_task_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      },
+      "required": [
+        "batch_id",
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "progress": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "completed_record_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "last_record_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checkpoint_sequence": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "objects_since_checkpoint": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "batch_id",
+        "audit_revision",
+        "completed_record_refs",
+        "last_record_ref",
+        "checkpoint_sequence",
+        "objects_since_checkpoint",
+        "updated_at"
+      ],
+      "additionalProperties": false
+    },
+    "audit_review": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audit_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reasoning_effort": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "reasoning_effort"
+          ],
+          "additionalProperties": false
+        },
+        "required_access": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "decision": {
+          "enum": [
+            "accepted",
+            "needs_changes",
+            "rejected"
+          ]
+        },
+        "artifact_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "record_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "batch_id",
+        "audit_revision",
+        "author_id",
+        "reviewer_id",
+        "model",
+        "required_access",
+        "decision",
+        "artifact_hashes",
+        "record_refs",
+        "reason",
+        "reviewed_at"
+      ],
+      "additionalProperties": false
+    },
+    "transfer": {
+      "type": "object",
+      "properties": {
+        "from_release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "before": {
+          "$ref": "#/$defs/fingerprints"
+        },
+        "after": {
+          "$ref": "#/$defs/fingerprints"
+        },
+        "review_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        }
+      },
+      "required": [
+        "from_release_id",
+        "to_release_id",
+        "record_ref",
+        "before",
+        "after",
+        "review_path",
+        "review_sha256",
+        "review"
+      ],
+      "additionalProperties": false
+    },
+    "retention_review": {
+      "type": "object",
+      "properties": {
+        "gate": {
+          "const": "G-RETENTION"
+        },
+        "decision": {
+          "enum": [
+            "accepted",
+            "needs_changes",
+            "rejected"
+          ]
+        },
+        "bundle_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "author_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "gate",
+        "decision",
+        "bundle_sha256",
+        "author_id",
+        "reviewer_id",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "audit_cycle_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entity_key": {
+                "type": "string",
+                "pattern": "^krk:[0-9]{6,}$"
+              },
+              "collection": {
+                "enum": [
+                  "streets",
+                  "landmarks"
+                ]
+              },
+              "group": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "batch_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "review_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "fingerprints": {
+                "$ref": "#/$defs/fingerprints"
+              },
+              "checked_aspects": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "identity",
+                    "patronage_biography",
+                    "etymology_literal",
+                    "chronology_names",
+                    "acts_sources_quotes",
+                    "illustration_rights",
+                    "translations",
+                    "geometry_districts",
+                    "ui_drawer",
+                    "ui_search",
+                    "ui_map",
+                    "ui_sources_links",
+                    "landmark_group_filters",
+                    "additional_inputs",
+                    "legacy_links"
+                  ]
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "unchecked_aspects": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "identity",
+                    "patronage_biography",
+                    "etymology_literal",
+                    "chronology_names",
+                    "acts_sources_quotes",
+                    "illustration_rights",
+                    "translations",
+                    "geometry_districts",
+                    "ui_drawer",
+                    "ui_search",
+                    "ui_map",
+                    "ui_sources_links",
+                    "landmark_group_filters",
+                    "additional_inputs",
+                    "legacy_links"
+                  ]
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "open_finding_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": false
+              },
+              "unresolved_aspects": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "identity",
+                    "patronage_biography",
+                    "etymology_literal",
+                    "chronology_names",
+                    "acts_sources_quotes",
+                    "illustration_rights",
+                    "translations",
+                    "geometry_districts",
+                    "ui_drawer",
+                    "ui_search",
+                    "ui_map",
+                    "ui_sources_links",
+                    "landmark_group_filters",
+                    "additional_inputs",
+                    "legacy_links"
+                  ]
+                },
+                "minItems": 0,
+                "uniqueItems": false
+              },
+              "reaudited": {
+                "type": "boolean"
+              },
+              "current_for_release": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "record_ref",
+              "entity_key",
+              "collection",
+              "group",
+              "batch_id",
+              "review_sha256",
+              "fingerprints",
+              "checked_aspects",
+              "unchecked_aspects",
+              "open_finding_ids",
+              "unresolved_aspects",
+              "reaudited",
+              "current_for_release"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "counters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "assigned": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "checked": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reports_accepted": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "needs_changes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reaudited": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "current_for_release": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "unresolved": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "assigned",
+              "checked",
+              "reports_accepted",
+              "needs_changes",
+              "reaudited",
+              "current_for_release",
+              "unresolved"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "transfers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/transfer"
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "retention_passed": {
+          "type": "boolean"
+        },
+        "retention_receipt": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publication_ready": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "audit_cycle_id",
+        "release_id",
+        "scope_sha256",
+        "items",
+        "counters",
+        "transfers",
+        "retention_passed",
+        "retention_receipt",
+        "publication_ready"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,693 @@
+{
+ "batch": "S08-AUDIT-B029",
+ "objects": [
+  {
+   "ref": "streets:michala_korpala",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXI/213/95 z 24.05.1995 nadaje nazwę przecznicy ul. Komuny Paryskiej; rzeźbiarz z W1 podany ostrożnie („najpewniej”), ale jego dokładne daty życia pokazano jako przybliżone.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1854 – ok. 1915”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+     "evidence": "W1: „ur. 14 marca 1854 w Krakowie, zm. 31 marca 1915 w Pelhřimovie”. Przyczyna: wyrażenie regularne ca() w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki słowa „marca” jako skrót „circa”.",
+     "fix": "PL: „1854 – 1915”; EN: “1854 – 1915”; DE: „1854 – 1915“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:michala_ossowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała z 3.07.2002 rzeczywiście zastępuje w skorowidzach z 1961 i 1966 r. zapis „Ossowskiego Mieczysława” zapisem „Ossowskiego Michała”; wyboru między osobami z W2 słusznie nie dokonano, a korekty nie przedstawiono jako roku nadania."
+  },
+  {
+   "ref": "streets:michala_siedleckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty 1873–1940, rektorat w Wilnie 1919–1922, wytyczenie pod koniec lat 40. i nazwa J. Daszyńskiego Boczna do 1952 r. zgodne z M1; rok zmiany 1952 wynika z „do r. 1952 nosiła nazwę”."
+  },
+  {
+   "ref": "streets:michala_stachowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwy Na Stawach (1912) i obecna (1937) oraz zasypany staw zgodne z M1; rok urodzenia 1768 słusznie wzięto z W1 wobec uszkodzonego OCR, lecz rok śmierci mylnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1768 – ok. 1825”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+     "evidence": "W1: „zm. 26 marca 1825 tamże”. Przyczyna: wyrażenie regularne ca() w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki słowa „marca” jako skrót „circa”.",
+     "fix": "PL: „1768 – 1825”; EN: “1768 – 1825”; DE: „1768 – 1825“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:michala_wolodyjowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje postać z Trylogii Sienkiewicza; tekst mówi „zapewne” i pokazuje postać fikcyjną, bez daty nadania, której nie ma w dowodach."
+  },
+  {
+   "ref": "streets:michala_wojcickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Inżynier rolnik i wykładowca UJ, 1892–1968, zgodnie z W1; patron oznaczony jako prawdopodobny, bo brak aktu nadania."
+  },
+  {
+   "ref": "streets:michala_zientary",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXIX/1058/98 z 3.06.1998 nadaje nazwę przecznicy ul. Chlebicznej; mianownik „Michał Zientara” poprawny, brak biogramu pokazano otwarcie."
+  },
+  {
+   "ref": "streets:michala_zaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVI/531/96 z 17.07.1996 (Dzielnica XI, od Myślenickiej do Por. Halszki) potwierdza nazwę i rok; tożsamości Michała Żaka uczciwie nie rozstrzygnięto."
+  },
+  {
+   "ref": "streets:miechowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wcześniej ul. Kawiory, od 1912 r. nazwa od Miechowa; odsyłacz do Oboźnej słusznie pominięto, a tekst nie twierdzi, że nazwa jest kierunkowa."
+  },
+  {
+   "ref": "streets:miecznikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; tekst podaje oba słownikowe znaczenia „miecznika” (urzędnik i rzemieślnik) i nie dopisuje motywacji."
+  },
+  {
+   "ref": "streets:mieczyslawa_kamberskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXXI/770/97 z 14.05.1997 i ogrodnik z firmy „E.Freege” (1896–1962) z W1 zgodne z panelem i przekładami."
+  },
+  {
+   "ref": "streets:mieczyslawa_karlowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 wprost wskazuje kompozytora (1876–1909); dawną nazwę K. Szymanowskiego Boczna do 1951 r. podano, a roku nadania obecnej nie dopisano, zgodnie z zastrzeżeniem N1."
+  },
+  {
+   "ref": "streets:mieczyslawa_medweckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pilot poległy 1.09.1939 jako pierwszy polski i aliancki lotnik zgodnie z W1; dokładną datę urodzenia pokazano jednak jako przybliżoną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „ok. 1904 – 1939”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+     "evidence": "W1: „ur. 7 czerwca 1904 w Pasiecznej, zm. 1 września 1939 pod Chrosną”. Przyczyna: wyrażenie regularne ca() w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki słowa „czerwca” jako skrót „circa”.",
+     "fix": "PL: „1904 – 1939”; EN: “1904 – 1939”; DE: „1904 – 1939“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mieczyslawa_niedzialkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wytyczenie i nazwanie w 1977 r. oraz działacz PPS rozstrzelany w Palmirach zgodne z M1; rok śmierci, pewny w M1 i W1, oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1893 – ok. 1940”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+     "evidence": "W1: „zm. 21 czerwca 1940 w Palmirach k. Warszawy”. Przyczyna: wyrażenie regularne ca() w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki słowa „czerwca” jako skrót „circa”.",
+     "fix": "PL: „1893 – 1940”; EN: “1893 – 1940”; DE: „1893 – 1940“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mieczyslawa_pszona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXI/602/96 z 16.10.1996 oraz dziennikarz i polityk (1915–1995) z W1 zgodne z panelem."
+  },
+  {
+   "ref": "streets:mieczyslawa_turskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rondo u zbiegu Krowoderskich Zuchów i Fieldorfa-Nila (28.08.2024) oraz architekt (1928–2018), autor projektu urbanistycznego osiedla, zgodne z B1 i J1; leśnika z W1 słusznie nie użyto."
+  },
+  {
+   "ref": "streets:mieczyslawa_wrony",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Inżynier budownictwa wodnego i mierniczy przysięgły (1903–1961) zgodnie z W1; brak aktu i roku nadania pokazano wprost."
+  },
+  {
+   "ref": "streets:mieczyslawy_cwiklinskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Aktorka Mieczysława Ćwiklińska zgodna z W1, a artykuł W2 o ulicy słusznie nie posłużył za dowód nadania; dokładną datę śmierci pokazano jako przybliżoną.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje „1879 – ok. 1972”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+     "evidence": "W1: „ur. 1 stycznia 1879 w Lublinie, zm. 28 lipca 1972 w Warszawie”. Przyczyna: wyrażenie regularne ca() w scripts/curation2/release_projection.py dopasowuje „ca” z końcówki słowa „lipca” jako skrót „circa”.",
+     "fix": "PL: „1879 – 1972”; EN: “1879 – 1972”; DE: „1879 – 1972“ (bez „ok.”/“c.”/„um“); w ca() wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:miedziana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa z 1912 r. dla bezimiennej drogi, nieznana motywacja i dojazd do awaryjnego mostu zgodne z M1; wtrąconej żywej paginy „Mikołajska” nie wzięto za dawną nazwę."
+  },
+  {
+   "ref": "streets:miejscowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVII/455/00 z 12.07.2000 nadaje nazwę przecznicy ul. Księdza Franciszka Maja; objaśnienie ogranicza się do znaczenia przymiotnika „miejscowa”."
+  },
+  {
+   "ref": "streets:mierniczych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; odczytanie „mierniczy” jako osoby mierzącej teren jest słownikowe, a „surveyors” i „Vermesser” trafne."
+  },
+  {
+   "ref": "streets:mierzeja_wislana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Bez dowodów własnych (X1 dotyczy ul. Wiślanej); nazwę rozłożono na dwa wyrazy, choć samo jej brzmienie jest nazwą własną mierzei, co widać w polu literal „Vistula Spit”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst „Nazwa utworzona od geograficznego terminu „mierzeja” (…) i przymiotnika „wiślana”” nie mówi, że Mierzeja Wiślana to nazwa własna konkretnego miejsca; czytelnik PL dostaje objaśnienie dwóch słów zamiast odniesienia nazwy.",
+     "evidence": "Brzmienie nazwy obiektu „ulica Mierzeja Wiślana” oraz literal EN „Vistula Spit”, DE „Weichselnehrung” (nazwa geograficzna, nie opis); brak dokumentu w pakiecie.",
+     "fix": "PL: „Nazwa odnosi się do Mierzei Wiślanej, wąskiego, piaszczystego wału lądu oddzielającego Zalew Wiślany od otwartego morza.” EN: “The name refers to the Vistula Spit (Mierzeja Wiślana), a narrow sandy strip of land separating the Vistula Lagoon from the open sea.” DE: „Der Name bezieht sich auf die Weichselnehrung (Mierzeja Wiślana), einen schmalen, sandigen Landstreifen, der das Weichselhaff vom offenen Meer trennt.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN i DE powtarzają rozbiór na „mierzeja” i „wiślana” („formed from the geographical term…”, „aus dem geografischen Begriff…“), więc tekst rozmija się z literal „Vistula Spit”/„Weichselnehrung”, które podaje nazwę własną.",
+     "evidence": "literal: {\"de\": \"Weichselnehrung\", \"en\": \"Vistula Spit\"} wobec TEKST EN/DE.",
+     "fix": "EN i DE jak w ustaleniu etymology dla tego obiektu; literal bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mieszczanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie w 1912 r. drodze bez nazwy i uwaga o na pół wiejskiej okolicy zgodne z M1, także w EN i DE."
+  },
+  {
+   "ref": "streets:mieszka_i",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zakres urodzenia 922–945 z W1 słusznie pominięto; śmierć 992 i władza od ok. 960 r. zgodne we wszystkich językach."
+  },
+  {
+   "ref": "streets:migdalowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXIII/623/96 z 6.11.1996 nadaje nazwę przecznicy ul. Morelowej; „migdałowa” objaśniono tylko słownikowo."
+  },
+  {
+   "ref": "streets:mikolaja_gerlaha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXII/521/00 z 11.10.2000 (Dzielnica XVII, od Kocmyrzowskiej do Starego Gościńca) potwierdza nazwę; tożsamość Gerlaha pozostaje otwarcie nieustalona."
+  },
+  {
+   "ref": "streets:mikolaja_jaskra",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Jaskra” poprawnie sprowadzono do mianownika Jaskier; urodzenie 1504 z W1, a sporny rok śmierci (1560 lub 1539) pominięto."
+  },
+  {
+   "ref": "streets:mikolaja_kopernika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 potwierdza: Wessoler Gasse 1807, Wesoła 1836, Kopernika 1858 („być może” od obserwatorium), Wesoła Niższa 1880 i studia w Krakowie; nazwę odcinka Mikołajska podano z zastrzeżeniem."
+  },
+  {
+   "ref": "streets:mikolaja_reja",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXI/213/95 z 24.05.1995 dotyczy przecznicy ul. Zdrowej w Dzielnicy IV; poeta 1505–1569 zgodny z W1, a dawną ul. Reja (Radziwiłłowską) z X1 słusznie pominięto."
+  },
+  {
+   "ref": "streets:mikolaja_wierzynka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje tylko Wierzynka starszego, a jego tytuł zakłada istnienie młodszego; powstrzymanie się od wyboru jest uczciwe."
+  },
+  {
+   "ref": "streets:mikolaja_zyblikiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1889, 1890, 1907, 1953 i przywrócenie nazwy uchwałą z 8.09.1990 zgodne z M1 i B1; hasło M2 o innej, zniesionej ulicy słusznie pominięto; koniec prezydentury 1880 podano za M1 (W2 ma 1881); w tekście PL jest nieodmieniona nazwa ulicy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd odmiany: „Początkowo dochodziła tylko do ul. Librowszczyzna”, choć w tym samym zdaniu jest poprawnie „do ul. Morsztynowskiej”.",
+     "evidence": "M1: „Początkowo dochodziła tylko do ul. Librowszczyzny”.",
+     "fix": "PL: „Początkowo dochodziła tylko do ul. Librowszczyzny; w 1907 r. przedłużono ją do ul. Morsztynowskiej.” EN i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mikolajska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst zgodny z pełnym M1 (Rzeźnicza 1326, zmiana w drugiej połowie XIV w., pierwszy zapis nowej nazwy 1358, forma polska 1564), ale nagłówek przypisuje nazwie Mikołajska rok zapisu nazwy Rzeźnicza.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu przy „ulica Mikołajska” brzmi „Nazwa poświadczona w 1326 r.”, a rok 1326 dotyczy nazwy Rzeźnicza; nazwa Mikołajska jest poświadczona dopiero od 1358 r. Panel przeczy własnemu tekstowi.",
+     "evidence": "M1: „Ulica pojawiła się po raz pierwszy w źródłach w r. 1326 jako ul. Rzeźnicza” oraz „Pierwszy zapis nowej [nazwy] (…) mówiący o Domus in platea s. Nicolai, pochodzi z r. 1358”. Przyczyna: earliest_attestation_year w scripts/curation2/release_projection.py to minimum ze wszystkich name_attested, bez sprawdzenia, czy etykieta odpowiada obecnej nazwie.",
+     "fix": "earliest_attestation_year = 1358; nagłówek PL: „Nazwa poświadczona w 1358 r.”; EN: “Name attested in 1358”; DE: „Name 1358 belegt“. Do minimum brać tylko poświadczenia obecnej nazwy (tu „platea s. Nicolai” z 1358 r. i „Mikołajska” z 1564 r.)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:miodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Nadanie w 1858 r., niepewny związek z wytwórcami miodu pitnego, dawne nazwy Podbrzeże/Podbrzezie i przedłużenie ok. 1884 r. zgodne z M1; EN zmienia relację ulicy do średniowiecznej drogi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „took shape … along a medieval road running below the town wall” znaczy „wzdłuż drogi”, a w PL i DE ulica powstała w miejscu tej drogi („an der Stelle“).",
+     "evidence": "M1: „Ulica w miejscu średniowiecznej drogi podmurnej ukształtowała się w pierwszej połowie XIX w.”",
+     "fix": "EN: “The street took shape in the first half of the 19th century on the site of a medieval road that ran beside the town wall and was earlier called Podbrzeże, then Podbrzezie, after the name of the suburb.” PL i DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mirkowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów; panel mówi wprost, że pochodzenia nie ustalono, i ostrzega, że widać tylko 7 m przy granicy miasta."
+  },
+  {
+   "ref": "streets:miroslawa_dzielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 z 14.06.1991 zmienia „W. Dzielskiego” na „Mirosława Dzielskiego”; filozof i opozycjonista 1941–1989 zgodny z W1."
+  },
+  {
+   "ref": "streets:miroslawa_krzyzanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Matematyk Mirosław Krzyżański (1907–1965) zgodny z W1; patron oznaczony jako prawdopodobny z powodu braku aktu."
+  },
+  {
+   "ref": "streets:mirowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; tekst wywodzi przymiotnik od nazwy Mirów i nie rozstrzyga, o który Mirów chodzi."
+  },
+  {
+   "ref": "streets:mirtowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; odczytanie od rośliny mirt jest słownikowe, a „Myrtle” i „Myrten” poprawne."
+  },
+  {
+   "ref": "streets:misjonarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kościół księży Misjonarzy (1892–1893, konsekracja 1895) i zatwierdzenie nazwy w 1909 r. zgodne z M1; nieaktualnego zdania o nieistnieniu ulicy słusznie nie powtórzono."
+  },
+  {
+   "ref": "streets:mistrzejowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Mistrzejowice, obszaru opisanego w W1 w tej samej dzielnicy XV; motywacji ani daty nie dopisano."
+  },
+  {
+   "ref": "streets:mila",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; podano słownikowe znaczenie „miła” (przyjemna), a „Pleasant” i „Angenehm” są trafne."
+  },
+  {
+   "ref": "streets:misnienska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; przymiotnik poprawnie wywiedziono od Miśni, z właściwymi egzonimami Meissen i Meißen."
+  },
+  {
+   "ref": "streets:mlaskotow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Mlaskot” jako grajek wiejski, kapela lajkonika, powstanie ok. 1927 r. jako Prywatna i zmiana w 1959 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:mochnaniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza osiedle Mochnaniec na obszarze Skotnik; tekst stwierdza tylko zbieżność nazw i zaznacza, że pochodzenia słowa nie ustalono."
+  },
+  {
+   "ref": "streets:moczydlo",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; „moczydło” jako miejsce moczenia lnu lub konopi to znaczenie słownikowe, oddane tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:modra",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; „modry” objaśniono jako niebieski, lazurowy, zgodnie z „Blue” i „Blau”."
+  },
+  {
+   "ref": "streets:modrzewiowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 opisuje ulicę przy Cmentarzu Rakowickim, wchłoniętą przez cmentarz, a nie aleję na Zwierzyńcu; hasła słusznie nie użyto i pozostawiono samo odczytanie od modrzewia."
+  },
+  {
+   "ref": "streets:mogilska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zapisy z 1564, 1836 i 1878 r. oraz urzędowe nadanie w 1912 r. zgodne z M1; bieg traktu przez Mogiłę, Wiślicę i Sandomierz oddano wiernie w EN i DE."
+  },
+  {
+   "ref": "streets:mogilskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje samo rondo bez pochodzenia nazwy; tekst ogranicza się do przymiotnika od Mogiły i nie podaje daty."
+  },
+  {
+   "ref": "streets:mogilki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Piaskach Wielkich nie objaśnia nazwy i go nie użyto; „mogiłka” jako mały kopiec lub grób to odczytanie słownikowe, zachowane w obu przekładach."
+  }
+ ]
+}

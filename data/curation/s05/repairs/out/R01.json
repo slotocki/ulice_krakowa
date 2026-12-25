@@ -1,0 +1,868 @@
+{
+ "pack": "R01",
+ "items": [
+  {
+   "ref": "streets:29_listopada",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1930,
+    "reason": "Obecną nazwę nadano 29 listopada 1930 r. zamiast Alei Królewskiej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:3_maja",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Hasło: nazwę otrzymała w r. 1912; wcześniej była to Droga do Woli Justowskiej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:308_dywizjonu",
+   "decision": "kept",
+   "reason": "Akt z 1996 r. podaje w nazwie konkretny oddział (308 Dywizjon), więc document jest właściwy dla obu pól.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:650_lecia_prokocimia",
+   "decision": "kept",
+   "reason": "Akt z 2017 r. podaje w nazwie pełne określenie rocznicy (650-lecie Prokocimia), więc document jest właściwy.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:8_pulku_ulanow",
+   "decision": "kept",
+   "reason": "Akt z 2007 r. podaje w nazwie konkretny oddział (8 Pułk Ułanów), więc document jest właściwy dla obu pól.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:abrahama",
+   "decision": "fixed",
+   "reason": "Hasło mówi „wiąże się prawdopodobnie”, więc rola na karcie patrona dostała to samo zastrzeżenie co tekst.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "zastrzeżenie dopisane do roli PL/EN/DE, bo tytuł karty jest stały w interfejsie"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "Nazwę nadano w r. 1928 bezimiennej dotąd drodze."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:abrahama",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Abraham",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "biblijny patriarcha (prawdopodobny patron nazwy)",
+        "en": "biblical patriarch (probable namesake)",
+        "de": "biblischer Patriarch (wahrscheinlicher Namensgeber)"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana w 1928 r. bezimiennej dotąd drodze, wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama. Ulicę wytyczono w l. 1855–1870, podczas budowy austriackich fortyfikacji, jako część drogi rokadowej, czyli obwodnicy łączącej forty wokół Krakowa. Wraz z sąsiednią ul. Jerozolimską otaczała dawny cmentarz żydowski, zniszczony przez Niemców w 1942 r. W 1980 r. przedłużono ją o część dawnej ul. Wodnej.",
+      "en": "The name, given in 1928 to a previously unnamed road, is probably connected with the biblical patriarch Abraham. The street was laid out in 1855–1870, during the construction of the Austrian fortifications, as part of a military ring road linking the forts around Kraków. Together with the neighbouring ulica Jerozolimska it enclosed the former Jewish cemetery, destroyed by the Germans in 1942. In 1980 it was extended to include part of the former ul. Wodna.",
+      "de": "Der Name, der 1928 einem bis dahin namenlosen Weg verliehen wurde, hängt wahrscheinlich mit dem biblischen Patriarchen Abraham zusammen. Die Straße wurde in den Jahren 1855–1870 beim Bau der österreichischen Befestigungen als Teil einer militärischen Ringstraße angelegt, die die Forts um Krakau verband. Zusammen mit der benachbarten ulica Jerozolimska umschloss sie den ehemaligen jüdischen Friedhof, der 1942 von den Deutschen zerstört wurde. 1980 wurde sie um einen Teil der früheren ul. Wodna verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczono Ją w l. 1855-1870 podczas budowy przez Austriaków fortyfikacji wokół Krakowa; stanowiła część tzw. drogi rokadowej, czyli obwodnicy łączącej poszczególne forty."
+      },
+      {
+       "id": "M1",
+       "quote": "Wraz z sąsiednią ul. Jerozolimską otaczała dawny cmentarz żydowski (zniszczony przez Niemców w 1942 r.)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1980 ulicę przedłużono o część dawnej ul. Wodnej (do ul. Wielickiej)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Abrahama",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "Nazwa nadana w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Abrahama",
+      "precision": "range",
+      "start": 1855,
+      "end": 1870,
+      "original_label": "Wytyczono Ją w l. 1855-1870",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono Ją w l. 1855-1870 podczas budowy przez Austriaków fortyfikacji wokół Krakowa; stanowiła część tzw. drogi rokadowej, czyli obwodnicy łączącej poszczególne forty."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Abrahama",
+      "precision": "year",
+      "start": 1980,
+      "end": null,
+      "original_label": "W r. 1980",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1980 ulicę przedłużono o część dawnej ul. Wodnej (do ul. Wielickiej)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia podaje tylko prawdopodobny związek z patriarchą; zastrzeżenie widoczne w roli na karcie patrona."
+   }
+  },
+  {
+   "ref": "streets:adama_asnyka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W r. 1912 dawną nazwę (Łazienna, Górnych Młynów) zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_chmiela",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. W tekście EN dekada nadal słownie („early thirties of the 20th century”): docelowo „the early 1930s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "W r. 1951 nazwę Włodzimierza Tetmajera zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_chmielowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. W tekście EN dekada nadal słownie („twenties of the 20th century”): docelowo „the 1920s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1972,
+    "reason": "Hasło: w r. 1972 ulicy nadano nazwę Adama Chmielowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_ciolkosza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę B. Pawlika na Adama Ciołkosza."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_mickiewicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Obecną nazwę nadano obu częściom ulicy w r. 1912."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adama_staszczyka",
+   "decision": "fixed",
+   "reason": "W DE szyk sugerował cechmistrza „ślusarzy i poetów”; odwrócono kolejność w tekście i roli, tak samo w EN.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst i rola DE według dowodu M1; EN dostosowane"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1960,
+    "reason": "Ulicę wytyczono i nadano jej nazwę w r. 1960."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:adama_staszczyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Staszczyk",
+       "birth": 1850,
+       "death": 1909,
+       "wiki": "W1",
+       "role": {
+        "pl": "cechmistrz ślusarzy i poeta krakowski",
+        "en": "Kraków poet and master of the locksmiths’ guild",
+        "de": "Krakauer Dichter und Zunftmeister der Schlosser"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961). ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Adama Staszczyka (1850–1909), krakowskiego cechmistrza ślusarzy i poetę. Ulicę wytyczono i nazwano w 1960 r.",
+      "en": "The name commemorates Adam Staszczyk (1850–1909), a Kraków poet and master of the locksmiths’ guild. The street was laid out and named in 1960.",
+      "de": "Der Name erinnert an Adam Staszczyk (1850–1909), einen Krakauer Dichter und Zunftmeister der Schlosser. Die Straße wurde 1960 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961). ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Adama Staszczyka",
+      "precision": "year",
+      "start": 1960,
+      "end": null,
+      "original_label": "Ulicę wytyczono i nadano jej nazwę w r. 1960",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Adama Staszczyka",
+      "precision": "year",
+      "start": 1960,
+      "end": null,
+      "original_label": "nadano jej nazwę w r. 1960",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok „W 1961” w nawiasie przy haśle nie jest objaśniony w dowodzie; pominięto."
+   }
+  },
+  {
+   "ref": "streets:adama_vetulaniego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: lata 1901 i 1976 są dokładne w W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” wynikało z wzorca w release_projection.py; etykieta ma dokładne lata z cytatu W1"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę S. Bagockiego na Adama Vetulaniego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:adolfa_nowaczynskiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: lata 1876 i 1944 są dokładne w W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” wynikało z wzorca w release_projection.py; etykieta ma dokładne lata z cytatu W1"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę J. Nagórzańskiego na Adolfa Nowaczyńskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:agatowa",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: akt tylko nadaje nazwę, znaczenie odczytano z brzmienia (name_only).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "brzmienie statusu name_only poprawiono w js/i18n.js; etykieta bez zmian"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:akademicka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "W r. 1951 nazwę Władysława Reymonta Boczna zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_fredry",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: lata 1793 i 1876 są dokładne w W1; W2 wymienia innych Aleksandrów Fredrów, więc homonym_risk zostaje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” wynikało z wzorca w release_projection.py; etykieta ma dokładne lata z cytatu W1"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2002) koryguje przebieg ulicy już noszącej tę nazwę; daty nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_lubomirskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i aktem. W tekście EN dekada nadal słownie („sixties of the twentieth century”): docelowo „the 1960s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1892 r. zastąpiono w 1952 r. nazwą Andrzeja Frycza Modrzewskiego, a w 1990 r. przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_orlowskiego",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: rok śmierci 1832 jest w W1 pewny (wątpliwy tylko dzień); W2 wymienia innych Aleksandrów Orłowskich, więc homonym_risk zostaje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "fałszywe „ok.” wynikało z wzorca w release_projection.py; etykieta ma dokładne lata z cytatu W1"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2001) koryguje przebieg ulicy już noszącej tę nazwę; daty nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_prystora",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę Kozuba na Aleksandra Prystora."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ambrozego_grabowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1903,
+    "reason": "Ulicę wytyczono w 1895 r., a nazwę otrzymała w r. 1903."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrieja_sacharowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę M. Gorkiego na Andrieja Sacharowa."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrzeja_malkowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. zmieniła nazwę Janka Krasickiego na Andrzeja Małkowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrzeja_mycielskiego",
+   "decision": "kept",
+   "reason": "Etykieta uczciwie nie rozstrzyga, który Andrzej Mycielski jest patronem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1999,
+    "reason": "Uchwała z 1999 r. zmieniła nazwę Kosów na Andrzeja Mycielskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrzeja_potebni",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia już mówią, że nazwę nadano w 1951 r., a w 1994 r. poprawiono pisownię; błąd był w nagłówku i w relacji aktu, poza etykietą.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: named 1951; zdarzenie z 1994 r. zostaje na osi"
+    },
+    {
+     "i": 1,
+     "result": "code",
+     "note": "słusznie; relacja „renames” powstaje w assemble.py z pola action aktu, etykieta jej nie zmieni, a kod jeszcze tego nie obsługuje"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Hasło: w r. 1951 otrzymała nazwę obecną; uchwała z 1994 r. to tylko korekta pisowni Potiebni na Potebni."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:antoniego_jozefa_madalinskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Po przyłączeniu Dębnik nazwę T. Kościuszki zmieniono w r. 1912 na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:antoniego_odynca",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. W tekście EN dekada nadal słownie („seventies and eighties of the 19th century”): docelowo „the 1870s and 1880s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Ulica powstała i nazwę otrzymała w r. 1965."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:arianska",
+   "decision": "fixed",
+   "reason": "Hasło podaje tylko czas nadania i zasięg nazwy, nie jej sens: etymologia name_only z jawnym zastrzeżeniem, a „upamiętnienie zbiorowe” usunięte jako nieudokumentowane.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis = name_only, dopisano, że źródło nie podaje powodu nadania"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "basis był już name_only, a interfejs i tak pokazywał „Upamiętnienie zbiorowe”; kind zmieniony na none"
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1870,
+    "end": 1879,
+    "reason": "Hasło: ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:arianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ariański”, czyli odnoszący się do arian, wyznawców arianizmu; źródło nie podaje powodu jej nadania. Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w.; po raz pierwszy zaznaczono ją na planie z 1878 r. Do 1912 r. nazwa ta obejmowała także obecną ulicę Botaniczną.",
+      "en": "The name comes from the Polish adjective “ariański”, meaning “relating to the Arians”, the followers of Arianism; the source does not say why it was given. The street came into being and received its name in the eighth decade of the 19th century; it was first marked on a plan of 1878. Until 1912 the name also covered what is now Botaniczna Street.",
+      "de": "Der Name ist vom polnischen Adjektiv „ariański“ abgeleitet, das sich auf die Arianer, die Anhänger des Arianismus, bezieht; den Grund der Benennung nennt die Quelle nicht. Die Straße entstand in den siebziger Jahren des 19. Jahrhunderts und erhielt damals auch ihren Namen; erstmals eingezeichnet ist sie auf einem Plan von 1878. Bis 1912 umfasste dieser Name auch die heutige Botaniczna-Straße."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878. Nazwa ta obejmowała do r. 1912 także obecną ul. Botaniczną."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Arian",
+     "de": "Arianisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ariańska",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ariańska",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ariańska",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie podaje motywacji nazwy; odniesienie do arian wynika wyłącznie z jej brzmienia. EN: docelowo „in the 1870s”, gdy walidator dopuści zapis dekady."
+   }
+  },
+  {
+   "ref": "streets:armii_krajowej",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i aktem; do rozstrzygnięcia był tylko rok w nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. nazwy I. Koniewa i Fizyków zmieniono na Armii Krajowej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:arsenal",
+   "decision": "fixed",
+   "reason": "EN i DE podawały obcy wyraz jako źródło nazwy; wskazano polski rzeczownik „arsenał”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN i DE wskazują polski rzeczownik „arsenał”"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Uchwała z 1995 r. nadała nazwę ulicy, która dotąd jej nie miała."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:arsenal",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „arsenał” (skład broni i amunicji).",
+      "en": "The name derives from the Polish noun “arsenał” (arsenal, a store of weapons and ammunition).",
+      "de": "Der Name ist vom polnischen Substantiv „arsenał“ (Arsenal, Waffen- und Munitionslager) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Arsenal",
+     "de": "Arsenal"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Arsenał",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Arsenał"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:augustianska",
+   "decision": "fixed",
+   "reason": "Rok w nagłówku poprawiony na pierwszy zapis nazwy Augustiańska; w EN i DE poprawiono zapis dekady.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "nagłówek: attested 1880; Platea sancti Stanislai (1369) to inna nazwa"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "Nazwę Augustiańska źródło notuje dla tej ulicy dopiero w 1880 r.; zapisy z 1369 i 1385 r. dotyczą innych nazw."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:augustianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywowane były one sąsiedztwem kościoła św. Stanisława i św. Michała na Skałce (pochodzącego z XI w.) i należącego do zakonu augustianów kościoła św. Katarzyny (zakonników sprowadził z Pragi Kazimierz Wielki w 1363 r., budowę kościoła ukończono w r. 1399)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z sąsiedztwem kościoła św. Katarzyny, należącego do zakonu augustianów, których w 1363 r. sprowadził z Pragi Kazimierz Wielki. Ulicę zapisano w 1369 r. jako Platea sancti Stanislai, a w 1385 r. jako Platea sancti Stanislai et sancte Katherine. Augustiańską nazwano ją dopiero w źródle z 1880 r.; wcześniej nazwę tę nosiły także sąsiednie ulice Skałeczna i św. Katarzyny. Odcinek między ul. Paulińską a ul. Dietla wytyczono w latach osiemdziesiątych XIX w., po zasypaniu Starej Wisły.",
+      "en": "The name relates to the nearby St Catherine’s Church, which belonged to the Augustinians, brought from Prague by Casimir the Great in 1363. The street was recorded in 1369 as Platea sancti Stanislai and in 1385 as Platea sancti Stanislai et sancte Katherine. It is first called Augustiańska in a source from 1880; earlier the neighbouring streets Skałeczna and św. Katarzyny had also borne this name. The section between Paulińska and Dietla Streets was laid out in the 1880s, after the Old Vistula had been filled in.",
+      "de": "Der Name geht auf die nahe Katharinenkirche zurück, die den Augustinern gehörte; Kasimir der Große hatte sie 1363 aus Prag geholt. Die Straße ist 1369 als Platea sancti Stanislai und 1385 als Platea sancti Stanislai et sancte Katherine belegt. Augustiańska heißt sie erstmals in einer Quelle von 1880; zuvor trugen auch die Nachbarstraßen Skałeczna und św. Katarzyny diesen Namen. Der Abschnitt zwischen den Straßen Paulińska und Dietla wurde in den 1880er-Jahren nach der Zuschüttung der Alten Weichsel angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywowane były one sąsiedztwem kościoła św. Stanisława i św. Michała na Skałce (pochodzącego z XI w.) i należącego do zakonu augustianów kościoła św. Katarzyny (zakonników sprowadził z Pragi Kazimierz Wielki w 1363 r., budowę kościoła ukończono w r. 1399)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      },
+      {
+       "id": "M1",
+       "quote": "dopiero w W 1880 nazwana jest ul. Augustiańską (tę nazwę nosiły także wcześniej sąsiednie ulice Skałeczna i św. Katarzyny)"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszy odcinek ulicy pomiędzy ul. Paulińską a ul. J. Dietla wytyczony został w latach osiemdziesiątych XIX w., po zasypaniu. Starej Wisły."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Augustinian",
+     "de": "Augustiner"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea sancti Stanislai",
+      "precision": "year",
+      "start": 1369,
+      "end": null,
+      "original_label": "1369",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Platea sancti Stanislai et sancte Katherine",
+      "precision": "year",
+      "start": 1385,
+      "end": null,
+      "original_label": "1385",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsze zapisy, dotyczące omawianej ulicy, nazywają ją: Platea [sancti] Stanislai 1369 Chm 14, Platea sancti Stanislai et sancte Katherine 1385 Chm 165"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Augustiańska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "dopiero w W 1880 nazwana jest ul. Augustiańską (tę nazwę nosiły także wcześniej sąsiednie ulice Skałeczna i św. Katarzyny)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Augustiańska",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszy odcinek ulicy pomiędzy ul. Paulińską a ul. J. Dietla wytyczony został w latach osiemdziesiątych XIX w., po zasypaniu. Starej Wisły."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:augustyna_kordeckiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. W tekście EN dekada nadal słownie („nineties of the 19th century”): docelowo „the 1890s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Hasło: nazwę swą otrzymała w r. 1912."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bajeczna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem. W tekście EN dekada nadal słownie („early sixties of the 20th century”): docelowo „the early 1960s”, lecz walidator odrzuca rok spoza dowodów i tekstu PL.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Hasło: nazwę otrzymała w r. 1965; uchwała z 2000 r. opisuje tylko przebieg."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

@@ -2,3 +2,12 @@
 requests>=2.31.0
 beautifulsoup4>=4.12.0
 tqdm>=4.66.0
+
+# Wymagania walidacji i analizy GIS (scripts/pipeline/06_validate_dataset.py)
+shapely>=2.0.0
+
+# Ekstrakcja dokumentów PDF (scripts/extract_pdf_justifications.py)
+pypdf>=4.0.0
+
+# Offline curation contract (S02)
+jsonschema==4.26.0

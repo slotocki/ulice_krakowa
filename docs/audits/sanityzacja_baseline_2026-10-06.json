@@ -1,0 +1,347 @@
+{
+  "scope": "Local structural signals; these are not historical verification results. Marker counts are review candidates, not proven errors.",
+  "streets": {
+    "file": "data/krakow_streets.geojson",
+    "sha256": "62a65bb5c3593a7742e818ce8f6e9352db91e1d85660a61f3408a3f36224085c",
+    "bytes": 6533430,
+    "MiB": 6.231,
+    "counts": {
+      "records": 2763,
+      "generic_district": 2753,
+      "boilerplate_en": 1717,
+      "boilerplate_de": 2753,
+      "supranowicz_source": 610,
+      "null_year": 1179,
+      "patrons": 1046,
+      "portraits": 812,
+      "stub_patron_role": 547,
+      "source_homepage": 196,
+      "year_equals_birth_year_candidate": 152,
+      "length_under_15m_candidate": 16,
+      "supranowicz_page_in_name_or_text": 65,
+      "has_resolution": 2
+    },
+    "duplicate_ids": {},
+    "duplicate_names": {},
+    "examples": {
+      "generic_district": [
+        {
+          "id": "28_lipca_1943",
+          "name": "ulica 28 Lipca 1943"
+        },
+        {
+          "id": "29_listopada",
+          "name": "Aleja 29 Listopada"
+        },
+        {
+          "id": "3_maja",
+          "name": "Aleja 3 Maja"
+        },
+        {
+          "id": "308_dywizjonu",
+          "name": "Rondo 308 Dywizjonu"
+        },
+        {
+          "id": "650_lecia_prokocimia",
+          "name": "Plac 650-lecia Prokocimia"
+        }
+      ],
+      "boilerplate_en": [
+        {
+          "id": "28_lipca_1943",
+          "name": "ulica 28 Lipca 1943"
+        },
+        {
+          "id": "29_listopada",
+          "name": "Aleja 29 Listopada"
+        },
+        {
+          "id": "3_maja",
+          "name": "Aleja 3 Maja"
+        },
+        {
+          "id": "308_dywizjonu",
+          "name": "Rondo 308 Dywizjonu"
+        },
+        {
+          "id": "650_lecia_prokocimia",
+          "name": "Plac 650-lecia Prokocimia"
+        }
+      ],
+      "boilerplate_de": [
+        {
+          "id": "28_lipca_1943",
+          "name": "ulica 28 Lipca 1943"
+        },
+        {
+          "id": "29_listopada",
+          "name": "Aleja 29 Listopada"
+        },
+        {
+          "id": "3_maja",
+          "name": "Aleja 3 Maja"
+        },
+        {
+          "id": "308_dywizjonu",
+          "name": "Rondo 308 Dywizjonu"
+        },
+        {
+          "id": "650_lecia_prokocimia",
+          "name": "Plac 650-lecia Prokocimia"
+        }
+      ],
+      "null_year": [
+        {
+          "id": "308_dywizjonu",
+          "name": "Rondo 308 Dywizjonu"
+        },
+        {
+          "id": "agatowa",
+          "name": "ulica Agatowa"
+        },
+        {
+          "id": "agawy",
+          "name": "ulica Agawy"
+        },
+        {
+          "id": "agrestowa",
+          "name": "ulica Agrestowa"
+        },
+        {
+          "id": "akacjowa",
+          "name": "ulica Akacjowa"
+        }
+      ],
+      "stub_patron_role": [
+        {
+          "id": "adama_chmiela",
+          "name": "ulica Adama Chmiela"
+        },
+        {
+          "id": "adama_ciolkosza",
+          "name": "ulica Adama Ciołkosza"
+        },
+        {
+          "id": "adama_habeli",
+          "name": "ulica Adama Habeli"
+        },
+        {
+          "id": "adama_vetulaniego",
+          "name": "ulica Adama Vetulaniego"
+        },
+        {
+          "id": "adolfa_szyszki_bohusza",
+          "name": "ulica Adolfa Szyszki-Bohusza"
+        }
+      ],
+      "source_homepage": [
+        {
+          "id": "aktorow",
+          "name": "ulica Aktorów"
+        },
+        {
+          "id": "alejka_m_lewinskiego",
+          "name": "ulica Alejka M. Lewińskiego"
+        },
+        {
+          "id": "alejka_ochrony_przyrody",
+          "name": "ulica Alejka Ochrony Przyrody"
+        },
+        {
+          "id": "aleksandra_krepy",
+          "name": "ulica Aleksandra Krępy"
+        },
+        {
+          "id": "amfiteatr",
+          "name": "ulica Amfiteatr"
+        }
+      ],
+      "year_equals_birth_year_candidate": [
+        {
+          "id": "czeslawa_marchewczyka",
+          "name": "Plac Czesława Marchewczyka"
+        },
+        {
+          "id": "doktora_tadeusza_kudlinskiego",
+          "name": "ulica Doktora Tadeusza Kudlińskiego"
+        },
+        {
+          "id": "doktora_twardego",
+          "name": "ulica Doktora Twardego"
+        },
+        {
+          "id": "inzyniera_adama_bielanskiego",
+          "name": "ulica Inżyniera Adama Bielańskiego"
+        },
+        {
+          "id": "ivo_andricia",
+          "name": "ulica Ivo Andricia"
+        }
+      ],
+      "length_under_15m_candidate": [
+        {
+          "id": "do_cegielni",
+          "name": "ulica Do Cegielni"
+        },
+        {
+          "id": "jarzebinowa",
+          "name": "ulica Jarzębinowa"
+        },
+        {
+          "id": "krzyszkowicka",
+          "name": "ulica Krzyszkowicka"
+        },
+        {
+          "id": "mirkowki",
+          "name": "ulica Mirkówki"
+        },
+        {
+          "id": "nad_jarem",
+          "name": "ulica Nad Jarem"
+        }
+      ]
+    }
+  },
+  "landmarks": {
+    "file": "data/krakow_landmarks.geojson",
+    "sha256": "d6fdab047f668cfc25e29815a806871d0c43798f953ad86c218f8183c3feeaaf",
+    "bytes": 446696,
+    "MiB": 0.426,
+    "counts": {
+      "records": 150,
+      "patrons": 22,
+      "portraits": 19,
+      "source_homepage": 13
+    },
+    "duplicate_ids": {},
+    "duplicate_names": {},
+    "examples": {
+      "source_homepage": [
+        {
+          "id": "most_kardynala_macharskiego",
+          "name": "Most kardynała Franciszka Macharskiego"
+        },
+        {
+          "id": "most_sw_kingi",
+          "name": "Most św. Kingi"
+        },
+        {
+          "id": "most_niepodleglosci",
+          "name": "Most Niepodległości"
+        },
+        {
+          "id": "estakada_kaczmarskiego",
+          "name": "Estakada im. Jacka Kaczmarskiego"
+        },
+        {
+          "id": "kladka_ludwinow_kazimierz",
+          "name": "Kładka Kazimierz–Ludwinów"
+        }
+      ]
+    }
+  },
+  "cross_dataset_id_overlap": [
+    "estakada_obroncow_lwowa",
+    "most_debnicki",
+    "most_grunwaldzki",
+    "most_kotlarski",
+    "most_powstancow_slaskich",
+    "most_zwierzyniecki"
+  ],
+  "source_corpus": [
+    {
+      "id": "drk_1880",
+      "file": "data/sources/drk_1880.json",
+      "sha256": "cc4b9b311ebb5cfdc2fb77685abd787e7cbd57e8e394275bbb709e2362cdc138",
+      "catalog_count": 49,
+      "actual_count": 49,
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/129211/PDF/NDIGCZAS002329_1912.pdf",
+      "quotes": 2,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "drk_1912",
+      "file": "data/sources/drk_1912.json",
+      "sha256": "1d9c42836458f8f6db9e71522a40f36b3d9665d05dd7394b23e9e7b8e001fc0a",
+      "catalog_count": 166,
+      "actual_count": 166,
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/129211/PDF/NDIGCZAS002329_1912.pdf",
+      "quotes": 0,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "podgorze_1917",
+      "file": "data/sources/podgorze_1917.json",
+      "sha256": "428a992afe0ba49a58d29ed9c6147bce351bdc5917e9a2d463e35e7739090e56",
+      "catalog_count": 40,
+      "actual_count": 40,
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/129211/PDF/NDIGCZAS002329_1912.pdf",
+      "quotes": 0,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "drk_1926_1933",
+      "file": "data/sources/drk_1926_1933.json",
+      "sha256": "f1d6ac004271acdb9e6f1a5326c1db6f377228f4516e408d05efe1849c12bc57",
+      "catalog_count": 29,
+      "actual_count": 29,
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/129211/PDF/NDIGCZAS002329_1912.pdf",
+      "quotes": 1,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "okupacja_1940_1941",
+      "file": "data/sources/okupacja_1940_1941.json",
+      "sha256": "993e7340e0b27114f6ed6f39e95372e51e1b156d3d9dd8c7a50a303971fe0322",
+      "catalog_count": 34,
+      "actual_count": 34,
+      "pdf_url": "https://jbc.bj.uj.edu.pl",
+      "quotes": 1,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "prl_1951_1955",
+      "file": "data/sources/prl_1951_1955.json",
+      "sha256": "711c9a7e2da90b53913ad4e0f687819198702a8e7e3ed847bcdcabd697b7ea61",
+      "catalog_count": 34,
+      "actual_count": 34,
+      "pdf_url": "https://bip.krakow.pl",
+      "quotes": 2,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "rozszerzenie_1973_1975",
+      "file": "data/sources/rozszerzenie_1973_1975.json",
+      "sha256": "ff236383fcdd5c9909dacf7d3cf07756cd27be13ec73a6f80eff0d1b5f5bd6a6",
+      "catalog_count": 25,
+      "actual_count": 25,
+      "pdf_url": "https://bip.krakow.pl",
+      "quotes": 1,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    },
+    {
+      "id": "dekomunizacja_1991",
+      "file": "data/sources/dekomunizacja_1991.json",
+      "sha256": "6a26095a39b11ead4483631e7603fad04de9d9ed46068a0ae93f0b8da58001e2",
+      "catalog_count": 45,
+      "actual_count": 45,
+      "pdf_url": "https://bip.krakow.pl",
+      "quotes": 0,
+      "quotes_with_page_printed": 0,
+      "dangling_geojson_ids": []
+    }
+  ],
+  "bip_cache": {
+    "records": 224,
+    "with_street": 170,
+    "with_street_key": 170,
+    "with_justification": 143
+  }
+}

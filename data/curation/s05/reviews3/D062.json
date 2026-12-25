@@ -1,0 +1,395 @@
+{
+ "batch": "D062",
+ "items": [
+  {
+   "ref": "streets:pulkownika_stanislawa_dabka",
+   "reason": "Akt podaje „Płk. Stanisława Dąbka” bez biogramu, a W2 wymienia innych oficerów o tym nazwisku, więc tekst dostał „najprawdopodobniej” zgodnie z flagą homonym_risk; poprawiono też niemiecki.",
+   "fixed": {
+    "ref": "streets:pulkownika_stanislawa_dabka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Dąbek",
+       "birth": 1892,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej",
+        "en": "Polish infantry colonel, commander of the Marine Brigade of National Defence",
+        "de": "Oberst der polnischen Infanterie, Kommandeur der Marinebrigade der Nationalen Verteidigung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 28 marca 1892 w Nisku, zm. 19 września 1939 na Kępie Oksywskiej) – pułkownik piechoty Wojska Polskiego, działacz niepodległościowy, dwukrotny kawaler Orderu Virtuti Militari"
+        },
+        {
+         "id": "W1",
+         "quote": "dowódca Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica upamiętnia najprawdopodobniej pułkownika Stanisława Dąbka (1892–1939), dowódcę Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej 1939 r. Nazwę wprowadzono uchwałą Rady Narodowej Miasta Krakowa z 13 marca 1975 r.; brzmienie tego zapisu zmieniono uchwałą z 14 maja 1997 r.",
+      "en": "The street most probably commemorates Colonel Stanisław Dąbek (1892–1939), commander of the Marine Brigade of National Defence and acting commander of the Land Defence of the Coast during the September Campaign of 1939. The name was introduced by a resolution of the National Council of the City of Kraków of 13 March 1975; the wording of that entry was amended by a resolution of 14 May 1997.",
+      "de": "Die Straße erinnert höchstwahrscheinlich an Oberst Stanisław Dąbek (1892–1939), den Kommandeur der Marinebrigade der Nationalen Verteidigung und kommissarischen Befehlshaber der Landverteidigung der Küste während des Septemberfeldzugs 1939. Der Name wurde durch einen Beschluss des Nationalrats der Stadt Krakau vom 13. März 1975 eingeführt; der Wortlaut dieses Eintrags wurde durch einen Beschluss vom 14. Mai 1997 geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1975-03-13",
+      "end": null,
+      "original_label": "uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt podaje stopień, imię i nazwisko (document), ale bez biogramu; W2 wymienia innych oficerów o tym imieniu i nazwisku, stąd homonym_risk i „najprawdopodobniej”. Akt z 1997 r. zmienia zapis uchwały z 1975 r."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_wladyslawa_beliny_prazmowskiego",
+   "reason": "Nagłówek wskazuje teraz przywrócenie nazwy w 1990 r.; usunięto angielską kalkę dekady, poprawiono biernik w DE i typ zdarzenia z 1938 r. (zmiana wcześniejszej nazwy). Naturalny zapis dekad w wersji EN/DE. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1936.",
+   "fixed": {
+    "ref": "streets:pulkownika_wladyslawa_beliny_prazmowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Belina-Prażmowski",
+       "birth": 1888,
+       "death": 1938,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik kawalerii Wojska Polskiego, twórca polskiej kawalerii, prezydent Krakowa w latach 1931–1933",
+        "en": "cavalry colonel of the Polish Army, founder of the Polish cavalry, mayor of Kraków in 1931–1933",
+        "de": "Kavallerieoberst der polnischen Armee, Begründer der polnischen Kavallerie, Stadtpräsident von Krakau 1931–1933"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 3 maja 1888 w Ruszkowcu, zm. 13 października 1938 w Wenecji) – działacz niepodległościowy, twórca polskiej kawalerii, pułkownik kawalerii Wojska Polskiego, urzędnik samorządowy II Rzeczypospolitej, w latach 1931–1933 prezydent Krakowa"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW ZYGMUNT BELINA-PRAŻMOWSKI (1888-1938), twórca i dowódca kawalerii legionowej w czasie I wojny światowej, w l. 1931-1933 prezydent miasta Krakowa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Aleja upamiętnia Władysława Zygmunta Belinę-Prażmowskiego (1888–1938), twórcę i dowódcę kawalerii legionowej w czasie I wojny światowej, prezydenta Krakowa w latach 1931–1933. Wytyczono ją w latach trzydziestych XX w. linią austriackich fortyfikacji z lat 1888–1890, zniesionych po I wojnie światowej. Początkowo nosiła nazwę ul. I Osiedle Oficerskie, od 1938 r. ul. Władysława Beliny-Prażmowskiego, a od 1947 r. ul. Juliana Marchlewskiego; w 1990 r. przywrócono poprzednią nazwę.",
+      "en": "The avenue commemorates Władysław Zygmunt Belina-Prażmowski (1888–1938), founder and commander of the cavalry of the Polish Legions during World War I and mayor of Kraków in 1931–1933. It was laid out in the 1930s along the line of Austrian fortifications of 1888–1890, removed after World War I. It was initially called ul. I Osiedle Oficerskie, from 1938 ul. Władysława Beliny-Prażmowskiego and from 1947 ul. Juliana Marchlewskiego; in 1990 its previous name was restored.",
+      "de": "Die Allee erinnert an Władysław Zygmunt Belina-Prażmowski (1888–1938), den Begründer und Kommandeur der Kavallerie der Polnischen Legionen im Ersten Weltkrieg und Stadtpräsidenten von Krakau in den Jahren 1931–1933. Sie wurde in den dreißiger Jahren des 20. Jahrhunderts entlang der Linie österreichischer Befestigungen von 1888–1890 angelegt, die nach dem Ersten Weltkrieg beseitigt worden waren. Zunächst hieß sie ul. I Osiedle Oficerskie, ab 1938 ul. Władysława Beliny-Prażmowskiego und ab 1947 ul. Juliana Marchlewskiego; 1990 erhielt sie ihren vorherigen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW ZYGMUNT BELINA-PRAŻMOWSKI (1888-1938), twórca i dowódca kawalerii legionowej w czasie I wojny światowej, w l. 1931-1933 prezydent miasta Krakowa."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych, przebiega linią austriackich fortyfikacji, powstałych w l. 1888-1890 i zniesionych po I wojnie światowej."
+      },
+      {
+       "id": "M1",
+       "quote": "Początkowo (P 1936) nazywana była ul. I Osiedle Oficerskie, a następnie w r. 1938 otrzyn1ała nazwę ul. Władysława Beliny-Prażmowskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1947 przemianowana została na ul. Juliana Marchlewskiego, zaś w r. 1990 przywrócono jej nazwę poprzednią."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 12/ Al. Juliana Marchlewskiego na Al. Płk. Władysława Beliny- Prażmowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Aleja Pułkownika Władysława Beliny-Prażmowskiego",
+      "precision": "range",
+      "start": 1930,
+      "end": 1936,
+      "original_label": "wytyczona w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych, przebiega linią austriackich fortyfikacji, powstałych w l. 1888-1890 i zniesionych po I wojnie światowej."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "I Osiedle Oficerskie",
+      "precision": "year",
+      "start": 1936,
+      "end": null,
+      "original_label": "Początkowo (P 1936) nazywana była ul. I Osiedle Oficerskie",
+      "ev": {
+       "id": "M1",
+       "quote": "Początkowo (P 1936) nazywana była ul. I Osiedle Oficerskie, a następnie w r. 1938 otrzyn1ała nazwę ul. Władysława Beliny-Prażmowskiego."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Władysława Beliny-Prażmowskiego",
+      "precision": "year",
+      "start": 1938,
+      "end": null,
+      "original_label": "w r. 1938",
+      "ev": {
+       "id": "M1",
+       "quote": "Początkowo (P 1936) nazywana była ul. I Osiedle Oficerskie, a następnie w r. 1938 otrzyn1ała nazwę ul. Władysława Beliny-Prażmowskiego."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Juliana Marchlewskiego",
+      "precision": "year",
+      "start": 1947,
+      "end": null,
+      "original_label": "W r. 1947 przemianowana została na ul. Juliana Marchlewskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1947 przemianowana została na ul. Juliana Marchlewskiego, zaś w r. 1990 przywrócono jej nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Al. Płk. Władysława Beliny-Prażmowskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "Uchwała nr VI/50/90 z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 12/ Al. Juliana Marchlewskiego na Al. Płk. Władysława Beliny- Prażmowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M nazywa obiekt „ulicą”, akt z 1990 r. „Al.”; nazwa, dzielnica i przywrócenie nazwy w 1990 r. zgadzają się, więc uznano, że to ten sam obiekt. Bramka liczb nie dopuszcza “1930s” (brak 1930 w dowodach i w PL). Docelowo EN: “in the 1930s”; DE: „in den 1930er-Jahren“."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_pilota_stefana_laszkiewicza",
+   "reason": "J1 i W1 podają różne daty śmierci, więc tekst mówi o tym wprost; poprawiono przypadki w DE i dodano nagłówek.",
+   "fixed": {
+    "ref": "streets:pulkownika_pilota_stefana_laszkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stefan Łaszkiewicz",
+       "birth": 1905,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "pilot, pułkownik Wojska Polskiego, pierwszy dowódca 308. Dywizjonu Myśliwskiego Krakowskiego",
+        "en": "pilot, colonel of the Polish Army, first commander of the 308th “Kraków” Fighter Squadron",
+        "de": "Pilot, Oberst der polnischen Armee, erster Kommandeur der 308. „Krakauer“ Jagdstaffel"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Płk pil. Stefan Łaszkiewicz (ur. 16 listopada 1905 r. na Wołyniu - zm. 12 kwietnia 1988 r.) to postać zasłużonego lotnika i literata, pułkownika pilot Wojska Polskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "Stefan Łaszkiewicz (ur. 16 listopada 1905 w Stadnikach, zm. 3 lutego 2002 w Ottawie) – pułkownik pilot Wojska Polskiego."
+        },
+        {
+         "id": "J1",
+         "quote": "był związany z krakowskimi Rakowicami - był pierwszym dowódcą 308. Dywizjonu Myśliwskiego Krakowskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LV/1133/16 z dnia 2016-10-26, § 1: Nadaje się następujące nazwy: 1) ul. płk. pil. Stefana Łaszkiewicza /wg PESEL ul. Pułkownika Pilota Łaszkiewicza/ położonej w Dzielnicy III Prądnik Czerwony"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica upamiętnia pułkownika pilota Stefana Łaszkiewicza (ur. 1905), lotnika i literata, pierwszego dowódcę 308. Dywizjonu Myśliwskiego Krakowskiego. Źródła podają różne lata jego śmierci: 1988 (uzasadnienie uchwały) i 2002 (Wikipedia). Nazwę nadano bezimiennej przecznicy ul. Mogilskiej w Dzielnicy III Prądnik Czerwony uchwałą Rady Miasta Krakowa z 26 października 2016 r.",
+      "en": "The street commemorates Colonel Stefan Łaszkiewicz (born 1905), a pilot and writer, the first commander of the 308th “Kraków” Fighter Squadron. Sources differ on the year of his death: 1988 (explanatory note to the resolution) and 2002 (Wikipedia). The name was given to a previously unnamed side street off ulica Mogilska in District III Prądnik Czerwony by a resolution of the Kraków City Council of 26 October 2016.",
+      "de": "Die Straße erinnert an Oberst Stefan Łaszkiewicz (geb. 1905), einen Piloten und Schriftsteller, den ersten Kommandeur der 308. „Krakauer“ Jagdstaffel. Die Quellen nennen unterschiedliche Todesjahre: 1988 (Begründung des Beschlusses) und 2002 (Wikipedia). Der Name wurde einer bis dahin namenlosen Seitenstraße der ulica Mogilska im Stadtbezirk III Prądnik Czerwony durch einen Beschluss des Krakauer Stadtrats vom 26. Oktober 2016 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LV/1133/16 z dnia 2016-10-26, § 1: Nadaje się następujące nazwy: 1) ul. płk. pil. Stefana Łaszkiewicza /wg PESEL ul. Pułkownika Pilota Łaszkiewicza/ położonej w Dzielnicy III Prądnik Czerwony"
+      },
+      {
+       "id": "J1",
+       "quote": "Płk pil. Stefan Łaszkiewicz (ur. 16 listopada 1905 r. na Wołyniu - zm. 12 kwietnia 1988 r.) to postać zasłużonego lotnika i literata"
+      },
+      {
+       "id": "J1",
+       "quote": "był związany z krakowskimi Rakowicami - był pierwszym dowódcą 308. Dywizjonu Myśliwskiego Krakowskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Stefan Łaszkiewicz (ur. 16 listopada 1905 w Stadnikach, zm. 3 lutego 2002 w Ottawie) – pułkownik pilot Wojska Polskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "płk. pil. Stefana Łaszkiewicza",
+      "precision": "day",
+      "start": "2016-10-26",
+      "end": null,
+      "original_label": "Uchwała nr LV/1133/16 z dnia 2016-10-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LV/1133/16 z dnia 2016-10-26, § 1: Nadaje się następujące nazwy: 1) ul. płk. pil. Stefana Łaszkiewicza /wg PESEL ul. Pułkownika Pilota Łaszkiewicza/ położonej w Dzielnicy III Prądnik Czerwony"
+      }
+     }
+    ],
+    "flags": [
+     "conflicting_life_dates"
+    ],
+    "note": "Data śmierci sprzeczna: J podaje 12 kwietnia 1988, W1 podaje 3 lutego 2002 (Ottawa); death ustawiono na null."
+   }
+  },
+  {
+   "ref": "streets:pedzichow",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:pedzichow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ukształtowała się na terenie dawnej osady, następnie (od r. 1434) jurydyki PędZlChów (od nazwy osobowej Pędzich), stanowiącej własność wikariuszy katedralnych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej osady Pędzichów, od 1434 r. jurydyki należącej do wikariuszy katedralnych, na której terenie ukształtowała się ulica; nazwa osady wywodzi się od nazwy osobowej Pędzich. W 1785 r. ulica była znana jako Pędzichowska, a obecna forma pojawiła się po raz pierwszy w 1880 r. Końcowy odcinek, między ulicami Szlak i Helclów, do lat dwudziestych XX w. nosił nazwę ul. Polnej.",
+      "en": "The name comes from the former settlement of Pędzichów, from 1434 a jurydyka (separate jurisdiction) belonging to the cathedral vicars, on whose land the street developed; the name of the settlement derives from the personal name Pędzich. In 1785 the street was known as Pędzichowska, and the present form first appeared in 1880. The final section, between ulica Szlak and ulica Helclów, was called ul. Polna until the 1920s.",
+      "de": "Der Name stammt von der ehemaligen Siedlung Pędzichów, ab 1434 einer Jurydyka (eigener Gerichtsbezirk) im Besitz der Domvikare, auf deren Gebiet sich die Straße herausbildete; der Name der Siedlung geht auf den Personennamen Pędzich zurück. 1785 war die Straße als Pędzichowska bekannt, die heutige Form erschien erstmals 1880. Der Endabschnitt zwischen ulica Szlak und ulica Helclów hieß bis in die zwanziger Jahre des 20. Jahrhunderts ul. Polna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ukształtowała się na terenie dawnej osady, następnie (od r. 1434) jurydyki PędZlChów (od nazwy osobowej Pędzich), stanowiącej własność wikariuszy katedralnych"
+      },
+      {
+       "id": "M1",
+       "quote": "na P 1785 jest już ulicą Pędzichowskq, położoną na terenie przedmieścia Pędzichów"
+      },
+      {
+       "id": "M1",
+       "quote": "Forma obecna pojawiła się po raz pierwszy w W 1880"
+      },
+      {
+       "id": "M1",
+       "quote": "Końcowy odcinek ulicy (położony pomiędzy ul. Szlak i Helclów) nosił aż do lat dwudziestych XX w. osobną nazwę ul. Polnej (P 1887, p 1921)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "ulica Pędzichowska",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "na P 1785 jest już ulicą Pędzichowskq",
+      "ev": {
+       "id": "M1",
+       "quote": "na P 1785 jest już ulicą Pędzichowskq, położoną na terenie przedmieścia Pędzichów"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ulica Pędzichów",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "Forma obecna pojawiła się po raz pierwszy w W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Forma obecna pojawiła się po raz pierwszy w W 1880"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Skróty P i p w cytacie to źródła monografii; dane o historii ulicy pochodzą wyłącznie z hasła M."
+   }
+  }
+ ]
+}

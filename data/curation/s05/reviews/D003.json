@@ -1,0 +1,758 @@
+{
+ "batch": "D003",
+ "items": [
+  {
+   "ref": "streets:andrzeja_michalika",
+   "decision": "accepted",
+   "reason": "Akt B1 nadaje nazwę z imieniem i nazwiskiem, a dowody nie wskazują, o którego Michalika chodzi (W2 to osoba żyjąca, ur. 1955, bez daty śmierci), więc brak dat i flaga homonym_risk są właściwe."
+  },
+  {
+   "ref": "streets:andrzeja_mycielskiego",
+   "decision": "accepted",
+   "reason": "Zmiana nazwy Kosów na Andrzeja Mycielskiego zgodna z B1; akt nie wskazuje osoby, a prawnik z W2 nie jest potwierdzony, więc brak biogramu i flaga homonym_risk są właściwe."
+  },
+  {
+   "ref": "streets:andrzeja_pamuly",
+   "decision": "corrected",
+   "reason": "Poprawiono tekst: DE „Der Name stammt von Andrzej Pamuła” znaczy, że to on nadał nazwę, EN powtarzał „The name comes from the name”, a PL zawierał uwagę warsztatową o dostępnych dokumentach.",
+   "fixed": {
+    "ref": "streets:andrzeja_pamuly",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Andrzej Pamuła",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Andrzeja Pamuły /wg PESEL Rondo Pamuły/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Andrzeja Pamuły. Rondo w ciągu ulicy Myślenickiej nazwano tak uchwałą Rady Miasta Krakowa z 5 listopada 2014 r.; nie ustalono bliższych informacji o patronie.",
+      "en": "The roundabout is named after Andrzej Pamuła. It lies on ulica Myślenicka and was given this name by a resolution of the Kraków City Council of 5 November 2014; no further information about its namesake has been established.",
+      "de": "Der Kreisverkehr ist nach Andrzej Pamuła benannt. Er liegt im Verlauf der ulica Myślenicka und erhielt diesen Namen durch Beschluss des Krakauer Stadtrats vom 5. November 2014; Näheres über den Namensgeber ist nicht bekannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXXI/1977/14 z dnia 2014-11-05, § 1: Nadaje się nazwę Rondo Andrzeja Pamuły /wg PESEL Rondo Pamuły/ rondu położonemu w Dzielnicy X Swoszowice znajdującemu się w ciągu ulicy Myślenickiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Andrzeja Pamuły",
+      "precision": "day",
+      "start": "2014-11-05",
+      "end": null,
+      "original_label": "Uchwała nr CXXI/1977/14 z dnia 2014-11-05",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXXI/1977/14 z dnia 2014-11-05, § 1: Nadaje się nazwę Rondo Andrzeja Pamuły /wg PESEL Rondo Pamuły/ rondu położonemu w Dzielnicy X Swoszowice"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Stary opis (niepotwierdzony) pominięty; brak biogramu w dowodach."
+   }
+  },
+  {
+   "ref": "streets:andrzeja_potebni",
+   "decision": "corrected",
+   "reason": "Nadanie z 1951 r. zastąpiło istniejącą nazwę, więc to name_changed; w tekście brakowało motywacji nazwy Braci Dudzińskich, a daty nazw nie miały cytatów w etymology.ev; w EN poprawiono „street was founded”.",
+   "fixed": {
+    "ref": "streets:andrzeja_potebni",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Andrzej Potebnia",
+       "birth": 1838,
+       "death": 1863,
+       "wiki": "W1",
+       "role": {
+        "pl": "oficer wojsk rosyjskich, uczestnik powstania styczniowego",
+        "en": "Russian army officer, participant in the January Uprising",
+        "de": "Offizier der russischen Armee, Teilnehmer des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ANDRZEJ POTIEBNIA (1838-1863), oficer wojsk rosyjskich stacjonujących w Polsce, uczestnik powstania styczniowego"
+        },
+        {
+         "id": "W1",
+         "quote": "oficer armii rosyjskiej pochodzenia ukraińskiego, antycarski spiskowiec i uczestnik powstania styczniowego po stronie polskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ANDRZEJ POTIEBNIA (1838-1863), oficer wojsk rosyjskich stacjonujących w Polsce, uczestnik powstania styczniowego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Andrzeja Potebni (Potiebni; 1838–1863), oficera wojsk rosyjskich i uczestnika powstania styczniowego, który zginął w bitwie pod Skałą koło Krakowa. Ulica powstała w drugiej połowie XIX w. i początkowo nosiła nazwę Szkolna, od szkoły powszechnej, która się przy niej znajdowała. W 1937 r. zmieniono ją na Braci Dudzińskich, dla uczczenia dwóch poległych żołnierzy Legionów Polskich z Podgórza. Obecną nazwę ulica otrzymała w 1951 r., a w 1994 r. poprawiono jej pisownię z Potiebni na Potebni.",
+      "en": "The name refers to Andrzej Potebnia (also spelled Potiebnia; 1838–1863), a Russian army officer and participant in the January Uprising who was killed at the Battle of Skała near Kraków. The street was laid out in the second half of the 19th century and was originally called Szkolna (“School”), after the elementary school located there. In 1937 it was renamed Braci Dudzińskich (“Dudziński Brothers”) in honour of two fallen soldiers of the Polish Legions from Podgórze. It received its present name in 1951, and in 1994 the spelling was corrected from Potiebni to Potebni.",
+      "de": "Der Name bezieht sich auf Andrzej Potebnia (auch Potiebnia; 1838–1863), einen Offizier der russischen Armee und Teilnehmer des Januaraufstands, der in der Schlacht bei Skała nahe Krakau fiel. Die Straße entstand in der zweiten Hälfte des 19. Jahrhunderts und hieß zunächst Szkolna („Schulstraße“), nach der dort gelegenen Volksschule. 1937 wurde sie zu Ehren zweier gefallener Soldaten der Polnischen Legionen aus Podgórze in Braci Dudzińskich („Brüder Dudziński“) umbenannt. Ihren heutigen Namen erhielt sie 1951; 1994 wurde die Schreibweise von Potiebni zu Potebni korrigiert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ANDRZEJ POTIEBNIA (1838-1863), oficer wojsk rosyjskich stacjonujących w Polsce, uczestnik powstania styczniowego. Walczył w oddziale M. Langiewicza i zginął w bitwie pod Skałą koło Krakowa."
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała w drugiej połowie XIX w. ulica początkowo nosiła umotywowaną istl1ieniem przy niej szkoły powszechnej nazwę ul. Szkolnej"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1937 zmienioną na ul. Braci Dudzińskich (nadaną dla uczczenia pamięci dwóch bohaterów Legionów Polskich, wyszłych z warstwy robotniczej podgórskiej, poległych na polu chwały DRK 1937). W r. 1951 otrzymała nazwę obecną."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 18. „ul. Andrzeja Potiebni” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Andrzeja Potebni”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Szkolna",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "Powstała w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w drugiej połowie XIX w. ulica początkowo nosiła umotywowaną istl1ieniem przy niej szkoły powszechnej nazwę ul. Szkolnej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Braci Dudzińskich",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937 zmienioną na ul. Braci Dudzińskich",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1937 zmienioną na ul. Braci Dudzińskich (nadaną dla uczczenia pamięci dwóch bohaterów Legionów Polskich"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Andrzeja Potiebni",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 otrzymała nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 otrzymała nazwę obecną. ANDRZEJ POTIEBNIA (1838-1863)"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Andrzeja Potebni",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "Uchwała nr CXII/744/94 z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 18. „ul. Andrzeja Potiebni” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Andrzeja Potebni”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 (Andrij Potebnia) zgodny z M co do dat i Skały; pisownia w akcie zmieniona w 1994."
+   }
+  },
+  {
+   "ref": "streets:andrzeja_szewczyka",
+   "decision": "accepted",
+   "reason": "Nadanie nazwy zgodne z B1; J1 nie podaje biogramu, a artysta z W1 nie ma żadnego potwierdzenia jako patron, więc brak dat i flaga homonym_risk są właściwe."
+  },
+  {
+   "ref": "streets:andrzeja_zauchy",
+   "decision": "corrected",
+   "reason": "EN „The patron is” to kalka (patron = mecenas/klient); zdanie o numeracji podawało cel z wniosku jako stan obecny, a biogram w tekście nie miał cytatu w etymology.ev.",
+   "fixed": {
+    "ref": "streets:andrzeja_zauchy",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Andrzej Zaucha",
+       "birth": 1949,
+       "death": 1991,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski wokalista rhythm-and-bluesowy i jazzowo-popowy",
+        "en": "Polish rhythm-and-blues and jazz-pop singer",
+        "de": "polnischer Rhythm-and-Blues- und Jazzpop-Sänger"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Andrzej Zaucha (ur. 12 stycznia 1949 w Krakowie, zm. 10 października 1991 tamże) – polski wokalista rhythm-and-bluesowy i jazzowo-popowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1) ul. Andrzeja Zauchy położonej w Dzielnicy IV Prądnik Biały"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Andrzeja Zauchy (1949–1991), wokalisty rhythm-and-bluesowego i jazzowo-popowego, a także aktora i artysty kabaretowego. Nadano ją uchwałą Rady Miasta Krakowa z 27 sierpnia 2020 r. na wniosek prywatnej firmy, aby umożliwić przejrzystą numerację domów w nowo powstającej przy ulicy inwestycji.",
+      "en": "The street is named after Andrzej Zaucha (1949–1991), a rhythm-and-blues and jazz-pop singer who was also an actor and cabaret artist. The name was given by a resolution of the Kraków City Council of 27 August 2020 at the request of a private company, to allow clear house numbering in a new development being built along the street.",
+      "de": "Die Straße ist nach Andrzej Zaucha (1949–1991) benannt, einem Rhythm-and-Blues- und Jazzpop-Sänger, der auch Schauspieler und Kabarettkünstler war. Der Name wurde durch Beschluss des Krakauer Stadtrats vom 27. August 2020 auf Antrag eines privaten Unternehmens vergeben, um eine übersichtliche Hausnummerierung für ein an der Straße entstehendes Bauprojekt zu ermöglichen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/1180/20 z dnia 2020-08-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. Andrzeja Zauchy położonej w Dzielnicy IV Prądnik Biały"
+      },
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o nazwanie imieniem Andrzeja Zauchy ulicy położonej w Dzielnicy IV Prądnik Biały wystąpiła firma Sento 21 Sp. z o. o. S.K. Nadanie pozwoli zaprojektować przejrzystą numerację porządkową dla nowo powstającej inwestycji przy przedmiotowej ulicy"
+      },
+      {
+       "id": "J1",
+       "quote": "Andrzej Zaucha (ur. 12 stycznia 1949 w Krakowie, zm. 10 października 1991 tamże) – polski wokalista rhythm-and-bluesowy i jazzowo-popowy, saksofonista altowy i perkusista, a także aktor oraz artysta kabaretowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Andrzeja Zauchy",
+      "precision": "day",
+      "start": "2020-08-27",
+      "end": null,
+      "original_label": "Uchwała nr XLIV/1180/20 z dnia 2020-08-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/1180/20 z dnia 2020-08-27, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. Andrzeja Zauchy położonej w Dzielnicy IV Prądnik Biały"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:anny_jagiellonki",
+   "decision": "corrected",
+   "reason": "Tekst przeczył sam sobie (stwierdzał, że chodzi o królową, a zaraz potem, że nie wiadomo o kogo) i traktował „Jagiellonka” jako nazwisko; pominięto też „polska” przy „ostatnia monarchini”. Identyfikacja z najbardziej znaną Anną pozostaje z zastrzeżeniem i flagą.",
+   "fixed": {
+    "ref": "streets:anny_jagiellonki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Anna Jagiellonka",
+       "birth": 1523,
+       "death": 1596,
+       "wiki": "W1",
+       "role": {
+        "pl": "królowa Polski od 1575 r., ostatnia polska monarchini z dynastii Jagiellonów",
+        "en": "Queen of Poland from 1575, the last Polish monarch of the Jagiellonian dynasty",
+        "de": "Königin von Polen ab 1575, letzte polnische Monarchin aus der Dynastie der Jagiellonen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 18 października 1523 w Krakowie, zm. 9 września 1596 w Warszawie) – córka Zygmunta I Starego i Bony Sforzy, od 1575 królowa Polski"
+        },
+        {
+         "id": "W1",
+         "quote": "ostatnia polska monarchini z dynastii Jagiellonów"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Anny Jagiellonki /wg PESEL ul. Anny Jagiellonki/ - położonej w Dzielnicy XVI"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się najpewniej do Anny Jagiellonki (1523–1596), królowej Polski od 1575 r., ostatniej polskiej monarchini z dynastii Jagiellonów. Nadano ją uchwałą Rady Miasta Krakowa z 14 maja 1997 r., która nie wyjaśnia, o którą z kilku Jagiellonek o imieniu Anna chodzi.",
+      "en": "The name most likely refers to Anna Jagiellon (Polish: Anna Jagiellonka, 1523–1596), Queen of Poland from 1575 and the last Polish monarch of the Jagiellonian dynasty. It was given by a resolution of the Kraków City Council of 14 May 1997, which does not explain which of several Jagiellonian princesses named Anna is meant.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Anna Jagiellonica (polnisch Anna Jagiellonka, 1523–1596), Königin von Polen ab 1575 und letzte polnische Monarchin aus der Dynastie der Jagiellonen. Er wurde durch Beschluss des Krakauer Stadtrats vom 14. Mai 1997 vergeben, der nicht erläutert, welche der Jagiellonen-Prinzessinnen namens Anna gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Anny Jagiellonki"
+      },
+      {
+       "id": "W1",
+       "quote": "ur. 18 października 1523 w Krakowie, zm. 9 września 1596 w Warszawie) – córka Zygmunta I Starego i Bony Sforzy, od 1575 królowa Polski"
+      },
+      {
+       "id": "W1",
+       "quote": "ostatnia polska monarchini z dynastii Jagiellonów"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Anny Jagiellonki",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Anny Jagiellonki"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Wybrano najbardziej znaną osobę o tym imieniu i nazwisku (W1); W2 to strona ujednoznaczniająca, akt nie precyzuje."
+   }
+  },
+  {
+   "ref": "streets:anny_jantar",
+   "decision": "accepted",
+   "reason": "Nazwa, patronka, daty życia, wniosek Rady Dzielnicy IV i data uchwały zgodne z B1 i J1; tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:anny_szwed_sniadowskiej",
+   "decision": "corrected",
+   "reason": "EN i DE pomijały „w latach 70. i 80. XX w.” obecne w PL, a we wszystkich wersjach brakowało przynależności do SKS i „Solidarności”, choć autor ją cytował; poprawiono też „cross street from Michała Korpala Street”.",
+   "fixed": {
+    "ref": "streets:anny_szwed_sniadowskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Anna Szwed-Śniadowska",
+       "birth": 1955,
+       "death": 2002,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska działaczka opozycyjna w latach 70. i 80.",
+        "en": "Polish opposition activist in the 1970s and 1980s",
+        "de": "polnische Oppositionelle in den 1970er und 1980er Jahren"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Anna Helena Szwed-Śniadowska (ur. 3 marca 1955 w Bielsku-Białej, zm. 28 stycznia 2002 tamże) – polska działaczka opozycyjna w latach 70. i 80., członek Studenckiego Komitetu Solidarności w Krakowie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Anny Szwed-Śniadowskiej /wg PESEL ul. Szwed-Śniadowskiej/ - projektowanej w Dzielnicy X Swoszowice przecznicy z ul. Michała Korpala"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Anny Szwed-Śniadowskiej (1955–2002), działaczki opozycyjnej w latach 70. i 80. XX w., związanej ze Studenckim Komitetem Solidarności w Krakowie i krakowskimi strukturami NSZZ „Solidarność”. Ulicę, wówczas projektowaną przecznicę ul. Michała Korpala, nazwano uchwałą Rady Miasta Krakowa z 4 lipca 2007 r.",
+      "en": "The name refers to Anna Szwed-Śniadowska (1955–2002), an opposition activist in the seventies and eighties of the 20th century who belonged to the Student Solidarity Committee in Kraków and the Kraków branch of the “Solidarity” trade union. The street, then a planned side street off ulica Michała Korpala, was named by a resolution of the Kraków City Council of 4 July 2007.",
+      "de": "Der Name bezieht sich auf Anna Szwed-Śniadowska (1955–2002), eine Oppositionelle der siebziger und achtziger Jahre des 20. Jahrhunderts, die dem Studentischen Solidaritätskomitee in Krakau und den Krakauer Strukturen der Gewerkschaft „Solidarność“ angehörte. Die Straße, damals eine geplante Seitenstraße der ulica Michała Korpala, wurde durch Beschluss des Krakauer Stadtrats vom 4. Juli 2007 benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/235/07 z dnia 2007-07-04, § 1: 1. Nadaje się następujące nazwy: 1/ ul. Anny Szwed-Śniadowskiej /wg PESEL ul. Szwed-Śniadowskiej/ - projektowanej w Dzielnicy X Swoszowice przecznicy z ul. Michała Korpala"
+      },
+      {
+       "id": "W1",
+       "quote": "Anna Helena Szwed-Śniadowska (ur. 3 marca 1955 w Bielsku-Białej, zm. 28 stycznia 2002 tamże) – polska działaczka opozycyjna w latach 70. i 80., członek Studenckiego Komitetu Solidarności w Krakowie oraz krakowskich struktur NSZZ „Solidarność”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Anny Szwed-Śniadowskiej",
+      "precision": "day",
+      "start": "2007-07-04",
+      "end": null,
+      "original_label": "Uchwała nr XVIII/235/07 z dnia 2007-07-04",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVIII/235/07 z dnia 2007-07-04, § 1: 1. Nadaje się następujące nazwy: 1/ ul. Anny Szwed-Śniadowskiej /wg PESEL ul. Szwed-Śniadowskiej/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:antoniego_augustynka_wichury",
+   "decision": "accepted",
+   "reason": "Nazwa i data uchwały zgodne z B1, biogram z W1 (jedyny nosiciel tak rzadkiego nazwiska z przydomkiem) zgodny co do dat i roli; tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:antoniego_jozefa_madalinskiego",
+   "decision": "corrected",
+   "reason": "W EN i DE błędna nazwa miejscowości „Dębnik” (to dopełniacz; powinno być Dębniki); brakowało przyczyny zmiany nazwy (druga ul. Kościuszki w mieście), średniowiecznej drogi do Tyńca oraz poświadczenia dawnej nazwy na planie z 1892 r.",
+   "fixed": {
+    "ref": "streets:antoniego_jozefa_madalinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Antoni Józef Madaliński",
+       "birth": 1739,
+       "death": 1804,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał wojsk koronnych, jeden z przywódców insurekcji kościuszkowskiej",
+        "en": "general of the Crown forces, one of the leaders of the Kościuszko Uprising",
+        "de": "General der Kronarmee, einer der Anführer des Kościuszko-Aufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ANTONI JÓZEF MADALIŃSKI (1739-1804), generał wojsk koronnych, poseł na Sejm 4-letni, jeden z przywódców insurekcji kościuszkowskiej"
+        },
+        {
+         "id": "W1",
+         "quote": "Antoni Józef Madaliński herbu Larysza (ur. 1739, zm. 19 lipca 1804 w Borowem) – polski generał, dowódca kawalerii"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ANTONI JÓZEF MADALIŃSKI (1739-1804), generał wojsk koronnych, poseł na Sejm 4-letni, jeden z przywódców insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Antoniego Józefa Madalińskiego (1739–1804), generała wojsk koronnych, posła na Sejm Czteroletni i jednego z przywódców insurekcji kościuszkowskiej. W średniowieczu przebiegała tędy w przybliżeniu droga od przeprawy przez Wisłę pod Wawelem do Tyńca. Pod koniec XIX w. ulica nosiła nazwę Kościuszki; po przyłączeniu Dębnik do Krakowa musiano ją zmienić, bo po drugiej stronie Wisły istniała już ulica Kościuszki. Obecną nazwę, tematycznie powiązaną z poprzednią, nadano w 1912 r.",
+      "en": "The name refers to Antoni Józef Madaliński (1739–1804), a general of the Polish Crown army, deputy to the Four-Year Sejm and one of the leaders of the Kościuszko Uprising. In the Middle Ages the road from the Vistula crossing below Wawel to Tyniec ran roughly along this line. At the end of the 19th century the street was called Kościuszki; after Dębniki was incorporated into Kraków it had to be renamed, because there was already a ulica Kościuszki on the other side of the Vistula. The present name, thematically linked to the previous one, was given in 1912.",
+      "de": "Der Name bezieht sich auf Antoni Józef Madaliński (1739–1804), General der polnischen Kronarmee, Abgeordneter des Vierjährigen Sejms und einer der Anführer des Kościuszko-Aufstands. Im Mittelalter verlief hier ungefähr der Weg vom Weichselübergang unterhalb des Wawels nach Tyniec. Ende des 19. Jahrhunderts hieß die Straße Kościuszki; nach der Eingemeindung von Dębniki nach Krakau musste sie umbenannt werden, da es auf der anderen Weichselseite bereits eine ulica Kościuszki gab. Der heutige Name, der thematisch an den früheren anknüpft, wurde 1912 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu tędy w przybliżeniu przebiegała droga od przeprawy przez Wisłę pod Wawelem do Tynca. Jako ulica istniała na pewno pod koniec XIX w. (P 1892) i nosiła nazwę ul. T. Kościuszki."
+      },
+      {
+       "id": "M1",
+       "quote": "Po przyłączeniu Dębnik do Krakowa musiano ulicę przemianować - na terenie miasta, po drugiej stronie Wisły, istniała już ul. Kościuszki. Obecną nazwę (łączącą się tematycznie z poprzednią) nadano jej w r. 1912 (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "ANTONI JÓZEF MADALIŃSKI (1739-1804), generał wojsk koronnych, poseł na Sejm 4-letni, jeden z przywódców insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "T. Kościuszki",
+      "precision": "year",
+      "start": 1892,
+      "end": null,
+      "original_label": "pod koniec XIX w. (P 1892)",
+      "ev": {
+       "id": "M1",
+       "quote": "Jako ulica istniała na pewno pod koniec XIX w. (P 1892) i nosiła nazwę ul. T. Kościuszki"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Antoniego Józefa Madalińskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "nadano jej w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę (łączącą się tematycznie z poprzednią) nadano jej w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:antoniego_matecznego",
+   "decision": "accepted",
+   "reason": "Akt B1 dotyczy tego ronda i podaje pełną nazwę, biogram z W1 zgodny co do dat i roli; W2 potwierdza tożsamość obiektu, a tłumaczenia są wierne."
+  },
+  {
+   "ref": "streets:antoniego_odynca",
+   "decision": "corrected",
+   "reason": "Pominięto jedyny podany w haśle związek patrona z Krakowem (pobyty w latach 70. i 80. XIX w.), a w EN i DE został niezręczny inicjał „A. Mickiewicz”; tekst nie miał też cytatu z biogramem.",
+   "fixed": {
+    "ref": "streets:antoniego_odynca",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Antoni Edward Odyniec",
+       "birth": 1804,
+       "death": 1885,
+       "wiki": "W1",
+       "role": {
+        "pl": "poeta, tłumacz, członek Towarzystwa Filaretów",
+        "en": "poet and translator, member of the Filaret Society",
+        "de": "Dichter und Übersetzer, Mitglied der Gesellschaft der Filareten"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ANTONI EDWARD ODYNIEC (1804-1885), poeta, tłumacz, członek Towarzystwa Filaretów i przyjaciel A. Mickiewicza"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ANTONI EDWARD ODYNIEC (1804-1885), poeta, tłumacz, członek Towarzystwa Filaretów i przyjaciel A. Mickiewicza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Antoniego Edwarda Odyńca (1804–1885), poety i tłumacza, członka Towarzystwa Filaretów i przyjaciela Adama Mickiewicza. W latach siedemdziesiątych i osiemdziesiątych XIX w., podróżując po kraju, przebywał on również w Krakowie. Ulica powstała i otrzymała nazwę w 1965 r.",
+      "en": "The name refers to Antoni Edward Odyniec (1804–1885), a poet and translator, member of the Filaret Society and friend of Adam Mickiewicz. In the seventies and eighties of the 19th century, while travelling around the country, he also stayed in Kraków. The street was built and named in 1965.",
+      "de": "Der Name bezieht sich auf Antoni Edward Odyniec (1804–1885), einen Dichter und Übersetzer, Mitglied der Gesellschaft der Filareten und Freund von Adam Mickiewicz. In den siebziger und achtziger Jahren des 19. Jahrhunderts hielt er sich auf Reisen durch das Land auch in Krakau auf. Die Straße wurde 1965 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w r. 1965 (W 1966)"
+      },
+      {
+       "id": "M1",
+       "quote": "ANTONI EDWARD ODYNIEC (1804-1885), poeta, tłumacz, członek Towarzystwa Filaretów i przyjaciel A. Mickiewicza."
+      },
+      {
+       "id": "M1",
+       "quote": "w czasie podróży po kraju przebywał również w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Antoniego Odyńca",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "Ulica powstała i nazwę otrzymała w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w r. 1965 (W 1966)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Antoniego Odyńca",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "Ulica powstała i nazwę otrzymała w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w r. 1965 (W 1966)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:antoniego_pajdaka",
+   "decision": "corrected",
+   "reason": "DE „unabhängigkeitsorientierter Aktivist” to sztuczna kalka; pominięto też najważniejszy fakt z biogramu – współzałożenie Komitetu Obrony Robotników.",
+   "fixed": {
+    "ref": "streets:antoniego_pajdaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Antoni Pajdak",
+       "birth": 1894,
+       "death": 1988,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski adwokat, działacz socjalistyczny i niepodległościowy, współzałożyciel Komitetu Obrony Robotników",
+        "en": "Polish lawyer, socialist and independence activist, co-founder of the Workers’ Defence Committee (KOR)",
+        "de": "polnischer Rechtsanwalt, Aktivist der sozialistischen und der Unabhängigkeitsbewegung, Mitbegründer des Komitees zur Verteidigung der Arbeiter (KOR)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Antoni Pajdak ps. „Traugutt”, „Okrzejski” (ur. 7 grudnia 1894 w Biskupicach, zm. 20 marca 1988 w Warszawie) – polski adwokat, działacz socjalistyczny i niepodległościowy"
+        },
+        {
+         "id": "W1",
+         "quote": "polski adwokat, działacz socjalistyczny i niepodległościowy, minister, członek Krajowej Rady Ministrów, współzałożyciel Komitetu Obrony Robotników i Komitetu Samoobrony Społecznej „KOR”"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "12/ ul. Antoniego Pajdaka - położonej w Dzielnicy X, przecznicy z ul. Drużbackiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Antoniego Pajdaka (1894–1988), polskiego adwokata, działacza socjalistycznego i niepodległościowego, współzałożyciela Komitetu Obrony Robotników. Ulicę nazwano uchwałą Rady Miasta Krakowa z 24 maja 1995 r.",
+      "en": "The name refers to Antoni Pajdak (1894–1988), a Polish lawyer, socialist and independence activist, and co-founder of the Workers’ Defence Committee (KOR). The street was named by a resolution of the Kraków City Council of 24 May 1995.",
+      "de": "Der Name bezieht sich auf Antoni Pajdak (1894–1988), einen polnischen Rechtsanwalt, Aktivisten der sozialistischen und der Unabhängigkeitsbewegung und Mitbegründer des Komitees zur Verteidigung der Arbeiter (KOR). Die Straße wurde durch Beschluss des Krakauer Stadtrats vom 24. Mai 1995 benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Antoniego Pajdaka"
+      },
+      {
+       "id": "W1",
+       "quote": "polski adwokat, działacz socjalistyczny i niepodległościowy, minister, członek Krajowej Rady Ministrów, współzałożyciel Komitetu Obrony Robotników i Komitetu Samoobrony Społecznej „KOR”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Antoniego Pajdaka",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "Uchwała nr XXI/213/95 z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Antoniego Pajdaka - położonej w Dzielnicy X"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:anusi",
+   "decision": "corrected",
+   "reason": "Etymologia błędnie uznana za nieustaloną: nazwa jest oczywistą formą imienia Anusia (zdrobnienie od Anna), więc etymology = name_only; patronat pozostaje unknown, bo akt nie wskazuje, czy chodzi o postać z Trylogii.",
+   "fixed": {
+    "ref": "streets:anusi",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od żeńskiego imienia Anusia, zdrobnienia imienia Anna; nie ustalono, do kogo się odnosi. Ulicy, dotąd bezimiennej, nadano ją uchwałą Rady Miasta Krakowa z 16 lipca 1997 r.",
+      "en": "The name comes from the female given name Anusia, a diminutive of Anna; it has not been established to whom it refers. It was given to the previously unnamed street by a resolution of the Kraków City Council of 16 July 1997.",
+      "de": "Der Name ist vom weiblichen Vornamen Anusia abgeleitet, einer Koseform von Anna; auf wen er sich bezieht, ist nicht geklärt. Er wurde der bis dahin namenlosen Straße durch Beschluss des Krakauer Stadtrats vom 16. Juli 1997 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Anusi /wg Pesel ul. Anusi/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Anusi",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Anusi /wg Pesel ul. Anusi/"
+      }
+     }
+    ],
+    "flags": [
+     "fictional_candidate_unverified"
+    ],
+    "note": "Forma Anusi (dopełniacz od Anusia) mogłaby odnosić się do postaci z Trylogii (W1), ale akt ani inny dowód tego nie wskazują; patronat nieustalony."
+   }
+  }
+ ]
+}

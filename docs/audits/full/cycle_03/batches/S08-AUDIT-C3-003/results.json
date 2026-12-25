@@ -1,0 +1,488 @@
+{
+ "batch": "S08-AUDIT-C3-003",
+ "objects": [
+  {
+   "ref": "streets:juliana_dunajewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozbieżność roku urodzenia 1821 (W1) / 1822 (M1) jest teraz w opisie PL, EN i DE; Wallgasse 1807, Podwale 1881, zmiany 1907 i 1951 oraz przywrócenie 1990 zgodne z M1 i B1."
+  },
+  {
+   "ref": "streets:jozefa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne M1: Textorum 1385, Żydowska, nocleg cesarza w 1773 r. i lata 1741–1790 zgodne; na oś dodano wpis 1851–1880, ale nagłówek nadal datuje nazwę ulicy według samej zachodniej części.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Przyczyna poprzedniego ustalenia usunięta tylko w połowie: nagłówek nadal brzmi „Nazwa z lat 1851–1880”, choć ten okres dotyczy wyłącznie zachodniej części, a cała ulica dostała nazwę dokładnie w 1881 r. Dodany na osi wpis „1851–1880 · Zmiana nazwy – Józefa” też nie mówi o części ulicy, więc oś pokazuje dwie kolejne zmiany na tę samą nazwę („Józefa”, potem w 1881 r. znów „Józefa”).",
+     "evidence": "M1: „W drugiej połowie XIX w. (W 1880) zachodnią część ulicy nazwano ul. Józefa”; „W r. 1881 Rada Miejska postanowiła […] przemianować na ul. Józefa całą ulicę”",
+     "fix": "Nagłówek PL: „Nazwa z 1881 r.” EN: “Named in 1881” DE: „Name von 1881“. Na osi: usunąć wpis 1851–1880 albo nadać mu etykietę PL „Józefa (zachodnia część)”, EN “Józefa (western part)”, DE „Józefa (westlicher Teil)“; wpis z 1881 r. i opis bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_friedleina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata dwudzieste, nieoficjalna Ojcowska (1925), nazwa z 1926 r., prezydentura 1893–1904; powstanie 1920–1925 przycięte do pierwszego zapisu, daty 1831–1917 i zawód wydawcy zgodne z W1."
+  },
+  {
+   "ref": "streets:jozefa_grzesiaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 pkt 1 (przecznica Spacerowej, 8.05.2019) i J1 (11.11.1900–18.09.1975, „Czarna Trzynastka” z 1918 r.) zgodne z opisem; służba w AK pochodzi z W1, wymienionego w źródłach."
+  },
+  {
+   "ref": "streets:jozefa_kaluzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie na początku lat 70., nazwa z 1977 r., sąsiedztwo stadionu Cracovii; powstanie 1970–1977 kończy się na pewnym roku nadania, a role i lata 1896–1944 zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:jozefa_korzeniowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 wskazuje pisarza 1797–1863, nie Conrada z ujednoznacznienia W1; Emaus Boczna i zmiana ok. 1951 r. zgodne w opisie, nagłówku i na osi, a „pod koniec lat dwudziestych” oddano dekadą."
+  },
+  {
+   "ref": "streets:jozefa_sarego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Łąka św. Sebastiana, Zielona (zapis 1878, zatwierdzenie 1882), obecna nazwa z 1932 r.; powstanie 1870–1878 przycięte do pierwszego zapisu, wiceprezydentura i lata 1850–1929 zgodne."
+  },
+  {
+   "ref": "streets:jozefitow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1926 r. od zakładu dla osieroconych chłopców założonego w 1849 r. przez P. Michałowskiego, zakonnicy w l. 1857–1867; wywiedziona od instytucji, nie od fundatora, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:kadecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podpis „Upamiętnienie zbiorowe” zniknął, więc panel nie twierdzi już nic ponad brzmienie nazwy; B1 z 20.03.1996 potwierdza zmianę z „Kazimierza Wielkiego boczna”."
+  },
+  {
+   "ref": "streets:kadrowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wpis z 1932 r. ma już typ „Zmiana nazwy”; 6 Sierpnia (ok. 1931), Biblioteczna (1952) i przywrócenie 14.06.1991 zgodne z M1 i B1, podobnie wymarsz z Oleandrów w 1914 r."
+  },
+  {
+   "ref": "streets:karasiowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 30.06.2004 nadaje nazwę przecznicy Rzepakowej bez słowa o pochodzeniu; „Pochodzenie nieustalone” i kategoria „Inne” są uczciwe."
+  },
+  {
+   "ref": "streets:karola_knausa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.04.2023, przecznica Homolacsa, Swoszowice) i J1 (Bank Nazw, numeracja budynków, architekt i budowniczy 1846–1904) zgodne z opisem PL, EN i DE."
+  },
+  {
+   "ref": "streets:karola_szymanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1937 r., wytyczenie około połowy lat 30., „Król Roger” i „Harnasie”; zakres 1930–1937 kończy się na roku nadania, lata 1882–1937 zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:kijowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zakres powstania poprawiono na 1950–1959; al. Inwalidów (zapis 1961), zmiana w 1980 r. i „prawdopodobnie” przy kontaktach z Kijowem zgodne z M1 w trzech językach."
+  },
+  {
+   "ref": "streets:klinowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (27.08.2026, skrzyżowanie Zawiłej i Borkowskiej) i J1: osiedle Kliny, wzmianka z 1848 r., wskazanie granicy dzielnicy i kierunku jazdy oddane wiernie we wszystkich wersjach."
+  },
+  {
+   "ref": "streets:kluczborska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Typ wpisu „ok. 1952” to już zmiana nazwy, a Rusznikarska Boczna jest na osi; opis zgodny z M1, lecz nowe zakresy sięgają 1959 r., czyli poza zapis nazwy Kluczborska z 1956 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1950–1959 · Poświadczenie nazwy: Rusznikarska Boczna” i „1950–1959 · Powstanie obiektu”, a pod nimi „ok. 1952 · Zmiana nazwy: Kluczborska”. Źródło mówi o początku dekady i „krótkim czasie”, a nazwa Kluczborska jest na pewno zapisana w 1956 r., więc zakres do 1959 r. dopuszcza dawną nazwę i powstanie ulicy już po zapisie nazwy dzisiejszej. Przyjęta reguła każe kończyć dekadę najpóźniej na pewnym roku nadania lub zapisu nazwy (w poprzednim cyklu powstanie miało 1950–1954).",
+     "evidence": "M1: „wytyczono na początku lat pięćdziesiątych XX w. i przez krotki czas nazywano ul. Rusznikarską Boczną. Obecną nazwę […] otrzymała około r. 1952 (W 1956).”",
+     "fix": "Oba zakresy skończyć na 1956 r.: PL „1950–1956 · Powstanie obiektu” i „1950–1956 · Poświadczenie nazwy: Rusznikarska Boczna”; EN i DE te same lata przy standardowych etykietach. Wpis „ok. 1952 · Zmiana nazwy”, nagłówek i opis bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:komandosow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek i oba wpisy na osi mają już 1950–1959 zamiast 1955–1959; formacja z II wojny w Wielkiej Brytanii i polskie oddziały z 1942 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:koszutki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje dzielnicę Katowic i słusznie nie posłużył za wyjaśnienie; panel nie podaje pochodzenia, daty ani źródeł, a kategoria to „Inne”."
+  },
+  {
+   "ref": "streets:kotlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: 100-lecie fabryki L. Zieleniewskiego, warsztat przy św. Marka, droga rokadowa 1880–1890, nazwa z 1937 r. zgodne; „początek lat trzydziestych” jako 1930–1937 mieści się w przyjętej regule, choć otwarcie ulicy zapisano już w 1931 r."
+  },
+  {
+   "ref": "streets:krzysztofa_kozlowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta ma już 1931 – 2013 bez „ok.”, zgodnie z J1 (18.08.1931–26.03.2013); nadanie rondu 26.02.2020 potwierdza B1, a „pierwszego szefa” UOP J1."
+  },
+  {
+   "ref": "streets:krzywy_zaulek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: powstanie i nazwa pod koniec lat 50., motyw położenia i kształtu; nagłówek i oś zgodnie podają 1950–1959, a hasło M2 „Zaułek” z Podgórza słusznie pominięto."
+  },
+  {
+   "ref": "streets:krolowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 (przecznica Winnickiej) dowodzi tylko nadania nazwy; brak wyjaśnienia pochodzenia pokazano jako niewiadomą w trzech językach."
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_blachnickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: wspólna z osiedlem nazwa 15 Grudnia do 14.06.1991 r., kongres PPR i PPS w 1948 r.; „pod koniec lat czterdziestych” oddano dekadą 1940–1949, biogram 1921–1987 zgodny z M1 i W1."
+  },
+  {
+   "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Niepewny rok urodzenia (ok. 1665–1667 w J1 i W1) pokazany jako przybliżony na karcie i w pełnym zakresie w opisie; B1 z 6.03.2024 i wniosek Rady Dzielnicy IV zgodne."
+  },
+  {
+   "ref": "streets:ksiedza_jana_korzonkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (7.05.2025, przecznica Ptaszyckiego) i J1 (wniosek właścicieli, droga wewnętrzna, lata 1877–1932) zgodne; kanonik i tłumacz potwierdzeni w W1."
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_siemaszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: zakład opiekuńczy dla chłopców, nazwa z 1928 r., misjonarz i opiekun sierot 1847–1904; powstanie 1920–1928 kończy się na roku nadania, sprzecznego miejsca śmierci panel nie podaje."
+  },
+  {
+   "ref": "streets:ksiedza_stefana_pawlickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: Zielna Boczna do 1951 r., P. Findera, od 14.06.1991 r. Pawlickiego; „w końcu lat trzydziestych” oddano dekadą, profesura i rektorat UJ (1839–1916) zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_gurgacza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 z korektą N1: Wiślisko Boczna (1947), Armii Ludowej (1951), zmiana w 1991 r. z B1; oś oddaje drugą połowę lat 40. dekadą do zapisu z 1947 r., a dokładne określenie i zastrzeżenia są w opisie."
+  },
+  {
+   "ref": "streets:kurniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Oś i nagłówek mają teraz ten sam zakres 1851–1880, zgodny z zapisem nazwy z 1880 r.; Droga do Strzelnicy Wielkiej (1744), Mogilska (1807) i skrócenie po budowie dworca zgodne z M1."
+  },
+  {
+   "ref": "streets:lanckoronska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata dwudzieste, nazwa z 1927 r. od Lanckorony, nie kierunkowa; powstanie 1920–1927 przycięte do roku nadania, wszystkie fakty także w EN i DE."
+  },
+  {
+   "ref": "streets:lekarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Prądnicka Boczna III do 1951 r., wzór nazw odzawodowych i sąsiedztwo szpitala Narutowicza oddane wiernie; „pod koniec lat trzydziestych” na osi jako dekada."
+  },
+  {
+   "ref": "streets:leona_henryka_sternbacha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 pkt 6 (przecznica Podole, 8.05.2019) i J1 (wniosek Selvity, chemik i farmaceuta 1908–2005) zgodne; filolog Leon Sternbach z W1 słusznie nie został pomylony z patronem."
+  },
+  {
+   "ref": "streets:leona_misiolka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nieoficjalna Prywatna, II Osiedle Oficerskie (1936), nazwa z 1957 r.; drukarz i działacz PPS 1860–1926 zgodny z M1 i W1, koniec lat 20. na osi jako dekada."
+  },
+  {
+   "ref": "streets:leona_wyczolkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nieoficjalne Wysypisko z zachowanym „zapewne”, nazwa z 1932 r.; powstanie 1930–1932 nie wykracza już poza rok nadania, lata 1852–1936 zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:leopolda_staffa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1959 r. i wytyczenie w drugiej połowie lat 50. (dokładnie w opisie, na osi dekada); poeta i tłumacz 1878–1957 zgodny z M1 i W1, EN i DE wierne."
+  },
+  {
+   "ref": "streets:leszczynowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Piastowska Boczna (1947), nazwa ok. 1952 r., „prawdopodobnie” przy Sikorniku i zaroślach leszczyny zachowane w PL, EN i DE; nagłówek dotyczy obecnej nazwy."
+  },
+  {
+   "ref": "streets:lotnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 podaje sąsiedztwo ówczesnego lotniska i wytyczenie pod koniec lat 30., bez roku nadania; „Data nadania nieustalona” jest poprawna, a planu z 1947 r. nie wzięto za datę nazwy."
+  },
+  {
+   "ref": "streets:lubicz",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: jurydyka do 1801 r., przywilej z 1670 r., Wesoła (1744), Lubicz (1807, 1836) i nagłówek 1807 zgodne; niewłaściwy jest zakres oficjalnego używania nazwy na osi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1851–1900 · Poświadczenie nazwy: Lubicz” dla nazwy używanej już oficjalnie, choć źródło dokumentuje to zapisami z 1880 i 1881 r. Zakres nie jest przycięty do pierwszego zapisu, jak każe przyjęta reguła i jak zrobiono w tej samej partii przy ul. Kurniki (ten sam dowód „W 1880, DRK 1881”, na osi 1851–1880); zachodzi też na późniejszy wpis 1897–1898.",
+     "evidence": "M1: „W drugiej połowie XIX w. nazwę ul. Lubicz nosiła już oficjalnie (W 1880, DRK 1881).”",
+     "fix": "Zakres wpisu na osi: PL „1851–1880 · Poświadczenie nazwy: Lubicz”; EN i DE te same lata przy standardowej etykiecie. Nagłówek i opis bez zmian."
+    }
+   ]
+  }
+ ]
+}

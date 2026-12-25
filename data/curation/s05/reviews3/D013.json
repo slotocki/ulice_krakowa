@@ -1,0 +1,297 @@
+{
+ "batch": "D013",
+ "items": [
+  {
+   "ref": "streets:dobrego_pasterza",
+   "reason": "Dowody nie łączą nazwy z kościołem, więc patronat pośredni był domysłem; zmieniono kind na none.",
+   "fixed": {
+    "ref": "streets:dobrego_pasterza",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Dobrego Pasterza – określenia Jezusa Chrystusa w tradycji chrześcijańskiej.",
+      "en": "The name refers to the Good Shepherd, a title of Jesus Christ in Christian tradition.",
+      "de": "Der Name bezieht sich auf den Guten Hirten, eine Bezeichnung für Jesus Christus in der christlichen Tradition."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Good Shepherd",
+     "de": "Guter Hirte"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Dobrego Pasterza",
+      "precision": "day",
+      "start": "1999-03-17",
+      "end": null,
+      "original_label": "1999-03-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/103/99 z dnia 1999-03-17, § 2: Wprowadza się korektę przebiegu niżej wymienionych ulic, ustalając ciąg komunikacyjny: 2/ ul. Dobrego Pasterza"
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_act",
+     "religious_title"
+    ],
+    "note": "Dowody nie zawierają aktu nadania nazwy (B1 dotyczy tylko przebiegu); związku nazwy z kościołem z W1 dowody nie potwierdzają."
+   }
+  },
+  {
+   "ref": "streets:doktora_tadeusza_kudlinskiego",
+   "reason": "Akt podaje imię i nazwisko, a dowody nie wskazują innej osoby tak nazwanej, więc flaga homonym_risk była nieuzasadniona.",
+   "fixed": {
+    "ref": "streets:doktora_tadeusza_kudlinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Kudliński",
+       "birth": 1898,
+       "death": 1990,
+       "wiki": "W1",
+       "role": {
+        "pl": "krytyk teatralny i prozaik związany z Krakowem",
+        "en": "theatre critic and prose writer associated with Kraków",
+        "de": "mit Krakau verbundener Theaterkritiker und Prosaschriftsteller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dr. Tadeusza Kudlińskiego (1898–1990), krytyka teatralnego i prozaika związanego z Krakowem. Nadano ją w 1995 r. uchwałą Rady Miasta ulicy dotąd bezimiennej, łączącej ul. Piastowską z ul. Słonecznikową.",
+      "en": "The name refers to Dr Tadeusz Kudliński (1898–1990), a theatre critic and prose writer associated with Kraków. It was given in 1995 by a resolution of the City Council to a previously unnamed street linking Piastowska Street with Słonecznikowa Street.",
+      "de": "Der Name bezieht sich auf Dr. Tadeusz Kudliński (1898–1990), einen mit Krakau verbundenen Theaterkritiker und Prosaschriftsteller. Er wurde 1995 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße gegeben, die die Piastowska-Straße mit der Słonecznikowa-Straße verbindet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII, łączącej ul. Piastowską z ul. Słonecznikową."
+      },
+      {
+       "id": "W1",
+       "quote": "Tadeusz Kudliński (ur. 10 listopada 1898 w Krakowie, zm. 8 października 1990 tamże) – polski krytyk teatralny i prozaik związany z Krakowem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Doktora Tadeusza Kudlińskiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3. Ulica dr. Tadeusza Kudlińskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje imię i nazwisko bez biogramu; W1 nie wspomina o tytule „dr”. Dowody nie wskazują innej osoby o tym imieniu i nazwisku, dlatego bez flagi homonym_risk."
+   }
+  },
+  {
+   "ref": "streets:dominikanski",
+   "reason": "Rok 1434 dotyczy dawnej nazwy Szeroka; obecną nadano w latach 70. XIX w. Poprawiono nagłówek i zapis dekady w EN i DE.",
+   "fixed": {
+    "ref": "streets:dominikanski",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do dominikanów, którzy w 1223 r. objęli stojący przy placu kościół Świętej Trójcy. Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej; w źródłach pojawiła się ona w XV w., początkowo w formie łacińskiej (1434) i niemieckiej (1435), a w polskiej od XVI w. Na obecną zmieniono ją w latach siedemdziesiątych XIX w.",
+      "en": "The name refers to the Dominicans, who took over the Holy Trinity Church beside the square in 1223. Until the 19th century the square was called Szeroka (“Broad”), a name prompted by its shape; it appeared in the sources in the 15th century, first in Latin (1434) and German (1435) forms, and in Polish from the 16th century. It was changed to the present name in the 1870s.",
+      "de": "Der Name bezieht sich auf die Dominikaner, die 1223 die Dreifaltigkeitskirche am Platz übernahmen. Bis ins 19. Jahrhundert trug der Platz wegen seiner Form den Namen Szeroka („Breite“); dieser erscheint in den Quellen im 15. Jahrhundert, zunächst in lateinischer (1434) und deutscher (1435) Form, auf Polnisch ab dem 16. Jahrhundert. In den 1870er-Jahren wurde er durch den heutigen ersetzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przed zbudowanym przypuszczalnie w drugiej połowie XII w. kościołem Św. Trójcy (dominikanie objęli go w posiadanie dopiero w r. 1223)"
+      },
+      {
+       "id": "M1",
+       "quote": "Aż do XIX w. plac nosił umotywowaną kształtem nazwę ul. Szerokiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      },
+      {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dominican",
+     "de": "Dominikaner"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea Lata",
+      "precision": "year",
+      "start": 1434,
+      "end": null,
+      "original_label": "In platea Lata 1434",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Breitengasse",
+      "precision": "year",
+      "start": 1435,
+      "end": null,
+      "original_label": "der Breitengassen 1435",
+      "ev": {
+       "id": "M1",
+       "quote": "Wspomniana nazwa pojawiła się w źródłach w XV w., początkowo oczywiście w postaci łacińskiej (In platea Lata 1434 PtCr 307) i niemieckiej (Or der Breitengassen 1435 KmK II, 314)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1570,
+      "end": null,
+      "original_label": "1570",
+      "ev": {
+       "id": "M1",
+       "quote": "Polskie formy nazwy notowane są od XVI w.: Syrokq ulicę 1570 LdK 70, Platea dicta Szeroka 1599 WRadz 38"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Dominikański",
+      "precision": "range",
+      "start": 1870,
+      "end": 1879,
+      "original_label": "w latach siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)."
+      }
+     }
+    ],
+    "flags": [
+     "origin_inferred"
+    ],
+    "note": "Związek z dominikanami wnioskowany z M1 (kościół Św. Trójcy); Wikipedia nie użyta do etymologii."
+   }
+  },
+  {
+   "ref": "streets:dojazdowa",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:dojazdowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "umotywowana charakterem ulicy, łączącej ul. Kościuszki z wybrzeżem Wisły i będącej dojazdem do istniejącego tam jeszcze w latach pięćdziesiątych portu rzecznego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1912 r. bezimiennej dotąd uliczce. Rada Miejska odrzuciła wtedy proponowaną formę rzeczownikową, a przyjęła przymiotnikową „Dojazdowa”; w okresie międzywojennym spotykano też formę „Dojazd”. Nazwę uzasadnia charakter ulicy, która łączyła ul. Kościuszki z wybrzeżem Wisły i była dojazdem do portu rzecznego, istniejącego tam jeszcze w latach pięćdziesiątych XX w.",
+      "en": "The name was given in 1912 to a previously unnamed little street. The City Council rejected the proposed noun form and adopted the adjectival form “Dojazdowa”; in the interwar period the form “Dojazd” was also in use. The name reflects the character of the street, which linked Kościuszki Street with the Vistula bank and served as the access road to a river port that still existed there in the 1950s.",
+      "de": "Der Name wurde 1912 einer bis dahin namenlosen kleinen Straße gegeben. Der Stadtrat lehnte damals die vorgeschlagene substantivische Form ab und nahm die adjektivische Form „Dojazdowa“ an; in der Zwischenkriegszeit kam auch die Form „Dojazd“ vor. Der Name erklärt sich aus dem Charakter der Straße, die die Kościuszki-Straße mit dem Weichselufer verband und als Zufahrt zu einem Flusshafen diente, der dort noch in den Fünfzigerjahren des 20. Jahrhunderts bestand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana bezimiennej dotąd uliczce w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Występujące w okresie międzywojennym wahania co do postaci nazwy (ul. Dojazdowa obok ul. Dojazd, por. P 1924, P 1936)"
+      },
+      {
+       "id": "M1",
+       "quote": "uwidoczniły się już w uchwale Rady Miejskiej z r. 1912, kiedy to odrzucono proponowaną nazwę w formie rzeczownikowej, a zaakceptowano obecnie obowiązującą formę przymiotnikową"
+      },
+      {
+       "id": "M1",
+       "quote": "umotywowana charakterem ulicy, łączącej ul. Kościuszki z wybrzeżem Wisły i będącej dojazdem do istniejącego tam jeszcze w latach pięćdziesiątych portu rzecznego."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Access",
+     "de": "Zufahrt"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Dojazdowa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa nadana bezimiennej dotąd uliczce w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "interwar_form_variants"
+    ],
+    "note": "Formy „Dojazd” z okresu międzywojennego (P 1924, P 1936) nie traktowano jako odrębnej nazwy."
+   }
+  }
+ ]
+}

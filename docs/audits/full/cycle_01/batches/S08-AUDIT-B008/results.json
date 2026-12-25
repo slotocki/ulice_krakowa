@@ -1,0 +1,729 @@
+{
+ "batch": "S08-AUDIT-B008",
+ "objects": [
+  {
+   "ref": "streets:czyzykow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie „czyżyk” porównano z W1 (mały ptak z rodziny łuszczakowatych); „Siskins”/„Zeisige” i opis EN/DE zgodne."
+  },
+  {
+   "ref": "streets:czyzynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 (Czyżyńska → Na Załęczu) to tylko odsyłacz do innej ulicy, słusznie nieużyty; samo wywiedzenie od Czyżyn wynika z brzmienia."
+  },
+  {
+   "ref": "streets:czyzynskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Rondo z B1 (zbieg Bieńczyckiej, al. Pokoju i al. Jana Pawła II, 2005) i W1 to ten sam obiekt; data i relacja aktu zgodne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LXXIV/730/05 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+     "evidence": "B1: „Nadaje się następujące nazwy: 2/ rondo Czyżyńskie”",
+     "fix": "PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“; opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu – wystarczy je utrzymać)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:czyzowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: wieś Czyżowa, rzeczka Czyżowa (młynówka Wilgi) i nadanie nazwy na początku XX w.; tekst zgodny, oś czasu gubi „początek”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś czasu pokazuje „XX w. · Powstanie obiektu” i „XX w. · Nadanie nazwy”, a nagłówek „Data nadania nieustalona”, choć źródło i tekst panelu mówią „na początku XX w.”.",
+     "evidence": "M1: „Ulica w tym miejscu powstała na początku XX w.; wtedy też nadano jej nazwę.”",
+     "fix": "Oba zdarzenia wyświetlać jako: PL „początek XX w.” / EN “early 20th century” / DE „Anfang des 20. Jahrhunderts“ (zamiast całego wieku 1901–2000)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dajwor",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano dzierżawę 1640, wytyczenie po 1845, pojawienie się nazwy (W 1880, DRK 1881) i oznaczenie Wałowa (P 1885); tekst zgodny, nagłówek nie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu „Nazwa poświadczona w 1885 r.” jest błędny: rok 1885 dotyczy innej nazwy – Wałowa, a nazwa Dajwór jest na planach już w 1880 r.; przeczy temu też własna oś czasu („1880–1889 · Dajwór”).",
+     "evidence": "M1: „nazwa jej pojawiła się na planach w latach osiemdziesiątych (W 1880, DRK 1881). Czasem (P 1885) oznaczano ją jako ul. Wałową”",
+     "fix": "Nagłówek: PL „Nazwa poświadczona w 1880 r.” / EN “Name attested in 1880” / DE „Name 1880 belegt“ (albo „w latach 80. XIX w.”). W release_projection.py earliest_attestation_year liczyć tylko ze zdarzeń, których label odpowiada obecnej nazwie (funkcja same()), z uwzględnieniem zakresów."
+    }
+   ]
+  },
+  {
+   "ref": "streets:daleka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2003 r. tylko ustala przebieg ciągu ul. Dalekiej w Dz. VII i tak jest pokazany („wspomina nazwę”); odczytanie przymiotnika poprawne."
+  },
+  {
+   "ref": "streets:daliowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, Dz. XI, przy ul. Por. Halszki) zgodny z położeniem i datą; dalia jako kwiat zgodna z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LVI/531/96 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 6/ ul. Daliowa”",
+     "fix": "PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“; opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu – wystarczy je utrzymać)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:danalowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak jakichkolwiek dowodów w pakiecie i w N008.json; „Pochodzenie nieustalone” jest uczciwe, ale nadany temat nie ma podstawy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel podaje temat nazwy „Miejsce w Krakowie”, a jednocześnie „Pochodzenie nieustalone”; pochodzenie od krakowskiego miejsca nie ma żadnego dowodu.",
+     "evidence": "Pakiet: „DOWODY: (brak)”; nota: „pochodzenia nazwy nie da się uczciwie odczytać”",
+     "fix": "Kategoria: PL „Inne” / EN “Other” / DE wg istniejącej etykiety cat_other (category „other” zamiast „local_place”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:daniela_chodowieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano lata trzydzieste, 1937 (Wyrwy-Furgalskiego), 1952 oraz daty 1726–1801 (także W1); wszystkie wersje językowe zgodne."
+  },
+  {
+   "ref": "streets:danusi_jurandowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bohaterka „Krzyżaków” Sienkiewicza zgodna z W1; oznaczona jako postać fikcyjna, tytuły EN/DE powieści poprawne."
+  },
+  {
+   "ref": "streets:dekarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Definicję dekarza (pokrywanie i naprawa dachów) porównano z W1; Roofers/Dachdecker poprawne."
+  },
+  {
+   "ref": "streets:deotymy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pseudonim Deotyma, Jadwiga Łuszczewska, 1834–1908, poetka i powieściopisarka – zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:dereniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dereń jako rodzaj krzewów zgodny z W1; Dogwood/Hartriegel to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:deszczowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo słownikowe odczytanie przymiotnika, bez twierdzeń o motywacji; Rainy/Regnerisch poprawne."
+  },
+  {
+   "ref": "streets:dezyderego_szymkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Botanika i pełne daty życia porównano z W1; tekst ma 1885–1948, karta patrona „ok. 1885”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „ok. 1885 – 1948”, choć źródło zna dokładną datę urodzenia, a tekst poniżej pisze „1885–1948” – fałszywa niepewność i sprzeczność w panelu.",
+     "evidence": "W1: „ur. 1 czerwca 1885 we wsi Wilki na Litwie, zm. 15 maja 1948 w Krakowie”",
+     "fix": "„ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” w funkcji ca() trafia w końcówkę nazwy miesiąca („czerwca 1885”). Dodać granicę słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie), i przeliczyć wszystkie obiekty. Panel PL/EN/DE: „1885 – 1948”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:do_cegielni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Geometria 4 m leży przy samej północnej granicy miasta, więc ostrzeżenie jest zasadne; odczytanie „cegielnia” i EN/DE poprawne."
+  },
+  {
+   "ref": "streets:do_fortu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nie wskazano konkretnego fortu, mimo że W1 opisuje Fort 48 „Batowice” – słusznie, bo W1 nie mówi o nazwie ulicy; słownikowe odczytanie poprawne."
+  },
+  {
+   "ref": "streets:do_kopca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z B1 (14.06.1991) porównano podział al. Marszałka Józefa Piłsudskiego: „na pozostałym odcinku na Al. Do Kopca”; tekst nie rozstrzyga, o który kopiec chodzi."
+  },
+  {
+   "ref": "streets:do_luboni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; nieustalone pochodzenie pokazano uczciwie, lecz nadany temat przesądza lokalny desygnat „Luboni”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel podaje temat „Miejsce w Krakowie”, a zarazem „Pochodzenie nieustalone”; nie wiadomo, czym jest „Luboń/Lubonia” ani czy leży w Krakowie.",
+     "evidence": "Pakiet: „DOWODY: (brak)”; nota: „Mianownik i desygnat nazwy »Luboni« nieustalone”",
+     "fix": "Kategoria: PL „Inne” / EN “Other” / DE wg istniejącej etykiety cat_other (category „other” zamiast „local_place”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:do_przystani",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; definicja przystani słownikowa, bez wskazania konkretnej przystani; Landing/Anlegestelle poprawne."
+  },
+  {
+   "ref": "streets:do_sanktuarium_bozego_milosierdzia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 (28.12.2001, Dz. IX, łuk Witosa–Myślenicka) zgodny z tekstem i datą; hasło M1 o uliczce na Nowym Świecie słusznie odrzucone."
+  },
+  {
+   "ref": "streets:do_starorzecza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; definicja starorzecza oraz Oxbow/Altarm sprawdzone słownikowo i poprawne."
+  },
+  {
+   "ref": "streets:do_wilgi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Wybór rzeki w woj. małopolskim porównano z listą znaczeń W1; sprzecznych kandydatów miejscowych brak, tekst nie twierdzi nic ponad to."
+  },
+  {
+   "ref": "streets:do_wisly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa rzeki czytelna wprost, Vistula/Weichsel poprawne."
+  },
+  {
+   "ref": "streets:do_zamku",
+   "aspects": {
+    "identity": "fail",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano ostrzeżenie panelu z dzielnicą i geometrią (50.0529, 19.9354 – rejon Wawelu); samo odczytanie nazwy poprawne.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "identity",
+     "problem": "Panel twierdzi „Mapa pokazuje tylko krótki odcinek przy granicy miasta. Może to być ulica sąsiedniej gminy.”, choć obiekt leży w dzielnicy I Stare Miasto, pod Wawelem, kilka kilometrów od granicy miasta – użytkownik dostaje fałszywą informację o położeniu i tożsamości obiektu.",
+     "evidence": "GIS w pakiecie: „I Stare Miasto”, „1 m”; geometria krk:000385: [19.93541, 50.05291]; border_records.json sam zaznacza wyjątek: „do_zamku: 1 m geometrii. Nie sprawdzano pojedynczo”",
+     "fix": "Usunąć streets:do_zamku z border_records.json (flaga border_fragment) i pokazać: PL „Mapa pokazuje tylko bardzo krótki fragment tej drogi.” / EN “The map shows only a very short fragment of this road.” / DE „Die Karte zeigt nur ein sehr kurzes Stück dieses Weges.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:dobczycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dobczyce jako miasto w woj. małopolskim zgodne z W1; pozostałe znaczenia z W2 nie konkurują."
+  },
+  {
+   "ref": "streets:dobieslawa_kurozweckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z W1 porównano „ur. ok. 1320, zm. 1397”, urzędy wojewody i kasztelana krakowskiego oraz regenta; W2 potwierdza imienników, a niepewność pokazano („najprawdopodobniej”)."
+  },
+  {
+   "ref": "streets:dobra",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; słownikowe odczytanie przymiotnika, Good/Gut poprawne."
+  },
+  {
+   "ref": "streets:dobrego_pasterza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (1999) dotyczy tylko korekty przebiegu i tak go pokazano; odczytanie jako tytuł Chrystusa w porządku, dopisek o pośredniości bez dowodu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Dopisek „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt” podaje jako fakt związek, którego dowody nie potwierdzają, i kłóci się ze zdaniem, że nazwa odnosi się wprost do Dobrego Pasterza.",
+     "evidence": "W1 opisuje jedynie kościół „przy ul. Dobrego Pasterza 4”; nota recenzenta: „związku nazwy z kościołem z W1 dowody nie potwierdzają”",
+     "fix": "Usunąć dopisek we wszystkich językach (patronage.kind „none” zamiast „indirect”); tekst etymologii PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dobry_poczatek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (29.06.2016, Dz. XIII) i pełne J1 z D013.json („oddaje charakter miejsca… od strony wschodniej, w miejscu, które dopiero zaczyna się rozwijać”) zgodne z tekstem; biogram Pisarka słusznie pominięty."
+  },
+  {
+   "ref": "streets:dojazdowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano rok 1912, odrzucenie formy rzeczownikowej, wahania Dojazd/Dojazdowa i port rzeczny istniejący do lat pięćdziesiątych; zgodne w PL/EN/DE."
+  },
+  {
+   "ref": "streets:doktora_jana_piltza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Neurolog i psychiatra, profesor UJ, 1870–1930 – zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:doktora_judyma",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tomasz Judym, młody lekarz i główny bohater „Ludzi bezdomnych” Żeromskiego – zgodne z W1 i W2; oznaczony jako postać fikcyjna."
+  },
+  {
+   "ref": "streets:doktora_jozefa_babinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Francuski neurolog polskiego pochodzenia, 1857–1932 – zgodne z W1; role EN/DE wierne."
+  },
+  {
+   "ref": "streets:doktora_ludwika_zamenhofa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano powstanie ok. 1889, Niecała 1890, przejęcie przez gminę 1899 i zmianę w 1931 przy zjeździe esperantystów oraz daty 1859–1917; wszystko zgodne."
+  },
+  {
+   "ref": "streets:doktora_mieczyslawa_owcy_orwicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano wytyczenie ok. 1928, Królowej Jadwigi Boczna do 1952, epizod Lechonia 1991 i okoliczności śmierci 1944; niedatowane przywrócenie nazwy opisano w tekście."
+  },
+  {
+   "ref": "streets:doktora_tadeusza_kudlinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (19.04.1995, Piastowska–Słonecznikowa) zgodny z tekstem; W1 nie mówi ani o tytule „dr”, ani o ulicy, więc tożsamość z krytykiem jest domysłem.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Tekst podaje domysł jako fakt: „Nazwa odnosi się do dr. Tadeusza Kudlińskiego (1898–1990), krytyka teatralnego i prozaika…” przy oznaczeniu „Potwierdzone w źródle”, a karta w tym samym panelu nazywa go tylko „prawdopodobnym patronem”.",
+     "evidence": "B1: „Ulica dr. Tadeusza Kudlińskiego - położonej w Dzielnicy VII” (bez biogramu); W1: „polski krytyk teatralny i prozaik związany z Krakowem” (bez tytułu dr i bez ulicy)",
+     "fix": "PL: „Nazwę nadano w 1995 r. uchwałą Rady Miasta ulicy dotąd bezimiennej, łączącej ul. Piastowską z ul. Słonecznikową. Patronem jest dr Tadeusz Kudliński – najprawdopodobniej krytyk teatralny i prozaik związany z Krakowem (1898–1990); uchwała nie zawiera jego biogramu.” EN: “The name was given in 1995 by a resolution of the City Council to a previously unnamed street linking Piastowska Street with Słonecznikowa Street. It honours Dr Tadeusz Kudliński – most probably the theatre critic and prose writer associated with Kraków (1898–1990); the resolution gives no biography.” DE: „Der Name wurde 1995 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße gegeben, die die Piastowska-Straße mit der Słonecznikowa-Straße verbindet. Er ehrt Dr. Tadeusz Kudliński – höchstwahrscheinlich den mit Krakau verbundenen Theaterkritiker und Prosaschriftsteller (1898–1990); der Beschluss enthält keine Biografie.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Ostrzeżenie „To samo nazwisko nosiło więcej znanych osób” nie ma oparcia w dowodach: znaleziono tylko jednego kandydata. Nagłówek „(z brzmienia nazwy)” jest też nieścisły, bo imię i nazwisko podaje uchwała.",
+     "evidence": "Nota recenzenta: „identyfikacja z jedynym kandydatem”; w pakiecie jest tylko W1",
+     "fix": "Zamiast ostrzeżenia: PL „Uchwała podaje tylko imię i nazwisko; nie potwierdza, że chodzi o tę osobę.” / EN “The resolution gives only the name; it does not confirm that this is the person meant.” / DE „Der Beschluss nennt nur den Namen; er bestätigt nicht, dass diese Person gemeint ist.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:doktora_twardego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 i B1 (poz. 115) porównano Wandy Wasilewskiej 1977, zmianę 14.06.1991, pseudonim z partyzantki AK i daty Aleksandrowicza 1908–1988 (także W1); zgodne."
+  },
+  {
+   "ref": "streets:doktora_zygmunta_luczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (22.04.1998, Dz. IX, czwarta przecznica Żywieckiej w prawo od Rynku Fałęckiego) zgodny z tekstem; brak biogramu pokazano jawnie."
+  },
+  {
+   "ref": "streets:dolina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; słownikowa definicja doliny, Valley/Tal poprawne."
+  },
+  {
+   "ref": "streets:dolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do Czarnowiejskiej, Dolnych Młynów i Rajskiej, a obiekt leży w Czyżynach – odsyłacz słusznie nieużyty; odczytanie „położona niżej” poprawne."
+  },
+  {
+   "ref": "streets:dolnomlynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wywiedzenie od „dolny młyn” wynika z budowy przymiotnika, Lower Mill/Untere Mühle poprawne."
+  },
+  {
+   "ref": "streets:dolnych_mlynow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano Dolna/Thal Gasse 1807, nadanie nazwy 1858, młyn od 1335 r. (Bieniasza, Kamienny, Dolny) i regulację po pożarze 1850; zgodne."
+  },
+  {
+   "ref": "streets:dominika_zdziebly_danowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (26.09.2007, trasa Wolbromska, Twardego–Opolska) zgodny z tekstem; imię, rzadkie nazwisko i służba w AK z W1 pasują, choć W1 nie podaje członu „Danowski”; karta ma błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona podaje „ok. 1914 – 1962”, choć źródło zna dokładną datę urodzenia, a tekst poniżej pisze „1914–1962” – fałszywa niepewność i sprzeczność w panelu.",
+     "evidence": "W1: „ur. 31 lipca 1914 w Pochwaciu, zm. 13 stycznia 1962 w Katowicach”",
+     "fix": "„ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” w funkcji ca() trafia w końcówkę nazwy miesiąca („lipca 1914”). Dodać granicę słowa, np. (?<!\\w)(ok\\.|około|ca\\.?|zapewne|prawdopodobnie), i przeliczyć wszystkie obiekty. Panel PL/EN/DE: „1914 – 1962”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dominikanow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa wprost wskazuje dominikanów, tekst nie dopowiada związku z konkretnym klasztorem; EN/DE poprawne."
+  },
+  {
+   "ref": "streets:dominikanska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano teren cmentarza przy kościele Dominikanów oraz przeprowadzenie i nazwanie ulicy w 1824 po zburzeniu murów; zgodne."
+  },
+  {
+   "ref": "streets:dominikanski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 porównano objęcie kościoła w 1223, formy 1434/1435/1570 nazwy Szeroka i zmianę w latach 70. XIX w.; tekst i oś zgodne, nagłówek przypisuje 1434 obecnej nazwie.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek pod „Plac Dominikański” brzmi „Nazwa poświadczona w 1434 r.”, a rok 1434 dotyczy dawnej nazwy Platea Lata (Szeroka); obecna nazwa pojawiła się dopiero w latach siedemdziesiątych XIX w., więc data jest błędna o ponad 400 lat.",
+     "evidence": "M1: „In platea Lata 1434”; „Nazwa ul. Szeroka została zmieniona na obecną w latach siedemdziesiątych XIX w. (P 1878)”",
+     "fix": "Nagłówek: PL „Nazwa z lat 70. XIX w.” / EN “Named in the 1870s” / DE „Name aus den 1870er-Jahren“. W release_projection.py earliest_attestation_year liczyć tylko z poświadczeń obecnej nazwy (funkcja same()), a zakres name_changed 1870–1879 wykorzystać w nagłówku."
+    }
+   ]
+  },
+  {
+   "ref": "streets:domki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „domek” jako mały dom, Little Houses/Häuschen poprawne."
+  },
+  {
+   "ref": "streets:domowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (17.07.1996, przecznica Skotnickiej, Dz. VIII) zgodny z położeniem i datą; odczytanie „domowy” poprawne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LVI/531/96 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5/ ul. Domowa”",
+     "fix": "PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“; opis: „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” (takie brzmienie jest już w bieżącym js/i18n.js, zmienionym po wygenerowaniu pakietu – wystarczy je utrzymać)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dorozkarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Dorożkarz jako powożący dorożką zgodny z opisem pojazdu w W1; Cabmen/Droschkenkutscher i opisy EN/DE poprawne."
+  }
+ ]
+}

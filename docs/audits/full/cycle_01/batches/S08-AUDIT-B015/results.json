@@ -1,0 +1,732 @@
+{
+ "batch": "S08-AUDIT-B015",
+ "objects": [
+  {
+   "ref": "streets:ignacego_daszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1: Wiślisko 1912, zmiana 1937, nieoficjalna Stara Wiślna, biogram 1866–1936; EN i DE zgodne. Poza zakresem aspektów: panel podaje 1803 m, a W2 873 m."
+  },
+  {
+   "ref": "streets:ignacego_domeyki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano nazwy 1937 i 1952 z M1 oraz korektę pisowni z B1 (1994); tekst jest zgodny, błędny jest rok w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Nazwa z 1994 r.”, choć w 1994 r. poprawiono tylko pisownię; panel sam sobie przeczy („w 1952 r. zmieniono ją na obecną”).",
+     "evidence": "M1: „W r. 1952 zmieniono nazwę na obecną.”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 5. „ul. Ignacego Domejki” … zmienia się na „ul. Ignacego Domeyki””",
+     "fix": "Nagłówek: PL „Nazwa z 1952 r.”, EN i DE odpowiednio rok 1952 (year = 1952). Relację aktu CXII/744/94 oznaczyć jako korektę pisowni (nie „renames”), żeby nie wyznaczała roku nazwy; zdarzenie z 13 maja 1994 r. i zdanie o korekcie zostają."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ignacego_jana_paderewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: Targowisko (1880), Asnyka 1903, obecna 1912; rozbieżny rok urodzenia (M 1866, W 1860/1859) świadomie pominięto, śmierć 1941 zgodna."
+  },
+  {
+   "ref": "streets:ignacego_krasickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: droga „prawdopodobnie” średniowieczna, Kołłątaja (1900), zmiana 1917; zastrzeżenie zachowane w PL, EN i DE, daty 1735–1801 zgodne."
+  },
+  {
+   "ref": "streets:ignacego_moscickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (dawna M. P. Demakowa, 14.06.1991) i biogramem W1 (1867–1946, prezydent 1926–1939); wszystkie trzy wersje zgodne."
+  },
+  {
+   "ref": "streets:ignacego_lukasiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: rok urodzenia 1822 jest pewny (niepewny tylko dzień), rola i rok śmierci zgodne; aktu nadania nie ma także w tekstach BIP.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1822”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1822 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 8 lub 23 marca 1822 w Zadusznikach, zm. 7 stycznia 1882 w Chorkówce”",
+     "fix": "Ignacy Łukasiewicz: usunąć birth_circa, wyświetlać „1822” (EN „1822”, DE „1822”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1822”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:igolomska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono, że tekst jest tylko odczytaniem przymiotnika od Igołomi; W1 nie podaje pochodzenia. Poza zakresem aspektów: panel podaje 17 510 m, a W1 „prawie 9,3 km”."
+  },
+  {
+   "ref": "streets:igrcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: aluzja do sztuki Polewki, znaczenie „igrzec” i rok 1965 zgodne; średniowiecza nie podano jako daty ulicy."
+  },
+  {
+   "ref": "streets:im_zolnierzy_wykletych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: rondo u zbiegu Mazowieckiej, Świętokrzyskiej i Sienkiewicza, akt z 19.02.2014; opis grupy zgodny z W1."
+  },
+  {
+   "ref": "streets:estakada_im_generala_pilota_mateusza_izyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (estakada nad Rondem Polsadu, 24.10.2007) i W1 (1898–1952, generał brygady pilot); przekłady wierne."
+  },
+  {
+   "ref": "streets:estakada_im_jacka_kaczmarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano biogram z W1 oraz sprawdzono korpus BIP w repozytorium: zawiera on uchwałę nadającą nazwę tej estakadzie, której pakiet i panel nie uwzględniają.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "sources",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania… Nie znaleźliśmy dokumentu” i daje stopień name_only, a uchwała nadająca nazwę jest w zebranym korpusie data/curation/evidence/bip.",
+     "evidence": "text/17121.txt (akt bip:uchwala:17121): „UCHWAŁA NR XXIV/303/07 Rady Miasta Krakowa z dnia 24 października 2007 r. w sprawie nazwy estakady im. Jacka Kaczmarskiego”; § 1: „Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej.”",
+     "fix": "Dodać do źródeł: „Uchwała nr XXIV/303/07 z dnia 24 października 2007 r.” (nadaje nazwę, bip:uchwala:17121); knowledge = documented, patronage.basis = document („Patron nazwy” zamiast „Prawdopodobny patron”)."
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek podaje „Data nadania nieustalona” i brak jest dziejów nazwy, choć data nadania jest znana.",
+     "evidence": "text/17121.txt (akt bip:uchwala:17121): „UCHWAŁA NR XXIV/303/07 Rady Miasta Krakowa z dnia 24 października 2007 r. w sprawie nazwy estakady im. Jacka Kaczmarskiego”; § 1: „Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej.”",
+     "fix": "Nagłówek „Nazwa z 2007 r.”; zdarzenie act_adopted, 2007-10-24 (dzień), etykieta „Estakada im. Jacka Kaczmarskiego”, źródło: uchwała XXIV/303/07."
+    },
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Tekst pomija nadanie nazwy, bo nie wykorzystano uchwały.",
+     "evidence": "text/17121.txt (akt bip:uchwala:17121): „UCHWAŁA NR XXIV/303/07 Rady Miasta Krakowa z dnia 24 października 2007 r. w sprawie nazwy estakady im. Jacka Kaczmarskiego”; § 1: „Nadaję się im. Jacka Kaczmarskiego - projektowanej estakadzie w ciągu al. Powstańców Wielkopolskich i ulicy Nowohuckiej.”",
+     "fix": "PL: „Nazwa odnosi się do Jacka Kaczmarskiego (1957–2004), polskiego barda, poety i kompozytora. Nadano ją w 2007 r. projektowanej wówczas estakadzie w ciągu al. Powstańców Wielkopolskich i ul. Nowohuckiej.” EN: “The name refers to Jacek Kaczmarski (1957–2004), a Polish bard, poet and composer. It was given in 2007 to the viaduct, then at the design stage, along al. Powstańców Wielkopolskich and ul. Nowohucka.” DE: „Der Name bezieht sich auf Jacek Kaczmarski (1957–2004), einen polnischen Liedermacher, Dichter und Komponisten. Er wurde 2007 der damals geplanten Hochstraße im Zuge der al. Powstańców Wielkopolskich und der ul. Nowohucka verliehen.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1957”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1957 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 22 marca 1957 w Warszawie, zm. 10 kwietnia 2004 w Gdańsku”",
+     "fix": "Jacek Kaczmarski: usunąć birth_circa, wyświetlać „1957” (EN „1957”, DE „1957”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1957”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:imbramowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Sprawdzono, że tekst ogranicza się do odczytania nazwy od Imbramowic; W1 opisuje plac Imbramowski i nie podaje pochodzenia nazwy ulicy."
+  },
+  {
+   "ref": "streets:imielna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie i brak tej nazwy w tekstach uchwał BIP; panel uczciwie podaje pochodzenie nieustalone."
+  },
+  {
+   "ref": "streets:imienia_ojca_adama_studzinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (bezimienny plac przed kościołem św. Idziego, 23.09.2009) i W1 (rola, 1911–2008); błędne jest tylko „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1911”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1911 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 2 czerwca 1911 w Strzemieniu, powiat żółkiewski, zm. 2 kwietnia 2008 w Krakowie”",
+     "fix": "Adam Studziński: usunąć birth_circa, wyświetlać „1911” (EN „1911”, DE „1911”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1911”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:inicjatywy_lokalnej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (27.03.1996, ulica w Opatkowicach); etymologia to odczytanie wyrażenia. Etykieta z pakietu „bez dokumentu nadania” kłóciła się z wykazanym aktem, ale w bieżącym js/i18n.js jest już poprawiona, więc nie jest ustaleniem."
+  },
+  {
+   "ref": "streets:inspektora_marka_wozniczki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 i pełnym J1 z partii D024: ur. 06.11.1964, zm. 13.03.2015, trzy komisariaty, p.o. komendanta miejskiego, wniosek stowarzyszenia; biogramu Holoubka nie przeniesiono."
+  },
+  {
+   "ref": "streets:insurekcji_kosciuszkowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: powstanie narodowe 1794 r. przeciw Rosji i Prusom; uchwała 20189 w korpusie dotyczy skweru, nie ulicy, więc brak daty jest prawidłowy."
+  },
+  {
+   "ref": "streets:inwalidow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (1937, Wolności 1955) i B1 (8.09.1990); datę przywrócenia słusznie wzięto z aktu zamiast roku 1991 z M1, odsyłaczy X1 i X2 nie użyto."
+  },
+  {
+   "ref": "streets:inzyniera_adama_bielanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (1995), B2 (przebieg, 2003) i W1/W2: daty i rola zgodne, ale akt nie rozstrzyga, który Adam Bielański jest patronem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Stopień wiedzy jest niespójny: plakietka „Potwierdzone w źródle” stoi nad „Prawdopodobny patron”, a tekst mówi „odnosi się zapewne”; tożsamość osoby pochodzi tylko z doboru artykułu Wikipedii.",
+     "evidence": "B1: „Ulica inż. Adama Bielańskiego” (bez biogramu); W2: „Adam Bielański (1881–1964) – polski dyrektor Dróg Wodnych w Krakowie Adam Bielański (1912–2016) – polski chemik”",
+     "fix": "knowledge i etymology_basis = name_only; tekst PL, EN i DE bez zmian („zapewne” / “probably” / „vermutlich“), uchwały pozostają w źródłach i dziejach nazwy."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ireny_kosmowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: 1879–1945, działaczka i posłanka; możliwość pomyłki z matką o tym samym imieniu pokazano w PL, EN i DE."
+  },
+  {
+   "ref": "streets:irysowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; sprawdzono samo odczytanie rzeczownika „irys” oraz literal „Iris” w EN i DE."
+  },
+  {
+   "ref": "streets:isep",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie; w tekstach BIP nazwa Isep występuje tylko jako punkt odniesienia dla innej ulicy, więc „nieustalone” jest uczciwe."
+  },
+  {
+   "ref": "streets:ivo_andricia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (2001: korekta przebiegu, nie nadanie; nagłówek słusznie bez roku nadania) i W1 (1892–1975, Nobel 1961); błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1975”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1975 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „zm. 13 marca 1975 w Belgradzie”",
+     "fix": "Ivo Andrić: usunąć death_circa, wyświetlać „1975” (EN „1975”, DE „1975”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1975”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:iwona_odrowaza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: ok. 1180–1229, kanclerz, biskup od 1218 r., fundacje, wytyczenie ok. 1930 i nazwa 1937; „ok.” przy urodzeniu ma tu podstawę w źródle."
+  },
+  {
+   "ref": "streets:iwonicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (27.09.1995, przecznica Nałęczowskiej) i W1 (uzdrowisko w podkarpackim); etymologia to odczytanie nazwy. Etykieta „bez dokumentu nadania” z pakietu jest już poprawiona w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:iwony_borowickiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (odcinek Mogilskiej od Lubicz do Lubomirskiego, 3.12.2008) i W1 (rola, 1929–1984); błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1929”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1929 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 6 marca 1929 w Łodzi, zm. 30 sierpnia 1984 w Krakowie”",
+     "fix": "Iwona Borowicka: usunąć birth_circa, wyświetlać „1929” (EN „1929”, DE „1929”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1929”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:izaaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: nazwa od bóżnicy fundacji Izaaka Jakubowicza 1638–1644, plac Izaaka 1880, ulica 1881; patronat pośredni właściwy, artykułu o cesarzu Etiopii nie użyto."
+  },
+  {
+   "ref": "streets:izydora_kopernickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: 1825–1891, antropolog, członek korespondent Towarzystwa w Rapperswilu; przekłady nazwy towarzystwa poprawne."
+  },
+  {
+   "ref": "streets:izydora_stella_sawickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: 1881–1957, pierwszy rektor Politechniki Krakowskiej; daty budowy ulicy z W2 słusznie nie podano jako zdarzenia."
+  },
+  {
+   "ref": "streets:ilowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; sprawdzono odczytanie od rzeczownika „ił” oraz literal „Clayey” / „Tonig”."
+  },
+  {
+   "ref": "streets:jablonkowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje tylko Jabłonkę w Małopolsce; tekst jawnie zostawia nierozstrzygnięte, czy chodzi o Jabłonkę, czy o Jabłonków, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:jablonna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; tekst podaje oba odczytania (jabłoń albo miejscowość Jabłonna) bez rozstrzygania, przekłady zgodne."
+  },
+  {
+   "ref": "streets:jablonowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (grunty książąt Jabłonowskich, 1890, Ziai 1952) i B1 (8.09.1990); biogramu Ziai nie przypisano obecnej nazwie."
+  },
+  {
+   "ref": "streets:jacka_augustyna_lopackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (ulica dotąd bezimienna, 22.04.1998) i W1 (lekarz, archiprezbiter, 1690–1761); błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1761”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1761 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 28 sierpnia 1690 w Krakowie, zm. 12 lipca 1761 tamże”",
+     "fix": "Jacek Augustyn Łopacki: usunąć death_circa, wyświetlać „1761” (EN „1761”, DE „1761”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1761”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jacka_jezierskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia czterech Jacków Jezierskich; panel nie wybiera żadnego i mówi o tym wprost w PL, EN i DE."
+  },
+  {
+   "ref": "streets:jacka_kluszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: 1761–1841, starosta brzegowski, założyciel Starego Teatru; EN i DE oddają urząd starosty poprawnie."
+  },
+  {
+   "ref": "streets:jacka_malczewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: przebudowa 1880–1889, Bystra 1912, obecna 1926, profesura i rektorat; „zapewne” zachowane, błędne jest „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1854”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1854 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "M1: „JACEK MALCZEWSKI (1854-1929)”; W1: „ur. 14 lipca 1854 w Radomiu, zm. 8 października 1929 w Krakowie”",
+     "fix": "Jacek Malczewski: usunąć birth_circa, wyświetlać „1854” (EN „1854”, DE „1854”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1854”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jacka_szarskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: 1921–1980, polski matematyk; tekst i przekłady nie dodają niczego ponad źródło."
+  },
+  {
+   "ref": "streets:jadwigi_majowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: działaczka społeczna, nauczycielka wychowania fizycznego, 1863–1943; błędne jest „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1943”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1943 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 18 lutego 1863 w Rzeszowie, zm. 20 czerwca 1943 w Krakowie”",
+     "fix": "Jadwiga Majówna: usunąć death_circa, wyświetlać „1943” (EN „1943”, DE „1943”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1943”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jadwigi_z_lobzowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i W1: pseudonim Jadwigi Strokowej (1854–1916), lata trzydzieste jako zakres, 1932 tylko jako poświadczenie; nie pomylono jej z królową Jadwigą."
+  },
+  {
+   "ref": "streets:jadzwingow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; sprawdzono odczytanie nazwy ludu i jej odpowiedniki „Yotvingians” / „Jatwinger”."
+  },
+  {
+   "ref": "streets:jagiellonska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z pełnym M1 z partii D025: Teatralna od teatru z 1799 r. (całość 1850, 1878), część południowa od Uniwersytetu, całość oficjalnie 1881; poświadczenie z 1347 r. zgodne."
+  },
+  {
+   "ref": "streets:jagienki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy powieści i w cytacie nie wymienia Jagienki; panel wyjaśnia tylko imię i zaznacza, że postaci nie ustalono."
+  },
+  {
+   "ref": "streets:jagielka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie i brak tej nazwy w tekstach uchwał BIP; nie zgadywano związku z Jagiełłą ani z innym słowem."
+  },
+  {
+   "ref": "streets:jaglana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; sprawdzono odczytanie „jaglany” od „jagły” (kasza z prosa) oraz literal „Millet” / „Hirse”."
+  },
+  {
+   "ref": "streets:jagodowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; sprawdzono odczytanie od rzeczownika „jagoda” oraz literal „Berry” / „Beeren”."
+  },
+  {
+   "ref": "streets:jakuba",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1: Mały Plac 1785, Kierków w XIX w., całość oficjalnie 1881; obie możliwe motywacje podano z zastrzeżeniem, „Jerozolimska” z żywej paginy nie trafiła do tekstu."
+  },
+  {
+   "ref": "streets:jakuba_bojki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano z W1: 1857–1943, działacz ruchu ludowego i pisarz; błędne jest „ok.” przy roku urodzenia i przekład „pisarz ludowy” w roli.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1857”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1857 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+     "evidence": "W1: „ur. 7 lipca 1857 w Gręboszowie, zm. 7 kwietnia 1943 tamże”",
+     "fix": "Jakub Bojko: usunąć birth_circa, wyświetlać „1857” (EN „1857”, DE „1857”) bez „ok./c./um”. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („mar-ca/czerw-ca/lip-ca 1857”); potrzebna granica słowa, np. (?<!\\w)ca\\.?"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W roli „działacz, publicysta i pisarz ludowy” przełożono jako “folk writer” / „Volksschriftsteller“, co gubi związek z ruchem ludowym (chłopskim) i różni się od tekstu etymologii (“peasant-movement activist, journalist and writer”).",
+     "evidence": "W1: „polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji, współtwórca Stronnictwa Ludowego w Galicji (1895)”",
+     "fix": "PL bez zmian: „polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji”; EN: “Polish peasant-movement activist, journalist and writer, one of the pioneers of the movement in Galicia”; DE: „polnischer Aktivist der Bauernbewegung, Publizist und Schriftsteller, einer der Pioniere dieser Bewegung in Galizien“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jakuba_majora",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i X1 dotyczą ulicy Jakuba na Kazimierzu i słusznie ich nie użyto; daty 1872–1948 i rola zgodne z W1."
+  },
+  {
+   "ref": "streets:jakuba_zachemskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (dawna M. Nowotki, 14.06.1991) i W1 (nauczyciel, 1870–1958); akt nie podaje dzielnicy, ale pełna nazwa jest jednoznaczna."
+  }
+ ]
+}

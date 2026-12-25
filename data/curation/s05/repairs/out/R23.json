@@ -1,0 +1,1812 @@
+{
+ "pack": "R23",
+ "items": [
+  {
+   "ref": "streets:tadeusza_romanowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "Monografia: nazwę otrzymała około 1920 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_sendzimira",
+   "decision": "kept",
+   "reason": "Lata życia i teksty są zgodne z uzasadnieniem uchwały; usterka „ok.” leżała w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: źródło podaje dokładną datę; etykieta ma pewne lata i nie ma flagi circa_life_dates. Fałszywe „ok.” usunięto w kodzie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_starca",
+   "decision": "fixed",
+   "reason": "Uchwała z 1998 r. podaje pełne imię i nazwisko patrona, a dowody nie znają homonimu, więc oba basis = document i bez „zapewne”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: źródło podaje dokładną datę; etykieta ma pewne lata i nie ma flagi circa_life_dates. Fałszywe „ok.” usunięto w kodzie."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Napis interfejsu poprawiono w kodzie; ponadto akt z pełnym imieniem i nazwiskiem daje basis document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Uchwała z 22 kwietnia 1998 r. nadała nazwę bezimiennej dotąd ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_starca",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Starzec",
+       "birth": 1918,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "harcerz, kapral podchorąży, uczestnik II wojny światowej",
+        "en": "Scout, corporal officer cadet, participant in the Second World War",
+        "de": "Pfadfinder, Korporal und Offiziersanwärter, Teilnehmer am Zweiten Weltkrieg"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Starzec (ur. 11 lutego 1918 w Kurdwanowie, zm. 25 marca 1944 w Woldenbergu) – polski harcerz, uczestnik II wojny światowej, kapral podchorąży"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 14/ ul. Tadeusza Starca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 22 kwietnia 1998 r. Patronem jest Tadeusz Starzec (1918–1944), harcerz i kapral podchorąży, uczestnik II wojny światowej.",
+      "en": "The name was given by a resolution of the City Council of 22 April 1998. The street is named after Tadeusz Starzec (1918–1944), a Scout and corporal officer cadet who took part in the Second World War.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats vom 22. April 1998 vergeben. Namensgeber ist Tadeusz Starzec (1918–1944), Pfadfinder, Korporal und Offiziersanwärter, Teilnehmer am Zweiten Weltkrieg."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 14/ ul. Tadeusza Starca"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Tadeusza Starca",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 14/ ul. Tadeusza Starca"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„Starca” to dopełniacz nazwiska Starzec. Akt podaje imię i nazwisko, biogram z W1; dowody nie wskazują innej osoby o tym nazwisku."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_szafrana",
+   "decision": "kept",
+   "reason": "Akt podaje imię i nazwisko, ale W2 wymienia trzech Tadeuszów Szafranów i nic nie wskazuje właściwego; patron pozostaje nierozstrzygnięty.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: uchwała istnieje i jest w events; poprawiono napis interfejsu. Nieustalona jest tylko tożsamość osoby (homonym_unresolved)."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. Rodziny Górkiewiczów na ul. Tadeusza Szafrana."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_tempki",
+   "decision": "kept",
+   "reason": "Lata życia i teksty są zgodne z uzasadnieniem i W1; usterka „ok.” leżała w kodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: źródło podaje dokładną datę; etykieta ma pewne lata i nie ma flagi circa_life_dates. Fałszywe „ok.” usunięto w kodzie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tadeusza_wyrwy_furgalskiego",
+   "decision": "fixed",
+   "reason": "Lata 1890–1916 są pewne (niepewny jest tylko dzień śmierci), a fakty zgodne z M1 i B1. Poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: źródło podaje dokładną datę; etykieta ma pewne lata i nie ma flagi circa_life_dates. Fałszywe „ok.” usunięto w kodzie."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. J. Tyszki na obecną nazwę; monografia też podaje 1991."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_wyrwy_furgalskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Furgalski-Wyrwa",
+       "birth": 1890,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "major Legionów Polskich, działacz niepodległościowy",
+        "en": "major of the Polish Legions, independence activist",
+        "de": "Major der Polnischen Legionen, Aktivist der Unabhängigkeitsbewegung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Józef Ludwik Furgalski ps. „Wyrwa” (ur. 3 lipca 1890 w Rzeszowie, zm. 6/7 lipca 1916 w Maniewiczach) – major Legionów Polskich, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ FURGALSKI-WYRWA (1890-1916), ukończył studia przyrodnicze na Uniwersytecie Jagiellońskim i został asystentem uniwersyteckiego Zakładu Geologii."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 112/ ul. J. Tyszki - na ul. Tadeusza „Wyrwy”-Furgalskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Tadeusza Furgalskiego-Wyrwę (1890–1916), przyrodnika, asystenta Zakładu Geologii UJ i legionistę poległego pod Kostiuchnówką. Ulicę wytyczono w latach trzydziestych XX w.; początkowo nosiła nazwę ul. Wolska Boczna, w 1951 r. przemianowano ją na ul. Jana Tyszki, a w 1991 r. nadano jej obecną nazwę.",
+      "en": "The name honours Tadeusz Furgalski-Wyrwa (1890–1916), a naturalist, assistant at the Geology Department of the Jagiellonian University and a Legionnaire who fell near Kostiuchnówka. The street was laid out in the 1930s and was initially called Wolska Boczna; it was renamed after Jan Tyszka in 1951 and received its present name in 1991.",
+      "de": "Der Name ehrt Tadeusz Furgalski-Wyrwa (1890–1916), einen Naturforscher, Assistenten am Geologischen Institut der Jagiellonen-Universität und Legionär, der bei Kostiuchnówka fiel. Die Straße wurde in den 1930er-Jahren angelegt und hieß zunächst Wolska Boczna; 1951 wurde sie nach Jan Tyszka umbenannt und erhielt 1991 ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w (P 1938) początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Jana Tyszki, a w r. 1991 nadano nazwę obecną."
+      },
+      {
+       "id": "M1",
+       "quote": "Działał w Związku Strzeleckim. Po wybuchu I wojny światowej wstąpił do Legionów. Zginął w bitwie pod Kostiuchnówką."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. Wolska Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "wytyczona w latach trzydziestych XX w",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w (P 1938) początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Wolska Boczna",
+      "precision": "year",
+      "start": 1947,
+      "end": null,
+      "original_label": "P 1947",
+      "ev": {
+       "id": "M1",
+       "quote": "początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Jana Tyszki",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. Jana Tyszki",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Jana Tyszki, a w r. 1991 nadano nazwę obecną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Tadeusza Wyrwy-Furgalskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 112/ ul. J. Tyszki - na ul. Tadeusza „Wyrwy”-Furgalskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia i N1 rozdzielają Furgalskiego-Wyrwę od Jana Tyszki (Leon Jogiches); etykieta dotyczy Furgalskiego-Wyrwy."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_sliwiaka",
+   "decision": "fixed",
+   "reason": "Uchwała z 2007 r. podaje pełne imię i nazwisko patrona, a dowody nie znają homonimu, więc oba basis = document i bez „zapewne”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Napis interfejsu poprawiono w kodzie; ponadto akt z pełnym imieniem i nazwiskiem daje basis document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2007,
+    "reason": "Uchwała z 26 września 2007 r. nadała nazwę projektowanemu przedłużeniu ul. Christo Botewa."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_sliwiaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Śliwiak",
+       "birth": 1928,
+       "death": 1994,
+       "wiki": "W1",
+       "role": {
+        "pl": "poeta i aktor",
+        "en": "poet and actor",
+        "de": "Lyriker und Schauspieler"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Śliwiak (ur. 23 stycznia 1928 we Lwowie, zm. 3 grudnia 1994 w Krakowie) – polski poeta i aktor"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 3/ ul. Tadeusza Śliwiaka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 26 września 2007 r. Patronem jest Tadeusz Śliwiak (1928–1994), polski poeta i aktor.",
+      "en": "The name was given by a resolution of the City Council of 26 September 2007. The street is named after Tadeusz Śliwiak (1928–1994), a Polish poet and actor.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats vom 26. September 2007 vergeben. Namensgeber ist Tadeusz Śliwiak (1928–1994), ein polnischer Lyriker und Schauspieler."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 3/ ul. Tadeusza Śliwiaka"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Tadeusza Śliwiaka",
+      "precision": "day",
+      "start": "2007-09-26",
+      "end": null,
+      "original_label": "Uchwała nr XXI/274/07 z dnia 2007-09-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/274/07 z dnia 2007-09-26, § 1: Nadaje się następujące nazwy: 3/ ul. Tadeusza Śliwiaka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje imię i nazwisko, biogram z W1; dowody nie wskazują innej osoby o tym nazwisku."
+   }
+  },
+  {
+   "ref": "streets:targowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1840,
+    "end": 1850,
+    "reason": "Monografia: powstała i nazwę otrzymała pod koniec pierwszej połowy XIX w.; zakres jak w zdarzeniu name_assigned."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tarlowska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1903,
+    "reason": "Monografia: nazwę otrzymała w 1903 r.; rok 1896 dotyczy wytyczenia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tatrzanska",
+   "decision": "fixed",
+   "reason": "Fakty i zastrzeżenie „być może” zgodne z M1; uzupełniono nagłówek. Poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1932,
+    "reason": "Monografia: w 1932 r. zmieniono nazwę Na Zbóju na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tatrzanska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "być może w związku z położeniem ulicy na wysokim wzgórzu, co mogło kojarzyć się z Tatrami."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono na początku lat dwudziestych XX w. i pierwotnie nazywała się Na Zbóju, od sąsiedniej części Krzemionek, gdzie od średniowiecza było miejsce straceń i pochówku przestępców. W 1932 r. zmieniono nazwę na obecną, być może dlatego, że położenie ulicy na wysokim wzgórzu mogło kojarzyć się z Tatrami.",
+      "en": "The street was laid out in the early 1920s and was originally called Na Zbóju, after a neighbouring part of Krzemionki, where criminals had been executed and buried since the Middle Ages. In 1932 the name was changed to the present one, perhaps because the street’s position on a high hill could bring the Tatra Mountains to mind.",
+      "de": "Die Straße wurde Anfang der 1920er-Jahre angelegt und hieß ursprünglich Na Zbóju, nach einem benachbarten Teil der Krzemionki, wo seit dem Mittelalter Verbrecher hingerichtet und begraben wurden. 1932 wurde der Name in den heutigen geändert, vielleicht weil die Lage der Straße auf einem hohen Hügel an die Tatra erinnern konnte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat dwudziestych XX w., pierwotnie nosiła nazwę ul. Na Zbóju (P 1921)."
+      },
+      {
+       "id": "M1",
+       "quote": "Była to nazwa sąsiedniej części Krzemionek (Zbój, Na Zbóju - por. P 1900), w ktorej znajdowało się od średniowiecza miejsce straceń (i pochówku) przestępców"
+      },
+      {
+       "id": "M1",
+       "quote": "N azwę zmieniono na obecną w r. 1932 (DRK 1932), być może w związku z położeniem ulicy na wysokim wzgórzu, co mogło kojarzyć się z Tatrami."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tatra",
+     "de": "Tatra"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. Na Zbóju",
+      "precision": "range",
+      "start": 1920,
+      "end": 1921,
+      "original_label": "wytyczona na początku lat dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat dwudziestych XX w., pierwotnie nosiła nazwę ul. Na Zbóju (P 1921)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Na Zbóju",
+      "precision": "year",
+      "start": 1921,
+      "end": null,
+      "original_label": "pierwotnie nosiła nazwę ul. Na Zbóju (P 1921)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat dwudziestych XX w., pierwotnie nosiła nazwę ul. Na Zbóju (P 1921)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Tatrzańska",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "w r. 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "N azwę zmieniono na obecną w r. 1932 (DRK 1932), być może w związku z położeniem ulicy na wysokim wzgórzu, co mogło kojarzyć się z Tatrami."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pochodzenie od Tatr w monografii jest hipotezą ('być może') i tak zostało zapisane. Wytyczenie: początek lat 20., nie później niż 1921 (nazwa Na Zbóju na planie z 1921 r.)."
+   }
+  },
+  {
+   "ref": "streets:tenczynska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1903,
+    "reason": "Monografia: nazwę otrzymała w 1903 r.; XVI-wieczne „Na Tęczyńskiem” to nazwa okolicy, nie ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:teodora_axentowicza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z monografią, rozbieżność z W2 (1954) jest oflagowana; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Monografia: nazwę zmieniono na obecną w 1952 r.; Wikipedia (1954) nie dowodzi nadania nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:teodora_parnickiego",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: uchwała z 1995 r. podaje pełne imię i nazwisko, homonimu brak, więc document i bez „zapewne”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Oba basis = document, w patronage.ev cytat B1, usunięto flagę name_only_identification."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Usunięto „zapewne”/“probably”/„vermutlich“, podano datę uchwały."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Uchwała z 24 maja 1995 r. nadała nazwę; akt z 1996 r. tylko przedłuża ulicę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:teodora_parnickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Teodor Parnicki",
+       "birth": 1908,
+       "death": 1988,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski pisarz, autor powieści historycznych",
+        "en": "Polish writer, author of historical novels",
+        "de": "polnischer Schriftsteller, Verfasser historischer Romane"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Teodor Parnicki (ur. 5 marca 1908 w Berlinie-Charlottenburgu, zm. 5 grudnia 1988 w Warszawie) – polski pisarz, autor powieści historycznych"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Teodora Parnickiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 24 maja 1995 r. Patronem jest Teodor Parnicki (1908–1988), polski pisarz, autor powieści historycznych.",
+      "en": "The name was given by a resolution of the City Council of 24 May 1995. The street is named after Teodor Parnicki (1908–1988), a Polish writer and author of historical novels.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats vom 24. Mai 1995 vergeben. Namensgeber ist Teodor Parnicki (1908–1988), ein polnischer Schriftsteller und Verfasser historischer Romane."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Teodora Parnickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Teodora Parnickiego",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "Uchwała nr XXI/213/95 z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Teodora Parnickiego"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Teodora Parnickiego",
+      "precision": "day",
+      "start": "1996-01-10",
+      "end": null,
+      "original_label": "Uchwała nr XL/384/96 z dnia 1996-01-10",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr XL/384/96 z dnia 1996-01-10, § 3: Przedłuża się następujące ulice: 1/ ul. Teodora Parnickiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt podaje imię i nazwisko, biogram z W1; dowody nie wskazują innej osoby o tym nazwisku. Akt z 1996 r. dotyczy przedłużenia, nie nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:teofila_lenartowicza",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z dowodami, rozbieżna data śmierci (1892/1893) jest oflagowana; uzupełniono nagłówek. Poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1894,
+    "reason": "Monografia: wytyczona w 1893 r., nazwę otrzymała w 1894 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:teofila_lenartowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Teofil Lenartowicz",
+       "birth": 1822,
+       "death": 1893,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta romantyczny, etnograf, rzeźbiarz i konspirator",
+        "en": "Polish romantic poet, ethnographer, sculptor and conspirator",
+        "de": "polnischer romantischer Dichter, Ethnograf, Bildhauer und Verschwörer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Teofil Aleksander Lenartowicz herbu Pobóg (ur. 27 lutego 1822 w Warszawie, zm. 3 lutego 1893 we Florencji) – polski poeta romantyczny, etnograf, rzeźbiarz i konspirator."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TEOFIL LENARTOWICZ (1822-1892), poeta i rzeźbiarz."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Teofila Lenartowicza (1822–1893), polskiego poetę romantycznego i rzeźbiarza. Ulicę wytyczono w 1893 r., a nazwę otrzymała w 1894 r. Pierwotnie biegła od ul. Siemiradzkiego do al. Słowackiego; w latach trzydziestych XX w. przedłużono ją do ul. Sienkiewicza.",
+      "en": "The name commemorates Teofil Lenartowicz (1822–1893), a Polish romantic poet and sculptor. The street was laid out in 1893 and received its name in 1894. Originally it ran from ulica Siemiradzkiego to Aleja Słowackiego; in the 1930s it was extended to ulica Sienkiewicza.",
+      "de": "Der Name erinnert an Teofil Lenartowicz (1822–1893), einen polnischen romantischen Dichter und Bildhauer. Die Straße wurde 1893 angelegt und erhielt 1894 ihren Namen. Ursprünglich verlief sie von der ulica Siemiradzkiego bis zur Aleja Słowackiego; in den 1930er-Jahren wurde sie bis zur ulica Sienkiewicza verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1893,
+      "end": null,
+      "original_label": "Ulicę wytyczono w r. 1893",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1894,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1894",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Teofila Lenartowicza",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Monografia podaje śmierć w 1892, Wikipedia w 1893; w tekście i w biogramie przyjęto datę z Wikipedii."
+   }
+  },
+  {
+   "ref": "streets:tomasza_arciszewskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i W1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. B. Wesołowskiego na obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:topazowa",
+   "decision": "fixed",
+   "reason": "Ustalenie dotyczyło napisu interfejsu. Przy okazji poprawiono EN i DE, które jako źródłosłów podawały wyraz obcy (DE „Topas“), a nie polski.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: akt nadania istnieje i jest w events; myliła tylko etykieta interfejsu „bez dokumentu nadania”, poprawiona w kodzie. Znaczenie nadal odczytane z brzmienia (name_only)."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Uchwała z 16 października 1996 r. nadała nazwę ulicy bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:topazowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „topaz” (minerał, kamień szlachetny).",
+      "en": "The name is formed from the Polish noun “topaz” (topaz, a mineral and gemstone).",
+      "de": "Der Name ist vom polnischen Substantiv „topaz“ (Topas, ein Mineral und Schmuckstein) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Topaz",
+     "de": "Topas"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Topazowa",
+      "precision": "day",
+      "start": "1996-10-16",
+      "end": null,
+      "original_label": "z dnia 1996-10-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXI/602/96 z dnia 1996-10-16, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Topazowa"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:topolowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1880,
+    "reason": "Monografia: około 1880 r. wytyczono ulicę i nazwano ją Topolową."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:torunska",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z M1; uzupełniono nagłówek. Poprawiono zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Monografia: w 1951 r. zmieniono nazwę Kawiory Boczna na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:torunska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym (od nazwy miejscowej Toruń; w sąsiedztwie znajdowały także ul. Bydgoska i Elbląska)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, od nazwy miejscowej Toruń. Ulicę wytyczono pod koniec lat czterdziestych XX w.; do 1951 r. nosiła nazwę ul. Kawiory Boczna, po czym otrzymała obecną. W sąsiedztwie znajdowały się także ulice Bydgoska i Elbląska. Podczas budowy dzielnicy akademickiej ulicę znacznie skrócono.",
+      "en": "A commemorative name, taken from the place name Toruń. The street was laid out in the late 1940s; until 1951 it was called ul. Kawiory Boczna, after which it received its present name. The streets Bydgoska and Elbląska were also located nearby. During the construction of the student district the street was considerably shortened.",
+      "de": "Ein Gedenkname, abgeleitet vom Ortsnamen Toruń. Die Straße wurde gegen Ende der 1940er-Jahre angelegt; bis 1951 hieß sie ul. Kawiory Boczna, danach erhielt sie ihren heutigen Namen. In der Nachbarschaft lagen auch die Straßen Bydgoska und Elbląska. Beim Bau des Studentenviertels wurde die Straße erheblich verkürzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym (od nazwy miejscowej Toruń; w sąsiedztwie znajdowały także ul. Bydgoska i Elbląska)."
+      },
+      {
+       "id": "M1",
+       "quote": "Podczas budowy nowej dzielnicy akademickiej ulica została znacznie skrócona."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Toruń",
+     "de": "Toruń"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Toruńska",
+      "precision": "range",
+      "start": 1945,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych XX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Toruńska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 zmieniono nazwę na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., do r. 1951 nosiła nazwę ul. Kawiory Bocznej. W r. 1951 zmieniono nazwę na obecną."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:totus_tuus",
+   "decision": "kept",
+   "reason": "Akt tylko nadaje nazwę, a jej sens objaśnia W1, więc name_only jest właściwe; ustalenie dotyczyło napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: akt nadania istnieje i jest w events; myliła tylko etykieta interfejsu „bez dokumentu nadania”, poprawiona w kodzie. Znaczenie nadal odczytane z brzmienia (name_only)."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:truskawiecka",
+   "decision": "kept",
+   "reason": "Akt tylko nadaje nazwę przymiotnikową, więc name_only jest właściwe; ustalenie dotyczyło napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: akt nadania istnieje i jest w events; myliła tylko etykieta interfejsu „bez dokumentu nadania”, poprawiona w kodzie. Znaczenie nadal odczytane z brzmienia (name_only)."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:trynitarska",
+   "decision": "fixed",
+   "reason": "Źródło nie podaje roku wytyczenia, a 1335 to data planu lokacyjnego, więc usunięto zdarzenie object_created 1335; opis bez zmian.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto zdarzenie; „ok. 1335” też byłoby domysłem. Związek z planem z 1335 r. pozostaje w tekście."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1850,
+    "end": 1899,
+    "reason": "Monografia: dzisiejszą nazwę otrzymała w drugiej połowie XIX w.; zakres jak w zdarzeniu name_assigned."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:trynitarska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od sąsiedniego kościoła i klasztoru trynitarzy, którzy przybyli do Krakowa w 1688 r. Ulicę wytyczono na podstawie pierwotnego planu lokacyjnego Kazimierza z 1335 r. Być może to ją w XVII w. określano jako ul. Różaną. Dzisiejszą nazwę otrzymała w drugiej połowie XIX w. (poświadczona w 1880 r.); obejmowała ona także nieistniejącą już ul. Rybną.",
+      "en": "The name comes from the neighbouring church and monastery of the Trinitarians, who came to Kraków in 1688. The street was laid out according to the original foundation plan of Kazimierz of 1335. It may have been the street referred to in the 17th century as ul. Różana. It received its present name in the second half of the 19th century (attested in 1880); the name also covered ulica Rybna, which no longer exists.",
+      "de": "Der Name geht auf die benachbarte Kirche und das Kloster der Trinitarier zurück, die 1688 nach Krakau kamen. Die Straße wurde nach dem ursprünglichen Gründungsplan von Kazimierz aus dem Jahr 1335 angelegt. Möglicherweise war sie es, die im 17. Jahrhundert als ul. Różana bezeichnet wurde. Ihren heutigen Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts (1880 belegt); er umfasste auch die nicht mehr bestehende ulica Rybna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została jako ulica na podstawie pierwotnego planu lokacyjnego Kazimierza z r. 1335"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      },
+      {
+       "id": "M1",
+       "quote": "Być może właśnie tę ulicę określano w XVII w. jako ul. Różaną, wymienioną w spisie z r 1628 między Psim Rynkiem a Bramą Bocheńską"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta obejmowała także nie istniejącą obecnie ul. Rybną, będącą przedłużeniem ul. Bonifraterskiej w kierunku Wisły (DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "Trynitarze przybyli do Krakowa w r. 1688"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Trinitarian",
+     "de": "Trinitarier"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Trynitarska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Trynitarska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "(W 1880)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę dzisiejszą, pochodzącą od sąsiedniego kościoła i klasztoru 00. Trynitarzy, ulica otrzymała w drugiej połowie XIX w. (W 1880)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1335 to data planu lokacyjnego Kazimierza, nie wytyczenia ulicy, dlatego nie jest zdarzeniem; pozostaje w opisie. Rok 1880 z W1 to rok źródła cytowanego w monografii."
+   }
+  },
+  {
+   "ref": "streets:trzech_kroli",
+   "decision": "kept",
+   "reason": "Akt tylko nadaje nazwę, bez motywacji, więc name_only jest właściwe; ustalenie dotyczyło napisu interfejsu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Racja: akt nadania istnieje i jest w events; myliła tylko etykieta interfejsu „bez dokumentu nadania”, poprawiona w kodzie. Znaczenie nadal odczytane z brzmienia (name_only)."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:turecka",
+   "decision": "kept",
+   "reason": "Monografia wprost stwierdza, że motywacja jest nieznana, i etykieta to oddaje; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1918,
+    "reason": "Monografia: obecną nazwę nadano w 1918 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tytusa_czyzewskiego",
+   "decision": "fixed",
+   "reason": "Zdarzenia i opis są zgodne z M1; sprzeczność z nagłówkiem usuwa pole header. Poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: okres 1960–1969, zgodny z osią i opisem."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1960,
+    "end": 1969,
+    "reason": "Monografia: wytyczono i nazwano w latach sześćdziesiątych XX w.; 1966 to rok źródła."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tytusa_czyzewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tytus Czyżewski",
+       "birth": 1880,
+       "death": 1945,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz, poeta i krytyk sztuki",
+        "en": "painter, poet and art critic",
+        "de": "Maler, Dichter und Kunstkritiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966). TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nazwano w latach sześćdziesiątych XX w. Jej patronem jest Tytus Czyżewski (1880–1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli krakowskiego awangardowego stowarzyszenia artystycznego „Formiści”.",
+      "en": "The street was laid out and named in the 1960s. It is named after Tytus Czyżewski (1880–1945), a painter, poet and art critic, one of the co-founders of the Kraków avant-garde artists’ association “Formiści”.",
+      "de": "Die Straße wurde in den 1960er-Jahren angelegt und benannt. Ihr Namensgeber ist Tytus Czyżewski (1880–1945), Maler, Dichter und Kunstkritiker, einer der Mitbegründer der Krakauer avantgardistischen Künstlervereinigung „Formiści“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„(W 1966)” to rok źródła, nie zdarzenia, dlatego użyto zakresu lat 60. XX w."
+   }
+  },
+  {
+   "ref": "streets:ujastek_mogilski",
+   "decision": "fixed",
+   "reason": "Akt tylko zmienia nazwę odcinka, a wyjaśnienie „mogilski” od Mogiły jest odczytane z brzmienia, więc etymology.basis = name_only; w DE uzupełniono rodzajniki.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Uchwała z 22 kwietnia 1998 r. zmieniła nazwę odcinka ul. Ujastek na Ujastek Mogilski."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ujastek_mogilski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadano w 1998 r. odcinkowi ul. Ujastek między al. Solidarności a ul. Tadeusza Ptaszyckiego. Do dotychczasowej nazwy Ujastek dodano przymiotnik „mogilski”, utworzony od nazwy Mogiła.",
+      "en": "The name was given in 1998 to the section of ulica Ujastek between Aleja Solidarności and ulica Tadeusza Ptaszyckiego. The adjective “mogilski”, derived from the place name Mogiła, was added to the existing name Ujastek.",
+      "de": "Der Name wurde 1998 dem Abschnitt der ulica Ujastek zwischen der Aleja Solidarności und der ulica Tadeusza Ptaszyckiego gegeben. Der bisherige Name Ujastek wurde um das Adjektiv „mogilski“ ergänzt, das vom Ortsnamen Mogiła abgeleitet ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ujastek Mogilski",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     }
+    ],
+    "flags": [
+     "renamed_section_of_other_street"
+    ],
+    "note": "Akt zmienia nazwę odcinka ul. Ujastek. Wyjaśnienie przymiotnika „mogilski” wynika z brzmienia; pochodzenia samej nazwy Ujastek dowody nie podają."
+   }
+  },
+  {
+   "ref": "streets:vlastimila_hofmana",
+   "decision": "fixed",
+   "reason": "Audytor ma rację co do przypadka w zdaniu polskim; EN i DE są poprawne.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „przemianowano ją na Spadzistą (czyli „stromą”)”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1973,
+    "reason": "Monografia: w 1973 r., po śmierci malarza, ulicę nazwano jego imieniem."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:vlastimila_hofmana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Vlastimil Hofman",
+       "birth": 1881,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz",
+        "en": "painter",
+        "de": "Maler"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała jako droga dojazdowa do fortyfikacji budowanych wokół kopca Kościuszki w l. 1866–1867; ze względów strategicznych poprowadzono ją serpentyną. W 1912 r. nadano jej nazwę Lasoty, a w 1926 r. przemianowano ją na Spadzistą (czyli „stromą”), ze względu na spadziste położenie. Stał przy niej wówczas tylko jeden dom, należący do malarza Vlastimila Hofmana (1881–1970), dlatego po jego śmierci, w 1973 r., nazwano ją jego imieniem.",
+      "en": "The street originated as an access road to the fortifications built around the Kościuszko Mound in 1866–1867; for strategic reasons it was laid out with hairpin bends. In 1912 it was named Lasoty, and in 1926 it was renamed Spadzista (“Steep”) because of its steep location. At that time there was only one house on it, owned by the painter Vlastimil Hofman (1881–1970), so after his death, in 1973, the street was named after him.",
+      "de": "Die Straße entstand als Zufahrt zu den Befestigungsanlagen, die 1866–1867 rund um den Kościuszko-Hügel gebaut wurden; aus strategischen Gründen wurde sie in Serpentinen angelegt. 1912 erhielt sie den Namen Lasoty, 1926 wurde sie wegen ihrer steilen Lage in Spadzista („Steile“) umbenannt. Damals stand dort nur ein einziges Haus, das dem Maler Vlastimil Hofman (1881–1970) gehörte; deshalb wurde sie nach seinem Tod, im Jahr 1973, nach ihm benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową, ze względów strategicznych poprowadzoną serpentyną."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty (proponowana nazwa ul. Górskiej nie znalazła uznania w oczach Rady Miejskiej), a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana była jej spadzistym położeniem. Znajdował się wówczas przy niej tylko jeden dom - własność V. Rofmana, stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Vlastimila Hofmana",
+      "precision": "range",
+      "start": 1866,
+      "end": 1867,
+      "original_label": "w l. 1866-1867",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Lasoty",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Spadzista",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Vlastimila Hofmana",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "w r. 1973",
+      "ev": {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 dotyczy tej samej ulicy (Zwierzyniec). „V. Rofmana” to błąd OCR zamiast „V. Hofmana” (potwierdza nota N1). Nazwa Górskiej była tylko odrzuconą propozycją."
+   }
+  },
+  {
+   "ref": "streets:waclawa_lipinskiego",
+   "decision": "kept",
+   "reason": "W1 wymienia cztery osoby o tym imieniu i nazwisku, a akt nie wskazuje właściwej; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. Z. Berlinga na obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:waclawa_poplawskiego",
+   "decision": "fixed",
+   "reason": "Dowody nie wskazują innej osoby o tym imieniu i nazwisku, więc usunięto flagę homonym_risk; o braku ustaleń mówi tekst i flaga no_biography.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1961,
+    "reason": "Rok nadania nieznany; najstarszy zapis tej nazwy (jeszcze bez imienia) jest w skorowidzu z 1961 r., a akt z 2001 r. to tylko korekta zapisu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:waclawa_poplawskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wacław Popławski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wacława Popławskiego; nie ustalono bliżej, o kogo chodzi. W skorowidzach ulic ogłoszonych w 1961 i 1966 r. zapisano ją jako „Popławskiego”; w 2001 r. Rada Miasta skorygowała ten zapis, dodając imię patrona.",
+      "en": "The name refers to Wacław Popławski; his identity has not been established. In the street indexes published in 1961 and 1966 it was entered as “Popławskiego”; in 2001 the City Council corrected this entry by adding the namesake’s first name.",
+      "de": "Der Name bezieht sich auf Wacław Popławski; um wen es sich dabei handelt, ist nicht näher geklärt. In den 1961 und 1966 veröffentlichten Straßenverzeichnissen war er als „Popławskiego“ eingetragen; 2001 berichtigte der Stadtrat diesen Eintrag und ergänzte den Vornamen des Namensgebers."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      },
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1961-06-28",
+      "end": null,
+      "original_label": "28 czerwca 1961 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1966-03-15",
+      "end": null,
+      "original_label": "15 marca 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wacława Popławskiego",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography",
+     "registry_correction"
+    ],
+    "note": "Uchwała z 2001 r. koryguje zapis w skorowidzach z 1961 i 1966 r., nie nadaje nazwy. Brak dowodu biograficznego, nie ustalono, o którą osobę chodzi."
+   }
+  },
+  {
+   "ref": "streets:walerego_slawka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z uchwałą i W1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. Gwardii Ludowej na obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:wapienna",
+   "decision": "fixed",
+   "reason": "Zdarzenia i opis są zgodne z M1; sprzeczność z nagłówkiem usuwa pole header. Poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: okres 1920–1929, zgodny z osią i opisem."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE: dekady zapisane cyframi (“the 1920s”, „1920er-Jahre“)."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1929,
+    "reason": "Monografia: powstała i nazwę otrzymała w latach dwudziestych XX w.; 1926 to rok źródła."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wapienna",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała i otrzymała nazwę w latach dwudziestych XX w. Nazwa miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego.",
+      "en": "The street was built and named in the 1920s. The name was related to the neighbouring lime kiln and municipal quarry.",
+      "de": "Die Straße entstand und erhielt ihren Namen in den 1920er-Jahren Der Name stand im Zusammenhang mit dem benachbarten Kalkofen und dem städtischen Steinbruch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      },
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lime",
+     "de": "Kalk"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wapienna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wapienna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:warmijska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Monografia: w 1951 r. nazwę Gnieźnieńska zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:warowna",
+   "decision": "kept",
+   "reason": "Znaczenie odczytane z przymiotnika (name_only), zdarzenia zgodne z B1; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1960,
+    "reason": "Nazwa pochodzi z uchwały nazewniczej nr 99 z 28 września 1960 r.; akt z 1996 r. zmienia tylko brzmienie jej punktu 49."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:warszawska",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: 1564 dotyczy nazwy Ku Promnikowi, a Warszawska jest poświadczona w 1807 r.; uściślono zdarzenie, opis i nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek attested 1807, zdarzenie „XIX w.” uściślone na 1807, rok dodany w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Rok nadania nieznany; najstarszy zapis nazwy Warszawska w monografii pochodzi z 1807 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:warszawska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "O tym, że była to rzeczywiście nazwa kierunkowa, świadczą często używane określenia jej przedłużenia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa kierunkowa, odnosząca się do Warszawy: przedłużenie ulicy, dzisiejszą al. 29 Listopada, często określano jako Trakt Warszawski. Ulica jest dawnym, przedlokacyjnym szlakiem handlowym, prowadzącym z rejonu Rynku w kierunku Polski północnej. Wcześniej nazywano ją Ku Promnikowi lub Na Szlaku, a w XVIII w. Szlak; obecna nazwa pojawiła się w XIX w. (poświadczona w 1807 r.).",
+      "en": "The name is directional and refers to Warsaw: the extension of the street, today’s Aleja 29 Listopada, was often called Trakt Warszawski (the Warsaw road). The street is an old trade route, older than the town’s charter, leading from the area of the Main Square towards northern Poland. Earlier it was called Ku Promnikowi or Na Szlaku, and in the 18th century Szlak; the present name appeared in the 19th century (attested in 1807).",
+      "de": "Der Name gibt die Richtung an und bezieht sich auf Warschau: Die Verlängerung der Straße, die heutige Aleja 29 Listopada, wurde oft Trakt Warszawski (Warschauer Trakt) genannt. Die Straße ist ein alter Handelsweg aus der Zeit vor der Stadtrechtsverleihung, der aus der Gegend des Hauptmarkts nach Nordpolen führte. Früher hieß sie Ku Promnikowi oder Na Szlaku, im 18. Jh. Szlak; der heutige Name kam im 19. Jh. auf (1807 belegt)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "O tym, że była to rzeczywiście nazwa kierunkowa, świadczą często używane określenia jej przedłużenia (dzisiejszej al. 29 Listopada): Trakt Warszawski (P 1836)"
+      },
+      {
+       "id": "M1",
+       "quote": "W XVI i XVIII w. drogę tę nazywano ulicą Ku Promnikowi (1564 LKról 28, 1690 Tomk 191) lub ulicą Na Szlaku"
+      },
+      {
+       "id": "M1",
+       "quote": "szlak handlowy, prowadzący z rejonu Rynku poprzez osadę przy XII-wiecznym kościele św. Floriana i Prądnik Czerwony w kierunku Polski północnej"
+      },
+      {
+       "id": "M1",
+       "quote": "w XVIII w. ulicą Szlak (P 1744, P 1785). W XIX w. przybiera już dzisiejszą nazwę ul. Warszawskiej (W 1807, OK 54)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Warsaw",
+     "de": "Warschau"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Ku Promnikowi",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "1564",
+      "ev": {
+       "id": "M1",
+       "quote": "drogę tę nazywano ulicą Ku Promnikowi (1564 LKról 28, 1690 Tomk 191)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Na Szlaku",
+      "precision": "year",
+      "start": 1574,
+      "end": null,
+      "original_label": "1574",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą Na Szlaku (In platea vulgo na Szlaku dlcta 1574 DKlep 103)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szlak",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "w XVIII w. ulicą Szlak",
+      "ev": {
+       "id": "M1",
+       "quote": "w XVIII w. ulicą Szlak (P 1744, P 1785)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Warszawska",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. przybiera już dzisiejszą nazwę ul. Warszawskiej (W 1807, OK 54)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok 1564 dotyczy nazwy Ku Promnikowi, nie Warszawska; obecna nazwa jest poświadczona od 1807 r."
+   }
+  },
+  {
+   "ref": "streets:walowa",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z M1; uzupełniono nagłówek. Poprawiono zapis dekad w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN i DE: dekady zapisane cyframi (“the 1920s”, „1920er-Jahre“)."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1961,
+    "reason": "Monografia: wytyczona i nazwana na początku lat sześćdziesiątych XX w., poświadczona w 1961 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:walowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem linii kolejowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono na początku lat sześćdziesiątych XX w. Nadana jej nazwa była wcześniej, w latach dwudziestych XX w., nieoficjalną nazwą pobliskiej ul. Lipowej i miała związek z sąsiedztwem linii kolejowej, a dokładniej wału kolejowego.",
+      "en": "The street was laid out in the early 1960s. The name it was given had earlier, in the 1920s, been an unofficial name of the nearby ulica Lipowa and was connected with the neighbouring railway line, more precisely the railway embankment (wał).",
+      "de": "Die Straße wurde Anfang der 1960er-Jahre angelegt. Der ihr verliehene Name war zuvor, in den 1920er-Jahren, ein inoffizieller Name der nahen ulica Lipowa und hing mit der benachbarten Bahnlinie zusammen, genauer mit dem Bahndamm (wał)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa była wcześniej, w latach dwudziestych, nieoficjalną nazwą pobliskiej ul. Lipowej i miała związek z sąsiedztwem linii kolejowej"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica od wału kolejowego do ul. Płaszowskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Embankment",
+     "de": "Damm"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wałowa",
+      "precision": "circa",
+      "start": 1961,
+      "end": null,
+      "original_label": "na początku lat sześćdziesiątych XX w. (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wałowa",
+      "precision": "circa",
+      "start": 1961,
+      "end": null,
+      "original_label": "na początku lat sześćdziesiątych XX w. (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961). Nadana jej nazwa była wcześniej, w latach dwudziestych, nieoficjalną nazwą pobliskiej ul. Lipowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Poświadczenie nazwy z lat dwudziestych XX w. dotyczy pobliskiej ul. Lipowej, dlatego nie jest zdarzeniem tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:wenecja",
+   "decision": "kept",
+   "reason": "Zdarzenia i opis są zgodne z M1; sprzeczność z nagłówkiem usuwa pole header.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: okres 1890–1899, zgodny z osią i opisem."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1890,
+    "end": 1899,
+    "reason": "Monografia: wytyczona i nazwana pod koniec XIX w.; 1892 to rok źródła."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:westerplatte",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1956,
+    "reason": "Monografia: nazwa obecna używana od 1956 r., po zniesieniu nazwy ul. J. Stalina."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:widok",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem monografii; uzupełniono tylko nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Monografia: w 1965 r. wytyczono ulicę i nadano jej nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "batch": "N033",
+ "items": [
+  {
+   "ref": "streets:obrony_tynca",
+   "reason": "Objaśnienie „wydarzenie związane z miejscowością Tyniec” było puste; podano wprost, że wydarzenia nie ustalono.",
+   "fixed": {
+    "ref": "streets:obrony_tynca",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrony Tyńca; nie ustalono, o które wydarzenie chodzi.",
+      "en": "The name refers to the defence of Tyniec; it has not been established which event is meant.",
+      "de": "Der Name bezieht sich auf die Verteidigung von Tyniec; es ist nicht geklärt, welches Ereignis gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Defence of Tyniec",
+     "de": "Verteidigung von Tyniec"
+    },
+    "events": [],
+    "flags": [],
+    "note": "W1 (konfederacja barska) nie wymienia Tyńca; nie użyto."
+   }
+  },
+  {
+   "ref": "streets:obroncow_warszawy",
+   "reason": "Tekst zawężał obrońców do Wojska Polskiego, choć W1 wymienia też wspierającą je ludność cywilną.",
+   "fixed": {
+    "ref": "streets:obroncow_warszawy",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Warszawy, czyli żołnierzy Wojska Polskiego i wspierającej ich ludności cywilnej, którzy bronili miasta we wrześniu 1939 r.",
+      "en": "The name refers to the defenders of Warsaw, that is, the soldiers of the Polish Army and the civilians supporting them who defended the city in September 1939.",
+      "de": "Der Name bezieht sich auf die Verteidiger Warschaus, also auf die Soldaten der Polnischen Armee und die sie unterstützenden Zivilisten, die die Stadt im September 1939 verteidigten."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Obrona Warszawy – bitwa powietrzno-lądowa stoczona w obronie Warszawy podczas kampanii wrześniowej, w dniach 1–28 września 1939 roku, przez Wojsko Polskie, wspierane przez ludność cywilną"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Warsaw",
+     "de": "Verteidiger Warschaus"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ognistych_wici",
+   "reason": "Wyrażenie podano w dopełniaczu zamiast w mianowniku, a znaczenie „wici” (wezwanie do zbrojnego stawiennictwa) sprowadzono do ogólnych „sygnałów”.",
+   "fixed": {
+    "ref": "streets:ognistych_wici",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „ogniste wici”; wici to dawny znak wzywający do zbrojnego stawienia się, a przymiotnik „ognisty” wskazuje na ogień.",
+      "en": "The name is derived from the phrase “ogniste wici”; “wici” were an old sign summoning people to arms, and the adjective “ognisty” (fiery) refers to fire.",
+      "de": "Der Name leitet sich von der Wendung „ogniste wici“ ab; „wici“ waren ein altes Zeichen, das zu den Waffen rief, und das Adjektiv „ognisty“ (feurig) verweist auf Feuer."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Fiery Signals",
+     "de": "Feuersignale"
+    },
+    "events": [],
+    "flags": []
+   }
+  }
+ ]
+}

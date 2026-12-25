@@ -1,0 +1,824 @@
+{
+ "batch": "S08-AUDIT-B019",
+ "objects": [
+  {
+   "ref": "streets:jozefa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano M1 (pełne hasło) i W1: Textorum 1385, Żydowska od XVI w. i dla całości w XVIII/XIX w., uchwała 1881, nocleg cesarza w 1773 r. zgodne; plac Józefa II słusznie pominięty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1741 – 1790”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 13 marca 1741 w Wiedniu”; M1: „JÓZEF II (1741-1790)”",
+     "fix": "PL/EN/DE: „1741 – 1790”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_becka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 70 (J. Łabuza → Józefa Becka, 14.06.1991) i biogram W1 (1894–1944, dyplomata) zgodne z tekstem i zdarzeniem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1894 – ok. 1944”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 5 czerwca 1944 w Stănești”",
+     "fix": "PL/EN/DE: „1894 – 1944”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_bellerta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jedyny dowód W1: lekarz i żołnierz I Brygady, 1887–1970; opis z samej nazwy uczciwie oznaczony, brak zdarzeń słuszny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1887 – 1970”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 19 marca 1887 w Samsonowie”",
+     "fix": "PL/EN/DE: „1887 – 1970”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_brodowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: bezimienna droga z końca XIX w., nazwa w latach trzydziestych, odcinek za Białuchą w latach pięćdziesiątych na Narzymskiego – zgodne; sporna liczba kadencji rektorskich słusznie pominięta.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "W nagłówku panelu widnieje „Data nadania nieustalona”, a niżej na tym samym panelu jest „1930–1939 · Nadanie nazwy” i opis „nazwę otrzymała w latach trzydziestych XX w.”; nagłówek przeczy ustaleniu z monografii (projekcja bierze do roku tylko daty o precyzji year/day).",
+     "evidence": "M1: „Stała się ulicą i otrzymała nazwę w latach trzydziestych (DRK 1935)”",
+     "fix": "Nagłówek: PL „Nazwa z lat 1930–1939”, EN “Named 1930–1939”, DE „Name aus den Jahren 1930–1939“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_chelmonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: malarz, realista, 7.11.1849–6.04.1914; karta, opis i tłumaczenia podają to samo, a patron pokazany jako prawdopodobny."
+  },
+  {
+   "ref": "streets:dietla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne M1: wytyczenie ok. 1866, zasypanie koryta 1878–1880, Dietlowska dla całości 1887, zarządzenie prezydenta 1933; prezydentura 1866–1874 i daty życia zgodne z W1."
+  },
+  {
+   "ref": "streets:jozefa_elsnera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: kompozytor pochodzenia niemieckiego, nauczyciel Chopina, 1769–1854; opis i role zgodne, bez zdarzeń.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1769 – 1854”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 1 czerwca 1769 w Grodkowie”",
+     "fix": "PL/EN/DE: „1769 – 1854”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_friedleina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata dwudzieste, nieoficjalna Ojcowska (1925), obecna nazwa 1926, prezydentura 1893–1904; wszystkie trzy zdarzenia i teksty zgodne."
+  },
+  {
+   "ref": "streets:jozefa_galezowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia dwóch Józefów Gałęzowskich (1834–1916 i 1877–1963); brak wyboru osoby i informacja o tym są uczciwe."
+  },
+  {
+   "ref": "streets:jozefa_grzesiaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.2019 (przecznica Spacerowej, Dębniki) i biogram J1 (1900–1975, założyciel Czarnej Trzynastki w 1918 r.) zgodne; służba w AK z W1."
+  },
+  {
+   "ref": "streets:jozefa_herzoga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 6 z 20.03.1996 (przecznica Kamedulskiej, bez dotychczasowej nazwy) i W1 (major piechoty, 1901–1983) zgodne z opisem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – 1983”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 16 marca 1901 w Osieku”",
+     "fix": "PL/EN/DE: „1901 – 1983”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_i_floriana_sawiczewskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy tylko Floriana (1797–1876, farmaceuta, chemik, lekarz); przy Józefie jawnie podano brak biogramu, nazwa poprawna."
+  },
+  {
+   "ref": "streets:jozefa_ignacego_kraszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1912 r. na stulecie urodzin, wcześniejsza zwyczajowa Marczyńskiego od właściciela terenów, Półwsie włączone w 1909 r. – zgodne we wszystkich językach; „J. J.” to błąd OCR.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1812 – ok. 1887”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa i death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 28 lipca 1812 w Warszawie, zm. 19 marca 1887 w Genewie”; M1: „(1812-1887)”",
+     "fix": "PL/EN/DE: „1812 – 1887”, bez „ok.”/„c.”/„um”; usunąć birth_circa i death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_kaluzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie na początku lat siedemdziesiątych, nazwa 1977, stadion Cracovii; daty 1896–1944 i role zgodne z M1 i W1."
+  },
+  {
+   "ref": "streets:jozefa_korzeniowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 wskazuje pisarza (1797–1863), nie Conrada ani historyka; Emaus Boczna i zmiana ok. 1951 oddane wiernie, brak linku do ujednoznacznienia słuszny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "W nagłówku panelu widnieje „Data nadania nieustalona”, a niżej na tym samym panelu jest „ok. 1951 · Zmiana nazwy – Józefa Korzeniowskiego” i opis „obecną nazwę otrzymała około 1951 r.”; nagłówek przeczy ustaleniu z monografii (projekcja bierze do roku tylko daty o precyzji year/day).",
+     "evidence": "M1: „Zmiany nazwy na obecną dokonano około r. 1951”",
+     "fix": "Nagłówek: PL „Nazwa z ok. 1951 r.”, EN “Named c. 1951”, DE „Name von um 1951“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_kostrzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1996) tylko zmienia brzmienie punktu uchwały z 26.11.1986 i tak to opisano; W2 pokazuje drugiego Kostrzewskiego, dlatego wybór archeologa podano jako najprawdopodobniejszy."
+  },
+  {
+   "ref": "streets:jozefa_kustronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: generał brygady, 1892–1939; opis i role nie wychodzą poza biogram, status „z nazwy” właściwy."
+  },
+  {
+   "ref": "streets:jozefa_mackiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 29 (Ignacego Fika → Józefa Mackiewicza, 14.06.1991); niepewność w W1 dotyczy tylko dnia urodzenia, rok 1902 pewny."
+  },
+  {
+   "ref": "streets:jozefa_marcika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: działacz komunistyczny w okręgu Kraków, 1919–1942; opis zgodny, bez twierdzeń o nadaniu nazwy."
+  },
+  {
+   "ref": "streets:jozefa_mehoffera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: malarz, projektant witraży i grafik Młodej Polski, 1869–1946; opisy PL/EN/DE zgodne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1869 – ok. 1946”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa i death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 19 marca 1869 w Ropczycach, zm. 7 lipca 1946 w Wadowicach”",
+     "fix": "PL/EN/DE: „1869 – 1946”, bez „ok.”/„c.”/„um”; usunąć birth_circa i death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_montwilla_mireckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 66 (M. Lewińskiego → Józefa Montwiłła-Mireckiego) i W1 (Mirecki ps. „Montwiłł”, 1879–1908, przywódca OB PPS) wskazują tę samą osobę."
+  },
+  {
+   "ref": "streets:jozefa_morozewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 14 to wyłącznie poprawka pisowni nazwy wymienionej już w Dz. Urz. z 1977 r.; biogram mineraloga z W1 zgodny.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” przedstawia rok poprawki pisowni jako rok nadania nazwy, a z panelu nie wynika, że ulica nosiła imię tego patrona co najmniej od 1977 r. Akt ma w wydaniu relację „renames”, więc wchodzi do pola year, wbrew zasadzie zapisanej w release_projection.py („korekta przebiegu lub pisowni nie jest nadaniem nazwy”).",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 14. „ul. Józefa Morozowicza” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Józefa Morozewicza””",
+     "fix": "Relacja aktu CXII/744/94: amends (nie renames), year = null, nagłówek „Data nadania nieustalona”. Tekst PL: „Nazwa odnosi się do Józefa Morozewicza (1865–1941), polskiego mineraloga i petrografa. W dzienniku urzędowym z 1977 r. ulica figurowała jako „Józefa Morozowicza”; w 1994 r. poprawiono pisownię na „Józefa Morozewicza”.” EN: “The name refers to Józef Morozewicz (1865–1941), a Polish mineralogist and petrographer. The official gazette of 1977 listed the street as “Józefa Morozowicza”; in 1994 the spelling was corrected to “Józefa Morozewicza”.” DE: „Der Name bezieht sich auf Józef Morozewicz (1865–1941), einen polnischen Mineralogen und Petrografen. Im Amtsblatt von 1977 war die Straße als „Józefa Morozowicza“ verzeichnet; 1994 wurde die Schreibweise zu „Józefa Morozewicza“ korrigiert.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1865 – ok. 1941”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa i death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 27 marca 1865 w Rzędzianach, zm. 12 czerwca 1941 w Warszawie”",
+     "fix": "PL/EN/DE: „1865 – 1941”, bez „ok.”/„c.”/„um”; usunąć birth_circa i death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_narzymskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: końcowa część ul. Brodowicza przemianowana ok. 1952, komediopisarz i działacz powstania (1839–1872); zgodne także z hasłem o Brodowiczu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "W nagłówku panelu widnieje „Data nadania nieustalona”, a niżej na tym samym panelu jest „ok. 1952 · Zmiana nazwy – Józefa Narzymskiego” i opis „Około 1952 r. przemianowano…”; nagłówek przeczy ustaleniu z monografii (projekcja bierze do roku tylko daty o precyzji year/day).",
+     "evidence": "M1: „Przemianowana około r. 1952 końcowa część ul. Brodowicza”",
+     "fix": "Nagłówek: PL „Nazwa z ok. 1952 r.”, EN “Named c. 1952”, DE „Name von um 1952“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1839 – ok. 1872”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 6 lipca 1872 w Jaworzu”; M1: „(1839-1872)”",
+     "fix": "PL/EN/DE: „1839 – 1872”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_ostafina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 95 (W. Razina → Józefa Ostafina, 14.06.1991) i W1 (inżynier rolnictwa, polityk, legionista, 1894–1947) zgodne z tekstem.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1894 – 1947”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 7 marca 1894 w Sułkowicach”",
+     "fix": "PL/EN/DE: „1894 – 1947”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_pankiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: malarz, grafik i pedagog, 1866–1940; opis i role w trzech językach zgodne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1866 – ok. 1940”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 4 lipca 1940 w La Ciotat”",
+     "fix": "PL/EN/DE: „1866 – 1940”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_rostafinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona i nazwana w 1971 r., dyrektor Ogrodu Botanicznego; rok śmierci słusznie wzięto z W1 (1928) zamiast błędu druku 1828."
+  },
+  {
+   "ref": "streets:jozefa_rzebika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: dyrektor kolei, naczelnik stacji i parowozowni w Płaszowie, 1883–1966; wzmianki W1 o uhonorowaniu ulicą zgodnie z regułami nie użyto jako dowodu nadania."
+  },
+  {
+   "ref": "streets:jozefa_sarego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Łąka św. Sebastiana, Zielona (1878), zatwierdzenie 1882, zmiana 1932 – cztery zdarzenia i teksty zgodne; Sare jako architekt i wiceprezydent potwierdzony w M1 i W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1850 – ok. 1929”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 23 marca 1929 w Krakowie”; M1: „(1850-1929)”",
+     "fix": "PL/EN/DE: „1850 – 1929”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_sawy_calinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 97 (H. Rogowa → Sawy Calińskiego) z etykietą w brzmieniu aktu; „ok. 1736” rzeczywiście stoi w W1, więc przybliżenie jest tu właściwe."
+  },
+  {
+   "ref": "streets:jozefa_stepnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to ujednoznacznienie z trzema osobami (piłkarz, tenor, polityk); pozostawienie patrona nieustalonego i brak dat są prawidłowe."
+  },
+  {
+   "ref": "streets:jozefa_szujskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona na początku XX w., nazwa z 1903 r. (przypis „DRK 1803” to literówka), twórca krakowskiej szkoły historycznej; W1 potwierdza biogram.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1835 – 1883”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 16 czerwca 1835 w Tarnowie”; M1: „(1835-1883)”",
+     "fix": "PL/EN/DE: „1835 – 1883”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_turbasy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 12.04.2017 (odcinek Powstańców Wielkopolskich – Klimeckiego, Podgórze) oraz biogramy J1 i W1 (krawiec, 1921–2010) zgodne z panelem."
+  },
+  {
+   "ref": "streets:jozefa_unruga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 16 (Czterech Pancernych → Józefa Unruga, 1991); akt B2 z 2000 r. słusznie tylko jako przebieg; dowódca Floty 1925–1939 wg W1."
+  },
+  {
+   "ref": "streets:jozefa_warszewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: podróżnik, botanik i ogrodnik, 1812–1866; opis powtarza biogram bez dodatków, brak dowodu nadania zaznaczony."
+  },
+  {
+   "ref": "streets:jozefa_wybickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: arteria wytyczona i nazwana w 1981 r. w miejscu Lawendowej (od 1965 r.) i części Pod Fortem; W2 potwierdza ten sam przebieg, odsyłacz X1 do innych ulic słusznie pominięty.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1747 – ok. 1822”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 10 marca 1822 w Manieczkach”; M1: „(1747-1822)”",
+     "fix": "PL/EN/DE: „1747 – 1822”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "W polu portretu patrona wydanie wskazuje rysunek herbu, plik „POL_COA_Rogala.svg”; drawer.js wstawia go jako portret z tekstem alternatywnym „Józef Wybicki”, a herb nie przedstawia tej osoby.",
+     "evidence": "staging/release-2026-12-24/data/krakow_streets.geojson, patrons[0].image.file_page_url = …/File:POL_COA_Rogala.svg; W1: „herbu Rogala”",
+     "fix": "Usunąć pole image u tego patrona (PL/EN/DE bez ilustracji)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_lepkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: archeolog, historyk i rektor UJ, 1826–1894; opis i role zgodne, status „z nazwy” uczciwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1826 – 1894”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 4 lipca 1826 w Krakowie”",
+     "fix": "PL/EN/DE: „1826 – 1894”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefa_lobodowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 6 z 16.10.1996 (przecznica Borowinowej, Dzielnica X, ulica bez nazwy) i W1 (poeta, prozaik, tłumacz, 1909–1988) zgodne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1909 – 1988”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 19 marca 1909 w Purwiszkach”",
+     "fix": "PL/EN/DE: „1909 – 1988”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jozefitow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa z 1926 r. od zakładu Józefitów, fundacja P. Michałowskiego z 1849 r., zakonnicy 1857–1867; rok 1849 nie trafił do dziejów ulicy, związek pośredni oznaczony poprawnie."
+  },
+  {
+   "ref": "streets:jozefinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczona pod koniec XVIII w., „alte post strasse”, potem nazwa ku czci Józefa II; brak roku nadania w M1 uczciwie pokazany jako nieustalony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1741 – 1790”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „ur. 13 marca 1741 w Wiedniu”",
+     "fix": "PL/EN/DE: „1741 – 1790”, bez „ok.”/„c.”/„um”; usunąć birth_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jeczmienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „jęczmień” (barley / Gerste) poprawne językowo i nie twierdzi nic o miejscu."
+  },
+  {
+   "ref": "streets:kacza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; wyprowadzenie od „kaczka” (duck / Ente) i literal poprawne, bez domysłów o motywacji."
+  },
+  {
+   "ref": "streets:kaczencowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; kaczeniec = knieć błotna, odpowiedniki marsh marigold i Sumpfdotterblume właściwe."
+  },
+  {
+   "ref": "streets:kaczorowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano oba odczytania (samiec kaczki albo nazwisko Kaczor) i wprost nierozstrzygnięcie, drake / Erpel poprawne."
+  },
+  {
+   "ref": "streets:kadecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20.03.1996 zmienia nazwę „Kazimierza Wielkiego boczna” na „Kadecka”, zdarzenie właściwe; artykuł W1 o Korpusie Kadetów słusznie nieużyty jako motywacja.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Opis ogranicza się do „Nazwa utworzona od rzeczownika „kadet”.”: nie podaje poprzedniej nazwy ulicy, choć jest w cytowanej uchwale i nigdzie indziej na panelu jej nie ma, ani znaczenia słowa.",
+     "evidence": "B1: „Zmienia się nazwy: 3/ ul. Kazimierza Wielkiego boczna położonej w Dzielnicy V na- ul. Kadecka”",
+     "fix": "PL: „Nazwa utworzona od rzeczownika „kadet” (uczeń szkoły wojskowej). Nadano ją w 1996 r. w miejsce nazwy Kazimierza Wielkiego boczna.” EN: “The name is derived from the noun “kadet” (cadet, a pupil of a military school). It was given in 1996, replacing the name Kazimierza Wielkiego boczna.” DE: „Der Name ist vom Substantiv „kadet“ (Kadett, Schüler einer Militärschule) abgeleitet. Er wurde 1996 anstelle des Namens Kazimierza Wielkiego boczna vergeben.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:kadrowki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: 6 Sierpnia (ok. 1931), Kadrówki 1932, Biblioteczna 1952, przywrócenie 14.06.1991; 6 sierpnia objaśniono jako datę wymarszu, nie aktu, a rok 1991 w nagłówku ma pokrycie w uchwale."
+  },
+  {
+   "ref": "streets:kaimska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza wzgórze Kaim w południowej części dawnego Bieżanowa, zgodne z położeniem ulicy w Dzielnicy XII; pochodzenie podane tylko z brzmienia."
+  },
+  {
+   "ref": "streets:kajetana_kozmiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 5 z 16.10.1996 (przecznica Syreńskiego, Dzielnica X) i W1 (prawnik i poeta klasycysta, 1771–1856) zgodne; rok nadania widoczny w nagłówku i dziejach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1771 – ok. 1856”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+     "evidence": "W1: „zm. 7 marca 1856 w Piotrowicach”",
+     "fix": "PL/EN/DE: „1771 – 1856”, bez „ok.”/„c.”/„um”; usunąć death_circa. W projekcji wymagać granicy słowa: (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kajetana_stefanowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 21.03.2012 nadaje nazwę bez biogramu, a W2 wymienia prawnika (1877–1924) i malarza (1886–1920); nierozstrzygnięcie osoby i rok 2012 są poprawne."
+  },
+  {
+   "ref": "streets:kaktusowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów; odczytanie od „kaktus” poprawne w PL i EN, sprawdzono osobno zapis niemiecki.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE podaje jako podstawę nazwy niemiecki rzeczownik „Kaktus“ zamiast polskiego „kaktus“, bez tłumaczenia słowa: „Der Name ist vom Substantiv „Kaktus“ (Sukkulente) abgeleitet.” PL i EN mówią o polskim słowie.",
+     "evidence": "Tekst PL: „Nazwa utworzona od rzeczownika „kaktus” (roślina sukulentowa).”; EN: “kaktus” (cactus, a succulent plant)",
+     "fix": "PL i EN bez zmian. DE: „Der Name ist vom Substantiv „kaktus“ (Kaktus, eine sukkulente Pflanze) abgeleitet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:kalinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; kalina = guelder rose / Schneeball (krzew), opis krzewu zgodny we wszystkich językach i bez twierdzeń o miejscu."
+  }
+ ]
+}

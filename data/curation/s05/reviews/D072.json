@@ -1,0 +1,910 @@
+{
+ "batch": "D072",
+ "items": [
+  {
+   "ref": "streets:suche_laki",
+   "decision": "accepted",
+   "reason": "Akt B1 z 2000 r. dotyczy tej ulicy, znaczenie słów odczytane bez twierdzeń o terenie, zdarzenie i tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:sudolska",
+   "decision": "corrected",
+   "reason": "Brak literal dla przymiotnika od nazwy miejscowej (reguła: podać nazwę podstawową); reszta zgodna z aktem B1.",
+   "fixed": {
+    "ref": "streets:sudolska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Sudół. Ulicę nazwano uchwałą Rady Miasta w 1996 r.",
+      "en": "The name is derived from the name Sudół. The street was named by a City Council resolution in 1996.",
+      "de": "Der Name wurde vom Namen Sudół abgeleitet. Die Straße wurde 1996 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Sudolska - położonej w Dzielnicy III, przecznicy z ul. Majora"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sudół",
+     "de": "Sudół"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sudolska",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "z dnia 1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Sudolska"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:sukiennicza",
+   "decision": "corrected",
+   "reason": "Nazwa od fabryki sukna nie jest patronatem pośrednim (kind none zamiast indirect), w EN/DE pozostał polski biernik „Koletek Boczną”, brakowało motywacji dawnej nazwy i literal dla słowa znaczącego.",
+   "fixed": {
+    "ref": "streets:sukiennicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Historyczną jej motywacją był fakt, że pod koniec XVIII w. Ks. Wacław Sierakowski, kanonik katedralny, około r. 1790 założył nad Starą Wisłq, między Ś. Agnieszką a Koletkami fabrykę sukna"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do fabryki sukna, którą około 1790 r. założył nad Starą Wisłą ks. Wacław Sierakowski, kanonik katedralny. Uliczka powstała pod koniec XIX w. Początkowo nazywano ją nieoficjalnie ul. św. Stanisława (ze względu na bliskość Skałki), później ul. Koletek Boczną, a obecną nazwę nadano w 1951 r.",
+      "en": "The name refers to a cloth factory which the cathedral canon Father Wacław Sierakowski founded by the Old Vistula around 1790. The little street came into being at the end of the 19th century. At first it was unofficially called ul. św. Stanisława (because Skałka is close by), later ul. Koletek Boczna; the present name was given in 1951.",
+      "de": "Der Name bezieht sich auf eine Tuchfabrik, die der Domherr Wacław Sierakowski um 1790 an der Alten Weichsel gründete. Die kleine Straße entstand Ende des 19. Jahrhunderts. Zunächst nannte man sie inoffiziell ul. św. Stanisława (wegen der Nähe zur Skałka), später ul. Koletek Boczna; den heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Historyczną jej motywacją był fakt, że pod koniec XVIII w. Ks. Wacław Sierakowski, kanonik katedralny, około r. 1790 założył nad Starą Wisłq, między Ś. Agnieszką a Koletkami fabrykę sukna"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Clothmakers’",
+     "de": "Tuchmacher"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Sukiennicza",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Uliczka powstała pod koniec XIX W., w okresie, gdy porządkowano najbliższą Wisły część ul. Dietla, położoną na zasypanym w latach osiemdziesiątych XIX w. korycie Starej Wisły."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "św. Stanisława",
+      "precision": "year",
+      "start": 1916,
+      "end": null,
+      "original_label": "ul. św. Stanisława (P 1916)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę początkowo nieoficjalnie nazywano (ze względu na bliskość Skałki) ul. św. Stanisława (P 1916), późnIej ul. Koletek Boczną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Sukiennicza",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od fabryki sukna założonej przez kanonika, nie od osoby."
+   }
+  },
+  {
+   "ref": "streets:sulislawa",
+   "decision": "corrected",
+   "reason": "Tekst pomijał rok nadania nazwy z aktu B1 (2000), a oczywiste pochodzenie od imienia Sulisław opatrzono zbędnym „wydaje się”.",
+   "fixed": {
+    "ref": "streets:sulislawa",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od imienia męskiego Sulisław. Ulicę nazwano uchwałą Rady Miasta w 2000 r.",
+      "en": "The name is formed from the male given name Sulisław. The street was named by a City Council resolution in 2000.",
+      "de": "Der Name ist vom männlichen Vornamen Sulisław gebildet. Die Straße wurde 2000 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "10/ ul. Sulisława /wg PESEL ul. Sulisława/ - położonej w Dzielnicy XVII, przecznicy z ul. Za Ogrodem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sulisława",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 10/ ul. Sulisława"
+      }
+     }
+    ],
+    "flags": [
+     "name_origin_from_form"
+    ],
+    "note": "Akt nie wskazuje konkretnej osoby; pochodzenie od imienia odczytane z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "streets:swoboda",
+   "decision": "corrected",
+   "reason": "Nazwa pochodzi od nazwy terenowej (category local_place, nie quality), tekst pomijał istnienie ulicy już na początku XX w., a odsyłacz X1 dotyczy innej ulicy i nie jest konfliktem.",
+   "fixed": {
+    "ref": "streets:swoboda",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Prawdopodobnie była to przeniesiona na nazwę ulicy nazwa terenowa Swoboda."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie przeniesiona z nazwy terenowej Swoboda. Ulica istniała już na początku XX w. pod nieoficjalną, zwyczajową nazwą ul. Jelonków, od właścicieli okolicznych gruntów. Obecną nazwę nadano jej w 1912 r., po rozszerzeniu granic miasta. Później pojawiała się czasem w formie dopełniaczowej: ul. Swobody.",
+      "en": "The name was probably transferred from the field name Swoboda. The street already existed at the beginning of the 20th century under the unofficial, customary name ul. Jelonków, after the owners of the surrounding land. It received its present name in 1912, after the city limits had been extended. Later the name sometimes appeared in the genitive form, ul. Swobody.",
+      "de": "Der Name wurde wahrscheinlich vom Flurnamen Swoboda übertragen. Die Straße bestand bereits Anfang des 20. Jahrhunderts unter dem inoffiziellen, gebräuchlichen Namen ul. Jelonków, nach den Eigentümern der umliegenden Grundstücke. Den heutigen Namen erhielt sie 1912 nach der Erweiterung der Stadtgrenzen. Später kam der Name zuweilen in der Genitivform ul. Swobody vor."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1912, po rozszerzeniu granic miasta, nadano jej nazwę obecną (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Prawdopodobnie była to przeniesiona na nazwę ulicy nazwa terenowa Swoboda."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca już na początku XX w., nosiła nieoficjalną, zwyczajową nazwę ul. Jelonków (byli to właściciele okolicznych gruntów)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Freedom",
+     "de": "Freiheit"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Swoboda",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, istniejąca już na początku XX w., nosiła nieoficjalną, zwyczajową nazwę ul. Jelonków (byli to właściciele okolicznych gruntów). W r. 1912, po rozszerzeniu granic miasta, nadano jej nazwę obecną (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "xref_other_targets"
+    ],
+    "note": "Odsyłacz X1 (Swoboda → al. Krasińskiego) dotyczy innej, dawnej ulicy o tej samej nazwie; nie użyty jako dowód. M1 (Ludwinów) dotyczy tego obiektu."
+   }
+  },
+  {
+   "ref": "streets:swoszowicka",
+   "decision": "corrected",
+   "reason": "Tekst gubił, że 1928 r. to pierwsze poświadczenie nazwy, i pomijał rolę drogi przy fortyfikacjach z lat 1855–1870; brak literal dla przymiotnika od miejscowości.",
+   "fixed": {
+    "ref": "streets:swoszowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako droga od przeprawy przez Wisłę w kierunku Swoszowic i Świątnik istniała już w średniowieczu"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Swoszowic, w których kierunku prowadziła droga od przeprawy przez Wisłę, istniejąca już w średniowieczu. W latach 1855–1870, gdy powstawały fortyfikacje twierdzy Kraków, stała się także drogą dojazdową do jednego z szańców. Jako ulica o obecnej nazwie pojawiła się po raz pierwszy w źródle z 1928 r.",
+      "en": "The name is formed from Swoszowice, the place towards which the road from the Vistula crossing led; the road already existed in the Middle Ages. In 1855–1870, when the fortifications of the Kraków Fortress were being built, it also became an access road to one of the redoubts. As a street with its present name it first appeared in a source from 1928.",
+      "de": "Der Name ist von Swoszowice abgeleitet, dem Ort, zu dem die Straße vom Weichselübergang führte; sie bestand bereits im Mittelalter. In den Jahren 1855–1870, als die Befestigungen der Festung Krakau entstanden, wurde sie auch zur Zufahrtsstraße zu einer der Schanzen. Als Straße mit dem heutigen Namen erscheint sie erstmals in einer Quelle aus dem Jahr 1928."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako droga od przeprawy przez Wisłę w kierunku Swoszowic i Świątnik istniała już w średniowieczu"
+      },
+      {
+       "id": "M1",
+       "quote": "Gdy w L 1855-1870 powstawały kolejne systemy fortyfikacyjne twierdzy Kraków, stała się także drogą dojazdową do jednego z szańców"
+      },
+      {
+       "id": "M1",
+       "quote": "Jako ulica o obecnej nazwie pojawiła się po raz pierwszy w DRK 1928."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Swoszowice",
+     "de": "Swoszowice"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Swoszowicka",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "po raz pierwszy w DRK 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Jako ulica o obecnej nazwie pojawiła się po raz pierwszy w DRK 1928."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:sybirakow",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1997 r. dotyczy tej ulicy, grupa jednoznaczna i opisana zgodnie z W1, zdarzenie oraz EN/DE poprawne."
+  },
+  {
+   "ref": "streets:symfoniczna",
+   "decision": "corrected",
+   "reason": "Tekst pomijał wytyczenie ulicy w 1965 r., a flaga ocr_truncated_source jest błędna, bo hasło jest kompletne („Szczepańska” to żywa pagina).",
+   "fixed": {
+    "ref": "streets:symfoniczna",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na zasadzie asocjacji z nazwami okolicznych ulic (Szopena, Szymanowskiego, Karłowicza), których patronami byli słynni kompozytorzy polscy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od przymiotnika „symfoniczny”, związanego z symfonią. Ulicę wytyczono i nazwano w 1965 r. przez skojarzenie z nazwami okolicznych ulic (Szopena, Szymanowskiego, Karłowicza), których patronami byli słynni polscy kompozytorzy.",
+      "en": "The name comes from the adjective “symfoniczny” (symphonic), relating to the symphony. The street was laid out and named in 1965, by association with the names of nearby streets (Szopena, Szymanowskiego, Karłowicza), which commemorate famous Polish composers.",
+      "de": "Der Name stammt vom Adjektiv „symfoniczny“ (sinfonisch), das sich auf die Sinfonie bezieht. Die Straße wurde 1965 angelegt und benannt, in Anlehnung an die Namen umliegender Straßen (Szopena, Szymanowskiego, Karłowicza), deren Namensgeber berühmte polnische Komponisten waren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nazwę nadano jej w r. 1965 (W 1966)"
+      },
+      {
+       "id": "M1",
+       "quote": "na zasadzie asocjacji z nazwami okolicznych ulic (Szopena, Szymanowskiego, Karłowicza), których patronami byli słynni kompozytorzy polscy"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Symphonic",
+     "de": "Sinfonisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Symfoniczna",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "Ulicę wytyczono i nazwę nadano jej w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nazwę nadano jej w r. 1965 (W 1966) - na zasadzie asocjacji z nazwami okolicznych ulic (Szopena, Szymanowskiego, Karłowicza),"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Symfoniczna",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "nazwę nadano jej w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nazwę nadano jej w r. 1965 (W 1966) - na zasadzie asocjacji z nazwami okolicznych ulic (Szopena, Szymanowskiego, Karłowicza),"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Słowo „Szczepańska” na końcu M1 to żywa pagina następnej strony, nie urwane hasło."
+   }
+  },
+  {
+   "ref": "streets:szaflarska",
+   "decision": "corrected",
+   "reason": "Tekst nie mówił, że w 1965 r. nadano właśnie obecną nazwę, etymologia nie miała cytatu o Szaflarach, w DE wieś oddano jako „Ortschaft”, brakowało literal; sąsiednia dzielnica w M nie wymaga flagi.",
+   "fixed": {
+    "ref": "streets:szaflarska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa (od nazwy miejscowej Szaflary, wsi na Podhalu) pochodzi z tego samego kręgu tematycznego, co nazwy sąsiednich ulic (Orawska, Spiska)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wsi Szaflary na Podhalu i należy do tego samego kręgu tematycznego co nazwy sąsiednich ulic Orawska i Spiska. Nadano ją w 1965 r. części dotychczasowej ul. Tureckiej, położonej na prawym brzegu Wilgi; odrębna nazwa stała się konieczna po przesunięciu koryta rzeki w okresie międzywojennym. Motywacją było prawdopodobnie położenie tych ulic w południowej części miasta.",
+      "en": "The name comes from Szaflary, a village in the Podhale region, and belongs to the same thematic group as the names of the neighbouring streets Orawska and Spiska. It was given in 1965 to a part of what had been ul. Turecka, on the right bank of the Wilga; a separate name had become necessary after the river bed was shifted in the interwar period. The motive was probably the location of these streets in the southern part of the city.",
+      "de": "Der Name stammt vom Dorf Szaflary in der Region Podhale und gehört zum gleichen Themenkreis wie die Namen der benachbarten Straßen Orawska und Spiska. Er wurde 1965 einem Teil der bisherigen ul. Turecka am rechten Ufer der Wilga gegeben; ein eigener Name war nötig geworden, nachdem das Flussbett in der Zwischenkriegszeit verlegt worden war. Der Grund war wahrscheinlich die Lage dieser Straßen im südlichen Teil der Stadt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przemianowana w r. 1965 część dotychczasowej ul. Tureckiej, położona na prawym brzegu Wilgi."
+      },
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa (od nazwy miejscowej Szaflary, wsi na Podhalu) pochodzi z tego samego kręgu tematycznego, co nazwy sąsiednich ulic (Orawska, Spiska)."
+      },
+      {
+       "id": "M1",
+       "quote": "Motywacją nadania było prawdopodobnie położenie tych ulic w południowej części miasta."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Szaflary",
+     "de": "Szaflary"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Szaflarska",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "Przemianowana w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana w r. 1965 część dotychczasowej ul. Tureckiej, położona na prawym brzegu Wilgi."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Ludwinów w M sąsiaduje z Podgórzem (GIS XIII); ten sam obiekt."
+   }
+  },
+  {
+   "ref": "streets:szaserow",
+   "decision": "corrected",
+   "reason": "Źródło mówi o formacjach rozpowszechnionych w okresie napoleońskim, nie wyłącznie „z okresu”; w EN/DE pozostawiono polskie „szaserzy”, a literal DE „Jäger” bez kontekstu znaczy myśliwy.",
+   "fixed": {
+    "ref": "streets:szaserow",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Szaserzy (fr. chasseur – strzelec) – formacje lekkiej piechoty (strzelcy piesi) lub kawalerii (strzelcy konni), rozpowszechnione w okresie wojen napoleońskich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do szaserów (fr. chasseur – strzelec), czyli formacji lekkiej piechoty lub kawalerii, rozpowszechnionych w okresie wojen napoleońskich. Ulicę nazwano uchwałą Rady Miasta w 2000 r.",
+      "en": "The name refers to the chasseurs (French chasseur, “rifleman”), light infantry or cavalry formations that were widespread during the Napoleonic Wars. The street was named by a City Council resolution in 2000.",
+      "de": "Der Name bezieht sich auf die Chasseurs (französisch chasseur, „Schütze“), Verbände der leichten Infanterie oder Kavallerie, die während der Napoleonischen Kriege verbreitet waren. Die Straße wurde 2000 durch Beschluss des Stadtrats benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Szaserów /wg PESEL ul. Szaserów/ - projektowanej w Dzielnicy VII przecznicy z ul. Powstania Styczniowego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chasseurs",
+     "de": "Chasseurs"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Szaserów",
+      "precision": "day",
+      "start": "2000-03-22",
+      "end": null,
+      "original_label": "z dnia 2000-03-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVI/358/00 z dnia 2000-03-22, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Szaserów"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:szczepana_humberta",
+   "decision": "corrected",
+   "reason": "W EN/DE „in the twenties”/„Zwanzigerjahren” bez wieku (PL ma XX w.), „founder” zamiast fundatora z testamentu, pominięta bliskość szkoły jako motyw; błędna uwaga o urwanym biogramie.",
+   "fixed": {
+    "ref": "streets:szczepana_humberta",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Szczepan Humbert",
+       "birth": 1756,
+       "death": 1829,
+       "wiki": "W1",
+       "role": {
+        "pl": "architekt pochodzenia francuskiego",
+        "en": "architect of French origin",
+        "de": "Architekt französischer Herkunft"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "SZCZEPAN HUMBERT (1756-1829), architekt pochodzenia francuskiego, od 1775 r. działający w Polsce"
+        },
+        {
+         "id": "W1",
+         "quote": "Szczepan Humbert (wym. [œ̃bɛʁ]; ur. 25 lipca 1756 w Paryżu, zm. 19 marca 1829 w Krakowie) – architekt pochodzenia francuskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej (zlokalizowanej w sąsiedztwie), której fundatorem był Szczepan Humbert"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Szczepana Humberta (1756–1829), architekta pochodzenia francuskiego, fundatora Krakowskiej Szkoły Przemysłowej, zlokalizowanej w sąsiedztwie. Ulica, wytyczona w latach dwudziestych XX w., otrzymała w 1926 r. nazwę Żabia; w 1935 r., w setną rocznicę powstania szkoły, zmieniono ją na obecną.",
+      "en": "The name refers to Szczepan Humbert (1756–1829), an architect of French origin and the benefactor who endowed the Kraków Industrial School, located nearby. The street, laid out in the twenties of the 20th century, was named Żabia in 1926; in 1935, on the hundredth anniversary of the school’s founding, this was changed to the present name.",
+      "de": "Der Name bezieht sich auf Szczepan Humbert (1756–1829), einen Architekten französischer Herkunft und Stifter der in der Nachbarschaft gelegenen Krakauer Industrieschule. Die in den Zwanzigerjahren des 20. Jahrhunderts angelegte Straße erhielt 1926 den Namen Żabia; 1935, zum hundertsten Jahrestag der Gründung der Schule, wurde er in den heutigen geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej (zlokalizowanej w sąsiedztwie), której fundatorem był Szczepan Humbert."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Szczepana Humberta",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Żabia",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926 otrzymała nazwę ul. Żabiej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, w r. 1926 otrzymała nazwę ul. Żabiej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Szczepana Humberta",
+      "precision": "year",
+      "start": 1935,
+      "end": null,
+      "original_label": "Nazwę na obecną zmieniono w r. 1935",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę na obecną zmieniono w r. 1935, kiedy obchodzono setną rocznicę powstania Krakowskiej Szkoły Przemysłowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa Żabia do 1912 r. należała do sąsiedniej al. Mickiewicza; to nie jest zdarzenie tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:szczepanska",
+   "decision": "corrected",
+   "reason": "Label poświadczenia z 1302 r. był współczesnym tłumaczeniem zamiast formy ze źródła, a tekst pomijał pochodzenie ulicy z okresu lokacji; dodano łacińskie poświadczenie z 1313 r.",
+   "fixed": {
+    "ref": "streets:szczepanska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przytoczone wyżej cytaty wyjaśniają także pochodzenie nazwy: kościół św. Szczepana, zbudowany prawdopodobnie w XIII w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kościoła św. Szczepana, zbudowanego prawdopodobnie w XIII w., który do XIX w. stał na obecnym placu Szczepańskim. To jedna z najstarszych ulic, pochodząca z okresu lokacji miasta. W źródłach wymieniana jest od 1302 r., a polska forma Szczepańska od 1564 r. Do końca XVIII w. ulica była dłuższa i dochodziła do muru miejskiego.",
+      "en": "The name comes from the church of St Stephen (św. Szczepan), probably built in the 13th century, which stood until the 19th century on what is now Plac Szczepański. It is one of the oldest streets, dating from the time of the city’s foundation charter. It is mentioned in sources from 1302, and the Polish form Szczepańska from 1564. Until the end of the 18th century the street was longer and reached the city wall.",
+      "de": "Der Name stammt von der Stephanskirche (kościół św. Szczepana), die wahrscheinlich im 13. Jahrhundert erbaut wurde und bis ins 19. Jahrhundert auf dem heutigen Plac Szczepański stand. Es ist eine der ältesten Straßen und stammt aus der Zeit der Lokation der Stadt. In Quellen wird sie seit 1302 erwähnt, die polnische Form Szczepańska seit 1564. Bis Ende des 18. Jahrhunderts war die Straße länger und reichte bis an die Stadtmauer."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przytoczone wyżej cytaty wyjaśniają także pochodzenie nazwy: kościół św. Szczepana, zbudowany prawdopodobnie w XIII w."
+      },
+      {
+       "id": "M1",
+       "quote": "In Sinte Stepanis Gasse 1302 RmK I, 21"
+      },
+      {
+       "id": "M1",
+       "quote": "ś. Anny, Szczepańskiej 1564 LKról 13"
+      },
+      {
+       "id": "M1",
+       "quote": "Jedna z najstarszych ulic, pochodząca z okresu lokacji miasta."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Sinte Stepanis Gasse",
+      "precision": "year",
+      "start": 1302,
+      "end": null,
+      "original_label": "In Sinte Stepanis Gasse 1302",
+      "ev": {
+       "id": "M1",
+       "quote": "W źródłach łacińskich i niemieckich wymieniana od początku XIV w.: In Sinte Stepanis Gasse 1302 RmK I, 21"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea sancti Stephani",
+      "precision": "year",
+      "start": 1313,
+      "end": null,
+      "original_label": "1313",
+      "ev": {
+       "id": "M1",
+       "quote": "In platea sancti Stephani 1313 RmK I, 265"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szczepańska",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "Szczepańskiej 1564",
+      "ev": {
+       "id": "M1",
+       "quote": "Polskie formy notowane są od drugiej połowy XVI w.: Z tych to ulic: ś. Anny, Szczepańskiej 1564 LKról 13"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:szczepanski",
+   "decision": "corrected",
+   "reason": "Tekst sugerował, że kościółek św. św. Macieja i Mateusza stał do 1802 r. (zburzony w 1801), pomijał powstanie placu, motyw nazwy z 1811 r. i próbę z 1821 r.; w EN/DE zostały polskie imiona świętych, a zakres powstania 1800–1819 przeczy poświadczeniu z 1807 r.",
+   "fixed": {
+    "ref": "streets:szczepanski",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na który składały się: XIII-wieczny kościół św. Szczepana (rozebrany w r. 1802)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Plac powstał na początku XIX w. po rozebraniu kościoła św. Szczepana (w 1802 r.) i sąsiednich zabudowań, w tym klasztoru i kolegium jezuickiego. Od początku nazywano go placem Szczepańskim przez analogię do nazwy ulicy, pochodzącej od tego kościoła. W 1811 r. nadano mu urzędowo nazwę plac Gwardii Narodowej, bo ćwiczyła tu ta formacja; w 1821 r. próbowano nadać ją ponownie, ale w źródle z 1836 r. występuje już tylko plac Szczepański.",
+      "en": "The square was created at the beginning of the 19th century after the church of St Stephen (św. Szczepan) was pulled down (in 1802) along with neighbouring buildings, including the Jesuit monastery and college. From the start it was called Plac Szczepański by analogy with the name of the street, which comes from that church. In 1811 it was officially named Plac Gwardii Narodowej (National Guard Square), because that formation drilled here; in 1821 an attempt was made to assign the name again, but a source from 1836 gives only Plac Szczepański.",
+      "de": "Der Platz entstand Anfang des 19. Jahrhunderts nach dem Abriss der Stephanskirche (kościół św. Szczepana, 1802) und benachbarter Gebäude, darunter Kloster und Kolleg der Jesuiten. Von Anfang an nannte man ihn Plac Szczepański, in Anlehnung an den Namen der Straße, der von dieser Kirche stammt. 1811 erhielt er amtlich den Namen Plac Gwardii Narodowej (Platz der Nationalgarde), weil diese Formation hier exerzierte; 1821 versuchte man, den Namen erneut zu vergeben, doch eine Quelle von 1836 nennt nur noch Plac Szczepański."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na który składały się: XIII-wieczny kościół św. Szczepana (rozebrany w r. 1802)"
+      },
+      {
+       "id": "M1",
+       "quote": "N owo powstały plac nazywano od początku (W 1807) przez analogię do nazwy ulicy placem Szczepańskim."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1811 nadano mu nazwę placu Gwardii Narodowej - stanowił bowiem teren ćwiczeń tej świeżo wówczas utworzonej forlnacji."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Plac Szczepański",
+      "precision": "range",
+      "start": 1801,
+      "end": 1807,
+      "original_label": "Powstał na początku XIX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstał na początku XIX W., kiedy to rozebrano istniejący wcześniej w tym miejscu kompleks budowli"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac Szczepański",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "nazywano od początku (W 1807)",
+      "ev": {
+       "id": "M1",
+       "quote": "N owo powstały plac nazywano od początku (W 1807) przez analogię do nazwy ulicy placem Szczepańskim."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Plac Gwardii Narodowej",
+      "precision": "year",
+      "start": 1811,
+      "end": null,
+      "original_label": "W r. 1811 nadano mu nazwę placu Gwardii Narodowej",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1811 nadano mu nazwę placu Gwardii Narodowej - stanowił bowiem teren ćwiczeń tej świeżo wówczas utworzonej forlnacji."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac Szczepański",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "(P 1836) spotykamy już tylko nazwę plac Szczepański",
+      "ev": {
+       "id": "M1",
+       "quote": "nieco później (P 1836) spotykamy już tylko nazwę plac Szczepański."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:szeroka",
+   "decision": "corrected",
+   "reason": "Pominięto nieoficjalną nazwę Plac Żydowski (1880, 1885), a zastrzeżenie „prawdopodobnie dziedzictwo po rynku” dotyczy kształtu ulicy, nie pochodzenia samej nazwy.",
+   "fixed": {
+    "ref": "streets:szeroka",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta, odzwierciedlająca kształt ulicy, prawdopodobnie dziedzictwo po rynku (nawsiu) dawnej wsi Bawół"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odzwierciedla kształt ulicy, będący prawdopodobnie dziedzictwem po rynku (nawsiu) dawnej wsi Bawół. Najstarsza nazwa znaleziona w źródłach to ulica Wielka (1785 r.); w źródle z 1836 r. występuje już ulica Szeroka. W źródłach z 1880 i 1885 r. pojawia się też nazwa Plac Żydowski, widocznie nieoficjalna, ale urzędowy wykaz z 1881 r. zna tylko formę ulica Szeroka.",
+      "en": "The name reflects the shape of the street (“wide”), probably a legacy of the market place (village green) of the former village of Bawół. The oldest name found in sources is ulica Wielka (1785); a source from 1836 already has ulica Szeroka. The name Plac Żydowski (Jewish Square), evidently unofficial, also appears in sources from 1880 and 1885, but the official list of 1881 gives only the form ulica Szeroka.",
+      "de": "Der Name spiegelt die Form der Straße wider („breit“), wahrscheinlich ein Erbe des Marktplatzes (Dorfangers) des ehemaligen Dorfes Bawół. Der älteste in Quellen gefundene Name ist ulica Wielka (1785); in einer Quelle von 1836 erscheint bereits ulica Szeroka. In Quellen von 1880 und 1885 erscheint auch der offenbar inoffizielle Name Plac Żydowski (Jüdischer Platz), doch das amtliche Verzeichnis von 1881 nennt nur die Form ulica Szeroka."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pierwsza nazwa, jaką znajdujemy w źródłach, to ulica Wielka (P 1785), następnie - na P 1836 - już ulica Szeroka."
+      },
+      {
+       "id": "M1",
+       "quote": "urzędowy wykaz nazw ulic Rady Miejskiej z r. 1881 (DRK 1881) zna tylko i wyłącznie formę ulica Szeroka"
+      },
+      {
+       "id": "M1",
+       "quote": "W 1880 wprawdzie Szlak podaje: Plac Zydowski, dawniej ul. Szeroka, nazwa Plac Żydowski figuruje też na P 1885, ale była to widocznie nazwa tylko nieoficjalna"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta, odzwierciedlająca kształt ulicy, prawdopodobnie dziedzictwo po rynku (nawsiu) dawnej wsi Bawół"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wide",
+     "de": "Breite"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wielka",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "ulica Wielka (P 1785)",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsza nazwa, jaką znajdujemy w źródłach, to ulica Wielka (P 1785), następnie - na P 1836 - już ulica Szeroka."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "na P 1836 - już ulica Szeroka",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwsza nazwa, jaką znajdujemy w źródłach, to ulica Wielka (P 1785), następnie - na P 1836 - już ulica Szeroka."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac Żydowski",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "W 1880 wprawdzie Szlak podaje: Plac Zydowski, dawniej ul. Szeroka, nazwa Plac Żydowski figuruje też na P 1885, ale była to widocznie nazwa tylko nieoficjalna"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "z r. 1881 (DRK 1881)",
+      "ev": {
+       "id": "M1",
+       "quote": "urzędowy wykaz nazw ulic Rady Miejskiej z r. 1881 (DRK 1881) zna tylko i wyłącznie formę ulica Szeroka"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Plac Żydowski",
+      "precision": "year",
+      "start": 1885,
+      "end": null,
+      "original_label": "P 1885",
+      "ev": {
+       "id": "M1",
+       "quote": "W 1880 wprawdzie Szlak podaje: Plac Zydowski, dawniej ul. Szeroka, nazwa Plac Żydowski figuruje też na P 1885, ale była to widocznie nazwa tylko nieoficjalna"
+      }
+     }
+    ],
+    "flags": [
+     "xref_other_targets"
+    ],
+    "note": "Odsyłacz X1 („Szeroka, ulica” → Dominikański, plac; Karmelicka, ulica) wskazuje inne obiekty; nie użyty jako dowód."
+   }
+  },
+  {
+   "ref": "streets:szerokie_laki",
+   "decision": "accepted",
+   "reason": "Akt B1 z 1991 r. wprost zmienia nazwę ul. A. Taborowicza na Szerokie Łąki; tekst, zdarzenie i tłumaczenia zgodne z dowodem."
+  }
+ ]
+}

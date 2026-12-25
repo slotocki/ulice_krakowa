@@ -1,0 +1,1141 @@
+{
+ "batch": "D034",
+ "items": [
+  {
+   "ref": "streets:kawiory",
+   "decision": "corrected",
+   "reason": "Uchwała z 1996 r. dotyczy tylko odcinka ul. Bydgoskiej włączonego do istniejącej już ul. Kawiory, więc to zmiana zasięgu (geometry_changed), a nie nadanie nazwy; tekst uzupełniono o ten fakt, a błąd zgody liczby w DE poprawiono.",
+   "fixed": {
+    "ref": "streets:kawiory",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem nazwy bardzo starej osady, wymienionej w źródłach po raz pierwszy w r. 1318"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dawnej osady Kawiory, wymienionej w źródłach po raz pierwszy w 1318 r. Pochodzenie osady i jej nazwy jest, zdaniem historyków, mocno dyskusyjne. Według jednej z hipotez była to żydowska osada rolnicza, a jej nazwa wiązałaby się z chazarskim szczepem Kawaroi. Inna hipoteza wiąże nazwę ze średniowiecznym cmentarzem żydowskim, którego istnienie jest udokumentowane. Nazwę ulicy nadano w 1912 r., a w 1996 r. objęto nią także odcinek ul. Bydgoskiej od ul. Nawojki.",
+      "en": "The name comes from the former settlement of Kawiory, first mentioned in sources in 1318. The origin of the settlement and its name is, in the view of historians, highly debatable. One hypothesis holds that it was a Jewish farming settlement whose name would be linked to the Khazar tribe of the Kawaroi. Another links the name to a medieval Jewish cemetery whose existence is documented. The street name was given in 1912, and in 1996 it was extended to the section of ul. Bydgoska starting at ul. Nawojki.",
+      "de": "Der Name stammt von der früheren Siedlung Kawiory, die in den Quellen erstmals 1318 erwähnt wird. Die Herkunft der Siedlung und ihres Namens ist nach Ansicht der Historiker stark umstritten. Eine Hypothese sieht darin eine jüdische Ackerbausiedlung, deren Name mit dem chasarischen Stamm der Kawaroi verbunden wäre. Eine andere verbindet den Namen mit einem mittelalterlichen jüdischen Friedhof, dessen Bestehen belegt ist. Der Straßenname wurde 1912 vergeben und 1996 auf den an der ul. Nawojki beginnenden Abschnitt der ul. Bydgoska ausgedehnt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pochodzenie samej osady i jej nazwy jest - zdaniem historyków - mocno dyskusyjne."
+      },
+      {
+       "id": "M1",
+       "quote": "Jest ona upamiętnieniem nazwy bardzo starej osady, wymienionej w źródłach po raz pierwszy w r. 1318"
+      },
+      {
+       "id": "M1",
+       "quote": "Wedle jednej z hipotez miała to być rolnicza osada żydowska, pochodząca z XI w."
+      },
+      {
+       "id": "M1",
+       "quote": "Ze wspomnianym cmentarzem wiąże zagadkową nazwę K. Nitsch"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę nadano tej drodze w r. 1912"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 2: Zmienia się nazwy: 2/ odcinka ul. Bydgoskiej położonego w Dzielnicy V (pomiędzy ul. Nawojki a ul. Kawiory) na- ul. Kawiory"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ulica Kawiory",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę nadano tej drodze w r. 1912 (Czarna i Nowa Wieś były od r. 1909 dzielnicami Krakowa)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Kawiory",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 2: Zmienia się nazwy: 2/ odcinka ul. Bydgoskiej położonego w Dzielnicy V (pomiędzy ul. Nawojki a ul. Kawiory) na- ul. Kawiory"
+      }
+     }
+    ],
+    "flags": [
+     "historic_identity_uncertain"
+    ],
+    "note": "Nazwa z 1912 r. dotyczy drogi bezimiennej z planów XIX w.; ulica z XVII w. nie jest pewnie identyfikowana. Odsyłacze X1 i X2 pominięte (nie dowodzą nadania). Uchwała z 1996 r. dotyczy tylko odcinka ul. Bydgoskiej włączonego do ul. Kawiory."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_brodzinskiego",
+   "decision": "accepted",
+   "reason": "Hasło M1 (Podgórze) dotyczy tej ulicy; patron, daty 1791–1835, dawna nazwa Krakowska i zmiana w 1917 r. zgodne z cytatem."
+  },
+  {
+   "ref": "streets:kazimierza_czapinskiego",
+   "decision": "corrected",
+   "reason": "Pominięto wytyczenie ulicy pod koniec lat pięćdziesiątych (tekst i zdarzenie), zakres 1950–1959 nie oddawał określenia „pod koniec”, a zdanie „Wcześniej nosiła nazwę” nie miało właściwego podmiotu.",
+   "fixed": {
+    "ref": "streets:kazimierza_czapinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Czapiński",
+       "birth": 1882,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "działacz PPS, poseł na Sejm w latach 1919–1935",
+        "en": "activist of the Polish Socialist Party (PPS), member of the Sejm in 1919–1935",
+        "de": "Aktivist der Polnischen Sozialistischen Partei (PPS), Abgeordneter des Sejms 1919–1935"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ CZAPIŃSKI (1882-1949), związany z Krakowem działacz PPS o antykomunistycznym nastawieniu, w l. 1919-1935 poseł do Sejmu."
+        },
+        {
+         "id": "W1",
+         "quote": "Kazimierz Czapiński (ur. 6 listopada?/18 listopada 1882 w Mińsku, zm. 13 lipca 1941 w KL Auschwitz)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ CZAPIŃSKI (1882-1949), związany z Krakowem działacz PPS o antykomunistycznym nastawieniu, w l. 1919-1935 poseł do Sejmu."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Czapińskiego, związanego z Krakowem działacza PPS, posła na Sejm w latach 1919–1935. Ulicę wytyczono pod koniec lat pięćdziesiątych XX w. i nazwano ul. Mariana Bogatki; obecną nazwę nadano w 1991 r.",
+      "en": "The name commemorates Kazimierz Czapiński, an activist of the Polish Socialist Party (PPS) associated with Kraków and a member of the Sejm in 1919–1935. The street was laid out in the late fifties of the 20th century and named ul. Mariana Bogatki; the present name was given in 1991.",
+      "de": "Der Name erinnert an Kazimierz Czapiński, einen mit Krakau verbundenen Aktivisten der Polnischen Sozialistischen Partei (PPS) und Abgeordneten des Sejms in den Jahren 1919–1935. Die Straße wurde Ende der fünfziger Jahre des 20. Jahrhunderts angelegt und ul. Mariana Bogatki genannt; der heutige Name wurde 1991 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę ul. Mariana Bogatki pod koniec lat pięćdziesiątych (W 1961)."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 10/ ul. M. Bogatki - na ul. Kazimierza Czapińskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ CZAPIŃSKI (1882-1949), związany z Krakowem działacz PPS o antykomunistycznym nastawieniu, w l. 1919-1935 poseł do Sejmu."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Mariana Bogatki",
+      "precision": "range",
+      "start": 1955,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę ul. Mariana Bogatki pod koniec lat pięćdziesiątych (W 1961)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Mariana Bogatki",
+      "precision": "range",
+      "start": 1955,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę ul. Mariana Bogatki pod koniec lat pięćdziesiątych (W 1961)."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Czapińskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 10/ ul. M. Bogatki - na ul. Kazimierza Czapińskiego"
+      }
+     }
+    ],
+    "flags": [
+     "life_dates_conflict"
+    ],
+    "note": "M podaje śmierć w 1949, W w 1941; data śmierci pominięta. Dwa odrębne biogramy (Czapiński i Bogatka), nie połączono ich."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_herwina_piatka",
+   "decision": "corrected",
+   "reason": "Etymologia pomijała udokumentowaną w B1 dawną nazwę ul. Związku Walki Młodych (było tylko ogólnikowe „w ramach zmian nazw ulic”), a akt z imieniem i nazwiskiem patrona daje basis document.",
+   "fixed": {
+    "ref": "streets:kazimierza_herwina_piatka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Jan Piątek",
+       "birth": 1886,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "kapitan Legionów Polskich, ps. Herwin",
+        "en": "captain of the Polish Legions, pseudonym Herwin",
+        "de": "Hauptmann der Polnischen Legionen, Deckname Herwin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz Jan Piątek ps. Herwin (ur. 2 marca 1886 w Krakowie, zm. 20 maja 1915 w Pęcławicach Górnych) – kapitan Legionów Polskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "126/ ul. Związku Walki Młodych - na ul. Kazimierza Herwina-Piątka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kazimierza Jana Piątka, ps. Herwin (1886–1915), kapitana Legionów Polskich. W 1991 r. zastąpiła dotychczasową nazwę ul. Związku Walki Młodych.",
+      "en": "The name refers to Kazimierz Jan Piątek, pseudonym Herwin (1886–1915), a captain of the Polish Legions. In 1991 it replaced the previous name, ul. Związku Walki Młodych.",
+      "de": "Der Name bezieht sich auf Kazimierz Jan Piątek, Deckname Herwin (1886–1915), Hauptmann der Polnischen Legionen. 1991 ersetzte er den bisherigen Namen ul. Związku Walki Młodych."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "126/ ul. Związku Walki Młodych - na ul. Kazimierza Herwina-Piątka"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz Jan Piątek ps. Herwin (ur. 2 marca 1886 w Krakowie, zm. 20 maja 1915 w Pęcławicach Górnych) – kapitan Legionów Polskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Herwina-Piątka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 126/ ul. Związku Walki Młodych - na ul. Kazimierza Herwina-Piątka."
+      }
+     }
+    ],
+    "flags": [
+     "no_monograph_entry"
+    ],
+    "note": "Monografia: odsyłacz X1 prowadzi do innej ulicy (Garczyńskiego), brak hasła o tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_kordylewskiego",
+   "decision": "corrected",
+   "reason": "Brakowało jedynego datowanego zdarzenia z M1: wydzielenia ulicy z ul. Przy Rondzie w 1985 r. (dodano jako geometry_changed, bez przesądzania daty uchwały).",
+   "fixed": {
+    "ref": "streets:kazimierza_kordylewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Kordylewski",
+       "birth": 1903,
+       "death": 1981,
+       "wiki": "W1",
+       "role": {
+        "pl": "astronom, odkrywca pyłowych księżyców Ziemi",
+        "en": "astronomer, discoverer of Earth's dust moons",
+        "de": "Astronom, Entdecker der Staubmonde der Erde"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Kordylewskiego (1903–1981), wybitnego astronoma, odkrywcę pyłowych księżyców Ziemi, pracownika Uniwersytetu Jagiellońskiego. Do 1985 r. ten odcinek należał do ul. Przy Rondzie.",
+      "en": "The name commemorates Kazimierz Kordylewski (1903–1981), an eminent astronomer who discovered Earth's dust moons and worked at the Jagiellonian University. Until 1985 this section belonged to Przy Rondzie Street.",
+      "de": "Der Name erinnert an Kazimierz Kordylewski (1903–1981), einen bedeutenden Astronomen, der die Staubmonde der Erde entdeckte und an der Jagiellonen-Universität arbeitete. Bis 1985 gehörte dieser Abschnitt zur ul. Przy Rondzie."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Do r. 1985 część ul. Przy Rondzie (pomiędzy ul. Sądową a al. Pokoju)."
+      },
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ KORDYLEWSKI (1903-1981), wybitny astronom polski, odkrywca pyłowych księżyców Ziemi, pracownik Katedry Astronomii Uniwersytetu Jagiellońskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "ulica Kazimierza Kordylewskiego",
+      "precision": "year",
+      "start": 1985,
+      "end": null,
+      "original_label": "Do r. 1985 część ul. Przy Rondzie",
+      "ev": {
+       "id": "M1",
+       "quote": "Do r. 1985 część ul. Przy Rondzie (pomiędzy ul. Sądową a al. Pokoju)."
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_date",
+     "segment_history_only"
+    ],
+    "note": "Rok 1985 to granica wydzielenia z ul. Przy Rondzie („do r. 1985”), nie potwierdzona data uchwały o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_morawskiego",
+   "decision": "corrected",
+   "reason": "DE myliło PAU z inną instytucją („Polnische Akademie der Wissenschaften” to PAN) i miało błąd przypadka („Präsident” zamiast „Präsidenten”); dodano projekt ulicy z 1911 r. podany w M1.",
+   "fixed": {
+    "ref": "streets:kazimierza_morawskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Morawski",
+       "birth": 1852,
+       "death": 1925,
+       "wiki": null,
+       "role": {
+        "pl": "filolog klasyczny, historyk, profesor i rektor UJ, prezes PAU",
+        "en": "classical philologist and historian, professor and rector of the Jagiellonian University, president of the Polish Academy of Learning",
+        "de": "klassischer Philologe und Historiker, Professor und Rektor der Jagiellonen-Universität, Präsident der Polnischen Akademie der Gelehrsamkeit (PAU)"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ MORAWSKI (1852-1925), słynny filolog klasyczny, historyk. Był profesorem i rektorem Uniwersytetu Jagiellońskiego, prezesem PAU."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ MORAWSKI (1852-1925), słynny filolog klasyczny, historyk. Był profesorem i rektorem Uniwersytetu Jagiellońskiego, prezesem PAU."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Morawskiego (1852–1925), filologa klasycznego i historyka, profesora i rektora Uniwersytetu Jagiellońskiego, prezesa PAU. Ulicę projektowano już w 1911 r., a wytyczono w okresie międzywojennym; nazwę otrzymała w 1926 r.",
+      "en": "The name commemorates Kazimierz Morawski (1852–1925), a classical philologist and historian, professor and rector of the Jagiellonian University and president of the Polish Academy of Learning (PAU). The street was planned as early as 1911 and laid out in the interwar period; it was named in 1926.",
+      "de": "Der Name erinnert an Kazimierz Morawski (1852–1925), klassischen Philologen und Historiker, Professor und Rektor der Jagiellonen-Universität sowie Präsidenten der Polnischen Akademie der Gelehrsamkeit (PAU). Die Straße war bereits 1911 geplant und wurde in der Zwischenkriegszeit angelegt; ihren Namen erhielt sie 1926."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1926 (DRK 1927)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, projektowana. już w r. 1911 (DRK 1911), wytyczona została w okresie międzywojennym (w miejscu zburzonego bastionu z r. 1864)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Kazimierza Morawskiego",
+      "precision": "range",
+      "start": 1918,
+      "end": 1939,
+      "original_label": "wytyczona została w okresie międzywojennym",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, projektowana. już w r. 1911 (DRK 1911), wytyczona została w okresie międzywojennym (w miejscu zburzonego bastionu z r. 1864)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Kazimierza Morawskiego",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1926 (DRK 1927)."
+      }
+     }
+    ],
+    "flags": [
+     "wiki_unresolved_homonyms"
+    ],
+    "note": "Brak artykułu W o filologu; strony ujednoznaczniające i inni Morawscy pominięci."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_odnowiciela",
+   "decision": "corrected",
+   "reason": "W EN pozostawiono nieprzetłumaczony polski przydomek „Odnowiciel” (ustalona forma: Casimir I the Restorer), „książę” to duke/Herzog, a tekst pomijał udokumentowaną w B1 dawną nazwę ul. A. Kowalczyka.",
+   "fixed": {
+    "ref": "streets:kazimierza_odnowiciela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz I Odnowiciel",
+       "birth": 1016,
+       "death": 1058,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę z dynastii Piastów, władca Polski",
+        "en": "duke of the Piast dynasty, ruler of Poland",
+        "de": "Herzog aus dem Geschlecht der Piasten, Herrscher Polens"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz I Odnowiciel (ur. 25 lipca 1016, zm. 19 marca 1058 w Poznaniu) – książę z dynastii Piastów, władca Polski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "53/ ul. A. Kowalczyka - na ul. Kazimierza Odnowiciela"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kazimierza I Odnowiciela (1016–1058), księcia z dynastii Piastów, władcy Polski. W 1991 r. zastąpiła dotychczasową nazwę ul. A. Kowalczyka.",
+      "en": "The name refers to Casimir I the Restorer (Kazimierz I Odnowiciel, 1016–1058), a duke of the Piast dynasty and ruler of Poland. In 1991 it replaced the previous name, ul. A. Kowalczyka.",
+      "de": "Der Name bezieht sich auf Kasimir I. den Erneuerer (Kazimierz I Odnowiciel, 1016–1058), einen Herzog aus dem Geschlecht der Piasten und Herrscher Polens. 1991 ersetzte er den bisherigen Namen ul. A. Kowalczyka."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "53/ ul. A. Kowalczyka - na ul. Kazimierza Odnowiciela"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz I Odnowiciel (ur. 25 lipca 1016, zm. 19 marca 1058 w Poznaniu) – książę z dynastii Piastów, władca Polski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Odnowiciela",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 53/ ul. A. Kowalczyka - na ul. Kazimierza Odnowiciela"
+      }
+     }
+    ],
+    "flags": [
+     "monarch_identity"
+    ],
+    "note": "Akt podaje imię i przydomek władcy; biogram z W1."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_pulaskiego",
+   "decision": "corrected",
+   "reason": "M1 mówi o jednym z dowódców konfederacji, a tekst i role sugerowały jej jedynego dowódcę; pominięto przedłużenie ulicy w 1910 r., a zdanie „Wcześniej nosiła nazwę” nie miało właściwego podmiotu.",
+   "fixed": {
+    "ref": "streets:kazimierza_pulaskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Pułaski",
+       "birth": null,
+       "death": 1779,
+       "wiki": "W1",
+       "role": {
+        "pl": "jeden z dowódców konfederacji barskiej, uczestnik wojny o niepodległość Stanów Zjednoczonych",
+        "en": "one of the commanders of the Bar Confederation, participant in the American War of Independence",
+        "de": "einer der Anführer der Konföderation von Bar, Teilnehmer am Unabhängigkeitskrieg der Vereinigten Staaten"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ PUŁASKI (1746-1779), jeden z dowódcow konfederacji barskiej, w r. 1770 wraz ze swymi oddziałami zdobywał Kraków. W r. 1777 wyemigrował do Ameryki, gdzie w czasie wojny Stanów Zjednoczonych o niepodległość zginął pod Savannah."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ PUŁASKI (1746-1779), jeden z dowódcow konfederacji barskiej, w r. 1770 wraz ze swymi oddziałami zdobywał Kraków. W r. 1777 wyemigrował do Ameryki, gdzie w czasie wojny Stanów Zjednoczonych o niepodległość zginął pod Savannah."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Pułaskiego, jednego z dowódców konfederacji barskiej, który zginął w 1779 r. pod Savannah w czasie wojny o niepodległość Stanów Zjednoczonych. Ulica nosiła pierwotnie nazwę ul. Mała; przedłużono ją w 1910 r., a obecną nazwę otrzymała w 1912 r. Wiele nazw nadanych wówczas ulicom na Dębnikach nawiązywało do działalności konfederatów barskich w Krakowie.",
+      "en": "The name commemorates Kazimierz Pułaski, one of the commanders of the Bar Confederation, who was killed near Savannah in 1779 during the American War of Independence. The street was originally called ul. Mała (“Small”); it was extended in 1910 and received its present name in 1912. Many of the street names given in Dębniki at that time referred to the activity of the Bar Confederates in Kraków.",
+      "de": "Der Name erinnert an Kazimierz Pułaski, einen der Anführer der Konföderation von Bar, der 1779 während des Unabhängigkeitskriegs der Vereinigten Staaten bei Savannah fiel. Die Straße hieß ursprünglich ul. Mała („Kleine“); sie wurde 1910 verlängert und erhielt 1912 ihren heutigen Namen. Viele der damals in Dębniki vergebenen Straßennamen bezogen sich auf das Wirken der Konföderierten von Bar in Krakau."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca już przed włączeniem Dębnik do Krakowa w r. 1909, pierwotnie nazywała się ul. Mała"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      },
+      {
+       "id": "M1",
+       "quote": "teren Dębnik łączono z działalnością konfederatów barskich w Krakowie i wiele nadanych tam wówczas nazw ulic nawiązywało do tego faktu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "ulica Mała",
+      "precision": "year",
+      "start": 1910,
+      "end": null,
+      "original_label": "Przedłużona w r. 1910",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużona w r. 1910, w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Kazimierza Pułaskiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) otrzymała obecną nazwę"
+      }
+     }
+    ],
+    "flags": [
+     "life_dates_conflict"
+    ],
+    "note": "M podaje ur. 1746, W podaje 1745; data urodzenia pominięta. Śmierć 1779 zgodna w obu źródłach."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_puzaka",
+   "decision": "corrected",
+   "reason": "Etymologia pomijała udokumentowaną w B1 zmianę z dotychczasowej nazwy ul. Traktorzystów, a rok 1991 nie miał cytatu przy basis name_only.",
+   "fixed": {
+    "ref": "streets:kazimierza_puzaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Pużak",
+       "birth": 1883,
+       "death": 1950,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski działacz socjalistyczny, poseł na Sejm II RP",
+        "en": "Polish socialist activist, deputy to the Sejm of the Second Polish Republic",
+        "de": "polnischer sozialistischer Aktivist, Abgeordneter im Sejm der Zweiten Polnischen Republik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz Pużak, ps. Bazyli, Seret (ur. 26 sierpnia 1883 w Tarnopolu, zm. 30 kwietnia 1950 w Rawiczu) – polski działacz socjalistyczny, poseł na Sejm Ustawodawczy oraz I, II i III kadencji w II RP."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "111/ ul. Traktorzystów - na ul. Kazimierza Pużaka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kazimierza Pużaka (1883–1950), polskiego działacza socjalistycznego, posła na Sejm w II RP. W 1991 r. zastąpiła dotychczasową nazwę ul. Traktorzystów.",
+      "en": "The name refers to Kazimierz Pużak (1883–1950), a Polish socialist activist and deputy to the Sejm of the Second Polish Republic. In 1991 it replaced the previous name, ul. Traktorzystów.",
+      "de": "Der Name bezieht sich auf Kazimierz Pużak (1883–1950), einen polnischen sozialistischen Aktivisten und Abgeordneten des Sejms der Zweiten Polnischen Republik. 1991 ersetzte er den bisherigen Namen ul. Traktorzystów."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "111/ ul. Traktorzystów - na ul. Kazimierza Pużaka"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz Pużak, ps. Bazyli, Seret (ur. 26 sierpnia 1883 w Tarnopolu, zm. 30 kwietnia 1950 w Rawiczu) – polski działacz socjalistyczny, poseł na Sejm Ustawodawczy oraz I, II i III kadencji w II RP."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Pużaka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 111/ ul. Traktorzystów - na ul. Kazimierza Pużaka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:kazimierza_siemienowicza",
+   "decision": "corrected",
+   "reason": "Nadanie obecnej nazwy w 1975 r. nie jest dowiedzione: akt z 2001 r. podaje tylko nowe brzmienie punktu, a pierwotnego brzmienia brak; zdarzenie usunięto, a tekst sformułowano zgodnie z B1.",
+   "fixed": {
+    "ref": "streets:kazimierza_siemienowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Siemienowicz",
+       "birth": 1600,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "inżynier wojskowy, teoretyk artylerii",
+        "en": "military engineer, artillery theorist",
+        "de": "Militäringenieur, Artillerietheoretiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz Siemienowicz herbu Ostoja (ur. ok. 1600 niedaleko Rosieni na Żmudzi, zm. po 1651) – inżynier wojskowy, teoretyk artylerii."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Kazimierza Siemienowicza - ulicy stanowiącej przecznicę z ul. Węglarskiej, pierwszej w prawo od ul. Łanowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kazimierza Siemienowicza (ok. 1600 – po 1651), inżyniera wojskowego i teoretyka artylerii. Ulicę wymienia punkt uchwały Rady Narodowej m. Krakowa z 13 marca 1975 r. w sprawie nazw niektórych ulic, któremu w 2001 r. nadano nowe brzmienie.",
+      "en": "The name refers to Kazimierz Siemienowicz (c. 1600 – after 1651), a military engineer and artillery theorist. The street is listed in an item of the resolution on the names of certain streets adopted by the National Council of the City of Kraków on 13 March 1975; that item was reworded in 2001.",
+      "de": "Der Name bezieht sich auf Kazimierz Siemienowicz (um 1600 – nach 1651), einen Militäringenieur und Artillerietheoretiker. Die Straße ist in einem Punkt des Beschlusses des Nationalrats der Stadt Krakau vom 13. März 1975 über die Namen einiger Straßen aufgeführt, der 2001 neu gefasst wurde."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Kazimierza Siemienowicza - ulicy stanowiącej przecznicę z ul. Węglarskiej, pierwszej w prawo od ul. Łanowej"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz Siemienowicz herbu Ostoja (ur. ok. 1600 niedaleko Rosieni na Żmudzi, zm. po 1651) – inżynier wojskowy, teoretyk artylerii."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 3/ w uchwale nr 46 Rady Narodowej m. Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Siemienowicza",
+      "precision": "day",
+      "start": "2001-03-28",
+      "end": null,
+      "original_label": "2001-03-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXIII/627/01 z dnia 2001-03-28, § 2: 3/ w uchwale nr 46 Rady Narodowej m. Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates",
+     "act_reword_only"
+    ],
+    "note": "Akt z 2001 r. nadaje nowe brzmienie pkt 20 uchwały nr 46 z 13 marca 1975 r.; pierwotnego brzmienia punktu nie ma w materiale, dlatego nie dodano zdarzenia nadania nazwy w 1975 r. Data śmierci pominięta (zm. po 1651)."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_waltera",
+   "decision": "corrected",
+   "reason": "Imię i nazwisko patrona oraz rok 2012 pochodzą wprost z uchwały B1, więc basis to document, a nie name_only; treść i brak biogramu (W1 dotyczy AZS) są prawidłowe.",
+   "fixed": {
+    "ref": "streets:kazimierza_waltera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Walter",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę ul. Kazimierza Waltera /wg PESEL ul. Waltera/ położonej w Dzielnicy VIII Dębniki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Kazimierz Walter. Nazwę nadano w 2012 r.",
+      "en": "The name refers to a person called Kazimierz Walter. The name was given in 2012.",
+      "de": "Der Name bezieht sich auf eine Person namens Kazimierz Walter. Der Name wurde 2012 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę ul. Kazimierza Waltera /wg PESEL ul. Waltera/ położonej w Dzielnicy VIII Dębniki"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Waltera",
+      "precision": "day",
+      "start": "2012-10-10",
+      "end": null,
+      "original_label": "2012-10-10",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/779/12 z dnia 2012-10-10, § 1: Nadaje się nazwę ul. Kazimierza Waltera /wg PESEL ul. Waltera/ położonej w Dzielnicy VIII Dębniki"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak potwierdzonego W o patronie; W1 dotyczy AZS (niezwiązane). Stary opis z datami niepotwierdzony, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_wielkiego",
+   "decision": "corrected",
+   "reason": "Pominięto udokumentowaną w M1 dawną nazwę całej drogi, Trakt Pruski (pierwsza połowa XIX w.), w tekście i zdarzeniach, a także przebieg trasą dawnego szlaku do rezydencji królewskiej w Łobzowie.",
+   "fixed": {
+    "ref": "streets:kazimierza_wielkiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz III Wielki",
+       "birth": 1310,
+       "death": 1370,
+       "wiki": "W1",
+       "role": {
+        "pl": "król Polski z dynastii Piastów",
+        "en": "King of Poland of the Piast dynasty",
+        "de": "König von Polen aus dem Geschlecht der Piasten"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ zwany WIELKIM (1310-1370), władca szczególnie zasłużony dla rozwoju państwowości polskiej dzięki reformom skarbowym, kodyfIkacji praw, założeniu pierwszej polskiej wyższej uczelni w Krakowie."
+        },
+        {
+         "id": "W1",
+         "quote": "Kazimierz III Wielki (ur. 30 kwietnia 1310 w Kowalu, zm. 5 listopada 1370 w Krakowie) – król Polski w latach 1333–1370, ostatni monarcha z dynastii Piastów na tronie polskim."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ zwany WIELKIM (1310-1370), władca szczególnie zasłużony dla rozwoju państwowości polskiej dzięki reformom skarbowym, kodyfIkacji praw, założeniu pierwszej polskiej wyższej uczelni w Krakowie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Kazimierza Wielkiego (1310–1370), władcę zasłużonego dla państwowości polskiej, założyciela pierwszej polskiej wyższej uczelni w Krakowie. Ulica biegnie w przybliżeniu trasą dawnego szlaku do Łobzowa, gdzie król założył podmiejską rezydencję. W pierwszej połowie XIX w. drogę tę nazywano Traktem Pruskim. Na przełomie XIX i XX w. jej początkowa część nosiła nazwę ul. Nowowiejskiej, a odcinek w Łobzowie – ul. Kazimierza Wielkiego; tę drugą nazwę w 1912 r. nadano całej ulicy.",
+      "en": "The name commemorates Casimir III the Great (1310–1370), a ruler who served the Polish state with distinction and founded the first Polish institution of higher learning in Kraków. The street roughly follows the old route to Łobzów, where the king established a suburban residence. In the first half of the 19th century the road was called Trakt Pruski (Prussian Road). At the turn of the 20th century its initial section was called ul. Nowowiejska and the section in Łobzów ul. Kazimierza Wielkiego; in 1912 the latter name was given to the whole street.",
+      "de": "Der Name erinnert an Kasimir III. den Großen (1310–1370), einen um den polnischen Staat verdienten Herrscher, der die erste polnische Hochschule in Krakau gründete. Die Straße folgt ungefähr dem alten Weg nach Łobzów, wo der König eine vorstädtische Residenz anlegen ließ. In der ersten Hälfte des 19. Jahrhunderts hieß dieser Weg Trakt Pruski (Preußische Landstraße). Um die Wende vom 19. zum 20. Jahrhundert trug der Anfangsabschnitt den Namen ul. Nowowiejska, der Abschnitt in Łobzów hieß ul. Kazimierza Wielkiego; dieser Name wurde 1912 der gesamten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Po przyłączeniu obu osad do Krakowa w r. 1912 tę ostatnią nazwę nadano całej ulicy (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Na przełomie XIX i XX w. początkowa część ulicy, znajdująca się na terenie ówczesnej Nowej Wsi, nosiła nazwę ul. Nowowiejskiej, zaś część na terenie Łobzowa - ul. Kazimierza Wielkiego."
+      },
+      {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w, drogę tę nazywano Traktem Pruskim (P 1836)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przebiega w przybliżeniu trasą dawnego szlaku do Łobzowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Trakt Pruski",
+      "precision": "range",
+      "start": 1801,
+      "end": 1850,
+      "original_label": "w pierwszej połowie XIX w",
+      "ev": {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w, drogę tę nazywano Traktem Pruskim (P 1836)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Kazimierza Wielkiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Po przyłączeniu obu osad do Krakowa w r. 1912 tę ostatnią nazwę nadano całej ulicy (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Daty rozbudowy rezydencji w Łobzowie i fortyfikacji dotyczą innych obiektów; nie użyto ich."
+   }
+  },
+  {
+   "ref": "streets:kazimierza_wierzynskiego",
+   "decision": "corrected",
+   "reason": "Etymologia pomijała udokumentowaną w B1 dawną nazwę ul. Kazimierza Lagomskiego, a rok 1991 nie miał cytatu przy basis name_only.",
+   "fixed": {
+    "ref": "streets:kazimierza_wierzynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Wierzyński",
+       "birth": 1894,
+       "death": 1969,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta, prozaik i eseista",
+        "en": "Polish poet, prose writer and essayist",
+        "de": "polnischer Dichter, Prosaiker und Essayist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kazimierz Wierzyński (ur. 27 sierpnia 1894 w Drohobyczu, zm. 13 lutego 1969 w Londynie) – polski poeta, prozaik, eseista."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "64/ ul. Kazimierza Lagomskiego - na ul. Kazimierza Wierzyńskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kazimierza Wierzyńskiego (1894–1969), polskiego poety, prozaika i eseisty. W 1991 r. zastąpiła dotychczasową nazwę ul. Kazimierza Lagomskiego.",
+      "en": "The name refers to Kazimierz Wierzyński (1894–1969), a Polish poet, prose writer and essayist. In 1991 it replaced the previous name, ul. Kazimierza Lagomskiego.",
+      "de": "Der Name bezieht sich auf Kazimierz Wierzyński (1894–1969), einen polnischen Dichter, Prosaiker und Essayisten. 1991 ersetzte er den bisherigen Namen ul. Kazimierza Lagomskiego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "64/ ul. Kazimierza Lagomskiego - na ul. Kazimierza Wierzyńskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Kazimierz Wierzyński (ur. 27 sierpnia 1894 w Drohobyczu, zm. 13 lutego 1969 w Londynie) – polski poeta, prozaik, eseista."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Kazimierza Wierzyńskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 64/ ul. Kazimierza Lagomskiego - na ul. Kazimierza Wierzyńskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dawna nazwa w zapisie z uchwały („Lagomskiego”)."
+   }
+  },
+  {
+   "ref": "streets:ketlinga",
+   "decision": "corrected",
+   "reason": "Akt z 1997 r. błędnie odrzucono: na mapie projektu ulica styka się z ul. Kamieniecką obok ul. Michała Korpala, jak w opisie, a różni się tylko numer dzielnicy; nazwisko Ketling jednoznacznie wskazuje postać z Trylogii (W1), więc nie unknown.",
+   "fixed": {
+    "ref": "streets:ketlinga",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Ketling, Hassling-Ketling of Elgin – fikcyjny bohater Trylogii Henryka Sienkiewicza."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Ketlinga, fikcyjnego bohatera Trylogii Henryka Sienkiewicza. Nadano ją w 1997 r. ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to Ketling, a fictional character in Henryk Sienkiewicz’s Trilogy. It was given in 1997 to a street that had previously had no name.",
+      "de": "Der Name bezieht sich auf Ketling, eine fiktive Figur aus der Trilogie von Henryk Sienkiewicz. Er wurde 1997 einer bis dahin namenlosen Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Ketling, Hassling-Ketling of Elgin – fikcyjny bohater Trylogii Henryka Sienkiewicza."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Ketlinga"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Ketlinga",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Ketlinga"
+      }
+     }
+    ],
+    "flags": [
+     "act_district_mismatch"
+    ],
+    "note": "Akt podaje Dzielnicę VIII, a GIS X Swoszowice, ale opis przebiegu (przecznica z ul. Kamienieckiej, obok ul. Michała Korpala) zgadza się z geometrią ulicy. Akt nie podaje motywu nazwy; postać literacka wynika z brzmienia i z W1."
+   }
+  },
+  {
+   "ref": "streets:kiejstuta_zemaitisa",
+   "decision": "corrected",
+   "reason": "Wymienienie nazwy w Dz. Urz. z 1977 r. to poświadczenie (name_attested), a nie dowód nadania w tym roku; dodano też brakujące cytaty dla funkcji rektora i korekty pisowni.",
+   "fixed": {
+    "ref": "streets:kiejstuta_zemaitisa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kiejstut Żemaitis",
+       "birth": 1906,
+       "death": 1973,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski inżynier hutnik i polityk, rektor AGH w Krakowie",
+        "en": "Polish metallurgical engineer and politician, rector of the AGH University of Science and Technology in Kraków",
+        "de": "polnischer Hütteningenieur und Politiker, Rektor der AGH-Universität für Wissenschaft und Technologie in Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kiejstut Gabriel Żemaitis (ur. 18 marca 1906 w Piotrkowie Trybunalskim, zm. 23 września 1973 w Warszawie) – polski inżynier hutnik i polityk."
+        },
+        {
+         "id": "W1",
+         "quote": "Rektor Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "„ul. Kiejstuta Żemajtisa” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Kiejstuta Żemaitisa”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Kiejstuta Żemaitisa (1906–1973), polskiego inżyniera hutnika i polityka, rektora Akademii Górniczo-Hutniczej w Krakowie. Pisownię nazwy poprawiono w 1994 r. (wcześniej Żemajtis).",
+      "en": "The name refers to Kiejstut Żemaitis (1906–1973), a Polish metallurgical engineer and politician, rector of the AGH University of Science and Technology in Kraków. The spelling of the name was corrected in 1994 (previously Żemajtis).",
+      "de": "Der Name bezieht sich auf Kiejstut Żemaitis (1906–1973), einen polnischen Hütteningenieur und Politiker, Rektor der AGH-Universität für Wissenschaft und Technologie in Krakau. Die Schreibweise des Namens wurde 1994 korrigiert (zuvor Żemajtis)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "„ul. Kiejstuta Żemajtisa” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Kiejstuta Żemaitisa”"
+      },
+      {
+       "id": "W1",
+       "quote": "Kiejstut Gabriel Żemaitis (ur. 18 marca 1906 w Piotrkowie Trybunalskim, zm. 23 września 1973 w Warszawie) – polski inżynier hutnik i polityk."
+      },
+      {
+       "id": "W1",
+       "quote": "Rektor Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "ulica Kiejstuta Żemajtisa",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "z 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Kiejstuta Żemajtisa” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Kiejstuta Żemaitisa",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 26. „ul. Kiejstuta Żemajtisa” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Kiejstuta Żemaitisa”,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 1994 r. koryguje tylko pisownię; Dz. Urz. z 1977 r. poświadcza wcześniejszą formę, ale nie podaje daty jej nadania."
+   }
+  }
+ ]
+}

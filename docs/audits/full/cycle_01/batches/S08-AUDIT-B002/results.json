@@ -1,0 +1,779 @@
+{
+ "batch": "S08-AUDIT-B002",
+ "objects": [
+  {
+   "ref": "streets:altanowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono odczytanie słowa „altana” (budowla ogrodowa) i zgodność EN gazebo / DE Gartenlaube; panel uczciwie podaje nieustaloną datę."
+  },
+  {
+   "ref": "streets:amarantowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: ul. Amarantowa, § 3 uchwały XLIX/440/96 z 8.05.1996, boczna Rdzawej; data i nazwa zgodne, tekst jest tylko odczytaniem przymiotnika barwy."
+  },
+  {
+   "ref": "streets:amazonek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba słownikowe znaczenia „amazonki” (wojowniczki, kobiety jeżdżące konno) podane bez rozstrzygania i tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:ambrozego_grabowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1: wytyczenie 1895, nazwa 1903, niezaakceptowana propozycja „Bogata”, daty 1782–1868 i mieszkanie przy Karmelickiej są zgodne; odmienne datowanie W2 słusznie ustąpiło monografii."
+  },
+  {
+   "ref": "streets:ametystowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: uchwała LXI/602/96 z 16.10.1996, przecznica Nefrytowej; data zgodna, objaśnienie ametystu jako fioletowego kwarcu poprawne w trzech językach."
+  },
+  {
+   "ref": "streets:amfiteatr",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst objaśnia tylko słowo „amfiteatr” i nie twierdzi niczego o obiekcie w Bronowicach; EN i DE wierne."
+  },
+  {
+   "ref": "streets:andegawenska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1: uchwała CXIV/1018/98 z 22.04.1998, os. Kazimierzowskie w Dz. XVI; odniesienie do dynastii Andegawenów oznaczono jako odczytane z nazwy."
+  },
+  {
+   "ref": "streets:andrieja_sacharowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (14.06.1991, zmiana z ul. M. Gorkiego) i W1 (1921–1989, fizyk jądrowy, Pokojowa Nagroda Nobla); wszystkie fakty i oba tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:andrychowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwę czytelnie wyprowadzono od miasta Andrychów, bez dopisanej daty czy motywacji."
+  },
+  {
+   "ref": "streets:andrzeja_badurskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: lekarz, profesor medycyny, ur. 1740, zm. 17 marca 1789; tekst zgodny, ale karta patrona dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1740 – ok. 1789”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „zm. 17 marca 1789 r.”",
+     "fix": "Daty na karcie: PL/EN/DE „1740 – 1789” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:andrzeja_frycza_modrzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (24.05.1995, przecznica Żabińca) i W1 (1503–1572, pisarz polityczny, sekretarz królewski); X1 o dzisiejszej ul. Lubomirskiego słusznie pominięto jako inny obiekt."
+  },
+  {
+   "ref": "streets:andrzeja_i_jozefa_zaluskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: bracia biskupi Andrzej Stanisław (mecenas i organizator) i Józef Andrzej (bibliofil i bibliograf), fundatorzy Biblioteki Załuskich; role nie są zamienione, brak dat życia odpowiada dowodowi."
+  },
+  {
+   "ref": "streets:andrzeja_malkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (poz. 56, zmiana z ul. Janka Krasickiego, 14.06.1991) i W1 (1888–1919, twórca polskiego skautingu); zgodne także w EN i DE."
+  },
+  {
+   "ref": "streets:andrzeja_michalika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (18.09.1996, przecznica ul. Jar); nieustalona tożsamość patrona pokazana wprost, duchowny z W2 (ur. 1955) nie został podstawiony."
+  },
+  {
+   "ref": "streets:andrzeja_mycielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (17.03.1999, zmiana nazwy ul. Kosów w Dz. XVII); prawnika z W2 nie przypisano jako patrona i zaznaczono brak ustaleń."
+  },
+  {
+   "ref": "streets:andrzeja_pamuly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (5.11.2014, rondo w ciągu Myślenickiej); inna dzielnica w akcie (X) niż w panelu (XI) to rejon graniczny, brak biogramu podany otwarcie."
+  },
+  {
+   "ref": "streets:andrzeja_potebni",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (Szkolna, 1937 Braci Dudzińskich, 1951 nazwa obecna, 1838–1863) i B1 (1994, zmiana pisowni); tekst zgodny, ale nagłówek i opis aktu traktują korektę pisowni jak nadanie nazwy.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Nazwa z 1994 r.”, a w 1994 r. poprawiono tylko pisownię Potiebni na Potebni; obecną nazwę nadano w 1951 r., co mówi też tekst tego samego panelu.",
+     "evidence": "M1: „W r. 1951 otrzymała nazwę obecną”; B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 18. „ul. Andrzeja Potiebni” […] zmienia się na „ul. Andrzeja Potebni””",
+     "fix": "Rok w nagłówku 1951: PL „Nazwa z 1951 r.”, EN “Named in 1951”, DE „Name von 1951“ (year = 1951). Zdarzenie z 13 maja 1994 zostaje na osi."
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Przy uchwale CXII/744/94 widnieje relacja „zmienia nazwę”, choć akt zmienia tylko pisownię; ta relacja (renames) powoduje też błędny rok w nagłówku.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic”",
+     "fix": "Relacja aktu: PL „poprawia pisownię nazwy”, EN “corrects the spelling of the name”, DE „korrigiert die Schreibweise des Namens“; nie zaliczać jej do aktów nadania."
+    }
+   ]
+  },
+  {
+   "ref": "streets:andrzeja_sokolowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 (strona ujednoznaczniająca z ośmioma osobami); słusznie nie wskazano żadnej i napisano, że osoby nie ustalono."
+  },
+  {
+   "ref": "streets:andrzeja_stopki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: Andrzej Stopka 1904–1973, scenograf, malarz i grafik; daty i role zgodne, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:andrzeja_struga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: Andrzej Strug 1871–1937, pisarz, publicysta, działacz socjalistyczny i niepodległościowy; zgodne w trzech językach."
+  },
+  {
+   "ref": "streets:andrzeja_szewczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (14.06.2023, przecznica między al. Przyjaźni a Rydza-Śmigłego) i pełnym J1, które nie zawiera biogramu; artysty z W1 nie przypisano, niewiedzę pokazano."
+  },
+  {
+   "ref": "streets:andrzeja_waligorskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 (1926–1992, aktor, poeta, satyryk, współpracownik Polskiego Radia) i W2 (trzech imienników); „najprawdopodobniej” i ostrzeżenie o homonimach są na miejscu."
+  },
+  {
+   "ref": "streets:andrzeja_zauchy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (27.08.2020) i J1 (wniosek firmy, przejrzysta numeracja inwestycji, biogram 1949–1991); wszystkie elementy tekstu mają oparcie w uzasadnieniu."
+  },
+  {
+   "ref": "streets:anieli_krzywon",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: daty 1925–1943 i służba w 1 Dywizji Piechoty zgodne, lecz rola urywa zdanie źródła tuż przed faktem, z którego Krzywoń jest znana.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Rola „żołnierz 1 Dywizji Piechoty im. Tadeusza Kościuszki” pomija najważniejszy wyróżnik z tego samego zdania źródła; czytelnik nie dowiaduje się, czym patronka się wyróżniła.",
+     "evidence": "W1: „żołnierz 1 Dywizji Piechoty im. Tadeusza Kościuszki, jedyna Polka odznaczona tytułem Bohatera Związku Radzieckiego”",
+     "fix": "Rola PL: „żołnierz 1 Dywizji Piechoty im. Tadeusza Kościuszki, jedyna Polka odznaczona tytułem Bohatera Związku Radzieckiego”; EN: “soldier of the 1st Tadeusz Kościuszko Infantry Division, the only Polish woman awarded the title Hero of the Soviet Union”; DE: „Soldatin der 1. Infanteriedivision „Tadeusz Kościuszko“, einzige Polin, die mit dem Titel Held der Sowjetunion ausgezeichnet wurde“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:anny_jagiellonki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (14.05.1997), W1 (1523–1596, królowa od 1575) i W2 (cztery imienniczki); wybór królowej oznaczono jako najbardziej prawdopodobny, z ostrzeżeniem o homonimach."
+  },
+  {
+   "ref": "streets:anny_jantar",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (26.03.2025) i J1 (wniosek Rady Dzielnicy IV, ur. 10 czerwca 1950, zm. 14 marca 1980); tekst zgodny, ale karta dodaje „ok.” do obu lat.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1950 – ok. 1980”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "J1: „ur. 10 czerwca 1950 r. w Poznaniu, zm. 14 marca 1980 r. w Warszawie”",
+     "fix": "Daty na karcie: PL/EN/DE „1950 – 1980” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:anny_libera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: poetka i działaczka oświatowa, 31.08.1805 – 10.06.1886; tekst zgodny, karta patronki błędnie podaje przybliżony rok śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1805 – ok. 1886”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „zm. 10 czerwca 1886 w Krakowie”",
+     "fix": "Daty na karcie: PL/EN/DE „1805 – 1886” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:anny_szwed_sniadowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (4.07.2007, projektowana przecznica Korpala) i W1 (SKS w Krakowie, „Solidarność”, 1955–2002); tekst zgodny, karta dodaje „ok.” do roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1955 – 2002”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „ur. 3 marca 1955 w Bielsku-Białej”",
+     "fix": "Daty na karcie: PL/EN/DE „1955 – 2002” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:antoniego_augustynka_wichury",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (3.11.1999, przecznica Składowej) i W1 (aktor i spiker Polskiego Radia, 1909–1969); odmiana nazwiska poprawna, karta dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1909 – ok. 1969”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „zm. 19 czerwca 1969 w Krakowie”",
+     "fix": "Daty na karcie: PL/EN/DE „1909 – 1969” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:antoniego_dobrowolskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1 (pedagog) i W2 (pedagog oraz geofizyk Antoni Bolesław Dobrowolski); przy dwóch kandydatach słusznie zostawiono osobę nieustaloną."
+  },
+  {
+   "ref": "streets:antoniego_fertnera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: Antoni Fertner 1874–1959, aktor komediowy; daty, rola i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:antoniego_hoborskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: matematyk, pierwszy rektor Akademii Górniczo-Hutniczej, 1879–1940; nazwa uczelni w EN i DE oddana poprawnie."
+  },
+  {
+   "ref": "streets:antoniego_jozefa_madalinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: trakt do Tyńca, nazwa Kościuszki na planie z 1892, zmiana w 1912 po przyłączeniu Dębnik, generał i poseł 1739–1804; tekst i oś zgodne, karta dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1739 – ok. 1804”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "M1: „ANTONI JÓZEF MADALIŃSKI (1739-1804)”; W1: „zm. 19 lipca 1804 w Borowem”",
+     "fix": "Daty na karcie: PL/EN/DE „1739 – 1804” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:antoniego_kenara",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: rzeźbiarz i pedagog Antoni Kenar, 1906–1959; dane i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:antoniego_matecznego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (10.07.1992, rondo u zbiegu Konopnickiej, Kalwaryjskiej, Kamieńskiego i Wadowickiej) i W1 (1858–1934, architekt, odkrywca źródeł); zgodne."
+  },
+  {
+   "ref": "streets:antoniego_odynca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: powstanie i nazwa w 1965 r., poeta i tłumacz 1804–1885, filareta, pobyty w Krakowie w latach 70. i 80. XIX w.; rok 1966 (źródło) słusznie nie stał się datą nadania."
+  },
+  {
+   "ref": "streets:antoniego_pajdaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (24.05.1995, przecznica Drużbackiej) i W1 (adwokat, współzałożyciel KOR, 1894–1988); tekst zgodny, karta dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1894 – ok. 1988”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „zm. 20 marca 1988 w Warszawie”",
+     "fix": "Daty na karcie: PL/EN/DE „1894 – 1988” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:antoniego_szyllinga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: generał dywizji WP, 31.08.1884 – 17.06.1971; tekst zgodny, karta dodaje „ok.” do roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1884 – ok. 1971”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „zm. 17 czerwca 1971 w Montrealu”",
+     "fix": "Daty na karcie: PL/EN/DE „1884 – 1971” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:anusi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z B1 (16.07.1997, przecznica Kamienieckiej); postać z Trylogii (W1) pozostawiono poza opisem, bo akt jej nie wskazuje, a niewiedzę zapisano wprost."
+  },
+  {
+   "ref": "streets:architektow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to tylko strona ujednoznaczniająca o dzielnicy i słusznie jej nie użyto; odczytanie „architekci jako grupa zawodowa” wynika z samej nazwy."
+  },
+  {
+   "ref": "streets:arianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: powstanie i nazwa w latach 70. XIX w., plan z 1878, objęcie Botanicznej do 1912 zgodne; monografia milczy jednak o arianach, a panel przedstawia to pochodzenie jako potwierdzone.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Panel ma status „Potwierdzone w źródle. Pochodzenie nazwy opisujemy na podstawie dokumentu…”, a zdanie „odnoszący się do arian, wyznawców arianizmu” nie ma oparcia w żadnym dowodzie; przyznaje to też nota recenzenta („wynika wyłącznie z jej brzmienia”). Czytelnik nie dowiaduje się, że źródło nie wyjaśnia nazwy.",
+     "evidence": "M1 (całość): „Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. - po raz pierwszy zaznaczona na P 1878. Nazwa ta obejmowała do r. 1912 także obecną ul. Botaniczną.”",
+     "fix": "Ustawić etymology basis = name_only (status „odczytane z samej nazwy”) i tekst PL: „Nazwa utworzona od przymiotnika „ariański”, czyli odnoszący się do arian, wyznawców arianizmu; źródło nie podaje powodu jej nadania. Ulica powstała i otrzymała nazwę w latach siedemdziesiątych XIX w. Do 1912 r. nazwa ta obejmowała także obecną ulicę Botaniczną.” EN: “The name comes from the Polish adjective “ariański”, meaning “relating to the Arians”, the followers of Arianism; the source does not say why it was given. The street came into being and received its name in the 1870s. Until 1912 the name also covered what is now Botaniczna Street.” DE: „Der Name ist vom polnischen Adjektiv „ariański“ abgeleitet, das sich auf die Arianer, die Anhänger des Arianismus, bezieht; den Grund der Benennung nennt die Quelle nicht. Die Straße entstand in den siebziger Jahren des 19. Jahrhunderts und erhielt damals auch ihren Namen. Bis 1912 umfasste er auch die heutige Botaniczna-Straße.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel stwierdza „Upamiętnienie zbiorowe” bez zastrzeżenia, choć żaden dowód nie mówi, że nazwa upamiętnia arian.",
+     "evidence": "M1 nie zawiera motywacji nazwy; W1 podaje tylko położenie ulicy",
+     "fix": "patronage.basis = name_only (albo kind = unknown), tak by dopisek „Upamiętnienie zbiorowe” / “Collective dedication” / „Kollektive Widmung“ nie był pokazany jako fakt udokumentowany."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dziedziniec_arkadowy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje zamek na Wawelu, nie sam dziedziniec, i nie zostało użyte; objaśnienie słowa „arkadowy” poprawne, EN i DE wierne."
+  },
+  {
+   "ref": "streets:armatury",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "W1 (fabryka armatur) nie dowodzi motywacji i słusznie go nie użyto; objaśnienie słowa poprawne, ale w DE podmieniono wyraz źródłowy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: „vom Substantiv Armatur abgeleitet” podaje niemiecki wyraz zamiast polskiego „armatura”, od którego utworzono nazwę; w PL i EN brakuje też cudzysłowu przy cytowanym słowie, używanego w pozostałych opisach.",
+     "evidence": "Tekst PL: „Nazwa utworzona od rzeczownika armatura”",
+     "fix": "PL: „Nazwa utworzona od rzeczownika „armatura”, oznaczającego urządzenia instalacyjne, np. zawory i kurki.” EN: “The name is formed from the noun “armatura” (fittings), meaning installation devices such as valves and taps.” DE: „Der Name ist vom polnischen Substantiv „armatura“ (Armatur) abgeleitet, das Installationsteile wie Ventile und Hähne bezeichnet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:armii_krajowej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 (wytyczenie ok. 1975 jako Koniewa, zmiana w 1991) i B1 (Koniewa i Fizyków na Armii Krajowej); tekst oddaje oba odcinki, „ok. 1975” ma oparcie w „około 1975 r.”."
+  },
+  {
+   "ref": "streets:armii_krakow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: Armia „Kraków” jako związek operacyjny WP utworzony w 1939 r.; treść zgodna, lecz panel nie pokazuje żadnego źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Tekst podaje fakt spoza samej nazwy („związku operacyjnego Wojska Polskiego z 1939 r.”), wzięty z W1, a panel nie ma sekcji źródeł.",
+     "evidence": "W1: „Armia „Kraków” – związek operacyjny Wojska Polskiego II RP utworzony 23 marca 1939 roku”",
+     "fix": "Dodać do źródeł obiektu „Wikipedia: Armia „Kraków”” (W1) jako dowód opisu; PL/EN/DE tekstu bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:arsenal",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Porównano z B1 (27.09.1995, przecznica Belwederczyków); Arsenału Miejskiego z W1 słusznie nie powiązano, ale EN i DE cytują obcy wyraz zamiast polskiego.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „the noun “arsenal”” i DE „vom Substantiv „Arsenal“” wskazują angielski/niemiecki wyraz jako źródło nazwy zamiast polskiego „arsenał”; DE ma też niezręczną apozycję „(ein Lager für…)”.",
+     "evidence": "Tekst PL: „Nazwa utworzona od rzeczownika „arsenał” (skład broni i amunicji).”",
+     "fix": "PL bez zmian. EN: “The name derives from the Polish noun “arsenał” (arsenal, a store of weapons and ammunition).” DE: „Der Name ist vom polnischen Substantiv „arsenał“ (Arsenal, Waffen- und Munitionslager) abgeleitet.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:artura_grottgera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1/N1: aleja nad Młynówką Królewską projektowana w latach 20., nazwa z 1925, malarz 1837–1867; zasklepienia 1935–1937 i Młynówki Królewskiej z 1991 nie pomylono z dziejami alei."
+  },
+  {
+   "ref": "streets:artura_malawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z W1: kompozytor, pedagog i dyrygent, 4.07.1904 – 26.12.1957; tekst zgodny, karta dodaje „ok.” do roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1904 – 1957”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+     "evidence": "W1: „ur. 4 lipca 1904 w Przemyślu”",
+     "fix": "Daty na karcie: PL/EN/DE „1904 – 1957” (usunąć birth_circa/death_circa). W regexie wymagać początku słowa, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:astronautow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów; odczytanie słowa trafne, ale końcówka zdania sugeruje konkretną grupę astronautów, czego nazwa nie mówi.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "„odnosi się do grupy astronautów” wskazuje na jakąś określoną grupę osób; z samej nazwy wynika tylko odniesienie do astronautów w ogóle.",
+     "evidence": "brak dowodów; nazwa „Astronautów”",
+     "fix": "PL: „Nazwa odnosi się do astronautów jako grupy zawodowej.” EN: “The name refers to astronauts as a professional group.” DE: „Der Name bezieht sich auf die Berufsgruppe der Astronauten.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN “refers to a group of astronauts” i DE „eine Gruppe von Astronauten” jeszcze wyraźniej znaczą „pewną (jedną) grupę astronautów”.",
+     "evidence": "brak dowodów; nazwa „Astronautów”",
+     "fix": "EN: “The name refers to astronauts as a professional group.” DE: „Der Name bezieht sich auf die Berufsgruppe der Astronauten.“ (PL: „Nazwa odnosi się do astronautów jako grupy zawodowej.”)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:augustianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z pełnym M1 (s. 21): zapisy 1369 i 1385, nazwa Augustiańska dopiero w 1880, odcinek do Dietla z lat 80. XIX w., augustianie 1363 zgodne; błędny jest tylko rok przy nazwie w nagłówku.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu ulicy Augustiańskiej podaje „Nazwa poświadczona w 1369 r.”, ale w 1369 r. zapisano inną nazwę, Platea sancti Stanislai; nazwa Augustiańska jest poświadczona dopiero w 1880 r. Nagłówek przeczy tekstowi i osi tego samego panelu.",
+     "evidence": "M1: „Platea [sancti] Stanislai 1369 Chm 14” oraz „dopiero w W 1880 nazwana jest ul. Augustiańską”",
+     "fix": "Rok poświadczenia liczyć tylko ze zdarzeń z obecną nazwą: earliest_attestation_year = 1880; PL „Nazwa poświadczona w 1880 r.”, EN “Name attested in 1880”, DE „Name 1880 belegt“."
+    }
+   ]
+  }
+ ]
+}

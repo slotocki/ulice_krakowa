@@ -1,0 +1,1330 @@
+{
+ "pack": "R31",
+ "items": [
+  {
+   "ref": "streets:bartosza_glowackiego",
+   "decision": "fixed",
+   "reason": "Biogram oparto na właściwym artykule W3 zamiast strony ujednoznaczniającej; W3 podaje „ur. ok. 1758”, więc zastrzeżenie przy dacie ma teraz oparcie w cytacie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "cytat biogramu z W3 zawiera „ur. ok. 1758”, z którego karta bierze „ok.”; w EN „c.”, w DE „um”"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "wiki = W3, usunięto wszystkie cytaty W2"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: droga wcześniej bezimienna, „nazwę otrzymała w r. 1912”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bartosza_glowackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bartosz Głowacki",
+       "birth": 1758,
+       "death": 1794,
+       "wiki": "W3",
+       "role": {
+        "pl": "chłop, kosynier w insurekcji kościuszkowskiej, chorąży grenadierów krakowskich",
+        "en": "peasant, scytheman in the Kościuszko Uprising, ensign of the Kraków Grenadiers",
+        "de": "Bauer, Sensenkämpfer im Kościuszko-Aufstand, Fähnrich der Krakauer Grenadiere"
+       },
+       "ev": [
+        {
+         "id": "W3",
+         "quote": "Wojciech Bartos (Bartosz, Kuman), od 1794 z nazwiskiem Głowacki (ur. ok. 1758 w Zakrzowie niedaleko Skalbmierza albo w Rzędowicach, zm. 9 czerwca 1794 w Kielcach) – polski chłop, kosynier w czasie insurekcji kościuszkowskiej, chorąży grenadierów krakowskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1912 (DRK 1912). Nazwa pamiątkowa (biogram por. Bartosza, ulica)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bartosza Głowackiego (ok. 1758–1794), chłopa i kosyniera, który w czasie insurekcji kościuszkowskiej odznaczył się w bitwie pod Racławicami. Nadano ją w 1912 r.; wcześniej była to bezimienna droga za c.k. Szkołą Kadecką, prowadząca do kolei.",
+      "en": "The name commemorates Bartosz Głowacki (c. 1758–1794), a peasant and scytheman who distinguished himself at the Battle of Racławice during the Kościuszko Uprising. It was given in 1912; before that it was an unnamed road behind the Imperial and Royal Cadet School, leading to the railway.",
+      "de": "Der Name erinnert an Bartosz Głowacki (um 1758–1794), einen Bauern und Sensenkämpfer, der sich während des Kościuszko-Aufstands in der Schlacht bei Racławice auszeichnete. Er wurde 1912 vergeben; zuvor war es ein namenloser Weg hinter der k. k. Kadettenschule, der zur Eisenbahn führte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej droga za CK Szkołą Kadecką do kolei nazwę otrzymała w r. 1912 (DRK 1912). Nazwa pamiątkowa (biogram por. Bartosza, ulica)."
+      },
+      {
+       "id": "W3",
+       "quote": "Wojciech Bartos (Bartosz, Kuman), od 1794 z nazwiskiem Głowacki (ur. ok. 1758 w Zakrzowie niedaleko Skalbmierza albo w Rzędowicach, zm. 9 czerwca 1794 w Kielcach) – polski chłop, kosynier w czasie insurekcji kościuszkowskiej, chorąży grenadierów krakowskich"
+      },
+      {
+       "id": "W3",
+       "quote": "w bitwie pod Racławicami 4 kwietnia 1794 odznaczył się wielkim męstwem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Bartosza Głowackiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna wcześniej droga za CK Szkołą Kadecką do kolei nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Monografia odsyła po biogram do hasła „Bartosza, ulica”; biogram z W3 (Wojciech Bartos Głowacki). W1 (akordeonista) i W2 (strona ujednoznaczniająca) pominięte."
+   }
+  },
+  {
+   "ref": "streets:fryderyka_chopina",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Szopena Fryderyka, ulica” podaje wytyczenie ulicy, nazwę Płuczki z 1912 r. i nadanie obecnej nazwy w 1925 r.; dodano je do tekstu i zdarzeń.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "1994 to istotnie korekta pisowni; zamiast „nieustalona” nagłówek ma rok nadania 1925 z M1"
+    },
+    {
+     "i": 1,
+     "result": "code",
+     "note": "fałszywe „ok.” (końcówka „marca”) usunięte we wzorcu; rok 1810 jest pewny"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1925,
+    "reason": "M1: „Nazwę obecną otrzymała w r. 1925”; akt z 1994 r. zmienia tylko pisownię Szopena na Chopina."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:fryderyka_chopina",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Fryderyk Chopin",
+       "birth": 1810,
+       "death": 1849,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski kompozytor i pianista",
+        "en": "Polish composer and pianist",
+        "de": "polnischer Komponist und Pianist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 22 lutego lub 1 marca 1810↓ w Żelazowej Woli, zm. 17 października 1849 w Paryżu) – polski kompozytor i pianista światowej sławy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1925 (DRK 1925), przy czym uznano wtedy za obowiązującą jej spolonizowaną postać graficzną."
+      },
+      {
+       "id": "M1",
+       "quote": "FRYDERYK CHOPIN (1810-1849), urodzony w Żelazowej Woli, dzieciństwo i młodość spędził w Warszawie"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 22. „ul. Fryderyka Szopena” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Fryderyka Chopina”,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Fryderyka Chopina (1810–1849), polskiego kompozytora i pianistę. Ulicę wytyczono tuż przed I wojną światową, a w 1912 r. nazwano Płuczki, od okolicznego strumienia, w którym ogrodnicy myli jarzyny przeznaczone na sprzedaż. Obecną nazwę otrzymała w 1925 r., w spolszczonej pisowni „Szopena”; w 1994 r. zmieniono pisownię na „Fryderyka Chopina”.",
+      "en": "The name commemorates Fryderyk Chopin (1810–1849), the Polish composer and pianist. The street was laid out shortly before the First World War and in 1912 was named Płuczki, after a nearby stream in which local gardeners washed vegetables for sale. It received its present name in 1925, in the Polonised spelling “Szopena”; in 1994 the spelling was changed to “Fryderyka Chopina”.",
+      "de": "Der Name erinnert an Fryderyk Chopin (1810–1849), den polnischen Komponisten und Pianisten. Die Straße wurde kurz vor dem Ersten Weltkrieg angelegt und 1912 Płuczki genannt, nach einem nahen Bach, in dem Gärtner das zum Verkauf bestimmte Gemüse wuschen. Ihren heutigen Namen erhielt sie 1925 in der polonisierten Schreibweise „Szopena“; 1994 wurde die Schreibweise in „Fryderyka Chopina“ geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona tuż przed I wojną światową (w DRK 1911 mówi się o ulicy otworzyć się mającej na dawnem płukadle)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 nadano jej nazwę ul. Płuczki (była to przeniesiona nazwa okolicznego strumienia, służącego okolicznym ogrodnikom do mycia jarzyn, przeznaczonych na sprzedaż"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1925 (DRK 1925), przy czym uznano wtedy za obowiązującą jej spolonizowaną postać graficzną."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 22. „ul. Fryderyka Szopena” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Fryderyka Chopina”,"
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 22 lutego lub 1 marca 1810↓ w Żelazowej Woli, zm. 17 października 1849 w Paryżu) – polski kompozytor i pianista światowej sławy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Płuczki",
+      "precision": "range",
+      "start": 1911,
+      "end": 1914,
+      "original_label": "tuż przed I wojną światową",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona tuż przed I wojną światową (w DRK 1911 mówi się o ulicy otworzyć się mającej na dawnem płukadle)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Płuczki",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 nadano jej nazwę ul. Płuczki (była to przeniesiona nazwa okolicznego strumienia, służącego okolicznym ogrodnikom do mycia jarzyn, przeznaczonych na sprzedaż"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Fryderyka Szopena",
+      "precision": "year",
+      "start": 1925,
+      "end": null,
+      "original_label": "w r. 1925",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1925 (DRK 1925), przy czym uznano wtedy za obowiązującą jej spolonizowaną postać graficzną."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Fryderyka Szopena",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "z 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Fryderyka Szopena” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Fryderyka Chopina",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 22. „ul. Fryderyka Szopena” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Fryderyka Chopina”,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 1994 r. koryguje tylko pisownię; nazwę nadano w 1925 r. (hasło monografii „Szopena Fryderyka, ulica”). Dzień urodzenia w W1: 22 lutego lub 1 marca 1810."
+   }
+  },
+  {
+   "ref": "streets:legionow",
+   "decision": "kept",
+   "reason": "Hasło M1 (Podgórze, most na Wiśle, dawna Cekiery) opisuje dzisiejszą ul. Legionów Józefa Piłsudskiego, nie ulicę w Bieżanowie-Prokocimiu; etykieta słusznie z niego nie korzysta.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyne hasło monografii dotyczy innej ulicy, więc o dacie nazwy tego obiektu nic nie wiadomo."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:legionow_jozefa_pilsudskiego",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Legionów, ulica” dotyczy tej ulicy (Podgórze, dawna Stanisława Cekiery, most na Wiśle); dodano jej dzieje od końca XIX w. i usunięto cytaty z hasła o innej ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano pełną historię nazwy z M2"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "dodano zdarzenia: koniec XIX w., 1900, 1917, ok. 1933, 1951, 1959"
+    },
+    {
+     "i": 2,
+     "result": "rejected",
+     "note": "akt z 1991 r. zmienia brzmienie punktu uchwały z 1990 r. (dodanie imienia i nazwiska), nie jest nowym nadaniem; nagłówek: przywrócona w 1990 r."
+    },
+    {
+     "i": 3,
+     "result": "fixed",
+     "note": "źródłem jest teraz M2 (s. 91); M1 nie jest cytowane"
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę Legionów z 1917 r. zniesiono w 1951 r. i przywrócono uchwałą z 8.09.1990; w 1991 r. tylko rozszerzono jej brzmienie."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:legionow_jozefa_pilsudskiego",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "W r. 1917 przemianowana została na ul. Legionów (dla uczczenia Legionów Polskich pod dowództwem J. Piłsudskiego)."
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr XXVII/186/91 z dnia 1991-07-05, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. w § 1 pkt 14 otrzymuje brzmienie: „14/ ul. Stanisława Cekiery i ul. Antoniego Stawarza - na ul. Legionów Józefa Piłsudskiego”."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Legiony Polskie, w których dowodził Józef Piłsudski (1867–1935). Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę 3 Maja (zapisaną w 1900 r.). W 1917 r. przemianowano ją na Legionów, w 1951 r. na Walerego Wróblewskiego, a w 1959 r. na Stanisława Cekiery. Obecny kształt uzyskała około 1933 r., gdy budowano nowy most na Wiśle. W 1990 r. ulicom Stanisława Cekiery i Antoniego Stawarza przywrócono historyczną nazwę Legionów, a w 1991 r. zmieniono jej brzmienie na Legionów Józefa Piłsudskiego.",
+      "en": "The name commemorates the Polish Legions, in which Józef Piłsudski (1867–1935) was a commander. The street came into being at the end of the 19th century and was at first called 3 Maja (recorded in 1900). It was renamed Legionów in 1917, Walerego Wróblewskiego in 1951 and Stanisława Cekiery in 1959. It took its present shape around 1933, when a new bridge over the Vistula was being built. In 1990 the historical name Legionów was restored to ulica Stanisława Cekiery and ulica Antoniego Stawarza, and in 1991 its wording was changed to Legionów Józefa Piłsudskiego.",
+      "de": "Der Name erinnert an die Polnischen Legionen, in denen Józef Piłsudski (1867–1935) Kommandeur war. Die Straße entstand Ende des 19. Jahrhunderts und hieß zunächst 3 Maja (1900 verzeichnet). 1917 wurde sie in Legionów umbenannt, 1951 in Walerego Wróblewskiego und 1959 in Stanisława Cekiery. Ihre heutige Gestalt erhielt sie um 1933, als eine neue Weichselbrücke gebaut wurde. 1990 erhielten die ulica Stanisława Cekiery und die ulica Antoniego Stawarza den historischen Namen Legionów zurück, und 1991 wurde der Wortlaut in Legionów Józefa Piłsudskiego geändert."
+     },
+     "ev": [
+      {
+       "id": "M2",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul 3 Maja (W 1900)."
+      },
+      {
+       "id": "M2",
+       "quote": "W r. 1917 przemianowana została na ul. Legionów (dla uczczenia Legionów Polskich pod dowództwem J. Piłsudskiego)."
+      },
+      {
+       "id": "M2",
+       "quote": "Obecny kształt nadano ulicy około r. 1933. Przebudowa związana była ze skonstruowaniem (w L 1925-1933) nowego mostu na Wiśle u wylotu ul. Krakowskiej."
+      },
+      {
+       "id": "M2",
+       "quote": "W r. 1951 zmieniono nazwę ulicy na ul. Walerego Wróblewskiego, a w r. 1959 na ul. Stanisława Cekiery"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 14/ ul. Stanisława Cekiery i ul. Antoniego Stawarza na ul. Legionów,"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr XXVII/186/91 z dnia 1991-07-05, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. w § 1 pkt 14 otrzymuje brzmienie: „14/ ul. Stanisława Cekiery i ul. Antoniego Stawarza - na ul. Legionów Józefa Piłsudskiego”."
+      },
+      {
+       "id": "W1",
+       "quote": "Józef Klemens Piłsudski (ur. 5 grudnia 1867 w majątku Zułów, zm. 12 maja 1935 w Warszawie)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Józef Piłsudski’s Legions",
+     "de": "Legionen Józef Piłsudskis"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "3 Maja",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M2",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul 3 Maja (W 1900)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "3 Maja",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "1900",
+      "ev": {
+       "id": "M2",
+       "quote": "Ulica powstała pod koniec XIX w. i początkowo nosiła nazwę ul 3 Maja (W 1900)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Legionów",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "W r. 1917",
+      "ev": {
+       "id": "M2",
+       "quote": "W r. 1917 przemianowana została na ul. Legionów (dla uczczenia Legionów Polskich pod dowództwem J. Piłsudskiego)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Legionów",
+      "precision": "circa",
+      "start": 1933,
+      "end": null,
+      "original_label": "około r. 1933",
+      "ev": {
+       "id": "M2",
+       "quote": "Obecny kształt nadano ulicy około r. 1933. Przebudowa związana była ze skonstruowaniem (w L 1925-1933) nowego mostu na Wiśle u wylotu ul. Krakowskiej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Walerego Wróblewskiego",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951",
+      "ev": {
+       "id": "M2",
+       "quote": "W r. 1951 zmieniono nazwę ulicy na ul. Walerego Wróblewskiego, a w r. 1959 na ul. Stanisława Cekiery"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Stanisława Cekiery",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "w r. 1959",
+      "ev": {
+       "id": "M2",
+       "quote": "W r. 1951 zmieniono nazwę ulicy na ul. Walerego Wróblewskiego, a w r. 1959 na ul. Stanisława Cekiery"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Legionów",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 14/ ul. Stanisława Cekiery i ul. Antoniego Stawarza na ul. Legionów,"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Legionów Józefa Piłsudskiego",
+      "precision": "day",
+      "start": "1991-07-05",
+      "end": null,
+      "original_label": "z dnia 1991-07-05",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr XXVII/186/91 z dnia 1991-07-05, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. w § 1 pkt 14 otrzymuje brzmienie: „14/ ul. Stanisława Cekiery i ul. Antoniego Stawarza - na ul. Legionów Józefa Piłsudskiego”."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Historia nazwy z M2 (hasło „Legionów, ulica”). M1 (Piłsudskiego, Nowy Świat/Piasek) dotyczy innej ulicy i nie jest cytowane. M2 nie opisuje dawnej ul. Antoniego Stawarza, którą akt z 1990 r. włączył do ul. Legionów."
+   }
+  },
+  {
+   "ref": "streets:mala",
+   "decision": "kept",
+   "reason": "M1 dotyczy tej ulicy (Nowy Świat, dziś dzielnica I), a etykieta korzysta tylko z niego; zanieczyszczony odsyłacz X1 z tekstem hasła „Mały Rynek” nie jest cytowany.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "M1: „Nazwę obecną otrzymała w r. 1881”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:maly_rynek",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Mały Rynek” objaśnia nazwę (przeciwstawienie Rynkowi Głównemu), jej pierwszy zapis z 1836 r. i dawne nazwy placu; basis zmieniono na document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "tekst napisany na nowo z M1, basis=document"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "nagłówek 1836; dodano poświadczenia 1527, 1632, 1785, 1807 i 1836, akt z 1994 r. zostaje"
+    },
+    {
+     "i": 2,
+     "result": "code",
+     "note": "typ i pełna nazwa są już poprawione w display_names.json (Mały Rynek, rynek)"
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1836,
+    "reason": "M1: obecna nazwa weszła w użycie w pierwszej połowie XIX w., „po raz pierwszy na P 1836”; uchwała z 1994 r. zmienia tylko szyk."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:maly_rynek",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa weszła w użycie w pierwszej połowie XIX w.: Mały Rynek (po raz pierwszy na P 1836), Plac Małego Rynku (OK). Stworzona została w opozycji do sąsiedniego wielkiego rynku - Rynku Głównego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa weszła w użycie w pierwszej połowie XIX w. (po raz pierwszy na planie z 1836 r.) w opozycji do sąsiedniego wielkiego rynku – Rynku Głównego. Wcześniejsze nazwy placu, notowane od początku XVI w., wskazywały głównie na targ starzyzną, m.in. Tandeta (1527) i Wendeta (1632). W XVIII w., w związku z handlem mięsem, pojawiła się nazwa Rynek Rzeźniczy. W dzienniku urzędowym z 1966 r. zapisano formę „Rynek Mały”, którą w 1994 r. zmieniono na „Mały Rynek”.",
+      "en": "The name came into use in the first half of the 19th century (first on a plan of 1836), in contrast to the large neighbouring square, Rynek Główny (Main Market Square). Earlier names of the square, recorded from the early 16th century, mostly pointed to a market in second-hand goods, among them Tandeta (1527) and Wendeta (1632). In the 18th century the name Rynek Rzeźniczy (Butchers’ Market) appeared, linked to the meat trade. The official gazette of 1966 gave the form “Rynek Mały”, which was changed to “Mały Rynek” in 1994.",
+      "de": "Der Name kam in der ersten Hälfte des 19. Jahrhunderts in Gebrauch (erstmals auf einem Plan von 1836), im Gegensatz zum benachbarten großen Markt, dem Rynek Główny (Hauptmarkt). Frühere Namen des Platzes, seit Anfang des 16. Jahrhunderts belegt, verwiesen vor allem auf den Handel mit Trödel, darunter Tandeta (1527) und Wendeta (1632). Im 18. Jahrhundert kam im Zusammenhang mit dem Fleischhandel der Name Rynek Rzeźniczy (Fleischermarkt) auf. Im Amtsblatt von 1966 stand die Form „Rynek Mały“, die 1994 in „Mały Rynek“ geändert wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa weszła w użycie w pierwszej połowie XIX w.: Mały Rynek (po raz pierwszy na P 1836), Plac Małego Rynku (OK). Stworzona została w opozycji do sąsiedniego wielkiego rynku - Rynku Głównego."
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa tego miejsca pojawiła się w źrodłach dopiero na początku XVI w."
+      },
+      {
+       "id": "M1",
+       "quote": "In platea Vendeta ... In platea Tandetha 1527 LRet 330, 331"
+      },
+      {
+       "id": "M1",
+       "quote": "(w Małym Rynku znajdowała się kuchnia miejska i jatki rzeźnicze), Ulica Wendeta 1632 TWej 291"
+      },
+      {
+       "id": "M1",
+       "quote": "Wszystkie te nazwy jednoznacznie określają charakter placu jako targowiska - głównie starzyzną"
+      },
+      {
+       "id": "M1",
+       "quote": "W związku z tym w XVIII w. pojawiła się jeszcze jedna, nowa nazwa: Rynek Rzeźniczy (P 1785) i ulica Rzeźnicza (Fleischhiickergasse W 1807)."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 20. „ul. Rynek Mały” wymienioną w Dz. Urz. RN m.Krakowa Nr 12 z 1966 r. zmienia się na „Mały Rynek”,"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Small Market Square",
+     "de": "Kleiner Markt"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "platea Tandetha",
+      "precision": "year",
+      "start": 1527,
+      "end": null,
+      "original_label": "1527",
+      "ev": {
+       "id": "M1",
+       "quote": "In platea Vendeta ... In platea Tandetha 1527 LRet 330, 331"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ulica Wendeta",
+      "precision": "year",
+      "start": 1632,
+      "end": null,
+      "original_label": "1632",
+      "ev": {
+       "id": "M1",
+       "quote": "(w Małym Rynku znajdowała się kuchnia miejska i jatki rzeźnicze), Ulica Wendeta 1632 TWej 291"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rynek Rzeźniczy",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "1785",
+      "ev": {
+       "id": "M1",
+       "quote": "W związku z tym w XVIII w. pojawiła się jeszcze jedna, nowa nazwa: Rynek Rzeźniczy (P 1785) i ulica Rzeźnicza (Fleischhiickergasse W 1807)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ulica Rzeźnicza",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "1807",
+      "ev": {
+       "id": "M1",
+       "quote": "W związku z tym w XVIII w. pojawiła się jeszcze jedna, nowa nazwa: Rynek Rzeźniczy (P 1785) i ulica Rzeźnicza (Fleischhiickergasse W 1807)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Mały Rynek",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "1836",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecna nazwa weszła w użycie w pierwszej połowie XIX w.: Mały Rynek (po raz pierwszy na P 1836), Plac Małego Rynku (OK). Stworzona została w opozycji do sąsiedniego wielkiego rynku - Rynku Głównego."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Rynek Mały",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "Nr 12 z 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Rynek Mały” wymienioną w Dz. Urz. RN m.Krakowa Nr 12 z 1966 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Mały Rynek",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 20. „ul. Rynek Mały” wymienioną w Dz. Urz. RN m.Krakowa Nr 12 z 1966 r. zmienia się na „Mały Rynek”,"
+      }
+     }
+    ],
+    "flags": [
+     "spelling_correction"
+    ],
+    "note": "Uchwała z 1994 r. zmienia tylko szyk nazwy. Z dawnych określeń wybrano najważniejsze; monografia przytacza też inne formy łacińskie z XVI w."
+   }
+  },
+  {
+   "ref": "streets:most_marszalka_jozefa_pilsudskiego",
+   "decision": "fixed",
+   "reason": "Dopisany akt B1 wprost podaje nazwę z imieniem i nazwiskiem patrona oraz poprzednią nazwę mostu; dodano zdarzenie i zmieniono basis na document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "dodano act_adopted 1990-09-08; nagłówek „przywrócona”, bo akt mówi o tradycyjnej nazwie historycznej"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "basis=document, w tekście poprzednia nazwa Most Tadeusza Kościuszki"
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "B1 jest pierwszym źródłem, M1 służy tylko biogramowi"
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "B1: uchwałą z 8.09.1990 zmieniono Most Tadeusza Kościuszki na „tradycyjną historyczną nazwę”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:most_marszalka_jozefa_pilsudskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Piłsudski",
+       "birth": 1867,
+       "death": 1935,
+       "wiki": null,
+       "role": {
+        "pl": "dowódca w Legionach Polskich, Tymczasowy Naczelnik Państwa, Naczelny Wódz, Marszałek Polski",
+        "en": "commander in the Polish Legions, Provisional Chief of State, Commander-in-Chief, Marshal of Poland",
+        "de": "Kommandeur in den Polnischen Legionen, Provisorischer Staatschef, Oberbefehlshaber, Marschall von Polen"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF PIŁSUDSKI (1867-1935), początkowo działacz PPS na terenie zaboru rosyjskiego i Galicji. W l. 1910-1914 organizował w Galicji Związki Strzeleckie i był ich Komendantem Głównym"
+        },
+        {
+         "id": "M1",
+         "quote": "16 sierpnia powołano Legiony Polskie, w których Piłsudski został dowódcą I Pułku, później komendantem I Brygady"
+        },
+        {
+         "id": "M1",
+         "quote": "W okresie międzywojennym pełnił urzędy Tymczasowego Naczelnika Państwa, Naczelnego Wodza i od 1920 r. Marszałka Polski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Piłsudskiego (1867–1935), dowódcę w Legionach Polskich, Tymczasowego Naczelnika Państwa, Naczelnego Wodza i Marszałka Polski. Uchwałą Rady Miasta z 8 września 1990 r. przywrócono mostowi tę tradycyjną, historyczną nazwę w miejsce nazwy Most Tadeusza Kościuszki.",
+      "en": "The name commemorates Józef Piłsudski (1867–1935), a commander in the Polish Legions, Provisional Chief of State, Commander-in-Chief and Marshal of Poland. A City Council resolution of 8 September 1990 restored this traditional, historical name to the bridge, which until then had been called Most Tadeusza Kościuszki.",
+      "de": "Der Name erinnert an Józef Piłsudski (1867–1935), einen Kommandeur in den Polnischen Legionen, Provisorischen Staatschef, Oberbefehlshaber und Marschall von Polen. Mit Beschluss des Stadtrats vom 8. September 1990 erhielt die Brücke, die bis dahin Most Tadeusza Kościuszki hieß, diesen traditionellen, historischen Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego,"
+      },
+      {
+       "id": "M1",
+       "quote": "JÓZEF PIŁSUDSKI (1867-1935), początkowo działacz PPS na terenie zaboru rosyjskiego i Galicji. W l. 1910-1914 organizował w Galicji Związki Strzeleckie i był ich Komendantem Głównym"
+      },
+      {
+       "id": "M1",
+       "quote": "16 sierpnia powołano Legiony Polskie, w których Piłsudski został dowódcą I Pułku, później komendantem I Brygady"
+      },
+      {
+       "id": "M1",
+       "quote": "W okresie międzywojennym pełnił urzędy Tymczasowego Naczelnika Państwa, Naczelnego Wodza i od 1920 r. Marszałka Polski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Marszałka Józefa Piłsudskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego,"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M1 dotyczy ulicy Józefa Piłsudskiego, nie mostu; użyto tylko biogramu. Dowody nie podają, kiedy most nosił tę nazwę przed 1990 r."
+   }
+  },
+  {
+   "ref": "streets:sereno_fenna",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Fenna Sereno, ulica” podaje wytyczenie ulicy, nadanie nazwy w 1933 r., jej motywację i zmianę z 1950 r.; dodano je do tekstu i zdarzeń.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1933 r. zniesiono w 1950 r. i przywrócono uchwałą z 8.09.1990 (M1 podaje 1991 r., rozstrzyga data aktu)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sereno_fenna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Sereno Peck Fenn",
+       "birth": 1844,
+       "death": 1927,
+       "wiki": "W1",
+       "role": {
+        "pl": "amerykański przemysłowiec, prezes YMCA w Cleveland, fundator gmachu YMCA w Krakowie",
+        "en": "American industrialist, president of the YMCA in Cleveland and funder of the YMCA building in Kraków",
+        "de": "amerikanischer Industrieller, Präsident des YMCA in Cleveland und Stifter des YMCA-Gebäudes in Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Sereno Peck Fenn (ur. 25 kwietnia 1844 w Tallmadge, zm. 3 stycznia 1927 w Cleveland) – amerykański przemysłowiec."
+        },
+        {
+         "id": "W1",
+         "quote": "Jako prezes YMCA w mieście Cleveland w stanie Ohio przez 25 lat ufundował gmach YMCA w Krakowie, przy ulicy Krowoderskiej 8."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma charakter pamiątkowy: w r. 1926 dzięki fundacji AmerykanIna Sereno P. Fenna zbudowano na rogu tej ulicy siedzibę YMCA"
+      },
+      {
+       "id": "B1",
+       "quote": "Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Sereno Pecka Fenna (1844–1927), amerykańskiego przemysłowca i prezesa YMCA w Cleveland; dzięki jego fundacji w 1926 r. zbudowano na rogu tej ulicy siedzibę YMCA, międzynarodowej protestanckiej organizacji młodzieżowej. Ulicę wytyczono pod koniec lat dwudziestych XX w., a nazwę otrzymała w 1933 r. W 1950 r. przemianowano ją na Stefana Jaracza; uchwałą z 8 września 1990 r. przywrócono jej poprzednią nazwę.",
+      "en": "The name commemorates Sereno Peck Fenn (1844–1927), an American industrialist and president of the YMCA in Cleveland; thanks to his donation, a building for the YMCA, an international Protestant youth organisation, was erected on the corner of this street in 1926. The street was laid out in the late 1920s and received its name in 1933. In 1950 it was renamed Stefana Jaracza; a resolution of 8 September 1990 restored its previous name.",
+      "de": "Der Name erinnert an Sereno Peck Fenn (1844–1927), einen amerikanischen Industriellen und Präsidenten des YMCA in Cleveland; dank seiner Stiftung wurde 1926 an der Ecke dieser Straße das Gebäude des YMCA, einer internationalen protestantischen Jugendorganisation, errichtet. Die Straße wurde in den späten 1920er-Jahren angelegt und erhielt ihren Namen 1933. 1950 wurde sie in Stefana Jaracza umbenannt; mit Beschluss vom 8. September 1990 erhielt sie ihren früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma charakter pamiątkowy: w r. 1926 dzięki fundacji AmerykanIna Sereno P. Fenna zbudowano na rogu tej ulicy siedzibę YMCA"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1950 ulicę przemianowano na ul. S. Jaracza, zaś w r. 1991 przywrócono jej nazwę poprzednią."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      },
+      {
+       "id": "W1",
+       "quote": "Sereno Peck Fenn (ur. 25 kwietnia 1844 w Tallmadge, zm. 3 stycznia 1927 w Cleveland) – amerykański przemysłowiec."
+      },
+      {
+       "id": "W1",
+       "quote": "Jako prezes YMCA w mieście Cleveland w stanie Ohio przez 25 lat ufundował gmach YMCA w Krakowie, przy ulicy Krowoderskiej 8."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Sereno Fenna",
+      "precision": "range",
+      "start": 1925,
+      "end": 1929,
+      "original_label": "pod koniec lat dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Sereno Fenna",
+      "precision": "year",
+      "start": 1933,
+      "end": null,
+      "original_label": "w r. 1933",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1933."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Stefana Jaracza",
+      "precision": "year",
+      "start": 1950,
+      "end": null,
+      "original_label": "W r. 1950",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1950 ulicę przemianowano na ul. S. Jaracza, zaś w r. 1991 przywrócono jej nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Sereno Fenn'a",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 8/ ul. ul. Stefana Jaracza na ul. Sereno Fenn`a,"
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Przywrócenie nazwy: M1 podaje 1991 r., uchwała B1 ma datę 8.09.1990; przyjęto datę uchwały."
+   }
+  },
+  {
+   "ref": "streets:wszystkich_swietych",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Wszystkich Świętych, plac” wprost mówi, że plac nazwano na pamiątkę zburzonego kościoła, i podaje dawne nazwy; oba basis to teraz document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "M1 dostarcza brakującej motywacji („nazwano na Jego pamiątkę”), więc zamiast name_only oba pola mają uzasadnione document"
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę nadaną po zburzeniu kościoła w 1837 r. zniesiono w 1955 r. i przywrócono uchwałą z 20.06.1990."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wszystkich_swietych",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Po zburzeniu w r. 1837 kościoła nowo powstały plac nazwano na Jego pamiątkę placem Wszystkich Świętych."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od gotyckiego kościoła Wszystkich Świętych, który zajmował to miejsce do 1837 r.; po jego zburzeniu nowo powstały plac nazwano na jego pamiątkę. Wcześniej była tu wąska uliczka, z rzadka określana jako zaułek Wszystkich Świętych (1375), od drugiej połowy XVI w. zwana Psim Rynkiem, a na początku XIX w. placem Franciszkańskim. W 1955 r. plac przemianowano na plac Wiosny Ludów, a w 1990 r. przywrócono mu dawną nazwę.",
+      "en": "The name comes from the Gothic All Saints’ Church, which occupied this site until 1837; after it was demolished, the newly created square was named in its memory. Earlier there was a narrow lane here, occasionally referred to as All Saints’ Lane (1375), known from the second half of the 16th century as Psi Rynek (Dogs’ Market) and in the early 19th century as plac Franciszkański (Franciscan Square). In 1955 the square was renamed plac Wiosny Ludów, and in 1990 its former name was restored.",
+      "de": "Der Name geht auf die gotische Allerheiligenkirche zurück, die bis 1837 an dieser Stelle stand; nach ihrem Abriss wurde der neu entstandene Platz zu ihrem Andenken benannt. Zuvor verlief hier eine schmale Gasse, die vereinzelt als Allerheiligengasse (1375) bezeichnet wurde, seit der zweiten Hälfte des 16. Jahrhunderts Psi Rynek (Hundemarkt) und Anfang des 19. Jahrhunderts plac Franciszkański (Franziskanerplatz) hieß. 1955 wurde der Platz in plac Wiosny Ludów umbenannt, 1990 erhielt er seinen früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Do r. 1837 dzisiejszy plac zajmował gotycki (ufundowany w 1329 r.) kościół Wszystkich Świętych, otoczony cmentarzem."
+      },
+      {
+       "id": "M1",
+       "quote": "Po zburzeniu w r. 1837 kościoła nowo powstały plac nazwano na Jego pamiątkę placem Wszystkich Świętych."
+      },
+      {
+       "id": "M1",
+       "quote": "wąska uliczka, łącząca ul. Grodzką z Franciszkańską"
+      },
+      {
+       "id": "M1",
+       "quote": "jako zaułek Wszystkich Świętych (Vico Omnium Sanctorum 1375 Łk 1135)"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XVI w. uliczkę zaczęto nazywać Psim Rynkiem: Domos ex opposito ecclesiae Omnium Sanctorum, in Circulo Canino sitas 1552 PtCr III, 435"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa Psi Rynek (charakterystyczna dla podrzędnych, bocznych placykow i uliczek) funkcjonuje do końca XVIII w. (po raz ostatni na P 1785), zaś na początku XIX w. pojawia się nazwa nowa: plac Franciszkański (W 1807: Franziskaner Pl at z)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1955 plac przemianowano na pl. Wiosny Ludów, zaś w r. 1990 przywrócono mu pierwotną nazwę."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr II/12/90 z dnia 1990-06-20, § 1: Placowi noszącemu dotychczas nazwę: Plac Wiosny Ludów przywraca się tradycyjną, historyczną nazwę: Plac Wszystkich Świętych."
+      }
+     ]
+    },
+    "literal": {
+     "en": "All Saints",
+     "de": "Allerheiligen"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "zaułek Wszystkich Świętych",
+      "precision": "year",
+      "start": 1375,
+      "end": null,
+      "original_label": "1375",
+      "ev": {
+       "id": "M1",
+       "quote": "jako zaułek Wszystkich Świętych (Vico Omnium Sanctorum 1375 Łk 1135)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Psi Rynek",
+      "precision": "year",
+      "start": 1552,
+      "end": null,
+      "original_label": "1552",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XVI w. uliczkę zaczęto nazywać Psim Rynkiem: Domos ex opposito ecclesiae Omnium Sanctorum, in Circulo Canino sitas 1552 PtCr III, 435"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "plac Franciszkański",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "1807",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa Psi Rynek (charakterystyczna dla podrzędnych, bocznych placykow i uliczek) funkcjonuje do końca XVIII w. (po raz ostatni na P 1785), zaś na początku XIX w. pojawia się nazwa nowa: plac Franciszkański (W 1807: Franziskaner Pl at z)."
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "plac Wszystkich Świętych",
+      "precision": "circa",
+      "start": 1837,
+      "end": null,
+      "original_label": "Po zburzeniu w r. 1837 kościoła",
+      "ev": {
+       "id": "M1",
+       "quote": "Po zburzeniu w r. 1837 kościoła nowo powstały plac nazwano na Jego pamiątkę placem Wszystkich Świętych."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "plac Wszystkich Świętych",
+      "precision": "circa",
+      "start": 1837,
+      "end": null,
+      "original_label": "Po zburzeniu w r. 1837 kościoła",
+      "ev": {
+       "id": "M1",
+       "quote": "Po zburzeniu w r. 1837 kościoła nowo powstały plac nazwano na Jego pamiątkę placem Wszystkich Świętych."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "plac Wszystkich Świętych",
+      "precision": "range",
+      "start": 1901,
+      "end": 1910,
+      "original_label": "na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Został on jeszcze powiększony na początku XX w., kiedy to rozebrano dwie kamienice przy ul. Grodzkiej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "plac Wiosny Ludów",
+      "precision": "year",
+      "start": 1955,
+      "end": null,
+      "original_label": "W r. 1955",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1955 plac przemianowano na pl. Wiosny Ludów, zaś w r. 1990 przywrócono mu pierwotną nazwę."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Plac Wszystkich Świętych",
+      "precision": "day",
+      "start": "1990-06-20",
+      "end": null,
+      "original_label": "1990-06-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr II/12/90 z dnia 1990-06-20, § 1: Placowi noszącemu dotychczas nazwę: Plac Wiosny Ludów przywraca się tradycyjną, historyczną nazwę: Plac Wszystkich Świętych."
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Rozbieżność: M1 podaje zburzenie kościoła w 1837 r. i fundację gotyckiej budowli w 1329 r., W1 rozebranie w 1838 r. i kościół od 1227 r.; w tekście przyjęto M1. Zapis Psi Rynek z 1552 r. ma postać łacińską (Circulus Caninus)."
+   }
+  },
+  {
+   "ref": "streets:swietej_bronislawy",
+   "decision": "kept",
+   "reason": "M1 dotyczy tej ulicy (Zwierzyniec); etykieta korzysta wyłącznie z części przed doklejonym hasłem „Św. Ducha, plac”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: „Ulica nazwę otrzymała w r. 1912”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bronowicka",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Bronowicka, ulica” podaje kierunek drogi, dawną nazwę Trakt Pruski i nadanie nazwy w 1912 r.; tekst, zdarzenia i basis oparto na nim.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "basis=document, źródłem jest M1 (s. 32)"
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "tekst PL/EN/DE napisany na nowo z M1"
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "dodano Trakt Pruski (XIX w.), przebudowę i nadanie nazwy w 1912 r.; nagłówek 1912"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: „Obecną nazwę ulica otrzymała oficjalnie w r. 1912”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bronowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Bronowic Wielkich i Małych, niegdyś wsi, w których kierunku prowadziła ta średniowieczna droga. W XIX w. zwano ją Traktem Pruskim, a pod koniec tego wieku przebudowano na strategiczną drogę forteczną, zamkniętą potem bramą Bronowicką (zbudowaną około 1910 r., zburzoną w okresie międzywojennym). Obecną nazwę ulica otrzymała oficjalnie w 1912 r.",
+      "en": "The name comes from Bronowice Wielkie and Bronowice Małe, once villages, towards which this medieval road led. In the 19th century it was called Trakt Pruski (Prussian Road), and at the end of that century it was rebuilt as a strategic fortress road, later closed off by the Bronowice Gate (built around 1910 and demolished in the interwar period). The street officially received its present name in 1912.",
+      "de": "Der Name geht auf Bronowice Wielkie und Bronowice Małe zurück, einst Dörfer, in deren Richtung diese mittelalterliche Straße führte. Im 19. Jahrhundert hieß sie Trakt Pruski (Preußische Straße); am Ende dieses Jahrhunderts wurde sie zu einer strategischen Festungsstraße ausgebaut, die später das Bronowice-Tor abschloss (um 1910 erbaut, in der Zwischenkriegszeit abgerissen). Ihren heutigen Namen erhielt die Straße offiziell 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Dawna średniowieczna droga w kierunku Bronowic Wielkich i Małych, ongiś wsi"
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      },
+      {
+       "id": "M1",
+       "quote": "zamknięta została tzw. bramą Bronowicką (zbudowaną ok. r. 1910, zburzoną w okresie międzywojennym)"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bronowice",
+     "de": "Bronowice"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Trakt Pruski",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "W XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Trakt Pruski",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "pod koniec wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. zwana Traktem Pruskim, pod koniec wieku przebudowana jako strategiczna droga forteczna"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bronowicka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica otrzymała oficjalnie w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Historia i pochodzenie nazwy z M1 (hasło „Bronowicka, ulica”)."
+   }
+  },
+  {
+   "ref": "streets:jaxy_gryfity",
+   "decision": "fixed",
+   "reason": "Dopisane hasło „Jaksy Gryfity, ulica” potwierdza patrona i podaje powstanie ulicy oraz nadanie nazwy w 1937 r.; basis zmieniono na document.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "M1: ulica wcześniej bezimienna, „nazwę otrzymała w r. 1937”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jaxy_gryfity",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jaksa Gryfita",
+       "birth": 1120,
+       "death": 1176,
+       "wiki": "W1",
+       "role": {
+        "pl": "możnowładca małopolski, krzyżowiec, fundator klasztorów norbertanek na Zwierzyńcu i bożogrobców w Miechowie",
+        "en": "Lesser Poland magnate, crusader, founder of the Norbertine convent in Zwierzyniec and the Holy Sepulchre monastery in Miechów",
+        "de": "kleinpolnischer Magnat, Kreuzfahrer, Stifter des Prämonstratenserinnenklosters in Zwierzyniec und des Klosters der Chorherren vom Heiligen Grab in Miechów"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jaksa Gryfita, Jaksa z Miechowa lub Jaxa Gryfita (ur. 1120, zm. ok. 1176) – możnowładca małopolski, krzyżowiec i fundator klasztoru bożogrobców w Miechowie."
+        },
+        {
+         "id": "M1",
+         "quote": "JAKSA z MIECHOWA (t 1176), uważany za protoplastę rodu Gryfitów. Fundator klasztoru Norbertanek na Zwierzyńcu (ok. r. 1162)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (DRK 1928 - bezimienna Przecznica ul. Królowej Jadwigi i Emaus), nazwę otrzymała w r. 1937 (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "JAKSA z MIECHOWA (t 1176), uważany za protoplastę rodu Gryfitów. Fundator klasztoru Norbertanek na Zwierzyńcu (ok. r. 1162)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jaksę Gryfitę, zwanego też Jaksą z Miechowa (1120–ok. 1176), małopolskiego możnowładcę i krzyżowca, uważanego za protoplastę rodu Gryfitów. Ufundował on klasztor norbertanek na Zwierzyńcu (około 1162 r.) i klasztor bożogrobców w Miechowie. Ulica powstała w latach dwudziestych XX w. i początkowo była bezimienna; nazwę otrzymała w 1937 r.",
+      "en": "The name commemorates Jaksa Gryfita, also known as Jaksa of Miechów (1120–c. 1176), a Lesser Poland magnate and crusader regarded as the progenitor of the Gryfita (Griffin) family. He founded the Norbertine convent in Zwierzyniec (around 1162) and the Holy Sepulchre monastery in Miechów. The street came into being in the 1920s and at first had no name; it received its name in 1937.",
+      "de": "Der Name erinnert an Jaksa Gryfita, auch Jaksa von Miechów genannt (1120–um 1176), einen kleinpolnischen Magnaten und Kreuzfahrer, der als Stammvater des Geschlechts der Gryfiten gilt. Er stiftete das Prämonstratenserinnenkloster in Zwierzyniec (um 1162) und das Kloster der Chorherren vom Heiligen Grab in Miechów. Die Straße entstand in den 1920er-Jahren und war zunächst namenlos; ihren Namen erhielt sie 1937."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (DRK 1928 - bezimienna Przecznica ul. Królowej Jadwigi i Emaus), nazwę otrzymała w r. 1937 (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "JAKSA z MIECHOWA (t 1176), uważany za protoplastę rodu Gryfitów. Fundator klasztoru Norbertanek na Zwierzyńcu (ok. r. 1162)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ufundował także w Miechowie klasztor bożogrobców, których sprowadził wracając z wyprawy krzyżowej do Palestyny."
+      },
+      {
+       "id": "W1",
+       "quote": "Jaksa Gryfita, Jaksa z Miechowa lub Jaxa Gryfita (ur. 1120, zm. ok. 1176) – możnowładca małopolski, krzyżowiec i fundator klasztoru bożogrobców w Miechowie."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jaksy Gryfity",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (DRK 1928 - bezimienna Przecznica ul. Królowej Jadwigi i Emaus), nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jaksy Gryfity",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych (DRK 1928 - bezimienna Przecznica ul. Królowej Jadwigi i Emaus), nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Rok śmierci: M1 podaje 1176, W1 „ok. 1176”; zachowano zastrzeżenie. Pisownia w monografii: Jaksy Gryfity."
+   }
+  }
+ ]
+}

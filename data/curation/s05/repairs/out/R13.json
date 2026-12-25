@@ -1,0 +1,1856 @@
+{
+ "pack": "R13",
+ "items": [
+  {
+   "ref": "streets:legionow_jozefa_pilsudskiego",
+   "decision": "kept",
+   "reason": "Tekst jest zgodny z dowodami obiektu (B1, B2). Historii sprzed 1990 r. nie można dopisać, dopóki hasło „Legionów, ulica” (Podgórze) nie trafi do evidence.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "Audytor ma rację, ale 3 Maja, 1917, 1951 i 1959 podaje tylko M1 z D041 streets:legionow."
+    },
+    {
+     "i": 1,
+     "result": "needs_evidence",
+     "note": "Zdarzenia sprzed 1990 r. wymagają tego samego hasła M1 z D041."
+    },
+    {
+     "i": 2,
+     "result": "rejected",
+     "note": "Uchwała z 1991 r. zmienia brzmienie tego samego punktu uchwały z 1990 r.; dodanie imienia nie jest nadaniem nazwy, więc nagłówek: przywrócona w 1990 r."
+    },
+    {
+     "i": 3,
+     "result": "needs_evidence",
+     "note": "Właściwe hasło (s. 91) trzeba dopisać do evidence; obecne M1 dotyczy dawnej ul. Wolskiej."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Uchwałą z 8.09.1990 przywrócono historyczną nazwę Legionów; w 1991 r. tylko rozszerzono jej brzmienie o „Józefa Piłsudskiego”."
+   },
+   "needs_evidence": [
+    {
+     "from_batch": "D041",
+     "from_ref": "streets:legionow",
+     "from_id": "M1",
+     "why": "Hasło „Legionów, ulica” (Podgórze, s. 91) opisuje tę ulicę: 3 Maja (1900), Legionów (1917), Walerego Wróblewskiego (1951), Stanisława Cekiery (1959), Legionów (1990); B1 potwierdza tożsamość przez ul. Stanisława Cekiery."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lekarska",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "Do 1951 r. ulica nosiła nazwę Prądnicka Boczna III, potem obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lekarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i do r. 1951 nosiła nazwę ul. Prądnickiej Bocznej III. Obecna nazwa (będąca naśladownictwem dawnych nazw typu odzawodowego) związana jest z sąsiedztwem szpitala im. G. Narutowicza."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „lekarski” naśladuje dawne nazwy odzawodowe i wiąże się z sąsiedztwem szpitala im. G. Narutowicza. Ulica powstała pod koniec lat trzydziestych XX w. i do 1951 r. nosiła nazwę ul. Prądnicka Boczna III.",
+      "en": "The name, formed from the adjective “lekarski” (relating to doctors), imitates old street names derived from occupations and is connected with the nearby G. Narutowicz Hospital. The street came into being in the late 1930s and was called ul. Prądnicka Boczna III until 1951.",
+      "de": "Der vom Adjektiv „lekarski“ (ärztlich) abgeleitete Name ahmt alte, von Berufen abgeleitete Straßennamen nach und hängt mit dem nahe gelegenen G.-Narutowicz-Krankenhaus zusammen. Die Straße entstand Ende der 1930er-Jahre und hieß bis 1951 ul. Prądnicka Boczna III."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i do r. 1951 nosiła nazwę ul. Prądnickiej Bocznej III."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (będąca naśladownictwem dawnych nazw typu odzawodowego) związana jest z sąsiedztwem szpitala im. G. Narutowicza."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Doctors’",
+     "de": "Ärzte"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Prądnicka Boczna III",
+      "precision": "range",
+      "start": 1937,
+      "end": 1939,
+      "original_label": "Ulica powstała pod koniec lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i do r. 1951 nosiła nazwę ul. Prądnickiej Bocznej III."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lekarska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "do r. 1951 nosiła nazwę ul. Prądnickiej Bocznej III",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i do r. 1951 nosiła nazwę ul. Prądnickiej Bocznej III."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 podaje dzielnicę Krowodrza (sąsiednia do dzisiejszej IV); ten sam obiekt wg nazwy i typu."
+   }
+  },
+  {
+   "ref": "streets:leona_misiolka",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1957,
+    "reason": "M1: w 1957 r. ulica otrzymała nazwę obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leona_misiolka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Leon Misiołek",
+       "birth": 1860,
+       "death": 1926,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk socjalistyczny, drukarz",
+        "en": "Polish socialist politician and printer",
+        "de": "polnischer sozialistischer Politiker und Drucker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "LEON MISIOŁEK (1860-1926), drukarz, działacz PPS, od 1920 r. członek Rady Naczelnej PPS"
+        },
+        {
+         "id": "W1",
+         "quote": "Leon Misiołek (ur. 8 lutego 1860 w Dębowcach, zm. 25 grudnia 1926 w Krakowie) – polski polityk socjalistyczny, drukarz, poseł na Sejm i senator w II Rzeczypospolitej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w r. 1957 otrzymała nazwę obecną. LEON MISIOŁEK (1860-1926), drukarz, działacz PPS, od 1920 r. członek Rady Naczelnej PPS"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Leona Misiołka (1860–1926), drukarza i działacza socjalistycznego. Ulicę wytyczono pod koniec lat dwudziestych XX w.; początkowo nieoficjalnie nazywano ją ul. Prywatną, później nosiła nazwę ul. II Osiedle Oficerskie (poświadczoną w 1936 r.). Obecną nazwę otrzymała w 1957 r.",
+      "en": "The street is named after Leon Misiołek (1860–1926), a printer and socialist activist. It was laid out in the late 1920s; at first it was unofficially called ul. Prywatna, and later ul. II Osiedle Oficerskie (attested in 1936). It received its present name in 1957.",
+      "de": "Der Name geht auf Leon Misiołek (1860–1926) zurück, einen Drucker und sozialistischen Aktivisten. Die Straße wurde Ende der 1920er-Jahre angelegt und zunächst inoffiziell ul. Prywatna, später ul. II Osiedle Oficerskie (belegt 1936) genannt. Ihren heutigen Namen erhielt sie 1957."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych naszego wieku, początkowo nieoficjalnie nazywana ul. Prywatną, później ul. II Osiedle Oricerskie (P 1936), w r. 1957 otrzymała nazwę obecną."
+      },
+      {
+       "id": "M1",
+       "quote": "LEON MISIOŁEK (1860-1926), drukarz, działacz PPS, od 1920 r. członek Rady Naczelnej PPS"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Prywatna",
+      "precision": "range",
+      "start": 1927,
+      "end": 1929,
+      "original_label": "Ulica, wytyczona pod koniec lat dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych naszego wieku, początkowo nieoficjalnie nazywana ul. Prywatną, później ul. II Osiedle Oricerskie (P 1936), w r. 1957 otrzymała nazwę obecną."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "II Osiedle Oficerskie",
+      "precision": "year",
+      "start": 1936,
+      "end": null,
+      "original_label": "ul. II Osiedle Oricerskie (P 1936)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych naszego wieku, początkowo nieoficjalnie nazywana ul. Prywatną, później ul. II Osiedle Oricerskie (P 1936), w r. 1957 otrzymała nazwę obecną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Leona Misiołka",
+      "precision": "year",
+      "start": 1957,
+      "end": null,
+      "original_label": "w r. 1957 otrzymała nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych naszego wieku, początkowo nieoficjalnie nazywana ul. Prywatną, później ul. II Osiedle Oricerskie (P 1936), w r. 1957 otrzymała nazwę obecną."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„Oricerskie” w M1 to błąd OCR; poprawnie „Oficerskie”."
+   }
+  },
+  {
+   "ref": "streets:leona_petrazyckiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktami; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 zmieniono nazwę 9-go Maja na obecną; akt z 1999 r. dotyczy tylko przebiegu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:leona_wyczolkowskiego",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1932,
+    "reason": "M1: nazwę obecną nadano w 1932 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leona_wyczolkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Leon Wyczółkowski",
+       "birth": 1852,
+       "death": 1936,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz i grafik",
+        "en": "Polish painter and graphic artist",
+        "de": "polnischer Maler und Grafiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "LEON WYCZÓŁKOWSKI (1852-1936), słynny malarz i grafik"
+        },
+        {
+         "id": "W1",
+         "quote": "Leon Jan Wyczółkowski (ur. 24 kwietnia 1852 w Hucie Miastkowskiej, zm. 27 grudnia 1936 w Warszawie) – polski malarz, grafik i rysownik"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano jej w r. 1932 (DRK 1932). LEON WYCZÓŁKOWSKI (1852-1936), słynny malarz i grafik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Leona Wyczółkowskiego (1852–1936), malarza i grafika związanego z Krakowem. Ulicę wytyczono w latach trzydziestych XX w.; początkowo nieoficjalnie nazywano ją ul. Wysypisko, zapewne z powodu jej położenia. Obecną nazwę nadano w 1932 r.",
+      "en": "The street is named after Leon Wyczółkowski (1852–1936), a painter and graphic artist associated with Kraków. It was laid out in the 1930s; at first it was unofficially called ul. Wysypisko (“rubbish dump”), probably because of its location. The present name was given in 1932.",
+      "de": "Der Name geht auf Leon Wyczółkowski (1852–1936) zurück, einen mit Krakau verbundenen Maler und Grafiker. Die Straße wurde in den 1930er-Jahren angelegt und zunächst inoffiziell ul. Wysypisko („Müllkippe“) genannt, vermutlich wegen ihrer Lage. Der heutige Name wurde 1932 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "została wytyczona w latach trzydziestych XX w.; początkowo nazywano ją nieoficjalnie (zapewne z powodu jej położenia) ul. Wysypisko. Nazwę obecną nadano jej w r. 1932 (DRK 1932). LEON WYCZÓŁKOWSKI (1852-1936), słynny malarz i grafik, przez całe życie związany z Krakowem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wysypisko",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "została wytyczona w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "została wytyczona w latach trzydziestych XX w.; początkowo nazywano ją nieoficjalnie (zapewne z powodu jej położenia) ul. Wysypisko. Nazwę obecną nadano jej w r. 1932 (DRK 1932). LEON WYCZÓŁKOWSKI (1852-1936), słynny malarz i grafik, przez całe życie związany z Krakowem"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Leona Wyczółkowskiego",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "Nazwę obecną nadano jej w r. 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "została wytyczona w latach trzydziestych XX w.; początkowo nazywano ją nieoficjalnie (zapewne z powodu jej położenia) ul. Wysypisko. Nazwę obecną nadano jej w r. 1932 (DRK 1932). LEON WYCZÓŁKOWSKI (1852-1936), słynny malarz i grafik, przez całe życie związany z Krakowem"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Początek hasła M1 uszkodzony w OCR (brak pierwszej litery); cytaty nieuszkodzonych fragmentów."
+   }
+  },
+  {
+   "ref": "streets:leona_slosarczyka",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie odróżnia zapis z 1977 r. od korekty pisowni z 2001 r.; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1977,
+    "reason": "Najstarszy zapis nazwy (w pisowni „Ślusarczyka”) jest w uchwale z 24.10.1977; akt z 2001 r. to tylko korekta pisowni, a samego nadania dowód nie opisuje."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:leopolda_lisa_kuli",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1991,
+    "reason": "Uchwała z 14.06.1991 „przywraca historyczne nazwy”: Fromborską zmieniono na Leopolda Lisa-Kuli."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:leopolda_staffa",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dekada zapisana cyframi w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "M1: ulica nazwę otrzymała w 1959 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leopolda_staffa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Leopold Staff",
+       "birth": 1878,
+       "death": 1957,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta, tłumacz i eseista",
+        "en": "Polish poet, translator and essayist",
+        "de": "polnischer Dichter, Übersetzer und Essayist"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "LEOPOLD STAFF (1878-1957), znakomity poeta i tłumacz"
+        },
+        {
+         "id": "W1",
+         "quote": "Leopold Henryk Staff (ur. 14 listopada 1878 we Lwowie, zm. 31 maja 1957 w Skarżysku-Kamiennej) – polski poeta, tłumacz i eseista."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w drugiej połowie lat pięćdziesiątych XX w., nazwę otrzymała w r. 1959. LEOPOLD STAFF (1878-1957), znakomity poeta i tłumacz"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Leopolda Staffa (1878–1957), znakomitego poety i tłumacza. Nazwę nadano w 1959 r., a ulica została wytyczona w drugiej połowie lat pięćdziesiątych XX w.",
+      "en": "The name refers to Leopold Staff (1878–1957), an eminent poet and translator. It was given in 1959; the street was laid out in the second half of the 1950s.",
+      "de": "Der Name bezieht sich auf Leopold Staff (1878–1957), einen bedeutenden Dichter und Übersetzer. Er wurde 1959 vergeben; die Straße wurde in der zweiten Hälfte der 1950er-Jahre angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w drugiej połowie lat pięćdziesiątych XX w., nazwę otrzymała w r. 1959."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Leopolda Staffa",
+      "precision": "range",
+      "start": 1955,
+      "end": 1959,
+      "original_label": "wytyczona w drugiej połowie lat pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w drugiej połowie lat pięćdziesiątych XX w., nazwę otrzymała w r. 1959."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Leopolda Staffa",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1959",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w drugiej połowie lat pięćdziesiątych XX w., nazwę otrzymała w r. 1959."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:leopolda_sliwy",
+   "decision": "fixed",
+   "reason": "W EN i DE dopisano, że uchwałę podjęła Rada Miasta, jak w PL.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN i DE podają teraz Radę Miasta."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 16.07.1997 nadano nazwę ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leopolda_sliwy",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Leopold Śliwa",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "17/ ul. Leopolda Śliwy /wg Pesel ul. Śliwy/ - położonej w Dzielnicy XII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Leopolda Śliwy. Uchwałą Rady Miasta z 16 lipca 1997 r. nadano nazwę ulicy, która dotąd nie miała nazwy.",
+      "en": "The name refers to Leopold Śliwa. By a City Council resolution of 16 July 1997 the name was given to a street that had had no name until then.",
+      "de": "Der Name bezieht sich auf Leopold Śliwa. Mit Beschluss des Stadtrats vom 16. Juli 1997 wurde der Straße, die bis dahin keinen Namen hatte, dieser Name gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 17/ ul. Leopolda Śliwy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Leopolda Śliwy",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 17/ ul. Leopolda Śliwy"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak dowodu M i W; biogram nieustalony. Stary opis (NIEPOTWIERDZONY) nie użyty."
+   }
+  },
+  {
+   "ref": "streets:lesista",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1960,
+    "reason": "M1: nazwę zmieniono na obecną około 1960 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lesista",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięcdziesiątych naszego wieku, początkowo nosiła nazwę ul. Olszyny Boczna, zmienioną na obecną około r. 1960 (W 1961)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „lesisty” (porośnięty lasem); znaczeniowo wiąże się z poprzednią nazwą ulicy, ul. Olszyny Boczna. Ulicę wytyczono w latach pięćdziesiątych XX w., a nazwę zmieniono na obecną około 1960 r.",
+      "en": "The name is formed from the adjective “lesisty” (wooded); its meaning is related to that of the street’s previous name, ul. Olszyny Boczna. The street was laid out in the 1950s and was given its present name around 1960.",
+      "de": "Der Name ist vom Adjektiv „lesisty“ (bewaldet) abgeleitet und knüpft in seiner Bedeutung an den früheren Straßennamen ul. Olszyny Boczna an. Die Straße wurde in den 1950er-Jahren angelegt und erhielt um 1960 ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięcdziesiątych naszego wieku, początkowo nosiła nazwę ul. Olszyny Boczna, zmienioną na obecną około r. 1960 (W 1961)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa semantycznie wiąże się z poprzednią"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wooded",
+     "de": "Bewaldet"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Olszyny Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "wytyczona w latach pięcdziesiątych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięcdziesiątych naszego wieku, początkowo nosiła nazwę ul. Olszyny Boczna, zmienioną na obecną około r. 1960 (W 1961)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lesista",
+      "precision": "circa",
+      "start": 1960,
+      "end": null,
+      "original_label": "około r. 1960",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięcdziesiątych naszego wieku, początkowo nosiła nazwę ul. Olszyny Boczna, zmienioną na obecną około r. 1960 (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Związek semantyczny z dawną nazwą podany w M1 jako ustalenie z opracowania; nota N1 zaznacza brak dowodu terenowego."
+   }
+  },
+  {
+   "ref": "streets:leszczynowa",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: około 1952 r. (pole header)."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1952,
+    "reason": "M1: obecną nazwę nadano około 1952 r.; w 1947 r. poświadczona jest inna nazwa, Piastowska Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leszczynowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i początkowo nazywała się ul. Piastowska Boczna (P 1947)."
+      },
+      {
+       "id": "M1",
+       "quote": "Około r. 1952 nadano jej nazwę obecną, kierując się prawdopodobnie położeniem ulicy w sąsiedztwie Sikornika i zarośli leszczynowych."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od leszczyny; nadano ją około 1952 r., prawdopodobnie ze względu na położenie ulicy w sąsiedztwie Sikornika i zarośli leszczynowych. Ulica powstała pod koniec lat trzydziestych XX w. i początkowo nazywała się ul. Piastowska Boczna (nazwa poświadczona w 1947 r.).",
+      "en": "The name comes from “leszczyna” (hazel); it was given around 1952, probably because the street lies near Sikornik and hazel thickets. The street came into being in the late 1930s and was at first called ul. Piastowska Boczna (attested in 1947).",
+      "de": "Der Name leitet sich von „leszczyna“ (Hasel) ab; er wurde um 1952 vergeben, wahrscheinlich wegen der Lage der Straße in der Nähe des Sikornik und von Haselgebüsch. Die Straße entstand Ende der 1930er-Jahre und hieß zunächst ul. Piastowska Boczna (belegt 1947)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i początkowo nazywała się ul. Piastowska Boczna (P 1947)."
+      },
+      {
+       "id": "M1",
+       "quote": "Około r. 1952 nadano jej nazwę obecną, kierując się prawdopodobnie położeniem ulicy w sąsiedztwie Sikornika i zarośli leszczynowych."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hazel",
+     "de": "Hasel"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Piastowska Boczna",
+      "precision": "range",
+      "start": 1937,
+      "end": 1939,
+      "original_label": "Ulica powstała pod koniec lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i początkowo nazywała się ul. Piastowska Boczna (P 1947)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Piastowska Boczna",
+      "precision": "year",
+      "start": 1947,
+      "end": null,
+      "original_label": "ul. Piastowska Boczna (P 1947)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec lat trzydziestych XX w. i początkowo nazywała się ul. Piastowska Boczna (P 1947)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Leszczynowa",
+      "precision": "circa",
+      "start": 1952,
+      "end": null,
+      "original_label": "Około r. 1952 nadano jej nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "Około r. 1952 nadano jej nazwę obecną, kierując się prawdopodobnie położeniem ulicy w sąsiedztwie Sikornika i zarośli leszczynowych."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Motywacja podana w M1 jako prawdopodobna; nota N1: bez potwierdzenia terenowego."
+   }
+  },
+  {
+   "ref": "streets:lesna",
+   "decision": "fixed",
+   "reason": "Akt nadaje nazwę będącą zwykłym przymiotnikiem i nie objaśnia jej, więc oba pola basis to name_only; data i treść aktu pozostają.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 odcinek al. Marszałka Józefa Piłsudskiego otrzymał nazwę Leśna; akt z 2007 r. dotyczy przebiegu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lesna",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „leśny” (od „las”). Uchwałą Rady Miasta z 14 czerwca 1991 r. nadano ją odcinkowi dotychczasowej al. Marszałka Józefa Piłsudskiego od ul. 28 Lipca 1943 do ul. Kukułczej. Uchwałą z 14 marca 2007 r. ustalono przebieg ulicy zgodnie z sytuacją w terenie.",
+      "en": "The name is formed from the adjective “leśny” (forest, from “las”, a forest). By a City Council resolution of 14 June 1991 it was given to the section of what had been al. Marszałka Józefa Piłsudskiego between ulica 28 Lipca 1943 and ulica Kukułcza. A resolution of 14 March 2007 defined the course of the street in line with the situation on the ground.",
+      "de": "Der Name ist vom Adjektiv „leśny“ (Wald-, von „las“, Wald) abgeleitet. Mit Beschluss des Stadtrats vom 14. Juni 1991 erhielt ihn der Abschnitt der bisherigen al. Marszałka Józefa Piłsudskiego zwischen der ulica 28 Lipca 1943 und der ulica Kukułcza. Mit Beschluss vom 14. März 2007 wurde der Verlauf der Straße entsprechend den örtlichen Gegebenheiten festgelegt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego na odcinku od ul. 28 lipca 1943 do ul. Kukułczej na ul. Leśną"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr VIII/122/07 z dnia 2007-03-14, § 1: 4. W ramach porządkowania nazewnictwa ulic ustala się aktualny przebieg niżej wymienionych ciągów komunikacyjnych, zgodnie z istniejącą sytuacją w terenie: 1/ ul. Leśnej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Forest",
+     "de": "Wald"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Leśna",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 1: W uchwale Nr VI/50/90 Rady Miasta Krakowa z dnia 8 września 1990 r. dokonuje się następującej zmiany: _7 1 pkt 2 ust. 3 otrzymuje brzmienie: - Al. Marszałka Józefa Piłsudskiego na odcinku od ul. 28 lipca 1943 do ul. Kukułczej na ul. Leśną"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Leśna",
+      "precision": "day",
+      "start": "2007-03-14",
+      "end": null,
+      "original_label": "Uchwała nr VIII/122/07 z dnia 2007-03-14",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr VIII/122/07 z dnia 2007-03-14, § 1: 4. W ramach porządkowania nazewnictwa ulic ustala się aktualny przebieg niżej wymienionych ciągów komunikacyjnych, zgodnie z istniejącą sytuacją w terenie: 1/ ul. Leśnej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odcinek nazwany w B1 ma te same granice co przebieg według B2, dlatego zdarzenie przypisano temu obiektowi. Akt tylko nadaje nazwę; znaczenie odczytano z jej brzmienia."
+   }
+  },
+  {
+   "ref": "streets:librowszczyzna",
+   "decision": "fixed",
+   "reason": "M1 mówi o przejęciu nazwy terenowej, która pochodziła od nazwiska Librowskich, a nie o uczczeniu rodziny: kind zmieniono na indirect.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "kind=indirect; teksty bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1907,
+    "reason": "M1: nazwę obecną ulica otrzymała w 1907 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:librowszczyzna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Od ich Ilazwiska pochodziła nazwa tego terenu - Librowszczyzna (por. Safarewiczowa 1956, 65)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od nazwy terenowej Librowszczyzna, utworzonej od nazwiska rodziny Librowskich, do której teren należał od połowy XIX w. i która założyła w pobliżu warsztaty galarów i składy handlowe. Dawniejszą uliczkę w tym miejscu nazywano w XIX w. prawdopodobnie ul. Wiślaną. Obecną ulicę wytyczono w 1895 r. jako przedłużenie ul. Zyblikiewicza i pod tą nazwą; nazwę Librowszczyzna otrzymała w 1907 r.",
+      "en": "The name comes from the local area name Librowszczyzna, derived from the surname of the Librowski family, who owned the land from the mid-19th century and set up barge workshops and trading warehouses nearby. An earlier lane on this site was probably called ul. Wiślana in the 19th century. The present street was laid out in 1895 as an extension of ulica Zyblikiewicza and bore that name; it was named Librowszczyzna in 1907.",
+      "de": "Der Name geht auf den Flurnamen Librowszczyzna zurück, der vom Familiennamen der Librowskis abgeleitet ist; ihnen gehörte das Gelände ab der Mitte des 19. Jahrhunderts, und sie gründeten in der Nähe Werkstätten für Lastkähne und Handelslager. Eine ältere Gasse an dieser Stelle hieß im 19. Jahrhundert wahrscheinlich ul. Wiślana. Die heutige Straße wurde 1895 als Verlängerung der ulica Zyblikiewicza angelegt und trug deren Namen; den Namen Librowszczyzna erhielt sie 1907."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "od połowy XIX w. - Librowskich. Ci ostatni założyli w pobliżu ówczesnego portu miejskiego na Starej Wiśle warsztaty galarów i składy handlowe."
+      },
+      {
+       "id": "M1",
+       "quote": "Od ich Ilazwiska pochodziła nazwa tego terenu - Librowszczyzna (por. Safarewiczowa 1956, 65)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w obecnej postaci wytyczona została w r. 1895 i początkowo uważana była za przedłużenie sąsiedniej ul. Zyblikiewicza, nosiła więc jej nazwę."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1907 (DRK 1907) - była to, jak wspomniano, funkcjonująca w okolicy nazwa terenowa."
+      },
+      {
+       "id": "M1",
+       "quote": "W XIX w. nazywano ją prawdopodobnie ul. Wiślaną"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zyblikiewicza",
+      "precision": "year",
+      "start": 1895,
+      "end": null,
+      "original_label": "Ulica w obecnej postaci wytyczona została w r. 1895",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnej postaci wytyczona została w r. 1895 i początkowo uważana była za przedłużenie sąsiedniej ul. Zyblikiewicza, nosiła więc jej nazwę."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Librowszczyzna",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "Nazwę obecną otrzymała w r. 1907",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1907 (DRK 1907) - była to, jak wspomniano, funkcjonująca w okolicy nazwa terenowa."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa terenowa od nazwiska rodziny, nie patronat jednej osoby (nota N1). Dawna nazwa Wiślana jest niepewna, dlatego tylko w tekście z zastrzeżeniem, bez zdarzenia."
+   }
+  },
+  {
+   "ref": "streets:lipowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, zachowuje zastrzeżenie o lipach; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "M1: nazwę obecną ulica otrzymała w 1926 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:litewska",
+   "decision": "fixed",
+   "reason": "Usunięto kalkę w EN i dodano cytat potwierdzający pochodzenie nazwy od Litwy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “because it lay near fields”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: w 1912 r. ulica otrzymała nazwę obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:litewska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicom w tej części miasta nadawano wtedy nazwy pokrewne tematycznie, pochodzące od nazw miast i historycznych dzielnic Polski, a także nazw krajów (Litwa)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała przed przyłączeniem Krowodrzy do Krakowa i pierwotnie nosiła nazwę Polna, od położenia w okolicy pól. Nazwę Litewska otrzymała w 1912 r. Należy ona do zespołu nazw pochodzących od miast, historycznych dzielnic Polski oraz krajów; odnosi się do Litwy.",
+      "en": "The street already existed before Krowodrza was incorporated into Kraków and was originally called Polna, because it lay near fields (Polish “pole”: field). The name Litewska was given in 1912. It belongs to a group of names derived from Polish towns, historical regions and countries; it refers to Lithuania.",
+      "de": "Die Straße bestand schon vor der Eingemeindung Krowodrzas nach Krakau und hieß ursprünglich Polna, nach ihrer Lage in der Umgebung von Feldern. Den Namen Litewska erhielt sie 1912. Er gehört zu einer Gruppe von Namen, die von polnischen Städten, historischen Regionen und Ländern abgeleitet sind; er bezieht sich auf Litauen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "istniejąca już przed przyłączeniem Krowodrzy do Krakowa, nosiła nazwę ul. Polnej"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 otrzymała nazwę obecną (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicom w tej części miasta nadawano wtedy nazwy pokrewne tematycznie, pochodzące od nazw miast i historycznych dzielnic Polski, a także nazw krajów (Litwa)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lithuanian",
+     "de": "Litauisch"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Litewska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 otrzymała nazwę obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 otrzymała nazwę obecną (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pierwsza nazwa Polna bez daty; cytat M1 z numerem strony OCR-owanym pominięto."
+   }
+  },
+  {
+   "ref": "streets:longinusa_podbipiety",
+   "decision": "fixed",
+   "reason": "Akt z 1994 r. jest korektą pisowni; dodano wcześniejszy zapis nazwy z 1986 r. w tekście, zdarzeniach i nagłówku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek i zdarzenie z 1986 r. poprawione; pole action aktu („renames”) leży w danych partii, poza etykietą."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst PL/EN/DE podaje zapis z 1986 r."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1986,
+    "reason": "Najstarszy zapis nazwy („Podbipięty Longina”) pochodzi z dziennika urzędowego z 1986 r.; w 1994 r. poprawiono tylko pisownię."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:longinusa_podbipiety",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zmienia się na „ul. Longinusa Podbipięty”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Longinusa Podbipięty, postaci literackiej z powieści Henryka Sienkiewicza „Ogniem i mieczem”. W 1986 r. figurowała w dzienniku urzędowym jako „Podbipięty Longina”; uchwałą z 1994 r. poprawiono jej pisownię na obecną.",
+      "en": "The name refers to Longinus Podbipięta, a literary character from Henryk Sienkiewicz’s novel “Ogniem i mieczem”. In 1986 it was listed in the official gazette as “Podbipięty Longina”; a 1994 resolution corrected the spelling to the current form.",
+      "de": "Der Name bezieht sich auf Longinus Podbipięta, eine literarische Figur aus Henryk Sienkiewiczs Roman „Ogniem i mieczem“. 1986 war er im Amtsblatt als „Podbipięty Longina“ aufgeführt; mit einem Beschluss von 1994 wurde die Schreibweise zur heutigen Form berichtigt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 17. „ul. Podbipięty Longina” wymienioną w Dz. Urz. Woj.Krak. Nr 17 z 1986 r. zmienia się na „ul. Longinusa Podbipięty”"
+      },
+      {
+       "id": "W1",
+       "quote": "fikcyjna postać z Ogniem i mieczem Henryka Sienkiewicza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Podbipięty Longina",
+      "precision": "year",
+      "start": 1986,
+      "end": null,
+      "original_label": "z 1986 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Podbipięty Longina” wymienioną w Dz. Urz. Woj.Krak. Nr 17 z 1986 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Longinusa Podbipięty",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 17. „ul. Podbipięty Longina” wymienioną w Dz. Urz. Woj.Krak. Nr 17 z 1986 r. zmienia się na „ul. Longinusa Podbipięty”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt B1 to korekta pisowni; patron fikcyjny, biogram tylko z W1 o postaci."
+   }
+  },
+  {
+   "ref": "streets:loretanska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, zachowuje „prawdopodobnie”; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "circa",
+    "year": 1880,
+    "reason": "M1: obecną nazwę nadano prawdopodobnie około 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lotnicza",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dekada zapisana cyframi w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "M1 nie podaje roku nadania nazwy; plan z 1947 r. przywołano przy wytyczeniu ulicy, a nota N1 zabrania datować nim nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lotnicza",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej pozostaje w związku z sąsiedztwem ówczesnego lotniska krakowskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pozostaje w związku z sąsiedztwem ówczesnego lotniska krakowskiego. Ulica została wytyczona pod koniec lat trzydziestych XX w.",
+      "en": "The name refers to what was then Kraków’s airport, located nearby. The street was laid out in the late 1930s.",
+      "de": "Der Name hängt mit dem damaligen Krakauer Flughafen in der Nachbarschaft zusammen. Die Straße wurde Ende der 1930er-Jahre angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona pod koniec lat trzydziestych (P 1947)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa jej pozostaje w związku z sąsiedztwem ówczesnego lotniska krakowskiego."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Aviation",
+     "de": "Luftfahrt"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Lotnicza",
+      "precision": "range",
+      "start": 1935,
+      "end": 1939,
+      "original_label": "pod koniec lat trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona pod koniec lat trzydziestych (P 1947)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak daty nadania nazwy; rok 1947 odnosi się do planu, nie do nazwy."
+   }
+  },
+  {
+   "ref": "streets:lubelska",
+   "decision": "fixed",
+   "reason": "W 1911 r. ulica nosiła jeszcze nazwę Św. Ducha, więc poprawiono etykietę zdarzenia przedłużenia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Etykieta zdarzenia z 1911 r.: Św. Ducha."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: w 1912 r. przemianowano ją na Lubelską; w 1926 r. nazwą objęto tylko przedłużenie."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lubelska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) przemianowano ją na ul. Lubelską (od nazwy miejscowej Lublin)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Lublina; ulica nosi ją od 1912 r. Na początku XIX w. nazywano ją przecznicą Krowoderską, bo dzisiejsza ul. Mazowiecka była wtedy ul. Krowoderską. Na początku XX w. nosiła nazwę Św. Ducha, ponieważ wieś Krowodrza należała do uposażenia klasztoru i szpitala Św. Ducha. Nazwę zmieniono, gdyż w Krakowie, do którego włączono Krowodrzę w 1909 r., istniał już plac Św. Ducha. W 1926 r. nazwę Lubelska nadano także przedłużeniu ulicy z 1911 r.",
+      "en": "The name comes from the city of Lublin and has been in use since 1912. In the early 19th century the street was known as “przecznica Krowoderska” (Krowoderska cross street), because today’s Mazowiecka was then called Krowoderska. In the early 20th century it was called Św. Ducha (Holy Spirit), as the village of Krowodrza belonged to the endowment of the monastery and hospital of the Holy Spirit. It was renamed because Kraków, into which Krowodrza was incorporated in 1909, already had a square called Plac Św. Ducha. In 1926 the name Lubelska was also given to the 1911 extension of the street.",
+      "de": "Der Name leitet sich von der Stadt Lublin ab und besteht seit 1912. Zu Beginn des 19. Jahrhunderts nannte man die Straße „przecznica Krowoderska“ (Krowoderska-Quergasse), weil die heutige Mazowiecka damals Krowoderska hieß. Zu Beginn des 20. Jahrhunderts trug sie den Namen Św. Ducha (Heiliger Geist), da das Dorf Krowodrza zur Ausstattung des Klosters und Spitals zum Heiligen Geist gehörte. Sie wurde umbenannt, weil es in Krakau, in das Krowodrza 1909 eingemeindet wurde, bereits einen Platz namens Plac Św. Ducha gab. 1926 erhielt auch die Verlängerung der Straße von 1911 den Namen Lubelska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) przemianowano ją na ul. Lubelską (od nazwy miejscowej Lublin)."
+      },
+      {
+       "id": "M1",
+       "quote": "Zmiana nazwy była konieczna, ponieważ w r. 1909 Krowodrzę włączono do Krakowa, gdzie istniał już pl. Św. Ducha."
+      },
+      {
+       "id": "M1",
+       "quote": "Istniała już na początku XIX w. i nazywano ją przecznicą Krowoderską (Krowodzer Quergasse W 1807)"
+      },
+      {
+       "id": "M1",
+       "quote": "obecna ul. Mazowiecka (której ul. Lubelska jest przecznicą) nazywała się wtedy ul. Krowoderską"
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XX w. nosiła nazwę ul. Św. Ducha (wieś Krowodrza należała do uposażenia klasztoru i szpitala Św. Ducha"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1911 ulicę przedłużono w kierunku Kleparza (do ul. Wrocławskiej), a w r. 1926 temu przedłużeniu nadano także nazwę ul. Lubelskiej (DRK 1911, 1926)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lublin",
+     "de": "Lublin"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "przecznica Krowoderska",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "przecznicą Krowoderską (Krowodzer Quergasse W 1807)",
+      "ev": {
+       "id": "M1",
+       "quote": "Istniała już na początku XIX w. i nazywano ją przecznicą Krowoderską (Krowodzer Quergasse W 1807)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Św. Ducha",
+      "precision": "range",
+      "start": 1901,
+      "end": 1912,
+      "original_label": "Na początku XX w. nosiła nazwę ul. Św. Ducha",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. nosiła nazwę ul. Św. Ducha (wieś Krowodrza należała do uposażenia klasztoru i szpitala Św. Ducha"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Św. Ducha",
+      "precision": "year",
+      "start": 1911,
+      "end": null,
+      "original_label": "W r. 1911 ulicę przedłużono",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1911 ulicę przedłużono w kierunku Kleparza (do ul. Wrocławskiej), a w r. 1926 temu przedłużeniu nadano także nazwę ul. Lubelskiej (DRK 1911, 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lubelska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 (DRK 1912) przemianowano ją na ul. Lubelską",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) przemianowano ją na ul. Lubelską (od nazwy miejscowej Lublin)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nadanie nazwy przedłużeniu w 1926 r. podano tylko w tekście (zdarzenie odcinka). Górna granica poświadczenia Św. Ducha = rok zmiany nazwy."
+   }
+  },
+  {
+   "ref": "streets:lubicz",
+   "decision": "kept",
+   "reason": "Tekst i zdarzenia rozróżniają Wesołą (1744) i Lubicz (1807); błędny rok w nagłówku naprawia pole header.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: poświadczona w 1807 r. (pole header)."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Rok nadania nieznany; nazwa Lubicz jest poświadczona najwcześniej w 1807 r., a zapis z 1744 r. dotyczy nazwy Wesoła."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lucjana_rydla",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1933,
+    "reason": "M1: nazwę ulica otrzymała w 1933 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lucjana_siemienskiego",
+   "decision": "fixed",
+   "reason": "Dekady w EN i DE zapisane cyframi.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dekada zapisana cyframi w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Do 1952 r. ulica nosiła nazwę Kazimierza Wielkiego Boczna, potem obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lucjana_siemienskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Lucjan Siemieński",
+       "birth": 1807,
+       "death": 1877,
+       "wiki": "W1",
+       "role": {
+        "pl": "poeta, tłumacz i krytyk literacki",
+        "en": "poet, translator and literary critic",
+        "de": "Lyriker, Übersetzer und Literaturkritiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "LUCJAN SIEMIEŃSKI (1807-1877), poeta, tłumacz, krytyk literacki."
+        },
+        {
+         "id": "W1",
+         "quote": "Lucjan Hipolit Siemieński (ur. 13 sierpnia 1807 w Kamiennej Górze, zm. 27 listopada 1877 w Krakowie) – polski poeta, pisarz, publicysta, krytyk literacki, tłumacz, uczestnik powstania listopadowego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "LUCJAN SIEMIEŃSKI (1807-1877), poeta, tłumacz, krytyk literacki."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię Lucjana Siemieńskiego (1807–1877), poety, tłumacza i krytyka literackiego, uczestnika powstania listopadowego. Od 1843 r. przebywał on w Krakowie, w latach 1849–1850 był profesorem Uniwersytetu Jagiellońskiego; współzakładał „Czas” i był jego pierwszym redaktorem. Ulicę wytyczono pod koniec lat czterdziestych XX w.; do 1952 r. nosiła nazwę Kazimierza Wielkiego Boczna.",
+      "en": "The street is named after Lucjan Siemieński (1807–1877), a poet, translator and literary critic who took part in the November Uprising. He lived in Kraków from 1843, was a professor at the Jagiellonian University in 1849–1850, and was a co-founder and the first editor of “Czas”. The street was laid out in the late 1940s and was called Kazimierza Wielkiego Boczna until 1952.",
+      "de": "Die Straße ist nach Lucjan Siemieński (1807–1877) benannt, einem Dichter, Übersetzer und Literaturkritiker, der am Novemberaufstand teilnahm. Er lebte ab 1843 in Krakau, war 1849–1850 Professor an der Jagiellonen-Universität sowie Mitbegründer und erster Redakteur des „Czas“. Die Straße wurde Ende der 1940er-Jahre angelegt und hieß bis 1952 Kazimierza Wielkiego Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "LUCJAN SIEMIEŃSKI (1807-1877), poeta, tłumacz, krytyk literacki."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., nosiła do r. 1952 nazwę ul. Kazimierza Wielkiego Bocznej (W 1956)."
+      },
+      {
+       "id": "M1",
+       "quote": "Uczestnik powstania listopadowego, od r. 1843 przebywał w Krakowie."
+      },
+      {
+       "id": "M1",
+       "quote": "profesor Uniwersytetu Jagiellońskiego, współzałożyciel i pIerwszy redaktor \"Czasu\"."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kazimierza Wielkiego Boczna",
+      "precision": "range",
+      "start": 1945,
+      "end": 1949,
+      "original_label": "wytyczona pod koniec lat czterdziestych XX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., nosiła do r. 1952 nazwę ul. Kazimierza Wielkiego Bocznej (W 1956)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lucjana Siemieńskiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "nosiła do r. 1952 nazwę ul. Kazimierza Wielkiego Bocznej",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat czterdziestych XX W., nosiła do r. 1952 nazwę ul. Kazimierza Wielkiego Bocznej (W 1956)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok zmiany nazwy wynika z końca używania nazwy poprzedniej (do 1952 r.)."
+   }
+  },
+  {
+   "ref": "streets:ludowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1, zachowuje „prawdopodobnie”; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "M1: nazwę ulica otrzymała w 1928 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_hieronima_morstina",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2001,
+    "reason": "Uchwałą z 11.07.2001 początkowy odcinek ul. Lasowisko otrzymał obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_jedrzejczyka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 zmieniono nazwę F. Sasuły na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_wegierskiego",
+   "decision": "kept",
+   "reason": "Etykieta ma dokładne lata 1326 i 1382 zgodne z W1; błąd dotyczył tylko wyświetlania.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” przy latach życia naprawiono w kodzie; etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwika_zieleniewskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2012,
+    "reason": "Uchwałą z 21.03.2012 zmieniono nazwę ul. Wandy na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ludwinowska",
+   "decision": "fixed",
+   "reason": "Tekst wyjaśnia teraz, czym był Ludwinów. Pochodzenie nadal odczytane z nazwy, bo hasło M1 dotyczy nieistniejącej już ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: dawna wieś, później część Krakowa."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ludwinowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Ludwinowa, dawnej wsi, później części Krakowa.",
+      "en": "The name is derived from Ludwinów, a former village that later became part of Kraków.",
+      "de": "Der Name ist von Ludwinów abgeleitet, einem ehemaligen Dorf, das später ein Teil Krakaus wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "położona była na terenie Ludwinowa, Lutifigulorum ongiś wsi, obecnie dzielnicy Krakowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Ludwinów",
+     "de": "Ludwinów"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M1 opisuje historyczną ulicę, która przestała istnieć w latach siedemdziesiątych XX w. (nota N1: nie utożsamiać z obecną). Użyto z niego tylko objaśnienia, czym był Ludwinów; historii nazwy nie przeniesiono. Brak aktu nadania w dowodach."
+   }
+  },
+  {
+   "ref": "streets:ludzmierska",
+   "decision": "kept",
+   "reason": "Oba pola basis to słusznie name_only: akt tylko nadaje nazwę, a jego treść i datę cytują zdarzenie i etymologia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Etykietę „bez dokumentu nadania” naprawiono w kodzie; teksty i basis bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 zmieniono nazwę K. Marksa na Ludźmierską."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lwowska",
+   "decision": "fixed",
+   "reason": "Rok 1935 to zmiana istniejącej nazwy Salinarna, więc typ name_changed. Zawężono też „początek XX w.” do lat 1901–1917 (kolejna zmiana w 1917 r.) i usunięto „ul.” z etykiet zdarzeń.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Typ zdarzenia z 1935 r.: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1935,
+    "reason": "M1: w 1935 r. dotychczasowej ul. Salinarnej nadano nazwę Lwowska."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lwowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczoną pod koniec XVIII w. nazwano Salinarną, bo tędy biegła dawna droga z salin wielickich do portu wiślanego. Na początku XX w. przemianowano ją na ul. J. Słowackiego, a w 1917 r. przywrócono nazwę Salinarna. Nazwę Lwowska nadano w 1935 r., ponieważ ulica stała się jedną z dróg wyjazdowych z miasta na wschód, przez Wieliczkę i Bochnię do Lwowa.",
+      "en": "The street, laid out at the end of the 18th century, was named Salinarna because the old route from the Wieliczka salt works to the Vistula river port ran this way. In the early 20th century it was renamed ul. J. Słowackiego, and in 1917 the name Salinarna was restored. The name Lwowska was given in 1935 because the street had become one of the roads leading out of the city to the east, through Wieliczka and Bochnia to Lwów.",
+      "de": "Die Ende des 18. Jahrhunderts angelegte Straße wurde Salinarna genannt, weil hier der alte Weg von den Salinen in Wieliczka zum Weichselhafen verlief. Anfang des 20. Jahrhunderts wurde sie in ul. J. Słowackiego umbenannt, 1917 erhielt sie den Namen Salinarna zurück. Den Namen Lwowska bekam sie 1935, weil sie zu einer der Ausfallstraßen der Stadt nach Osten geworden war, über Wieliczka und Bochnia nach Lemberg."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "ulica stała się jedną z dróg wyjazdowych z miasta w kierunku wschodnim (przez Wieliczkę, Bochnię do Lwowa)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lwów",
+     "de": "Lemberg"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Salinarna",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "pod koniec XVIII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W średniowieczu (i później) przebiegała tędy najkrótsza droga z salin wielickich do portu wiślanego, toteż gdy w czasie lokacji Podgórza pod koniec XVIII w. wytyczono tu ulicę, nazwano ją ul. Salinarną."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "J. Słowackiego",
+      "precision": "range",
+      "start": 1901,
+      "end": 1917,
+      "original_label": "Na początku XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Salinarna",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917 przywrócono",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XX w. ulicę przemianowano na ul. J. Słowackiego, zaś w r. 1917 przywrócono jej mającą tradycję historyczną nazwę ul. Salinarnej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lwowska",
+      "precision": "year",
+      "start": 1935,
+      "end": null,
+      "original_label": "W r. 1935",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1935 (gdy sąsiednią ul. Lwowską przemianowano na ul. B. Limanowskiego), nadano dotychczasowej ul. Salinarnej nazwę ul. Lwowskiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 (Podgórze, s. 96) dotyczy tej ulicy: dawna Salinarna, od 1935 Lwowska. Druga dawna Lwowska (dziś Limanowskiego) to inny obiekt, nie połączono."
+   }
+  },
+  {
+   "ref": "streets:majora_pilota_mariana_pisarka",
+   "decision": "fixed",
+   "reason": "Etykietę zdarzenia rozwinięto do pełnej nazwy ulicy, nagłówek podaje rok uchwały; zdanie PL ma teraz orzeczenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek: 2016 r.; etykieta zdarzenia bez skrótów."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2016,
+    "reason": "Uchwałą z 29.06.2016 nadano nazwę ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:majora_pilota_mariana_pisarka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Pisarek",
+       "birth": 1912,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "major pilot Polskich Sił Powietrznych, as myśliwski",
+        "en": "major and pilot in the Polish Air Force, fighter ace",
+        "de": "Major und Pilot der polnischen Luftstreitkräfte, Jagdflieger-Ass"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+        },
+        {
+         "id": "W1",
+         "quote": "Marian Pisarek (ur. 3 stycznia 1912 w Łosiu, zm. 29 kwietnia 1942 we Francji) – major pilot Polskich Sił Powietrznych w Wielkiej Brytanii, as myśliwski, dwukrotny kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1) ul. mjr. pil. Mariana Pisarka /wg PESEL ul. Majora Pilota Pisarka/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę w osiedlu Dywizjonu 303 nazwano w 2016 r. uchwałą Rady Miasta imieniem Mariana Pisarka (1912–1942), majora pilota Polskich Sił Powietrznych, uczestnika bitwy o Anglię.",
+      "en": "The street in the Dywizjonu 303 estate was named in 2016 by resolution of the City Council after Marian Pisarek (1912–1942), a major and pilot in the Polish Air Force who took part in the Battle of Britain.",
+      "de": "Die Straße in der Siedlung Dywizjonu 303 wurde 2016 durch Beschluss des Stadtrats nach Marian Pisarek (1912–1942) benannt, einem Major und Piloten der polnischen Luftstreitkräfte und Teilnehmer der Luftschlacht um England."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      },
+      {
+       "id": "J1",
+       "quote": "Nazwanie ulicy w os. Dywizjonu 303 imieniem Mariana Pisarka niewątpliwie godnie uczci obchodzoną w tym roku 75. rocznicę Bitwy o Anglię, w której udział brali zarówno piloci Dywizjon 303 jak i sam Marian Pisarek."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Majora Pilota Mariana Pisarka",
+      "precision": "day",
+      "start": "2016-06-29",
+      "end": null,
+      "original_label": "z dnia 2016-06-29",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwisko w akcie i w nazwie ulicy w formie „Pisarka” (dopełniacz), w J i W „Pisarek”. Położenie w akcie (XIV) zgodne z GIS."
+   }
+  },
+  {
+   "ref": "streets:majora_pilota_stefana_janusa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2017,
+    "reason": "Uchwałą z 30.08.2017 zmieniono nazwę Lucjana Szenwalda na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:majora_lupaszki",
+   "decision": "fixed",
+   "reason": "Żaden dokument nie podaje nazwiska patrona, tylko stopień i pseudonim; basis zmieniono na name_only, a identyfikację opatrzono zastrzeżeniem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "basis name_only, w tekście „najprawdopodobniej”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 zmieniono nazwę J. Wieczorka na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:majora_lupaszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Zygmunt Szendzielarz",
+       "birth": 1910,
+       "death": 1951,
+       "wiki": "W1",
+       "role": {
+        "pl": "major kawalerii Wojska Polskiego i Armii Krajowej, dowódca 5 Wileńskiej Brygady AK",
+        "en": "cavalry major of the Polish Army and the Home Army, commander of the 5th Wilno Brigade of the Home Army",
+        "de": "Kavalleriemajor der Polnischen Armee und der Heimatarmee, Kommandeur der 5. Wilnaer Brigade der Heimatarmee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Zygmunt Edward Szendzielarz, ps. „Łupaszko”, „Łupaszka” i „Łopaszko” (ur. 12 marca 1910 w Stryju, zm. 8 lutego 1951 w Warszawie) – major kawalerii Wojska Polskiego i Armii Krajowej. Dowódca 5 Wileńskiej Brygady AK."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę wprowadzono uchwałą Rady Miasta Krakowa z 14 czerwca 1991 r. w miejsce wcześniejszej: J. Wieczorka. Uchwała podaje tylko stopień i pseudonim; nazwa odnosi się najprawdopodobniej do majora kawalerii Zygmunta Szendzielarza (1910–1951), pseudonim „Łupaszka”, dowódcy 5 Wileńskiej Brygady Armii Krajowej.",
+      "en": "The name was introduced by a resolution of the Kraków City Council on 14 June 1991, replacing the earlier name J. Wieczorka. The resolution gives only a rank and a pseudonym; the name most probably refers to the cavalry major Zygmunt Szendzielarz (1910–1951), known by the pseudonym “Łupaszka”, commander of the 5th Wilno Brigade of the Home Army.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats von Krakau vom 14. Juni 1991 anstelle des früheren Namens J. Wieczorka eingeführt. Der Beschluss nennt nur Dienstgrad und Pseudonym; der Name bezieht sich höchstwahrscheinlich auf den Kavalleriemajor Zygmunt Szendzielarz (1910–1951) mit dem Pseudonym „Łupaszka“, den Kommandeur der 5. Wilnaer Brigade der Heimatarmee."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Majora Łupaszki",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     }
+    ],
+    "flags": [
+     "patron_by_pseudonym"
+    ],
+    "note": "Akt podaje tylko stopień i pseudonim „Łupaszki”; osobę ustalono przez zgodność z W1 (major, pseudonim „Łupaszka”), dlatego basis name_only i zastrzeżenie w tekście."
+   }
+  },
+  {
+   "ref": "streets:maksymiliana_i_stanislawa_cerchow",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 14.06.1991 zmieniono nazwę M. Kasprzaka na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

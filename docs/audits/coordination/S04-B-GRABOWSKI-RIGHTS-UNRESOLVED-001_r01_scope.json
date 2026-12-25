@@ -1,0 +1,45 @@
+{
+  "task_id": "S04-B-GRABOWSKI-RIGHTS-UNRESOLVED-001",
+  "review_task_id": "REV-S04-B-GRABOWSKI-RIGHTS-UNRESOLVED-001",
+  "revision": "r01",
+  "selection_method": "Single successor operation from accepted review r02: remove the unsupported verified/public-domain rights assertion for exact Grabowski 1866 source; retain scan-supported identity and unresolved access.",
+  "source_ids": [
+    "s04b:r02:source:grabowski_1866"
+  ],
+  "scope": "Prepare exactly one source-record put operation for s04b:r02:source:grabowski_1866. Preserve title, creator and fifth-edition 1866 identification only as supported by the inspected title frame and r02 review. Set rights.status to schema-valid unknown, license_id and license_url null, with a reason that item-level rights metadata could not be independently retrieved; exact URL/access remains not_checked. Keep the source status unresolved, all five historical citation claims unresolved and no street facts. Do not assert public domain from old JSON, age, scan or web search. The second source record Bąkowski was accepted in r02 and is out of scope. Use accepted base baseline (171).",
+  "inputs": {
+    "data/curation/patches/S03-MIGRATION-BASE/r01/REPORT.md": "1315f52d9e66c6201204044748d4d8b7f57822a99403547216aa50aa5bb0a982",
+    "data/curation/patches/S03-MIGRATION-BASE/r01/base_review.json": "c5ea15ff2652ad08f460b7af0ee78a7759eb1c9f12c709cf23aa0f4abf6a4e28",
+    "data/curation/patches/S03-MIGRATION/review.json": "4c9e5add67014e42bbfae1ce75f3693600e664bf4388e5b224eb1276faeb7edf",
+    "data/curation/patches/S04-B/r04/review.json": "ae3bdc481205de29915cba79fe8a9649a7a6b024cfcb7397f792db1c7200d7b4",
+    "data/curation/patches/S04-B/r04/source_identity_and_rights.json": "b65b2464c4259294cbd5cd7d18bb01336257f323dcec41a101437f6743c5ce15",
+    "data/curation/schemas/contract.schema.json": "0cd2fd97502fae76a8e2848eac1063f4577df5415dfa3618600f27dc08245366",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\REPORT.md": "db6777e9b0bd31593b6ee8054df0d08430f28a3ad96dc89609bd20d16795742a",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\evidence.json": "6a8b77518f0b4d7beacc09ee61b255883e0a5bf4a99102003b483afdef7a73b7",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\manifest.json": "702acaebc19333962fe44521bb38a57d20bbf9c4364e4d287214a049941e08f3",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\proposals.json": "74b2c1c2349a2987fd09fb6251358c6f1d90c8e0b61302521d332c6add2ab0a2",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\review.json": "b60477efc541f4c1cd963903f9d7b01d86f962d1c5f1aeb785ff393560245d7b",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\revision_manifest.json": "406258ebea56fa73e6c7f05fefcb1956278de267d27ad4ab7b55c1ee664521bb",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\source_evidence.json": "0a34b588ddeb7f9171b6b30051ff6546e02c382b2f93b372f6f21e16621bc231",
+    "data\\curation\\patches\\S04-B-SOURCE-METADATA-RECOVERY-001\\r02\\validation.json": "93dc537ae2dbf85272c6a42a3786b42e546dbe804342ab7223e339ea75f432e9",
+    "docs/audits/coordination/S04-B-SOURCE-METADATA-RECOVERY-001_r02_scope.json": "8d5acec68acd094ea46d08c2361e361f767283595a09340ba45fed124756ff4c",
+    "docs/orchestration/model_policy.json": "44bce49222680273ad317fa487c3cc391fb7d3b6f04f8413d5516252e3a6e114"
+  },
+  "input_count": 16,
+  "accepted_dependencies": [
+    "REV-S03-MIGRATION",
+    "REV-S03-MIGRATION-BASE"
+  ],
+  "allowed_paths": [
+    "data/curation/patches/S04-B-GRABOWSKI-RIGHTS-UNRESOLVED-001/r01/"
+  ],
+  "required_outputs": [
+    "manifest.json",
+    "proposals.json",
+    "evidence.json",
+    "REPORT.md",
+    "revision_manifest.json",
+    "validation.json"
+  ],
+  "review_gate": "Fresh independent GPT-6.1 Sol/high review of one source operation, its exact change to unknown rights, accepted baseline, source identity evidence, all pins and schemas. No acceptance may imply a public redistribution license."
+}

@@ -1,0 +1,721 @@
+{
+ "batch": "D010",
+ "items": [
+  {
+   "ref": "streets:bydgoska",
+   "decision": "corrected",
+   "reason": "Wytyczenie ulicy opatrzono późniejszą nazwą Bydgoska zamiast pierwotnej Kawiory Boczna, pominięto poświadczenie tej nazwy z 1961 r., a „w położeniu ulicy” to dopisek, którego nie ma w M1.",
+   "fixed": {
+    "ref": "streets:bydgoska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (utworzona od nazwy miejscowej Bydgoszcz) nie ma realnego uzasadnienia, jest nazwą o charakterze wyłącznie pamiątkowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Bydgoszcz ma charakter wyłącznie pamiątkowy, bez realnego uzasadnienia. Ulicę wytyczono w latach pięćdziesiątych XX w.; początkowo przez krótki czas nosiła nazwę ul. Kawiory Boczna, pod którą odnotowano ją w 1961 r.",
+      "en": "The name, formed from the place name Bydgoszcz, is purely commemorative and has no real justification. The street was laid out in the fifties of the 20th century; at first it was briefly called ulica Kawiory Boczna, the name under which it was recorded in 1961.",
+      "de": "Der vom Ortsnamen Bydgoszcz abgeleitete Name hat reinen Gedenkcharakter und keine sachliche Begründung. Die Straße wurde in den Fünfzigerjahren des 20. Jahrhunderts angelegt; anfangs hieß sie kurzzeitig ulica Kawiory Boczna und ist unter diesem Namen 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (utworzona od nazwy miejscowej Bydgoszcz) nie ma realnego uzasadnienia, jest nazwą o charakterze wyłącznie pamiątkowym."
+      },
+      {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bydgoszcz",
+     "de": "Bydgoszcz"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kawiory Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięcdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kawiory Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "W 1961",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie podają roku nadania obecnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:bytomska",
+   "decision": "corrected",
+   "reason": "Wytyczenie opatrzono nazwą Bytomska zamiast pierwotnej Kazimierza Wielkiego Boczna, „koniec lat trzydziestych” rozciągnięto na całą dekadę, a niemieckie „gedenkender Name” i „in den heutigen Namen umbenannt” są niepoprawne.",
+   "fixed": {
+    "ref": "streets:bytomska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa o charakterze pamiątkowym (od nazwy miejscowej Bytom)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa o charakterze pamiątkowym, utworzona od nazwy miejscowej Bytom. Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę ul. Kazimierza Wielkiego Boczna. Nazwę zmieniono na obecną w 1951 r.",
+      "en": "A commemorative name, formed from the place name Bytom. The street was laid out in the late thirties of the 20th century and was initially called ulica Kazimierza Wielkiego Boczna. It was given its present name in 1951.",
+      "de": "Der Name hat Gedenkcharakter und ist vom Ortsnamen Bytom abgeleitet. Die Straße wurde Ende der Dreißigerjahre des 20. Jahrhunderts angelegt und hieß zunächst ulica Kazimierza Wielkiego Boczna. Ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951. Nazwa o charakterze pamiątkowym (od nazwy miejscowej Bytom)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bytom",
+     "de": "Bytom"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kazimierza Wielkiego Boczna",
+      "precision": "range",
+      "start": 1935,
+      "end": 1939,
+      "original_label": "pod koniec lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę u]. Kazimierza Wielkiego Bocznej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bytomska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bor",
+   "decision": "corrected",
+   "reason": "Treść PL i zdarzenie poprawne; w EN użyto polskich cudzysłowów zamiast “…” i brakowało przedimka, w DE poprawiono „das Nadelwald bedeutet”.",
+   "fixed": {
+    "ref": "streets:bor",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „bór”, oznaczającego las iglasty.",
+      "en": "The name is derived from the Polish noun “bór”, meaning a coniferous forest.",
+      "de": "Der Name ist vom polnischen Substantiv „bór“ abgeleitet, das einen Nadelwald bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Coniferous forest",
+     "de": "Nadelwald"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bór",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "Uchwała nr LVII/456/00 z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/456/00 z dnia 2000-07-12, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 7/ ul. Bór /wg PESEL ul. Bór/"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie podają uzasadnienia nazwy; etymologia tylko z brzmienia."
+   }
+  },
+  {
+   "ref": "streets:bedzinska",
+   "decision": "corrected",
+   "reason": "Dowód etymologii nie obejmował zdania o Będzinie, niemieckie „in den heutigen Namen umbenannt” jest niepoprawne, a flaga district_mismatch zbędna (Krowodrza sąsiaduje z dzielnicą I).",
+   "fixed": {
+    "ref": "streets:bedzinska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa konwencjonalna (pochodząca od nazwy miejscowej Będzin)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa konwencjonalna, utworzona od nazwy miejscowej Będzin. W 1912 r. bezimienna dotąd ulica otrzymała nazwę Zagubiona, zapewne ze względu na swoje położenie; w 1917 r. nazwę tę zmieniono na obecną.",
+      "en": "A conventional name, formed from the place name Będzin. In 1912 the previously unnamed street was given the name Zagubiona, probably because of its location; in 1917 this was changed to the present name.",
+      "de": "Ein konventioneller, vom Ortsnamen Będzin abgeleiteter Name. 1912 erhielt die bis dahin namenlose Straße den Namen Zagubiona, wohl wegen ihrer Lage; 1917 wurde dieser durch den heutigen Namen ersetzt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Bezimienna ulica otrzymała w r. 1912 nazwę ul. Zagubionej (zapewne motywowaną jej położeniem), zmienioną na obecną w r. 1917"
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa konwencjonalna (pochodząca od nazwy miejscowej Będzin)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Będzin",
+     "de": "Będzin"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zagubiona",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna ulica otrzymała w r. 1912 nazwę ul. Zagubionej (zapewne motywowaną jej położeniem), zmienioną na obecną w r. 1917"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Będzińska",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "zmienioną na obecną w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna ulica otrzymała w r. 1912 nazwę ul. Zagubionej (zapewne motywowaną jej położeniem), zmienioną na obecną w r. 1917"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia podaje Krowodrzę, GIS sąsiednią dzielnicę I; to ten sam obiekt."
+   }
+  },
+  {
+   "ref": "streets:blonie_beszcz",
+   "decision": "accepted",
+   "reason": "Plac, rok nadania 1926, połączenie nazw Błonie i Beszcz, dane o osadzie i zastrzeżenie o niejasnej etymologii zgodne z M1; Dąbie sąsiaduje z Czyżynami."
+  },
+  {
+   "ref": "streets:cedrowa",
+   "decision": "corrected",
+   "reason": "Treść PL i akt poprawne; niemieckie „das Zeder bedeutet, einen Nadelbaum” jest niegramatyczne, a w EN użyto polskich cudzysłowów.",
+   "fixed": {
+    "ref": "streets:cedrowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „cedr”, oznaczającego drzewo iglaste.",
+      "en": "The name is derived from the Polish noun “cedr”, meaning cedar, a coniferous tree.",
+      "de": "Der Name ist vom polnischen Substantiv „cedr“ (Zeder, ein Nadelbaum) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Cedar",
+     "de": "Zeder"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Cedrowa",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "Uchwała nr LVIII/581/96 z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Cedrowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie podają przyczyny nadania nazwy."
+   }
+  },
+  {
+   "ref": "streets:ceglarska",
+   "decision": "accepted",
+   "reason": "Zachowane „prawdopodobnie”, cegielnia z 1860 r. i nadanie nazwy w 1912 r. zgodne z M1; Baruch słusznie nie został uznany za patrona."
+  },
+  {
+   "ref": "streets:celarowska",
+   "decision": "corrected",
+   "reason": "Usunięto dopisek „Z dowodów nie wynika…”, Grabowskiemu przypisano tylko nazwę osady (nie własność), a w EN/DE polski dopełniacz „Cellarich” wzięto za nazwisko – rodzina nazywała się Cellari (N1).",
+   "fixed": {
+    "ref": "streets:celarowska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "stanowiąca wtedy własność krakowskiej patrycjuszowskiej rodziny Cellarich, wywodzącej się z Mediolanu."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana ulicy w 1912 r., ma bezpośredni związek z nazwą terenową Celarowskie. Była to osada, według A. Grabowskiego zwana w XVI w. Prądnikiem Celarowskim, stanowiąca wówczas własność krakowskiej patrycjuszowskiej rodziny Cellarich, wywodzącej się z Mediolanu.",
+      "en": "The name, given to the street in 1912, is directly connected with the local place name Celarowskie. This was a settlement which, according to A. Grabowski, was called Prądnik Celarowski in the 16th century; at that time it belonged to the Cellari, a patrician family of Kraków that came from Milan.",
+      "de": "Der 1912 vergebene Straßenname hängt unmittelbar mit dem Flurnamen Celarowskie zusammen. Dies war eine Siedlung, die laut A. Grabowski im 16. Jahrhundert Prądnik Celarowski hieß; sie gehörte damals der aus Mailand stammenden Krakauer Patrizierfamilie Cellari."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa, nadana ulicy w r. 1912 (DRK 1912), ma bezpośredni związek z nazwą terenową Celarowskie (P 1909)."
+      },
+      {
+       "id": "M1",
+       "quote": "Była to osada (według A. Grabowskiego zwana w XVI w. Prądnikiem Celarowskim) stanowiąca wtedy własność krakowskiej patrycjuszowskiej rodziny Cellarich, wywodzącej się z Mediolanu."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Celarowska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "nadana ulicy w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa, nadana ulicy w r. 1912 (DRK 1912), ma bezpośredni związek z nazwą terenową Celarowskie (P 1909)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„Cellarich” to dopełniacz nazwiska Cellari (tak też nota N1). Związek z rodziną pośredni, przez nazwę terenową."
+   }
+  },
+  {
+   "ref": "streets:celna",
+   "decision": "corrected",
+   "reason": "Patronat „none” wynika z M1 (document, nie name_only); pominięto powstanie ulicy około połowy XIX w. w zdarzeniach oraz kluczowe fakty: powód zmiany nazwy po 1915 r. i sąsiednią austriacką komorę celną z 1779 r.",
+   "fixed": {
+    "ref": "streets:celna",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nową nazwę nadano w r. 1917; brzmiała ona początkowo ul. Cłowa (por. cłowy 'celny' SW I, 343), ale wkrótce przyjęła obecną formę."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała około połowy XIX w. i do 1917 r. nosiła nazwę Wiślna, bo dochodziła do brzegu Wisły. Po włączeniu Podgórza do Krakowa w 1915 r. nazwę musiano zmienić; w 1917 r. nadano nową, początkowo w formie Cłowa (od „cłowy”, czyli celny), która wkrótce przyjęła obecną postać. W sąsiedztwie, na dawnym placu Cesarza Józefa II, znajdowała się austriacka komora celna, założona w 1779 r. i działająca także w latach 1815–1846.",
+      "en": "The street came into being around the middle of the 19th century and until 1917 was called Wiślna, as it ran down to the bank of the Vistula (Wisła). After Podgórze was incorporated into Kraków in 1915, the name had to be changed; a new one was given in 1917, at first in the form Cłowa (from “cłowy”, relating to customs), which soon took its present form. Nearby, on the former Emperor Joseph II Square, stood an Austrian customs house, founded in 1779 and also in operation in 1815–1846.",
+      "de": "Die Straße entstand um die Mitte des 19. Jahrhunderts und hieß bis 1917 Wiślna, da sie bis ans Ufer der Weichsel (Wisła) reichte. Nach der Eingemeindung von Podgórze nach Krakau im Jahr 1915 musste der Name geändert werden; 1917 wurde ein neuer vergeben, zunächst in der Form Cłowa (von „cłowy“, den Zoll betreffend), die bald die heutige Gestalt annahm. In der Nachbarschaft, auf dem ehemaligen Kaiser-Joseph-II.-Platz, befand sich ein österreichisches Zollamt, das 1779 gegründet wurde und auch 1815–1846 in Betrieb war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstała około połowy XIX w. i do r. 1917 nosiła nazwę ul. Wiślnej (dochodziła do brzegu Wisły). Nazwę musiano zmienić po włączeniu Podgórza do Krakowa w r. 1915."
+      },
+      {
+       "id": "M1",
+       "quote": "Nową nazwę nadano w r. 1917; brzmiała ona początkowo ul. Cłowa (por. cłowy 'celny' SW I, 343), ale wkrótce przyjęła obecną formę."
+      },
+      {
+       "id": "M1",
+       "quote": "w sąsiedztwie obecnej ulicy, na nie istniejącym dziś placu Cesarza Józefa II, znajdowała się założona w r. 1779 austriacka komora celna. Swoją funkcję pełniła ona także w l. 1815-1846"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Customs",
+     "de": "Zoll"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wiślna",
+      "precision": "range",
+      "start": 1840,
+      "end": 1860,
+      "original_label": "około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała około połowy XIX w. i do r. 1917 nosiła nazwę ul. Wiślnej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Cłowa",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "Nową nazwę nadano w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "Nową nazwę nadano w r. 1917; brzmiała ona początkowo ul. Cłowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dokładna data przejścia od formy Cłowa do Celna nie jest podana („wkrótce” po 1917 r.)."
+   }
+  },
+  {
+   "ref": "streets:centkiewiczow",
+   "decision": "corrected",
+   "reason": "Usunięto z publikowanego tekstu komentarz redakcyjny „Dowody nie wskazują imion…” (jego miejsce jest w note); family/name_only i akt z 1998 r. poprawne.",
+   "fixed": {
+    "ref": "streets:centkiewiczow",
+    "category": "person",
+    "patronage": {
+     "kind": "family",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwiska Centkiewicz w liczbie mnogiej; odnosi się do osób o tym nazwisku.",
+      "en": "The name is formed from the surname Centkiewicz in the plural; it refers to people bearing that surname.",
+      "de": "Der Name ist aus dem Familiennamen Centkiewicz im Plural gebildet; er bezieht sich auf Personen dieses Namens."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Centkiewiczów",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 2/ ul. Centkiewiczów"
+      }
+     }
+    ],
+    "flags": [
+     "family_unidentified",
+     "act_district_old_numbering"
+    ],
+    "note": "Akt podaje dzielnicę VIII (dziś X); nie stanowi przeszkody. Imiona osób nieustalone w dowodach."
+   }
+  },
+  {
+   "ref": "streets:centralny_imienia_ronalda_reagana",
+   "decision": "accepted",
+   "reason": "Akt B1 wprost podaje patrona i zmianę nazwy z Plac Centralny w 2004 r.; brak biogramu w dowodach oznaczono prawidłowo."
+  },
+  {
+   "ref": "streets:chalupki",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę nią samą („Chałupki” od „Chałupki”); W1 opisuje tę miejscowość, a położenie z aktu (ul. Branicka, Dzielnica XVIII) jest z nią zgodne.",
+   "fixed": {
+    "ref": "streets:chalupki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Chałupek, dawnej wsi nad Wisłą (przysiółka Branic), przyłączonej do miasta w 1951 r.",
+      "en": "The name refers to Chałupki, a former village on the Vistula (a hamlet of Branice) that was incorporated into the city in 1951.",
+      "de": "Der Name bezieht sich auf Chałupki, ein ehemaliges Dorf an der Weichsel (einen Weiler von Branice), das 1951 in die Stadt eingemeindet wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dawna wieś nad Wisłą (przysiółek Branic), przyłączona do miasta w 1951 r."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Small huts",
+     "de": "Kleine Hütten"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Chałupki",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "Uchwała nr XCI/873/01 z dnia 2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Chałupki"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie podaje uzasadnienia nazwy; położenie przy ul. Branickiej w Dzielnicy XVIII zgadza się z opisem miejsca w W1."
+   }
+  },
+  {
+   "ref": "streets:chleba_pradnickiego",
+   "decision": "corrected",
+   "reason": "Drugie zdanie („Uchwała ma upamiętnić tę tradycję”) tylko powtarzało pierwsze, a brakowało roku nadania nazwy, wnioskodawcy i najstarszej wzmianki z 1421 r. podanych w B1/J1.",
+   "fixed": {
+    "ref": "streets:chleba_pradnickiego",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Chleb prądnicki, jest jedną z ważniejszych, jeśli nie najważniejszą tradycją terenów prądnickich z tej racji warty jest upamiętnienia poprzez nadanie nazwy dla wyżej wymienionego ronda"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana w 2022 r. na wniosek Rady Dzielnicy IV Prądnik Biały, upamiętnia chleb prądnicki – ciemny chleb żytni, przez stulecia wypiekany na terenach nad rzeką Prądnik. Najstarsza wzmianka o wypieku chleba w Prądniku pochodzi z 1421 r.",
+      "en": "The name, given in 2022 at the request of the council of District IV Prądnik Biały, commemorates Prądnik bread, a dark rye bread baked for centuries in the area along the Prądnik river. The oldest mention of bread being baked in Prądnik dates from 1421.",
+      "de": "Der 2022 auf Antrag des Rates des Stadtbezirks IV Prądnik Biały vergebene Name erinnert an das Prądniker Brot, ein dunkles Roggenbrot, das jahrhundertelang in der Gegend am Fluss Prądnik gebacken wurde. Die älteste Erwähnung des Brotbackens in Prądnik stammt aus dem Jahr 1421."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Chleb prądnicki, jest jedną z ważniejszych, jeśli nie najważniejszą tradycją terenów prądnickich z tej racji warty jest upamiętnienia poprzez nadanie nazwy dla wyżej wymienionego ronda"
+      },
+      {
+       "id": "J1",
+       "quote": "Specyfiką terenów położonych nad rzeką Prądnik była przez wiele stuleci produkcja tzw. chleba prądnickiego. Najstarsza wzmianka o wypieku chleba w Prądniku pochodzi z 1421 r."
+      },
+      {
+       "id": "J1",
+       "quote": "Chleb prądnicki był wypiekany przez stulecia, ciesząc się zasłużoną renomą. Zazwyczaj był wypiekany w formie wielkich bochnów. Był chlebem żytnim - ciemnym"
+      },
+      {
+       "id": "J1",
+       "quote": "nazwą Rondo Chleba Prądnickiego wystąpiła Rada Dzielnicy IV Prądnik Biały"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Prądnik bread",
+     "de": "Prądniker Brot"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Chleba Prądnickiego",
+      "precision": "day",
+      "start": "2022-12-21",
+      "end": null,
+      "original_label": "Uchwała nr CII/2786/22 z dnia 2022-12-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CII/2786/22 z dnia 2022-12-21, § 1: Nadaje się nazwę Rondo Chleba Prądnickiego dla obszaru położonego w Dzielnicy IV Prądnik Biały"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obiekt to rondo, nie ulica; J to uzasadnienie aktu."
+   }
+  },
+  {
+   "ref": "streets:chmieleniec",
+   "decision": "corrected",
+   "reason": "Znaczenie „pole uprawy chmielu” pochodzi wyłącznie z niepotwierdzonego starego opisu; z brzmienia nazwy pewny jest tylko związek ze słowem „chmiel”, więc literal „Hop field/Hopfenfeld” nie ma podstawy.",
+   "fixed": {
+    "ref": "streets:chmieleniec",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa pochodzi od rzeczownika „chmiel”, oznaczającego roślinę pnącą.",
+      "en": "The name comes from the Polish noun “chmiel”, meaning hops, a climbing plant.",
+      "de": "Der Name geht auf das polnische Substantiv „chmiel“ (Hopfen, eine Kletterpflanze) zurück."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Chmieleniec",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "Uchwała nr LXII/521/00 z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Chmieleniec"
+      }
+     }
+    ],
+    "flags": [
+     "word_etymology_only"
+    ],
+    "note": "Znaczenie „pole chmielu” występuje tylko w niepotwierdzonym starym opisie. Akt z 2002 r. zmienia tylko opis przebiegu, nie nazwę."
+   }
+  },
+  {
+   "ref": "streets:chocimska",
+   "decision": "corrected",
+   "reason": "Usunięto metakomentarz „Źródło podaje rok 1672” wraz z wątpliwą datą bitwy (zostaje w note), dodano istnienie ulicy przy włączeniu Nowej Wsi w 1909 r. i poprawiono niezręczne DE („assoziative Anknüpfung”, „Kampf”).",
+   "fixed": {
+    "ref": "streets:chocimska",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "opartą na zasadzie skojarzenia (zwycięska bitwa pod Chocimiem, stoczona przez hetmana Jana Sobieskiego z Turkami w r. 1672)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała już w chwili włączenia Nowej Wsi do Krakowa w 1909 r. i nosiła nazwę Jana Sobieskiego. Ponieważ w Krakowie była już ulica o tej nazwie, w 1912 r. nadano jej nową, opartą na skojarzeniu ze zwycięską bitwą pod Chocimiem, stoczoną przez hetmana Jana Sobieskiego z Turkami.",
+      "en": "The street already existed when Nowa Wieś was incorporated into Kraków in 1909 and was then called ulica Jana Sobieskiego. As Kraków already had a street of that name, it was renamed in 1912; the new name was chosen by association with the victorious battle of Chocim, fought by Hetman Jan Sobieski against the Turks.",
+      "de": "Die Straße bestand bereits, als Nowa Wieś 1909 nach Krakau eingemeindet wurde, und hieß damals ulica Jana Sobieskiego. Da es in Krakau schon eine Straße dieses Namens gab, erhielt sie 1912 einen neuen Namen, der an die siegreiche Schlacht bei Chocim anknüpft, die Hetman Jan Sobieski gegen die Türken schlug."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica istniała już w momencie włączenia Nowej Wsi do Krakowa w r. 1909 i nosiła nazwę ul Jana Sobieskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1912 dokonano zmiany (DRK 1912) i poprzednią nazwę zastąpiono nową, opartą na zasadzie skojarzenia (zwycięska bitwa pod Chocimiem, stoczona przez hetmana Jana Sobieskiego z Turkami w r. 1672)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chocim",
+     "de": "Chocim"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Jana Sobieskiego",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica istniała już w momencie włączenia Nowej Wsi do Krakowa w r. 1909 i nosiła nazwę ul Jana Sobieskiego."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Chocimska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912 dokonano zmiany",
+      "ev": {
+       "id": "M1",
+       "quote": "Ponieważ w Krakowie znajdowała się także ul. J. Sobieskiego, w r. 1912 dokonano zmiany (DRK 1912) i poprzednią nazwę zastąpiono nową"
+      }
+     }
+    ],
+    "flags": [
+     "xref_unrelated"
+    ],
+    "note": "Monografia datuje bitwę na 1672 r.; rok wątpliwy, więc pominięty w tekście. Odsyłacz X dotyczy innej nazwy (Chocimska Boczna), nie użyto."
+   }
+  }
+ ]
+}

@@ -1,0 +1,790 @@
+{
+ "batch": "S08-AUDIT-B027",
+ "objects": [
+  {
+   "ref": "streets:alejka_m_lewinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma żadnego dowodu; panel podaje tylko nazwisko i inicjał „M.” i wprost mówi, że osoby nie ustalono, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:macedonska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczyt od Macedonii jako krainy historycznej zgadza się z brzmieniem nazwy i z W1 („region geograficzno-historyczny”); literal Macedonian/Mazedonisch poprawny."
+  },
+  {
+   "ref": "streets:macieja_debskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów i kandydata W; samo imię i nazwisko jako „prawdopodobny patron” jest uczciwe, ale panel dodaje niepoparte zdanie o wielu osobach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel twierdzi: „To samo nazwisko nosiło więcej znanych osób, więc nazwa może upamiętniać kogoś innego”. W dowodach nie ma ani jednej osoby o tym nazwisku, więc twierdzenie o wielu znanych osobach jest niepoparte.",
+     "evidence": "DOWODY: (brak); nota recenzenta: „Brak dowodu i kandydata W w pakiecie; tylko imię i nazwisko.”",
+     "fix": "Usunąć flagę homonym_risk, zostawić no_biography. Karta patrona: PL „Maciej Dębski. Nie znaleźliśmy biogramu tej osoby.”; EN i DE: analogicznie sam istniejący komunikat no_biography, bez zdania o homonimach."
+    }
+   ]
+  },
+  {
+   "ref": "streets:macieja_jakubowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rola (pediatra, rektor UJ, honorowy obywatel) i lata 1837–1915 w opisie zgodne z W1; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1837 – 1915”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 2 marca 1837 w Krakowie, zm. 14 grudnia 1915 tamże”",
+     "fix": "Karta: PL/EN/DE „1837 – 1915” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:macieja_kalenkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXX/280/95 (27.09.1995, Dzielnica IV) i biogram cichociemnego z W1 zgodne z panelem; niepewny jest tylko dzień urodzenia, a karta oznacza jako przybliżony cały rok.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1906 – 1944”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 18 czerwca?/1 lipca 1906 w Pacewiczach” (niepewny dzień i miesiąc, rok 1906 pewny)",
+     "fix": "Karta: PL/EN/DE „1906 – 1944” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:macieja_miechowity",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1457–1523 oraz role lekarza, historyka, geografa i profesora Akademii Krakowskiej porównane z W1; oznaczenie „z brzmienia nazwy” uczciwe."
+  },
+  {
+   "ref": "streets:macieja_moraczewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXII/521/00 z 11.10.2000 nadaje dokładnie tę nazwę w Dzielnicy VIII; lata 1840–1928 i zawód architekta zgodne z W1."
+  },
+  {
+   "ref": "streets:macieja_slomczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXI/1038/02 z 8.05.2002 i role pisarza oraz tłumacza zgodne; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1920 – ok. 1998”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „zm. 20 marca 1998 w Krakowie”",
+     "fix": "Karta: PL/EN/DE „1920 – 1998” (usunąć death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:macieja_wielgusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XVIII/236/07 z 4.07.2007 podaje pełne imię i nazwisko; biogram astrofizyka ur. 1986 słusznie nieużyty, a niewiedza o patronie jest nazwana we wszystkich językach."
+  },
+  {
+   "ref": "streets:maciejkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Odczyt od maciejki, czyli lewkonii długopłatkowej, rośliny jednorocznej, zgodny z W1; wersje EN i DE mają nazwę łacińską, której brak w PL.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN i DE dodają nazwę gatunkową „(Matthiola longipetala)”, której nie ma w tekście polskim; wersje językowe nie zawierają tych samych informacji.",
+     "evidence": "W1: „Lewkonia długopłatkowa (Matthiola longipetala (Vent.) DC.)”",
+     "fix": "PL: „Nazwa utworzona od maciejki, czyli lewkonii długopłatkowej (Matthiola longipetala), rośliny jednorocznej.” EN bez zmian: “The name derives from maciejka, i.e. the stock flower (Matthiola longipetala), an annual plant.” DE bez zmian: „Der Name leitet sich von der Maciejka ab, der Levkoje (Matthiola longipetala), einer einjährigen Pflanze.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:macierzanki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rodzaj Thymus i rodzina jasnotowatych zgodne z W1; „mint family” i „Lippenblütler” to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:madejowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie; panel uczciwie pokazuje pochodzenie nieustalone i nie powtarza niepotwierdzonego starego opisu o rodzie Madejów."
+  },
+  {
+   "ref": "streets:madera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Uchwała XCVIII/928/02 z 23.01.2002 dowodzi tylko nadania nazwy, nie jej sensu; rok 2002 w nagłówku i „pochodzenie nieustalone” są z nią zgodne."
+  },
+  {
+   "ref": "streets:magazynowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXI/213/95 z 24.05.1995 nadaje nazwę bez motywacji, a znaczenie odczytano ze słowa „magazyn”; sprzeczny z aktem napis „bez dokumentu nadania” z pakietu jest już zmieniony w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:magdaleny_samozwaniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pisarka satyryczna i lata 1894–1972 w opisie zgodne z W1; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1894 – 1972”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 26 lipca 1894 w Krakowie, zm. 20 października 1972 w Warszawie”",
+     "fix": "Karta: PL/EN/DE „1894 – 1972” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:magnolii",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis „ozdobne drzewo lub krzew” wynika z W1 (rodzaj drzew lub krzewów uprawianych jako ozdobne); strona ujednoznaczniająca W2 słusznie pominięta."
+  },
+  {
+   "ref": "streets:mahatmy_gandhiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1869–1948 i role prawnika, filozofa, polityka i męża stanu zgodne z W1; tytuł z nazwiskiem jednoznacznie wskazuje osobę."
+  },
+  {
+   "ref": "streets:majora_adama_krolikiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XV/291/19 z 8.05.2019, daty 1894–1966 z J1 i W1 oraz pierwszy polski medal olimpijski w konkurencji indywidualnej z W1 zgodne z panelem."
+  },
+  {
+   "ref": "streets:majora_mieczyslawa_slabego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXXI/691/01 z 20.06.2001 oraz stopnie kapitana II RP i majora LWP zgodne z W1; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1905 – ok. 1948”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 9 grudnia 1905 w Przemyślu, zm. 15 marca 1948”",
+     "fix": "Karta: PL/EN/DE „1905 – 1948” (usunąć death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:majora_pilota_mariana_pisarka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XLVIII/886/16, osiedle Dywizjonu 303, udział w bitwie o Anglię (J1) i lata 1912–1942 (W1) zgodne; nagłówek nie przejął roku nadania z uchwały.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel opisuje nadanie nazwy uchwałą z 29 czerwca 2016 r. („nazwana w 2016 r. uchwałą Rady Miasta”).",
+     "evidence": "B1: „Uchwała nr XLVIII/886/16 z dnia 2016-06-29, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom: 1) ul. mjr. pil. Mariana Pisarka”",
+     "fix": "Ustawić year = 2016: PL „Nazwa z 2016 r.” (EN i DE: ten sam istniejący komunikat year_named z rokiem 2016). Przyczyna: funkcja same() w release_projection.py nie zrównuje etykiety „mjr. pil. Mariana Pisarka” z „Majora Pilota Mariana Pisarka”; rozwijać skróty mjr i pil albo ustawić etykietę zdarzenia „Majora Pilota Mariana Pisarka”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:majora_pilota_stefana_janusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z Lucjana Szenwalda uchwałą LXXXI/1957/17 z 30.08.2017 i biogram asa myśliwskiego zgodne; na karcie błędne „ok.” przy roku urodzenia.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1910 – 1978”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 22 marca 1910 w Woli Duchackiej, zm. 11 listopada 1978 w East Farleigh”",
+     "fix": "Karta: PL/EN/DE „1910 – 1978” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:majora_ryszarda_nuszkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXI/706/97 z 19.02.1997 dla ulicy bez nazwy oraz funkcje inspektora dywersji i zastępcy dowódcy „Skały” porównane z B1 i W1."
+  },
+  {
+   "ref": "streets:majora_lupaszki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XXV/170/91 z 14.06.1991 i dawna nazwa J. Wieczorka zgodne; akt podaje jednak tylko „mjr Łupaszki”, a osobę wskazuje dopiero Wikipedia.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "patronage",
+     "problem": "Zły stopień wiedzy: Zygmunt Szendzielarz jest pokazany jako pewny „Patron nazwy” z etykietą „Potwierdzone w źródle”, choć żaden dokument w pakiecie nie podaje jego nazwiska. Identyfikacja jest prawdopodobna, ale opiera się na zgodności stopnia i pseudonimu z biogramem.",
+     "evidence": "B1: „ul. J. Wieczorka - na ul. mjr Łupaszki”; W1: „Zygmunt Edward Szendzielarz, ps. „Łupaszko”, „Łupaszka” i „Łopaszko””. LABEL.md: Wikipedia dowodzi „NIGDY tego, komu poświęcono ulicę”.",
+     "fix": "patronage.basis i etymology.basis = name_only (karta „Prawdopodobny patron”). PL: „Nazwę wprowadzono uchwałą Rady Miasta Krakowa z 14 czerwca 1991 r. w miejsce wcześniejszej: J. Wieczorka. Uchwała podaje tylko stopień i pseudonim. Nazwa odnosi się najpewniej do majora kawalerii Zygmunta Szendzielarza (1910–1951), pseudonim „Łupaszka”, dowódcy 5 Wileńskiej Brygady Armii Krajowej.” EN: “The name was introduced by a resolution of the Kraków City Council on 14 June 1991, replacing the earlier name J. Wieczorka. The resolution gives only the rank and pseudonym. The name most probably refers to the cavalry major Zygmunt Szendzielarz (1910–1951), known by the pseudonym “Łupaszka”, commander of the 5th Wilno Brigade of the Home Army.” DE: „Der Name wurde durch Beschluss des Stadtrats von Krakau vom 14. Juni 1991 anstelle des früheren Namens J. Wieczorka eingeführt. Der Beschluss nennt nur den Dienstgrad und das Pseudonym. Der Name bezieht sich höchstwahrscheinlich auf den Kavalleriemajor Zygmunt Szendzielarz (1910–1951) mit dem Pseudonym „Łupaszka“, den Kommandeur der 5. Wilnaer Brigade der Heimatarmee.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1910 – 1951”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 12 marca 1910 w Stryju, zm. 8 lutego 1951 w Warszawie”",
+     "fix": "Karta: PL/EN/DE „1910 – 1951” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:majowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt przymiotnika „majowy” od miesiąca maja, bez dodatkowych twierdzeń; May/Mai poprawne."
+  },
+  {
+   "ref": "streets:makowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczyt od maku z rodziny makowatych zgodny z W1; inne znaczenia z W2 słusznie pominięte, Poppy/Mohn poprawne."
+  },
+  {
+   "ref": "streets:maksyma_rylskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Ukraiński poeta i tłumacz oraz lata 1895–1964 w opisie zgodne z W1; na karcie oba lata mają błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1895 – ok. 1964”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 7 marca?/19 marca 1895 w Kijowie, zm. 24 lipca 1964 tamże” (rok 1895 pewny)",
+     "fix": "Karta: PL/EN/DE „1895 – 1964” (usunąć birth_circa i death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:maksymiliana_i_aleksandra_gierymskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Braterstwo i biogram Aleksandra (1850–1901) wynikają z W1, brak biogramu Maksymiliana jest jawny; na karcie Aleksandra błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1850 – ok. 1901”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 30 stycznia 1850 w Warszawie, zm. 6 marca 1901 w Rzymie”",
+     "fix": "Karta: PL/EN/DE „1850 – 1901” (usunąć death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:maksymiliana_i_stanislawa_cerchow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z M. Kasprzaka uchwałą XXV/170/91 i biogram Maksymiliana (malarz, złotnik, Kraków) zgodne; brak biogramu Stanisława jawny; na karcie błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1818 – ok. 1907”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 12 października 1818 w Krakowie, zm. 29 czerwca 1907 tamże”",
+     "fix": "Karta: PL/EN/DE „1818 – 1907” (usunąć death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:maksymiliana_nowickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zoolog, profesor UJ, lata 1826–1890 porównane z W1; daty na karcie i w opisie jednakowe."
+  },
+  {
+   "ref": "streets:maksymiliana_rutkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lekarz i wojskowy, lata 1867–1947 porównane z W1; daty na karcie i w opisie jednakowe."
+  },
+  {
+   "ref": "streets:malachitowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XX/173/03 z 2.07.2003 (Dzielnica XII) dowodzi nadania, a sens odczytano od malachitu; nieścisły napis „bez dokumentu nadania” z pakietu jest już zmieniony w bieżącym js/i18n.js."
+  },
+  {
+   "ref": "streets:malborska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt od miasta Malbork bez dopisanych faktów; brak dowodów w pakiecie i brak daty nadania pokazane uczciwie."
+  },
+  {
+   "ref": "streets:malinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt przymiotnika „malinowy” od maliny, krzewu owocowego; Raspberry/Himbeere poprawne."
+  },
+  {
+   "ref": "streets:malownicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CXIV/1018/98 z 22.04.1998 (Dzielnica VII) zgodna z nagłówkiem i chronologią; odczyt „urokliwa, widokowa” słownikowy, a napis „bez dokumentu nadania” z pakietu zmieniono już w js/i18n.js."
+  },
+  {
+   "ref": "streets:malutka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt „bardzo mały, zdrobnienie od mały” jest czysto słownikowy; Tiny/Winzig poprawne."
+  },
+  {
+   "ref": "streets:malwowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt przymiotnika „malwowy” od malwy, rośliny ozdobnej; Mallow/Malve poprawne."
+  },
+  {
+   "ref": "streets:marcelego_nenckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis zgodny z B1 (pisownia Nęckiego w dzienniku z 1966 r., poprawka 13.05.1994) i W1 (1847–1901); nagłówek przedstawia jednak korektę pisowni jako rok nazwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z 1994 r.” sugeruje nadanie nazwy w 1994 r., choć uchwała poprawiła tylko pisownię, a ulica nosiła nazwę tego samego patrona co najmniej w 1966 r.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 15. „ul. Marcelego Nęckiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Marcelego Nenckiego””",
+     "fix": "Nie wyliczać year z korekty pisowni (year = null); nagłówek przejdzie na istniejący komunikat: PL „Nazwa poświadczona w 1966 r.”, EN “Name attested in 1966”, DE „Name 1966 belegt“. Zdarzenia z 1966 i 1994 r. zostawić."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marceliny_kulikowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXX/2266/22 z 16.03.2022, przecznica Dybowskiego oraz biogram z J1 i W1 zgodne z opisem; na karcie błędne „ok.” przy roku śmierci.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1872 – ok. 1910”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "J1: „zm. 19 czerwca 1910 r. w Krakowie”; W1: „zm. 19 czerwca 1910 w Krakowie”",
+     "fix": "Karta: PL/EN/DE „1872 – 1910” (usunąć death_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marcholta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; panel ogranicza się do imienia Marchołt i mówi, że nie ustalono, do kogo się odnosi, tak samo w EN i DE."
+  },
+  {
+   "ref": "streets:marcina_bielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "„Ok. 1495” i 1575 oraz role zgodne z W1, niepewność roku urodzenia słusznie zachowana; niemiecki gubi poetę.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE oddaje „renesansowego poetę satyrycznego” jako „renaissancezeitlichen Satiriker”: ginie informacja, że był poetą (EN ją ma), a przymiotnik brzmi nienaturalnie. To samo w roli na karcie.",
+     "evidence": "W1: „żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz”",
+     "fix": "PL i EN bez zmian. DE opis: „Der Name bezieht sich auf Marcin Bielski (um 1495–1575), einen Soldaten, Historiker und satirischen Dichter der Renaissance.“ DE rola: „Soldat, Historiker, satirischer Dichter der Renaissance, Schriftsteller und Übersetzer“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marcina_borelowskiego_lelewela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Hasło M1 (Półwsie, zmiana w 1912, powrót w latach 50.) i biogram 1829–1863 zgodne z opisem, a patron nie jest pomylony z Joachimem Lelewelem; chronologia gubi zastrzeżenie źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Chronologia podaje „1890–1899 · Powstanie obiektu” bez zastrzeżenia, choć źródło mówi tylko o prawdopodobnym czasie, co opis nad chronologią poprawnie zachowuje.",
+     "evidence": "M1: „Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w.”",
+     "fix": "Zmienić precision zdarzenia object_created z range na circa (1890–1899), original_label „prawdopodobnie pod koniec XIX w.”; wyświetli się PL „ok. 1890–1899”, EN “c. 1890–1899”, DE „um 1890–1899“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marcina_wencla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXXV/2121/21 z 15.12.2021 oraz cegielnia, „Prądniczanka” i powstanie śląskie zgodne z J1; opis zachowuje „prawdopodobnie”, ale karta patrona nie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1884 – 1948” jako daty pewne, choć rok urodzenia jest w źródle tylko prawdopodobny, a etykieta ma flagę circa_life_dates.",
+     "evidence": "J1: „Marcin Wencel urodzony prawdopodobnie w 1884 r.”",
+     "fix": "Ustawić birth_circa = true; karta: PL „ok. 1884 – 1948”, EN “c. 1884 – 1948”, DE „um 1884 – 1948“. Przyczyna: wzorzec w release_projection.py nie dopuszcza „w” między „prawdopodobnie” a rokiem."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marcowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt przymiotnika „marcowy” od miesiąca marca, bez dodatkowych twierdzeń; March/März poprawne."
+  },
+  {
+   "ref": "streets:margaretek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt od „margaretka” w dopełniaczu liczby mnogiej poprawny gramatycznie; Daisies/Margeriten właściwe."
+  },
+  {
+   "ref": "streets:marglowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczyt od marglu, skały osadowej, poprawny; Marl/Mergel to właściwe terminy."
+  },
+  {
+   "ref": "streets:mariacki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1858, formy z 1880 i 1881, kolejność znaczeń przymiotnika oraz daty cmentarza 1313 i 1796 porównane z M1; nazwa od wezwania kościoła słusznie pośrednia."
+  },
+  {
+   "ref": "streets:mariana_batki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LVII/455/00 opisuje przebieg istniejącej ulicy i słusznie nie służy jako data nadania; biogram 1901–1941 (Płaszów, KL Auschwitz) zgodny z W1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1901 – 1941”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+     "evidence": "W1: „ur. 25 marca 1901 w Płaszowie, zm. 27 kwietnia 1941 w KL Auschwitz”",
+     "fix": "Karta: PL/EN/DE „1901 – 1941” (usunąć birth_circa). Przyczyna w scripts/curation2/release_projection.py: wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”); przed skrótami trzeba dodać granicę słowa (np. (?<!\\w)) i przebudować wydanie."
+    },
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Dzieje nazwy podają „12 lipca 2000 · Zmiana geometrii”, a uchwała niczego w przebiegu nie zmieniła, tylko opisała stan istniejący.",
+     "evidence": "B1: „W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie”",
+     "fix": "Dla tego aktu pokazać: PL „Urzędowy opis przebiegu ulicy”, EN “Official description of the street’s course”, DE „Amtliche Beschreibung des Straßenverlaufs“; bez wpływu na rok w nagłówku."
+    }
+   ]
+  },
+  {
+   "ref": "streets:mariana_czuchnowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LXI/602/96 z 16.10.1996 (Dzielnica X) oraz lata 1909–1991 i role poety, pisarza, dziennikarza zgodne z B1 i W1."
+  },
+  {
+   "ref": "streets:mariana_domagaly",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 wymienia dwie osoby (pilot 1909–1991, prawnik 1919–1976); panel słusznie nie wybiera żadnej i mówi o tym we wszystkich językach."
+  },
+  {
+   "ref": "streets:mariana_hemara",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z J. Saturna uchwałą XXV/170/91 z 14.06.1991 oraz lata 1901–1972 i role poety, satyryka, autora piosenek zgodne z B1 i W1."
+  }
+ ]
+}

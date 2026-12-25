@@ -1,0 +1,596 @@
+{
+  "batch": "S08-AUDIT-C2-002",
+  "objects": [
+    {
+      "ref": "streets:braci_dudzinskich",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "B1 § 3 nadaje nazwę placowi przed dworcem Kraków-Płaszów, zgodnie z panelem; imion braci akt nie podaje i panel ich nie dopisuje, a X1 (dawna nazwa ul. Potebni) słusznie pominięto."
+    },
+    {
+      "ref": "streets:braci_jamkow",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Nagłówek „poświadczona w 1977 r.” i relacja „poprawia zapis nazwy” zgadzają się z B1 (Janków → Jamków); EN i DE nie podają już domyślnego mianownika „Jamka”, więc oba poprzednie ustalenia usunięto."
+    },
+    {
+      "ref": "streets:bracka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Nagłówek 1289–1302 zgadza się teraz z pierwszym zapisem łacińskim z M1 (1302 (1289)); związek z franciszkanami, formy 1309 i 1465 oraz EN i DE sprawdzone z hasłem."
+    },
+    {
+      "ref": "streets:branicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Zdanie o Branicach (dawna wieś, część Nowej Huty) ma teraz w źródłach W1, które je potwierdza; brak daty nadania pokazano wprost."
+    },
+    {
+      "ref": "streets:bronislawa_pierackiego",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Karta pokazuje 1895–1934 bez „ok.”, zgodnie z W1; przywrócenie nazwy w miejsce Radłowej wynika z B1 § 2 pkt 5, a odsyłacza do Studenckiej nie użyto."
+    },
+    {
+      "ref": "streets:bronowicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Panel przejął z M1 drogę do Bronowic Wielkich i Małych, Trakt Pruski, bramę Bronowicką i urzędowe nadanie w 1912 r.; trzy poprzednie P1 usunięto, EN i DE oddają te same fakty."
+    },
+    {
+      "ref": "streets:brunona_schulza",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "B1 pkt 103 potwierdza zmianę z J. Strzelczyka; lata 1892–1942 podano bez „ok.”, a możliwy homonim z W2 nadal sygnalizują karta i słowo „najprawdopodobniej”."
+    },
+    {
+      "ref": "streets:brzozowa",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Analogia do Podbrzezia, odcinek Boczna z 1885 r. i nazwa całej ulicy z 1890 r. zgodne z M1; EN ma teraz poprawne „in the 1880s”."
+    },
+    {
+      "ref": "streets:bydgoska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Fałszywy nagłówek z 1961 r. zniknął: rok ten dotyczy tylko nazwy Kawiory Boczna, a data nadania nazwy Bydgoska jest nieustalona, tak jak w M1 i N1."
+    },
+    {
+      "ref": "streets:bytomska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Wytyczenie pod koniec lat trzydziestych, pierwotna nazwa Kazimierza Wielkiego Boczna i zmiana w 1951 r. zgadzają się z M1 we wszystkich językach."
+    },
+    {
+      "ref": "streets:blonie_beszcz",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Hasło w źródle ma już formę „Błonie-Beszcz, plac” z N1; rok 1926, złożenie nazwy i niejasna etymologia Beszczu zgodne z M1."
+    },
+    {
+      "ref": "streets:celna",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "fail",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Tekst o Wiślnej, Cłowej i komorze celnej wiernie oddaje M1, lecz nagłówek przypisuje dzisiejszej nazwie rok 1917, w którym nadano formę Cłowa.",
+      "findings": [
+        {
+          "severity": "P2",
+          "aspect": "events",
+          "problem": "Nagłówek „Nazwa z 1917 r.” podaje jako rok dzisiejszej nazwy datę nadania formy Cłowa. Oś czasu w tym samym panelu ma przy 1917 r. „Cłowa” i w ogóle nie pokazuje przejścia do nazwy Celna.",
+          "evidence": "M1: „Nową nazwę nadano w r. 1917; brzmiała ona początkowo ul. Cłowa […], ale wkrótce przyjęła obecną formę”; N1: „no exact date of that spelling/form transition is supplied”.",
+          "fix": "Nagłówek: PL „Nazwa z ok. 1917 r.” / EN “Named c. 1917” / DE „Name von ca. 1917“. Na osi po wpisie „1917 · Zmiana nazwy: Cłowa” dodać: PL „ok. 1917 · Zmiana nazwy: Celna” / EN “c. 1917 · Name changed: Celna” / DE „um 1917 · Namensänderung: Celna“."
+        }
+      ]
+    },
+    {
+      "ref": "streets:centkiewiczow",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Dopisek o upamiętnieniu rodziny usunięto; panel mówi tylko o osobach o nazwisku Centkiewicz, a nadanie bezimiennej ulicy 3.06.1998 potwierdza B1."
+    },
+    {
+      "ref": "streets:christo_botewa",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Karta ma 1848–1876 bez „ok.”, zgodnie z W1, i oznacza patrona jako prawdopodobnego; tekst EN używa formy Hristo Botev, więc oba poprzednie ustalenia usunięto."
+    },
+    {
+      "ref": "streets:cichy_kacik",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Kolejność restauracja, osiedle, ulica oraz rok 1956 zgodne z M1; hasła o podgórskim Kąciku (M2) nie użyto."
+    },
+    {
+      "ref": "streets:ciechocinska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Położenie Ciechocinka ma teraz źródło W1; EN „derived from the name of the town” zastąpiło wcześniejszą kalkę."
+    },
+    {
+      "ref": "streets:ciemna",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Zapis z 1807 r., nazwy środkowego odcinka i Lewko zgodne z M1; rok ok. 1533 tekst przypisuje niektórym historykom, a EN ma już „From the 1920s”."
+    },
+    {
+      "ref": "streets:cieplownicza",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Kierunek ku elektrociepłowni w Łęgu, lata siedemdziesiąte i nadanie w 1978 r. odpowiadają M1; „combined heat and power plant” i „Heizkraftwerk” poprawne."
+    },
+    {
+      "ref": "streets:combrowa",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "DE mówi teraz „das Rückenstück eines geschlachteten Tieres”, więc błąd usunięto; dwuznaczność słowa „comber” pokazano, a W1 potwierdza znaczenie zapustne."
+    },
+    {
+      "ref": "streets:cyganska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Objaśnienie zgadza się teraz rodzajem z przymiotnikiem „cygański”; to samo odczytanie słowa, a W1 o Podgórzu słusznie pominięto."
+    },
+    {
+      "ref": "streets:czapskich",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Związek z muzeum i rezydencją Hutten-Czapskich, nazwa Zgoda z 1890 r. i zmiana w 1912 r. zgodne z M1; EN ma już „in the late 1880s”."
+    },
+    {
+      "ref": "streets:czarnochowicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Gminę Wieliczka potwierdza dodane źródło W1; EN mówi teraz o pochodzeniu od nazwy wsi, bez kalki."
+    },
+    {
+      "ref": "streets:czarnolaska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Powiat zwoleński i województwo mazowieckie potwierdza dodane źródło W1; EN „Zwoleń County (Masovian Voivodeship)” poprawne."
+    },
+    {
+      "ref": "streets:czarnowiejska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Hasło w źródle zapisano już poprawnie; zapisy 1535 i 1632, Dolna, nazwa z ok. 1890 r. i rozszerzenie na dalszą część w 1912 r. zgodne z M1."
+    },
+    {
+      "ref": "streets:czechoslowacka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Rok 1961 stoi już tylko przy nazwie Tyniecka Boczna, a nagłówek podaje brak daty; skojarzenie z Praską zachowało „być może” z M1, EN ma „in the 1950s”."
+    },
+    {
+      "ref": "streets:czeladnicza",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Nagłówek nie przypisuje już roku 1961 nazwie Czeladnicza; inicjał W. Halczyna według N1, a nieznane przyczyny nadania podano za M1."
+    },
+    {
+      "ref": "streets:czerwonego_pradnika",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Dodane źródło W1 potwierdza dawną wieś i jednostkę urbanistyczną; „planning units” i „städtebauliche Einheit” zastąpiły błędne kalki."
+    },
+    {
+      "ref": "streets:czwartakow",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "fail",
+        "translations": "pass"
+      },
+      "note": "Nagłówek i oś czasu poprawiono (akt B1 ma tę samą nazwę po obu stronach), ale opis uchwały w źródłach nadal mówi o zmianie nazwy.",
+      "findings": [
+        {
+          "severity": "P2",
+          "aspect": "sources",
+          "problem": "Poprzednie ustalenie usunięto tylko częściowo: w źródłach uchwała nadal ma opis „zmienia nazwę” (EN „changes the name”, DE „ändert den Namen”), co przeczy zdaniu panelu, że wymienia ona ulicę „z nazwą w niezmienionym brzmieniu”.",
+          "evidence": "B1: „17/ ul. Czwartaków - na ul. Czwartaków”.",
+          "fix": "PL „wspomina nazwę” / EN “mentions the name” / DE „erwähnt den Namen“."
+        }
+      ]
+    },
+    {
+      "ref": "streets:czyzowka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Oś i nagłówek pokazują teraz 1901–1910 zamiast „XX w.”, co odpowiada „na początku XX w.” z M1; wieś Czyżowa i młynówka Wilgi oddane wiernie."
+    },
+    {
+      "ref": "streets:dajwor",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "fail",
+        "translations": "pass"
+      },
+      "note": "Nagłówek ma teraz właściwy rok 1880, a 1885 dotyczy tylko nazwy Wałowa; dzierżawa z 1640 r. zgodna z M1, lecz tytuł hasła w źródle zawiera błąd OCR.",
+      "findings": [
+        {
+          "severity": "P2",
+          "aspect": "sources",
+          "problem": "Użytkownik widzi w źródle tytuł hasła rozbity przez OCR: „s. 41 (hasło: Daj wór, ulica)”.",
+          "evidence": "M1: tytuł „Daj wór, ulica” ma tę samą zbędną spację co OCR, a treść hasła wywodzi nazwę od Marcina Dajwora; repozytorium w data/curation/patches/S04-C podaje hasło s04c:entry:0084 jako „Dajwór, ulica”.",
+          "fix": "PL „s. 41 (hasło: Dajwór, ulica)” / EN “p. 41 (entry: Dajwór, ulica)” / DE „S. 41 (Stichwort: Dajwór, ulica)“."
+        }
+      ]
+    },
+    {
+      "ref": "streets:danalowka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "unresolved",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Pakiet nie ma żadnego dowodu i panel uczciwie to podaje; nieuzasadniony temat „Miejsce w Krakowie” usunięto."
+    },
+    {
+      "ref": "streets:daniela_chodowieckiego",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Lata 1726–1801, poprzednia nazwa Tadeusza Wyrwy-Furgalskiego z 1937 r. i zmiana w 1952 r. zgodne z M1, a rola na karcie z W1."
+    },
+    {
+      "ref": "streets:do_kopca",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "B1 § 1 nadaje nazwę Do Kopca pozostałemu odcinkowi al. Piłsudskiego, jak w panelu; nie dopowiedziano, o który kopiec chodzi."
+    },
+    {
+      "ref": "streets:do_luboni",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "unresolved",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Brak dowodów i nieznany desygnat „Luboni” pokazano jako pochodzenie nieustalone; temat „Miejsce w Krakowie” usunięto."
+    },
+    {
+      "ref": "streets:do_zamku",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Fałszywy komunikat o granicy miasta i sąsiedniej gminie zniknął; „droga prowadząca do zamku” to samo odczytanie nazwy, a panel nie twierdzi, że dowodzi jej W1."
+    },
+    {
+      "ref": "streets:dobrego_pasterza",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Dopisek o pośrednim patronie przez kościół usunięto; B1 z 1999 r. pokazano tylko jako korektę przebiegu z opisem „wspomina nazwę”."
+    },
+    {
+      "ref": "streets:dojazdowa",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Nadanie w 1912 r., odrzucona forma rzeczownikowa, wariant Dojazd i port rzeczny istniejący w latach pięćdziesiątych zgodne z M1 w trzech językach."
+    },
+    {
+      "ref": "streets:doktora_tadeusza_kudlinskiego",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Sprzeczność karty z tekstem i nieuzasadnione ostrzeżenie o homonimach usunięto; B1 podaje pełne imię i nazwisko, daty i rola są z W1, jedynego kandydata, choć W1 nie wspomina tytułu „dr”."
+    },
+    {
+      "ref": "streets:dominikanski",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "pass",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Nagłówek 1870–1879 dotyczy już obecnej nazwy, a 1434, 1435 i 1570 stoją przy dawnych formach Szerokiej; rok 1223 i kościół Świętej Trójcy zgodne z M1."
+    },
+    {
+      "ref": "streets:droznicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "unresolved",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Pakiet nie zawiera dowodu, panel podaje pochodzenie nieustalone i nie sugeruje już tematu „Miejsce w Krakowie”."
+    },
+    {
+      "ref": "streets:drozyska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "unresolved",
+        "etymology": "unresolved",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "W1 opisuje tylko Pleszów i niczego nie mówi o nazwie Drożyska; panel zostawia pochodzenie nieustalone, a temat miejsca usunięto."
+    },
+    {
+      "ref": "streets:dworska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Tekst wyjaśnia teraz kolejkę z kamieniołomu w Skałach Twardowskiego do Wisły; dwór kapitulny z XVII w. i rok 1912 zgodne z M1."
+    },
+    {
+      "ref": "streets:dziekanowicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "unresolved",
+        "sources": "not_applicable",
+        "translations": "pass"
+      },
+      "note": "Temat „Miejscowość lub region” nie przesądza już położenia w Krakowie, a „zapewne miejscowości” zachowuje niepewność przy braku dowodów."
+    },
+    {
+      "ref": "streets:dabska",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Droga do fortyfikacji z lat pięćdziesiątych XIX w., Barakowa z lat dwudziestych i nazwa od Dąbia z 1965 r. zgodne z M1, z zachowanym „prawdopodobnie”."
+    },
+    {
+      "ref": "streets:debnicka",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Wytyczenie na początku lat sześćdziesiątych, Szwedzka Boczna do 1965 r. i położenie na Dębnikach odpowiadają M1."
+    },
+    {
+      "ref": "streets:debnicki",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "Panel przejął z M1 rok 1912, włączenie Dębnik do Krakowa i nieoficjalny charakter nazwy Plac Dębnicki; źródłem jest właściwe hasło ze s. 141 oraz W1."
+    },
+    {
+      "ref": "streets:most_debnicki",
+      "aspects": {
+        "identity": "pass",
+        "patronage": "not_applicable",
+        "etymology": "pass",
+        "events": "pass",
+        "sources": "pass",
+        "translations": "pass"
+      },
+      "note": "B1 § 1 pkt 2 z 2.07.2003 nadaje nazwę przeprawie między al. Krasińskiego a ul. Konopnickiej, jak w panelu; odsyłacza X1 o placu nie użyto."
+    }
+  ]
+}

@@ -1,0 +1,766 @@
+{
+ "batch": "S08-AUDIT-B052",
+ "objects": [
+  {
+   "ref": "streets:za_targiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza położenie za placem Nowowiejskim z targowiskiem oraz wytyczenie i nazwanie pod koniec lat 50. XX w.; EN i DE oddają te same fakty, rozbieżny jest tylko nagłówek z datą.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel niżej ma „1955–1959 · Nadanie nazwy”, a opis mówi „Wytyczono ją i nazwano pod koniec lat pięćdziesiątych XX w.”; okres nadania jest udokumentowany.",
+     "evidence": "M1: „wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961)”",
+     "fix": "W nagłówku pokazać okres z osi czasu: PL „Nazwa z lat 1955–1959”, EN “Named 1955–1959”, DE „Benannt 1955–1959“ (zamiast „Data nadania nieustalona”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:za_torem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: linia Bonarka–Płaszów, fort Krakus z 1850 r. i nazwanie w latach dwudziestych XX w. się zgadzają, także w EN i DE; rok DRK 1928 słusznie nie jest podany jako data nadania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel niżej ma „1920–1929 · Nadanie nazwy”, a opis mówi „Ulicą stała się i nazwę otrzymała w latach dwudziestych XX w.”; okres nadania jest udokumentowany.",
+     "evidence": "M1: „Ulicą stała się i otrzymała nazwę […] w latach dwudziestych XX w. (DRK 1928)”",
+     "fix": "W nagłówku pokazać okres z osi czasu: PL „Nazwa z lat 1920–1929”, EN “Named 1920–1929”, DE „Benannt 1920–1929“ (zamiast „Data nadania nieustalona”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zabawa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów w pakiecie, w uchwałach BIP i w indeksie monografii; opis poprzestaje na znaczeniu słowa „zabawa”, a „fun/Spaß” jest poprawne."
+  },
+  {
+   "ref": "streets:zaborska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, uchwałach BIP i indeksie monografii; panel uczciwie podaje pochodzenie nieustalone i nie zgaduje między nazwiskiem a miejscowością."
+  },
+  {
+   "ref": "streets:zaborze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za borem” to samo odczytanie słowa, nie przypisano mu dawnej osady ze starego opisu; „behind a large old forest” i „hinter einem großen, alten Wald” są wierne."
+  },
+  {
+   "ref": "streets:zablocie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się: wieś Zabłocie, własność Kazimierza od 1357 r., parafia św. Jakuba, średniowieczna droga, druga połowa XIX w. i powojenne przedłużenie do Płaszowskiej; X1 (Zabłocie Boczna) słusznie pominięto.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel niżej ma „1850–1899 · Nadanie nazwy”, a opis mówi „Ulicą stała się i obecną nazwę otrzymała w drugiej połowie XIX w.”; okres nadania jest udokumentowany.",
+     "evidence": "M1: „Droga stała się ulicą i otrzymała obecną nazwę […] w drugiej połowie XIX w. (W 1880)”",
+     "fix": "W nagłówku pokazać okres z osi czasu: PL „Nazwa z lat 1850–1899”, EN “Named 1850–1899”, DE „Benannt 1850–1899“ (zamiast „Data nadania nieustalona”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zachodnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LI/355/92 z 8.05.1992 dotyczy tej ulicy między Kobierzyńską a Grota-Roweckiego; rok 1992 się zgadza, a opis ogranicza się do znaczenia przymiotnika."
+  },
+  {
+   "ref": "streets:zaciernie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Uchwała LVII/456/00 z 12.07.2000 (przecznica Bojanówki, Dzielnica VIII) nadaje nazwę bez motywacji; panel słusznie zostawia pochodzenie nieustalone."
+  },
+  {
+   "ref": "streets:zacisze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 zgodne co do drogi między gruntem kasztelańskim a ogrodem Pernusowskim, lat 70. XIX w. i dawnej nazwy ul. Pawiej (X1); W1 nie użyto do historii nazwy, a EN i DE są wierne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel niżej ma „1870–1879 · Nadanie nazwy”, a opis mówi „ulicą stała się i nazwę otrzymała w latach siedemdziesiątych XIX w.”; okres nadania jest udokumentowany.",
+     "evidence": "M1: „Ulicą stała się w latach siedemdziesiątych XIX w. i otrzymała nazwę odpowiadającą jej ówczesnemu, rzeczywiście zacisznemu położeniu”",
+     "fix": "W nagłówku pokazać okres z osi czasu: PL „Nazwa z lat 1870–1879”, EN “Named 1870–1879”, DE „Benannt 1870–1879“ (zamiast „Data nadania nieustalona”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zaczarowane_kolo",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XLIV/413/96 z 20.03.1996 dotyczy przecznicy Rydla w Dzielnicy VI; akt nie podaje motywacji, więc objaśnienie samych słów „zaczarowany” i „koło” jest właściwe, a W1 o „Weselu” słusznie odrzucono."
+  },
+  {
+   "ref": "streets:zadworze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za dworem” to czyste odczytanie nazwy, a manor house i Herrenhaus trafnie oddają „dwór”."
+  },
+  {
+   "ref": "streets:zagaje",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (8.05.1996) zmienia tylko opis położenia w punkcie 335 skorowidza z 15.03.1966, dlatego poświadczenie z 1966 r. i brak roku nadania są uzasadnione; „zagaj” objaśniono z zastrzeżeniem „zapewne”."
+  },
+  {
+   "ref": "streets:zagonow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza ostrożnie podany związek z ogrodem działkowym („prawdopodobnie”) i koniec lat 50. XX w.; zastrzeżenie zachowano w EN („probably”) i DE („wahrscheinlich”).",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Data nadania nieustalona”, choć ten sam panel niżej ma „1955–1959 · Nadanie nazwy”, a opis mówi „Ulica została wytyczona i nazwana pod koniec lat pięćdziesiątych XX w.”; okres nadania jest udokumentowany.",
+     "evidence": "M1: „Ulica została wytyczona i otrzymała nazwę […] pod koniec lat pięćdziesiątych (W 1961)”",
+     "fix": "W nagłówku pokazać okres z osi czasu: PL „Nazwa z lat 1955–1959”, EN “Named 1955–1959”, DE „Benannt 1955–1959“ (zamiast „Data nadania nieustalona”)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zagosciniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za gościńcem” objaśniono jako trakt lub główną drogę, a main road i Hauptstraße są zgodne z tym sensem."
+  },
+  {
+   "ref": "streets:zagrody",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Z M1 zgadzają się osada znana w XVI w., parafia na Skałce, początek XX w. i oficjalne zatwierdzenie w 1912 r. nazwy używanej wcześniej; EN i DE zawierają te same fakty."
+  },
+  {
+   "ref": "streets:zagumnie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za gumnami” wyjaśniono jako miejsce młócenia zboża, a threshing grounds i Dreschplätze odpowiadają polskiemu objaśnieniu."
+  },
+  {
+   "ref": "streets:zagorze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; opis podaje tylko wyrażenie „za górą” (wzniesienie), zgodnie z EN „behind a hill” i DE „hinter einer Anhöhe”."
+  },
+  {
+   "ref": "streets:zagloby",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "W1 potwierdza, że Zagłoba to postać z Trylogii Sienkiewicza; rodzaj „fictional” i stopień name_only są właściwe, a usterką jest tylko składnia zdania w trzech językach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Dopowiedzenie odnosi się do nazwiska, nie do postaci: „od nazwiska Zagłoba, postaci literackiej”, “the surname Zagłoba, a literary character”, „vom Nachnamen Zagłoba, einer literarischen Figur“; nazwisko nie jest postacią.",
+     "evidence": "W1: „(Jan) Onufry Zagłoba herbu Wczele – postać literacka stworzona przez Henryka Sienkiewicza w Trylogii”",
+     "fix": "PL: „Nazwa odnosi się do Zagłoby, postaci literackiej z Trylogii Henryka Sienkiewicza.” EN: “The name refers to Zagłoba, a literary character from Henryk Sienkiewicz’s Trilogy.” DE: „Der Name bezieht sich auf Zagłoba, eine literarische Figur aus der Trilogie von Henryk Sienkiewicz.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN i DE powtarzają ten sam błąd przyłączenia: “the surname Zagłoba, a literary character”, „vom Nachnamen Zagłoba, einer literarischen Figur“.",
+     "evidence": "W1: „postać literacka stworzona przez Henryka Sienkiewicza w Trylogii”",
+     "fix": "Teksty EN i DE jak w ustaleniu dotyczącym etymologii."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zajecza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie pokazuje dowodów, ale w indeksie monografii jest hasło tej ulicy z rozbitym nagłówkiem („Zaj” na końcu hasła Zagrody, dalej „cza, ulica”), z rokiem 1912 i motywacją; EN i DE są wierne obecnemu tekstowi PL.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy i pominięty główny fakt: panel podaje name_only i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, choć monografia ma hasło tej ulicy z wyjaśnieniem nazwy. Hasło nie zostało dopasowane przez uszkodzony nagłówek OCR.",
+     "evidence": "s04c:corrected:1045 (data/curation/patches/S04-C/r03/corrected_source_heading_index.json, s. 202 pliku, nagłówek uszkodzony w OCR: „Zaj” / „cza, ulica”, Dąbie): „Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912). Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające).” Potwierdza to drk_1912.json w wydaniu: drk1912_dxx_zaj_cza, Dąbie, „Od ul. Niepołomskiej (nazwać się mającej) do pól”, geojson_id „zajecza”.",
+     "fix": "knowledge=documented. PL: „Ulica była wcześniej drogą do pól, na których żyły jeszcze wtedy zające; stąd jej nazwa, nadana w 1912 r.” EN: “The street was previously a road to the fields, where hares still lived at the time; hence its name, given in 1912.” DE: „Die Straße war zuvor ein Weg zu den Feldern, auf denen damals noch Hasen lebten; daher ihr Name, der 1912 vergeben wurde.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "„Data nadania nieustalona” i brak dziejów nazwy, choć rok nadania jest znany: 1912.",
+     "evidence": "s04c:corrected:1045: „nazwę otrzymała w r. 1912 (DRK 1912)”",
+     "fix": "Dodać zdarzenie name_assigned, label „Zajęcza”, rok 1912; nagłówek „Nazwa z 1912 r.”"
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Brak źródeł w panelu, choć hasło monografii i wykaz DRK 1912 dotyczą tej ulicy.",
+     "evidence": "s04c:corrected:1045 (data/curation/patches/S04-C/r03/corrected_source_heading_index.json, s. 202 pliku, nagłówek uszkodzony w OCR: „Zaj” / „cza, ulica”, Dąbie): „Ulica, będąca wcześniej drogą do pól, nazwę otrzymała w r. 1912 (DRK 1912). Ówczesne jej peryferyjne położenie wyjaśnia genezę nazwy (na wspomnianych polach żyły jeszcze wtedy zające).” Potwierdza to drk_1912.json w wydaniu: drk1912_dxx_zaj_cza, Dąbie, „Od ul. Niepołomskiej (nazwać się mającej) do pól”, geojson_id „zajecza”.",
+     "fix": "Dodać źródło: E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995 (hasło: Zajęcza, ulica)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zakamycze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza, że Zakamycze to osiedle w południowej części Chełma w Dzielnicy VII, zgodnie z położeniem ulicy; źródło jest wskazane, a EN i DE wierne."
+  },
+  {
+   "ref": "streets:zakarczmie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za karczmą” to samo odczytanie nazwy, a inn i Gasthaus poprawnie oddają „karczmę”."
+  },
+  {
+   "ref": "streets:zakarnie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, uchwałach BIP i indeksie monografii; panel słusznie zostawia pochodzenie nieustalone."
+  },
+  {
+   "ref": "streets:zaklesnie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, uchwałach BIP i indeksie monografii; panel nie domyśla się znaczenia słowa „Zakleśnie”, co jest prawidłowe."
+  },
+  {
+   "ref": "streets:zakliki_z_mydlnik",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Nie ma biogramu Zakliki, a panel wprost mówi, że osoby nie ustalono; wzmianka o Mydlnikach zgadza się z W1, lecz nie ma przy niej źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel podaje „Mydlniki to dziś obszar Krakowa”, co pochodzi z W1, ale nie ma sekcji źródeł.",
+     "evidence": "W1: „Mydlniki – obszar Krakowa wchodzący w skład Dzielnicy VI Bronowice, dawniej wieś służebna”",
+     "fix": "Dodać źródło „Wikipedia: Mydlniki” (tylko dla objaśnienia miejsca, nie patrona)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zakole",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „zakole” objaśniono jako zakręt lub meander rzeki, zgodnie z EN „bend or meander” i DE „Flussbiegung, Mäander”."
+  },
+  {
+   "ref": "streets:zakopianska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik odnosi się do Zakopanego; W1 opisuje tylko przebieg trasy, nie nadanie nazwy, więc stopień name_only jest właściwy, a w indeksie monografii i w uchwałach o nazwach brak pozycji tej ulicy."
+  },
+  {
+   "ref": "streets:zakrzowiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu nadania; ulica leży w Dębnikach przy Zakrzówku, a w haśle Twardowskiego „droga główna Zakrzowiecka” to inna droga, więc słusznie nie użyto jej jako dowodu."
+  },
+  {
+   "ref": "streets:zakret",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu nadania; „zakręt” objaśniono jako łuk drogi, zgodnie z EN „bend or turn in a road” i DE „Kurve, Straßenbiegung”."
+  },
+  {
+   "ref": "streets:zakatek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza bezimienną drogę od ul. Ogrodowej do pól, rok 1912 i ustronne położenie; EN i DE zawierają te same trzy fakty."
+  },
+  {
+   "ref": "streets:zakepie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „kępa” z przyimkiem „za” objaśniona jako wzniesienie lub skupisko drzew, a EN i DE oddają oba znaczenia."
+  },
+  {
+   "ref": "streets:zakladowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; opis nie wskazuje konkretnego zakładu, a „works or enterprise” i „Betrieb” są zgodne ze słowem „zakład”."
+  },
+  {
+   "ref": "streets:zalesie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; opis podaje wyłącznie „las” z przyimkiem „za”, bez dopisywania miejscowości Zalesie; EN i DE zgodne."
+  },
+  {
+   "ref": "streets:zamek_wawel",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Nazwa wprost wskazuje zamek na Wawelu, a W1 opisuje ten sam zamek; nie dodano faktów wymagających źródła, a „Schloss auf dem Wawel” jest poprawne."
+  },
+  {
+   "ref": "streets:zamglona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała CI/1359/10 z 26.05.2010 dotyczy przecznicy ul. Unruga w Dębnikach; rok 2010 i objaśnienie „pokryta mgłą” są zgodne, również w EN i DE."
+  },
+  {
+   "ref": "streets:zamiejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „położona poza miastem” to samo znaczenie przymiotnika, wiernie oddane w EN i DE."
+  },
+  {
+   "ref": "streets:zamknieta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "fail",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie pokazuje dowodów, ale w indeksie monografii między Zamenhofa a Zamkową jest hasło tej podgórskiej ulicy z uciętym nagłówkiem „ta, ulica”, z rokiem 1923 i motywacją; EN i DE są wierne obecnemu tekstowi PL.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "etymology",
+     "problem": "Zły stopień wiedzy i pominięty główny fakt: panel podaje name_only, samo „od przymiotnika «zamknięta»” i „Nie znaleźliśmy dokumentu”, choć monografia wyjaśnia, że ulicę zamykał tor kolejowy. Hasło nie zostało dopasowane przez uszkodzony nagłówek OCR.",
+     "evidence": "s04c:corrected:1049 (data/curation/patches/S04-C/r03/corrected_source_heading_index.json, s. 202 pliku, nagłówek uszkodzony w OCR: „ta, ulica”, Podgórze, między hasłami Zamenhofa i Zamkowa): „Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923). Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta).”",
+     "fix": "knowledge=documented. PL: „Nazwa wynika z usytuowania: ulicę zamykał dawny tor kolejowy prowadzący z Bonarki do Płaszowa. Ulicę wytyczono i nazwano w 1923 r.” EN: “The name reflects the street’s location: it was closed off by the former railway track running from Bonarka to Płaszów. The street was laid out and named in 1923.” DE: „Der Name ergibt sich aus der Lage: Die Straße wurde durch das ehemalige Bahngleis von Bonarka nach Płaszów abgeschlossen. Sie wurde 1923 angelegt und benannt.“"
+    },
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "„Data nadania nieustalona” i brak dziejów nazwy, choć rok wytyczenia i nadania jest znany: 1923.",
+     "evidence": "s04c:corrected:1049: „Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923).”",
+     "fix": "Dodać object_created 1923 i name_assigned 1923, label „Zamknięta”; nagłówek „Nazwa z 1923 r.”"
+    },
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Brak źródeł w panelu, choć hasło monografii dotyczy tej ulicy.",
+     "evidence": "s04c:corrected:1049 (data/curation/patches/S04-C/r03/corrected_source_heading_index.json, s. 202 pliku, nagłówek uszkodzony w OCR: „ta, ulica”, Podgórze, między hasłami Zamenhofa i Zamkowa): „Ulicę wytyczono i nadano jej nazwę w r. 1923 (DRK 1923). Nazwa umotywowana jest usytuowaniem: ulica zamknięta jest dawnym torem kolejowym, prowadzącym z Bonarki do Płaszowa (przesuniętym w okresie powojennym nieco bliżej miasta).”",
+     "fix": "Dodać źródło: E. Supranowicz, Nazwy ulic Krakowa, Kraków 1995 (hasło: Zamknięta, ulica)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zamkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 potwierdza dawną nazwę Pocztowa bez znanej motywacji, przemianowanie w 1912 r. i ostrożne „zapewne” przy zamku; X1 o przecznicy Zamkowej słusznie pominięto, a EN i DE są wierne.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś czasu podaje „XIX w. · Poświadczenie nazwy – Pocztowa”, choć źródło mówi dokładniej o końcu XIX w.; całe stulecie jest zbyt szerokie, a opis tego okresu w ogóle nie podaje.",
+     "evidence": "M1: „Ulica, istniejąca już pod koniec XIX W., nosiła wówczas nazwę ul. Pocztowej”",
+     "fix": "Zdarzenie name_attested „Pocztowa”: zakres 1890–1899, original_label „pod koniec XIX W.”. Pierwsze zdanie PL: „Pod koniec XIX w. ulica nosiła nazwę Pocztowa; motywacja tej nazwy nie jest znana.” EN: “At the end of the 19th century the street was called Pocztowa; the reason for that name is not known.” DE: „Ende des 19. Jahrhunderts hieß die Straße Pocztowa; der Grund für diesen Namen ist nicht überliefert.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zamogile",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Dwa odczytania (kopiec grobowy albo wieś Mogiła) podano otwarcie jako nierozstrzygnięte; opis Mogiły zgadza się z W1, ale panel nie wskazuje tego źródła.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Panel podaje „Mogiła, dawna wieś, obecnie część Krakowa”, co pochodzi z W1, ale nie ma sekcji źródeł.",
+     "evidence": "W1: „Mogiła – dawna wieś, obecnie część miasta Krakowa”",
+     "fix": "Dodać źródło „Wikipedia: Mogiła (Kraków)” (tylko dla objaśnienia miejsca)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zamlynie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; „za młynem” to samo odczytanie nazwy bez wskazywania konkretnego młyna; mill i Mühle poprawne."
+  },
+  {
+   "ref": "streets:zaogrodzie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu nadania; opis podaje tylko „ogród” z przyimkiem „za”, a EN i DE mają ten sam sens."
+  },
+  {
+   "ref": "streets:zaporoska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała LI/395/00 z 17.05.2000 dotyczy przecznicy Komuny Paryskiej; dawny numer dzielnicy VIII nie jest błędem, a przymiotnik poprawnie odniesiono do Zaporoża (Zaporizhzhia, Saporischschja)."
+  },
+  {
+   "ref": "streets:zaporebie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XCI/873/01 z 21.11.2001 potwierdza rok i nazwę, a „poręba” jest objaśniona poprawnie; w opisie zabrakło jednak dawnej nazwy, którą akt wprost podaje.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Pominięto podany w akcie fakt, że nazwę otrzymał końcowy odcinek ul. Kąkolowej; panel pokazuje tylko „Przyjęcie aktu” i „zmienia nazwę”, bez informacji z jakiej.",
+     "evidence": "B1: „Zmienia się, w Dzielnicy XVIII, nazwę końcowego odcinka ul. Kąkolowej […] na nazwę ul. Zaporębie”",
+     "fix": "Dopisać na końcu. PL: „W 2001 r. nadano ją końcowemu odcinkowi ulicy Kąkolowej.” EN: “In 2001 it was given to the final section of Kąkolowa Street.” DE: „2001 erhielt ihn der letzte Abschnitt der Straße Kąkolowa.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zapusta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, uchwałach BIP i indeksie monografii; „zapusta” jest wieloznaczna, więc pozostawienie pochodzenia jako nieustalonego jest właściwe."
+  },
+  {
+   "ref": "streets:zaradna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Uchwała XXVII/448/15 z 21.10.2015 dotyczy przecznicy ul. Braci Polskich w Dzielnicy XVII; objaśnienie PL i EN jest poprawne, a DE źle oddaje „przedsiębiorcza”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE „unternehmerisch, sich zu helfen wissend“: „unternehmerisch“ znaczy „dotyczący przedsiębiorcy, biznesowy”, a nie „zaradny”; druga część jest nienaturalna.",
+     "evidence": "PANEL PL: „przedsiębiorcza, umiejąca sobie radzić”; literal DE: „Findig“",
+     "fix": "DE: „Der Name ist vom Adjektiv „zaradna“ (findig, fähig, sich selbst zu helfen) abgeleitet.“ (PL i EN bez zmian)"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zarosie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów w pakiecie, uchwałach BIP i indeksie monografii; panel słusznie nie wywodzi nazwy ani od rosy, ani od zarośli."
+  },
+  {
+   "ref": "streets:zarudawie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; nazwa czytelnie łączy „za” z nazwą Rudawa, a „beyond” i „jenseits” oddają to samo położenie."
+  },
+  {
+   "ref": "streets:zarzecze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu tej ulicy (uchwała w korpusie BIP dotyczy zniesienia nazwy Osiedle Zarzecze, nie ulicy); „za rzeką” podano bez wskazywania konkretnej rzeki, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:zaskale",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu; opis podaje „skała” z przyimkiem „za”, a rock i Fels są poprawnymi odpowiednikami."
+  },
+  {
+   "ref": "streets:zaszkolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.05.1996 zmienia brzmienie punktu 17 uchwały nr 69 z 11.12.1985, stąd data 1985 na osi jest oparta na cytacie; akt nie mówi wprost o nadaniu, więc ostrożny nagłówek jest dopuszczalny, a „za szkołą” przełożono poprawnie."
+  },
+  {
+   "ref": "streets:zasluzonych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dokumentu nadania; stopień name_only i zbiorowe odniesienie do osób zasłużonych są uczciwe, EN i DE są poprawne, a usterka dotyczy tylko składni zdania polskiego.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Błąd składniowy w PL: „Nazwa odnosi się do grupy osób zasłużonych, utworzona od przymiotnika «zasłużony»” – imiesłów wisi bez orzeczenia.",
+     "evidence": "PANEL PL: „Nazwa odnosi się do grupy osób zasłużonych, utworzona od przymiotnika „zasłużony”.”",
+     "fix": "PL: „Nazwa odnosi się do osób zasłużonych; utworzono ją od przymiotnika „zasłużony”.” (EN i DE bez zmian)"
+    }
+   ]
+  }
+ ]
+}

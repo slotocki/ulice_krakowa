@@ -1,0 +1,495 @@
+{
+ "batch": "D019",
+ "items": [
+  {
+   "ref": "streets:generala_henryka_kamienskiego",
+   "reason": "Hasło M1 tej ulicy wprost wskazuje filozofa Henryka Michała Kamieńskiego, więc usunięto homonym_risk; niejasność tytułu generała zostaje w tekście i we fladze rank_mismatch.",
+   "fixed": {
+    "ref": "streets:generala_henryka_kamienskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Henryk Michał Kamieński",
+       "birth": 1813,
+       "death": 1866,
+       "wiki": null,
+       "role": {
+        "pl": "filozof, teoretyk rewolucji społecznej",
+        "en": "philosopher, theorist of social revolution",
+        "de": "Philosoph, Theoretiker der sozialen Revolution"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "HENRYK MICHAŁ KAMIEŃSKI (1813-1866), filozof, teoretyk rewolucji społecznej, współpracownik Edwarda Dembowskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "HENRYK MICHAŁ KAMIEŃSKI (1813-1866), filozof, teoretyk rewolucji społecznej, współpracownik Edwarda Dembowskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono po wojnie jako przedłużenie ul. M. Konopnickiej i początkowo nosiła tę samą nazwę; dalszy odcinek, na Woli Duchackiej, nazywał się do 1955 r. ul. Szeroka. W 1955 r. nadano nazwę odnoszącą się do Henryka Michała Kamieńskiego (1813–1866), filozofa i teoretyka rewolucji społecznej. W 1994 r. skorygowano urzędową pisownię z „Kamińskiego” na „Henryka Kamieńskiego”. Nie ustalono, kiedy i dlaczego do nazwy dodano tytuł generała.",
+      "en": "The street was laid out after the war as an extension of ulica M. Konopnickiej and at first bore the same name; its further section, in Wola Duchacka, was called ul. Szeroka until 1955. In 1955 it was given a name referring to Henryk Michał Kamieński (1813–1866), a philosopher and theorist of social revolution. In 1994 the official spelling was corrected from “Kamińskiego” to “Henryka Kamieńskiego”. It has not been established when and why the title of general was added to the name.",
+      "de": "Die Straße wurde nach dem Krieg als Verlängerung der ulica M. Konopnickiej angelegt und trug zunächst denselben Namen; ihr weiterer Abschnitt in Wola Duchacka hieß bis 1955 ul. Szeroka. 1955 erhielt sie einen Namen, der sich auf Henryk Michał Kamieński (1813–1866) bezieht, einen Philosophen und Theoretiker der sozialen Revolution. 1994 wurde die amtliche Schreibweise von „Kamińskiego“ in „Henryka Kamieńskiego“ berichtigt. Es ist nicht geklärt, wann und warum dem Namen der Generalstitel hinzugefügt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wytyczona została już w latach powojennych jako przedłużenie ul. M. Konopnickiej i dlatego początkowo nosiła też jej nazwę. Obecną nazwę otrzymała w r. 1955 (W 1956)."
+      },
+      {
+       "id": "M1",
+       "quote": "Dalsza część ulicy, znajdująca się na terenie Woli Duchackiej, nosiła do r. 1955 nazwę ul. Szerokiej."
+      },
+      {
+       "id": "M1",
+       "quote": "HENRYK MICHAŁ KAMIEŃSKI (1813-1866), filozof, teoretyk rewolucji społecznej, współpracownik Edwarda Dembowskiego."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 8. „ul. Kamińskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Henryka Kamieńskiego”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "ulica Henryka Kamieńskiego",
+      "precision": "year",
+      "start": 1955,
+      "end": null,
+      "original_label": "w r. 1955 (W 1956)",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została już w latach powojennych jako przedłużenie ul. M. Konopnickiej i dlatego początkowo nosiła też jej nazwę. Obecną nazwę otrzymała w r. 1955 (W 1956)."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Henryka Kamieńskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 8. „ul. Kamińskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Henryka Kamieńskiego”"
+      }
+     }
+    ],
+    "flags": [
+     "rank_mismatch"
+    ],
+    "note": "M1 wskazuje jako patrona filozofa Henryka Michała Kamieńskiego, a uchwała z 1994 r. podaje nazwę bez tytułu; „Generała” występuje tylko w dzisiejszej nazwie z mapy. W1 dotyczy innej osoby, generała Henryka Ignacego Kamieńskiego (1777–1831), i nie dowodzi patronatu."
+   }
+  },
+  {
+   "ref": "streets:generala_ignacego_pradzynskiego",
+   "reason": "Poprawiono zapis dekady w EN i ujednolicono go w DE. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1937.",
+   "fixed": {
+    "ref": "streets:generala_ignacego_pradzynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ignacy Pantaleon Prądzyński",
+       "birth": 1792,
+       "death": 1850,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał dywizji Wojska Polskiego, szef sztabu i wódz naczelny powstania listopadowego, teoretyk wojskowości",
+        "en": "major general of the Polish Army, chief of staff and commander-in-chief of the November Uprising, military theorist",
+        "de": "Generalmajor der polnischen Armee, Stabschef und Oberbefehlshaber des Novemberaufstands, Militärtheoretiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "IGNACY PANTALEON PRĄDzyŃSKI (1792-1850), uczestnik kampanii napoleońskiej, wybitny strateg i inżynier wojskowy."
+        },
+        {
+         "id": "W1",
+         "quote": "Ignacy Pantaleon Prądzyński herbu Grzymała (ur. 20 lipca 1792 w Sannikach, zm. 4 sierpnia 1850 na wyspie Helgoland) – generał dywizji Wojska Polskiego (Kongresowego), szef sztabu, następnie wódz naczelny powstania listopadowego, teoretyk wojskowości"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "IGNACY PANTALEON PRĄDzyŃSKI (1792-1850), uczestnik kampanii napoleońskiej, wybitny strateg i inżynier wojskowy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Ignacego Pantaleona Prądzyńskiego (1792–1850), wojskowego, stratega i inżyniera, szefa sztabu i wodza naczelnego powstania listopadowego. Ulicę wytyczono w latach trzydziestych XX w., a nazwę otrzymała w 1937 r.",
+      "en": "The name refers to Ignacy Pantaleon Prądzyński (1792–1850), a military officer, strategist and engineer, chief of staff and commander-in-chief of the November Uprising. The street was laid out in the 1930s and received its name in 1937.",
+      "de": "Der Name bezieht sich auf Ignacy Pantaleon Prądzyński (1792–1850), einen Offizier, Strategen und Ingenieur, Stabschef und Oberbefehlshaber des Novemberaufstands. Die Straße wurde in den 1930er-Jahren angelegt und erhielt 1937 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "IGNACY PANTALEON PRĄDzyŃSKI (1792-1850), uczestnik kampanii napoleońskiej, wybitny strateg i inżynier wojskowy."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica,. wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "Po wybuchu powstania listopadowego szef sztabu i wódz naczelny."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Ignacego Prądzyńskiego",
+      "precision": "range",
+      "start": 1930,
+      "end": 1937,
+      "original_label": "wytyczona w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica,. wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Ignacego Prądzyńskiego",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1937 (DRK 1937)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica,. wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     }
+    ],
+    "flags": [
+     "district_unverified"
+    ],
+    "note": "Monografia podaje dzielnicę „Warszawskie”; nie potwierdzono jej zgodności z III Prądnik Czerwony, przyjęto zgodność nazwy i patrona."
+   }
+  },
+  {
+   "ref": "streets:generala_jana_karcza",
+   "reason": "Do opisu dodano zastrzeżenie o rozbieżności stopnia między uchwałą („Generała”) a biogramem (pułkownik dyplomowany).",
+   "fixed": {
+    "ref": "streets:generala_jana_karcza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Karcz",
+       "birth": 1892,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik dyplomowany kawalerii Wojska Polskiego",
+        "en": "cavalry colonel of the Polish Army with a staff college diploma",
+        "de": "Oberst der Kavallerie der polnischen Armee mit Generalstabsdiplom"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Karcz (ur. 16 października 1892 w Modlnicy, zm. 25 stycznia 1943 w KL Auschwitz) – pułkownik dyplomowany kawalerii Wojska Polskiego, kawaler Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1254/06 z dnia 2006-10-11, § 1: 2. Zmienia się, w Dzielnicy VIII, nazwę odcinka ul. Józefa Unruga - od ul. Kozienickiej do ul. Batalionów Chłopskich na nazwę ul. Generała Jana Karcza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Jana Karcza (1892–1943), pułkownika dyplomowanego kawalerii Wojska Polskiego, zmarłego w KL Auschwitz. W 2006 r. nazwę odcinka ul. Józefa Unruga, od ul. Kozienickiej do ul. Batalionów Chłopskich, zmieniono na ulicę Generała Jana Karcza. Uchwała tytułuje Karcza generałem; nie ustalono, skąd wynika ta różnica.",
+      "en": "The name refers to Jan Karcz (1892–1943), a cavalry colonel of the Polish Army with a staff college diploma, who died in KL Auschwitz. In 2006 the section of ulica Józefa Unruga from ulica Kozienicka to ulica Batalionów Chłopskich was renamed ul. Generała Jana Karcza. The resolution styles Karcz a general; the reason for this difference has not been established.",
+      "de": "Der Name bezieht sich auf Jan Karcz (1892–1943), einen Oberst der Kavallerie der polnischen Armee mit Generalstabsdiplom, der im KL Auschwitz starb. 2006 wurde der Abschnitt der ulica Józefa Unruga von der ulica Kozienicka bis zur ulica Batalionów Chłopskich in ul. Generała Jana Karcza umbenannt. Der Beschluss bezeichnet Karcz als General; der Grund für diesen Unterschied ist nicht geklärt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1254/06 z dnia 2006-10-11, § 1: 2. Zmienia się, w Dzielnicy VIII, nazwę odcinka ul. Józefa Unruga - od ul. Kozienickiej do ul. Batalionów Chłopskich na nazwę ul. Generała Jana Karcza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Generała Jana Karcza",
+      "precision": "day",
+      "start": "2006-10-11",
+      "end": null,
+      "original_label": "2006-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1254/06 z dnia 2006-10-11, § 1: 2. Zmienia się, w Dzielnicy VIII, nazwę odcinka ul. Józefa Unruga - od ul. Kozienickiej do ul. Batalionów Chłopskich na nazwę ul. Generała Jana Karcza"
+      }
+     }
+    ],
+    "flags": [
+     "rank_mismatch"
+    ],
+    "note": "Uchwała nazywa patrona „Generałem”, a biogram W podaje stopień pułkownika; przyjęto identyfikację po imieniu i nazwisku."
+   }
+  },
+  {
+   "ref": "streets:generala_jozefa_chlopickiego",
+   "reason": "Fakty zgodne z M1; poprawiono kalkę w zapisie dekady w EN i ujednolicono DE. Jednolity zapis: 1925–1929 → 1920–1929. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1928.",
+   "fixed": {
+    "ref": "streets:generala_jozefa_chlopickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Chłopicki",
+       "birth": 1771,
+       "death": 1854,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał, dyktator powstania listopadowego",
+        "en": "general, dictator of the November Uprising",
+        "de": "General, Diktator des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF CHŁOPICKI (1771-1854), generał, uczestnik kampanii napoleonskiej, dyktator powstania listopadowego."
+        },
+        {
+         "id": "W1",
+         "quote": "Józef Grzegorz Chłopicki herbu Nieczuja (ur. 14 marca 1771 w Kapustynie, zm. 30 września 1854 w Krakowie) – generał dywizji Wojska Polskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JÓZEF CHŁOPICKI (1771-1854), generał, uczestnik kampanii napoleonskiej, dyktator powstania listopadowego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do generała Józefa Chłopickiego (1771–1854), dyktatora powstania listopadowego, który po jego upadku spędził resztę życia w Krakowie. Ulicę wytyczono pod koniec lat dwudziestych XX w., a nazwę otrzymała w 1928 r.",
+      "en": "The name refers to General Józef Chłopicki (1771–1854), dictator of the November Uprising, who spent the rest of his life in Kraków after its collapse. The street was laid out in the late 1920s and received its name in 1928.",
+      "de": "Der Name bezieht sich auf General Józef Chłopicki (1771–1854), den Diktator des Novemberaufstands, der nach dessen Niederschlagung den Rest seines Lebens in Krakau verbrachte. Die Straße wurde Ende der 1920er-Jahre angelegt und erhielt 1928 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JÓZEF CHŁOPICKI (1771-1854), generał, uczestnik kampanii napoleonskiej, dyktator powstania listopadowego."
+      },
+      {
+       "id": "M1",
+       "quote": "Po jego upadku wyemigrował do Krakowa, gdzie spędził resztę życia."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Józefa Chłopickiego",
+      "precision": "range",
+      "start": 1920,
+      "end": 1928,
+      "original_label": "wytyczona pod koniec lat dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Józefa Chłopickiego",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1928 (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat dwudziestych XX w., nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:generala_boleslawa_roi",
+   "reason": "Bez rodzajnika „Unabhängigkeitsaktivisten” czyta się jako inny przypadek lub liczbę mnogą.",
+   "fixed": {
+    "ref": "streets:generala_boleslawa_roi",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław Roja",
+       "birth": 1876,
+       "death": 1940,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał dywizji Wojska Polskiego, działacz niepodległościowy",
+        "en": "major general of the Polish Army, independence activist",
+        "de": "Generalmajor der polnischen Armee, Unabhängigkeitsaktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław Wincenty Roja (ur. 4 kwietnia 1876 w Bryńcach Zagórnych, zm. 27 maja 1940 w Sachsenhausen) – generał dywizji Wojska Polskiego, poseł na Sejm RP II kadencji, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 1/ ul. Ceramiczną - na ul. Gen. Bolesława Roi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Bolesława Roi (1876–1940), generała dywizji Wojska Polskiego i działacza niepodległościowego. W 1991 r. w ramach przywracania historycznych nazw ulicę Ceramiczną przemianowano na ulicę Generała Bolesława Roi.",
+      "en": "The name refers to Bolesław Roja (1876–1940), major general of the Polish Army and independence activist. In 1991, as part of restoring historical names, ul. Ceramiczna was renamed ul. Generała Bolesława Roi.",
+      "de": "Der Name bezieht sich auf Bolesław Roja (1876–1940), einen Generalmajor der polnischen Armee und Unabhängigkeitsaktivisten. 1991 wurde die ul. Ceramiczna im Zuge der Wiederherstellung historischer Namen in ul. Generała Bolesława Roi umbenannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 1/ ul. Ceramiczną - na ul. Gen. Bolesława Roi"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Generała Bolesława Roi",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 1/ ul. Ceramiczną - na ul. Gen. Bolesława Roi"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:generala_franciszka_paszkowskiego",
+   "reason": "„Bisher” odnosi się do chwili obecnej, a zdanie mówi o 1997 r.",
+   "fixed": {
+    "ref": "streets:generala_franciszka_paszkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Paszkowski",
+       "birth": 1778,
+       "death": 1856,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał brygady Armii Księstwa Warszawskiego",
+        "en": "brigadier general of the Army of the Duchy of Warsaw",
+        "de": "Brigadegeneral der Armee des Herzogtums Warschau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Franciszek Maksymilian Paszkowski (ur. 12 października 1778 w Brodach na Podolu, zm. 10 marca 1856 w Krakowie) – generał brygady Armii Księstwa Warszawskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "Uczestnik kompanii legionów w latach 1797–1801, wojen napoleońskich w latach 1804–1813 oraz powstania listopadowego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Generała Franciszka Paszkowskiego /wg Pesel ul. Generała Paszkowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Franciszka Paszkowskiego (1778–1856), generała brygady Armii Księstwa Warszawskiego, uczestnika wojen napoleońskich. Nazwę nadano w 1997 r. dotąd bezimiennej przecznicy ul. Kaczorówka.",
+      "en": "The name refers to Franciszek Paszkowski (1778–1856), brigadier general of the Army of the Duchy of Warsaw and participant in the Napoleonic wars. The name was given in 1997 to a previously unnamed cross street of ulica Kaczorówka.",
+      "de": "Der Name bezieht sich auf Franciszek Paszkowski (1778–1856), einen Brigadegeneral der Armee des Herzogtums Warschau und Teilnehmer der napoleonischen Kriege. Der Name wurde 1997 einer bis dahin namenlosen Querstraße der ulica Kaczorówka verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Generała Franciszka Paszkowskiego /wg Pesel ul. Generała Paszkowskiego/ - położonej w Dzielnicy IV, przecznicy z ul. Kaczorówka"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "ulica Generała Franciszka Paszkowskiego",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Generała Franciszka Paszkowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Ranga „Generała” w uchwale jednoznacznie wskazuje generała Franciszka Paszkowskiego; pozostali dwaj w W2 to posłowie, nie wojskowi."
+   }
+  }
+ ]
+}

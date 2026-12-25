@@ -1,0 +1,776 @@
+{
+ "batch": "D078",
+ "items": [
+  {
+   "ref": "streets:wandejska",
+   "decision": "accepted",
+   "reason": "Akt z 1997 r. dotyczy tej ulicy w Dzielnicy VIII, a odniesienie do Wandei wynika z samego brzmienia nazwy."
+  },
+  {
+   "ref": "streets:waniliowa",
+   "decision": "accepted",
+   "reason": "Akt z 2024-09-25 nadaje nazwę tej drodze w Dzielnicy IV, a pochodzenie od wanilii prawidłowo oznaczono jako name_only."
+  },
+  {
+   "ref": "streets:wapienna",
+   "decision": "accepted",
+   "reason": "Hasło M dotyczy tej ulicy na Podgórzu; etymologia, zakres lat dwudziestych i tłumaczenia są zgodne z cytatem."
+  },
+  {
+   "ref": "streets:warmijska",
+   "decision": "corrected",
+   "reason": "DE zmieniało sens datowania („Um die Wende zum 20. Jh.” zamiast „na początku XX w.”) i miało błędną składnię o zmianie nazwy, a literal DE nie używał niemieckiej nazwy Warmii (Ermland).",
+   "fixed": {
+    "ref": "streets:warmijska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obie nazwy mają charakter konwencjonalny, pochodzą od nazwy miejscowej Gniezno i nazwy dzielnicy Polski Warmii"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Na początku XX w. ulica miała nieoficjalną nazwę ul. Ludwika Lazara, radnego miejskiego i właściciela okolicznych terenów. W 1912 r. nadano jej nazwę Gnieźnieńska, a w 1951 r. zmieniono ją na obecną. Obie nazwy mają charakter konwencjonalny: pochodzą od miejscowości Gniezno i od Warmii.",
+      "en": "At the beginning of the 20th century the street had an unofficial name, ul. Ludwika Lazara, after a city councillor and owner of the surrounding land. In 1912 it was given the name Gnieźnieńska, and in 1951 it was changed to its present name. Both names are conventional: they come from the town of Gniezno and from Warmia.",
+      "de": "Zu Beginn des 20. Jh. trug die Straße den inoffiziellen Namen ul. Ludwika Lazara, nach einem Stadtrat und Eigentümer der umliegenden Grundstücke. 1912 erhielt sie den Namen Gnieźnieńska, der 1951 in den heutigen Namen geändert wurde. Beide Namen sind konventionell: Sie leiten sich vom Ort Gniezno (Gnesen) und vom Ermland (Warmia) ab."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, istniejąca już na początku XX w., nosiła wtedy nieoficjalną nazwę ul. Ludwika Lazara"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 ulica otrzymała nazwę ul. Gnieźnieńskiej (DRK 1912), w r 1951 zmienioną na obecną"
+      },
+      {
+       "id": "M1",
+       "quote": "Obie nazwy mają charakter konwencjonalny, pochodzą od nazwy miejscowej Gniezno i nazwy dzielnicy Polski Warmii"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Warmia",
+     "de": "Ermland"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Gnieźnieńska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 ulica otrzymała nazwę ul. Gnieźnieńskiej",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 ulica otrzymała nazwę ul. Gnieźnieńskiej (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Warmijska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "w r 1951 zmienioną na obecną",
+      "ev": {
+       "id": "M1",
+       "quote": "w r 1951 zmienioną na obecną"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:warowna",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia z 1960 r. nie zawierał nazwy ulicy, DE „verteidigend” błędnie oddawało „obronny”, a notatka twierdziła o treści zmiany z 1996 r. więcej, niż wynika z aktu.",
+   "fixed": {
+    "ref": "streets:warowna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „warowny” (obronny, umocniony).",
+      "en": "The name is derived from the Polish adjective “warowny” (fortified, defensive).",
+      "de": "Der Name ist vom polnischen Adjektiv „warowny“ (befestigt, wehrhaft) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Fortified",
+     "de": "Befestigt"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Warowna",
+      "precision": "day",
+      "start": "1960-09-28",
+      "end": null,
+      "original_label": "z dnia 28 września 1960 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "uchwały Nr 99 Rady Narodowej w m. Krakowie z dnia 28 września 1960 r. w sprawie nadania nazw ulicom i osiedlom w m. Krakowie /Dziennik Urzędowy Rady Narodowej w m. Krakowie z dnia 30 września 1960 r. Nr 20 poz. 132/ punkt 49 otrzymuje brzmienie: \"49/ ul. Warowna"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Warowna",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 5: W ramach porządkowania nazewnictwa ulic i numeracji budynków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 1996 r. nadaje nowe brzmienie punktowi 49 uchwały nazewniczej z 1960 r.; nie jest pierwszym nadaniem nazwy."
+   }
+  },
+  {
+   "ref": "streets:warszawska",
+   "decision": "corrected",
+   "reason": "Opis nie mówił wprost, że nazwa kierunkowa odnosi się do Warszawy, i pomijał najważniejszy fakt: ulica to dawny przedlokacyjny szlak handlowy ku północy; dodano też datowane poświadczenia dawnych nazw.",
+   "fixed": {
+    "ref": "streets:warszawska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "O tym, że była to rzeczywiście nazwa kierunkowa, świadczą często używane określenia jej przedłużenia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa kierunkowa, odnosząca się do Warszawy: przedłużenie ulicy, dzisiejszą al. 29 Listopada, często określano jako Trakt Warszawski. Ulica jest dawnym, przedlokacyjnym szlakiem handlowym, prowadzącym z rejonu Rynku w kierunku Polski północnej. Wcześniej nazywano ją Ku Promnikowi lub Na Szlaku, a w XVIII w. Szlak; obecna nazwa pojawiła się w XIX w.",
+      "en": "The name is directional and refers to Warsaw: the extension of the street, today’s al. 29 Listopada, was often called Trakt Warszawski (the Warsaw road). The street is an old trade route, older than the town’s charter, leading from the area of the Main Square towards northern Poland. Earlier it was called Ku Promnikowi or Na Szlaku, and in the 18th century Szlak; the present name appeared in the 19th century.",
+      "de": "Der Name gibt die Richtung an und bezieht sich auf Warschau: Die Verlängerung der Straße, die heutige al. 29 Listopada, wurde oft Trakt Warszawski (Warschauer Trakt) genannt. Die Straße ist ein alter Handelsweg aus der Zeit vor der Stadtrechtsverleihung, der aus der Gegend des Hauptmarkts nach Nordpolen führte. Früher hieß sie Ku Promnikowi oder Na Szlaku, im 18. Jh. Szlak; der heutige Name kam im 19. Jh. auf."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "O tym, że była to rzeczywiście nazwa kierunkowa, świadczą często używane określenia jej przedłużenia (dzisiejszej al. 29 Listopada): Trakt Warszawski (P 1836)"
+      },
+      {
+       "id": "M1",
+       "quote": "W XVI i XVIII w. drogę tę nazywano ulicą Ku Promnikowi (1564 LKról 28, 1690 Tomk 191) lub ulicą Na Szlaku"
+      },
+      {
+       "id": "M1",
+       "quote": "szlak handlowy, prowadzący z rejonu Rynku poprzez osadę przy XII-wiecznym kościele św. Floriana i Prądnik Czerwony w kierunku Polski północnej"
+      },
+      {
+       "id": "M1",
+       "quote": "w XVIII w. ulicą Szlak (P 1744, P 1785). W XIX w. przybiera już dzisiejszą nazwę ul. Warszawskiej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Warsaw",
+     "de": "Warschau"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Ku Promnikowi",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "1564",
+      "ev": {
+       "id": "M1",
+       "quote": "drogę tę nazywano ulicą Ku Promnikowi (1564 LKról 28, 1690 Tomk 191)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Na Szlaku",
+      "precision": "year",
+      "start": 1574,
+      "end": null,
+      "original_label": "1574",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą Na Szlaku (In platea vulgo na Szlaku dlcta 1574 DKlep 103)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szlak",
+      "precision": "century",
+      "start": 1701,
+      "end": 1800,
+      "original_label": "w XVIII w. ulicą Szlak",
+      "ev": {
+       "id": "M1",
+       "quote": "w XVIII w. ulicą Szlak (P 1744, P 1785)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Warszawska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "W XIX w. przybiera już dzisiejszą nazwę ul. Warszawskiej",
+      "ev": {
+       "id": "M1",
+       "quote": "W XIX w. przybiera już dzisiejszą nazwę ul. Warszawskiej (W 1807, OK 54)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:walowa",
+   "decision": "corrected",
+   "reason": "Zdarzenie z lat dwudziestych dotyczyło nazwy pobliskiej ul. Lipowej, a nie tej ulicy; rok 1961 podano jako ścisłą datę wytyczenia, choć źródło mówi o początku lat sześćdziesiątych; brakowało nadania nazwy.",
+   "fixed": {
+    "ref": "streets:walowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem linii kolejowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono na początku lat sześćdziesiątych XX w. Nadana jej nazwa była wcześniej, w latach dwudziestych XX w., nieoficjalną nazwą pobliskiej ul. Lipowej i miała związek z sąsiedztwem linii kolejowej, a dokładniej wału kolejowego.",
+      "en": "The street was laid out at the beginning of the sixties of the 20th century. The name it was given had earlier, in the twenties of the 20th century, been an unofficial name of the nearby ul. Lipowa and was connected with the neighbouring railway line, more precisely the railway embankment (wał).",
+      "de": "Die Straße wurde Anfang der sechziger Jahre des 20. Jh. angelegt. Der ihr verliehene Name war zuvor, in den zwanziger Jahren des 20. Jh., ein inoffizieller Name der nahen ul. Lipowa und hing mit der benachbarten Bahnlinie zusammen, genauer mit dem Bahndamm (wał)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa była wcześniej, w latach dwudziestych, nieoficjalną nazwą pobliskiej ul. Lipowej i miała związek z sąsiedztwem linii kolejowej"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica od wału kolejowego do ul. Płaszowskiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Embankment",
+     "de": "Damm"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wałowa",
+      "precision": "circa",
+      "start": 1961,
+      "end": null,
+      "original_label": "na początku lat sześćdziesiątych XX w. (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wałowa",
+      "precision": "circa",
+      "start": 1961,
+      "end": null,
+      "original_label": "na początku lat sześćdziesiątych XX w. (W 1961)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona na początku lat sześćdziesiątych XX w. (W 1961). Nadana jej nazwa była wcześniej, w latach dwudziestych, nieoficjalną nazwą pobliskiej ul. Lipowej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Poświadczenie nazwy z lat dwudziestych XX w. dotyczy pobliskiej ul. Lipowej, dlatego nie jest zdarzeniem tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:wczasowa",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. dotyczy tej ulicy w Dzielnicy X, a pochodzenie od słowa „wczasy” wynika z samej nazwy bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:wenecja",
+   "decision": "corrected",
+   "reason": "Pominięto wyjaśnienie, że dworek nazwano Wenecją z powodu bagnistego położenia, a EN „above” i DE „über” błędnie oddawały „nad Rudawą”.",
+   "fixed": {
+    "ref": "streets:wenecja",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wenecja, od której pochodziła nazwa ulicy, był to dworek, położony w bagnistym miejscu nad zasklepioną później Rudawą"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od dworku Wenecja, który swoją nazwę zawdzięczał położeniu w bagnistym miejscu nad Rudawą, później zasklepioną. W XVIII w. dworek należał do jezuitów. Ulicę wytyczono i nazwano pod koniec XIX w. na dawnym korycie Młynówki; przedłużenie do ul. Krupniczej powstało około 1926 r.",
+      "en": "The name comes from a manor house called Wenecja (Venice), which owed its name to its marshy location on the Rudawa river, later covered over. In the 18th century the manor belonged to the Jesuits. The street was laid out and named at the end of the 19th century on the former bed of the Młynówka; its extension to ul. Krupnicza was built around 1926.",
+      "de": "Der Name geht auf ein Gutshaus namens Wenecja (Venedig) zurück, das seinen Namen der sumpfigen Lage an der später überwölbten Rudawa verdankte. Im 18. Jh. gehörte es den Jesuiten. Die Straße wurde Ende des 19. Jh. auf dem ehemaligen Bett der Młynówka angelegt und benannt; die Verlängerung bis zur ul. Krupnicza entstand um 1926."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Wenecja, od której pochodziła nazwa ulicy, był to dworek, położony w bagnistym miejscu nad zasklepioną później Rudawą (stąd jego nazwa)"
+      },
+      {
+       "id": "M1",
+       "quote": "w XVIII w. (1709) własność jezuitów"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę pod koniec XIX w. (DRK 1892)"
+      },
+      {
+       "id": "M1",
+       "quote": "zlokalizowano ją na dawnym korycie Młynówki przed Wenecyą"
+      },
+      {
+       "id": "M1",
+       "quote": "przedłużenie do ul. Krupniczej powstało około r. 1926"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Venice",
+     "de": "Venedig"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wenecja",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę pod koniec XIX w. (DRK 1892)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wenecja",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę pod koniec XIX w. (DRK 1892)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Wenecja",
+      "precision": "circa",
+      "start": 1926,
+      "end": null,
+      "original_label": "około r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "przedłużenie do ul. Krupniczej powstało około r. 1926"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia wspomina też inne miejsce Wenecja (Górne Młyny); nie dotyczy ulicy."
+   }
+  },
+  {
+   "ref": "streets:westerplatte",
+   "decision": "corrected",
+   "reason": "Urzędowe nadanie nazwy J. Stalina w 1948 r. oznaczono jako poświadczenie, drugą połowę XIX w. zapisano jako 1850–1899, nazwę z 1956 r. jako nadanie zamiast zmiany, a pominięto nazwy z pierwszej połowy XIX w.",
+   "fixed": {
+    "ref": "streets:westerplatte",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (używana od 1956 r.) ma charakter pamiątkowy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Obecna nazwa, używana od 1956 r., upamiętnia bohaterską obronę Westerplatte w pierwszych dniach II wojny światowej. W pierwszej połowie XIX w. ulica nosiła nazwę Wałowa lub Podwale, a w drugiej połowie XIX w. nazwano ją Kolejową, od sąsiedztwa dworca i linii kolejowej. W 1912 r. przemianowano ją na ul. Andrzeja Potockiego, a w latach 1948–1956 nosiła urzędową nazwę ul. J. Stalina.",
+      "en": "The present name, in use since 1956, commemorates the heroic defence of Westerplatte in the first days of the Second World War. In the first half of the 19th century the street was called Wałowa or Podwale, and in the second half of the 19th century it was named Kolejowa (Railway), after the nearby station and railway line. In 1912 it was renamed ul. Andrzeja Potockiego, and from 1948 to 1956 it bore the official name ul. J. Stalina.",
+      "de": "Der heutige Name, seit 1956 in Gebrauch, erinnert an die heldenhafte Verteidigung der Westerplatte in den ersten Tagen des Zweiten Weltkriegs. In der ersten Hälfte des 19. Jh. hieß die Straße Wałowa oder Podwale, in der zweiten Hälfte des 19. Jh. wurde sie nach dem nahen Bahnhof und der Bahnlinie Kolejowa (Eisenbahnstraße) genannt. 1912 wurde sie in ul. Andrzeja Potockiego umbenannt, von 1948 bis 1956 trug sie den amtlichen Namen ul. J. Stalina."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna (używana od 1956 r.) ma charakter pamiątkowy (upamiętnia bohaterską obronę Westerplatte w pierwszych dniach II wojny swiatowej)"
+      },
+      {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w. ul. Wałowej (In Wallgasse am Schweinesmarkt W 1807) lub Podwale (W 1880)"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. nazwano ją ul. Kolejową (P 1878, W 1880)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono nazwę ulicy na ul. Andrzeja Potockiego"
+      },
+      {
+       "id": "M1",
+       "quote": "w l. 1948-1956, czyli w czasach tzw. kultu jednostki, nosiła ona nadaną jej urzędowo nazwę ul. J. Stalina"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wałowa",
+      "precision": "range",
+      "start": 1801,
+      "end": 1850,
+      "original_label": "w pierwszej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w. ul. Wałowej (In Wallgasse am Schweinesmarkt W 1807) lub Podwale (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podwale",
+      "precision": "range",
+      "start": 1801,
+      "end": 1850,
+      "original_label": "w pierwszej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w. ul. Wałowej (In Wallgasse am Schweinesmarkt W 1807) lub Podwale (W 1880)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kolejowa",
+      "precision": "range",
+      "start": 1851,
+      "end": 1900,
+      "original_label": "W drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. nazwano ją ul. Kolejową (P 1878, W 1880)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Andrzeja Potockiego",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 zmieniono nazwę ulicy na ul. Andrzeja Potockiego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono nazwę ulicy na ul. Andrzeja Potockiego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "J. Stalina",
+      "precision": "year",
+      "start": 1948,
+      "end": null,
+      "original_label": "w l. 1948-1956",
+      "ev": {
+       "id": "M1",
+       "quote": "w l. 1948-1956, czyli w czasach tzw. kultu jednostki, nosiła ona nadaną jej urzędowo nazwę ul. J. Stalina"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Westerplatte",
+      "precision": "year",
+      "start": 1956,
+      "end": null,
+      "original_label": "używana od 1956 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa obecna (używana od 1956 r.) ma charakter pamiątkowy"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Potocki i Stalin dotyczą dawnych nazw, nie obecnej."
+   }
+  },
+  {
+   "ref": "streets:widok",
+   "decision": "corrected",
+   "reason": "EN i DE pomijały, że nazwę nadano w 1965 r. wraz z wytyczeniem ulicy, a EN „its name was justified by its location” zniekształcało sens motywacji nazwy.",
+   "fixed": {
+    "ref": "streets:widok",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nadano jej nazwę, uzasadnioną położeniem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w 1965 r. w miejscu dawnej drogi wojskowej i nadano jej nazwę uzasadnioną położeniem.",
+      "en": "The street was laid out in 1965 on the site of a former military road and given a name motivated by its location.",
+      "de": "Die Straße wurde 1965 an der Stelle einer früheren Militärstraße angelegt und erhielt einen durch ihre Lage begründeten Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1965 w miejscu dawnej drogi wojskowej (obwodnicy, powstałej w l. 1880- -1890) wytyczono ulicę i nadano jej nazwę, uzasadnioną położeniem."
+      }
+     ]
+    },
+    "literal": {
+     "en": "View",
+     "de": "Aussicht"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Widok",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 w miejscu dawnej drogi wojskowej (obwodnicy, powstałej w l. 1880- -1890) wytyczono ulicę i nadano jej nazwę, uzasadnioną położeniem."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Widok",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "W r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1965 w miejscu dawnej drogi wojskowej (obwodnicy, powstałej w l. 1880- -1890) wytyczono ulicę i nadano jej nazwę, uzasadnioną położeniem."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wiedenska",
+   "decision": "corrected",
+   "reason": "Opis pomijał udokumentowaną w akcie dawną nazwę i rok zmiany, a ta sama uchwała była zapisana jako dwa zdarzenia z tą samą datą.",
+   "fixed": {
+    "ref": "streets:wiedenska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Wiednia; w 1991 r. zastąpiła nazwę ul. Kongresu Zjednoczeniowego.",
+      "en": "The name is derived from Vienna; in 1991 it replaced the name ul. Kongresu Zjednoczeniowego.",
+      "de": "Der Name ist von Wien abgeleitet; 1991 ersetzte er den Namen ul. Kongresu Zjednoczeniowego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "49/ ul. Kongresu Zjednoczeniowego - na ul. Wiedeńska"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Vienna",
+     "de": "Wien"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wiedeńska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 49/ ul. Kongresu Zjednoczeniowego - na ul. Wiedeńska"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana z ul. Kongresu Zjednoczeniowego."
+   }
+  },
+  {
+   "ref": "streets:wielicka",
+   "decision": "corrected",
+   "reason": "Opis urywał przebieg szlaku solnego na Bochni, pomijając jego cel (Węgry), i sprzecznie łączył „pod koniec XIX w.” z „w 1900 r.”, podczas gdy źródło mówi o pojawieniu się nazwy pod sam koniec XIX w.",
+   "fixed": {
+    "ref": "streets:wielicka",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "obejmowano nią coraz dalsze odcinki drogi do Wieliczki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Wieliczki. Ulica odpowiada w przybliżeniu trasie dawnego gościńca, którym prowadził szlak solny z Krakowa przez Wieliczkę i Bochnię na Węgry. Nazwa pojawiła się pod sam koniec XIX w.; w miarę rozszerzania się granic Krakowa obejmowano nią coraz dalsze odcinki drogi do Wieliczki.",
+      "en": "The name comes from Wieliczka. The street roughly follows the old high road along which the salt route ran from Kraków through Wieliczka and Bochnia to Hungary. The name appeared at the very end of the 19th century; as Kraków’s boundaries expanded, it was extended to ever more distant sections of the road to Wieliczka.",
+      "de": "Der Name leitet sich von Wieliczka ab. Die Straße entspricht ungefähr dem Verlauf der alten Landstraße, auf der die Salzstraße von Krakau über Wieliczka und Bochnia nach Ungarn führte. Der Name kam ganz am Ende des 19. Jh. auf; mit der Erweiterung der Krakauer Stadtgrenzen wurde er auf immer weiter entfernte Abschnitte der Straße nach Wieliczka ausgedehnt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ulica Wielicka pojawiła się pod sam koniec XIX w. (W 1900); w miarę rozszerzania się granic Krakowa obejmowano nią coraz dalsze odcinki drogi do Wieliczki"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejsza ulica odpowiada w przybliżeniu trasie dawnego gościńca, przez który prowadził szlak solny z Krakowa przez Wieliczkę i Bochnię na Węgry"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wieliczka",
+     "de": "Wieliczka"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wielicka",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "pod sam koniec XIX w. (W 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa ulica Wielicka pojawiła się pod sam koniec XIX w. (W 1900)"
+      }
+     }
+    ],
+    "flags": [
+     "two_districts_gis"
+    ],
+    "note": "Dwie dzielnice GIS: XII i XIII."
+   }
+  },
+  {
+   "ref": "streets:wielkanocna",
+   "decision": "corrected",
+   "reason": "Literal DE „Oster” jest tylko członem złożeń, a nie samodzielnym słowem; poprawna forma to „Ostern”.",
+   "fixed": {
+    "ref": "streets:wielkanocna",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od święta Wielkanocy.",
+      "en": "The name is derived from Easter.",
+      "de": "Der Name ist von Ostern abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Easter",
+     "de": "Ostern"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wielkanocna",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Wielkanocna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wielkiej_armii_napoleona",
+   "decision": "accepted",
+   "reason": "Akt z 2012 r. dotyczy tego placu przy ul. Powiśle; patronat zbiorowy (armia, nie osoba) i tłumaczenia są poprawne."
+  }
+ ]
+}

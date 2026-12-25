@@ -1,0 +1,659 @@
+{
+ "batch": "S08-AUDIT-B022",
+ "objects": [
+  {
+   "ref": "streets:komuny_paryskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1871 i „rewolucyjny zryw ludności Paryża” zgodne z W1; brak dokumentu nadania pokazany uczciwie, EN i DE oddają to samo."
+  },
+  {
+   "ref": "streets:konfederacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, związek z konfederacją barską i „prawdopodobnie niewiele wcześniej” porównane z M1; zastrzeżenie zachowane także w EN („probably”) i DE („wohl”)."
+  },
+  {
+   "ref": "streets:konopna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "Brak dowodów, więc sprawdzono odczytanie słowa „konopna” i zgodność trzech wersji; DE pomija objaśnienie rośliny obecne w PL i EN.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE „(aus Hanf, zum Hanf gehörig)” pomija informację „rośliną włóknistą”, którą mają PL i EN („a fibre plant”); wersje nie zawierają tych samych treści.",
+     "evidence": "Brak dowodów w pakiecie; porównanie z tekstem PL: „związana z konopiami, rośliną włóknistą”.",
+     "fix": "PL (bez zmian): Nazwa utworzona od przymiotnika „konopna” (związana z konopiami, rośliną włóknistą). EN (bez zmian): The name derives from the adjective “konopna” (hempen), related to hemp, a fibre plant. DE: Der Name leitet sich vom Adjektiv „konopna“ ab (zum Hanf, einer Faserpflanze, gehörig)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:konrada_srzednickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 22.03.2000 (B1, pkt 3) wymienia pełną nazwę i ulicę bezimienną w Dzielnicy X; daty 1894–1993 i rola „malarz i grafik” zgodne z W1."
+  },
+  {
+   "ref": "streets:konrada_wallenroda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza powieść poetycką Mickiewicza, ale wymienia też wielkiego mistrza Konrada von Wallenrode; flaga homonym_risk istnieje w danych, a w panelu jej nie widać.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Dane mają flagę homonym_risk, ale panel nie pokazuje żadnego zastrzeżenia: „Nazwa odnosi się do Konrada Wallenroda, tytułowej postaci powieści poetyckiej Adama Mickiewicza”. js/drawer.js wyświetla uwagę o homonimie tylko przy karcie patrona, a tu karty nie ma.",
+     "evidence": "W1 (ujednoznacznienie): „Konrad IV von Wallenrode – wielki mistrz zakonu krzyżackiego”.",
+     "fix": "Dopisać do etymologii zdanie. PL: Podobne imię i nazwisko nosił też wielki mistrz zakonu krzyżackiego Konrad von Wallenrode; dokumentu wskazującego patrona nie znaleziono. EN: A Grand Master of the Teutonic Order, Konrad von Wallenrode, bore a similar name; no document identifying the namesake has been found. DE: Einen ähnlichen Namen trug auch der Hochmeister des Deutschen Ordens Konrad von Wallenrode; ein Dokument, das den Namensgeber belegt, wurde nicht gefunden."
+    }
+   ]
+  },
+  {
+   "ref": "streets:konstantego_brandla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dopełniacz „Brandla” od „Brandel” poprawny; daty 1880–1970 i rola malarza i grafika zgodne z W1, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:konstantego_ciolkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1857–1935 i „jeden z pionierów kosmonautyki” zgodne z W1 (znak zapytania dotyczy tam dnia, nie roku); formy Tsiolkovsky i Ziolkowski właściwe dla EN i DE."
+  },
+  {
+   "ref": "streets:konstantego_ildefonsa_galczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Trzyczłonowa nazwa wskazuje jednego poetę; lata 1905–1953 i rola „polski poeta” zgodne z W1."
+  },
+  {
+   "ref": "streets:konstantego_jelskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 18.09.1996 (B1, pkt 10) nadaje dokładnie tę nazwę ulicy w Dzielnicy X; daty 1837–1896 i rola zoologa, podróżnika i badacza zgodne z W1."
+  },
+  {
+   "ref": "streets:konstantego_krumlowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 22.03.2000 (B1, pkt 2) dotyczy ulicy bezimiennej w Dzielnicy VIII; daty 1872–1938 i rola dramatopisarza i satyryka zgodne z W1."
+  },
+  {
+   "ref": "streets:konstantego_laszczki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje pewną datę śmierci 23 marca 1956, tekst etymologii ma 1956, a karta patrona pokazuje „ok. 1956”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1865 – ok. 1956”, choć rok śmierci jest pewny; tekst etymologii w tym samym panelu podaje 1956 bez „ok.”.",
+     "evidence": "W1: „zm. 23 marca 1956”. Prawdopodobna przyczyna: wzorzec „ca\\.?\\s*rok” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („ca 1956”).",
+     "fix": "Pokazać „1865 – 1956” (PL, EN i DE), czyli death_circa=false; w wyrażeniu regularnym wymagać granicy słowa przed „ca”, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:konwaliowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono odczytanie „konwalia” i odpowiedniki lily of the valley / Maiglöckchen, w tym pola literal."
+  },
+  {
+   "ref": "streets:konwisarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 27.09.1995 (B1, pkt 18) nadaje nazwę Konwisarzy; akt nie podaje motywu, więc odczytanie „konwisarz” jako rzemieślnika od cyny słusznie ma poziom name_only."
+  },
+  {
+   "ref": "streets:kopalina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst podaje wyłącznie słownikowe znaczenie rzeczownika „kopalina”, bez twierdzeń o wydobyciu w tym miejscu."
+  },
+  {
+   "ref": "streets:kopaniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; panel mówi wprost, że pochodzenia nie ustalono, i nie powtarza niepotwierdzonego starego opisu."
+  },
+  {
+   "ref": "streets:kopiec_krakusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 dotyczy innej ulicy (Krakusa) i słusznie go nie użyto; położenie na Krzemionkach i nazwa oboczna „kopiec Kraka” zgodne z W1."
+  },
+  {
+   "ref": "streets:koprowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono odczytanie od „koper” oraz odpowiednik „dill” / „Dill” w tekstach i literal."
+  },
+  {
+   "ref": "streets:koralowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśnienie słowa „koral” jako tworu morskich polipów poprawne i jednakowe w trzech językach."
+  },
+  {
+   "ref": "streets:kordiana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytułowa postać romantycznego dramatu Słowackiego zgodna z W1; W2 podaje, że samo imię utworzył Słowacki, więc brak widocznej uwagi o homonimie nie wprowadza w błąd."
+  },
+  {
+   "ref": "streets:kormoranow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; dopełniacz „Kormoranów” od „kormoran” i liczba mnoga w literal (Cormorants / Kormorane) poprawne."
+  },
+  {
+   "ref": "streets:kornela_makuszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 podaje pewną datę śmierci 31 lipca 1953, tekst etymologii ma 1953, a karta patrona pokazuje „ok. 1953”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1884 – ok. 1953”, choć rok śmierci jest pewny; tekst etymologii w tym samym panelu podaje 1953 bez „ok.”.",
+     "evidence": "W1: „zm. 31 lipca 1953”. Prawdopodobna przyczyna: wzorzec „ca\\.?\\s*rok” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („ca 1953”).",
+     "fix": "Pokazać „1884 – 1953” (PL, EN i DE), czyli death_circa=false; w wyrażeniu regularnym wymagać granicy słowa przed „ca”, np. (?<!\\w)(ok\\.|około|ca\\.?|…)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kornela_ujejskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1823–1897, Lwów, tereny pofortyfikacyjne i lata dwudzieste zgodne z M1; nagłówek „Data nadania nieustalona” przeczy zdarzeniu „1920–1929 · Nadanie nazwy”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu mówi „Data nadania nieustalona”, a niżej ten sam panel podaje „1920–1929 · Nadanie nazwy” i „otrzymała nazwę w latach dwudziestych XX w.”; dekada nadania jest udokumentowana.",
+     "evidence": "M1: „Ulica wytyczona została i otrzymała nazwę w latach dwudziestych (DRK 1928)”.",
+     "fix": "Nagłówek dla nadania o precyzji zakresu: PL „Nazwa z lat 1920–1929”, EN “Named in 1920–1929”, DE „Name aus den Jahren 1920–1929“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:korony_polskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 24.05.1995 (B1, pkt 17) nadaje nazwę; „dawna nazwa państwa polskiego” mieści się w definicji 2 z W1, a brak motywu oddaje poziom name_only."
+  },
+  {
+   "ref": "streets:kosiarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono odczytanie „kosiarz” jako osoby koszącej trawę lub zboże i odpowiedniki mowers / Mäher."
+  },
+  {
+   "ref": "streets:kosocicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawna wieś i włączenie do miasta w 1973 r. zgodne z W1; dzielnice XII i XI w panelu zgodne z opisem ulicy w W2."
+  },
+  {
+   "ref": "streets:kostrzecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawna wieś Kostrze i przyłączenie w 1941 r. zgodne z W1; ulica leży w tej samej dzielnicy VIII."
+  },
+  {
+   "ref": "streets:kosynierow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1912, chłopska piechota powstania kościuszkowskiego oraz droga rokadowa z lat osiemdziesiątych XIX w. zgodne z M1 w tekście, zdarzeniach i tłumaczeniach."
+  },
+  {
+   "ref": "streets:koszalinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik „koszalińska” prawidłowo odczytany od Koszalina, nazwa miasta zachowana w EN i DE."
+  },
+  {
+   "ref": "streets:koszarowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Akt z 11.07.2001 (B1) nadaje nazwę ulicy w Dzielnicy VIII i nie wyjaśnia pochodzenia; panel pokazuje rok 2001 i nie zgaduje etymologii."
+  },
+  {
+   "ref": "streets:koszutki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 opisuje dzielnicę Katowic i słusznie nie posłużył za wyjaśnienie; mimo nieustalonego pochodzenia panel klasyfikuje nazwę jako „Miejsce w Krakowie”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Kategoria „Miejsce w Krakowie” (local_place) twierdzi, że nazwa pochodzi od miejsca w Krakowie, choć panel zaraz podaje „Pochodzenie nieustalone”; żaden dowód takiej klasyfikacji nie wspiera.",
+     "evidence": "W1, jedyny dowód, dotyczy innego miasta: „Koszutka […] – część oraz dzielnica Katowic”.",
+     "fix": "Kategoria „other”, tak jak przy innych nazwach nieustalonych (Kopaniec, Koszarówka, Kotówka): PL „Inne”, EN i DE według istniejącej etykiety cat_other w js/i18n.js."
+    }
+   ]
+  },
+  {
+   "ref": "streets:koszykarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Oba odczytania przymiotnika „koszykarski” (wyplatanie koszy, koszykówka) podane jako nierozstrzygnięte w PL, EN i DE; definicja rzemiosła zgodna z W1."
+  },
+  {
+   "ref": "streets:kosow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „kosów” jest poprawnym dopełniaczem liczby mnogiej od „kos”, a alternatywa z nazwą miejscową Kosów pozostawiona otwarta w trzech językach."
+  },
+  {
+   "ref": "streets:kotlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1880–1890, początek lat trzydziestych, rok 1937, stulecie fabryki L. Zieleniewskiego i warsztat przy ul. św. Marka porównane z M1; nazwa nie jest przypisana osobie fabrykanta."
+  },
+  {
+   "ref": "streets:most_kotlarski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza obiekt między Grzegórzkami a Zabłociem (dzielnice II i XIII), lecz nie motyw nazwy; tekst ogranicza się do odczytania przymiotnika „kotlarski”."
+  },
+  {
+   "ref": "streets:kotowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "Akt z 20.06.2001 (B1, pkt 6) nadaje nazwę ulicy w Dzielnicy XIII bez uzasadnienia; panel podaje datę aktu i nie zgaduje pochodzenia."
+  },
+  {
+   "ref": "streets:kowalska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „kowal” i wyrób przedmiotów przez kucie zgodne z definicją w W1; tłumaczenia smith / Schmied poprawne."
+  },
+  {
+   "ref": "streets:kozia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst podaje tylko pochodzenie słowa od „koza”, z poprawnymi odpowiednikami goat / Ziege."
+  },
+  {
+   "ref": "streets:kozienicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik odczytany od miasta Kozienice opisanego w W1; mało znana część wsi z W2 zasadnie nie zmienia odczytania."
+  },
+  {
+   "ref": "streets:kolaczy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „kołaczy” to poprawny dopełniacz od „kołacz”, a znaczenie pieczywa obrzędowego oddane zgodnie w EN i DE."
+  },
+  {
+   "ref": "streets:kolo_bialuchy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 12.07.2000 (B1, pkt 1) nadaje nazwę w Dzielnicy IV; Białucha jako dolny bieg Prądnika zgodna z W1."
+  },
+  {
+   "ref": "streets:kolo_strzelnicy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; objaśniono przyimek „koło” i rzeczownik „strzelnica” bez twierdzenia, że strzelnica tam istniała."
+  },
+  {
+   "ref": "streets:kolobrzeska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik prawidłowo odczytany od Kołobrzegu, bez daty i motywu nadania."
+  },
+  {
+   "ref": "streets:kolodziejska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Definicja kołodzieja jako wytwórcy drewnianych wozów i kół zgodna z W1; literal wheelwright / Stellmacher poprawne."
+  },
+  {
+   "ref": "streets:kolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Półkolisty kształt, wytyczenie w 1965 r. i utrata kształtu około połowy lat siedemdziesiątych zgodne z M1; rok nadania nazwy słusznie nieustalony, bo hasło go nie podaje."
+  },
+  {
+   "ref": "streets:koscielna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie w 1925 r., kościół św. Szczepana (1938) i bastion z lat 1864–1866 zburzony w 1911 r. zgodne z M1; odsyłacz X1 do ul. Lea słusznie pominięty."
+  },
+  {
+   "ref": "streets:koscielnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawna podkrakowska wieś Kościelniki i dzielnica XVIII zgodne z W1; brak dokumentu nadania zaznaczony."
+  },
+  {
+   "ref": "streets:kosciuszkowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1794 zgodny z W1; drugie znaczenie (żołnierze dywizji im. Kościuszki) podane jako znaczenie słowa, a wybór pozostawiony otwarty w trzech językach."
+  },
+  {
+   "ref": "streets:kozlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; oba znaczenia słowa „koźlarz” (grzyb, muzykant grający na koźle) poprawne i nierozstrzygnięte w PL, EN i DE."
+  },
+  {
+   "ref": "streets:krajobrazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt z 17.11.2004 (B1) nadaje nazwę ulicy bezimiennej w Dzielnicy VIII; tekst ogranicza się do znaczenia przymiotnika „krajobrazowy”."
+  },
+  {
+   "ref": "streets:kraka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Legendarny władca Polaków” i założyciel Krakowa zgodne z W1; legendarność postaci zaznaczona we wszystkich wersjach, bez dat życia."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "batch": "S08-AUDIT-C2-017",
+ "objects": [
+  {
+   "ref": "landmarks:park_bagry_wielkie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z 2016 r.” zgadza się z B1 (14.09.2016), a ponowne nadanie z B2 (8.07.2020) jest w tekście i na osi; związek z zalewem Bagry Wielkie wynika z J1, a w DE „Stausee” zastąpiono neutralnym „Gewässer”, więc oba poprzednie ustalenia usunięto."
+  },
+  {
+   "ref": "landmarks:park_ratuszowy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek podaje teraz 2003 r. zgodnie z B1, uchwała z 28.06.2023 (B2) została na osi; zdanie o usankcjonowaniu nazwy używanej przez mieszkańców odpowiada W1, a brak ustalonego powodu nazwy jest uczciwie oznaczony."
+  },
+  {
+   "ref": "landmarks:park_szwedzki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z 2004 r.” odpowiada B1 (17.11.2004), ponowne nadanie z 2023 r. opisano za B2; sąsiedztwo Bloku Szwedzkiego podano za B2 bez twierdzenia, że park wziął od niego nazwę."
+  },
+  {
+   "ref": "landmarks:park_wisniowy_sad",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano datę 14.09.2022 i położenie w rejonie ulicy Wiśniowy Sad z B1 i J1; tekst stwierdza tylko zbieżność nazw, a „Cherry Orchard” i „Kirschgarten” poprawnie oddają „wiśniowy sad”."
+  },
+  {
+   "ref": "landmarks:park_zaczarowana_dorozka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Tytuł „Park Zaczarowanej Dorożki” i rok 2018 zgadzają się teraz z B1, a wiersz Gałczyńskiego i Jan Kaczara z J1; oba poprzednie ustalenia usunięto, ale angielski dopisek w tytule oddaje „dorożkę” inaczej niż reszta panelu.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W tym samym panelu EN nazwa ma dwa różne tłumaczenia: w tytule „Park Zaczarowanej Dorożki (Enchanted Carriage Park)”, a w polu LITERAL MEANING „Enchanted Cab” i w opisie “The Enchanted Cab” / “enchanted cabman”. Czytelnik nie wie, że chodzi o to samo słowo „dorożka”; w DE jest konsekwentnie „Droschke”.",
+     "evidence": "B1: „Nadaje się Parkowi Miejskiemu nazwę Park Zaczarowanej Dorożki”; J1: „Nazwa Parku nawiązuje do wiersza Konstantego Ildefonsa Gałczyńskiego „Zaczarowana dorożka””",
+     "fix": "Zmienić tylko dopisek w tytule EN: „Park Zaczarowanej Dorożki (Enchanted Cab Park)”. PL bez zmian: „Park Zaczarowanej Dorożki”. DE bez zmian: „Park Zaczarowanej Dorożki (Park der Verzauberten Droschke)”."
+    }
+   ]
+  },
+  {
+   "ref": "landmarks:park_zakrzowek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 29.06.2022, nazwa i położenie w Dzielnicy VIII Dębniki zgodne z B1; J1 dotyczy poprawek do regulaminu i nie objaśnia nazwy, więc samo odesłanie do nazwy miejscowej Zakrzówek i stopień „odczytane z nazwy” są uczciwe."
+  },
+  {
+   "ref": "landmarks:planty_nowackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nagłówek „Nazwa z 1991 r.” odpowiada formie „Planty Floriana Nowackiego” z B1, a „Park Planty Floriana Nowackiego” z B2 pokazano osobno pod 2023 r.; patron ma pełne imię i nazwisko w aktach, a brak biogramu podano wprost."
+  },
+  {
+   "ref": "landmarks:planty_krakowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Data nadania nieustalona” usuwa mylący rok 2023, bo B1 nadaje formę „Park Planty Krakowskie”; lata 1822–1830, 21 ha i ok. 4 km zgadzają się z W1, a powstanie parku oznaczono jako powstanie obiektu, nie nadanie nazwy."
+  }
+ ]
+}

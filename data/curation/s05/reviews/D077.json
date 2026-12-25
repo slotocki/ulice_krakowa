@@ -1,0 +1,909 @@
+{
+ "batch": "D077",
+ "items": [
+  {
+   "ref": "streets:turowiec",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica IV) dotyczy tej ulicy i nie objaśnia nazwy; znaczenia mikrotoponimu nie da się uczciwie odczytać z brzmienia, a jedyne zdarzenie jest poprawne."
+  },
+  {
+   "ref": "streets:tyniecka",
+   "decision": "corrected",
+   "reason": "Tekst pomijał pewność źródła, że droga istniała znacznie wcześniej niż plany z końca XIX w. (zostało samo „prawdopodobnie”), a Tyniec, leżący w Krakowie (W1: węzeł Kraków Tyniec), to local_place, nie remote_place.",
+   "fixed": {
+    "ref": "streets:tyniecka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako droga w kierunku Tyńca widoczna na planach z końca XIX w., ale istniejąca na pewno znacznie wcześniej, prawdopodobnie już w średniowieczu Nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od Tyńca, w którego kierunku prowadziła ta droga. Widać ją na planach z końca XIX w., ale na pewno istniała znacznie wcześniej, prawdopodobnie już w średniowieczu. Nazwę otrzymała w 1912 r.",
+      "en": "The name is derived from Tyniec, towards which the road led. It appears on maps from the late 19th century but certainly existed much earlier, probably as early as the Middle Ages. It received its name in 1912.",
+      "de": "Der Name ist von Tyniec abgeleitet, in dessen Richtung die Straße führte. Sie ist auf Plänen vom Ende des 19. Jahrhunderts zu sehen, bestand aber mit Sicherheit schon viel früher, wahrscheinlich bereits im Mittelalter. Ihren Namen erhielt sie 1912."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako droga w kierunku Tyńca widoczna na planach z końca XIX w., ale istniejąca na pewno znacznie wcześniej, prawdopodobnie już w średniowieczu Nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tyniec",
+     "de": "Tyniec"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Tyniecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 dotyczy tej samej ulicy (hasło Dębniki). Wikipedia W1 nie dowodzi daty nadania nazwy; odsyłacz X1 dotyczy innej ulicy."
+   }
+  },
+  {
+   "ref": "streets:tyrczanka",
+   "decision": "accepted",
+   "reason": "Akt B1 (Dzielnica XIII) dotyczy tej ulicy i nie objaśnia nazwy; pochodzenie słusznie pozostawiono nieustalone, a data uchwały jest poprawna."
+  },
+  {
+   "ref": "streets:tytusa_czyzewskiego",
+   "decision": "corrected",
+   "reason": "Label zdarzeń zawierał imię i nazwisko patrona zamiast nazwy ulicy („Tytusa Czyżewskiego”), a tekst pomijał, że w latach 60. XX w. nadano także nazwę; flaga o niejasnym roku była zbędna.",
+   "fixed": {
+    "ref": "streets:tytusa_czyzewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tytus Czyżewski",
+       "birth": 1880,
+       "death": 1945,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz, poeta i krytyk sztuki",
+        "en": "painter, poet and art critic",
+        "de": "Maler, Dichter und Kunstkritiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966). TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nazwano w latach sześćdziesiątych XX w. Jej patronem jest Tytus Czyżewski (1880–1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli krakowskiego awangardowego stowarzyszenia artystycznego „Formiści”.",
+      "en": "The street was laid out and named in the sixties of the 20th century. It is named after Tytus Czyżewski (1880–1945), a painter, poet and art critic, one of the co-founders of the Kraków avant-garde artists’ association “Formiści”.",
+      "de": "Die Straße wurde in den Sechzigerjahren des 20. Jahrhunderts angelegt und benannt. Ihr Namensgeber ist Tytus Czyżewski (1880–1945), Maler, Dichter und Kunstkritiker, einer der Mitbegründer der Krakauer avantgardistischen Künstlervereinigung „Formiści“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„(W 1966)” to rok źródła, nie zdarzenia, dlatego użyto zakresu lat 60. XX w."
+   }
+  },
+  {
+   "ref": "streets:ujastek_mogilski",
+   "decision": "corrected",
+   "reason": "Tekst nie podawał, od czego pochodzi przymiotnik „Mogilski”, ani którego odcinka ul. Ujastek dotyczyła zmiana, choć akt wymienia jego granice.",
+   "fixed": {
+    "ref": "streets:ujastek_mogilski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1998 r. odcinkowi ul. Ujastek między al. Solidarności a ul. Tadeusza Ptaszyckiego. Do dotychczasowej nazwy Ujastek dodano przymiotnik „mogilski”, utworzony od nazwy Mogiła.",
+      "en": "The name was given in 1998 to the section of ul. Ujastek between al. Solidarności and ul. Tadeusza Ptaszyckiego. The adjective “mogilski”, derived from the place name Mogiła, was added to the existing name Ujastek.",
+      "de": "Der Name wurde 1998 dem Abschnitt der ul. Ujastek zwischen al. Solidarności und ul. Tadeusza Ptaszyckiego gegeben. Der bisherige Name Ujastek wurde um das Adjektiv „mogilski“ ergänzt, das vom Ortsnamen Mogiła abgeleitet ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ujastek Mogilski",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     }
+    ],
+    "flags": [
+     "renamed_section_of_other_street"
+    ],
+    "note": "Akt zmienia nazwę odcinka ul. Ujastek. Wyjaśnienie przymiotnika „mogilski” wynika z brzmienia; pochodzenia samej nazwy Ujastek dowody nie podają."
+   }
+  },
+  {
+   "ref": "streets:unii_europejskiej",
+   "decision": "corrected",
+   "reason": "Tekst pomijał rok nadania nazwy (2024) i to, że rondo było bezimienne, a zapis „Wiceprzewodniczący” wielką literą i powtórzenie „Unii Europejskiej” były niepoprawne stylistycznie.",
+   "fixed": {
+    "ref": "streets:unii_europejskiej",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z okazji dwudziestej rocznicy przystąpienia Polski do Unii Europejskiej, z wnioskiem o nazwanie bezimiennego ronda imieniem Unii Europejskiej wystąpił Wiceprzewodniczący Rady Miasta Krakowa Pan Artur Buszek."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę od Unii Europejskiej nadano bezimiennemu dotąd rondu w 2024 r., z okazji dwudziestej rocznicy przystąpienia Polski do tej organizacji. Wnioskodawcą był wiceprzewodniczący Rady Miasta Krakowa Artur Buszek.",
+      "en": "The previously unnamed roundabout was named after the European Union in 2024, on the occasion of the twentieth anniversary of Poland’s accession to that organisation. The proposal was made by Artur Buszek, Deputy Chairman of the Kraków City Council.",
+      "de": "Der bis dahin namenlose Kreisverkehr wurde 2024 nach der Europäischen Union benannt, anlässlich des zwanzigsten Jahrestages des Beitritts Polens zu dieser Organisation. Den Vorschlag machte Artur Buszek, stellvertretender Vorsitzender des Krakauer Stadtrats."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Z okazji dwudziestej rocznicy przystąpienia Polski do Unii Europejskiej, z wnioskiem o nazwanie bezimiennego ronda imieniem Unii Europejskiej wystąpił Wiceprzewodniczący Rady Miasta Krakowa Pan Artur Buszek."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXXXI/3689/24 z dnia 2024-04-03, § 1: Nadaje się nazwę Rondo Unii Europejskiej dla bezimiennego ronda położonego w Dzielnicy VII Zwierzyniec"
+      }
+     ]
+    },
+    "literal": {
+     "en": "European Union",
+     "de": "Europäische Union"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Unii Europejskiej",
+      "precision": "day",
+      "start": "2024-04-03",
+      "end": null,
+      "original_label": "2024-04-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXXXI/3689/24 z dnia 2024-04-03, § 1: Nadaje się nazwę Rondo Unii Europejskiej dla bezimiennego ronda położonego w Dzielnicy VII Zwierzyniec"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa odnosi się do organizacji, nie do osoby; motywację (20. rocznica przystąpienia Polski) podaje J1."
+   }
+  },
+  {
+   "ref": "streets:urszulki",
+   "decision": "corrected",
+   "reason": "Oczywistą nazwę błędnie uznano za nieustaloną: to dopełniacz imienia Urszulka (zdrobnienie od Urszula), więc etymologia jest name_only; patron słusznie pozostaje nieustalony.",
+   "fixed": {
+    "ref": "streets:urszulki",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od żeńskiego imienia Urszulka, zdrobnienia imienia Urszula; nie ustalono, do kogo się odnosi.",
+      "en": "The name is formed from the female given name Urszulka, a diminutive of Urszula; it has not been established to whom it refers.",
+      "de": "Der Name ist vom weiblichen Vornamen Urszulka gebildet, einer Verkleinerungsform von Urszula; auf wen er sich bezieht, ist nicht geklärt."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Urszulki",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Urszulki /wg Pesel ul. Urszulki/ - położonej w Dzielnicy XVI"
+      }
+     }
+    ],
+    "flags": [
+     "patron_unidentified"
+    ],
+    "note": "Akt B1 nie wskazuje, o którą Urszulkę chodzi; związek z Urszulą Kochanowską występuje tylko w niepotwierdzonym opisie."
+   }
+  },
+  {
+   "ref": "streets:uzdrowiskowa",
+   "decision": "corrected",
+   "reason": "Nazwę objaśniono nią samą („od przymiotnika »uzdrowiskowa«”) zamiast formą podstawową „uzdrowiskowy” ze znaczeniem, a niemiecki nawias był niegramatycznie doczepiony na końcu zdania.",
+   "fixed": {
+    "ref": "streets:uzdrowiskowa",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „uzdrowiskowy” (związany z uzdrowiskiem, czyli miejscowością leczniczą).",
+      "en": "The name is formed from the adjective “uzdrowiskowy” (relating to a spa or health resort).",
+      "de": "Der Name ist vom Adjektiv „uzdrowiskowy“ (zu einem Kurort gehörig) gebildet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Spa",
+     "de": "Kurort"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Uzdrowiskowa",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Uzdrowiskowa - położonej w Dzielnicy X"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od słowa, nie od osoby; akt B1 nadaje nazwę ulicy w Dzielnicy X. Stary opis niepotwierdzony, nie użyty."
+   }
+  },
+  {
+   "ref": "streets:vlastimila_hofmana",
+   "decision": "corrected",
+   "reason": "Tekst pomijał powstanie ulicy jako drogi dojazdowej do fortyfikacji (1866–1867) i motywację nazwy (jedyny dom przy ulicy należał do malarza); label nie był nazwą ulicy, a zmiana z 1973 r. to name_changed.",
+   "fixed": {
+    "ref": "streets:vlastimila_hofmana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Vlastimil Hofman",
+       "birth": 1881,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz",
+        "en": "painter",
+        "de": "Maler"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała jako droga dojazdowa do fortyfikacji budowanych wokół kopca Kościuszki w l. 1866–1867; ze względów strategicznych poprowadzono ją serpentyną. W 1912 r. nadano jej nazwę Lasoty, a w 1926 r. przemianowano ją na Spadzista (czyli „stroma”), ze względu na spadziste położenie. Stał przy niej wówczas tylko jeden dom, należący do malarza Vlastimila Hofmana (1881–1970), dlatego po jego śmierci, w 1973 r., nazwano ją jego imieniem.",
+      "en": "The street originated as an access road to the fortifications built around the Kościuszko Mound in 1866–1867; for strategic reasons it was laid out with hairpin bends. In 1912 it was named Lasoty, and in 1926 it was renamed Spadzista (“Steep”) because of its steep location. At that time there was only one house on it, owned by the painter Vlastimil Hofman (1881–1970), so after his death, in 1973, the street was named after him.",
+      "de": "Die Straße entstand als Zufahrt zu den Befestigungsanlagen, die 1866–1867 rund um den Kościuszko-Hügel gebaut wurden; aus strategischen Gründen wurde sie in Serpentinen angelegt. 1912 erhielt sie den Namen Lasoty, 1926 wurde sie wegen ihrer steilen Lage in Spadzista („Steile“) umbenannt. Damals stand dort nur ein einziges Haus, das dem Maler Vlastimil Hofman (1881–1970) gehörte; deshalb wurde sie nach seinem Tod, im Jahr 1973, nach ihm benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową, ze względów strategicznych poprowadzoną serpentyną."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty (proponowana nazwa ul. Górskiej nie znalazła uznania w oczach Rady Miejskiej), a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana była jej spadzistym położeniem. Znajdował się wówczas przy niej tylko jeden dom - własność V. Rofmana, stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Vlastimila Hofmana",
+      "precision": "range",
+      "start": 1866,
+      "end": 1867,
+      "original_label": "w l. 1866-1867",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Lasoty",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Spadzista",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Vlastimila Hofmana",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "w r. 1973",
+      "ev": {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 dotyczy tej samej ulicy (Zwierzyniec). „V. Rofmana” to błąd OCR zamiast „V. Hofmana” (potwierdza nota N1). Nazwa Górskiej była tylko odrzuconą propozycją."
+   }
+  },
+  {
+   "ref": "streets:waclawa_krola",
+   "decision": "corrected",
+   "reason": "Label uchwały zawierał imię i nazwisko patrona zamiast nazwy ulicy „Wacława Króla”; role EN/DE dublowały określenia („fighter pilot… fighter ace”, „Jagdflieger… Jagdflieger-Ass”), a tekst pomijał, że był asem myśliwskim i historykiem lotnictwa.",
+   "fixed": {
+    "ref": "streets:waclawa_krola",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wacław Król",
+       "birth": 1915,
+       "death": 1991,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik pilot Wojska Polskiego, as myśliwski, historyk lotnictwa i pisarz",
+        "en": "colonel and pilot in the Polish Army, fighter ace, aviation historian and writer",
+        "de": "Oberst und Pilot der Polnischen Armee, Jagdfliegerass, Luftfahrthistoriker und Schriftsteller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wacław Szczepan Król (ur. 25 grudnia 1915 we wsi Krakówka koło Sandomierza, zm. 15 czerwca 1991 w Warszawie) – pułkownik pilot Wojska Polskiego, as myśliwski, kawaler Orderu Virtuti Militari, historyk lotnictwa, pisarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 26/ ul. Wacława Króla"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę, dotąd bezimienną, nazwano w 1998 r. od Wacława Króla (1915–1991), pułkownika pilota Wojska Polskiego, asa myśliwskiego, historyka lotnictwa i pisarza.",
+      "en": "The previously unnamed street was named in 1998 after Wacław Król (1915–1991), a colonel and pilot in the Polish Army, fighter ace, aviation historian and writer.",
+      "de": "Die bis dahin namenlose Straße wurde 1998 nach Wacław Król (1915–1991) benannt, einem Oberst und Piloten der Polnischen Armee, Jagdfliegerass, Luftfahrthistoriker und Schriftsteller."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 26/ ul. Wacława Króla"
+      },
+      {
+       "id": "W1",
+       "quote": "pułkownik pilot Wojska Polskiego, as myśliwski, kawaler Orderu Virtuti Militari, historyk lotnictwa, pisarz"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wacława Króla",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 26/ ul. Wacława Króla"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z W1, jedyny kandydat w Wikipedii dla tego nazwiska i imienia."
+   }
+  },
+  {
+   "ref": "streets:waclawa_lipinskiego",
+   "decision": "corrected",
+   "reason": "Label uchwały zawierał imię i nazwisko zamiast nazwy ulicy „Wacława Lipińskiego”, a tekst miał uwagę warsztatową o „dowodach” i niezręczne „since 1991 it has replaced”; wstrzymanie się od wyboru jednego z kilku imienników (W1) jest słuszne.",
+   "fixed": {
+    "ref": "streets:waclawa_lipinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wacław Lipiński",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Z. Berlinga - na ul. Wacława Lipińskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wacława Lipińskiego; nie ustalono, o którą z osób noszących to imię i nazwisko chodzi. Nadano ją w 1991 r. zamiast dotychczasowej nazwy ul. Z. Berlinga.",
+      "en": "The name refers to Wacław Lipiński; it has not been established which of the people bearing this name is meant. It was given in 1991, replacing the previous name ul. Z. Berlinga.",
+      "de": "Der Name bezieht sich auf Wacław Lipiński; welche der Personen dieses Namens gemeint ist, ist nicht geklärt. Er wurde 1991 anstelle des bisherigen Namens ul. Z. Berlinga vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 7/ ul. Z. Berlinga - na ul. Wacława Lipińskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Wacława Lipińskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 7/ ul. Z. Berlinga - na ul. Wacława Lipińskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk",
+     "no_biography"
+    ],
+    "note": "Wikipedia W1 to strona ujednoznaczniająca (kilku Wacławów Lipińskich), nie wybrano kandydata; brak dat."
+   }
+  },
+  {
+   "ref": "streets:waclawa_poplawskiego",
+   "decision": "corrected",
+   "reason": "Label zawierał imię i nazwisko zamiast nazwy ulicy; tekst mówił ogólnie o „rejestrze ulic”, a akt wskazuje skorowidze z 1961 i 1966 r., które poświadczają starszą formę „Popławskiego” (brakowało tych zdarzeń).",
+   "fixed": {
+    "ref": "streets:waclawa_poplawskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wacław Popławski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wacława Popławskiego; nie ustalono bliżej, o kogo chodzi. W skorowidzach ulic ogłoszonych w 1961 i 1966 r. zapisano ją jako „Popławskiego”; w 2001 r. Rada Miasta skorygowała ten zapis, dodając imię patrona.",
+      "en": "The name refers to Wacław Popławski; his identity has not been established. In the street indexes published in 1961 and 1966 it was entered as “Popławskiego”; in 2001 the City Council corrected this entry by adding the namesake’s first name.",
+      "de": "Der Name bezieht sich auf Wacław Popławski; um wen es sich dabei handelt, ist nicht näher geklärt. In den 1961 und 1966 veröffentlichten Straßenverzeichnissen war er als „Popławskiego“ eingetragen; 2001 berichtigte der Stadtrat diesen Eintrag und ergänzte den Vornamen des Namensgebers."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      },
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1961-06-28",
+      "end": null,
+      "original_label": "28 czerwca 1961 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1966-03-15",
+      "end": null,
+      "original_label": "15 marca 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wacława Popławskiego",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk",
+     "no_biography",
+     "registry_correction"
+    ],
+    "note": "Uchwała z 2001 r. koryguje zapis w skorowidzach z 1961 i 1966 r., nie nadaje nazwy. Brak dowodu biograficznego, nie ustalono, o którą osobę chodzi."
+   }
+  },
+  {
+   "ref": "streets:walentego_florkowskiego",
+   "decision": "corrected",
+   "reason": "Label uchwały zawierał imię i nazwisko zamiast nazwy ulicy „Walentego Florkowskiego”, a cytat zdarzenia urywał się przed nazwą ulicy, więc nie wiązał aktu z obiektem.",
+   "fixed": {
+    "ref": "streets:walentego_florkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Walenty Florkowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Walentego Florkowskiego /wg PESEL ul. Florkowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano od Walentego Florkowskiego w 2003 r.; wcześniej była bezimienna.",
+      "en": "The street was named after Walenty Florkowski in 2003; it had previously been unnamed.",
+      "de": "Die Straße wurde 2003 nach Walenty Florkowski benannt; zuvor war sie namenlos."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "z dnia 2003-07-02, § 1: 1. Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic projektowanych, nazywanych w niniejszej uchwale: 5/ ul. Walentego Florkowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Walentego Florkowskiego",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 2003-07-02, § 1: 1. Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic projektowanych, nazywanych w niniejszej uchwale: 5/ ul. Walentego Florkowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk",
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; stary opis z datą urodzenia niepotwierdzony, nie użyty. Nie ustalono, o którą osobę chodzi."
+   }
+  },
+  {
+   "ref": "streets:walerego_slawka",
+   "decision": "corrected",
+   "reason": "Label uchwały zawierał imię i nazwisko patrona zamiast nazwy ulicy „Walerego Sławka”, a cytat biogramu nie obejmował nazwiska opisywanej osoby.",
+   "fixed": {
+    "ref": "streets:walerego_slawka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Walery Sławek",
+       "birth": 1879,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk, trzykrotny premier Polski, marszałek Sejmu",
+        "en": "Polish politician, three-time Prime Minister of Poland, Marshal of the Sejm",
+        "de": "polnischer Politiker, dreimaliger Ministerpräsident Polens, Marschall des Sejms"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Walery Jan Sławek, pseudonim „Gustaw”, „Soplica” (ur. 21 października?/2 listopada 1879 w Strutynce, zm. 3 kwietnia 1939 w Warszawie) – polski polityk okresu II Rzeczypospolitej, trzykrotny premier Polski, marszałek Sejmu Rzeczypospolitej Polskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "37/ ul. Gwardii Ludowej - na ul. Walerego Sławka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano od Walerego Sławka (1879–1939), polskiego polityka, trzykrotnego premiera i marszałka Sejmu. Nazwę nadano w 1991 r. zamiast dawnej nazwy ul. Gwardii Ludowej.",
+      "en": "The street was named after Walery Sławek (1879–1939), a Polish politician, three-time prime minister and Marshal of the Sejm. The name was given in 1991, replacing the former name ul. Gwardii Ludowej.",
+      "de": "Die Straße wurde nach Walery Sławek (1879–1939) benannt, einem polnischen Politiker, dreimaligen Ministerpräsidenten und Marschall des Sejms. Der Name wurde 1991 vergeben und ersetzte den früheren Namen ul. Gwardii Ludowej."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 37/ ul. Gwardii Ludowej - na ul. Walerego Sławka"
+      },
+      {
+       "id": "W1",
+       "quote": "polski polityk okresu II Rzeczypospolitej, trzykrotny premier Polski, marszałek Sejmu"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Walerego Sławka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 37/ ul. Gwardii Ludowej - na ul. Walerego Sławka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z W1 (jedyna strona o tym człowieku w dowodach). Stary opis niepotwierdzony, nie użyty."
+   }
+  },
+  {
+   "ref": "streets:waleriana_tumanowicza",
+   "decision": "corrected",
+   "reason": "Label uchwały zawierał imię i nazwisko zamiast nazwy ulicy „Waleriana Tumanowicza”; EN „major of the Polish Army infantry” i „Legions soldier” były nienaturalne, a biogram pomijał Legiony i podziemie (w tym WiN), cytat zaś nie obejmował nazwiska.",
+   "fixed": {
+    "ref": "streets:waleriana_tumanowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Walerian Tumanowicz",
+       "birth": 1894,
+       "death": 1947,
+       "wiki": "W1",
+       "role": {
+        "pl": "major piechoty Wojska Polskiego, żołnierz Legionów Polskich, oficer ZWZ-AK i WiN",
+        "en": "infantry major in the Polish Army, soldier of the Polish Legions, officer of the ZWZ-AK and WiN",
+        "de": "Major der Infanterie der Polnischen Armee, Soldat der Polnischen Legionen, Offizier der ZWZ-AK und der WiN"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Walerian Józef Tumanowicz, ps. „Jagodziński” (ur. 1 marca 1894 w Banilli Ruskiej, zm. 13 listopada 1947 w Krakowie) – Ormianin, żołnierz Legionów Polskich, major piechoty Wojska Polskiego, oficer ZWZ-AK oraz DSZ, „NIE” i WiN"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "15/ ul. Waleriana Tumanowicza - położonej w Dzielnicy IV"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę, dotąd bezimienną, nazwano w 1995 r. od Waleriana Tumanowicza (1894–1947), majora piechoty Wojska Polskiego, żołnierza Legionów Polskich, oficera ZWZ-AK i WiN.",
+      "en": "The previously unnamed street was named in 1995 after Walerian Tumanowicz (1894–1947), an infantry major in the Polish Army, soldier of the Polish Legions and officer of the ZWZ-AK and WiN.",
+      "de": "Die bis dahin namenlose Straße wurde 1995 nach Walerian Tumanowicz (1894–1947) benannt, einem Major der Infanterie der Polnischen Armee, Soldaten der Polnischen Legionen und Offizier der ZWZ-AK und der WiN."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Waleriana Tumanowicza"
+      },
+      {
+       "id": "W1",
+       "quote": "żołnierz Legionów Polskich, major piechoty Wojska Polskiego, oficer ZWZ-AK oraz DSZ, „NIE” i WiN"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Waleriana Tumanowicza",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 15/ ul. Waleriana Tumanowicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z W1. Stary opis niepotwierdzony, nie użyty."
+   }
+  }
+ ]
+}

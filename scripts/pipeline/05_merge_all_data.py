@@ -15,6 +15,10 @@ Scala wszystkie moduły pipeline:
 Generuje ostateczny plik: data/krakow_streets.geojson (< 6.5 MB)
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import os
 import re

@@ -1,0 +1,25 @@
+{
+  "scope_id": "S04-C-SOURCE-BATCH-005:r03",
+  "created_at": "2026-12-24",
+  "coordinator": "claude-opus-5-6",
+  "extends": {
+    "path": "docs/audits/coordination/S04-C-SOURCE-BATCH-005_r02_scope.json",
+    "sha256": "b51d29d2f44da185cd0189d0990c67aa01289f943f027c5777abe3145b4746c0"
+  },
+  "base": "data/curation/patches/S04-C-SOURCE-BATCH-005/r02/",
+  "base_revision_manifest_sha256": "09f7c041dc4a155f6e4ba2c69376951fd5c8521e1ee1bad1dce16b0f33a261da",
+  "required_changes": [
+    {
+      "file": "time_classifications.json",
+      "entry": "s04c:entry:0219",
+      "field": "full_semantic_interpretation",
+      "before": "Salzs 1411",
+      "after": "Salis 1411",
+      "reason": "Siodma kopia tej samej narracji autorskiej, pominieta w zakresie r02. Pola source_context_ocr (surowy OCR) bez zmian."
+    }
+  ],
+  "allowed_paths": [
+    "data/curation/patches/S04-C-SOURCE-BATCH-005/r03/"
+  ],
+  "unchanged": "wszystko poza wskazanym polem i pochodnymi hashami/raportem"
+}

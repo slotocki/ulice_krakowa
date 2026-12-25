@@ -1,0 +1,2600 @@
+{
+ "pack": "R34",
+ "items": [
+  {
+   "ref": "streets:podwale",
+   "decision": "fixed",
+   "reason": "Nazwa Kapucyńska z drugiej połowy XIX w. obowiązywała tylko do zmiany w 1881 r., więc zakres zdarzenia skrócono do 1851–1881.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zakres 1851–1881 (druga połowa XIX w. do zmiany nazwy w 1881 r.)."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "W 1881 r. Rada Miejska nadała nazwę Podwale dzisiejszej ulicy, dotąd Kapucyńskiej; wcześniej nazwa ta oznaczała obecną ul. Dunajewskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:podwale",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu podwalem nazywano zarówno cały teren wokół murów miejskich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od średniowiecznego określenia „podwale”, oznaczającego teren wokół murów miejskich i okalającą miasto drogę. W źródle z 1807 r. prawie cała ta droga od bramy Wiślnej do bramy Nowej występuje pod nazwą Wallgasse. W drugiej połowie XIX w. ulica nosiła nazwę Kapucyńska, od sąsiedztwa klasztoru i kościoła Kapucynów, a Podwalem nazywano obecną ul. Dunajewskiego. W 1881 r. Rada Miejska rozciągnęła nazwę Podwale także na ul. Kapucyńską, a w 1907 r. ul. Dunajewskiego otrzymała osobną nazwę.",
+      "en": "The name comes from the medieval term “podwale”, meaning the area around the town walls and the road encircling the town. In a source from 1807 almost the whole of this road between the Wiślna and Nowa gates appears as Wallgasse. In the second half of the 19th century the street was called Kapucyńska, after the nearby Capuchin monastery and church, while the name Podwale was used for what is now Dunajewskiego Street. In 1881 the City Council extended the name Podwale to Kapucyńska Street as well, and in 1907 Dunajewskiego Street received a name of its own.",
+      "de": "Der Name geht auf den mittelalterlichen Begriff „podwale“ zurück, der das Gebiet um die Stadtmauern und den um die Stadt führenden Weg bezeichnete. In einer Quelle von 1807 erscheint fast dieser gesamte Weg zwischen dem Wiślna-Tor und dem Nowa-Tor als Wallgasse. In der zweiten Hälfte des 19. Jahrhunderts hieß die Straße nach dem nahen Kapuzinerkloster und der Kapuzinerkirche Kapucyńska, während die heutige ulica Dunajewskiego als Podwale bezeichnet wurde. 1881 dehnte der Stadtrat den Namen Podwale auch auf die ulica Kapucyńska aus, und 1907 erhielt die ulica Dunajewskiego einen eigenen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu podwalem nazywano zarówno cały teren wokół murów miejskich, jak i okalającą miasto drogę"
+      },
+      {
+       "id": "M1",
+       "quote": "W W 1807 prawie cała ta droga pod murami od bramy Wiślnej aż do bramy Nowej nazwana jest Wallgasse"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. dzisiejsza ul. Podwale nosiła nazwę ul. Kapucyńskiej (z powodu sąsiedztwa klasztoru i kościoła Kapucynów), Podwalem zaś nazywano obecną ul. Dunajewskiego"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 Rada Miejska postanowiła rozciągnąć nazwę Podwale także i na ówczesną ul. Kapucyńską (DRK 1881); w r. 1907 z kolei osobną nazwę otrzymała ul. Dunajewskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Foot of the rampart",
+     "de": "Fuß des Walls"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wallgasse",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "W W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "W W 1807 prawie cała ta droga pod murami od bramy Wiślnej aż do bramy Nowej nazwana jest Wallgasse"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kapucyńska",
+      "precision": "range",
+      "start": 1851,
+      "end": 1881,
+      "original_label": "W drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. dzisiejsza ul. Podwale nosiła nazwę ul. Kapucyńskiej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Podwale",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881 Rada Miejska postanowiła rozciągnąć nazwę Podwale",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 Rada Miejska postanowiła rozciągnąć nazwę Podwale także i na ówczesną ul. Kapucyńską"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:powstania_warszawskiego",
+   "decision": "fixed",
+   "reason": "Etykietą zdarzenia był polski opis drogi, nie nazwa; wpisano nazwę obiektu, a opis drogi wojskowej podaje tekst we wszystkich językach. W DE poprawiono zapis dekady.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Etykiety zdarzeń nie są tłumaczone, dlatego opis zastąpiono nazwą obiektu; “strategic military road” i „strategische Militärstraße“ są w tekście."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1990,
+    "reason": "Uchwała z 8 września 1990 r. zmieniła nazwę Powstańców Warszawy na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:powstania_warszawskiego",
+    "category": "event_date",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "w r. 1990 otrzymała nazwę obecną. Obie te nazwy miały charakter pamiątkowy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Aleja powstała jako wojskowa droga strategiczna wzdłuż fortyfikacji miejskich budowanych w latach 1855–1870. W 1912 r. otrzymała związaną z nimi nazwę ul. Okopy. Po przebudowie pod koniec lat 50. XX w. przemianowano ją na al. Powstańców Warszawy, a w 1990 r. na al. Powstania Warszawskiego. Obie późniejsze nazwy miały charakter pamiątkowy; obecna odnosi się do powstania warszawskiego.",
+      "en": "The avenue originated as a strategic military road along the city fortifications built in 1855–1870. In 1912 it was given a name connected with them, ul. Okopy (“entrenchments”). After reconstruction in the late 1950s it was renamed al. Powstańców Warszawy, and in 1990 al. Powstania Warszawskiego. Both later names were commemorative; the present one refers to the Warsaw Uprising.",
+      "de": "Die Allee entstand als strategische Militärstraße entlang der 1855–1870 errichteten Stadtbefestigungen. 1912 erhielt sie den darauf bezogenen Namen ul. Okopy („Schanzen“). Nach einem Umbau Ende der 1950er-Jahre wurde sie in al. Powstańców Warszawy umbenannt, 1990 in al. Powstania Warszawskiego. Beide späteren Namen dienten dem Gedenken; der heutige bezieht sich auf den Warschauer Aufstand."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Gdy w L 1855-1870 budowano w tym miejscu kolejne fortyfikacje miejskie, powstała wzdłuż nich tzw. wojskowa droga strategiczna."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) otrzymała nazwę ul. Okopy (związaną oczywiście ze wspomnianymi fortyfikacjami)."
+      },
+      {
+       "id": "M1",
+       "quote": "Po przebudowie pod koniec lat pięćdziesiątych przemianowano ją na al. Powstańców Warszawy (W 1961), zaś w r. 1990 otrzymała nazwę obecną. Obie te nazwy miały charakter pamiątkowy."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 2. Zmienia się nazwy następujących ulic i placów: 4/ Al. Powstańców Warszawy na Al. Powstania Warszawskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Warsaw Uprising",
+     "de": "Warschauer Aufstand"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Powstania Warszawskiego",
+      "precision": "range",
+      "start": 1855,
+      "end": 1870,
+      "original_label": "w L 1855-1870",
+      "ev": {
+       "id": "M1",
+       "quote": "Gdy w L 1855-1870 budowano w tym miejscu kolejne fortyfikacje miejskie, powstała wzdłuż nich tzw. wojskowa droga strategiczna."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Okopy",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912 (DRK 1912)",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) otrzymała nazwę ul. Okopy (związaną oczywiście ze wspomnianymi fortyfikacjami)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Powstańców Warszawy",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "pod koniec lat pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Po przebudowie pod koniec lat pięćdziesiątych przemianowano ją na al. Powstańców Warszawy (W 1961), zaś w r. 1990 otrzymała nazwę obecną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Powstania Warszawskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 2. Zmienia się nazwy następujących ulic i placów: 4/ Al. Powstańców Warszawy na Al. Powstania Warszawskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:profesora_adama_bochnaka",
+   "decision": "kept",
+   "reason": "Usterka dotyczy tylko podpisu ilustracji, a etykieta zgadza się z aktem i biogramem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Podpis ilustracji naprawiono poza etykietą."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę ul. Oskara Langego na ul. Prof. Adama Bochnaka."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:pulkownika_pilota_stefana_laszkiewicza",
+   "decision": "kept",
+   "reason": "Usterka dotyczy tylko tytułu uzasadnienia w EN/DE; rozbieżne daty śmierci tekst już objaśnia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuły „Uzasadnienie do uchwały” są tłumaczone w kodzie."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2016,
+    "reason": "Uchwała z 26 października 2016 r. nadała nazwę bezimiennej przecznicy ul. Mogilskiej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:samorzadowa",
+   "decision": "fixed",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: „samorządowy”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 14 maja 1997 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:samorzadowa",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „samorządowy”, odnoszącego się do samorządu. Uchwałą z 14 maja 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “samorządowy”, relating to local government. A resolution of 14 May 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „samorządowy“ abgeleitet, das sich auf die kommunale Selbstverwaltung bezieht. Mit Beschluss vom 14. Mai 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Local government",
+     "de": "Kommunal"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Samorządowa",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 8/ ul. Samorządowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Stary opis pominięty."
+   }
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "decision": "fixed",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: „sanatoryjny”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Uchwałą z 19 listopada 1997 r. nazwę nadano ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:sanatoryjna",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „sanatoryjny”, czyli związany z sanatorium. Uchwałą z 19 listopada 1997 r. nadano ją ulicy, która dotąd nie miała nazwy.",
+      "en": "The name is formed from the adjective “sanatoryjny”, meaning related to a sanatorium. A resolution of 19 November 1997 gave it to a street that had no name until then.",
+      "de": "Der Name ist vom Adjektiv „sanatoryjny“ abgeleitet, das sich auf ein Sanatorium bezieht. Mit Beschluss vom 19. November 1997 wurde er einer bis dahin unbenannten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sanatorium",
+     "de": "Sanatorium"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sanatoryjna",
+      "precision": "day",
+      "start": "1997-11-19",
+      "end": null,
+      "original_label": "z dnia 1997-11-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCVII/914/97 z dnia 1997-11-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Sanatoryjna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt tylko nadaje nazwę, bez motywacji; znaczenie odczytane z przymiotnika. Opis osiedla Swoszowice (W) dotyczy dzielnicy, nie ulicy; pominięty."
+   }
+  },
+  {
+   "ref": "streets:stanislawa_mitery",
+   "decision": "fixed",
+   "reason": "Tekst podaje teraz oba lata śmierci ze źródeł (1915 i 1916). Poprawiono przypadek w DE, a wytyczenie ograniczono do 1937 r., gdy ulica dostała nazwę.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Daty życia z rozbieżnością dodano w pierwszym zdaniu PL/EN/DE."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1991,
+    "reason": "Nazwę Mitery nadano w 1937 r., w 1952 r. zastąpiono ją nazwą Kaletników, a w 1991 r. przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stanislawa_mitery",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Mitera",
+       "birth": 1890,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "polonista, działacz harcerski i Sokoła, żołnierz Legionów",
+        "en": "scholar of Polish language and literature, scouting and Sokół activist, Legions soldier",
+        "de": "Polonist, Pfadfinder- und Sokół-Aktivist, Legionär"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "STANISŁAW MITERA (1890-1916), polonista, autor prac o ks. Piotrze Skardze, działacz organizacji harcerskiej i Sokoła, żołnierz Legionów; poległ w bitwie pod Kostiuchnówką"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 10 sierpnia 1890 w Skołyszynie, zm. 22 listopada 1915 pod Kostiuchnówką)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "STANISŁAW MITERA (1890-1916), polonista, autor prac o ks. Piotrze Skardze, działacz organizacji harcerskiej i Sokoła, żołnierz Legionów; poległ w bitwie pod Kostiuchnówką"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stanisława Miterę (ur. 1890, zm. 1915 lub 1916), polonistę, działacza harcerskiego i żołnierza Legionów, który poległ pod Kostiuchnówką. Nazwę nadano w 1937 r.; w latach 1952–1991 ulica nosiła nazwę Kaletników, a w 1991 r. przywrócono pierwotną nazwę.",
+      "en": "The name commemorates Stanisław Mitera (born 1890, died 1915 or 1916), a scholar of Polish language and literature, scouting activist and Legions soldier who fell at Kostiuchnówka. The name was given in 1937; from 1952 to 1991 the street was called Kaletników, and in 1991 the original name was restored.",
+      "de": "Der Name erinnert an Stanisław Mitera (geb. 1890, gest. 1915 oder 1916), einen Polonisten, Pfadfinderaktivisten und Legionär, der bei Kostiuchnówka fiel. Der Name wurde 1937 vergeben; von 1952 bis 1991 hieß die Straße Kaletników, 1991 wurde der ursprüngliche Name wiederhergestellt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "STANISŁAW MITERA (1890-1916), polonista, autor prac o ks. Piotrze Skardze, działacz organizacji harcerskiej i Sokoła, żołnierz Legionów; poległ w bitwie pod Kostiuchnówką"
+      },
+      {
+       "id": "M1",
+       "quote": "wytyczona w drugiej połowie lat trzydziestych XX w., w r. 1837 otrzymała nazwę ul. S. Mitery (DRK 1937)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 nadano jej nazwę ul. Kaletników"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 3/ ul. Kaletników - na ul. Stanisława Mitery"
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 10 sierpnia 1890 w Skołyszynie, zm. 22 listopada 1915 pod Kostiuchnówką)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Stanisława Mitery",
+      "precision": "range",
+      "start": 1935,
+      "end": 1937,
+      "original_label": "wytyczona w drugiej połowie lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w drugiej połowie lat trzydziestych XX w., w r. 1837 otrzymała nazwę ul. S. Mitery (DRK 1937)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Stanisława Mitery",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "(DRK 1937)",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w drugiej połowie lat trzydziestych XX w., w r. 1837 otrzymała nazwę ul. S. Mitery (DRK 1937)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Kaletników",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 nadano jej nazwę ul. Kaletników"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Stanisława Mitery",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 3/ ul. Kaletników - na ul. Stanisława Mitery"
+      }
+     }
+    ],
+    "flags": [
+     "dates_conflict"
+    ],
+    "note": "Monografia podaje zgon 1916, W1 1915; death=null, obie daty są w tekście. W OCR hasła jest „1837”, zapewne błąd za 1937 (DRK 1937). Wytyczenie najpóźniej w 1937 r., bo wtedy ulica dostała nazwę."
+   }
+  },
+  {
+   "ref": "streets:stanislawa_tomkowicza",
+   "decision": "kept",
+   "reason": "Usterka dotyczy tylko podpisu ilustracji, a etykieta zgadza się z aktem i biogramem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Podpis ilustracji naprawiono poza etykietą."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Uchwałą z 24 maja 1995 r. zmieniono ul. Owsianą Boczną na ul. Stanisława Tomkowicza."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:staromostowa",
+   "decision": "fixed",
+   "reason": "Nazwa zapisana w 1880 r. nie mogła powstać później; zakres na osi i w nagłówku ustalono na 1851–1880.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Oś i nagłówek: 1851–1880."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1880,
+    "reason": "M1: ulicę zaczęto nazywać Staromostową w drugiej połowie XIX w., a nazwę zapisano już w 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:staromostowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "dawne połączenie, które znalazło się na uboczu i straciło znaczenie, zaczęto w drugiej połowie XIX w. nazywać ul. Staromostową (W 1880)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do starego mostu. Ulica istniała już w XVIII w. jako dojazd do pływającego mostu Wielickiego, łączącego Kazimierz z drugim brzegiem Wisły. W 1802 r. w tym samym miejscu zbudowano most stały, zniszczony przez powódź w 1813 r. Następny most (1844–1846) powstał gdzie indziej; dawne połączenie straciło znaczenie i w drugiej połowie XIX w. zaczęto je nazywać Staromostową (zapis z 1880 r.).",
+      "en": "The name refers to an old bridge. The street already existed in the 18th century as the approach to the floating Wielicki Bridge, which linked Kazimierz with the other bank of the Vistula. In 1802 a permanent bridge was built on the same site; it was destroyed by a flood in 1813. The next bridge (1844–1846) was built elsewhere; the old route lost its importance and in the second half of the 19th century came to be called Staromostowa (recorded in 1880).",
+      "de": "Der Name bezieht sich auf eine alte Brücke. Die Straße bestand bereits im 18. Jahrhundert als Zufahrt zur schwimmenden Wielicki-Brücke, die Kazimierz mit dem anderen Weichselufer verband. 1802 wurde an derselben Stelle eine feste Brücke gebaut, die 1813 von einem Hochwasser zerstört wurde. Die nächste Brücke (1844–1846) entstand an anderer Stelle; die alte Verbindung verlor an Bedeutung, und in der zweiten Hälfte des 19. Jahrhunderts begann man, sie Staromostowa zu nennen (belegt 1880)."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "stanowiła wówczas dojazd do mostu pływającego, tzw. mostu Wielickiego, który łączył Kazimierz z drugim brzegiem Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "most ten zniszczyła wielka powódź w r. 1813. Następny most powstał już w innym miejscu"
+      },
+      {
+       "id": "M1",
+       "quote": "dawne połączenie, które znalazło się na uboczu i straciło znaczenie, zaczęto w drugiej połowie XIX w. nazywać ul. Staromostową (W 1880)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Old Bridge",
+     "de": "Alte Brücke"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Staromostowa",
+      "precision": "range",
+      "start": 1851,
+      "end": 1880,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "dawne połączenie, które znalazło się na uboczu i straciło znaczenie, zaczęto w drugiej połowie XIX w. nazywać ul. Staromostową (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Staromostowa",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "(W 1880)",
+      "ev": {
+       "id": "M1",
+       "quote": "dawne połączenie, które znalazło się na uboczu i straciło znaczenie, zaczęto w drugiej połowie XIX w. nazywać ul. Staromostową (W 1880)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:studencka",
+   "decision": "fixed",
+   "reason": "Nazwę zapisano już w 1878 r., więc nadanie w drugiej połowie XIX w. mieści się w latach 1851–1878.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zakres nadania 1851–1878; nagłówek bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę Studencka z XIX w. zmieniono w 1934 r., a przywrócono w 1990 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:studencka",
+    "category": "people_group",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną (motywowaną przez bliskie sąsiedztwo uniwersytetu i jego studentów) nadano ulicy w drugiej połowie XIX w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica istniała jako bezimienna droga już w XVIII w., na odcinku między ul. Garncarską a Loretańską. Nazwę, nawiązującą do bliskiego sąsiedztwa uniwersytetu i jego studentów, nadano w drugiej połowie XIX w. W 1896 r. wytyczono przedłużenie ulicy do ul. Podwale. W 1934 r. nazwę zmieniono na ul. Bronisława Pierackiego, a w 1951 r. na ul. Karola Świerczewskiego; pierwotną przywrócono w 1990 r.",
+      "en": "The street already existed in the 18th century as an unnamed road between ulica Garncarska and ulica Loretańska. The name, which refers to the close proximity of the university and its students, was given in the second half of the 19th century. In 1896 an extension of the street to ulica Podwale was laid out. In 1934 the name was changed to ul. Bronisława Pierackiego and in 1951 to ul. Karola Świerczewskiego; the original one was restored in 1990.",
+      "de": "Die Straße bestand bereits im 18. Jahrhundert als namenloser Weg zwischen der ulica Garncarska und der ulica Loretańska. Der Name, der auf die unmittelbare Nähe der Universität und ihrer Studenten anspielt, wurde in der zweiten Hälfte des 19. Jahrhunderts vergeben. 1896 wurde die Verlängerung der Straße bis zur ulica Podwale angelegt. 1934 wurde der Name in ul. Bronisława Pierackiego und 1951 in ul. Karola Świerczewskiego geändert; der ursprüngliche wurde 1990 wiederhergestellt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną (motywowaną przez bliskie sąsiedztwo uniwersytetu i jego studentów) nadano ulicy w drugiej połowie XIX w."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 9/ ul. Gen. Karola Świerczewskiego na ul. Studencką"
+      },
+      {
+       "id": "M1",
+       "quote": "Przedłużenie do ul. Podwale wytyczono w r. 1896 (DRK 1896)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1934 nazwę zmieniono na ul. Bronisława Pierackiego, a w r. 1951 - na ul. Karola Świerczewskiego. Pierwotną nazwę przywrócono w r. 1990."
+      },
+      {
+       "id": "M1",
+       "quote": "Jako bezimienna droga (na odcinku pomiędzy ul. Garncarską a Loretańską) istniała na pewno już w XVIII w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Students'",
+     "de": "Studenten"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "ulica Studencka",
+      "precision": "range",
+      "start": 1851,
+      "end": 1878,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną (motywowaną przez bliskie sąsiedztwo uniwersytetu i jego studentów) nadano ulicy w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Uliczka Studencka",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "nadano ulicy w drugiej połowie XIX w. (Uliczka Studencka P 1878)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "ulica Studencka",
+      "precision": "year",
+      "start": 1896,
+      "end": null,
+      "original_label": "w r. 1896",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie do ul. Podwale wytyczono w r. 1896 (DRK 1896) w miejscu rozparcelowanej posiadłości Wodzickich"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Bronisława Pierackiego",
+      "precision": "year",
+      "start": 1934,
+      "end": null,
+      "original_label": "W r. 1934 nazwę zmieniono na ul. Bronisława Pierackiego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1934 nazwę zmieniono na ul. Bronisława Pierackiego, a w r. 1951 - na ul. Karola Świerczewskiego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Karola Świerczewskiego",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "w r. 1951 - na ul. Karola Świerczewskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1934 nazwę zmieniono na ul. Bronisława Pierackiego, a w r. 1951 - na ul. Karola Świerczewskiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Studencka",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 9/ ul. Gen. Karola Świerczewskiego na ul. Studencką"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogramy dawnych patronów (Pierackiego, Świerczewskiego) pominięto, bo nie dotyczą obecnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:szpitalna",
+   "decision": "fixed",
+   "reason": "M1 wyprowadza nazwę wprost od szpitala, a nazwa od św. Ducha była osobna i zanikła; nie ma tu patrona, nawet pośredniego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = none."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1310,
+    "reason": "Najstarszy zapis dzisiejszej nazwy, w postaci niemieckiej „In dem Spitlere gasse”, pochodzi z 1310 r.; zapis z 1306 r. dotyczy nazwy Św. Krzyża."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:szpitalna",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Zabytkowe budynki klasztoru, szpitala (od którego wzięła nazwę ulica) i kościoła Św. Ducha"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od szpitala Szpitalników św. Ducha, zwanych duchakami; budynki ich klasztoru, szpitala i kościoła rozebrano w 1886 r. pod budowę teatru. Przebieg ulicy jest prawdopodobnie śladem drogi sprzed lokacji miasta. Najwcześniej, w 1306 r., zapisano nazwę od kościoła Św. Krzyża, a w 1310 r. pojawiła się nazwa od szpitala; rzadziej używano nazwy ulica Św. Ducha. Forma Szpitalna ustaliła się w XVIII w. W 1893 r. o mało nie przemianowano ulicy na Teatralną.",
+      "en": "The name comes from the hospital of the Hospitallers of the Holy Spirit, popularly called duchacy; the buildings of their monastery, hospital and church were demolished in 1886 to make way for a theatre. The course of the street probably follows a road older than the town’s charter. The earliest recorded name, from 1306, referred to the Church of the Holy Cross, and in 1310 the name derived from the hospital appeared; less often the street was called ulica Św. Ducha (Holy Spirit Street). The form Szpitalna became established in the 18th century. In 1893 the street was almost renamed Teatralna.",
+      "de": "Der Name stammt vom Spital der Hospitaliter vom Heiligen Geist, im Volksmund duchacy genannt; die Gebäude ihres Klosters, Spitals und ihrer Kirche wurden 1886 für den Bau eines Theaters abgerissen. Der Verlauf der Straße geht wahrscheinlich auf einen Weg aus der Zeit vor der Lokation der Stadt zurück. Der früheste Beleg von 1306 bezieht sich auf die Heilig-Kreuz-Kirche, 1310 erschien der vom Spital abgeleitete Name; seltener wurde die Straße ulica Św. Ducha (Heilig-Geist-Straße) genannt. Die Form Szpitalna setzte sich im 18. Jahrhundert durch. 1893 wäre die Straße beinahe in Teatralna umbenannt worden."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Przebieg jej jest prawdopodobnie śladem przedlokacyjnej drogi, łączącej klasztor 00. Dominikanów z klasztorem i szpitalem Szpitalników Św. Ducha, zwanych potocznie duchakami"
+      },
+      {
+       "id": "M1",
+       "quote": "Zabytkowe budynki klasztoru, szpitala (od którego wzięła nazwę ulica) i kościoła Św. Ducha, pochodzące z XIV w., rozebrano w r. 1886, aby zrobić miejsce pod projektowany teatr"
+      },
+      {
+       "id": "M1",
+       "quote": "pierwsze zanotowane określenia ulicy jako ulicy Św. Krzyża: In der gassen, do man geit zchu deme heyligen crvce 1306"
+      },
+      {
+       "id": "M1",
+       "quote": "Niewiele później pojawiła się nazwa dzisiejsza: In dem Spitlere gasse 1310 RmK I, 148"
+      },
+      {
+       "id": "M1",
+       "quote": "choć stosunkowo najrzadziej - używano nazwy ulica Św. Ducha: In platea sancti Spiritus 1336"
+      },
+      {
+       "id": "M1",
+       "quote": "W XVIII w. ustaliła się forma ulica Szpitalna (P 1785)"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1893 (DRK 1893) o mało nie przemianowano ulicy - w związku z budową nowego teatru"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hospital",
+     "de": "Spital"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Św. Krzyża",
+      "precision": "year",
+      "start": 1306,
+      "end": null,
+      "original_label": "1306",
+      "ev": {
+       "id": "M1",
+       "quote": "pierwsze zanotowane określenia ulicy jako ulicy Św. Krzyża: In der gassen, do man geit zchu deme heyligen crvce 1306"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "In dem Spitlere gasse",
+      "precision": "year",
+      "start": 1310,
+      "end": null,
+      "original_label": "In dem Spitlere gasse 1310",
+      "ev": {
+       "id": "M1",
+       "quote": "Niewiele później pojawiła się nazwa dzisiejsza: In dem Spitlere gasse 1310 RmK I, 148"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Św. Ducha",
+      "precision": "year",
+      "start": 1336,
+      "end": null,
+      "original_label": "In platea sancti Spiritus 1336",
+      "ev": {
+       "id": "M1",
+       "quote": "używano nazwy ulica Św. Ducha: In platea sancti Spiritus 1336 RmK I, 1190"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Spytalna",
+      "precision": "year",
+      "start": 1464,
+      "end": null,
+      "original_label": "in platea Spytalna wlgariter nuncupata 1464",
+      "ev": {
+       "id": "M1",
+       "quote": "Domus hospitalis ... in platea Spytalna wlgariter nuncupata 1464 KmK 457"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szpitalna",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "ulica Szpitalna (P 1785)",
+      "ev": {
+       "id": "M1",
+       "quote": "W XVIII w. ustaliła się forma ulica Szpitalna (P 1785)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:sndora_petfiego",
+   "decision": "kept",
+   "reason": "Etykieta już zawiera zastrzeżenie „prawdopodobnie 1849” i flagę circa_life_dates; brakowało tylko oznaczenia na karcie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "„Ok.” przy zwrocie „prawdopodobnie 31 lipca 1849” rozpoznaje już kod wydania."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Uchwała z 1995 r. objęła nazwą tylko przedłużenie „obecnej ul. Sandora Petoefiego”; jest to najstarszy zapis nazwy w dowodach, a rok pierwotnego nadania nie jest znany. Ujednolicenie: współczesny akt o przebiegu lub pisowni nie jest podawany jako „poświadczenie” w nagłówku."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:slowianska",
+   "decision": "fixed",
+   "reason": "Przymiotnik odnosi się do słowiańskich benedyktynów i ich kościoła, a nie do osoby ani wezwania, więc dopisek o pośrednim patronie był mylący.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = none."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1850,
+    "end": 1880,
+    "reason": "Nazwę nadano w drugiej połowie XIX w., nie później niż w 1880 r., z którego pochodzi pierwszy zapis."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:slowianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest związana z kościołem św. Krzyża, który stał w tym miejscu. Ufundowali go królowa Jadwiga i król Władysław Jagiełło dla słowiańskich benedyktynów sprowadzonych z Pragi; rozebrano go w 1817 r. Ulica w swoim późniejszym kształcie powstała w XIX w.; na planie z 1836 r. była jeszcze bezimienna, a nazwę otrzymała w drugiej połowie XIX w.",
+      "en": "The name is linked to the Church of the Holy Cross, which stood on this site. It was founded by Queen Jadwiga and King Władysław Jagiełło for Slavic Benedictines brought from Prague, and was demolished in 1817. The street in its later form dates from the 19th century; it was still unnamed on a plan of 1836 and received its name in the second half of the 19th century.",
+      "de": "Der Name hängt mit der Heilig-Kreuz-Kirche zusammen, die an dieser Stelle stand. Königin Hedwig und König Władysław Jagiełło stifteten sie für slawische Benediktiner, die aus Prag geholt worden waren; 1817 wurde sie abgerissen. Die Straße in ihrer späteren Form stammt aus dem 19. Jahrhundert; auf einem Plan von 1836 war sie noch namenlos, ihren Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W miejscu tym królowa Jadwiga i król Władysław JagIełło ufundowali dla sprowadzonych z Pragi słowiańskich zakonników - benedyktynów - kościół Św. Krzyża"
+      },
+      {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "kościół zaś został rozebrany w r. 1817"
+      },
+      {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Slavic",
+     "de": "Slawisch"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Słowiańska",
+      "precision": "century",
+      "start": 1801,
+      "end": 1900,
+      "original_label": "XIX-wieczną",
+      "ev": {
+       "id": "M1",
+       "quote": "ale ulica w obecnym kształcie ma metrykę XIX-wieczną."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Słowiańska",
+      "precision": "range",
+      "start": 1850,
+      "end": 1880,
+      "original_label": "nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Słowiańska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna jeszcze na P 1836, nazwę (związaną ze wspomnianym kościołem) otrzymała w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wikipedia (W1) nie została użyta jako źródło nazewnicze."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_rejtana",
+   "decision": "fixed",
+   "reason": "Tekst objaśnia rozbieżny rok urodzenia (1742 w W1, 1746 w M1); w DE poprawiono przypadek dopowiedzenia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Jedno zdanie o obu latach w PL/EN/DE; karta nadal 1742."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "DE: „den Abgeordneten der Woiwodschaft Nowogródek”."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1890,
+    "end": 1900,
+    "reason": "Ulica otrzymała nazwę pod koniec XIX w.; zapisano ją w źródle z 1900 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_rejtana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Rejtan",
+       "birth": 1742,
+       "death": 1780,
+       "wiki": "W1",
+       "role": {
+        "pl": "poseł województwa nowogródzkiego na Sejm Rozbiorowy",
+        "en": "deputy of the Nowogródek Voivodeship to the Partition Sejm",
+        "de": "Abgeordneter der Woiwodschaft Nowogródek auf dem Teilungssejm"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Reytan (Rejtan, Reyten) herbu Rejtan (ur. 20 sierpnia 1742 w Hruszówce, zm. 8 sierpnia 1780 tamże) – poseł województwa nowogródzkiego na Sejm Rozbiorowy w Warszawie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ REJTAN (1746-1780), poseł z województwa nowogródzkiego na sejm w r. 1773, wsławiony bohaterskim oporem przeciw decyzji o I rozbiorze Polski."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Tadeusza Rejtana (1742–1780), posła województwa nowogródzkiego, który w 1773 r. stawił bohaterski opór przeciw decyzji o I rozbiorze Polski. Źródła różnią się co do roku jego urodzenia: podają 1742 albo 1746. Ulica powstała i otrzymała nazwę pod koniec XIX w.",
+      "en": "The name honours Tadeusz Rejtan (1742–1780), deputy of the Nowogródek Voivodeship, who in 1773 offered heroic resistance to the decision on the First Partition of Poland. Sources differ on the year of his birth, giving either 1742 or 1746. The street was built and received its name at the end of the 19th century.",
+      "de": "Der Name ehrt Tadeusz Rejtan (1742–1780), den Abgeordneten der Woiwodschaft Nowogródek, der 1773 heldenhaften Widerstand gegen die Entscheidung über die Erste Teilung Polens leistete. Die Quellen nennen unterschiedliche Geburtsjahre: 1742 oder 1746. Die Straße entstand und erhielt ihren Namen am Ende des 19. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę pod koniec XIX w. (W 1900)."
+      },
+      {
+       "id": "M1",
+       "quote": "TADEUSZ REJTAN (1746-1780), poseł z województwa nowogródzkiego na sejm w r. 1773, wsławiony bohaterskim oporem przeciw decyzji o I rozbiorze Polski."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 20 sierpnia 1742 w Hruszówce, zm. 8 sierpnia 1780 tamże)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Tadeusza Rejtana",
+      "precision": "range",
+      "start": 1890,
+      "end": 1900,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę pod koniec XIX w. (W 1900)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Tadeusza Rejtana",
+      "precision": "range",
+      "start": 1890,
+      "end": 1900,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę pod koniec XIX w. (W 1900)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ulica Tadeusza Rejtana",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "W 1900",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę pod koniec XIX w. (W 1900)."
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Urodziny: W podaje 1742, monografia 1746; na karcie data z W, rozbieżność objaśniona w tekście. „W 1900” to poświadczenie w wykazie, nie rok nadania nazwy; zakres 1890–1900 oddaje „pod koniec XIX w.”."
+   }
+  },
+  {
+   "ref": "streets:teofila_lenartowicza",
+   "decision": "fixed",
+   "reason": "Tekst objaśnia rozbieżny rok śmierci (1893 w W1, 1892 w M1).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Jedno zdanie o obu latach w PL/EN/DE; karta nadal 1893."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1894,
+    "reason": "Monografia: wytyczona w 1893 r., nazwę otrzymała w 1894 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:teofila_lenartowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Teofil Lenartowicz",
+       "birth": 1822,
+       "death": 1893,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta romantyczny, etnograf, rzeźbiarz i konspirator",
+        "en": "Polish romantic poet, ethnographer, sculptor and conspirator",
+        "de": "polnischer romantischer Dichter, Ethnograf, Bildhauer und Verschwörer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Teofil Aleksander Lenartowicz herbu Pobóg (ur. 27 lutego 1822 w Warszawie, zm. 3 lutego 1893 we Florencji) – polski poeta romantyczny, etnograf, rzeźbiarz i konspirator."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TEOFIL LENARTOWICZ (1822-1892), poeta i rzeźbiarz."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Teofila Lenartowicza (1822–1893), polskiego poetę romantycznego i rzeźbiarza. Źródła różnią się co do roku jego śmierci: podają 1892 albo 1893. Ulicę wytyczono w 1893 r., a nazwę otrzymała w 1894 r. Pierwotnie biegła od ul. Siemiradzkiego do al. Słowackiego; w latach trzydziestych XX w. przedłużono ją do ul. Sienkiewicza.",
+      "en": "The name commemorates Teofil Lenartowicz (1822–1893), a Polish romantic poet and sculptor. Sources differ on the year of his death, giving either 1892 or 1893. The street was laid out in 1893 and received its name in 1894. Originally it ran from ulica Siemiradzkiego to Aleja Słowackiego; in the 1930s it was extended to ulica Sienkiewicza.",
+      "de": "Der Name erinnert an Teofil Lenartowicz (1822–1893), einen polnischen romantischen Dichter und Bildhauer. Die Quellen nennen unterschiedliche Todesjahre: 1892 oder 1893. Die Straße wurde 1893 angelegt und erhielt 1894 ihren Namen. Ursprünglich verlief sie von der ulica Siemiradzkiego bis zur Aleja Słowackiego; in den 1930er-Jahren wurde sie bis zur ulica Sienkiewicza verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      },
+      {
+       "id": "M1",
+       "quote": "TEOFIL LENARTOWICZ (1822-1892), poeta i rzeźbiarz."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 27 lutego 1822 w Warszawie, zm. 3 lutego 1893 we Florencji)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1893,
+      "end": null,
+      "original_label": "Ulicę wytyczono w r. 1893",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Teofila Lenartowicza",
+      "precision": "year",
+      "start": 1894,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1894",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1893, nazwę otrzymała w r. 1894 (DRK 1893, 1894)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Teofila Lenartowicza",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie ciągnęła się od ul. SiemIradzkiego do al. Słowackiego, przedłużenie jej poza aleję, do ul. Sienkiewicza, nastąpiło w latach trzydziestych."
+      }
+     }
+    ],
+    "flags": [
+     "source_date_conflict"
+    ],
+    "note": "Monografia podaje śmierć w 1892, Wikipedia w 1893; na karcie data z Wikipedii, rozbieżność objaśniona w tekście."
+   }
+  },
+  {
+   "ref": "streets:wapienna",
+   "decision": "fixed",
+   "reason": "W DE dodano brakującą kropkę między zdaniami.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Kropka po „1920er-Jahren”."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1929,
+    "reason": "Monografia: powstała i nazwę otrzymała w latach dwudziestych XX w.; 1926 to rok źródła."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wapienna",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała i otrzymała nazwę w latach dwudziestych XX w. Nazwa miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego.",
+      "en": "The street was built and named in the 1920s. The name was related to the neighbouring lime kiln and municipal quarry.",
+      "de": "Die Straße entstand und erhielt ihren Namen in den 1920er-Jahren. Der Name stand im Zusammenhang mit dem benachbarten Kalkofen und dem städtischen Steinbruch."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      },
+      {
+       "id": "M1",
+       "quote": "miała związek z sąsiedztwem wapiennika i kamieniołomu miejskiego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lime",
+     "de": "Kalk"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wapienna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Wapienna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała w latach dwudziestych XX w."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:weglowa",
+   "decision": "kept",
+   "reason": "Usterka dotyczy tytułu hasła zniekształconego przez OCR, a etykieta używa poprawnej formy Węgłowa.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł hasła po OCR poprawia kod wydania."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1881,
+    "reason": "Rok nadania nieznany; obecna nazwa pojawiła się w drugiej połowie XIX w., z zapisem z 1881 r., a w 1785 r. ulica nosiła nazwę Piekarska."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:zablocie",
+   "decision": "fixed",
+   "reason": "W DE poprawiono odniesienie zaimka. Zapis nazwy z 1880 r. w M1 ogranicza nadanie do lat 1851–1880, więc uzgodniono oś i nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „damals erhielt er auch seinen heutigen Namen”."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1880,
+    "reason": "M1: nazwę ulica otrzymała w drugiej połowie XIX w., a zapisano ją już w 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zablocie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to przeniesiona nazwa dawnej wsi, będącej od 1357 r. własnością miasta Kazim rza i należącej do kazimierskiej parafii św Jakuba"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa przeniesiona z dawnej wsi Zabłocie, która od 1357 r. była własnością miasta Kazimierza i należała do kazimierskiej parafii św. Jakuba. Pierwotnie była to droga do tej wsi od przeprawy na Wiśle, istniejąca już w średniowieczu. Ulicą stała się i obecną nazwę otrzymała w drugiej połowie XIX w., w okresie intensywnego rozwoju Podgórza. Przedłużenie do ulicy Płaszowskiej wytyczono po II wojnie światowej.",
+      "en": "The name was transferred from the former village of Zabłocie, which had been owned by the town of Kazimierz since 1357 and belonged to the Kazimierz parish of St James. Originally this was a road to the village from the Vistula crossing, already in existence in the Middle Ages. It became a street and received its present name in the second half of the 19th century, during the rapid development of Podgórze. The extension to Płaszowska Street was laid out after the Second World War.",
+      "de": "Der Name wurde vom ehemaligen Dorf Zabłocie übernommen, das seit 1357 im Besitz der Stadt Kazimierz war und zur dortigen Pfarrei St. Jakob gehörte. Ursprünglich war dies ein Weg vom Weichselübergang zu diesem Dorf, der schon im Mittelalter bestand. Zur Straße wurde er in der zweiten Hälfte des 19. Jahrhunderts, in der Zeit der raschen Entwicklung von Podgórze; damals erhielt er auch seinen heutigen Namen. Die Verlängerung bis zur ulica Płaszowska wurde nach dem Zweiten Weltkrieg angelegt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to przeniesiona nazwa dawnej wsi, będącej od 1357 r. własnością miasta Kazim rza i należącej do kazimierskiej parafii św Jakuba"
+      },
+      {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie droga prowadząca od przeprawy na Wiśle do wsi Zabłocie (i dalej do Niepołomic i Mogiły) wzdłuż linii dzisiejszych ulic Piwnej i Zabłocie, istniejąca już w średniowieczu"
+      },
+      {
+       "id": "M1",
+       "quote": "przedłużenie do ul. Płaszowskiej wytyczono już po II wojnie światowej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Zabłocie",
+      "precision": "range",
+      "start": 1851,
+      "end": 1880,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Zabłocie",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Droga stała się ulicą i otrzymała obecną nazwę w okresie intensywnego rozwoju Podgórza, w drugiej połowie XIX w. (W 1880)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres nadania kończy się w 1880 r., bo z tego roku pochodzi zapis przytoczony w M1 („W 1880”)."
+   }
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "decision": "fixed",
+   "reason": "Ulica nazywała się wcześniej Miedziana Boczna, więc w 1952 r. nazwę zmieniono; w DE poprawiono zapis dekady.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "1952: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Obecną nazwę nadano w 1952 r. zamiast Miedziana Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zwyciestwa",
+    "category": "event_date",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, utworzona od słowa „zwycięstwo”, ma charakter pamiątkowy; nadano ją w 1952 r. Ulicę wytyczono w latach trzydziestych XX w. i początkowo nazywała się Miedziana Boczna.",
+      "en": "The name, formed from the word “zwycięstwo” (victory), is commemorative in character; it was given in 1952. The street was laid out in the 1930s and was initially called Miedziana Boczna.",
+      "de": "Der Name, gebildet vom Wort „zwycięstwo“ (Sieg), hat Gedenkcharakter; er wurde 1952 vergeben. Die Straße wurde in den 1930er-Jahren angelegt und hieß zunächst Miedziana Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Victory",
+     "de": "Sieg"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Miedziana Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "wytyczona w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Zwycięstwa",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 nadano jej nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie precyzuje, którego zwycięstwa dotyczy nazwa."
+   }
+  },
+  {
+   "ref": "streets:swietego_filipa",
+   "decision": "fixed",
+   "reason": "Zmiana nazwy na osi ma teraz ten sam zakres co nagłówek (1801–1807); w EN poprawiono odniesienie zaimka.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdarzenie name_changed: 1801–1807."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: “the name was transferred from a vanished lane”."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1801,
+    "end": 1807,
+    "reason": "Nazwę przeniesiono na tę ulicę „na początku XIX w.”: po rozebraniu kościoła św. św. Filipa i Jakuba w 1801 r., a najpóźniej w 1807 r., gdy zapisano ją po raz pierwszy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_filipa",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nosiła nazwę ul. św. św. Filipa i Jakuba"
+      },
+      {
+       "id": "M1",
+       "quote": "stał kościół św. św. Filipa i Jakuba (rozebrany w 1801 r.)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Obecną nazwę ulica przybrała na początku XIX w.; przeniesiono ją z nieistniejącej uliczki, która prowadziła do kościoła św. św. Filipa i Jakuba, rozebranego w 1801 r. Pod koniec XV w. ulicę zaczęto nazywać ulicą św. Walentego, od sąsiedniego kościoła, a później Krowią, prawdopodobnie dlatego, że pędzono nią bydło na pastwiska miejskie.",
+      "en": "The street took its present name in the early 19th century; the name was transferred from a vanished lane that had led to the church of Saints Philip and James, demolished in 1801. In the late 15th century the street began to be called St Valentine’s Street, after the neighbouring church, and later Krowia (“Cow Street”), probably because cattle were driven along it to the municipal pastures.",
+      "de": "Den heutigen Namen erhielt die Straße Anfang des 19. Jahrhunderts; er wurde von einer verschwundenen Gasse übernommen, die zur 1801 abgetragenen Kirche der Heiligen Philippus und Jakobus geführt hatte. Ende des 15. Jahrhunderts nannte man die Straße nach der benachbarten Kirche zunächst St.-Valentin-Straße, später Krowia („Kuhstraße“), wahrscheinlich weil über sie das Vieh auf die städtischen Weiden getrieben wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica przybrała na początku XIX w.; wcześniej istniała w tym rejonie inna ulica o tej samej nazwie"
+      },
+      {
+       "id": "M1",
+       "quote": "N azwę tę przeniesiono na ówczesną ul. Krowią (po raz pierwszy w W 1807 - Filipsgasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa pochodziła prawdopodobnie stąd, że ulica służyła między innymi mieszkańcom Kleparza jako droga dla bydła"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "św. Walentego",
+      "precision": "year",
+      "start": 1499,
+      "end": null,
+      "original_label": "In platea s. Valentini 1499",
+      "ev": {
+       "id": "M1",
+       "quote": "pod koniec XV w. zaczęła być nazywana - ze względu na sąsiedztwo kościoła - ulicą św. Walentego: In platea s. Valentini 1499 DKlep 67"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Krowia",
+      "precision": "year",
+      "start": 1521,
+      "end": null,
+      "original_label": "Domum in platea Vaccarum 1521",
+      "ev": {
+       "id": "M1",
+       "quote": "Następna, nieco późniejsza nazwa to ulica Krowia: Domum in platea Vaccarum 1521 DKlep 67"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "św. Filipa",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "po raz pierwszy w W 1807",
+      "ev": {
+       "id": "M1",
+       "quote": "N azwę tę przeniesiono na ówczesną ul. Krowią (po raz pierwszy w W 1807 - Filipsgasse)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "św. Filipa",
+      "precision": "range",
+      "start": 1801,
+      "end": 1807,
+      "original_label": "Obecną nazwę ulica przybrała na początku XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę ulica przybrała na początku XIX w.; wcześniej istniała w tym rejonie inna ulica o tej samej nazwie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_jacka",
+   "decision": "fixed",
+   "reason": "EN i DE podają teraz wprost lata dwudzieste XX w., jak PL i M1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN “in the 1920s”, DE „in den 1920er-Jahren”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "M1: „nazwę otrzymała w r. 1926 (DRK 1926)”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_jacka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jacek Odrowąż",
+       "birth": 1183,
+       "death": 1257,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski dominikanin, misjonarz, kaznodzieja, święty",
+        "en": "Polish Dominican friar, missionary and preacher, saint",
+        "de": "polnischer Dominikaner, Missionar und Prediger, Heiliger"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ŚW. JACEK ODROWĄŻ (przed 1200-1257). Przebywał wraz ze swym krewnym, biskupem krakowskim Iwonem Odrowążem"
+        },
+        {
+         "id": "W1",
+         "quote": "Jacek Odrowąż (herbu Odrowąż, ur. 1183 w Kamieniu Śląskim, zm. 15 sierpnia 1257 w Krakowie) – polski duchowny katolicki, dominikanin, misjonarz, kaznodzieja, święty Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Motywacją jej nadania była prawdopodobnie związana z tym terenem legenda o wskrzeszeniu przez św. Jacka utopionego w Wiśle młodzieńca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1926 r., prawdopodobnie z powodu związanej z tym terenem legendy o wskrzeszeniu przez św. Jacka młodzieńca utopionego w Wiśle. Patronem jest Jacek Odrowąż (1183–1257), dominikanin, który współdziałał przy założeniu klasztoru dominikańskiego w Krakowie. Ulica była początkowo drogą dojazdową do fortyfikacji zbudowanych w latach 1849–1855, a ulicą stała się w latach dwudziestych XX w.",
+      "en": "The name was given in 1926, probably because of a local legend in which St Hyacinth (Polish: Jacek) brought back to life a young man drowned in the Vistula. The street is named after Jacek Odrowąż (1183–1257), a Dominican friar who helped to found the Dominican friary in Kraków. The street was originally an access road to fortifications built in 1849–1855 and became a street in the 1920s.",
+      "de": "Der Name wurde 1926 vergeben, wahrscheinlich wegen einer mit dieser Gegend verbundenen Legende, nach der der heilige Hyazinth (polnisch Jacek) einen in der Weichsel ertrunkenen jungen Mann wieder zum Leben erweckte. Namenspatron ist Jacek Odrowąż (1183–1257), ein Dominikaner, der an der Gründung des Dominikanerklosters in Krakau mitwirkte. Ursprünglich war die Straße eine Zufahrt zu den 1849–1855 errichteten Befestigungen; zur eigentlichen Straße wurde sie in den 1920er-Jahren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926). Motywacją jej nadania była prawdopodobnie związana z tym terenem legenda o wskrzeszeniu przez św. Jacka utopionego w Wiśle młodzieńca"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstanie swe zawdzięcza zbudowanym w L 1849-1855 fortyfikacjom, do których stanowiła drogę dojazdową."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "św. Jacka",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Ulicą stała się w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "św. Jacka",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1926 (DRK 1926)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicą stała się w latach dwudziestych XX w., nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_sebastiana",
+   "decision": "fixed",
+   "reason": "EN i DE podają teraz datę wytyczenia ulicy, jak PL. Zakres 1877–1879 na osi nie miał oparcia w M1; zastąpiono go dekadą zamkniętą planem z 1878 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN “in the late 1870s”, DE „Ende der 1870er-Jahre”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1880,
+    "reason": "M1: nazwę, używaną wcześniej nieoficjalnie, nadano oficjalnie w 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_sebastiana",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związaną z nie istniejącym już kościołem nazwę ul. św. Sebastiana (używaną nieoficjalnie wcześniej) nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od nieistniejącego kościoła św. św. Sebastiana i Rocha, zbudowanego w 1528 r. na wysepce na stawie i rozebranego w 1821 r. Ulicę wytyczono pod koniec lat siedemdziesiątych XIX w. na terenie tzw. Łąki św. Sebastiana. Nazwę, używaną wcześniej nieoficjalnie, nadano oficjalnie w 1880 r. Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w 1893 r.",
+      "en": "The name comes from the former church of Saints Sebastian and Roch, built in 1528 on a small island in a pond and demolished in 1821. The street was laid out in the late 1870s on what was known as St Sebastian’s Meadow. The name, previously used unofficially, was officially given in 1880. The extension towards Kazimierz, beyond Dietla Street, was built in 1893.",
+      "de": "Der Name geht auf die nicht mehr bestehende Kirche der Heiligen Sebastian und Rochus zurück, die 1528 auf einer kleinen Insel in einem Teich erbaut und 1821 abgetragen wurde. Die Straße wurde Ende der 1870er-Jahre auf der sogenannten Sankt-Sebastians-Wiese angelegt. Der zuvor inoffiziell gebrauchte Name wurde 1880 offiziell vergeben. Die Verlängerung in Richtung Kazimierz, über die ulica Dietla hinaus, entstand 1893."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "na wysepce na stawie zbudowano w r. 1528 kościół św. św. Sebastiana i Rocha oraz szpital dla chorych wenerycznie (rozebrany w r. 1821)"
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczona została pod koniec lat siedemdziesiątych XIX w. (P 1878) na terenie tzw. Łąki św. Sebastiana"
+      },
+      {
+       "id": "M1",
+       "quote": "nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "św. Sebastiana",
+      "precision": "range",
+      "start": 1870,
+      "end": 1878,
+      "original_label": "pod koniec lat siedemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona została pod koniec lat siedemdziesiątych XIX w. (P 1878) na terenie tzw. Łąki św. Sebastiana"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "św. Sebastiana",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "nadano ulicy oficjalnie w r. 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Związaną z nie istniejącym już kościołem nazwę ul. św. Sebastiana (używaną nieoficjalnie wcześniej) nadano ulicy oficjalnie w r. 1880 (DRK 1880)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "św. Sebastiana",
+      "precision": "year",
+      "start": 1893,
+      "end": null,
+      "original_label": "Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w r. 1893",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie w stronę Kazimierza, poza ul. Dietla, powstało w r. 1893 (DRK 1893)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„Pod koniec lat siedemdziesiątych” zapisano jako zakres dekady do 1878 r., bo ulica jest na planie z tego roku (P 1878)."
+   }
+  },
+  {
+   "ref": "streets:swietego_tomasza",
+   "decision": "fixed",
+   "reason": "Najstarszy datowany rokiem zapis nazwy Żydowska w M1 pochodzi z 1494 r., nie z 1632 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "name_attested Żydowska: 1494, z nowym cytatem."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwę z 1881 r. zastąpiono w 1955 r. nazwą Ludwika Solskiego, a uchwałą z 8 września 1990 r. przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_tomasza",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nosił ją w drugiej połowie XIX w. fragment ulicy pomiędzy ulicami Floriańską a Szpitalną. Kościół św. Tomasza zbudowali na rogu ul. Szpitalnej w r. 1618"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z kościołem św. Tomasza, zbudowanym w 1618 r. na rogu ul. Szpitalnej; w drugiej połowie XIX w. nosił ją tylko odcinek między ulicami Floriańską a Szpitalną. Inne części ulicy, wytyczonej na podstawie planu lokacyjnego z 1257 r., miały osobne nazwy, m.in. Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia i Różana. W 1881 r. Rada Miejska zniosła nazwy odcinków i całość nazwała ul. św. Tomasza. W latach 1955–1990 była to ul. Ludwika Solskiego.",
+      "en": "The name is linked to the church of St Thomas, built in 1618 on the corner of ulica Szpitalna; in the second half of the 19th century only the section between ulica Floriańska and ulica Szpitalna bore it. Other parts of the street, laid out according to the town foundation plan of 1257, had separate names, including Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia and Różana. In 1881 the City Council abolished the names of the sections and named the whole street ul. św. Tomasza. From 1955 to 1990 it was ul. Ludwika Solskiego.",
+      "de": "Der Name hängt mit der Kirche des hl. Thomas zusammen, die 1618 an der Ecke der ulica Szpitalna erbaut wurde; in der zweiten Hälfte des 19. Jahrhunderts trug ihn nur der Abschnitt zwischen der ulica Floriańska und der ulica Szpitalna. Andere Teile der nach dem Lokationsplan von 1257 angelegten Straße hatten eigene Namen, darunter Szpiglarska, Żydowska, Wolbromska, Kącik, Świnia und Różana. 1881 schaffte der Stadtrat die Namen der Abschnitte ab und nannte die ganze Straße ul. św. Tomasza. Von 1955 bis 1990 hieß sie ul. Ludwika Solskiego."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Historia nazw tej ulicy, wytyczonej na podstawie planu lokacyjnego z r. 1257, jest jeszcze bardziej niejasna i skomplikowana"
+      },
+      {
+       "id": "M1",
+       "quote": "Nosił ją w drugiej połowie XIX w. fragment ulicy pomiędzy ulicami Floriańską a Szpitalną. Kościół św. Tomasza zbudowali na rogu ul. Szpitalnej w r. 1618"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 (DRK 1881) Rada Miejska postanowiła znieść dotychczasowe nazwy poszczególnych odcinków ulicy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica św. Tomasza",
+      "precision": "year",
+      "start": 1257,
+      "end": null,
+      "original_label": "z r. 1257",
+      "ev": {
+       "id": "M1",
+       "quote": "Historia nazw tej ulicy, wytyczonej na podstawie planu lokacyjnego z r. 1257, jest jeszcze bardziej niejasna i skomplikowana"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Szpiglarska",
+      "precision": "year",
+      "start": 1357,
+      "end": null,
+      "original_label": "In platea Speculatorum 1357",
+      "ev": {
+       "id": "M1",
+       "quote": "nieco później nazywana już była ul. Szpiglarską: łac. In platea Speculatorum 1357 RmK I, 1684"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Żydowska",
+      "precision": "year",
+      "start": 1494,
+      "end": null,
+      "original_label": "1494",
+      "ev": {
+       "id": "M1",
+       "quote": "zaczęto nazywać ul. Żydowską: Platea Speculatorum seu judaeorum XV Tomk 101, Anno ... 1494 ... ignis devoravit ... plateas ... Iudeorum, Sancti Stephani 1494 MPH V, 908"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Różana",
+      "precision": "year",
+      "start": 1725,
+      "end": null,
+      "original_label": "1725",
+      "ev": {
+       "id": "M1",
+       "quote": "o zabranie gruntu na Różanej ulicy przez 00. Soc. Iesu 1725 Tomk 108"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ul. św. Tomasza",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 (DRK 1881) Rada Miejska postanowiła znieść dotychczasowe nazwy poszczególnych odcinków ulicy (Żydowska, Wolbromska, Kącik, św. Tomasza, Różana) i nadała całości nazwę ul. św. Tomasza."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Ludwika Solskiego",
+      "precision": "year",
+      "start": 1955,
+      "end": null,
+      "original_label": "W r. 1955",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1955 ulicę przemianowano na ul. Ludwika Solskiego, a w r. 1990 przywrócono nazwę poprzednią."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ul. Św. Tomasza",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "z dnia 1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 1/ ul. Ludwika Solskiego na ul. Św. Tomasza,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dawne nazwy (Szpiglarska, Żydowska, Różana) dotyczyły tylko odcinków ulicy."
+   }
+  },
+  {
+   "ref": "streets:swietej_agnieszki",
+   "decision": "kept",
+   "reason": "Usterka dotyczy tytułu hasła zniekształconego przez OCR; etykieta jest zgodna z M1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł hasła „sw.” → „św.” poprawia kod wydania."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1836,
+    "reason": "Brak aktu nadania; M1 mówi tylko, że nazwy zaczęto używać w pierwszej połowie XIX w., a najstarszy jej zapis pochodzi z planu z 1836 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:most_pilsudskiego",
+   "decision": "kept",
+   "reason": "Tekst, zdarzenie i nagłówek już używają nazwy z B1; brak członu „Marszałka” dotyczył tylko tytułu panelu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł mostu naprawiono poza etykietą."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "B1: uchwała z 8 września 1990 r. zmienia nazwy na „tradycyjne historyczne”, w tym Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_zlotej_jesieni",
+   "decision": "fixed",
+   "reason": "EN i DE podają teraz polskie wyrażenie, od którego pochodzi nazwa, a tłumaczenie w nawiasie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano „złota jesień” w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Uchwała z 24 maja 1995 r. nadała nazwę osiedlu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_zlotej_jesieni",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadała uchwała Rady Miasta Krakowa z 24 maja 1995 r. Nazwa nawiązuje do wyrażenia „złota jesień”, poetyckiego określenia pory roku.",
+      "en": "The name was given by a resolution of the Kraków City Council of 24 May 1995. The name refers to the Polish phrase “złota jesień” (golden autumn), a poetic term for the season.",
+      "de": "Den Namen verlieh ein Beschluss des Krakauer Stadtrats vom 24. Mai 1995. Der Name bezieht sich auf die polnische Wendung „złota jesień“ (goldener Herbst), eine poetische Bezeichnung für die Jahreszeit."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę 0siedle Złotej Jesieni dla osiedla położonego w Dzielnicy XVI"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Golden Autumn",
+     "de": "Goldener Herbst"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Złotej Jesieni",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 2: Nadaje się nazwę 0siedle Złotej Jesieni"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:park_lotnikow_polskich",
+   "decision": "fixed",
+   "reason": "Dopisany akt B2 z 2005 r. używa już dzisiejszej nazwy, więc uchwała z 2022 r. tylko ją sformalizowała; poprawiono tekst, oś i nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano name_attested 13 kwietnia 2005 z B2; nagłówek: poświadczona w 2005 r."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Tekst PL/EN/DE nie sugeruje już, że dawna nazwa trwała do 2022 r."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 2005,
+    "reason": "Rok nadania nieznany; nazwy używa już uchwała z 13 kwietnia 2005 r., a akt z 2022 r. formalnie nadał nazwę będącą w użyciu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_lotnikow_polskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do polskich lotników. Dawniej park nosił nazwę Park Kultury i Wypoczynku; nie ustalono, kiedy ją zmieniono. Obecna nazwa występuje już w uchwale Rady Miasta Krakowa z 13 kwietnia 2005 r., a formalnie nadano ją uchwałą z 14 września 2022 r.",
+      "en": "The name refers to Polish airmen. The park was formerly called Park Kultury i Wypoczynku; it has not been established when the name was changed. The present name already appears in a Kraków City Council resolution of 13 April 2005 and was formally conferred by a resolution of 14 September 2022.",
+      "de": "Der Name bezieht sich auf polnische Flieger. Früher trug der Park den Namen Park Kultury i Wypoczynku; wann er umbenannt wurde, ist nicht geklärt. Der heutige Name erscheint bereits in einem Beschluss des Krakauer Stadtrats vom 13. April 2005 und wurde durch einen Beschluss vom 14. September 2022 förmlich verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Lotników Polskich."
+      },
+      {
+       "id": "W1",
+       "quote": "(dawniej Park Kultury i Wypoczynku"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr LXXV/736/05 z dnia 2005-04-13: Przyjmuje się „Regulamin Parku Lotników Polskich”"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Polish Airmen",
+     "de": "Polnische Flieger"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Park Lotników Polskich",
+      "precision": "day",
+      "start": "2005-04-13",
+      "end": null,
+      "original_label": "2005-04-13",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr LXXV/736/05 z dnia 2005-04-13: Przyjmuje się „Regulamin Parku Lotników Polskich”"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Park Lotników Polskich",
+      "precision": "day",
+      "start": "2022-09-14",
+      "end": null,
+      "original_label": "2022-09-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCIV/2591/22 z dnia 2022-09-14, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy XIV Czyżyny"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "B2 (2005) dowodzi, że nazwa była w użyciu przed aktem z 2022 r.; data zmiany z Parku Kultury i Wypoczynku nie wynika z dowodów."
+   }
+  },
+  {
+   "ref": "landmarks:park_zaczarowana_dorozka",
+   "decision": "kept",
+   "reason": "Etykieta konsekwentnie używa „Cab” i „Droschke”; rozbieżność była tylko w tytule EN.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł parku naprawiono poza etykietą."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2018,
+    "reason": "Uchwała z 7 listopada 2018 r. nadała nazwę Park Zaczarowanej Dorożki."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:estakada_obroncow_lwowa",
+   "decision": "fixed",
+   "reason": "B1 tylko nadaje imię, nie wskazując osób ani walk; podstawę obniżono do name_only i dopisano to zastrzeżenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Obie podstawy name_only, zastrzeżenie w PL/EN/DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "Uchwała z 26 czerwca 2002 r. nadała estakadzie imię Obrońców Lwowa."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:estakada_obroncow_lwowa",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do obrońców Lwowa; nie ustalono, o jakie walki chodzi. Nazwę nadano w 2002 r. projektowanej wówczas estakadzie nad ul. Wielicką, która miała połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich.",
+      "en": "The name refers to the defenders of Lwów; it has not been established which fighting is meant. The name was given in 2002 to the flyover then planned over ulica Wielicka, intended to link Aleja Powstańców Śląskich with ulica Powstańców Wielkopolskich.",
+      "de": "Der Name bezieht sich auf die Verteidiger von Lwów; es ist nicht geklärt, welche Kämpfe gemeint sind. Der Name wurde 2002 der damals geplanten Hochstraße über der ulica Wielicka verliehen, die die Aleja Powstańców Śląskich mit der ulica Powstańców Wielkopolskich verbinden sollte."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Defenders of Lwów",
+     "de": "Verteidiger von Lwów"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Estakada Obrońców Lwowa",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 2. Nadaje się im. Obrońców Lwowa - projektowanej w Dzielnicy XIII estakadzie nad ul. Wielicką, która ma połączyć al. Powstańców Śląskich z ul. Powstańców Wielkopolskich."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nadaje imię, ale nie mówi, o których obrońców chodzi; znaczenie odczytane z nazwy, jak przy ul. Obrońców Krzyża."
+   }
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "decision": "kept",
+   "reason": "Tekst poprawnie podaje „przed 2 grudnia 1926 r.”, a flaga circa_life_dates już jest; reszta należy do karty.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "„Ok.” przy zwrocie „przed 2 grudnia 1926” rozpoznaje już kod wydania."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:niepokalanej_marii_panny",
+   "decision": "fixed",
+   "reason": "Pole z imieniem patrona jest jedno dla wszystkich języków, dlatego formy “Mary of Nazareth” i „Maria von Nazaret” podano w roli na karcie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Częściowo: rola EN/DE podaje formę imienia; pełne tłumaczenie nagłówka karty wymaga pola językowego w kodzie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:niepokalanej_marii_panny",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maryja (Maria z Nazaretu)",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "matka Jezusa Chrystusa",
+        "en": "Mary of Nazareth, mother of Jesus Christ",
+        "de": "Maria von Nazaret, Mutter Jesu Christi"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "matka Jezusa Chrystusa, żona Józefa z Nazaretu, jedna z głównych osób w wierze wielu wyznań chrześcijańskich"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Maryi Panny, czczonej jako Niepokalana.",
+      "en": "The name refers to the Virgin Mary, venerated as the Immaculate.",
+      "de": "Der Name bezieht sich auf die Jungfrau Maria, die als die Unbefleckte verehrt wird."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "matka Jezusa Chrystusa, żona Józefa z Nazaretu"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Immaculate Virgin Mary",
+     "de": "Unbefleckte Jungfrau Maria"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwisko na karcie jest jednym polem po polsku; formę angielską i niemiecką podaje rola."
+   }
+  },
+  {
+   "ref": "streets:niewiernego_tomasza",
+   "decision": "fixed",
+   "reason": "Pole z imieniem patrona jest jedno dla wszystkich języków, dlatego formy “Thomas the Apostle” i „Apostel Thomas” podano w roli na karcie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Częściowo: rola EN/DE podaje formę imienia; pełne tłumaczenie nagłówka karty wymaga pola językowego w kodzie."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:niewiernego_tomasza",
+    "category": "religious",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tomasz Apostoł",
+       "birth": null,
+       "death": null,
+       "wiki": "W2",
+       "role": {
+        "pl": "postać biblijna, jeden z dwunastu apostołów",
+        "en": "Thomas the Apostle, a biblical figure, one of the twelve apostles",
+        "de": "Apostel Thomas, biblische Gestalt, einer der zwölf Apostel"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "postać biblijna, jeden z 12 apostołów Chrystusa"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nawiązuje do apostoła Tomasza i jego przydomka „niewierny”.",
+      "en": "The name refers to the apostle Thomas and his epithet “Doubting”.",
+      "de": "Der Name bezieht sich auf den Apostel Thomas und seinen Beinamen „der Ungläubige“."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "postać biblijna, jeden z 12 apostołów Chrystusa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Doubting Thomas",
+     "de": "Ungläubiger Thomas"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło monografii dotyczy ul. św. Tomasza, a nie tego zaułka. Imię na karcie jest jednym polem po polsku; formę angielską i niemiecką podaje rola."
+   }
+  },
+  {
+   "ref": "streets:popielidow",
+   "decision": "fixed",
+   "reason": "W1 mówi o rzekomej dynastii, a nie o postaci literackiej; rodzaj zmieniono na family, a zastrzeżenie „rzekomej” zostaje w tekście.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = family."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:popielidow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Popielidów, rzekomej, legendarnej dynastii władców panującej przed Piastami.",
+      "en": "The name derives from the Popielids, an alleged legendary dynasty of rulers said to have reigned before the Piasts.",
+      "de": "Der Name leitet sich von den Popieliden ab, einer angeblichen, legendären Herrscherdynastie, die vor den Piasten geherrscht haben soll."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Popielidzi – spotykane głównie w literaturze popularnonaukowej określenie rzekomej dynastii, panującej przed Piastami."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:generala_jana_skrzyneckiego",
+   "decision": "fixed",
+   "reason": "Zgłoszona wielka litera w tytule jest już w kodzie. Przy okazji zamiast „później” podano dekadę z M1 (lata siedemdziesiąte XX w.).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Wielką literę w tytułach EN/DE ustawia kod wydania."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1920,
+    "reason": "M1: ulica powstała i otrzymała nazwę około r. 1920."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:generala_jana_skrzyneckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Zygmunt Skrzynecki",
+       "birth": null,
+       "death": 1860,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski wojskowy, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego",
+        "en": "Polish military officer, general of the Polish and Belgian armies, commander-in-chief of the November Uprising",
+        "de": "polnischer Offizier, General der polnischen und belgischen Armee, Oberbefehlshaber des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej, wódz naczelny powstania listopadowego"
+        },
+        {
+         "id": "M1",
+         "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jana Zygmunta Skrzyneckiego (ur. 1786 lub 1787, zm. 1860), generała, uczestnika kampanii napoleońskiej i wodza naczelnego powstania listopadowego; po jego upadku przebywał we Francji i Belgii, a ostatnie lata życia spędził w Krakowie. Ulica powstała i otrzymała nazwę około 1920 r. W latach siedemdziesiątych XX w., przy przebudowie węzła drogowego na Matecznym, zlikwidowano jej początkowy odcinek.",
+      "en": "The name commemorates Jan Zygmunt Skrzynecki (born 1786 or 1787, died 1860), a general who took part in the Napoleonic campaign and was commander-in-chief of the November Uprising; after its defeat he lived in France and Belgium, and he spent the last years of his life in Kraków. The street was created and named around 1920. Its initial section was removed in the 1970s during the reconstruction of the Mateczny road junction.",
+      "de": "Der Name erinnert an Jan Zygmunt Skrzynecki (geb. 1786 oder 1787, gest. 1860), einen General, der am napoleonischen Feldzug teilnahm und Oberbefehlshaber des Novemberaufstands war; nach dessen Niederlage lebte er in Frankreich und Belgien, seine letzten Lebensjahre verbrachte er in Krakau. Die Straße entstand um 1920 und erhielt damals ihren Namen. In den 1970er-Jahren wurde beim Umbau des Verkehrsknotens Mateczny ihr Anfangsabschnitt beseitigt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      },
+      {
+       "id": "M1",
+       "quote": "JAN ZYGMUNT SKRZVNECKI (1786-1860), uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym."
+      },
+      {
+       "id": "M1",
+       "quote": "uczestnik kampanii napoleońskiej, wódz naczelny wojsk polskich w powstaniu listopadowym. Po upadku powstania przebywał na emigracji we Francji i w Belgii. Końcowy okres życia spędził w Krakowie."
+      },
+      {
+       "id": "W1",
+       "quote": "(ur. 8 lutego 1787 w Żebraku k. Siedlec, zm. 12 stycznia 1860 w Krakowie) – polski wojskowy, uczestnik wojen napoleońskich, generał armii polskiej i belgijskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Jana Skrzyneckiego",
+      "precision": "circa",
+      "start": 1920,
+      "end": null,
+      "original_label": "około r. 1920",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i otrzymała nazwę około r. 1920 (DRK 1920)."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Jana Skrzyneckiego",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "W latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach siedemdziesiątych wskutek przebudowy węzła drogowego na Matecznym zlikwidowano jej część początkową."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Rok urodzenia: W1 1787, M1 1786; birth puste, obie daty podaje tekst."
+   }
+  }
+ ]
+}

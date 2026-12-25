@@ -1,0 +1,164 @@
+{
+ "batch": "N025",
+ "items": [
+  {
+   "ref": "streets:lechicka",
+   "reason": "Wiadomość o językach plemion lechickich pochodzi z W1, więc cytat dodano do etymology.ev.",
+   "fixed": {
+    "ref": "streets:lechicka",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „lechicka”, nawiązującego do plemion lechickich, które posługiwały się językami z północnej grupy języków zachodniosłowiańskich.",
+      "en": "The name is derived from the adjective “lechicka”, referring to the Lechitic tribes, who spoke languages of the northern group of West Slavic languages.",
+      "de": "Der Name ist vom Adjektiv „lechicka“ abgeleitet, das sich auf die lechischen Stämme bezieht, die Sprachen der nördlichen Gruppe der westslawischen Sprachen sprachen."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "określenie północnej grupy języków zachodniosłowiańskich, posiadających pewne wspólne cechy w zakresie fonetyki, którymi posługiwały się plemiona lechickie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lechitic",
+     "de": "Lechisch"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Nazwa grupy plemiennej; brak dokumentu o ulicy."
+   }
+  },
+  {
+   "ref": "streets:lewkowa",
+   "reason": "Nota N1 potwierdza śmierć Lewka około 1395 r.: uzupełniono datę i flagę daty przybliżonej. Zapis Pod Kierkowem datowano najstarszym źródłem (1880) i oczyszczono cytat; tekst był już zgodny z M1.",
+   "fixed": {
+    "ref": "streets:lewkowa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Lewko",
+       "birth": null,
+       "death": 1395,
+       "wiki": "W1",
+       "role": {
+        "pl": "żydowski bankier czterech kolejnych władców Polski, żupnik bocheński i wielicki",
+        "en": "Jewish banker to four successive rulers of Poland, administrator of the Bochnia and Wieliczka salt mines",
+        "de": "jüdischer Bankier von vier aufeinanderfolgenden Herrschern Polens, Verwalter der Salzbergwerke in Bochnia und Wieliczka"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski"
+        },
+        {
+         "id": "N1",
+         "quote": "Lewko zmarł około 1395."
+        },
+        {
+         "id": "M1",
+         "quote": "Król Kazimierz Wielki mianował go żupnikiem bocheńskim i wielickim"
+        },
+        {
+         "id": "W1",
+         "quote": "Lewko (XIV w.) – żydowski bankier i osobisty faktor królów Polski."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową. Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Lewka (zm. ok. 1395), żydowskiego bankiera czterech kolejnych władców Polski, którego Kazimierz Wielki mianował żupnikiem bocheńskim i wielickim. Od lat dwudziestych XX w. nazywano tak najdłuższą, środkową część ul. Ciemnej. W drugiej połowie XIX w. odcinek ten nosił nazwę Pod Kierkowem (od cmentarza żydowskiego); w 1912 r. przemianowano go na Kącik, a w 1915 r. przywrócono poprzednią nazwę.",
+      "en": "The name commemorates Lewko (died c. 1395), a Jewish banker to four successive rulers of Poland, whom Casimir the Great appointed administrator of the Bochnia and Wieliczka salt mines. From the 1920s it was used for the longest, middle part of ulica Ciemna. In the second half of the 19th century this section was called Pod Kierkowem (after the Jewish cemetery); in 1912 it was renamed Kącik, and in 1915 the previous name was restored.",
+      "de": "Der Name erinnert an Lewko (gest. um 1395), einen jüdischen Bankier von vier aufeinanderfolgenden Herrschern Polens, den Kasimir der Große zum Verwalter der Salzbergwerke in Bochnia und Wieliczka ernannte. Seit den 1920er-Jahren hieß so der längste, mittlere Teil der ulica Ciemna. In der zweiten Hälfte des 19. Jahrhunderts trug dieser Abschnitt den Namen Pod Kierkowem (nach dem jüdischen Friedhof); 1912 wurde er in Kącik umbenannt, und 1915 erhielt er seinen früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka (tok. 1395), Żyda, który był bankierem czterech kolejnych władców Polski."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Pod Kierkowem",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Pod Kierkowem (W 1880, P 1885; por. kierkut a. kirkut, kierkof 'cmentarz żydowski'"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Kącik",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Pod Kierkowem",
+      "precision": "year",
+      "start": 1915,
+      "end": null,
+      "original_label": "w r. 1915",
+      "ev": {
+       "id": "M1",
+       "quote": "przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Lewkowa",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "Od lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "M1 to hasło „Ciemna” (cel odsyłacza X1); nazwa Lewkowa dotyczyła środkowego odcinka i figurowała jeszcze na planach z 1977 i 1987 r. „tok. 1395” to OCR znaku śmierci i „ok. 1395” (nota N1). W cytacie o Pod Kierkowem pominięto wtręt żywej paginy „Cybulskiego Napoleona”."
+   }
+  }
+ ]
+}

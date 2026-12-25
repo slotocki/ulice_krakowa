@@ -1,0 +1,66 @@
+{
+  "task_id": "S04-B-SOURCE-METADATA-RECOVERY-001",
+  "review_task_id": "REV-S04-B-SOURCE-METADATA-RECOVERY-001",
+  "revision": "r01",
+  "selection_method": "Exact two r04 review operations B01/B02: source ids Grabowski 1866 fifth edition and Klemens Bakowski 1903. This is a bounded source-metadata/rights recovery package; no street-history claims.",
+  "source_ids": [
+    "s04b:r02:source:grabowski_1866",
+    "s04b:r02:source:bakowski_dzielnice"
+  ],
+  "scope": "Independently establish exact authorship/title/year/edition and working exact-item source URL for the two records. For Bąkowski record exact MBC section 7 personal/research copy attribution conditions, but keep public redistribution/publication rights restricted/unresolved. For Grabowski verify the fifth edition scan and exact item URL; preserve the historical OCR edition label as a conflict if appropriate. Use the r04 independent review findings and pinned primary scans/metadata as leads, not substitutes for direct verification. Output exactly two source-record put operations and supporting evidence. Set package baseline_hashes to the accepted S03-MIGRATION-BASE baseline (171 keys) and put all source/research pins in evidence_hashes, respecting runtime loader requirements. No claims/entities/master edits, no integration or publication.",
+  "output_path": "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/",
+  "inputs": {
+    "data/curation/patches/S03-MIGRATION-BASE/r01/REPORT.md": "1315f52d9e66c6201204044748d4d8b7f57822a99403547216aa50aa5bb0a982",
+    "data/curation/patches/S03-MIGRATION-BASE/r01/base_review.json": "c5ea15ff2652ad08f460b7af0ee78a7759eb1c9f12c709cf23aa0f4abf6a4e28",
+    "data/curation/patches/S03-MIGRATION/review.json": "4c9e5add67014e42bbfae1ce75f3693600e664bf4388e5b224eb1276faeb7edf",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/REPORT.md": "ef3d440f36ac4cd86e036ebd5fc5ece30abcd1ccf0b4077370b20cc50cdde34b",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/manifest.json": "5fadd21f7ec936c634b39375fe2f973c018d016e70bc16f592f04129b279ca81",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/mbc_regulamin_live_raw.html": "219ffa382bcdf7866ce7ac3c24678d3cbca68c7c69b80296cce497c7c4273d3e",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/rights_receipt.json": "43f322c0f2b799eec449ef4718e7e786e3beca1119673ed33ac8c2d8f0ad383e",
+    "data/curation/patches/S04-B-BAKOWSKI-ROWS/r01/row_findings.json": "0278f2a36ad3cbfaa1b77c261659458cc4514d833e49b76f4f3f0e93d6ec722f",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/REPORT.md": "465b417de3c5eca58abbce7173c21e9576000df703532adbc1a2f0ec7d88eca4",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_dawne_cechy_1903.djvu": "33ae099837806631d80a8b25b36094397565ae508566d97d932199dc500727b7",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_title_frame1.jpg": "826b347b2aaa1551c23db4ce8c46cad6c6c491159b6cecbd0fbb85861103826f",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/bakowski_title_frame1.json": "5dab6751bc2d5a48e89c7fd753e18703e8947ceacacc79626d58a512711847d6",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/crosswalk.json": "198fb866fce47474e0bdba88790cf35378df412ef6044349f5e6494972bc08be",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/evidence_ledger.json": "61b4c0af9804181e4277046f58a140d1f1d71b38897f4ce8ed57841a0a349f26",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/grabowski_title_frame1.jpg": "17247ec7e026cfd6e01dbc9c6da95928511397c52e95785fcb803f44fb586ed4",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/grabowski_title_frame1.json": "eb273136d6f761f6c6058e948260c7e5036b8aee804df6096aefecc967c10af1",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/manifest.json": "b8474c2d5f7e8e9071665a45758cf103cd8402f84ae2da5a23fac59f4df7b59d",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/revision_manifest.json": "947fd061379459a038de481aa1344d1caddbd34c3eab50d9e1ae69e1a9d12404",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/source_manifest.json": "26a7b56700afd7fc2fd60b644505390fea707c6899540a6245655adeb0497e83",
+    "data/curation/patches/S04-B-OTHER-SCANS/r01/validation.json": "7afaec09db849e5fb95ebb847741576f220add4701c790458c112ba2948f6e60",
+    "data/curation/patches/S04-B/r04/REPORT.md": "9e383f772495d3f45a7883d2e6f12f7e9daf05673525033aee79566cc9be511f",
+    "data/curation/patches/S04-B/r04/evidence.json": "24f7da6fec6af508a4c70a0337eb61df7338756bcfc3f9871fa81dbcf3e3e4bc",
+    "data/curation/patches/S04-B/r04/manifest.json": "ef4561c5384e6416f7c119fa45ac00c39728822988edb6c7ba0e43dbf21d489b",
+    "data/curation/patches/S04-B/r04/proposals.json": "8ced10b15a9014f14c25ec0928461cec4c712014c96949f522fd116b816981dc",
+    "data/curation/patches/S04-B/r04/review.json": "ae3bdc481205de29915cba79fe8a9649a7a6b024cfcb7397f792db1c7200d7b4",
+    "data/curation/patches/S04-B/r04/revision_manifest.json": "76ba6e71913ebe7f4a00fc5e570121f4248993dab70191c4135bee0ba33cf8fb",
+    "data/curation/patches/S04-B/r04/schema_validation.json": "c60da28278e144a2f0632e9cf393877cfc7cb2ae54176ca6edf017aeca3d8856",
+    "data/curation/patches/S04-B/r04/source_identity_and_rights.json": "b65b2464c4259294cbd5cd7d18bb01336257f323dcec41a101437f6743c5ce15",
+    "data/curation/patches/S04-B/r04/source_index.json": "eda13b906a8a635b0f817bb870f92d455b6b446971574f0b83cbc7dc6e3f0a60",
+    "data/curation/schemas/contract.schema.json": "0cd2fd97502fae76a8e2848eac1063f4577df5415dfa3618600f27dc08245366",
+    "docs/agent_prompts/07_S04B_TOMKOWICZ.md": "707f17115c335abb79626037fc0a71d1cba622d263c1088eae0bb61d5734180f",
+    "docs/agent_prompts/reviews/07_REV_S04B.md": "e939dda962877e341fc683216d8c989fcca0ff56abb48fb2823acb0fb5222613",
+    "docs/orchestration/model_policy.json": "44bce49222680273ad317fa487c3cc391fb7d3b6f04f8413d5516252e3a6e114",
+    "scripts/curation/packages.py": "f7937ebb4186b351cc9020fd9f216e1046ba2ec7e15e38694bdc746124535c81",
+    "scripts/curation/schema_definitions.py": "2f4d79bd127e2236e79ea442d45dfbd9b076ee01dff20448d3ef9a647fd77043"
+  },
+  "input_count": 35,
+  "accepted_dependencies": [
+    "REV-S03-MIGRATION",
+    "REV-S03-MIGRATION-BASE"
+  ],
+  "allowed_paths": [
+    "data/curation/patches/S04-B-SOURCE-METADATA-RECOVERY-001/r01/"
+  ],
+  "required_outputs": [
+    "manifest.json",
+    "proposals.json",
+    "evidence.json",
+    "REPORT.md",
+    "revision_manifest.json",
+    "validation.json"
+  ],
+  "review_gate": "Independent GPT-6.1 Sol/high reviewer after ready_for_review; exact two source operations and all source/rights claims reviewed."
+}

@@ -1,0 +1,667 @@
+{
+ "batch": "D030",
+ "items": [
+  {
+   "ref": "streets:juliusza_lea",
+   "reason": "Przyjęto rok urodzenia 1861 z pełnej daty w W1, a rozbieżność z M1 (1862) podano w PL/EN/DE.",
+   "fixed": {
+    "ref": "streets:juliusza_lea",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Juliusz Leo",
+       "birth": 1861,
+       "death": 1918,
+       "wiki": "W1",
+       "role": {
+        "pl": "polityk, ekonomista i prezydent Krakowa",
+        "en": "politician, economist and mayor of Kraków",
+        "de": "Politiker, Ökonom und Bürgermeister von Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Juliusz Franciszek Leo (ur. 15 września 1861 w Stebniku, zm. 21 lutego 1918 w Krakowie) – polityk galicyjski, ekonomista, prawnik, prezydent Krakowa"
+        },
+        {
+         "id": "M1",
+         "quote": "JULIUSZ LEO (1862-1918), polityk, ekonomista, profesor Uniwersytetu Jagiellońskiego, w l. 1904-1918 prezydent Krakowa"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica nosiła tę nazwę od 1912 do 1925 r., kiedy to przemianowano ją na ul. J. Lea (DRK 1912, 1925)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Juliusza Lea (1861–1918; w części źródeł rok urodzenia 1862), ekonomisty, profesora Uniwersytetu Jagiellońskiego i prezydenta Krakowa w latach 1904–1918. Ulica powstała prawdopodobnie pod koniec XIX w. i początkowo nazywała się Kościelna (stoi przy niej kościół Misjonarzy); od 1912 r. nosiła nazwę Królewska, a w 1925 r. przemianowano ją na ulicę Juliusza Lea. W 1952 r. ulicy wraz z przedłużeniem, zwanym Graniczną, nadano nazwę Feliksa Dzierżyńskiego, a w 1990 r. przywrócono nazwę Lea.",
+      "en": "The name comes from Juliusz Leo (1861–1918; some sources give 1862 as his year of birth), an economist, professor at the Jagiellonian University and mayor of Kraków in 1904–1918. The street probably came into being at the end of the 19th century and was at first called Kościelna (the church of the Missionaries stands on it); from 1912 it was called Królewska, and in 1925 it was renamed Juliusza Lea. In 1952 the street and its extension, known as Graniczna, were named after Feliks Dzierżyński; in 1990 the name Lea was restored.",
+      "de": "Der Name geht auf Juliusz Leo (1861–1918; in manchen Quellen Geburtsjahr 1862) zurück, Ökonom, Professor an der Jagiellonen-Universität und von 1904 bis 1918 Stadtpräsident von Krakau. Die Straße entstand wahrscheinlich Ende des 19. Jahrhunderts und hieß zunächst Kościelna (an ihr steht die Kirche der Missionare); ab 1912 trug sie den Namen Królewska, 1925 wurde sie in Juliusza Lea umbenannt. 1952 wurden die Straße und ihre Verlängerung, Graniczna genannt, nach Feliks Dzierżyński benannt; 1990 erhielt sie den Namen Lea zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica nosiła tę nazwę od 1912 do 1925 r., kiedy to przemianowano ją na ul. J. Lea (DRK 1912, 1925)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, powstała prawdopodobnie pod koniec XIX w., nosiła początkowo nazwę ul. Kościelnej"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 obydwu częściom nadano nazwę ul. Feliksa Dzierżyńskiego, zaś w r. 1990 przywrócono nazwę ul. Lea."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kościelna",
+      "precision": "range",
+      "start": 1890,
+      "end": 1900,
+      "original_label": "prawdopodobnie pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała prawdopodobnie pod koniec XIX w., nosiła początkowo nazwę ul. Kościelnej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Królewska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "od 1912 do 1925 r.",
+      "ev": {
+       "id": "M1",
+       "quote": "(prawdopodobnie powodem jej nadania była bliskość dawnej siedziby królewskiej, zameczkll w Łobzowie). Ulica nosiła tę nazwę od 1912 do 1925 r., kiedy to przemianowano ją na ul. J. Lea (DRK 1912, 1925)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Juliusza Lea",
+      "precision": "year",
+      "start": 1925,
+      "end": null,
+      "original_label": "od 1912 do 1925 r., kiedy to przemianowano ją na ul. J. Lea",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica nosiła tę nazwę od 1912 do 1925 r., kiedy to przemianowano ją na ul. J. Lea (DRK 1912, 1925)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Feliksa Dzierżyńskiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 obydwu częściom nadano nazwę ul. Feliksa Dzierżyńskiego, zaś w r. 1990 przywrócono nazwę ul. Lea."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Juliusza Lea",
+      "precision": "year",
+      "start": 1990,
+      "end": null,
+      "original_label": "w r. 1990 przywrócono nazwę ul. Lea",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 obydwu częściom nadano nazwę ul. Feliksa Dzierżyńskiego, zaś w r. 1990 przywrócono nazwę ul. Lea."
+      }
+     }
+    ],
+    "flags": [
+     "birth_year_conflict"
+    ],
+    "note": "M1 podaje rok urodzenia 1862, W1 pełną datę 15 września 1861; przyjęto W1, rozbieżność podano w tekście. Rok 1909 dotyczy przyłączenia Nowej Wsi i Łobzowa, a nie zmiany nazwy."
+   }
+  },
+  {
+   "ref": "streets:jozefa_becka",
+   "reason": "Polski opis był równoważnikiem zdania bez orzeczenia; przeredagowano go w PL/EN/DE bez zmiany faktów i dodano nagłówek.",
+   "fixed": {
+    "ref": "streets:jozefa_becka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Beck",
+       "birth": 1894,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk i dyplomata, współpracownik Józefa Piłsudskiego",
+        "en": "Polish politician and diplomat, associate of Józef Piłsudski",
+        "de": "polnischer Politiker und Diplomat, Mitarbeiter von Józef Piłsudski"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef Beck (ur. 22 września?/4 października 1894 w Warszawie, zm. 5 czerwca 1944 w Stănești) – polski polityk, dyplomata, bliski współpracownik Józefa Piłsudskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 70/ ul. J. Łabuza - na ul. Józefa Becka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Becka (1894–1944), polskiego polityka i dyplomatę, bliskiego współpracownika Józefa Piłsudskiego. Nadano ją w 1991 r. w miejsce dawnej nazwy ul. J. Łabuza.",
+      "en": "The name honours Józef Beck (1894–1944), a Polish politician and diplomat and close associate of Józef Piłsudski. It was given in 1991, replacing the former name ul. J. Łabuza.",
+      "de": "Der Name ehrt Józef Beck (1894–1944), einen polnischen Politiker und Diplomaten und engen Mitarbeiter Józef Piłsudskis. Er wurde 1991 anstelle des früheren Namens ul. J. Łabuza vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 70/ ul. J. Łabuza - na ul. Józefa Becka"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Józefa Becka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 70/ ul. J. Łabuza - na ul. Józefa Becka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data urodzin z W1 z zaznaczoną niepewnością (kalendarz); rok 1894 nieprzerwany."
+   }
+  },
+  {
+   "ref": "streets:jozefa_brodowicza",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:jozefa_brodowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Maciej Brodowicz",
+       "birth": 1790,
+       "death": 1885,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz, profesor i rektor Uniwersytetu Jagiellońskiego",
+        "en": "Polish physician, professor and rector of the Jagiellonian University",
+        "de": "polnischer Arzt, Professor und Rektor der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF MACIEJ BRODOWICZ (1790-1885), lekarz, profesor Uniwersytetu Jagiellońskiego i trzykrotny jego rektor."
+        },
+        {
+         "id": "W1",
+         "quote": "Maciej Józef Brodowicz, Józef Brodowicz (ur. 24 lutego 1790 w Grzymałowie na Podolu, zm. 22 stycznia 1885 w Krakowie) – polski lekarz, naukowiec, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JÓZEF MACIEJ BRODOWICZ (1790-1885), lekarz, profesor Uniwersytetu Jagiellońskiego i trzykrotny jego rektor."
+      },
+      {
+       "id": "M1",
+       "quote": "Stała się ulicą i otrzymała nazwę w latach trzydziestych (DRK 1935)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Józefa Macieja Brodowicza (1790–1885), lekarza, profesora i rektora Uniwersytetu Jagiellońskiego. Pod koniec XIX w. istniała tu już bezimienna droga; ulicą stała się i nazwę otrzymała w latach trzydziestych XX w. W latach pięćdziesiątych część położoną za Białuchą przemianowano na ulicę J. Narzymskiego.",
+      "en": "The name comes from Józef Maciej Brodowicz (1790–1885), a physician, professor and rector of the Jagiellonian University. An unnamed road already existed here at the end of the 19th century; it became a street and received its name in the 1930s. In the 1950s the part beyond the Białucha river was renamed after J. Narzymski.",
+      "de": "Der Name geht auf Józef Maciej Brodowicz (1790–1885) zurück, einen Arzt, Professor und Rektor der Jagiellonen-Universität. Ende des 19. Jahrhunderts bestand hier bereits ein namenloser Weg; zur Straße wurde er in den dreißiger Jahren des 20. Jahrhunderts, als er auch seinen Namen erhielt. In den fünfziger Jahren wurde der Teil jenseits der Białucha nach J. Narzymski umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako bezimienna droga istniała na pewno już pod koniec XIX w. (P 1892). Stała się ulicą i otrzymała nazwę w latach trzydziestych (DRK 1935). W latach pięćdziesiątych jej położoną za Białuchą część przemianowano na ul. J. Narzymskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Józefa Brodowicza",
+      "precision": "range",
+      "start": 1930,
+      "end": 1939,
+      "original_label": "otrzymała nazwę w latach trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Stała się ulicą i otrzymała nazwę w latach trzydziestych (DRK 1935)."
+      }
+     }
+    ],
+    "flags": [
+     "rector_count_conflict"
+    ],
+    "note": "M1 podaje trzykrotny rektorat, W1 dwukrotny; podano samą funkcję bez liczby. Rok 1935 to data źródła, stąd zakres lat trzydziestych."
+   }
+  },
+  {
+   "ref": "streets:jozefa_friedleina",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Zakres przycięty do pewnego roku: 1920–1929 → 1920–1925.",
+   "fixed": {
+    "ref": "streets:jozefa_friedleina",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Friedlein",
+       "birth": 1831,
+       "death": 1917,
+       "wiki": "W1",
+       "role": {
+        "pl": "księgarz, wydawca i prezydent Krakowa",
+        "en": "bookseller, publisher and mayor of Kraków",
+        "de": "Buchhändler, Verleger und Bürgermeister von Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef Edward Friedlein (ur. 4 lutego 1831 w Krakowie, zm. 25 maja 1917 tamże) – prezydent Krakowa, księgarz, wydawca, kolekcjoner i bibliofil."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JÓZEF FRIEDLEIN (1831-1917), księgarz i bibliofil, w l. 1893-1904 prezydent Krakowa"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Józefa Friedleina (1831–1917), księgarza i bibliofila, prezydenta Krakowa w latach 1893–1904, zasłużonego dla rozwoju miasta. Ulica powstała w latach dwudziestych XX w. i początkowo nieoficjalnie nazywano ją Ojcowską; obecną nazwę otrzymała w 1926 r.",
+      "en": "The name comes from Józef Friedlein (1831–1917), a bookseller and bibliophile, mayor of Kraków in 1893–1904, who contributed greatly to the city’s development. The street dates from the 1920s and was at first unofficially called Ojcowska; it received its present name in 1926.",
+      "de": "Der Name geht auf Józef Friedlein (1831–1917) zurück, einen Buchhändler und Bibliophilen, der von 1893 bis 1904 Stadtpräsident von Krakau war und sich um die Entwicklung der Stadt verdient machte. Die Straße stammt aus den zwanziger Jahren des 20. Jahrhunderts und wurde anfangs inoffiziell Ojcowska genannt; ihren heutigen Namen erhielt sie 1926."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę otrzymała w r. 1926 (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica datuje się z okresu międzywojennego, z lat dwudziestych"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Józefa Friedleina",
+      "precision": "range",
+      "start": 1920,
+      "end": 1925,
+      "original_label": "z lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica datuje się z okresu międzywojennego, z lat dwudziestych"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ojcowska",
+      "precision": "year",
+      "start": 1925,
+      "end": null,
+      "original_label": "tzw. Ojcowska DRK 1925",
+      "ev": {
+       "id": "M1",
+       "quote": "(ulica tzw. Ojcowska DRK 1925)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Józefa Friedleina",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "Obecną nazwę otrzymała w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę otrzymała w r. 1926 (DRK 1926)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nieoficjalna nazwa Ojcowska (M1, DRK 1925) jako poświadczenie; w M1 OCR „Ojcowskq” nie cytowany."
+   }
+  },
+  {
+   "ref": "streets:jozefa_kaluzy",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1970–1974 → 1970–1979. Zakres przycięty do pewnego roku: 1970–1979 → 1970–1977.",
+   "fixed": {
+    "ref": "streets:jozefa_kaluzy",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Ignacy Kałuża",
+       "birth": 1896,
+       "death": 1944,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski piłkarz, trener i działacz sportowy",
+        "en": "Polish footballer, coach and sports official",
+        "de": "polnischer Fußballspieler, Trainer und Sportfunktionär"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF IGNACY KAŁUŻA (1896-1944), wybitny krakowski sportowiec (piłkarz), publicysta i działacz sportowy, zawodnik Cracovii."
+        },
+        {
+         "id": "W1",
+         "quote": "Józef Ignacy Kałuża (ur. 11 lutego 1896 w Przemyślu, zm. 11 października 1944 w Krakowie) – polski piłkarz występujący na pozycji środkowego napastnika, trener, działacz sportowy i nauczyciel."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JÓZEF IGNACY KAŁUŻA (1896-1944), wybitny krakowski sportowiec (piłkarz), publicysta i działacz sportowy, zawodnik Cracovii."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono na początku lat siedemdziesiątych, a nazwę nadano jej w r. 1977."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Józefa Ignacego Kałuży (1896–1944), krakowskiego piłkarza Cracovii, publicysty i działacza sportowego. Ulicę wytyczono na początku lat siedemdziesiątych XX w. koło stadionu Cracovii, a nazwę nadano jej w 1977 r.",
+      "en": "The name comes from Józef Ignacy Kałuża (1896–1944), a Kraków footballer who played for Cracovia, a journalist and sports official. The street was laid out in the early 1970s near the Cracovia stadium and was given its name in 1977.",
+      "de": "Der Name geht auf Józef Ignacy Kałuża (1896–1944) zurück, einen Krakauer Fußballspieler von Cracovia, Publizisten und Sportfunktionär. Die Straße wurde Anfang der siebziger Jahre des 20. Jahrhunderts nahe dem Cracovia-Stadion angelegt und erhielt ihren Namen 1977."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono na początku lat siedemdziesiątych, a nazwę nadano jej w r. 1977."
+      },
+      {
+       "id": "M1",
+       "quote": "Znajduje się koło stadionu Cracovii."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Józefa Kałuży",
+      "precision": "range",
+      "start": 1970,
+      "end": 1977,
+      "original_label": "na początku lat siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono na początku lat siedemdziesiątych, a nazwę nadano jej w r. 1977."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Józefa Kałuży",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "a nazwę nadano jej w r. 1977",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono na początku lat siedemdziesiątych, a nazwę nadano jej w r. 1977."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Początek lat siedemdziesiątych oznaczono jako 1970–1974."
+   }
+  },
+  {
+   "ref": "streets:jozefa_korzeniowskiego",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1925–1929 → 1920–1929.",
+   "fixed": {
+    "ref": "streets:jozefa_korzeniowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Korzeniowski",
+       "birth": 1797,
+       "death": 1863,
+       "wiki": null,
+       "role": {
+        "pl": "polski pisarz i dramaturg, profesor Liceum Krzemienieckiego",
+        "en": "Polish writer and dramatist, professor at the Krzemieniec Lyceum",
+        "de": "polnischer Schriftsteller und Dramatiker, Professor am Lyzeum in Krzemieniec"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF KORZENIOWSKI (1797-1863), pisarz, dramaturg, profesor Liceum Krzemienieckiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Zmiany nazwy na obecną dokonano około r. 1951. JÓZEF KORZENIOWSKI (1797-1863), pisarz, dramaturg, profesor Liceum Krzemienieckiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Józefa Korzeniowskiego (1797–1863), pisarza i dramaturga, profesora Liceum Krzemienieckiego. Ulica powstała pod koniec lat dwudziestych XX w. i początkowo nazywała się Emaus Boczna; obecną nazwę otrzymała około 1951 r.",
+      "en": "The name comes from Józef Korzeniowski (1797–1863), a writer and playwright, professor at the Krzemieniec Lyceum. The street came into being in the late 1920s and was at first called Emaus Boczna; it received its present name around 1951.",
+      "de": "Der Name geht auf Józef Korzeniowski (1797–1863) zurück, einen Schriftsteller und Dramatiker, Professor am Lyzeum in Krzemieniec. Die Straße entstand Ende der zwanziger Jahre des 20. Jahrhunderts und hieß zunächst Emaus Boczna; ihren heutigen Namen erhielt sie um 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Zmiany nazwy na obecną dokonano około r. 1951."
+      },
+      {
+       "id": "M1",
+       "quote": "powstała pod koniec lat dwudziestych (DRK 1928 Przecznica ul. Emaus) i nazywała się początkowo ul. Emaus Boczna."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Emaus Boczna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "pod koniec lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "powstała pod koniec lat dwudziestych (DRK 1928 Przecznica ul. Emaus) i nazywała się początkowo ul. Emaus Boczna."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Józefa Korzeniowskiego",
+      "precision": "circa",
+      "start": 1951,
+      "end": null,
+      "original_label": "Zmiany nazwy na obecną dokonano około r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Zmiany nazwy na obecną dokonano około r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Tożsamość patrona rozstrzyga hasło M1 (pisarz, 1797–1863); W1 to strona ujednoznaczniająca. Koniec lat dwudziestych oznaczono jako 1925–1929."
+   }
+  },
+  {
+   "ref": "streets:jozefa",
+   "reason": "Audytor słusznie wskazał brak zgodności nagłówka z osią, ale objęcie nazwą całej ulicy w 1881 r. nie jest według reguł nadaniem, więc nagłówek zostaje, a oś uzupełniono. Poprawka P2 z cyklu 3 audytu.",
+   "fixed": {
+    "ref": "streets:jozefa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef II Habsburg",
+       "birth": 1741,
+       "death": 1790,
+       "wiki": "W1",
+       "role": {
+        "pl": "cesarz rzymski i władca Austrii, przedstawiciel absolutyzmu oświeconego",
+        "en": "Holy Roman Emperor and ruler of Austria, a representative of enlightened absolutism",
+        "de": "römisch-deutscher Kaiser und Herrscher Österreichs, Vertreter des aufgeklärten Absolutismus"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef II Habsburg (ur. 13 marca 1741 w Wiedniu, zm. 20 lutego 1790 tamże) – cesarz rzymski w latach 1765–1790, przedstawiciel absolutyzmu oświeconego"
+        },
+        {
+         "id": "M1",
+         "quote": "JÓZEF II (1741-1790), władca Austrii (rządził wspólnie z matką, cesarzową Marią Teresą), przedstawiciel absolutyzmu oświeconego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 Rada Miejska postanowiła Judeoru m przemianować na ul. Józefa całą ulicę. Chciano upamiętnić w ten sposób zdarzenie z r. 1773, gdy ówczesny władca Austrii, cesarz Józef II wizytował ziemie zagarnięte przez Austrię w czasie I rozbioru Polski."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od cesarza Józefa II (1741–1790) i upamiętnia jego pobyt w 1773 r., gdy nocował na Kazimierzu, w domu na rogu tej ulicy i Krakowskiej. Najdawniejszą nazwę zapisano po łacinie w 1385 r. jako Platea Textorum; historycy przyjmują, że po polsku brzmiała Sukiennicza (od sukienników). Od XVI w. wschodnią część ulicy, a w XVIII i XIX w. już całą, nazywano Żydowską. W drugiej połowie XIX w. zachodnią część nazwano Józefa, a w 1881 r. Rada Miejska nadała tę nazwę całej ulicy.",
+      "en": "The name comes from Emperor Joseph II (1741–1790) and commemorates his visit in 1773, when he spent the night in Kazimierz, in a house on the corner of this street and Krakowska. The oldest name was recorded in Latin in 1385 as Platea Textorum; historians assume that the Polish form was Sukiennicza (“Clothmakers’ Street”). From the 16th century the eastern part of the street, and in the 18th and 19th centuries all of it, was called Żydowska (“Jewish Street”). In the second half of the 19th century the western part was named Józefa, and in 1881 the City Council gave this name to the whole street.",
+      "de": "Der Name geht auf Kaiser Joseph II. (1741–1790) zurück und erinnert an seinen Besuch im Jahr 1773, als er in Kazimierz in einem Haus an der Ecke dieser Straße und der Krakowska übernachtete. Der älteste Name ist 1385 lateinisch als Platea Textorum überliefert; Historiker nehmen an, dass er auf Polnisch Sukiennicza („Tuchmacherstraße“) lautete. Seit dem 16. Jahrhundert hieß der östliche Teil der Straße, im 18. und 19. Jahrhundert dann die ganze Straße Żydowska („Judenstraße“). In der zweiten Hälfte des 19. Jahrhunderts wurde der westliche Teil Józefa genannt, und 1881 gab der Stadtrat der gesamten Straße diesen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 Rada Miejska postanowiła Judeoru m przemianować na ul. Józefa całą ulicę. Chciano upamiętnić w ten sposób zdarzenie z r. 1773, gdy ówczesny władca Austrii, cesarz Józef II wizytował ziemie zagarnięte przez Austrię w czasie I rozbioru Polski."
+      },
+      {
+       "id": "M1",
+       "quote": "W XVIII i XIX w. już cała dzisiejsza ulica nosi nazwę ul Żydowskiej (P 1795, P 1836)"
+      },
+      {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. (W 1880) zachodnią część ulicy nazwano ul. Józefa"
+      },
+      {
+       "id": "M1",
+       "quote": "Nocował na Kazimierzu, w domu przy ul. Krakowskiej, położonym na rogu obecnej ul. Józefa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Platea Textorum",
+      "precision": "year",
+      "start": 1385,
+      "end": null,
+      "original_label": "Platea Textorum 1385",
+      "ev": {
+       "id": "M1",
+       "quote": "W źródłach pisanych pojawia się ona pod koniec XIV w. jako ul. Sukiennicza: Platea Textorum 1385 Chm 163"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Żydowska",
+      "precision": "year",
+      "start": 1795,
+      "end": null,
+      "original_label": "(P 1795, P 1836)",
+      "ev": {
+       "id": "M1",
+       "quote": "W XVIII i XIX w. już cała dzisiejsza ulica nosi nazwę ul Żydowskiej (P 1795, P 1836)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Józefa",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 Rada Miejska postanowiła Judeoru m przemianować na ul. Józefa całą ulicę. Chciano upamiętnić w ten sposób zdarzenie z r. 1773, gdy ówczesny władca Austrii, cesarz Józef II wizytował ziemie zagarnięte przez Austrię w czasie I rozbioru Polski."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M2 (plac Józefa II Cesarza) to inny obiekt, pominięte. Odsyłacz X1 nieużyty."
+   }
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "batch": "N050",
+ "items": [
+  {
+   "ref": "streets:warszauera",
+   "reason": "W EN/DE nie objaśniono dawnej nazwy Ubogich, przez co jej uzasadnienie było niezrozumiałe.",
+   "fixed": {
+    "ref": "streets:warszauera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jonatan Warszauer",
+       "birth": 1820,
+       "death": 1888,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz, dobroczyńca najuboższych",
+        "en": "physician, benefactor of the poorest",
+        "de": "Arzt, Wohltäter der Ärmsten"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JONATAN WARSZAUER (1820-1888), lekarz, który większość życia spędził na Kazimierzu, będąc dobroczyńcą najuboższych."
+        },
+        {
+         "id": "W1",
+         "quote": "Jonatan Warschauer (ur. 2 marca 1820, zm. 10 listopada 1888 w Krakowie) – polski lekarz żydowskiego pochodzenia związany z Krakowem."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JONATAN WARSZAUER (1820-1888), lekarz, który większość życia spędził na Kazimierzu, będąc dobroczyńcą najuboższych."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od nazwiska lekarza Jonatana Warszauera (1820–1888), który większość życia spędził na Kazimierzu i był dobroczyńcą najuboższych. Ulica powstała w XVII w. przy murze miejskim, obok bóżnicy Kupa z 1643 r. W drugiej połowie XIX w. nosiła nazwę Ubogich (1878, 1881), uzasadnioną położeniem w ubogiej dzielnicy Kazimierza; nazwę Warszauera otrzymała w 1909 r.",
+      "en": "The name comes from the surname of physician Jonatan Warszauer (1820–1888), who spent most of his life in Kazimierz and was a benefactor of the poorest. The street came into being in the 17th century by the city wall, next to the Kupa synagogue of 1643. In the second half of the 19th century it was called Ubogich, “of the poor” (1878, 1881), a name reflecting its location in a poor district of Kazimierz; it received the name Warszauera in 1909.",
+      "de": "Der Name geht auf den Nachnamen des Arztes Jonatan Warszauer (1820–1888) zurück, der den größten Teil seines Lebens in Kazimierz verbrachte und ein Wohltäter der Ärmsten war. Die Straße entstand im 17. Jahrhundert an der Stadtmauer, neben der Synagoge Kupa von 1643. In der zweiten Hälfte des 19. Jahrhunderts hieß sie Ubogich, „der Armen“ (1878, 1881), was auf die Lage in einem armen Viertel von Kazimierz verwies; den Namen Warszauera erhielt sie 1909."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JONATAN WARSZAUER (1820-1888), lekarz, który większość życia spędził na Kazimierzu, będąc dobroczyńcą najuboższych."
+      },
+      {
+       "id": "M1",
+       "quote": "zaś obecną otrzymała w r. 1909 (DRK 1909)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Warszauera",
+      "precision": "century",
+      "start": 1601,
+      "end": 1700,
+      "original_label": "Ulica utworzyła się w XVII w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica utworzyła się w XVII w., gdy w r. 1643 wzniesiono przy murze miejskim bóżnicę Kupa"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ubogich",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "nosiła nazwę ul. Ubogich (P 1878, DRK 1881)",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. nosiła nazwę ul. Ubogich (P 1878, DRK 1881)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Ubogich",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "nosiła nazwę ul. Ubogich (P 1878, DRK 1881)",
+      "ev": {
+       "id": "M1",
+       "quote": "W drugiej połowie XIX w. nosiła nazwę ul. Ubogich (P 1878, DRK 1881)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Warszauera",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "obecną otrzymała w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś obecną otrzymała w r. 1909 (DRK 1909)"
+      }
+     }
+    ],
+    "flags": [
+     "source_conflict"
+    ],
+    "note": "Hasło M ma oznaczenie słabego dopasowania, ale nazwa, typ i patron są te same. W2 podaje 1908 r., M 1909 r.; przyjęto M."
+   }
+  },
+  {
+   "ref": "streets:wernyhory",
+   "reason": "Tekst wskazuje legendarnego wieszcza, a patronat był „unknown”: sprzeczność. Jeden sensowny kandydat W, postać legendarna.",
+   "fixed": {
+    "ref": "streets:wernyhory",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Wernyhory, legendarnego wieszcza i lirnika kozackiego z XVIII w.",
+      "en": "The name refers to Wernyhora, a legendary Cossack seer and lyre player of the 18th century.",
+      "de": "Der Name bezieht sich auf Wernyhora, einen legendären kosakischen Seher und Leierspieler des 18. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "legendary_figure"
+    ],
+    "note": "Odczytanie z brzmienia nazwy; W1 zaznacza, że historyczność postaci jest niepewna."
+   }
+  },
+  {
+   "ref": "streets:wiatraczna",
+   "reason": "PL „urządzenie napędzane wiatrem” nie zgadzało się z EN/DE (windmill/Windmühle).",
+   "fixed": {
+    "ref": "streets:wiatraczna",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „wiatrak” (młyn napędzany wiatrem).",
+      "en": "The name is formed from the noun “wiatrak”, meaning a windmill.",
+      "de": "Der Name ist vom Substantiv „wiatrak“ abgeleitet, das „Windmühle“ bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Windmill",
+     "de": "Windmühle"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wielkie_kolo",
+   "reason": "Nazwa złożona ze zwykłych słów miała literal, ale nie miała wyjaśnienia; „koło” ma dwa znaczenia, podano oba.",
+   "fixed": {
+    "ref": "streets:wielkie_kolo",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z przymiotnika „wielki” i rzeczownika „koło”, który oznacza okrąg albo koło pojazdu lub maszyny.",
+      "en": "The name combines the adjective “wielki” (great, large) and the noun “koło”, which means a circle or a wheel.",
+      "de": "Der Name verbindet das Adjektiv „wielki“ (groß) mit dem Substantiv „koło“, das einen Kreis oder ein Rad bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Great Circle",
+     "de": "Großer Kreis"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Znaczenie słów; motywacja nazwy nieustalona."
+   }
+  },
+  {
+   "ref": "streets:wielkotyrnowska",
+   "reason": "W EN/DE pozostawiono polski egzonim bułgarskiego miasta.",
+   "fixed": {
+    "ref": "streets:wielkotyrnowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miasta Wielkie Tyrnowo.",
+      "en": "The name comes from the city of Veliko Tarnovo.",
+      "de": "Der Name stammt von der Stadt Weliko Tarnowo."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Veliko Tarnovo",
+     "de": "Weliko Tarnowo"
+    },
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wielogorska",
+   "reason": "Pochodzenie nieustalone, a patronat miał „none/name_only”: niespójne.",
+   "fixed": {
+    "ref": "streets:wielogorska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Bez dokumentu nie da się uczciwie odczytać, od czego nazwa pochodzi."
+   }
+  },
+  {
+   "ref": "streets:wiktora_heltmana",
+   "reason": "EN „publicist” znaczy dziś „agent prasowy”; publicysta polityczny to „political writer”.",
+   "fixed": {
+    "ref": "streets:wiktora_heltmana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Wiktor Heltman",
+       "birth": 1796,
+       "death": 1874,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski działacz polityczny i publicysta",
+        "en": "Polish political activist and political writer",
+        "de": "polnischer politischer Aktivist und Publizist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wiktor Heltman (ur. 23 grudnia 1796 w Wierzchowicach pod Brześciem Litewskim, zm. 16 lipca 1874) – polski działacz polityczny, publicysta, związany z Wielką Emigracją."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Wiktora Heltmana (1796–1874), polskiego działacza politycznego i publicysty.",
+      "en": "The name refers to Wiktor Heltman (1796–1874), a Polish political activist and political writer.",
+      "de": "Der Name bezieht sich auf Wiktor Heltman (1796–1874), einen polnischen politischen Aktivisten und Publizisten."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:wincentego_danka",
+   "reason": "Polonista to nie „philologist/Philologe” w ogóle, lecz badacz języka i literatury polskiej.",
+   "fixed": {
+    "ref": "streets:wincentego_danka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Wincenty Danek",
+       "birth": 1907,
+       "death": 1976,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polonista, historyk literatury, pedagog i działacz komunistyczny",
+        "en": "Polish scholar of Polish language and literature, literary historian, educator and communist activist",
+        "de": "polnischer Polonist, Literaturhistoriker, Pädagoge und kommunistischer Aktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Wincenty Danek (ur. 8 października 1907 w Sierszy, zm. 17 sierpnia 1976 w Krakowie) – polski polonista, pedagog, historyk literatury, profesor, działacz komunistyczny."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Wincentego Danka (1907–1976), polskiego polonisty i historyka literatury.",
+      "en": "The name refers to Wincenty Danek (1907–1976), a Polish literary historian and scholar of Polish language and literature.",
+      "de": "Der Name bezieht sich auf Wincenty Danek (1907–1976), einen polnischen Polonisten und Literaturhistoriker."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Forma dopełniacza „Danka” odpowiada nazwisku Danek z hasła W1."
+   }
+  }
+ ]
+}

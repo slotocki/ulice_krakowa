@@ -1,0 +1,208 @@
+{
+  "task_id": "S01",
+  "revision": "r02",
+  "status": "ready_for_review",
+  "author_id": "/root/repair_s01_r02",
+  "artifacts": {
+    "data/curation/patches/S01/r02/ADAPTER_FOR_S03.md": {
+      "bytes": 1164,
+      "sha256": "d0b3cafc671946929afa96a6290940edb22fca7abca1611475f09caea01426f1"
+    },
+    "data/curation/patches/S01/r02/archive_desktop.png": {
+      "bytes": 149928,
+      "sha256": "c74fe7b5d8acd6afdb6e0a327039dcc9eef3ad580d16cf4230581e9f37ebe06a"
+    },
+    "data/curation/patches/S01/r02/browser_launch_sandbox_failure.json": {
+      "bytes": 7693,
+      "sha256": "9970ed5b95fda42cf33168404b9561d06d453e0cefab9435d49d84886b118005"
+    },
+    "data/curation/patches/S01/r02/browser_results.json": {
+      "bytes": 14698,
+      "sha256": "4b8c3783e67fd7c18702fdc7bcd889fa1f9e7ed58c06a0a08b1410b9ad1546bb"
+    },
+    "data/curation/patches/S01/r02/browser_results_attempt01.json": {
+      "bytes": 9340,
+      "sha256": "3a2f8cb4b7350711f5c5b3c29362a259712d77690725ce52801e57619e9456c0"
+    },
+    "data/curation/patches/S01/r02/browser_results_attempt02.json": {
+      "bytes": 14698,
+      "sha256": "f0474c325fe0aa599bfa465f58c5d0c2b9353457fca51e328673ba4e0f511852"
+    },
+    "data/curation/patches/S01/r02/code_delta.patch": {
+      "bytes": 125220,
+      "sha256": "22f144b0bd69b74e36c2c272109c9d09465e969fd426970af388f315efcef979"
+    },
+    "data/curation/patches/S01/r02/entry/js/i18n.js": {
+      "bytes": 18749,
+      "sha256": "913627162a75fe6bd08640beb480d61d7234909f5069573c267c864d41ba6a05"
+    },
+    "data/curation/patches/S01/r02/entry/js/render_utils.js": {
+      "bytes": 10053,
+      "sha256": "c01ade149726d5e9f7a66f27684ccbe9bcdd19a63f2908f119f3249fbbab62ce"
+    },
+    "data/curation/patches/S01/r02/entry/tests/S01/run_browser.cjs": {
+      "bytes": 21403,
+      "sha256": "cb330e6613ab4bd148d8922c72db88580218d790e66fe301d762eda158f206e3"
+    },
+    "data/curation/patches/S01/r02/entry/tests/S01/verify_scope.py": {
+      "bytes": 3363,
+      "sha256": "badcf72ad39a4238d6e068ea9eb2555a8f534d0cc91944f81856330b69110484"
+    },
+    "data/curation/patches/S01/r02/entry_diff_stat.txt": {
+      "bytes": 1825,
+      "sha256": "d60bcee7eb7b97755f08fcb186d55c3ed03b68275b8fc0d502021acabaf85313"
+    },
+    "data/curation/patches/S01/r02/entry_git_status.txt": {
+      "bytes": 1453,
+      "sha256": "28c2cc1b17a4df48e981e3b3e904374d0a85efabbd2e373b68a66c028bba08b7"
+    },
+    "data/curation/patches/S01/r02/entry_inventory.json": {
+      "bytes": 232898,
+      "sha256": "856e4722b402b2350db14e06df602544473d56a480f04ec854378250572f2b88"
+    },
+    "data/curation/patches/S01/r02/entry_user_changes.patch": {
+      "bytes": 141295,
+      "sha256": "ba2f8f3512a38a09d9b39294af2af5d64fc1559c126b1d7522651970199ff15e"
+    },
+    "data/curation/patches/S01/r02/evidence.json": {
+      "bytes": 1320,
+      "sha256": "bc72088c6adb5c835d849e7f93ffc656825ea68293c596a65196931778ece825"
+    },
+    "data/curation/patches/S01/r02/frozen/docs/audits/tasks/S01/REPORT_r02.md": {
+      "bytes": 6983,
+      "sha256": "7c9235b6d10eee6975966f41639aeae08cdaaa87aed080de9442b88d0d0007e8"
+    },
+    "data/curation/patches/S01/r02/frozen/drk1912.html": {
+      "bytes": 930,
+      "sha256": "b225f0b9c9a4c4f6a72053d28aff0da82fe56537ffacd649eab4eaa9c3552354"
+    },
+    "data/curation/patches/S01/r02/frozen/index.html": {
+      "bytes": 25423,
+      "sha256": "058cee9b9bfda28ac9669bf0dd29d6815209837b4583af3a944fe18295c1a65c"
+    },
+    "data/curation/patches/S01/r02/frozen/js/app.js": {
+      "bytes": 50371,
+      "sha256": "1a6b21be53050499625ba0e45815d3bcdddabc92e19a5211c0576267da56f1d2"
+    },
+    "data/curation/patches/S01/r02/frozen/js/drk_page.js": {
+      "bytes": 2129,
+      "sha256": "22874126c024591abfb170e078b1420cfa13686f83e51e24cb6a66bec20c7aba"
+    },
+    "data/curation/patches/S01/r02/frozen/js/i18n.js": {
+      "bytes": 18945,
+      "sha256": "c10a11c7500b53f615cf1f96c2846f90a935d2c8d62935126639d06c7094c077"
+    },
+    "data/curation/patches/S01/r02/frozen/js/render_utils.js": {
+      "bytes": 11029,
+      "sha256": "5a19b1c4a593a68303293ae4548e43529e451389fc0d6cf7318e87f60b45c9e9"
+    },
+    "data/curation/patches/S01/r02/frozen/js/search.js": {
+      "bytes": 9075,
+      "sha256": "884cbe9e157cdf726cc9685c05d2aacb55f73ec77e1c08de1e96727b23545933"
+    },
+    "data/curation/patches/S01/r02/frozen/js/sources_hub.js": {
+      "bytes": 13542,
+      "sha256": "613ab8d76a2b0f52bc98789b41904cedeef06580e123ebe2ec880ef52022f7cd"
+    },
+    "data/curation/patches/S01/r02/frozen/sources.html": {
+      "bytes": 7389,
+      "sha256": "43c9bb1f8fffcf745214942d7f8d39b9205efe6ee5f0da5a9442601d36de53b5"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/legacy_reader.html": {
+      "bytes": 671,
+      "sha256": "575a567aa6d4694ad975d6d2f6b33aeb2f40951004418ce75b089a03f836a0df"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/README.md": {
+      "bytes": 2068,
+      "sha256": "d1f240efb619fb98d7f343193e15853d83f0198695f22ddad4176dc66169b03d"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/README_r02.md": {
+      "bytes": 1215,
+      "sha256": "10407c447fe8b5fbe7c3df0d6455a1f4ed6aac8f966e398e1a65fffad02372f0"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/run_browser.cjs": {
+      "bytes": 21403,
+      "sha256": "cb330e6613ab4bd148d8922c72db88580218d790e66fe301d762eda158f206e3"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/run_browser_r02.cjs": {
+      "bytes": 30311,
+      "sha256": "491ca050ae91a24644ab1c96b4a7188565c98ba17c3965887883975a3b89174a"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/verify_scope.py": {
+      "bytes": 3363,
+      "sha256": "badcf72ad39a4238d6e068ea9eb2555a8f534d0cc91944f81856330b69110484"
+    },
+    "data/curation/patches/S01/r02/frozen/tests/S01/verify_scope_r02.py": {
+      "bytes": 3890,
+      "sha256": "6c630e49fe6410d2e9c62f1fc27bf84085892932a8eab7a07398505d7caa4eab"
+    },
+    "data/curation/patches/S01/r02/map_desktop.png": {
+      "bytes": 831546,
+      "sha256": "2a742122d51b5bded69e1d05f3df6dc2481c15e440431cefd3126f681b24a5ac"
+    },
+    "data/curation/patches/S01/r02/map_mobile.png": {
+      "bytes": 117443,
+      "sha256": "77e14cf476e028bcef81eaf2d0953b66feb6e4c54f5f3dda42c83621cac433fa"
+    },
+    "data/curation/patches/S01/r02/preservation_results.json": {
+      "bytes": 2513,
+      "sha256": "65fd46f84938d0f91e247301f5f2a4221813eb66f9de600ee6ff3a22e6a2ae8b"
+    },
+    "data/curation/patches/S01/r02/repair_delta.patch": {
+      "bytes": 38398,
+      "sha256": "65e3b325c7afeabcd01e2023ea28c523f9c5faba8bb9713e3cb7f20b90f89635"
+    },
+    "data/curation/patches/S01/r02/reproduction_before.json": {
+      "bytes": 13750,
+      "sha256": "5069f4957eb1fee8876741acdb79342bb99e40ea54a81f13ef507857b2719ac8"
+    },
+    "data/curation/patches/S01/r02/task_input.json": {
+      "bytes": 7057,
+      "sha256": "936b0fa210394a32e796c8bf660d7131b4222ffc0646f66df54b8cef228ef0e6"
+    },
+    "data/curation/patches/S01/r02/timeline_ciemna_pl.png": {
+      "bytes": 154285,
+      "sha256": "4d763a7cafdbd8d34d123901c49ff99ee85e7b3996f9e651ff1e00ea96520424"
+    },
+    "data/curation/patches/S01/r02/timeline_czyzynska_pl.png": {
+      "bytes": 124391,
+      "sha256": "5c483978f603fa7eafe88f1fa2e8be9619704ae138e82c8698628532bab10f43"
+    },
+    "data/curation/patches/S01/r02/timeline_inventory.json": {
+      "bytes": 420147,
+      "sha256": "6e9b6938af59330fc37898c48f76ed7211d0ad449e9b839fbc8d54b7869bb20b"
+    },
+    "data/curation/patches/S01/r02/timeline_zoltej_cizemki_en.png": {
+      "bytes": 107131,
+      "sha256": "fad5e0d8852ad41752638e66823d63180a5af242912d2b930d608b3f9c299247"
+    },
+    "data/curation/patches/S01/r02/timeline_zytnia_de.png": {
+      "bytes": 140135,
+      "sha256": "10f60c28ca66f4238a84b0daa1c6a54d59a93895a01a1fb938bdec134eb0f58b"
+    },
+    "data/curation/patches/S01/r02/wiki_space_inventory.json": {
+      "bytes": 11882,
+      "sha256": "13edd077084bc801066c5d9cf7dc042ead9727429ab840046cbdca10f8fc8a6a"
+    },
+    "data/curation/patches/S01/r02/manifest.json": {
+      "bytes": 24574,
+      "sha256": "77b1e4cf6b960fc55b2e86037765809935d3372285da343d77b76c7cc0a118c8"
+    },
+    "data/curation/patches/S01/r02/review.json": {
+      "bytes": 94032,
+      "sha256": "c45c2c9770d2e9b89a8fe517d49e53a29229f9c32de63984257fb8d8835d37a4"
+    },
+    "docs/audits/tasks/S01/REPORT_r02.md": {
+      "bytes": 6983,
+      "sha256": "7c9235b6d10eee6975966f41639aeae08cdaaa87aed080de9442b88d0d0007e8"
+    },
+    "docs/agent_prompts/02_S01_FRONTEND.md": {
+      "bytes": 4368,
+      "sha256": "310597aadd95018a1f48e030b22420b5967f1c5f5a4911e48abf82b8baabdb17"
+    }
+  },
+  "adapter_kind": "coordinator_derived_revision_manifest",
+  "source_manifest": "data/curation/patches/S01/r02/manifest.json",
+  "source_manifest_sha256": "77b1e4cf6b960fc55b2e86037765809935d3372285da343d77b76c7cc0a118c8",
+  "note": "Hashes and byte lengths are derived from the preserved accepted S01 r02 artifact manifest and current frozen files; this adapter does not assert review acceptance."
+}

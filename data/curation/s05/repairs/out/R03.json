@@ -1,0 +1,1347 @@
+{
+ "pack": "R03",
+ "items": [
+  {
+   "ref": "streets:borkowskie_blonia",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; akt nadaje nazwę, a znaczenie odczytano z brzmienia, więc name_only jest właściwe.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bosacka",
+   "decision": "fixed",
+   "reason": "Angielska dekada zapisana była słownie jako kalka; poprawiono na „the 1880s”, reszta zgodna z hasłem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „in the 1880s”; w DE także zapis liczbowy, PL bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "Hasło podaje wprost: nazwę otrzymała w r. 1890."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bosacka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od gruntów zwanych Bosackie, będących własnością karmelitów bosych z Czernej. Ulica powstała w latach osiemdziesiątych XIX w., a nazwę otrzymała w 1890 r., ponieważ prowadzi do obszarów dawniej tak zwanych.",
+      "en": "The name comes from land called Bosackie, owned by the Discalced Carmelites of Czerna. The street came into being in the 1880s and received its name in 1890, because it leads to areas formerly known by that name.",
+      "de": "Der Name stammt von den Bosackie genannten Ländereien, die den Unbeschuhten Karmeliten aus Czerna gehörten. Die Straße entstand in den 1880er-Jahren und erhielt ihren Namen 1890, weil sie zu Gebieten führt, die früher so hießen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstała w latach osiemdziesiątych XIX w. na gruntach zwanych Bosackie (por. P 1909), będących własnością karmelitów bosych z Czernej"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Bosacka",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "Powstała w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała w latach osiemdziesiątych XIX w. na gruntach zwanych Bosackie"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Bosacka",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Nazwę otrzymała w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1890 (DRK 1890: bo prowadzi do obszarów, dawniej zwanych; Bosackie)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:botaniczna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: rok zmiany, związek z Ogrodem Botanicznym i dawna przynależność do ul. Ariańskiej są podane.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W 1912 r. część ul. Ariańskiej przemianowano na Botaniczną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bozego_ciala",
+   "decision": "kept",
+   "reason": "Etykieta wiernie oddaje hasło; brak w nim aktu lub roku nadania, znane jest tylko pierwsze wystąpienie nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Rok nadania nie jest znany z dokumentu; obecna nazwa występuje po raz pierwszy w 1807 r., a rok 1818 podaje tylko Wikipedia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bozego_milosierdzia",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; wcześniejsze użycie nazwy dla ul. Smoleńsk słusznie pominięto jako dotyczące innej ulicy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1907,
+    "reason": "Hasło podaje wprost: nazwę otrzymała w r. 1907."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bozywoja",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; samo imię nie wskazuje osoby, więc patron pozostaje nieustalony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:braci_dudzinskich",
+   "decision": "fixed",
+   "reason": "Akt tylko nadaje nazwę, bez imion i motywu, więc podstawą jest brzmienie (name_only), a osoby pozostają nieustalone; nie ma dowodu dedykacji rodzinie.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. nadała nazwę placowi dotąd bezimiennemu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:braci_dudzinskich",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do braci o nazwisku Dudziński. Uchwałą z 1991 r. nadano ją placowi przed dworcem PKP Kraków-Płaszów.",
+      "en": "The name refers to brothers with the surname Dudziński. A 1991 resolution gave it to the square in front of the Kraków-Płaszów railway station.",
+      "de": "Der Name bezieht sich auf Brüder mit dem Nachnamen Dudziński. Ein Beschluss von 1991 gab ihn dem Platz vor dem Bahnhof Kraków-Płaszów."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 1. Plac przed Dworcem PKP Kraków-Płaszów otrzymuje nazwę: Plac Braci Dudzińskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Plac Braci Dudzińskich",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 1. Plac przed Dworcem PKP Kraków-Płaszów otrzymuje nazwę: Plac Braci Dudzińskich"
+      }
+     }
+    ],
+    "flags": [
+     "people_not_named_in_evidence",
+     "monograph_other_object"
+    ],
+    "note": "Akt nadaje nazwę bez objaśnienia i bez imion, dlatego osoby są nieustalone. Odsyłacz X1 dotyczy dawnej nazwy ul. Andrzeja Potebni, nie tego placu."
+   }
+  },
+  {
+   "ref": "streets:braci_jamkow",
+   "decision": "fixed",
+   "reason": "Akt z 1994 r. tylko poprawia pisownię, a nazwa była ogłoszona już w 1977 r.; usunięto też domyślny mianownik „Jamka” i podstawę document.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano poświadczenie z 1977 r. i nagłówek attested 1977; opis relacji aktu należy do kodu."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Usunięto „Jamka” z EN i DE; nie wpisano też „probably Jamka”, bo dowód tego nie podaje."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1977,
+    "reason": "Rok nadania nie jest znany; najstarszy zapis tej nazwy, w pisowni „Braci Janków”, pochodzi z dziennika urzędowego z 1977 r., a rok 1994 to korekta pisowni."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:braci_jamkow",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do braci, których nazwisko występuje w niej w dopełniaczu liczby mnogiej: „Jamków”. W Dzienniku Urzędowym Rady Narodowej m. Krakowa z 1977 r. figurowała jako „Braci Janków”; uchwałą z 1994 r. zmieniono pisownię na „Braci Jamków”.",
+      "en": "The name refers to brothers whose surname appears in it in the genitive plural, “Jamków”. In the 1977 official gazette of the Kraków National Council it was listed as “Braci Janków”; a 1994 resolution changed the spelling to “Braci Jamków”.",
+      "de": "Der Name bezieht sich auf Brüder, deren Nachname darin im Genitiv Plural „Jamków“ erscheint. Im Amtsblatt des Krakauer Nationalrats von 1977 war er als „Braci Janków“ verzeichnet; durch einen Beschluss von 1994 wurde die Schreibweise in „Braci Jamków“ geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 2. „ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”,"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Braci Janków",
+      "precision": "year",
+      "start": 1977,
+      "end": null,
+      "original_label": "wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Braci Jamków",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "Uchwała nr CXII/744/94 z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 2. „ul. Braci Janków” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Braci Jamków”,"
+      }
+     }
+    ],
+    "flags": [
+     "people_not_named_in_evidence"
+    ],
+    "note": "Akt z 1994 r. poprawia pisownię, nie nadaje nazwy. Mianownika nazwiska ani imion braci dowody nie podają, więc nie odtwarzano go w EN i DE."
+   }
+  },
+  {
+   "ref": "streets:braci_kiemliczow",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; W1 nie wymienia Kiemliczów, więc związku z „Potopem” nadal nie da się zacytować.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:braci_polskich",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; akt nadaje nazwę bez objaśnienia, a jej odczytanie jest poprawnie oznaczone jako name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2001,
+    "reason": "W 2001 r. końcowy odcinek ul. Aleksandra Orłowskiego otrzymał nazwę Braci Polskich."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bracka",
+   "decision": "kept",
+   "reason": "Audytor ma rację co do nagłówka: najstarszy zapis jest łaciński i ma tę samą treść co nazwa polska; sama etykieta już go zawiera.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Poprawione polem header (1289–1302); etykieta bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1289,
+    "end": 1302,
+    "reason": "Rok nadania nieznany; najstarszy zapis tej nazwy, In platea Fratrum Minorum, ma w źródle podwójną datę 1302 (1289)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bratkowa",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem mimo szumu OCR; rok wytyczenia i nazwania oraz pochodzenie od bratków są podane.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "Ulicę wytyczono i nazwano w r. 1965."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bratyslawska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i zachowuje informację o pamiątkowym charakterze nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1977,
+    "reason": "Ulicę wytyczono i nazwano w r. 1977."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:brogi",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: akt koryguje jedynie przebieg ulicy, a znaczenie odczytano z brzmienia nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny dokument to korekta przebiegu istniejącej ulicy; nie wynika z niego ani rok nadania, ani wiek nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bronislawa_malinowskiego",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; dowody wymieniają cztery osoby o tym imieniu i nazwisku i żadnej nie wskazują, więc patron pozostaje nieustalony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę F. Malinowskiego zastąpiono nazwą Bronisława Malinowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:bronislawa_pierackiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem i biogramem; odsyłacz do ul. Studenckiej słusznie pominięto jako dotyczący innej ulicy.",
+   "findings": [],
+   "header": {
+    "kind": "restored",
+    "year": 1991,
+    "reason": "Uchwała z 1991 r. wymienia tę zmianę w punkcie „Przywraca się historyczne nazwy”."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:brunona_schulza",
+   "decision": "fixed",
+   "reason": "Akt podaje imię i nazwisko patrona, więc obie podstawy to document; zastrzeżenie zostaje, bo dowody wskazują drugą realną osobę o tym nazwisku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Podstawę zmieniono na document z cytatem aktu, więc odznaka „odczytane z nazwy” nie ma już zastosowania."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę J. Strzelczyka zastąpiono nazwą Brunona Schulza."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:brunona_schulza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bruno Schulz",
+       "birth": 1892,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, grafik, malarz i krytyk literacki",
+        "en": "Polish prose writer, graphic artist, painter and literary critic",
+        "de": "polnischer Prosaschriftsteller, Grafiker, Maler und Literaturkritiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bruno Schulz (ur. 12 lipca 1892 w Drohobyczu, zm. 19 listopada 1942 tamże) – polski prozaik żydowskiego pochodzenia, grafik, rysownik, malarz, krytyk literacki"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 103/ ul. J. Strzelczyka - na ul. Brunona Schulza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 103/ ul. J. Strzelczyka - na ul. Brunona Schulza"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Brunona Schulza (1892–1942), polskiego prozaika żydowskiego pochodzenia, grafika, malarza i krytyka literackiego; to samo imię i nazwisko nosiła też inna osoba. Uchwałą Rady Miasta z 14 czerwca 1991 r. nazwa ta zastąpiła dotychczasową nazwę ul. J. Strzelczyka.",
+      "en": "The name most probably refers to Bruno Schulz (1892–1942), a Polish prose writer of Jewish origin, graphic artist, painter and literary critic; the same name was also borne by another person. By a City Council resolution of 14 June 1991 it replaced the former name ul. J. Strzelczyka.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Bruno Schulz (1892–1942), einen polnischen Prosaschriftsteller jüdischer Herkunft, Grafiker, Maler und Literaturkritiker; denselben Namen trug auch eine weitere Person. Durch Beschluss des Stadtrats vom 14. Juni 1991 ersetzte er den bisherigen Namen ul. J. Strzelczyka."
+     }
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Brunona Schulza",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 103/ ul. J. Strzelczyka - na ul. Brunona Schulza"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt podaje imię i nazwisko, ale nie biogram. W2 wymienia też niemieckiego psychiatrę Brunona Schulza (1890–1958), stąd homonym_risk i „najprawdopodobniej”."
+   }
+  },
+  {
+   "ref": "streets:brusnicka",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; związek z Bruśnikiem wynika z brzmienia i ma zastrzeżenie „prawdopodobnie”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:brzask",
+   "decision": "kept",
+   "reason": "Ustalenie dotyczy tylko odznaki; nazwa jest zwykłym rzeczownikiem, więc name_only jest właściwe.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Trafne, ale dotyczy brzmienia odznaki w interfejsie (naprawione w kodzie); etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:brzozowa",
+   "decision": "fixed",
+   "reason": "Angielska dekada zapisana była słownie jako kalka; poprawiono na „the 1880s”, reszta zgodna z hasłem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „in the 1880s”; w DE także zapis liczbowy, PL bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1890,
+    "reason": "Obecną nazwę nadano całej ulicy w r. 1890; nazwa Boczna z 1885 r. dotyczyła odcinka."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:brzozowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę utworzono prawdopodobnie przez analogię do sąsiedniej ul. Podbrzezie, będącej pamiątką po Pobrzeżu, średniowiecznym przedmieściu Kazimierza. Nazwę Pobrzeże przekształcono później w Podbrzezie, prawdopodobnie wskutek fałszywego skojarzenia z zagajnikiem brzozowym. Ulicę wytyczono w latach osiemdziesiątych XIX w. Jej najwcześniejszy odcinek, między ul. Podbrzezie a Dietla, nazwano w 1885 r. ul. Boczną, a obecną nazwę całej ulicy nadano w 1890 r.",
+      "en": "The name was probably formed by analogy with the neighbouring ulica Podbrzezie, a reminder of Pobrzeże, a medieval suburb of Kazimierz. The name Pobrzeże was later altered to Podbrzezie, probably through a mistaken association with a birch grove. The street was laid out in the 1880s. Its earliest section, between ulica Podbrzezie and ulica Dietla, was named ul. Boczna in 1885, and the present name was given to the whole street in 1890.",
+      "de": "Der Name wurde wahrscheinlich in Analogie zur benachbarten ulica Podbrzezie gebildet, die an Pobrzeże erinnert, eine mittelalterliche Vorstadt von Kazimierz. Der Name Pobrzeże wurde später zu Podbrzezie umgeformt, wahrscheinlich aufgrund einer falschen Assoziation mit einem Birkenhain. Die Straße wurde in den 1880er-Jahren angelegt. Ihr frühester Abschnitt zwischen der ulica Podbrzezie und der ulica Dietla erhielt 1885 den Namen ul. Boczna; der heutige Name wurde 1890 der gesamten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Utworzona ona została prawdopodobnie przez analogię do nazwy sąsiedniej ul. Podbrzezie, będącej pamiątką po Pobrzeżu, średniowiecznym przedmieściu Kazimierza, położonym nad Starą Wisłą."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano już całej ulicy w r. 1890 (DRK 1890)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta została później przekształcona w Podbrzezie, prawdopodobnie wskutek fałszywego skojarzenia z położeniem w okolicy jakiegoś zagajnika brzozowego."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach osiemdziesiątych XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Najwcześniejszy jej odcinek, pomiędzy ul. Podbrzezie a Dietla, nazwano w r. 1885 (w związku z ówczesnym ubocznym położeniem) ul. Boczną (DRR 1885)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Birch",
+     "de": "Birken"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Brzozowa",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach osiemdziesiątych XIX w., choć droga w tym miejscu, wyprowadzająca na brzeg Starej Wisły, jest widoczna już na P 1836."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Brzozowa",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Obecną nazwę nadano już całej ulicy w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano już całej ulicy w r. 1890 (DRK 1890)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Skojarzenie z zagajnikiem brzozowym dotyczy nazwy Podbrzezie, nie samej ul. Brzozowej. Nazwa Boczna z 1885 r. dotyczyła tylko odcinka, dlatego jest w tekście, a nie w zdarzeniach."
+   }
+  },
+  {
+   "ref": "streets:bydgoska",
+   "decision": "fixed",
+   "reason": "Rok 1961 dotyczy nazwy Kawiory Boczna, więc nagłówek nie może go podawać; poprawiono też zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek none; zdarzenie z 1961 r. pozostaje przy nazwie Kawiory Boczna."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Hasło nie podaje roku nadania ani poświadczenia nazwy Bydgoska; rok 1961 dotyczy dawnej nazwy Kawiory Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bydgoska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (utworzona od nazwy miejscowej Bydgoszcz) nie ma realnego uzasadnienia, jest nazwą o charakterze wyłącznie pamiątkowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowej Bydgoszcz ma charakter wyłącznie pamiątkowy, bez realnego uzasadnienia. Ulicę wytyczono w latach pięćdziesiątych XX w.; początkowo przez krótki czas nosiła nazwę ul. Kawiory Boczna, pod którą odnotowano ją w 1961 r.",
+      "en": "The name, formed from the place name Bydgoszcz, is purely commemorative and has no real justification. The street was laid out in the 1950s; at first it was briefly called ulica Kawiory Boczna, the name under which it was recorded in 1961.",
+      "de": "Der vom Ortsnamen Bydgoszcz abgeleitete Name hat reinen Gedenkcharakter und keine sachliche Begründung. Die Straße wurde in den 1950er-Jahren angelegt; anfangs hieß sie kurzzeitig ulica Kawiory Boczna und ist unter diesem Namen 1961 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna nazwa (utworzona od nazwy miejscowej Bydgoszcz) nie ma realnego uzasadnienia, jest nazwą o charakterze wyłącznie pamiątkowym."
+      },
+      {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bydgoszcz",
+     "de": "Bydgoszcz"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kawiory Boczna",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "w latach pięcdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kawiory Boczna",
+      "precision": "year",
+      "start": 1961,
+      "end": null,
+      "original_label": "W 1961",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach pięcdziesiątych XX w., początkowo przez krótki okres nosiła nazwę ul. Kawiory Bocznej (W 1961)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie podają roku nadania obecnej nazwy."
+   }
+  },
+  {
+   "ref": "streets:bytomska",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z hasłem; poprawiono jedynie zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1951,
+    "reason": "W r. 1951 nazwę Kazimierza Wielkiego Boczna zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:bytomska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa o charakterze pamiątkowym (od nazwy miejscowej Bytom)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa o charakterze pamiątkowym, utworzona od nazwy miejscowej Bytom. Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę ul. Kazimierza Wielkiego Boczna. Nazwę zmieniono na obecną w 1951 r.",
+      "en": "A commemorative name, formed from the place name Bytom. The street was laid out in the late 1930s and was initially called ulica Kazimierza Wielkiego Boczna. It was given its present name in 1951.",
+      "de": "Der Name hat Gedenkcharakter und ist vom Ortsnamen Bytom abgeleitet. Die Straße wurde Ende der 1930er-Jahre angelegt und hieß zunächst ulica Kazimierza Wielkiego Boczna. Ihren heutigen Namen erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951. Nazwa o charakterze pamiątkowym (od nazwy miejscowej Bytom)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bytom",
+     "de": "Bytom"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kazimierza Wielkiego Boczna",
+      "precision": "range",
+      "start": 1935,
+      "end": 1939,
+      "original_label": "pod koniec lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat trzydziestych XX w., początkowo nosiła nazwę u]. Kazimierza Wielkiego Bocznej."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bytomska",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:bedzinska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: obie daty i dawna nazwa Zagubiona są podane z zachowaniem zastrzeżenia „zapewne”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Nazwę Zagubiona zmieniono na obecną w r. 1917."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:blonie_beszcz",
+   "decision": "kept",
+   "reason": "Błąd dotyczy tylko wyświetlanego tytułu hasła; etykieta używa poprawnej formy Błonie-Beszcz.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł hasła zniekształcony przez OCR naprawia kod; etykieta bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:celna",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem, łącznie z przejściową formą Cłowa i brakiem dokładnej daty przejścia do formy Celna.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1917,
+    "reason": "Nową nazwę nadano w r. 1917; forma Cłowa wkrótce przeszła w Celna, co jest tylko zmianą postaci tej samej nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:centkiewiczow",
+   "decision": "fixed",
+   "reason": "Audytor ma rację: liczba mnoga nazwiska nie dowodzi dedykacji rodzinie, więc patronat jest nieustalony; tekst uzupełniono o akt z 1998 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage: unknown/none; zdanie „odnosi się do osób o tym nazwisku” zostaje, bo nie sugeruje rodziny."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Uchwała z 1998 r. nadała nazwę ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:centkiewiczow",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwiska Centkiewicz w liczbie mnogiej; odnosi się do osób o tym nazwisku. Uchwałą z 1998 r. nadano ją ulicy dotąd bezimiennej.",
+      "en": "The name is formed from the surname Centkiewicz in the plural; it refers to people bearing that surname. A 1998 resolution gave it to a street that had until then been unnamed.",
+      "de": "Der Name ist aus dem Familiennamen Centkiewicz im Plural gebildet; er bezieht sich auf Personen dieses Namens. Durch einen Beschluss von 1998 erhielt ihn eine bis dahin namenlose Straße."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 2/ ul. Centkiewiczów"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Centkiewiczów",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 2/ ul. Centkiewiczów"
+      }
+     }
+    ],
+    "flags": [
+     "people_not_named_in_evidence",
+     "act_district_old_numbering"
+    ],
+    "note": "Akt podaje dzielnicę VIII (dziś X); nie stanowi przeszkody. Dowody nie mówią, których Centkiewiczów dotyczy nazwa; W1 opisuje tylko jedną osobę."
+   }
+  },
+  {
+   "ref": "streets:centralny_imienia_ronalda_reagana",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z aktem; biogramu Reagana w dowodach nie ma, więc dat i roli słusznie nie podano.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2004,
+    "reason": "Uchwała z 2004 r. zmienia nazwę Plac Centralny i wprost „nadaje nową nazwę” z imieniem Ronalda Reagana."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:chmieleniec",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: znaczenie odczytano z brzmienia, a akt z 2002 r. zmienia tylko opis przebiegu.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Nazwę nadano uchwałą z 2000 r.; akt z 2002 r. jedynie zmienia opis położenia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:chocimska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem; pominięcie wątpliwego roku bitwy jest uzasadnione i opisane w nocie.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W r. 1912 nazwę Jana Sobieskiego zastąpiono obecną."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:cichociemnych_ak",
+   "decision": "kept",
+   "reason": "Akt podaje pełne określenie formacji (Cichociemni AK), więc podstawa document jest właściwa; tekst zgodny z dowodami.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1999,
+    "reason": "Uchwałą z 1999 r. nazwę otrzymał jeden z dwóch odcinków ul. Na Załęczu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:cichy_kacik",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z hasłem; poprawiono zapis dekady w EN i DE i dodano cytaty na związek z osiedlem oraz rok nadania.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1956,
+    "reason": "Hasło podaje wprost: nazwę otrzymała w r. 1956."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:cichy_kacik",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest ona identyczna z nazwą osiedla, na terenie którego się znajduje"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest taka sama jak nazwa osiedla, na terenie którego leży ulica. Osiedle willowe z okresu międzywojennego przejęło ją od restauracji Cichy Kącik. Ulicę wytyczono w latach pięćdziesiątych XX w., a nazwę nadano w 1956 r.",
+      "en": "The name is the same as that of the residential estate where the street lies. The villa estate from the interwar period took the name from the Cichy Kącik restaurant. The street was laid out in the 1950s and named in 1956.",
+      "de": "Der Name ist identisch mit dem Namen der Wohnsiedlung, in der die Straße liegt. Die Villensiedlung aus der Zwischenkriegszeit übernahm ihn vom Restaurant Cichy Kącik. Die Straße wurde in den 1950er-Jahren angelegt und 1956 benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przejęło tę nazwę od restauracji Cichy Kącik"
+      },
+      {
+       "id": "M1",
+       "quote": "Jest ona identyczna z nazwą osiedla, na terenie którego się znajduje"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych, nazwę otrzymała w r. 1956."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Quiet Corner",
+     "de": "Stille Ecke"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Cichy Kącik",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "wytyczona w latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych, nazwę otrzymała w r. 1956."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Cichy Kącik",
+      "precision": "year",
+      "start": 1956,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1956",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach pięćdziesiątych, nazwę otrzymała w r. 1956."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Drugie hasło „Kącik, ulica” (Podgórze) dotyczy innej nazwy i obiektu; nieużyte. Daty restauracji i budowy nieustalone."
+   }
+  },
+  {
+   "ref": "streets:ciemna",
+   "decision": "fixed",
+   "reason": "Poprawiono angielską kalkę i doprecyzowano, że nazwa Lewkowa dotyczyła środkowego odcinka, tak jak w DE i w dowodzie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „From the 1920s this section was called Lewkowa”."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1807,
+    "reason": "Daty nadania nazwy całej ulicy źródło nie podaje; najstarszy zapis, Ciemna w Mieście Żydowskim, pochodzi z 1807 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ciemna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "obecnie cała ulica nosi uzasadnioną jej charakterem i mającą historyczną tradycję nazwę ul. Ciemnej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę uzasadnia charakter ulicy; ma ona też historyczną tradycję: w 1807 r. ulicę określano jako Ciemną w Mieście Żydowskim. Zdaniem niektórych historyków powstała około 1533 r. Jej najdłuższą, środkową część w drugiej połowie XIX w. nazywano Pod Kierkowem (od cmentarza żydowskiego), w 1912 r. przemianowano na Kącik, a w 1915 r. przywrócono poprzednią nazwę. Od lat dwudziestych XX w. nazywano ją Lewkową, na pamiątkę Lewka, żydowskiego bankiera czterech władców Polski.",
+      "en": "The name is justified by the character of the street and also has a historical tradition: in 1807 the street was referred to as Ciemna w Mieście Żydowskim (“Ciemna in the Jewish Town”). According to some historians, it came into being around 1533. Its longest, middle section was called Pod Kierkowem (after the Jewish cemetery) in the second half of the 19th century and was renamed Kącik in 1912, but the previous name was restored in 1915. From the 1920s this section was called Lewkowa, in memory of Lewko, a Jewish banker to four rulers of Poland.",
+      "de": "Der Name erklärt sich aus dem Charakter der Straße und hat zudem historische Tradition: 1807 wurde sie als Ciemna w Mieście Żydowskim („Ciemna in der Judenstadt“) bezeichnet. Nach Ansicht einiger Historiker entstand sie um 1533. Ihr längster, mittlerer Abschnitt hieß in der zweiten Hälfte des 19. Jahrhunderts Pod Kierkowem (nach dem jüdischen Friedhof), wurde 1912 in Kącik umbenannt und erhielt 1915 den früheren Namen zurück. Seit den 1920er-Jahren nannte man ihn Lewkowa, zur Erinnerung an Lewko, den jüdischen Bankier von vier Herrschern Polens."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "obecnie cała ulica nosi uzasadnioną jej charakterem i mającą historyczną tradycję nazwę ul. Ciemnej"
+      },
+      {
+       "id": "M1",
+       "quote": "Na początku XIX w. określano ją jako bezimienną przecznicę (quergasse, seitengasse) bądź jako Ciemną w Mieście Żydowskim (W 1807)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano tę część na ul. Kącik (DRK 1912), ale już w r. 1915 przywrócono nazwę poprzednią"
+      },
+      {
+       "id": "M1",
+       "quote": "Od lat dwudziestych (P 1928) nazywano ją ul. Lewkową. Nazwa ta nadana została dla upamiętnienia postaci niejakiego Lewka"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dark",
+     "de": "Dunkel"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Ciemna w Mieście Żydowskim",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "jako Ciemną w Mieście Żydowskim (W 1807)",
+      "ev": {
+       "id": "M1",
+       "quote": "Na początku XIX w. określano ją jako bezimienną przecznicę (quergasse, seitengasse) bądź jako Ciemną w Mieście Żydowskim (W 1807)."
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Ciemna",
+      "precision": "circa",
+      "start": 1533,
+      "end": null,
+      "original_label": "powstała około r. 1533",
+      "ev": {
+       "id": "M1",
+       "quote": "Zdaniem niektórych historyków (Świszczowski 1981, 194) uliczka o zygzakowatym kształcie, składająca się obecnie z trzech odcinków, a łącząca ul. Szeroką z ul. Jakuba, powstała około r. 1533"
+      }
+     }
+    ],
+    "flags": [
+     "no_naming_date",
+     "segment_history_only"
+    ],
+    "note": "Daty nadania nazwy Ciemna całej ulicy źródło nie podaje. Nazwy Pod Kierkowem, Kącik i Lewkowa dotyczą tylko środkowego odcinka, dlatego są w tekście, a nie w zdarzeniach."
+   }
+  },
+  {
+   "ref": "streets:cieplownicza",
+   "decision": "fixed",
+   "reason": "Fakty zgodne z hasłem; poprawiono jedynie zapis dekady w EN i DE.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1978,
+    "reason": "Hasło podaje wprost: nazwę otrzymała w r. 1978."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:cieplownicza",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Prowadzi w kierunku elektrociepłowni w Łęgu"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa kierunkowa, związana z elektrociepłownią w Łęgu, do której prowadzi ulica. Ulica została wytyczona w latach siedemdziesiątych XX w., a nazwę otrzymała w 1978 r.",
+      "en": "A directional name linked to the combined heat and power plant in Łęg, which the street leads to. The street was laid out in the 1970s and received its name in 1978.",
+      "de": "Ein Richtungsname, der sich auf das Heizkraftwerk in Łęg bezieht, zu dem die Straße führt. Die Straße wurde in den 1970er-Jahren angelegt und erhielt 1978 ihren Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wytyczona w latach siedemdziesiątych, nazwę otrzymała w r. 1978."
+      },
+      {
+       "id": "M1",
+       "quote": "Prowadzi w kierunku elektrociepłowni w Łęgu"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Heating Plant",
+     "de": "Heizwerk"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ciepłownicza",
+      "precision": "range",
+      "start": 1970,
+      "end": 1979,
+      "original_label": "wytyczona w latach siedemdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach siedemdziesiątych, nazwę otrzymała w r. 1978."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ciepłownicza",
+      "precision": "year",
+      "start": 1978,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1978",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w latach siedemdziesiątych, nazwę otrzymała w r. 1978."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nie ustalono dokładnego roku budowy drogi ani elektrociepłowni."
+   }
+  },
+  {
+   "ref": "streets:cieszynska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i zachowuje informację, że nazwa jest pamiątkowa, a nie kierunkowa.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "Hasło podaje wprost: nazwę otrzymała w r. 1912."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:cyryla_ratajskiego",
+   "decision": "kept",
+   "reason": "Etykieta podaje dokładne daty życia bez flagi circa_life_dates; fałszywe „ok.” powstawało w projekcji.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Fałszywe „ok.” z końcówki „marca” naprawiono w kodzie; w etykiecie nie ma błędu."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:cystersow",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem: motyw, nadanie wsi klasztorowi i dawna nazwa Fabryczna są podane.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1926,
+    "reason": "W r. 1926 ulicę Fabryczną przemianowano na Cystersów."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czapskich",
+   "decision": "fixed",
+   "reason": "Angielska dekada zapisana była słownie jako kalka; poprawiono na „the late 1880s”, reszta zgodna z hasłem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: „in the late 1880s”; w DE także zapis liczbowy, PL bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "W r. 1912 ulicę Zgoda przemianowano na Czapskich."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czapskich",
+    "category": "person",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przy ul. Piłsudskiego, oddziałem Muzeum Narodowego im. Hutten-Czapskich. Pałacyk, zbudowany w r. 1884, pierwotnie rezydencja tej rodziny"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa ma związek z pobliskim oddziałem Muzeum Narodowego im. Hutten-Czapskich. Pałacyk, pierwotnie rezydencję tej rodziny, hr. Emeryk Hutten-Czapski przekazał w testamencie muzeum wraz ze zbiorami, głównie numizmatycznymi. Ulicę wytyczono pod koniec lat osiemdziesiątych XIX w.; w 1890 r. otrzymała nazwę Zgoda, a w 1912 r. przemianowano ją na Czapskich.",
+      "en": "The name is linked to the nearby branch of the National Museum named after the Hutten-Czapski family. Count Emeryk Hutten-Czapski bequeathed the small palace, originally the family’s residence, to the museum together with its collections, mainly of coins and medals. The street was laid out in the late 1880s; it was named Zgoda in 1890 and renamed Czapskich in 1912.",
+      "de": "Der Name steht im Zusammenhang mit der nahegelegenen Zweigstelle des Nationalmuseums, die nach der Familie Hutten-Czapski benannt ist. Graf Emeryk Hutten-Czapski vermachte das kleine Palais, ursprünglich die Residenz der Familie, samt den vor allem numismatischen Sammlungen testamentarisch dem Museum. Die Straße wurde Ende der 1880er-Jahre angelegt, erhielt 1890 den Namen Zgoda und wurde 1912 in Czapskich umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "przy ul. Piłsudskiego, oddziałem Muzeum Narodowego im. Hutten-Czapskich. Pałacyk, zbudowany w r. 1884, pierwotnie rezydencja tej rodziny, został przez hr. Emeryka Hutten-Czapskiego (1828-1906) wraz z bogatymi zbiorami, głównie numizmatycznymi, przekazany w testamencie Muzeum Narodowemu"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica przemianowana została w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Czapskich",
+      "precision": "range",
+      "start": 1885,
+      "end": 1889,
+      "original_label": "pod koniec lat osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat osiemdziesiątych XIX w., w r. 1890 (DRK 1890) otrzymała nazwę ul. Zgoda"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Zgoda",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "w r. 1890 (DRK 1890)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona pod koniec lat osiemdziesiątych XIX w., w r. 1890 (DRK 1890) otrzymała nazwę ul. Zgoda"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Czapskich",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "przemianowana została w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica przemianowana została w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Powiązanie przez rodzinę i muzeum; brak dowodu bezpośredniego patronatu jednej osoby. Motywacji nazwy Zgoda źródło nie podaje."
+   }
+  },
+  {
+   "ref": "streets:czarnogorska",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: akt koryguje jedynie przebieg, a pochodzenie odczytano z brzmienia nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny dokument to korekta przebiegu istniejącej ulicy; nie wynika z niego ani rok nadania, ani wiek nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:czarnowiejska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z hasłem i rozdziela historię obu odcinków; ustalenie dotyczy tylko tytułu hasła.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł hasła zniekształcony przez OCR naprawia kod; etykieta bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1890,
+    "reason": "Nazwę Czarnowiejska ulica otrzymała około r. 1890; w 1912 r. objęto nią dalszy odcinek, co nie jest pierwszym nadaniem."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}

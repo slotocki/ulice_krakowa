@@ -1,0 +1,78 @@
+{
+ "batch": "D043",
+ "items": [
+  {
+   "ref": "streets:ludowa",
+   "reason": "[R20] Literal DE był członem złożenia z łącznikiem; zastąpiono go naturalnym słowem albo null.",
+   "fixed": {
+    "ref": "streets:ludowa",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa miała prawdopodobnie podkreślić proletariacki (ludowy) charakter tej części miasta."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa miała prawdopodobnie podkreślić proletariacki (ludowy) charakter tej części miasta. Ulicę wytyczono w 1926 r., początkowo bez nazwy; nazwę Ludowa otrzymała w 1928 r.",
+      "en": "The name was probably meant to emphasise the proletarian character of this part of the city (Polish “ludowy”: of the common people). The street was laid out in 1926, at first without a name, and was named Ludowa in 1928.",
+      "de": "Der Name sollte wahrscheinlich den proletarischen Charakter dieses Stadtteils betonen (polnisch „ludowy“: zum einfachen Volk gehörig). Die Straße wurde 1926 zunächst ohne Namen angelegt und erhielt 1928 den Namen Ludowa."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "wytyczona w r. 1926 (Nowo-otwierająca się ulica bez nazwy DRK 1926)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa miała prawdopodobnie podkreślić proletariacki (ludowy) charakter tej części miasta."
+      }
+     ]
+    },
+    "literal": {
+     "en": "People’s",
+     "de": "Des Volkes"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ludowa",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "wytyczona w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "wytyczona w r. 1926 (Nowo-otwierająca się ulica bez nazwy DRK 1926)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ludowa",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Motywacja hipotetyczna wg hasła i noty."
+   }
+  }
+ ]
+}

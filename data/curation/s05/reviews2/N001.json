@@ -1,0 +1,282 @@
+{
+ "batch": "N001",
+ "items": [
+  {
+   "ref": "streets:28_lipca_1943",
+   "reason": "Nazwa jest jawną datą, więc zamiast none należy się odczytanie językowe bez wskazywania wydarzenia.",
+   "fixed": {
+    "ref": "streets:28_lipca_1943",
+    "category": "event_date",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa jest datą 28 lipca 1943 r.; nie ustalono, do jakiego wydarzenia się odnosi.",
+      "en": "The name is a date, 28 July 1943; it has not been established which event it refers to.",
+      "de": "Der Name ist ein Datum, der 28. Juli 1943; es ist nicht geklärt, auf welches Ereignis er sich bezieht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "28 July 1943",
+     "de": "28. Juli 1943"
+    },
+    "events": [],
+    "flags": [
+     "no_evidence",
+     "no_document"
+    ],
+    "note": "Brak dowodu w pakiecie (jest tylko niepotwierdzony opis); nie ustalono, co upamiętnia data."
+   }
+  },
+  {
+   "ref": "streets:adama_krzyzanowskiego",
+   "reason": "To imię i nazwisko nosi kilka osób: zamiast pustej etymologii podano neutralne wyjaśnienie.",
+   "fixed": {
+    "ref": "streets:adama_krzyzanowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Adam Krzyżanowski; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person named Adam Krzyżanowski; it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Adam Krzyżanowski; es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved",
+     "no_document"
+    ],
+    "note": "Dwóch kandydatów W o tym imieniu i nazwisku (ekonomista; prawnik z XVIII/XIX w.) i brak dokumentu rozstrzygającego."
+   }
+  },
+  {
+   "ref": "streets:adama_prazmowskiego",
+   "reason": "To imię i nazwisko nosi kilka osób: wybrano „najbardziej znaną” bez podstawy; cofnięto wybór i podano neutralne wyjaśnienie.",
+   "fixed": {
+    "ref": "streets:adama_prazmowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Adam Prażmowski; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person named Adam Prażmowski; it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Adam Prażmowski; es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document",
+     "homonym_unresolved"
+    ],
+    "note": "Strona ujednoznaczniająca W2 wymienia astrofizyka, mikrobiologa i biskupa; brak dokumentu wskazującego osobę."
+   }
+  },
+  {
+   "ref": "streets:adolfa_dygasinskiego",
+   "reason": "EN „publicist” to fałszywy przyjaciel „publicysty” (oznacza specjalistę od reklamy).",
+   "fixed": {
+    "ref": "streets:adolfa_dygasinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Adolf Dygasiński",
+       "birth": 1839,
+       "death": 1902,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski powieściopisarz, publicysta i pedagog",
+        "en": "Polish novelist, journalist and educator",
+        "de": "polnischer Romanautor, Publizist und Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adolf Dygasiński (ur. 7 marca 1839 w Niegosławicach, zm. 3 czerwca 1902 w Grodzisku Mazowieckim) – polski powieściopisarz, publicysta, pedagog, encyklopedysta, jeden z głównych przedstawicieli naturalizmu w literaturze polskiej."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Adolfa Dygasińskiego (1839–1902), polskiego powieściopisarza, publicysty i pedagoga.",
+      "en": "The name refers to Adolf Dygasiński (1839–1902), a Polish novelist, journalist and educator.",
+      "de": "Der Name bezieht sich auf Adolf Dygasiński (1839–1902), einen polnischen Romanautor, Publizisten und Pädagogen."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:adolfa_szyszki_bohusza",
+   "reason": "Błędna odmiana w PL („Szyszko-Bohusza” zamiast „Szyszki-Bohusza”); rok urodzenia jest pewny (wątpliwy tylko dzień), więc usunięto circa_life_dates.",
+   "fixed": {
+    "ref": "streets:adolfa_szyszki_bohusza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Adolf Szyszko-Bohusz",
+       "birth": 1883,
+       "death": 1948,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski architekt, konserwator zabytków",
+        "en": "Polish architect and monument conservator",
+        "de": "polnischer Architekt und Denkmalpfleger"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adolf Ludwik Szyszko-Bohusz (ur. 7 sierpnia?/19 sierpnia 1883 w Narwie, zm. 1 października 1948 w Krakowie) – polski architekt, przedstawiciel historyzmu i modernizmu, konserwator zabytków."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Adolfa Szyszki-Bohusza (1883–1948), polskiego architekta i konserwatora zabytków.",
+      "en": "The name refers to Adolf Szyszko-Bohusz (1883–1948), a Polish architect and monument conservator.",
+      "de": "Der Name bezieht sich auf Adolf Szyszko-Bohusz (1883–1948), einen polnischen Architekten und Denkmalpfleger."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "W1 podaje dwie daty dzienne urodzenia (7 lub 19 sierpnia 1883); rok jest pewny."
+   }
+  },
+  {
+   "ref": "streets:agrestowa",
+   "reason": "DE podawało polskie słowo jako niemieckie i błędnie łączyło „Wort” z dopowiedzeniem o krzewie.",
+   "fixed": {
+    "ref": "streets:agrestowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „agrest”, nazwy krzewu owocowego.",
+      "en": "The name is derived from the noun “agrest” (gooseberry), the name of a fruit shrub.",
+      "de": "Der Name ist vom Substantiv „agrest“ (Stachelbeere) abgeleitet, dem Namen eines Beerenstrauchs."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Gooseberry",
+     "de": "Stachelbeere"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ]
+   }
+  },
+  {
+   "ref": "streets:alejka_m_lewinskiego",
+   "reason": "Nazwa jawnie wskazuje osobę o nazwisku Lewiński; zamiast none podano neutralne odczytanie bez identyfikacji.",
+   "fixed": {
+    "ref": "streets:alejka_m_lewinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o nazwisku Lewiński i inicjale imienia M.; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person with the surname Lewiński and the first initial M.; it has not been established which person is meant.",
+      "de": "Der Name bezieht sich auf eine Person mit dem Familiennamen Lewiński und der Vornamensinitiale M.; es ist nicht geklärt, welche Person gemeint ist."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "surname_only",
+     "no_document"
+    ],
+    "note": "Tylko nazwisko z inicjałem M.; brak pełnego imienia, dokumentu i kandydata W w pakiecie."
+   }
+  },
+  {
+   "ref": "streets:aleksandry",
+   "reason": "Nazwa jest przejrzystą formą imienia (jak Aliny, Barbary), więc należy się odczytanie językowe zamiast none.",
+   "fixed": {
+    "ref": "streets:aleksandry",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od żeńskiego imienia Aleksandra; nie ustalono, do kogo się odnosi.",
+      "en": "The name is derived from the female given name Aleksandra; it has not been established whom it refers to.",
+      "de": "Der Name ist vom weiblichen Vornamen Aleksandra abgeleitet; es ist nicht geklärt, auf wen er sich bezieht."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "no_document",
+     "patron_unidentified"
+    ],
+    "note": "Samo imię w dopełniaczu, bez nazwiska i bez dokumentu; kandydat literacki z W1 nie jest tu potwierdzony."
+   }
+  }
+ ]
+}

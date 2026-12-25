@@ -1,0 +1,854 @@
+{
+ "batch": "L001",
+ "items": [
+  {
+   "ref": "landmarks:most_debnicki",
+   "decision": "corrected",
+   "reason": "kind none przy nazwie czytelnej słownikowo wymaga basis name_only (nie none); w tekście brakowało daty nadania nazwy z aktu B1.",
+   "fixed": {
+    "ref": "landmarks:most_debnicki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „dębnicki”, odnoszącego się do Dębnik, do których prowadzi most. Nadano ją uchwałą Rady Miasta z 2 lipca 2003 r.",
+      "en": "The name is formed from the Polish adjective “dębnicki”, referring to Dębniki, the district to which the bridge leads. It was given by a City Council resolution of 2 July 2003.",
+      "de": "Der Name ist vom polnischen Adjektiv „dębnicki“ abgeleitet, das sich auf den Stadtteil Dębniki bezieht, zu dem die Brücke führt. Er wurde mit Beschluss des Stadtrats vom 2. Juli 2003 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 2/ most Dębnicki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Dębniki",
+     "de": "Dębniki"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Dębnicki",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 2/ most Dębnicki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:most_grunwaldzki",
+   "decision": "corrected",
+   "reason": "Etymologia poprawna, ale kind none przy nazwie czytelnej słownikowo wymaga basis name_only, nie none.",
+   "fixed": {
+    "ref": "landmarks:most_grunwaldzki",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika grunwaldzki, nawiązującego do Grunwaldu.",
+      "en": "The name is formed from the adjective grunwaldzki, referring to Grunwald.",
+      "de": "Der Name ist vom Adjektiv grunwaldzki abgeleitet und bezieht sich auf Grunwald."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Grunwald",
+     "de": "Grunwald"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Źródła nie podają daty ani okoliczności nadania nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:most_pilsudskiego",
+   "decision": "corrected",
+   "reason": "Tekst pomijał, że akt przywracał tradycyjną historyczną nazwę, oraz dawne określenia mostu podane w W1 (Drugi Most, początkowo także Czwarty Most).",
+   "fixed": {
+    "ref": "landmarks:most_pilsudskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Piłsudski",
+       "birth": 1867,
+       "death": 1935,
+       "wiki": null,
+       "role": {
+        "pl": "działacz PPS, Tymczasowy Naczelnik Państwa, Marszałek Polski",
+        "en": "activist of the Polish Socialist Party (PPS), Provisional Chief of State, Marshal of Poland",
+        "de": "Aktivist der Polnischen Sozialistischen Partei (PPS), provisorischer Staatschef, Marschall von Polen"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF PIŁSUDSKI (1867-1935), początkowo działacz PPS na terenie zaboru rosyjskiego i Galicji."
+        },
+        {
+         "id": "M1",
+         "quote": "W okresie międzywojennym pełnił urzędy Tymczasowego Naczelnika Państwa, Naczelnego Wodza i od 1920 r. Marszałka Polski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Most nosi imię Józefa Piłsudskiego (1867–1935), działacza PPS, Tymczasowego Naczelnika Państwa i Marszałka Polski. Uchwałą Rady Miasta z 8 września 1990 r., przywracającą tradycyjne historyczne nazwy, zmieniono nazwę Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego. Przeprawę określano też jako Drugi Most, a początkowo także Czwarty Most.",
+      "en": "The bridge is named after Józef Piłsudski (1867–1935), an activist of the Polish Socialist Party (PPS), Provisional Chief of State and Marshal of Poland. A City Council resolution of 8 September 1990 restoring traditional historical names changed the name Most Tadeusza Kościuszki to Most Marszałka Józefa Piłsudskiego. The crossing was also known as Drugi Most (Second Bridge) and, initially, also as Czwarty Most (Fourth Bridge).",
+      "de": "Die Brücke trägt den Namen von Józef Piłsudski (1867–1935), einem Aktivisten der Polnischen Sozialistischen Partei (PPS), provisorischen Staatschef und Marschall von Polen. Mit einem Beschluss des Stadtrats vom 8. September 1990, der traditionelle historische Namen wiederherstellte, wurde der Name Most Tadeusza Kościuszki in Most Marszałka Józefa Piłsudskiego geändert. Die Brücke wurde auch Drugi Most (Zweite Brücke) und anfangs auch Czwarty Most (Vierte Brücke) genannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego"
+      },
+      {
+       "id": "W1",
+       "quote": "Most Marszałka Józefa Piłsudskiego (tzw. Drugi Most, początkowo także Czwarty Most) – most w Krakowie na Wiśle"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Marszałka Józefa Piłsudskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 13/ Most Tadeusza Kościuszki na Most Marszałka Józefa Piłsudskiego"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy ulicy Józefa Piłsudskiego, nie mostu; z niego wzięto tylko biogram patrona."
+   }
+  },
+  {
+   "ref": "landmarks:most_powstancow_slaskich",
+   "decision": "corrected",
+   "reason": "Pominięto dawną nazwę mostu (most Krakusa) podaną wprost w W1, a „Górny Śląsk” był dopiskiem spoza dowodów.",
+   "fixed": {
+    "ref": "landmarks:most_powstancow_slaskich",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do powstańców śląskich, czyli uczestników powstań śląskich. Dawniej przeprawa nosiła nazwę most Krakusa.",
+      "en": "The name refers to the Silesian insurgents, that is, those who took part in the Silesian Uprisings. The bridge was formerly called most Krakusa (Krakus Bridge).",
+      "de": "Der Name bezieht sich auf die schlesischen Aufständischen, also die Teilnehmer der Schlesischen Aufstände. Früher hieß die Brücke most Krakusa (Krakus-Brücke)."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Most Powstańców Śląskich (dawniej most Krakusa) – most drogowy w Krakowie na Wiśle"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Silesian Insurgents",
+     "de": "Schlesische Aufständische"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M i odsyłacz X dotyczą al. i placu Powstańców Śląskich, nie mostu; dowody nie podają dat nadania nazw mostowi."
+   }
+  },
+  {
+   "ref": "landmarks:most_kotlarski",
+   "decision": "corrected",
+   "reason": "kind none wymaga tu basis name_only; w tekście brakowało daty nadania nazwy (B1) i znaczenia przymiotnika „kotlarski”.",
+   "fixed": {
+    "ref": "landmarks:most_kotlarski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nawiązuje do ulicy Kotlarskiej, do której prowadzi most; przymiotnik „kotlarski” pochodzi od słowa „kotlarz” (rzemieślnik wyrabiający kotły). Nadano ją uchwałą Rady Miasta z 2 lipca 2003 r.",
+      "en": "The name refers to ulica Kotlarska, to which the bridge leads; the Polish adjective “kotlarski” comes from the word “kotlarz” (a craftsman who makes cauldrons and boilers). It was given by a City Council resolution of 2 July 2003.",
+      "de": "Der Name bezieht sich auf die ulica Kotlarska, zu der die Brücke führt; das polnische Adjektiv „kotlarski“ kommt vom Wort „kotlarz“ (Kesselmacher, Kesselschmied). Er wurde mit Beschluss des Stadtrats vom 2. Juli 2003 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "3/ most Kotlarski - położonej w Dzielnicy II i XIII przeprawie mostowej na rzece Wiśle, łączącej ul. Kotlarską /Dz. II/ z ul. Gustawa Herlinga-Grudzińskiego"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 3/ most Kotlarski - położonej w Dzielnicy II i XIII przeprawie mostowej na rzece Wiśle"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Boilermakers’",
+     "de": "Kesselschmiede"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Kotlarski",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 3/ most Kotlarski - położonej w Dzielnicy II i XIII przeprawie mostowej na rzece Wiśle"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:kladka_ojca_bernatka",
+   "decision": "corrected",
+   "reason": "Błędne tłumaczenia: „doprowadził do wybudowania” to nie „oversaw”, a bonifratrzy to Brothers Hospitallers / Barmherzige Brüder; brakowało też okresu (przełom XIX i XX w.).",
+   "fixed": {
+    "ref": "landmarks:kladka_ojca_bernatka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Laetus Bernatek",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "zakonnik, który doprowadził do wybudowania budynków Szpitala Bonifratrów w Krakowie",
+        "en": "friar who brought about the construction of the Brothers Hospitallers’ hospital buildings in Kraków",
+        "de": "Ordensmann, der den Bau der Krankenhausgebäude der Barmherzigen Brüder in Krakau erwirkte"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Decyzją Rady Miasta Krakowa została nazwana imieniem o. Laetusa Bernatka, zakonnika, który na przełomie XIX i XX wieku doprowadził do wybudowania budynków Szpitala Bonifratrów w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CI/1359/10 z dnia 2010-05-26, § 1: 2. Nadaje się nazwę kładka Ojca Bernatka /wg PESEL Kładka Ojca Bernatka/ - nowo budowanej kładce"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Kładkę nazwano imieniem ojca Laetusa Bernatka, zakonnika, który na przełomie XIX i XX wieku doprowadził do wybudowania budynków Szpitala Bonifratrów w Krakowie. Nazwę nadano uchwałą Rady Miasta z 26 maja 2010 r.",
+      "en": "The footbridge is named after Father Laetus Bernatek, a friar who, at the turn of the 20th century, brought about the construction of the buildings of the Brothers Hospitallers’ hospital in Kraków. The name was given by a City Council resolution of 26 May 2010.",
+      "de": "Die Fußgängerbrücke trägt den Namen von Pater Laetus Bernatek, einem Ordensmann, der um die Wende vom 19. zum 20. Jahrhundert den Bau der Gebäude des Krankenhauses der Barmherzigen Brüder in Krakau erwirkte. Der Name wurde mit Beschluss des Stadtrats vom 26. Mai 2010 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CI/1359/10 z dnia 2010-05-26, § 1: 2. Nadaje się nazwę kładka Ojca Bernatka /wg PESEL Kładka Ojca Bernatka/ - nowo budowanej kładce"
+      },
+      {
+       "id": "W1",
+       "quote": "Decyzją Rady Miasta Krakowa została nazwana imieniem o. Laetusa Bernatka, zakonnika, który na przełomie XIX i XX wieku doprowadził do wybudowania budynków Szpitala Bonifratrów w Krakowie."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Kładka Ojca Bernatka",
+      "precision": "day",
+      "start": "2010-05-26",
+      "end": null,
+      "original_label": "2010-05-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CI/1359/10 z dnia 2010-05-26, § 1: 2. Nadaje się nazwę kładka Ojca Bernatka /wg PESEL Kładka Ojca Bernatka/ - nowo budowanej kładce"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pełne imię (Laetus) i rola pochodzą z artykułu W o tym samym obiekcie; brak dat życia w pakiecie."
+   }
+  },
+  {
+   "ref": "landmarks:most_zwierzyniecki",
+   "decision": "corrected",
+   "reason": "kind none wymaga tu basis name_only; w tekście brakowało daty nadania nazwy (B1) i roku oddania mostu (W2).",
+   "fixed": {
+    "ref": "landmarks:most_zwierzyniecki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zwierzyniecki”, odnoszącego się do Zwierzyńca. Most oddano do użytku w 2001 r., a nazwę nadano uchwałą Rady Miasta z 2 lipca 2003 r.",
+      "en": "The name is formed from the Polish adjective “zwierzyniecki”, referring to Zwierzyniec. The bridge was opened in 2001, and the name was given by a City Council resolution of 2 July 2003.",
+      "de": "Der Name ist vom polnischen Adjektiv „zwierzyniecki“ abgeleitet, das sich auf Zwierzyniec bezieht. Die Brücke wurde 2001 in Betrieb genommen, der Name mit Beschluss des Stadtrats vom 2. Juli 2003 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 1/ most Zwierzyniecki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle"
+      },
+      {
+       "id": "W2",
+       "quote": "Most Zwierzyniecki w Krakowie – most na Wiśle oddany do użytku w 2001 roku."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Zwierzyniec",
+     "de": "Zwierzyniec"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Zwierzyniecki",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 1/ most Zwierzyniecki - położonej w Dzielnicy VII i VIII przeprawie mostowej na rzece Wiśle"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Most Zwierzyniecki",
+      "precision": "year",
+      "start": 2001,
+      "end": null,
+      "original_label": "oddany do użytku w 2001 roku",
+      "ev": {
+       "id": "W2",
+       "quote": "Most Zwierzyniecki w Krakowie – most na Wiśle oddany do użytku w 2001 roku."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:most_wandy",
+   "decision": "corrected",
+   "reason": "Patron słusznie nieustalony, ale brakowało flagi homonym_unresolved (W2 to strona ujednoznaczniająca) oraz daty nadania nazwy i budowy mostu w tekście.",
+   "fixed": {
+    "ref": "landmarks:most_wandy",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa pochodzi od imienia Wanda. Most wybudowano w latach 2001–2002, a nazwę nadano uchwałą Rady Miasta z 2 lipca 2003 r.",
+      "en": "The name comes from the given name Wanda. The bridge was built in 2001–2002, and the name was given by a City Council resolution of 2 July 2003.",
+      "de": "Der Name geht auf den Vornamen Wanda zurück. Die Brücke wurde 2001–2002 gebaut, der Name mit Beschluss des Stadtrats vom 2. Juli 2003 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 5/ most Wandy - położonej w Dzielnicy XIII i XVIII przeprawie mostowej na rzece Wiśle"
+      },
+      {
+       "id": "W1",
+       "quote": "Most Wandy – most w Krakowie nad Wisłą, wybudowany w latach 2001–2002."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Wandy",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 5/ most Wandy - położonej w Dzielnicy XIII i XVIII przeprawie mostowej na rzece Wiśle"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Most Wandy",
+      "precision": "range",
+      "start": 2001,
+      "end": 2002,
+      "original_label": "wybudowany w latach 2001–2002",
+      "ev": {
+       "id": "W1",
+       "quote": "Most Wandy – most w Krakowie nad Wisłą, wybudowany w latach 2001–2002."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object",
+     "homonym_unresolved"
+    ],
+    "note": "Hasło M dotyczy dawnej ulicy Wandy, nie mostu; akt B1 nie wskazuje, o którą Wandę chodzi."
+   }
+  },
+  {
+   "ref": "landmarks:most_nowohucki",
+   "decision": "corrected",
+   "reason": "kind none wymaga tu basis name_only; w tekście brakowało daty nadania nazwy, lat budowy i drugiej nazwy (most w Łęgu), a w zdarzeniach rozbudowy z 1986 r.",
+   "fixed": {
+    "ref": "landmarks:most_nowohucki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „nowohucki”, odnoszącego się do Nowej Huty; most leży w ciągu ulicy Nowohuckiej. Wybudowano go w latach 1950–1951 na potrzeby nowo powstałej dzielnicy Nowa Huta, a nazwę nadano uchwałą Rady Miasta z 2 lipca 2003 r. Nazywany jest także mostem w Łęgu.",
+      "en": "The name is formed from the Polish adjective “nowohucki”, referring to Nowa Huta; the bridge carries ulica Nowohucka. It was built in 1950–1951 to serve the newly created district of Nowa Huta, and the name was given by a City Council resolution of 2 July 2003. It is also called most w Łęgu (the bridge in Łęg).",
+      "de": "Der Name ist vom polnischen Adjektiv „nowohucki“ abgeleitet, das sich auf Nowa Huta bezieht; die Brücke liegt im Verlauf der ulica Nowohucka. Sie wurde 1950–1951 für den neu entstandenen Stadtteil Nowa Huta gebaut, der Name wurde mit Beschluss des Stadtrats vom 2. Juli 2003 vergeben. Sie wird auch most w Łęgu (Brücke in Łęg) genannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 4/ most Nowohucki - położonej w Dzielnicy XIII i XIV przeprawie mostowej na rzece Wiśle"
+      },
+      {
+       "id": "W1",
+       "quote": "Most Nowohucki (nazywany także mostem w Łęgu) – most w Krakowie na Wiśle, leżący w ciągu ul. Nowohuckiej."
+      },
+      {
+       "id": "W1",
+       "quote": "został wybudowany w latach 1950–1951 na potrzeby nowo powstałej dzielnicy Nowa Huta"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Nowa Huta",
+     "de": "Nowa Huta"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Nowohucki",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XX/183/03 z dnia 2003-07-02, § 1: Nadaje się nazwy: 4/ most Nowohucki - położonej w Dzielnicy XIII i XIV przeprawie mostowej na rzece Wiśle"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Most Nowohucki",
+      "precision": "range",
+      "start": 1950,
+      "end": 1951,
+      "original_label": "został wybudowany w latach 1950–1951",
+      "ev": {
+       "id": "W1",
+       "quote": "został wybudowany w latach 1950–1951 na potrzeby nowo powstałej dzielnicy Nowa Huta"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Most Nowohucki",
+      "precision": "year",
+      "start": 1986,
+      "end": null,
+      "original_label": "W 1986 roku",
+      "ev": {
+       "id": "W1",
+       "quote": "W 1986 roku rozbudowano go poszerzając według projektu Andrzeja Sobonia."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:most_kardynala_macharskiego",
+   "decision": "corrected",
+   "reason": "Rola (kardynał) wynika z aktu, a była pusta; label zdarzenia ma być nazwą nadaną w uchwale; „Überquerung” to zły odpowiednik przeprawy, pominięto też wnioskodawców z J1.",
+   "fixed": {
+    "ref": "landmarks:most_kardynala_macharskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Macharski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "kardynał",
+        "en": "cardinal",
+        "de": "Kardinal"
+       },
+       "ev": [
+        {
+         "id": "B1",
+         "quote": "2) most im. Księdza Kardynała Franciszka Macharskiego dla przeprawy mostowej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/1958/17 z dnia 2017-08-30, § 1: Nadaje się następujące nazwy: 2) most im. Księdza Kardynała Franciszka Macharskiego dla przeprawy mostowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Most nosi imię księdza kardynała Franciszka Macharskiego. Nazwę nadano przeprawie w ciągu wschodniej obwodnicy Krakowa (S-7) uchwałą Rady Miasta z 30 sierpnia 2017 r., na wniosek m.in. internautów i Polskiej Akademii Umiejętności.",
+      "en": "The bridge is named after Cardinal Franciszek Macharski. The name was given to this crossing on Kraków’s eastern bypass (S-7) by a City Council resolution of 30 August 2017, at the request of, among others, internet users and the Polish Academy of Arts and Sciences (PAU).",
+      "de": "Die Brücke trägt den Namen von Kardinal Franciszek Macharski. Der Name wurde der Brücke im Verlauf der östlichen Umgehungsstraße von Krakau (S-7) mit Beschluss des Stadtrats vom 30. August 2017 verliehen, unter anderem auf Antrag von Internetnutzern und der Polnischen Akademie der Gelehrsamkeit (PAU)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2) most im. Księdza Kardynała Franciszka Macharskiego dla przeprawy mostowej na rzece Wiśle położonej w ciągu wschodniej obwodnicy Krakowa S-7"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/1958/17 z dnia 2017-08-30, § 1: Nadaje się następujące nazwy: 2) most im. Księdza Kardynała Franciszka Macharskiego dla przeprawy mostowej"
+      },
+      {
+       "id": "J1",
+       "quote": "Z wnioskiem o nazwanie mostu na rzece Wiśle w ciągu wschodniej obwodnicy Krakowa S-7 im. Księdza Kardynała Franciszka Macharskiego wystąpili: Pan Marek Lasyk w imieniu kilku tysięcy internautów, ks. Robert Mikos oraz Polska Akademia Umiejętności."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "most im. Księdza Kardynała Franciszka Macharskiego",
+      "precision": "day",
+      "start": "2017-08-30",
+      "end": null,
+      "original_label": "2017-08-30",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/1958/17 z dnia 2017-08-30, § 1: Nadaje się następujące nazwy: 2) most im. Księdza Kardynała Franciszka Macharskiego dla przeprawy mostowej"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Dowody nie zawierają biogramu; rola (kardynał) wynika z brzmienia nazwy w akcie, dat życia nie podano."
+   }
+  },
+  {
+   "ref": "landmarks:most_srednicowy_kolejowy",
+   "decision": "corrected",
+   "reason": "kind none wymaga basis name_only; objaśnienie było kołowe („średnicowy” od „linii średnicowej”), a „diameter line” jest sztuczną kalką.",
+   "fixed": {
+    "ref": "landmarks:most_srednicowy_kolejowy",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa opisowa: most kolejowy na Wiśle. Przymiotnik „średnicowy” pochodzi od słowa „średnica” i w kolejnictwie oznacza linię przecinającą miasto.",
+      "en": "A descriptive name: a railway bridge over the Vistula. The Polish adjective “średnicowy” comes from the word “średnica” (diameter) and, in railway usage, denotes a line running across a city.",
+      "de": "Ein beschreibender Name: Eisenbahnbrücke über die Weichsel. Das polnische Adjektiv „średnicowy“ kommt vom Wort „średnica“ (Durchmesser) und bezeichnet im Eisenbahnwesen eine Linie, die eine Stadt durchquert."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Cross-city railway bridge over the Vistula",
+     "de": "Eisenbahnbrücke der Durchmesserlinie über die Weichsel"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dowodów w pakiecie poza opisem rekordu; etymologia wynika wyłącznie z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:most_kolejowy_dabie",
+   "decision": "corrected",
+   "reason": "kind none wymaga basis name_only; tekst pomijał człon „kolejowy”, a literal mógł oddać znaczenie nazwy.",
+   "fixed": {
+    "ref": "landmarks:most_kolejowy_dabie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa opisowa: most kolejowy, określony nazwą miejscową Dąbie.",
+      "en": "A descriptive name: a railway bridge identified by the place name Dąbie.",
+      "de": "Ein beschreibender Name: eine Eisenbahnbrücke, näher bestimmt durch den Ortsnamen Dąbie."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Dąbie railway bridge",
+     "de": "Eisenbahnbrücke Dąbie"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Brak dowodów w pakiecie poza opisem rekordu."
+   }
+  },
+  {
+   "ref": "landmarks:most_retmanski",
+   "decision": "corrected",
+   "reason": "Tekst pomijał rok budowy (1938) i jej powód, a „office/Amt” błędnie oddawało funkcję retmana na tratwach.",
+   "fixed": {
+    "ref": "landmarks:most_retmanski",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nawiązuje do funkcji retmana – starszego flisaka kierującego spływem i odpowiedzialnego za stan i transport tratew."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do funkcji retmana, czyli starszego flisaka kierującego spływem i odpowiedzialnego za stan i transport tratew; pobliskie tereny stanowiły ośrodek osadniczy krakowskich flisaków. Most zbudowano w 1938 r. jako element niezrealizowanego kanału Śląsk – Kraków, a nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r.",
+      "en": "The name refers to the role of the “retman”, the senior raftsman who led a rafting run and was responsible for the condition and transport of the rafts; the area nearby was a settlement centre of Kraków’s raftsmen. The bridge was built in 1938 as part of the unrealised Silesia–Kraków canal, and the name was given by a City Council resolution of 14 June 1991.",
+      "de": "Der Name bezieht sich auf die Funktion des „retman“, des leitenden Flößers, der die Floßfahrt führte und für den Zustand und den Transport der Flöße verantwortlich war; die nahe Umgebung war ein Siedlungszentrum der Krakauer Flößer. Die Brücke wurde 1938 als Teil des nicht verwirklichten Kanals Schlesien–Krakau gebaut, der Name mit Beschluss des Stadtrats vom 14. Juni 1991 vergeben."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nawiązuje do funkcji retmana – starszego flisaka kierującego spływem i odpowiedzialnego za stan i transport tratew."
+      },
+      {
+       "id": "W1",
+       "quote": "Pobliskie tereny stanowiły ośrodek osadniczy krakowskich flisaków."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 3. Most na Wildze na przedłużeniu ul. J. Długosza: most Retmański"
+      },
+      {
+       "id": "W1",
+       "quote": "Został zbudowany w 1938 roku jako element niezrealizowanego kanału Śląsk – Kraków."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chief raftsman",
+     "de": "Oberflößer"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Most Retmański",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 3: Nadaje się następujące nazwy ulicom, parkom i mostom nie posiadającym dotąd nazw: 3. Most na Wildze na przedłużeniu ul. J. Długosza: most Retmański"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Most Retmański",
+      "precision": "year",
+      "start": 1938,
+      "end": null,
+      "original_label": "Został zbudowany w 1938 roku",
+      "ev": {
+       "id": "W1",
+       "quote": "Został zbudowany w 1938 roku jako element niezrealizowanego kanału Śląsk – Kraków."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "landmarks:most_sw_kingi",
+   "decision": "corrected",
+   "reason": "Sprzeczność: tekst wskazywał świętą Kingę, a patronat był unknown; nazwa jednoznacznie wskazuje świętą, a W1 jest jedyną kandydatką, więc person/name_only z biogramem; dodano flagę object_unconfirmed.",
+   "fixed": {
+    "ref": "landmarks:most_sw_kingi",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Kinga (Kunegunda)",
+       "birth": 1234,
+       "death": 1292,
+       "wiki": "W1",
+       "role": {
+        "pl": "święta, węgierska królewna, księżna krakowska i sandomierska, klaryska",
+        "en": "saint, Hungarian princess, Duchess of Kraków and Sandomierz, Poor Clare nun",
+        "de": "Heilige, ungarische Königstochter, Herzogin von Krakau und Sandomir, Klarissin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Kinga (również Kunegunda; ur. 5 marca 1234 w Ostrzyhomiu, zm. 24 lipca 1292 w Starym Sączu) – węgierska królewna z dynastii Arpadów, księżna krakowska i sandomierska, a następnie zakonnica w Zakonie Świętej Klary (klarysek)"
+        },
+        {
+         "id": "W1",
+         "quote": "żona polskiego władcy, Bolesława V Wstydliwego oraz święta Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do świętej Kingi (1234–1292), węgierskiej królewny, księżnej krakowskiej i sandomierskiej, żony Bolesława V Wstydliwego, a następnie klaryski.",
+      "en": "The name refers to Saint Kinga (1234–1292), a Hungarian princess, Duchess of Kraków and Sandomierz, wife of Bolesław V the Chaste, and later a Poor Clare nun.",
+      "de": "Der Name bezieht sich auf die heilige Kinga (1234–1292), eine ungarische Königstochter, Herzogin von Krakau und Sandomir, Gemahlin Bolesławs V. des Keuschen und später Klarissin."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Kinga (również Kunegunda; ur. 5 marca 1234 w Ostrzyhomiu, zm. 24 lipca 1292 w Starym Sączu) – węgierska królewna z dynastii Arpadów, księżna krakowska i sandomierska, a następnie zakonnica w Zakonie Świętej Klary (klarysek)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "object_unconfirmed",
+     "monograph_other_object"
+    ],
+    "note": "Nie potwierdzono mostu o tej nazwie ani jego położenia. Hasło M dotyczy ulicy św. Kingi, a W2 mostu w Starym Sączu; patronkę odczytano wyłącznie z brzmienia nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:most_ludwinowski",
+   "decision": "corrected",
+   "reason": "kind none wymaga basis name_only; brakowało flagi object_unconfirmed dla niepotwierdzonego obiektu, a status „miejscowości” nie wynika z dowodów.",
+   "fixed": {
+    "ref": "landmarks:most_ludwinowski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ludwinowski”, pochodzącego od nazwy miejscowej Ludwinów.",
+      "en": "The name is formed from the Polish adjective “ludwinowski”, derived from the place name Ludwinów.",
+      "de": "Der Name ist vom polnischen Adjektiv „ludwinowski“ abgeleitet, das auf den Ortsnamen Ludwinów zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Ludwinów",
+     "de": "Ludwinów"
+    },
+    "events": [],
+    "flags": [
+     "object_unconfirmed",
+     "no_document"
+    ],
+    "note": "Nie potwierdzono mostu o tej nazwie; brak dowodów w pakiecie. Opis dotyczy wyłącznie budowy słowotwórczej nazwy."
+   }
+  }
+ ]
+}

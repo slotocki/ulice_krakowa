@@ -1,0 +1,92 @@
+{
+ "batch": "D021",
+ "items": [
+  {
+   "ref": "streets:grunwaldzka",
+   "reason": "[R20] Polskie skróty („ul.”, „al.”, „pl.”, „gen.”) w EN/DE poza cytowanymi dawnymi nazwami rozwinięto.",
+   "fixed": {
+    "ref": "streets:grunwaldzka",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym, związana z bitwą pod Grunwaldem."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, związana z bitwą pod Grunwaldem. Ulicę wytyczono w latach dwudziestych XX w., a nazwę nadano jej w 1928 r. W 1963 r. część położoną na południe od ul. Mogilskiej przemianowano na ul. Francesco Nullo.",
+      "en": "A commemorative name linked to the Battle of Grunwald. The street was laid out in the twenties of the 20th century and named in 1928. In 1963 the part south of ulica Mogilska was renamed ul. Francesco Nullo.",
+      "de": "Ein Gedenkname, der mit der Schlacht bei Grunwald verbunden ist. Die Straße wurde in den Zwanzigerjahren des 20. Jh. angelegt und 1928 benannt. 1963 wurde der Teil südlich der ul. Mogilska in ul. Francesco Nullo umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      },
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa o charakterze pamiątkowym, związana z bitwą pod Grunwaldem."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Grunwald",
+     "de": "Grunwald"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Grunwaldzka",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Grunwaldzka",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych, nazwę otrzymała w r. 1928"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Grunwaldzka",
+      "precision": "year",
+      "start": 1963,
+      "end": null,
+      "original_label": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1963 część ulicy (położoną na południe od ul. Mogilskiej) przemianowano na ul. Francesco Nullo."
+      }
+     }
+    ],
+    "flags": [
+     "partial_rename_1963"
+    ],
+    "note": "W 1963 r. od ulicy odłączono część na południe od ul. Mogilskiej (odtąd Francesco Nullo); sama Grunwaldzka nie zmieniła nazwy."
+   }
+  }
+ ]
+}

@@ -13,6 +13,10 @@ do głównego zbioru danych data/krakow_streets.geojson:
 7. Aktualizuje docs/audit_batches/INDEX.md o status 'Zweryfikowano'.
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import os
 import re

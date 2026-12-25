@@ -1,0 +1,998 @@
+{
+ "batch": "D017",
+ "items": [
+  {
+   "ref": "streets:feliksa_radwanskiego",
+   "decision": "accepted",
+   "reason": "M1 (Czarna Wieś, zgodna z dzielnicą V) podaje wytyczenie i nazwanie w 1977 r. oraz Radwańskiego 1789–1861; słusznie nie przejęto starego opisu o jego starszym imienniku i Nowym Bieżanowie."
+  },
+  {
+   "ref": "streets:feliksa_szlachtowskiego",
+   "decision": "corrected",
+   "reason": "„Prezydent miasta Krakowa” oddano mylącym „president of Kraków”/„Präsident von Krakau” zamiast „mayor”/„Stadtpräsident”, a „in the twenties of the 20th century” to kalka; fakty zgodne z M1.",
+   "fixed": {
+    "ref": "streets:feliksa_szlachtowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Feliks Szlachtowski",
+       "birth": 1820,
+       "death": 1896,
+       "wiki": "W1",
+       "role": {
+        "pl": "prawnik, profesor Uniwersytetu Jagiellońskiego, prezydent Krakowa",
+        "en": "lawyer, professor at the Jagiellonian University, mayor of Kraków",
+        "de": "Jurist, Professor an der Jagiellonen-Universität, Stadtpräsident von Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "FELIKS SZLACHTOWSKI (1820-1896), prawnik, profesor Uniwersytetu Jagiellońskiego, w L 1884-1893 prezydent miasta Krakowa."
+        },
+        {
+         "id": "W1",
+         "quote": "Feliks Szlachtowski (ur. 20 listopada 1820 we Lwowie, zm. 11 marca 1896 w Wojsławiu koło Mielca) – prawnik, prezydent Krakowa w latach 1884–1893, członek honorowy Towarzystwa Gimnastycznego „Sokół” w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku, nazwę otrzymała w r. 1928 (DRK 1928). FELIKS SZLACHTOWSKI (1820-1896), prawnik, profesor Uniwersytetu Jagiellońskiego, w L 1884-1893 prezydent miasta Krakowa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach dwudziestych XX w., a nazwę otrzymała w 1928 r. Upamiętnia ona Feliksa Szlachtowskiego (1820–1896), prawnika, profesora Uniwersytetu Jagiellońskiego i prezydenta Krakowa w latach 1884–1893.",
+      "en": "The street was laid out in the nineteen-twenties and received its name in 1928. It commemorates Feliks Szlachtowski (1820–1896), a lawyer, professor at the Jagiellonian University and mayor of Kraków in 1884–1893.",
+      "de": "Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt und erhielt ihren Namen 1928. Er erinnert an Feliks Szlachtowski (1820–1896), einen Juristen, Professor an der Jagiellonen-Universität und Stadtpräsidenten von Krakau in den Jahren 1884–1893."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku, nazwę otrzymała w r. 1928 (DRK 1928). FELIKS SZLACHTOWSKI (1820-1896), prawnik, profesor Uniwersytetu Jagiellońskiego, w L 1884-1893 prezydent miasta Krakowa."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Feliksa Szlachtowskiego",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona w latach dwudziestych naszego wieku",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku, nazwę otrzymała w r. 1928 (DRK 1928). FELIKS SZLACHTOWSKI (1820-1896), prawnik, profesor Uniwersytetu Jagiellońskiego, w L 1884-1893 prezydent miasta Krakowa."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Feliksa Szlachtowskiego",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach dwudziestych naszego wieku, nazwę otrzymała w r. 1928 (DRK 1928). FELIKS SZLACHTOWSKI (1820-1896), prawnik, profesor Uniwersytetu Jagiellońskiego, w L 1884-1893 prezydent miasta Krakowa."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dwie dzielnice w GIS (V, VI); dzielnica Łobzów z monografii (V) zgodna. Niepotwierdzony opis pominięty."
+   }
+  },
+  {
+   "ref": "streets:feliksa_wrobela",
+   "decision": "corrected",
+   "reason": "Określenie „teolog” z W1 jest niewiarygodne (najpewniej pomyłka zamiast „teoretyk”), więc usunięto je z roli i tekstu, a cytat zdarzenia z 2000 r. urywał się przed nazwą ulicy.",
+   "fixed": {
+    "ref": "streets:feliksa_wrobela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Feliks Wrobel",
+       "birth": 1894,
+       "death": 1954,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski kompozytor i pedagog",
+        "en": "Polish composer and teacher",
+        "de": "polnischer Komponist und Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Feliks Wrobel (ur. 15 maja 1894 we Włocławku, zm. 15 kwietnia 1954 w Krakowie) – polski kompozytor, teolog i pedagog."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Feliksa Wrobela (1894–1954), polskiego kompozytora i pedagoga.",
+      "en": "The name refers to Feliks Wrobel (1894–1954), a Polish composer and teacher.",
+      "de": "Der Name bezieht sich auf Feliks Wrobel (1894–1954), einen polnischen Komponisten und Pädagogen."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Feliksa Wrobela",
+      "precision": "day",
+      "start": "2000-03-22",
+      "end": null,
+      "original_label": "Uchwała nr XLVI/358/00 z dnia 2000-03-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLVI/358/00 z dnia 2000-03-22, § 2: 1. W ramach porządkowania nazewnictwa ulic i numeracji budynków dokonuje się korekty przebiegu niżej wymienionych ulic, ustalając ciąg komunikacyjny: 2/ ul. Feliksa Wrobela"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt z 2000 r. koryguje tylko przebieg ulicy, nie nadaje nazwy. W1 nazywa Wrobela także „teologiem”; to wątpliwe, do sprawdzenia, więc pominięto."
+   }
+  },
+  {
+   "ref": "streets:filarecka",
+   "decision": "corrected",
+   "reason": "W PL „nadano jej” gramatycznie odnosiło się do alei Mickiewicza, nie do ulicy; DE „trug den Namen der Mickiewicz-Straße” było błędne; brakowało też znaczenia dosłownego nazwy.",
+   "fixed": {
+    "ref": "streets:filarecka",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zgromadzenie Filaretów - założone w 1820 r. tajne stowarzyszenie studentów Uniwersytetu Wileńskiego, kierowane przez Tomasza Zana; jednym z jego członków był Adam Mickiewicz"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "W chwili włączenia Półwsia do Krakowa ulica nosiła nazwę A. Mickiewicza. Ponieważ częściowo istniała już dzisiejsza aleja Mickiewicza, w 1912 r. nadano ulicy pokrewną tematycznie nazwę Filarecka. Nawiązuje ona do Zgromadzenia Filaretów, tajnego stowarzyszenia studentów Uniwersytetu Wileńskiego, założonego w 1820 r. i kierowanego przez Tomasza Zana; jednym z jego członków był Adam Mickiewicz.",
+      "en": "When Półwsie was incorporated into Kraków, the street was named after A. Mickiewicz. As part of today’s Mickiewicz Avenue already existed, the street was given the thematically related name Filarecka in 1912. It refers to the Filaret Society, a secret association of students of Vilnius University founded in 1820 and led by Tomasz Zan; Adam Mickiewicz was one of its members.",
+      "de": "Als Półwsie nach Krakau eingemeindet wurde, war die Straße nach A. Mickiewicz benannt. Da ein Teil der heutigen Mickiewicz-Allee bereits bestand, erhielt die Straße 1912 den thematisch verwandten Namen Filarecka. Er bezieht sich auf die Gesellschaft der Filareten, eine 1820 gegründete und von Tomasz Zan geleitete geheime Studentenvereinigung der Universität Wilna; Adam Mickiewicz war eines ihrer Mitglieder."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W momencie włączenia Półwsia w obszar miasta Krakowa ulica nosiła nazwę ul. A. Mickiewicza."
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) nadano więc ulicy pokrewną tematycznie nazwę ul. Filareckiej"
+      },
+      {
+       "id": "M1",
+       "quote": "Musiała ona ulec zmianie, ponieważ istniała już częściowo dzisiejsza al. A. Mickiewicza"
+      },
+      {
+       "id": "M1",
+       "quote": "zgromadzenie Filaretów - założone w 1820 r. tajne stowarzyszenie studentów Uniwersytetu Wileńskiego, kierowane przez Tomasza Zana; jednym z jego członków był Adam Mickiewicz"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Filarets",
+     "de": "Filareten"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Filarecka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912 (DRK 1912) nadano więc ulicy pokrewną tematycznie nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1912 (DRK 1912) nadano więc ulicy pokrewną tematycznie nazwę ul. Filareckiej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy (Zgromadzenie Filaretów), nie osoba. Monografia nie datuje powstania ulicy ani włączenia Półwsia."
+   }
+  },
+  {
+   "ref": "streets:filipa_eisenberga",
+   "decision": "corrected",
+   "reason": "„Pod koniec lat trzydziestych” zapisano jako całe 1930–1939 pod dzisiejszą nazwą zamiast ówczesnej Grunwaldzka Boczna; pominięto kierowanie stacją bakteriologiczną, a skrót PAU był w EN/DE niezrozumiały.",
+   "fixed": {
+    "ref": "streets:filipa_eisenberga",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Filip Eisenberg",
+       "birth": 1876,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "mikrobiolog, członek PAU, dyrektor Państwowej Stacji Bakteriologicznej w Krakowie",
+        "en": "microbiologist, member of the Polish Academy of Learning (PAU), director of the State Bacteriological Station in Kraków",
+        "de": "Mikrobiologe, Mitglied der Polnischen Akademie der Gelehrsamkeit (PAU), Direktor der Staatlichen Bakteriologischen Station in Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "FILIP EISENBERG (1876-1942), mikrobiolog, członek PAU, w l. 1933-1939 dyrektor Państwowej Stacji Bakteriologicznej w Krakowie."
+        },
+        {
+         "id": "W1",
+         "quote": "Filip Pinkus Eisenberg (ur. 19 sierpnia 1876 w Krakowie, zm. 18 lipca 1942 w Bełżcu) – polski lekarz bakteriolog."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "FILIP EISENBERG (1876-1942), mikrobiolog, członek PAU, w l. 1933-1939 dyrektor Państwowej Stacji Bakteriologicznej w Krakowie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono pod koniec lat trzydziestych XX w. i początkowo nazwano Grunwaldzka Boczna, a w 1951 r. przemianowano. Obecna nazwa upamiętnia Filipa Eisenberga (1876–1942), mikrobiologa, członka PAU, w latach 1933–1939 dyrektora Państwowej Stacji Bakteriologicznej w Krakowie.",
+      "en": "The street was laid out in the late nineteen-thirties and initially named Grunwaldzka Boczna; it was renamed in 1951. The present name commemorates Filip Eisenberg (1876–1942), a microbiologist, member of the Polish Academy of Learning (PAU) and director of the State Bacteriological Station in Kraków in 1933–1939.",
+      "de": "Die Straße wurde Ende der dreißiger Jahre des 20. Jahrhunderts angelegt und zunächst Grunwaldzka Boczna genannt; 1951 wurde sie umbenannt. Der heutige Name erinnert an Filip Eisenberg (1876–1942), einen Mikrobiologen, Mitglied der Polnischen Akademie der Gelehrsamkeit (PAU) und 1933–1939 Direktor der Staatlichen Bakteriologischen Station in Krakau."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona pod koniec lat trzydziestych XX w., początkowo nazwana ul. Grunwaldzką Boczną, przemianowana została w r. 1951."
+      },
+      {
+       "id": "M1",
+       "quote": "FILIP EISENBERG (1876-1942), mikrobiolog, członek PAU, w l. 1933-1939 dyrektor Państwowej Stacji Bakteriologicznej w Krakowie."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Grunwaldzka Boczna",
+      "precision": "range",
+      "start": 1935,
+      "end": 1939,
+      "original_label": "wytyczona pod koniec lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona pod koniec lat trzydziestych XX w., początkowo nazwana ul. Grunwaldzką Boczną, przemianowana została w r. 1951."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Filipa Eisenberga",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "przemianowana została w r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona pod koniec lat trzydziestych XX w., początkowo nazwana ul. Grunwaldzką Boczną, przemianowana została w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Biogram z monografii i W; dzielnica Grzegórzki (II) zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:filipa_pokutynskiego",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy i nie dowodziły, że uchwała dotyczy tego obiektu; wydłużono je, treść bez zmian.",
+   "fixed": {
+    "ref": "streets:filipa_pokutynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Filip Pokutyński",
+       "birth": 1829,
+       "death": 1879,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski architekt",
+        "en": "Polish architect",
+        "de": "polnischer Architekt"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Filip Roman Pokutyński (ur. 19 sierpnia 1829 w Warszawie, zm. 28 października 1879 w Krakowie) – polski architekt."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "4/ ul. Filipa Pokutyńskiego /wg PESEL ul. Pokutyńskiego/ - położonej w Dzielnicy VIII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 2000 r. ulicy, która dotąd była bezimienna. Upamiętnia ona Filipa Pokutyńskiego (1829–1879), polskiego architekta.",
+      "en": "The name was given by a City Council resolution in 2000 to a street that had been nameless. It commemorates Filip Pokutyński (1829–1879), a Polish architect.",
+      "de": "Den Namen erhielt die Straße 2000 durch einen Beschluss des Stadtrats; zuvor war sie namenlos. Sie erinnert an Filip Pokutyński (1829–1879), einen polnischen Architekten."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 4/ ul. Filipa Pokutyńskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Filipa Pokutyńskiego",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "Uchwała nr LXII/521/00 z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 4/ ul. Filipa Pokutyńskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica VIII zgodna z GIS. Patron z jedynego kandydata W, bez innych dowodów tożsamości."
+   }
+  },
+  {
+   "ref": "streets:flisacka",
+   "decision": "corrected",
+   "reason": "EN „directly above the Vistula” to błędne tłumaczenie „nad samą Wisłą”; pominięto też przekaz M1 o wczesnośredniowiecznej drodze w miejscu ulicy, a cytat etymologii urywał się przed objaśnieniem słowa „flisak”.",
+   "fixed": {
+    "ref": "streets:flisacka",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę uzasadnioną położeniem (pochodzącą od nazwy pospolitej flisak 'majtek rzeczny, szkutnik' SW I, 754) otrzymała w r. 1912 (DRK 1912)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od rzeczownika „flisak”, oznaczającego majtka rzecznego lub szkutnika, i nawiązuje do położenia ulicy nad samą Wisłą. Ulica otrzymała ją w 1912 r. Według niektórych historyków we wczesnym średniowieczu w tym miejscu biegła droga łącząca osadę Zwierzyniec i kościół św. Salwatora z miastem.",
+      "en": "The name comes from the Polish noun “flisak”, meaning a river boatman or boatbuilder, and refers to the street’s location right beside the Vistula. The street received it in 1912. According to some historians, in the early Middle Ages a road linking the settlement of Zwierzyniec and the Church of the Holy Saviour (św. Salwatora) with the city ran here.",
+      "de": "Der Name kommt vom polnischen Substantiv „flisak“, das einen Flussschiffer oder Bootsbauer bezeichnet, und nimmt auf die Lage der Straße unmittelbar an der Weichsel Bezug. Die Straße erhielt ihn 1912. Nach Ansicht einiger Historiker verlief hier im frühen Mittelalter ein Weg, der die Siedlung Zwierzyniec und die Salvatorkirche mit der Stadt verband."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, umiejscowiona nad samą Wisłą, nazwę uzasadnioną położeniem (pochodzącą od nazwy pospolitej flisak 'majtek rzeczny, szkutnik' SW I, 754) otrzymała w r. 1912 (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Według niektórych historyków (Schonborn 1953) w miejscu dzisiejszej ulicy znajdowała się we wczesnym średniowieczu droga, łącząca osadę Zwierzyniec i kościół Św. Salwatora z miastem"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Raftsmen",
+     "de": "Flößer"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Flisacka",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "otrzymała w r. 1912 (DRK 1912)",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę uzasadnioną położeniem (pochodzącą od nazwy pospolitej flisak 'majtek rzeczny, szkutnik' SW I, 754) otrzymała w r. 1912 (DRK 1912)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od zawodu flisak, nie od osoby. Legenda o flisakach z W pominięta, bo W nie dowodzi nazwy."
+   }
+  },
+  {
+   "ref": "streets:floriana_kotowskiego",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy i nie dowodziły, że uchwała dotyczy tego obiektu; wydłużono je, treść (bez biogramu) bez zmian.",
+   "fixed": {
+    "ref": "streets:floriana_kotowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Florian Kotowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "10/ ul. Floriana Kotowskiego - położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 1996 r. ulicy, która dotąd nie miała nazwy. Upamiętnia ona Floriana Kotowskiego.",
+      "en": "The name was given by a City Council resolution in 1996 to a street that had had no name. It commemorates Florian Kotowski.",
+      "de": "Den Namen erhielt die Straße 1996 durch einen Beschluss des Stadtrats; zuvor war sie namenlos. Sie erinnert an Florian Kotowski."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 10/ ul. Floriana Kotowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Floriana Kotowskiego",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "Uchwała nr XLIX/440/96 z dnia 1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 10/ ul. Floriana Kotowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; patron z nazwy w akcie. Dzielnica X zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:floriana_straszewskiego",
+   "decision": "corrected",
+   "reason": "Pominięto dawną nazwę Nowy Świat (plan z 1837 r.) i poświadczenie obecnej nazwy z 1880 r., zdanie „motywowało to także fakt” było niegramatyczne, a „social activist”/„Sozialaktivist” to mylące odpowiedniki „społecznika”.",
+   "fixed": {
+    "ref": "streets:floriana_straszewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Florian Straszewski",
+       "birth": null,
+       "death": 1847,
+       "wiki": "W1",
+       "role": {
+        "pl": "społecznik, współtwórca krakowskich Plant, poseł do Izby Reprezentantów Wolnego Miasta Krakowa",
+        "en": "civic activist, co-creator of the Planty park in Kraków, member of the House of Representatives of the Free City of Kraków",
+        "de": "gesellschaftlich engagierter Bürger, Mitbegründer der Krakauer Planty, Abgeordneter der Repräsentantenkammer der Freien Stadt Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "FLORIAN STRASZEWSKI (1774-1847), jeden z inicjatorów i fundatorów plant krakowskich, w czasach Wolnego Miasta poseł do Izby Reprezentantów."
+        },
+        {
+         "id": "W1",
+         "quote": "Florian Straszewski (ur. 2 września 1767 w Kocmyrzowie, zm. 2 marca 1847 w Krakowie) – polski społecznik, obywatel ziemski, współtwórca krakowskich Plant."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "FLORIAN STRASZEWSKI (1774-1847), jeden z inicjatorów i fundatorów plant krakowskich, w czasach Wolnego Miasta poseł do Izby Reprezentantów."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica wykształciła się z dawnej drogi wzdłuż murów miejskich, nazywanej Podwale. Na planie z 1837 r. opisano ją jako dawne Podwale, nazwane przez rząd Nowym Światem. Obecną nazwę nadano w drugiej połowie XIX w. na cześć Floriana Straszewskiego, z którego inicjatywy zaczęto zakładać krakowskie Planty. Zapewne przyczyniło się do tego także to, że jeszcze pod koniec XIX w. część okolicznych gruntów należała do rodziny Straszewskich.",
+      "en": "The street developed from an old road along the city walls, called Podwale. A plan from 1837 describes it as the former Podwale, named Nowy Świat by the government. The present name was given in the second half of the 19th century in honour of Florian Straszewski, on whose initiative work began on Kraków’s Planty park. Another probable reason was that, as late as the end of the 19th century, some of the surrounding land belonged to the Straszewski family.",
+      "de": "Die Straße entstand aus einem alten Weg entlang der Stadtmauern, der Podwale genannt wurde. Ein Plan von 1837 bezeichnet sie als das frühere Podwale, von der Regierung Nowy Świat genannt. Den heutigen Namen erhielt sie in der zweiten Hälfte des 19. Jahrhunderts zu Ehren von Florian Straszewski, auf dessen Initiative die Anlage der Krakauer Planty begonnen wurde. Vermutlich trug dazu auch bei, dass noch Ende des 19. Jahrhunderts ein Teil der umliegenden Grundstücke der Familie Straszewski gehörte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wykształciła się z dawnej drogi wzdłuż murów miejskich. Ponieważ teren ten nazywano podwalem, nazwą Podwale określano także i drogę, późniejszą ulicę (W 1807)"
+      },
+      {
+       "id": "M1",
+       "quote": "W L 1818-1822 na miejscu rozebranych średniowiecznych murów miasta zaczęto - z inicjatywy F. Straszewskiego - zakładać tzw. plantacje, czyli dzisiejsze planty"
+      },
+      {
+       "id": "M1",
+       "quote": "Na planie otoczenia Wawelu z r. 1837 (P 1837) droga prowadząca plantami oznaczona jest jako droga stara od Zamku ku Kapucynom, zaś obecna ulica Dawnij (!) Podwale, Nowy Świat nazwany przez Rząd"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano ulicy w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "Motywowało ją - poza wspomnianym już faktem założenia przez F. Straszewskiego plant - zapewne i to, że jeszcze pod koniec XIX w. (DRK 1896) część okolicznych gruntów (na rogu ul. Podzamcze pod Wawelem) należała do rodziny Straszewskich"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Podwale",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "nazwą Podwale określano także i drogę, późniejszą ulicę (W 1807)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ponieważ teren ten nazywano podwalem, nazwą Podwale określano także i drogę, późniejszą ulicę (W 1807)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Nowy Świat",
+      "precision": "year",
+      "start": 1837,
+      "end": null,
+      "original_label": "z r. 1837 (P 1837)",
+      "ev": {
+       "id": "M1",
+       "quote": "Na planie otoczenia Wawelu z r. 1837 (P 1837) droga prowadząca plantami oznaczona jest jako droga stara od Zamku ku Kapucynom, zaś obecna ulica Dawnij (!) Podwale, Nowy Świat nazwany przez Rząd"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Floriana Straszewskiego",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "Nazwę obecną nadano ulicy w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano ulicy w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Floriana Straszewskiego",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną nadano ulicy w drugiej połowie XIX w. (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [
+     "birth_date_conflict"
+    ],
+    "note": "Rok urodzenia: monografia 1774, Wikipedia 1767, rozbieżność, więc nie podano. Dzielnica Śródmieście (I) zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:florianska",
+   "decision": "corrected",
+   "reason": "Zdarzenia miały dzisiejszą etykietę zamiast form źródłowych i pomijały zapisy z 1313, 1599 i 1634 r.; „pre-locational”/„vorlokationszeitliche” to niezrozumiałe kalki, a w tekście brakowało dat zapisów.",
+   "fixed": {
+    "ref": "streets:florianska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Stanowiła część dawnego przedlokacyjnego szlaku handlowego, który prowadził z rejonu Rynku w kierunku wczesnośredniowiecznej osady przy powstałym w r. 1185 kościele św. Floriana (stąd nazwa ulicy)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od kościoła św. Floriana, powstałego w 1185 r. Ulica była częścią szlaku handlowego sprzed lokacji miasta, wiodącego z rejonu Rynku ku osadzie przy tym kościele. Po raz pierwszy, jeszcze jako bezimienną, wzmiankowano ją w 1284 r. Nazwę zanotowano na początku XIV w., najpierw w formie niemieckiej (1308), nieco później w łacińskiej (1313); formy polskie pojawiają się w źródłach od XVI w.",
+      "en": "The name comes from St Florian’s Church, established in 1185. The street was part of a trade route that predated the granting of the city charter and led from the area of the Main Square towards the settlement by the church. It was first mentioned, still without a name, in 1284. Its name was recorded in the early 14th century, first in German (1308) and a little later in Latin (1313); Polish forms appear in the sources from the 16th century onwards.",
+      "de": "Der Name geht auf die 1185 entstandene Kirche des hl. Florian zurück. Die Straße war Teil eines Handelswegs aus der Zeit vor der Verleihung des Stadtrechts, der aus der Gegend des Marktplatzes zur Siedlung bei dieser Kirche führte. Erstmals erwähnt wurde sie 1284, noch ohne Namen. Ihr Name ist seit Anfang des 14. Jahrhunderts belegt, zunächst auf Deutsch (1308), etwas später auf Latein (1313); polnische Formen erscheinen in den Quellen seit dem 16. Jahrhundert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Stanowiła część dawnego przedlokacyjnego szlaku handlowego, który prowadził z rejonu Rynku w kierunku wczesnośredniowiecznej osady przy powstałym w r. 1185 kościele św. Floriana (stąd nazwa ulicy)"
+      },
+      {
+       "id": "M1",
+       "quote": "Jako ulica - początkowo bezimienna - wzmiankowana została po raz pierwszy pod koniec XIIIw. (Taberna in Cracouia circa fos sa tu m, in platea, que ducit ad ecclesiam sancti Floriani 1284 KM"
+      },
+      {
+       "id": "M1",
+       "quote": "zaś nazwę jej zanotowano na początku XIV w., najpierw w formie niemieckiej (In senten florianis gasse 1308 RmK I, 61), a nieco później w łacińskiej (In platea sancti Floriani 1313 RmK I, 264)"
+      },
+      {
+       "id": "M1",
+       "quote": "Formy polskie pojawiają się w źródłach - i to w paru wariantach - od XVI w.: Z ulice ś. Floriana 1564 LKról 9, In platea Florianska 1599 WRadz 56, Na... Tworzyanskiey... vliczy 1634 PpK II, 205"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "senten florianis gasse",
+      "precision": "year",
+      "start": 1308,
+      "end": null,
+      "original_label": "In senten florianis gasse 1308",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś nazwę jej zanotowano na początku XIV w., najpierw w formie niemieckiej (In senten florianis gasse 1308 RmK I, 61), a nieco później w łacińskiej (In platea sancti Floriani 1313 RmK I, 264)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea sancti Floriani",
+      "precision": "year",
+      "start": 1313,
+      "end": null,
+      "original_label": "In platea sancti Floriani 1313",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś nazwę jej zanotowano na początku XIV w., najpierw w formie niemieckiej (In senten florianis gasse 1308 RmK I, 61), a nieco później w łacińskiej (In platea sancti Floriani 1313 RmK I, 264)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ulica ś. Floriana",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "Z ulice ś. Floriana 1564",
+      "ev": {
+       "id": "M1",
+       "quote": "Formy polskie pojawiają się w źródłach - i to w paru wariantach - od XVI w.: Z ulice ś. Floriana 1564 LKról 9, In platea Florianska 1599 WRadz 56, Na... Tworzyanskiey... vliczy 1634 PpK II, 205"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Florianska",
+      "precision": "year",
+      "start": 1599,
+      "end": null,
+      "original_label": "In platea Florianska 1599",
+      "ev": {
+       "id": "M1",
+       "quote": "Formy polskie pojawiają się w źródłach - i to w paru wariantach - od XVI w.: Z ulice ś. Floriana 1564 LKról 9, In platea Florianska 1599 WRadz 56, Na... Tworzyanskiey... vliczy 1634 PpK II, 205"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Tworzyanska",
+      "precision": "year",
+      "start": 1634,
+      "end": null,
+      "original_label": "vliczy 1634",
+      "ev": {
+       "id": "M1",
+       "quote": "Formy polskie pojawiają się w źródłach - i to w paru wariantach - od XVI w.: Z ulice ś. Floriana 1564 LKról 9, In platea Florianska 1599 WRadz 56, Na... Tworzyanskiey... vliczy 1634 PpK II, 205"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od kościoła (indirect), bez osoby. Odsyłacz X dotyczy przecznicy, nie tej ulicy. W2 wiąże nazwę z Bramą, ale W nie dowodzi nazwy, więc nieużyte."
+   }
+  },
+  {
+   "ref": "streets:folwarczna",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia urywał się przed nazwą ulicy, tekst pomijał nadanie nazwy w 1996 r., a „Farmstead” (zagroda) nie oddaje folwarku, czyli gospodarstwa dworskiego.",
+   "fixed": {
+    "ref": "streets:folwarczna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „folwark”, oznaczającego gospodarstwo rolne należące do dworu. Nadano ją w 1996 r.",
+      "en": "The name is formed from the Polish noun “folwark”, meaning a farm belonging to a manor. It was given in 1996.",
+      "de": "Der Name ist vom polnischen Substantiv „folwark“ abgeleitet, das einen zu einem Gutshof gehörenden Landwirtschaftsbetrieb bezeichnet. Er wurde 1996 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Folwarczna"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Manor farm",
+     "de": "Vorwerk"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Folwarczna",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "Uchwała nr LVI/531/96 z dnia 1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 13/ ul. Folwarczna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pochodzenie odczytane z samej nazwy (folwark); akt potwierdza tylko nadanie. W1 opisuje Krzesławice, nie ulicę."
+   }
+  },
+  {
+   "ref": "streets:forteczna",
+   "decision": "corrected",
+   "reason": "Brakowało dosłownego znaczenia oczywistego przymiotnika, a definicja była niezręczna; odrzucenie hasła M1 o Kleparzu (ul. przy Forcie Kleparskim) dla ulicy w Swoszowicach jest słuszne.",
+   "fixed": {
+    "ref": "streets:forteczna",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „forteczny”, czyli związany z fortecą (twierdzą).",
+      "en": "The name is formed from the Polish adjective “forteczny”, meaning “relating to a fortress”.",
+      "de": "Der Name ist vom polnischen Adjektiv „forteczny“ abgeleitet, das „zu einer Festung gehörend“ bedeutet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Fortress",
+     "de": "Festung"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło monografii dotyczy Kleparza, a ulica w GIS leży w Swoszowicach; identyfikacja nierozstrzygnięta, więc hasła nie użyto. Niepotwierdzony opis o drodze rokadowej pominięty."
+   }
+  },
+  {
+   "ref": "streets:fosa",
+   "decision": "corrected",
+   "reason": "Cytat zdarzenia urywał się przed nazwą ulicy, tekst pomijał nadanie nazwy w 2000 r., a kategoria „other” nie pasuje do podanego znaczenia „rów obronny”.",
+   "fixed": {
+    "ref": "streets:fosa",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „fosa”, oznaczającego rów obronny, zwykle wypełniony wodą. Nadano ją w 2000 r.",
+      "en": "The name is formed from the Polish noun “fosa”, meaning a defensive ditch, usually filled with water. It was given in 2000.",
+      "de": "Der Name leitet sich vom polnischen Substantiv „fosa“ ab, das einen meist wassergefüllten Verteidigungsgraben bezeichnet. Er wurde 2000 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/456/00 z dnia 2000-07-12, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 8/ ul. Fosa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Moat",
+     "de": "Graben"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Fosa",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "Uchwała nr LVII/456/00 z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/456/00 z dnia 2000-07-12, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 8/ ul. Fosa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa od słowa fosa (rów). Opis o Twierdzy Kraków pominięty jako niepotwierdzony; W dotyczy twierdzy, nie ulicy."
+   }
+  },
+  {
+   "ref": "streets:franciszka_bielaka",
+   "decision": "corrected",
+   "reason": "EN i DE podawały uchwałę Rady Miasta, której nie było w PL, a „S. Babińskiego-Straße” to niepoprawna hybryda; ujednolicono fakty w trzech językach.",
+   "fixed": {
+    "ref": "streets:franciszka_bielaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Bielak",
+       "birth": 1892,
+       "death": 1973,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski historyk literatury",
+        "en": "Polish literary historian",
+        "de": "polnischer Literaturhistoriker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Franciszek Piotr Bielak, ps. „Piotr Wokulski” (ur. 7 października 1892 w Krakowie, zm. 17 stycznia 1973 tamże) – polski historyk literatury."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "9/ ul. S. Babińskiego - na ul. Franciszka Bielaka"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "W 1991 r. uchwałą Rady Miasta zmieniono dotychczasową nazwę ulicy, S. Babińskiego, na obecną. Upamiętnia ona Franciszka Bielaka (1892–1973), polskiego historyka literatury.",
+      "en": "In 1991 a City Council resolution changed the street’s previous name, S. Babińskiego, to the present one. It commemorates Franciszek Bielak (1892–1973), a Polish literary historian.",
+      "de": "Durch einen Beschluss des Stadtrats wurde 1991 der bisherige Straßenname S. Babińskiego durch den heutigen ersetzt. Dieser erinnert an Franciszek Bielak (1892–1973), einen polnischen Literaturhistoriker."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 9/ ul. S. Babińskiego - na ul. Franciszka Bielaka"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Franciszka Bielaka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 9/ ul. S. Babińskiego - na ul. Franciszka Bielaka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmiany nazwy z dawną nazwą S. Babińskiego. Biogram z W (jedyny kandydat). Dzielnica VII zgodna z GIS."
+   }
+  },
+  {
+   "ref": "streets:franciszka_hypty",
+   "decision": "corrected",
+   "reason": "Cytaty zdarzenia i etymologii urywały się przed nazwą ulicy i nie dowodziły, że uchwała dotyczy tego obiektu; wydłużono je, treść (bez biogramu) bez zmian.",
+   "fixed": {
+    "ref": "streets:franciszka_hypty",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Hypta",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Franciszka Hypty - położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 1996 r. ulicy, która dotąd nie miała nazwy. Upamiętnia ona Franciszka Hyptę.",
+      "en": "The name was given by a City Council resolution in 1996 to a street that had had no name. It commemorates Franciszek Hypta.",
+      "de": "Den Namen erhielt die Straße 1996 durch einen Beschluss des Stadtrats; zuvor war sie namenlos. Sie erinnert an Franciszek Hypta."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Franciszka Hypty"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Franciszka Hypty",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "Uchwała nr XLIX/440/96 z dnia 1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Franciszka Hypty"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; patron z nazwy w akcie. Dzielnica X zgodna z GIS."
+   }
+  }
+ ]
+}

@@ -29,25 +29,14 @@
       </a>
     </div>
 
-    <!-- Prawa strona: Bezpośredni link do źródła + Powrót do mapy -->
+    <!-- Prawa strona: powrót do mapy -->
     <div class="flex items-center gap-2 flex-shrink-0">
-      <a 
-        id="topbar-source-link"
-        href="https://jbc.bj.uj.edu.pl/dlibra/publication/145274/edition/129211" 
-        target="_blank" 
-        rel="noopener noreferrer"
-        class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-xl transition-all shadow-xs"
-        title="Otwórz oficjalną publikację źródłową"
-      >
-        <span id="topbar-source-label">Skan źródłowy ↗</span>
-      </a>
-
       <a 
         href="index.html" 
         class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl transition-all shadow-xs"
       >
-        <span class="sm:hidden">← Mapa</span>
-        <span class="hidden sm:inline">← Mapa Krakowa</span>
+        <span class="sm:hidden" data-i18n="map_link">Mapa</span>
+        <span class="hidden sm:inline" data-i18n="map_link">Mapa</span>
       </a>
     </div>
   </header>
@@ -56,8 +45,13 @@
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-6 pb-16">
 
     <!-- Wybór dokumentu historycznego (Document Switcher Tabs) -->
+    <div class="flex justify-end gap-2 mb-3" aria-label="Language">
+      <button type="button" class="archive-language px-2 py-1 border rounded-lg text-xs" data-lang="pl">Polski</button>
+      <button type="button" class="archive-language px-2 py-1 border rounded-lg text-xs" data-lang="en">English</button>
+      <button type="button" class="archive-language px-2 py-1 border rounded-lg text-xs" data-lang="de">Deutsch</button>
+    </div>
     <section class="mb-6">
-      <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+      <div data-i18n="archive_choose" class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
         Wybierz akt toponimiczny z archiwum:
       </div>
       <div id="document-selector-tabs" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-1.5 sm:gap-2">
@@ -85,7 +79,7 @@
       <button data-view="table" class="view-toggle-btn active px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-blue-700 shadow-xs">
         <span id="view-tab-table-label">Wykaz zmian ulic</span>
       </button>
-      <button data-view="context" class="view-toggle-btn px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 transition-all">
+      <button data-i18n="archive_context_view" data-view="context" class="view-toggle-btn px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 transition-all">
         Kontekst historyczny i prawo
       </button>
     </div>
@@ -100,7 +94,7 @@
         <input 
           type="text" 
           id="archive-search" 
-          placeholder="Szukaj ulicy, dawnej nazwy, dzielnicy, patrona..." 
+          data-i18n-placeholder="archive_search" placeholder="Szukaj nazwy lub dzielnicy…"
           class="w-full bg-transparent text-xs sm:text-sm text-slate-800 placeholder-slate-400 font-medium outline-none"
         >
         <span id="search-matches-count" class="text-xs font-semibold text-slate-500 flex-shrink-0 ml-2"></span>
@@ -134,11 +128,13 @@
   </main>
 
   <!-- Stopka serwisu -->
-  <footer class="mt-auto border-t border-slate-200 bg-white py-4 px-6 text-center text-xs text-slate-500">
+  <footer data-i18n="archive_footer" class="mt-auto border-t border-slate-200 bg-white py-4 px-6 text-center text-xs text-slate-500">
     Cracoscope • Otwarte Cyfrowe Archiwum Historyczne Miasta Krakowa • Źródła: Jagiellońska Biblioteka Cyfrowa (UJ) & Biuletyn Informacji Publicznej Miasta Krakowa
   </footer>
 
   <!-- Skrypt czytnika Cyfrowego Archiwum -->
+  <script src="js/render_utils.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/sources_hub.js"></script>
 </body>
 </html>

@@ -1,0 +1,397 @@
+{
+ "batch": "D001",
+ "items": [
+  {
+   "ref": "streets:abrahama",
+   "reason": "Hasło mówi „wiąże się prawdopodobnie”, więc rola na karcie patrona dostała to samo zastrzeżenie co tekst.",
+   "fixed": {
+    "ref": "streets:abrahama",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Abraham",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "biblijny patriarcha (prawdopodobny patron nazwy)",
+        "en": "biblical patriarch (probable namesake)",
+        "de": "biblischer Patriarch (wahrscheinlicher Namensgeber)"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana w 1928 r. bezimiennej dotąd drodze, wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama. Ulicę wytyczono w l. 1855–1870, podczas budowy austriackich fortyfikacji, jako część drogi rokadowej, czyli obwodnicy łączącej forty wokół Krakowa. Wraz z sąsiednią ul. Jerozolimską otaczała dawny cmentarz żydowski, zniszczony przez Niemców w 1942 r. W 1980 r. przedłużono ją o część dawnej ul. Wodnej.",
+      "en": "The name, given in 1928 to a previously unnamed road, is probably connected with the biblical patriarch Abraham. The street was laid out in 1855–1870, during the construction of the Austrian fortifications, as part of a military ring road linking the forts around Kraków. Together with the neighbouring ulica Jerozolimska it enclosed the former Jewish cemetery, destroyed by the Germans in 1942. In 1980 it was extended to include part of the former ul. Wodna.",
+      "de": "Der Name, der 1928 einem bis dahin namenlosen Weg verliehen wurde, hängt wahrscheinlich mit dem biblischen Patriarchen Abraham zusammen. Die Straße wurde in den Jahren 1855–1870 beim Bau der österreichischen Befestigungen als Teil einer militärischen Ringstraße angelegt, die die Forts um Krakau verband. Zusammen mit der benachbarten ulica Jerozolimska umschloss sie den ehemaligen jüdischen Friedhof, der 1942 von den Deutschen zerstört wurde. 1980 wurde sie um einen Teil der früheren ul. Wodna verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczono Ją w l. 1855-1870 podczas budowy przez Austriaków fortyfikacji wokół Krakowa; stanowiła część tzw. drogi rokadowej, czyli obwodnicy łączącej poszczególne forty."
+      },
+      {
+       "id": "M1",
+       "quote": "Wraz z sąsiednią ul. Jerozolimską otaczała dawny cmentarz żydowski (zniszczony przez Niemców w 1942 r.)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1980 ulicę przedłużono o część dawnej ul. Wodnej (do ul. Wielickiej)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Abrahama",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "Nazwa nadana w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa nadana w r. 1928 (DRK 1928) bezimiennej dotąd drodze wiąże się prawdopodobnie z imieniem biblijnego patriarchy Abrahama"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Abrahama",
+      "precision": "range",
+      "start": 1855,
+      "end": 1870,
+      "original_label": "Wytyczono Ją w l. 1855-1870",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczono Ją w l. 1855-1870 podczas budowy przez Austriaków fortyfikacji wokół Krakowa; stanowiła część tzw. drogi rokadowej, czyli obwodnicy łączącej poszczególne forty."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Abrahama",
+      "precision": "year",
+      "start": 1980,
+      "end": null,
+      "original_label": "W r. 1980",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1980 ulicę przedłużono o część dawnej ul. Wodnej (do ul. Wielickiej)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia podaje tylko prawdopodobny związek z patriarchą; zastrzeżenie widoczne w roli na karcie patrona."
+   }
+  },
+  {
+   "ref": "streets:adama_staszczyka",
+   "reason": "W DE szyk sugerował cechmistrza „ślusarzy i poetów”; odwrócono kolejność w tekście i roli, tak samo w EN.",
+   "fixed": {
+    "ref": "streets:adama_staszczyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Staszczyk",
+       "birth": 1850,
+       "death": 1909,
+       "wiki": "W1",
+       "role": {
+        "pl": "cechmistrz ślusarzy i poeta krakowski",
+        "en": "Kraków poet and master of the locksmiths’ guild",
+        "de": "Krakauer Dichter und Zunftmeister der Schlosser"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961). ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Adama Staszczyka (1850–1909), krakowskiego cechmistrza ślusarzy i poetę. Ulicę wytyczono i nazwano w 1960 r.",
+      "en": "The name commemorates Adam Staszczyk (1850–1909), a Kraków poet and master of the locksmiths’ guild. The street was laid out and named in 1960.",
+      "de": "Der Name erinnert an Adam Staszczyk (1850–1909), einen Krakauer Dichter und Zunftmeister der Schlosser. Die Straße wurde 1960 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961). ADAM STASZCZ¥!( (1850-1909), cechmistrz ślusarzy i poeta krakowski"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Adama Staszczyka",
+      "precision": "year",
+      "start": 1960,
+      "end": null,
+      "original_label": "Ulicę wytyczono i nadano jej nazwę w r. 1960",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Adama Staszczyka",
+      "precision": "year",
+      "start": 1960,
+      "end": null,
+      "original_label": "nadano jej nazwę w r. 1960",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1960 (W 1961)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Rok „W 1961” w nawiasie przy haśle nie jest objaśniony w dowodzie; pominięto."
+   }
+  },
+  {
+   "ref": "streets:adama_chmiela",
+   "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1930–1932 → 1930–1939. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1932.",
+   "fixed": {
+    "ref": "streets:adama_chmiela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Chmiel",
+       "birth": 1865,
+       "death": 1934,
+       "wiki": "W1",
+       "role": {
+        "pl": "archiwista i historyk",
+        "en": "archivist and historian",
+        "de": "Archivar und Historiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., w r. 1932 nazwana została ul. Włodzimierza Tetmajera (DRK 1932). W r. 1951 zmieniono nazwę na obecną. ADAM CHMIEL (1865-1934), archiwista i historyk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., w r. 1932 nazwana została ul. Włodzimierza Tetmajera (DRK 1932). W r. 1951 zmieniono nazwę na obecną. ADAM CHMIEL (1865-1934), archiwista i historyk"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Adama Chmiela (1865–1934), archiwistę i historyka, długoletniego pracownika, a od 1917 r. dyrektora Archiwum Akt Dawnych miasta Krakowa. Ulicę wytyczono na początku lat trzydziestych XX w.; w 1932 r. nazwano ją ulicą Włodzimierza Tetmajera, a w 1951 r. zmieniono nazwę na obecną.",
+      "en": "The name commemorates Adam Chmiel (1865–1934), an archivist and historian, a long-serving employee and from 1917 the director of the Archive of Historical Records of the City of Kraków. The street was laid out in the early 1930s; in 1932 it was named ulica Włodzimierza Tetmajera, and in 1951 the name was changed to the present one.",
+      "de": "Der Name erinnert an Adam Chmiel (1865–1934), einen Archivar und Historiker, der lange im Archiv für alte Akten der Stadt Krakau arbeitete und es ab 1917 leitete. Die Straße wurde Anfang der dreißiger Jahre des 20. Jahrhunderts angelegt; 1932 erhielt sie den Namen ulica Włodzimierza Tetmajera, 1951 wurde der Name in den heutigen geändert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., w r. 1932 nazwana została ul. Włodzimierza Tetmajera (DRK 1932). W r. 1951 zmieniono nazwę na obecną. ADAM CHMIEL (1865-1934), archiwista i historyk"
+      },
+      {
+       "id": "M1",
+       "quote": "długoletni pracownik, później (od 1917) dyrektor Archiwum Akt Dawnych m. Krakowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Adama Chmiela",
+      "precision": "range",
+      "start": 1930,
+      "end": 1932,
+      "original_label": "wytyczona na początku lat trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., w r. 1932 nazwana została ul. Włodzimierza Tetmajera (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Włodzimierza Tetmajera",
+      "precision": "year",
+      "start": 1932,
+      "end": null,
+      "original_label": "w r. 1932",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona na początku lat trzydziestych XX w., w r. 1932 nazwana została ul. Włodzimierza Tetmajera (DRK 1932)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Adama Chmiela",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 zmieniono nazwę na obecną."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa Włodzimierza Tetmajera to dawna nazwa tej ulicy, nie patron obecny; biogram Tetmajera nie używany."
+   }
+  },
+  {
+   "ref": "streets:adama_chmielowskiego",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:adama_chmielowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adam Chmielowski",
+       "birth": 1845,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz, założyciel zgromadzeń albertynów i albertynek",
+        "en": "painter and founder of the Albertine congregations",
+        "de": "Maler und Gründer der Albertinerkongregationen"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ADAM CHMIELOWSKI (1845-1916), Brat Albert, malarz, uczestnik powstania styczniowego, kanonizowany w 1989 r. założyciel tercjarskich zgromadzeń zakonnych albertynów (1888) i albertynek (1890)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1972 ulicy nadano nazwę ul. Adama Chmielowskiego. ADAM CHMIELOWSKI (1845-1916), Brat Albert, malarz"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Adama Chmielowskiego (1845–1916), Brata Alberta, malarza i uczestnika powstania styczniowego, założyciela zgromadzeń albertynów i albertynek, kanonizowanego w 1989 r. Ulicę wytyczono w latach dwudziestych XX w. Początkowo nazywała się Skawińska Boczna, od 1951 r. M. Fornalskiej Boczna, a wkrótce potem Uczniowska (od słowa „uczeń”), ze względu na stojące przy niej budynki szkolne. Obecną nazwę nadano w 1972 r.",
+      "en": "The name commemorates Adam Chmielowski (1845–1916), Brother Albert, a painter and participant in the January Uprising, founder of the Albertine Brothers and Albertine Sisters, canonized in 1989. The street was laid out in the 1920s. It was at first called Skawińska Boczna, from 1951 M. Fornalskiej Boczna, and soon afterwards Uczniowska (from “uczeń”, pupil), after the school buildings there. The present name was given in 1972.",
+      "de": "Der Name erinnert an Adam Chmielowski (1845–1916), Bruder Albert, einen Maler und Teilnehmer am Januaraufstand, den Gründer der Albertiner und Albertinerinnen, der 1989 heiliggesprochen wurde. Die Straße wurde in den zwanziger Jahren des 20. Jahrhunderts angelegt. Zunächst hieß sie Skawińska Boczna, ab 1951 M. Fornalskiej Boczna und bald darauf Uczniowska (von „uczeń“, Schüler), nach den dortigen Schulgebäuden. Den heutigen Namen erhielt sie 1972."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1972 ulicy nadano nazwę ul. Adama Chmielowskiego. ADAM CHMIELOWSKI (1845-1916), Brat Albert, malarz"
+      },
+      {
+       "id": "M1",
+       "quote": "ADAM CHMIELOWSKI (1845-1916), Brat Albert, malarz, uczestnik powstania styczniowego, kanonizowany w 1989 r. założyciel tercjarskich zgromadzeń zakonnych albertynów (1888) i albertynek (1890)"
+      },
+      {
+       "id": "M1",
+       "quote": "Początkowo nosiła nazwę ul. Skawińskiej Bocznej, zaś od r. 1951 ul M. Fornalskiej Bocznej, zmienioną wkrótce na Uczniowską (ze względu na istniejący przy niej kompleks budynków szkolnych)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Adama Chmielowskiego",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "wytyczona równocześnie z obecną ulicą H. Wietora w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona równocześnie z obecną ulicą H. Wietora w latach dwudziestych (DRK 1928)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Skawińska Boczna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "w latach dwudziestych (DRK 1928). Początkowo nosiła nazwę ul. Skawińskiej Bocznej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "M. Fornalskiej Boczna",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "od r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Początkowo nosiła nazwę ul. Skawińskiej Bocznej, zaś od r. 1951 ul M. Fornalskiej Bocznej"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Adama Chmielowskiego",
+      "precision": "year",
+      "start": 1972,
+      "end": null,
+      "original_label": "W r. 1972",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1972 ulicy nadano nazwę ul. Adama Chmielowskiego."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie podaje roku zmiany nazwy na Uczniowska („wkrótce” po 1951), dlatego nie ma jej w zdarzeniach."
+   }
+  }
+ ]
+}

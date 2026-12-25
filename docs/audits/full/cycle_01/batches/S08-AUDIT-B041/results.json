@@ -1,0 +1,666 @@
+{
+ "batch": "S08-AUDIT-B041",
+ "objects": [
+  {
+   "ref": "streets:sasanek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „sasanka” jako kwiat i forma „sasanek” (dopełniacz l. mn.) to samo odczytanie słowa, a literal Pasqueflowers / Küchenschellen nazywa tę samą roślinę."
+  },
+  {
+   "ref": "streets:saska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 podaje tylko położenie w XIII Podgórzu i zgadza się z panelem; tekst ogranicza się do przymiotnika „saska” (Sasi lub Saksonia) i nie dopisuje motywu."
+  },
+  {
+   "ref": "streets:sebastiana_klonowica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty ok. 1545–1602 i role zgodne z W1, korekta Klonowicza na Klonowica zgodna z B1; nagłówek „Nazwa z 1996 r.” traktuje jednak poprawkę pisowni jak nadanie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek panelu „Nazwa z 1996 r.” podaje rok korekty pisowni jako rok nazwy, choć ulica nosiła imię tego patrona już wcześniej.",
+     "evidence": "B1: „Koryguje się błąd w nazwie ulicy przez wprowadzenie prawidłowej pisowni nazwiska jej patrona”. Reguła w release_projection.py: „korekta przebiegu lub pisowni nie jest nadaniem nazwy”; relacja aktu ustawiona jest mimo to na „zmienia nazwę”.",
+     "fix": "Nagłówek PL: „Data nadania nieustalona”; EN i DE: odpowiednik klucza naming_date_unknown. Zdarzenie z 18 września 1996 r. zostawić, a relację aktu oznaczyć jako korektę pisowni, nie „zmienia nazwę”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:semperitowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dawne nazwy (1927, 1928), lata pięćdziesiąte i strajk z 1936 r. w fabryce Semperit zgodne z M1; rok w nagłówku dotyczy jednak dawnej nazwy Podrzeźnicza.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1927 r.” przy ulicy Semperitowców: w 1927 r. poświadczona jest nazwa Podrzeźnicza, a obecna powstała dopiero w latach pięćdziesiątych i upamiętnia strajk z 1936 r.",
+     "evidence": "M1: „sporadycznie też Podrzeźnicza (DRK 1927)” oraz „Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956)”. Przyczyna: lista „at” w scripts/curation2/release_projection.py bierze najwcześniejsze name_attested bez sprawdzenia same(subject_label, nazwa).",
+     "fix": "Nagłówek PL: „Nazwa z lat 1950–1959”; EN: “Named in 1950–1959”; DE: „Name von 1950–1959“. Jeśli nagłówek nie obsługuje zakresów: „Data nadania nieustalona”. Nigdy 1927."
+    }
+   ]
+  },
+  {
+   "ref": "streets:senacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: część zachodnia ul. św. Michała do 1881 r., wschodnia od Senatu przy Grodzkiej 52 (1815–1846), nadanie całej ulicy w 1881 r.; W1 podaje 1814, ale tekst słusznie idzie za M1."
+  },
+  {
+   "ref": "streets:senatorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Krowia i Łowiecka z zachowanym „prawdopodobnie”, rok 1909 pokazany jako poświadczenie, a nie nadanie, zgodnie z M1 („w r. 1909 … już obecną nazwę”)."
+  },
+  {
+   "ref": "streets:seniorow_lotnictwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 10.01.1996 nadaje nazwę ulicy bez nazwy w Dzielnicy III; objaśnienie „seniorów” nie wykracza poza sens słowa i nie dodaje motywu."
+  },
+  {
+   "ref": "streets:serbska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 28.03.2001 to korekta przebiegu ul. Serbskiej w Dzielnicy XI i tak ją pokazano (zmiana geometrii), a data nadania pozostała nieustalona."
+  },
+  {
+   "ref": "streets:sereno_fenna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 8.09.1990 zamienia Stefana Jaracza na Sereno Fenn’a jako nazwę historyczną; daty 1844–1927, YMCA w Cleveland i gmach przy Krowoderskiej 8 zgodne z W1."
+  },
+  {
+   "ref": "streets:sergiusza_piaseckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (poz. 107) zmienia W. Szmidta na Sergiusza Piaseckiego; lata 1899–1964 i role pisarza, publicysty oraz agenta wywiadu II RP zgodne z W1."
+  },
+  {
+   "ref": "streets:sewera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza pseudonim „Sewer” Ignacego Maciejowskiego; tekst podaje go jako możliwość i mówi wprost, że patrona nie ustalono."
+  },
+  {
+   "ref": "streets:seweryna_goszczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1801–1876 oraz poeta, pisarz i działacz społeczny zgodne z W1; brak dokumentu pokazany jako „Prawdopodobny patron”."
+  },
+  {
+   "ref": "streets:seweryna_udzieli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 to strona ujednoznaczniająca z Sewerynem i Stefanem Sewerynem Udzielą; panel uczciwie nie wybiera osoby i nie podaje dat."
+  },
+  {
+   "ref": "streets:siarczana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 12.07.2000 ustala tylko przebieg między Jugowicką a Armii „Kraków”, co pokazano jako zmianę geometrii; sama nazwa odczytana od siarki."
+  },
+  {
+   "ref": "streets:siarczanogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; rozkład nazwy na „siarczana góra” wynika z jej budowy, a literal Sulphur Hill / Schwefelberg jest zgodny."
+  },
+  {
+   "ref": "streets:siarczki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „siarczki” objaśnione słownikowo jako związki siarki, bez dopisywania związku z uzdrowiskiem ze starego opisu."
+  },
+  {
+   "ref": "streets:sidzinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Sidzinę jako obszar Krakowa w Dzielnicy VIII; ulica w sąsiednich Swoszowicach, przymiotnik „Sidzińska” prawidłowo odniesiony do tej nazwy."
+  },
+  {
+   "ref": "streets:siejowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów, więc „pochodzenie nieustalone” jest właściwym stanem; stary opis o rolach siewnych Pleszowa nie trafił do panelu."
+  },
+  {
+   "ref": "streets:sielska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „sielski” objaśniony jako spokojny, pogodny, wiejski, a Idyllic / Idyllisch oddaje ten sens."
+  },
+  {
+   "ref": "streets:siemomysla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 wymienia kilku książąt o imieniu Siemomysł; tekst poprzestaje na imieniu i zaznacza, że osoby nie ustalono."
+  },
+  {
+   "ref": "streets:sienna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1: Szkolna 1391, Zagubiona 1426, Bydlna w XVI w., Sienna 1552, rozporządzenie o sianie 1614 i oficjalne nadanie całej ulicy 1881 zgadzają się z tekstem oraz osią."
+  },
+  {
+   "ref": "streets:sierpowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: kształt sierpa, nadanie w 1912 r. i zmiana kształtu przy przedłużaniu al. Pokoju oddane wiernie; wydrukowane Dąbie sąsiaduje z Czyżynami."
+  },
+  {
+   "ref": "streets:siewna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odniesienie do „siew” i literal Sowing / Aussaat są zgodne z budową przymiotnika."
+  },
+  {
+   "ref": "streets:sikorki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odniesienie do ptaka jest odczytaniem słowa, ale formę „sikorki” podano kategorycznie jako liczbę mnogą.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "„forma „sikorki” to liczba mnoga rzeczownika „sikorka”” podano jako pewnik, choć równie poprawnie jest to dopełniacz liczby pojedynczej („ulica Sikorki”), a rozstrzygającego dowodu brak.",
+     "evidence": "Dowody: (brak); forma „sikorki” jest w języku polskim dwuznaczna (D. lp. i M. lm.).",
+     "fix": "PL: „Nazwa utworzona od rzeczownika „sikorka” (zdrobnienie od „sikora”, nazwy ptaka); forma „sikorki” może być dopełniaczem liczby pojedynczej albo mianownikiem liczby mnogiej.” EN: “The name is formed from the noun “sikorka” (a diminutive of “sikora”, the bird called tit); the form “sikorki” may be either the genitive singular or the nominative plural.” DE: „Der Name ist vom Substantiv „sikorka“ (Verkleinerungsform von „sikora“, dem Vogelnamen Meise) gebildet; die Form „sikorki“ kann Genitiv Singular oder Nominativ Plural sein.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:siostry_faustyny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 2.04.1993 zmienia Wronią na Siostry Faustyny; akt podaje samo imię zakonne, więc podpis „Prawdopodobny patron” jest uczciwy, a lata 1905–1938 zgodne z W1."
+  },
+  {
+   "ref": "streets:siostry_magdaleny_marii_epstein",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 6.07.2022 i J1 potwierdzają łącznik ulic oraz patronkę (2.08.1875–6.09.1947, dominikanka); hasło M1 o placu św. Marii Magdaleny słusznie pominięto."
+  },
+  {
+   "ref": "streets:siostry_zygmunty_zimmer",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "B1 (poz. 28) zmienia A. Fiderkiewicza na Siostry Zygmunty Zimmer i rok 1991 jest właściwy; podpis patronki zaniża pewność, a EN i DE mają wadliwą składnię.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Podpis „Prawdopodobny patron (z brzmienia nazwy)” mimo uchwały, która podaje patronkę z imienia i nazwiska; niepewny jest tylko biogram, a cały panel ma stan „Potwierdzone w źródle”.",
+     "evidence": "B1: „ul. A. Fiderkiewicza - na ul. Siostry Zygmunty Zimmer”; reguła 2 w LABEL.md: pełna nazwa osoby w akcie B oznacza basis „document”. W etykiecie D067 jest basis „name_only”.",
+     "fix": "patronage.basis = „document” z cytatem B1; podpis PL: „Patron nazwy” (EN i DE: odpowiednik tego samego klucza). Zdanie „Nie znaleźliśmy biogramu tej osoby.” zostawić."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN “The street was named in 1991, replacing its former name” i DE „Die Straße wurde 1991 benannt und löste den früheren Namen … ab“ mówią, że to ulica zastąpiła nazwę.",
+     "evidence": "B1: „Dokonuje się następujących zmian ulic … ul. A. Fiderkiewicza - na ul. Siostry Zygmunty Zimmer” – zmieniono nazwę ulicy.",
+     "fix": "PL: „W 1991 r. zmieniono nazwę ulicy z A. Fiderkiewicza na Siostry Zygmunty Zimmer. Nazwa odnosi się do siostry Zygmunty Zimmer.” EN: “In 1991 the street’s name was changed from ul. A. Fiderkiewicza to ul. Siostry Zygmunty Zimmer. The name refers to Sister Zygmunta Zimmer.” DE: „1991 wurde die Straße von ul. A. Fiderkiewicza in ul. Siostry Zygmunty Zimmer umbenannt. Der Name bezieht sich auf Schwester Zygmunta Zimmer.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:siostrzana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „siostrzany” jako dotyczący siostry oraz Sisterly / Schwesterlich to zwykłe odczytanie przymiotnika."
+  },
+  {
+   "ref": "streets:sitowiny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; związek z „sitowie” wynika z budowy słowa, a Rush beds / Binsenbestände trafnie nazywa roślinność."
+  },
+  {
+   "ref": "streets:skalica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst wskazuje jedynie rdzeń „skała” i nie powtarza starego opisu o ostańcach w Kostrzu."
+  },
+  {
+   "ref": "streets:skalna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skalny” od skały, z literalem Rocky / Felsig, bez twierdzeń o terenie na Zwierzyńcu."
+  },
+  {
+   "ref": "streets:skarbowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: projekt 1912, wytyczenie w latach dwudziestych i nadanie w 1926 r. od gmachu Dyrekcji Skarbowej zgodne z tekstem i osią."
+  },
+  {
+   "ref": "streets:skawinska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 potwierdza Skawinę, zapis z 1446 r. i trwałe użycie od końca XVIII w.; rok 1369 z nagłówka dotyczy ulicy św. Jakuba.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1369 r.” przy ulicy Skawińskiej: w 1369 r. poświadczono nazwę św. Jakuba, a Skawińską dopiero w 1446 r.",
+     "evidence": "M1: „Platea sancti Jacobi 1369 ChIn 12” oraz „Nazwa obecna, notowana już sporadycznie w XV w. (In platea Scauinensi (1446)”. Przyczyna: lista „at” w scripts/curation2/release_projection.py bierze najwcześniejsze name_attested bez sprawdzenia same(subject_label, nazwa).",
+     "fix": "Nagłówek PL: „Nazwa poświadczona w 1446 r.”; EN: “Name attested in 1446”; DE: „Name 1446 belegt“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:skaleczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1 potwierdza św. Stanisława w XVI–XVIII w., Skałecką 1836 i Skałeczną 1880; rok 1378 z nagłówka dotyczy ulicy św. Katarzyny.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa poświadczona w 1378 r.” przy ulicy Skałecznej: w 1378 r. poświadczono nazwę św. Katarzyny, a obecną dopiero w 1880 r.",
+     "evidence": "M1: „czasem ulicą św. Katarzyny (Platea sancte Katherine 1378 Chm 206)” oraz „zaś w drugiej połowie - już obecną (W 1880, DRK 1881)”. Przyczyna: lista „at” w scripts/curation2/release_projection.py bierze najwcześniejsze name_attested bez sprawdzenia same(subject_label, nazwa).",
+     "fix": "Nagłówek PL: „Nazwa poświadczona w 1880 r.”; EN: “Name attested in 1880”; DE: „Name 1880 belegt“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:skibowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skiba” jako odwrócone pługiem pasmo ziemi oraz Furrow slice / Pflugscholle są poprawne."
+  },
+  {
+   "ref": "streets:skotnica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skotnica” objaśniona jako droga do pędzenia bydła od „skot”, zgodnie z Cattle track / Viehweg."
+  },
+  {
+   "ref": "streets:skotnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza Skotniki jako obszar i dawną wieś w Dzielnicy VIII, gdzie leży ulica; drugą możliwość (skotnica) podano jako językową, nie jako fakt."
+  },
+  {
+   "ref": "streets:skowronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik odniesiono do skowronka, a stary opis o Parku Skowronim słusznie pominięto."
+  },
+  {
+   "ref": "streets:skolczanka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "W1 dotyczy rezerwatu Skołczanka w Tyńcu, nie ulicy; pozostawienie pochodzenia jako nieustalonego jest zgodne z tym dowodem."
+  },
+  {
+   "ref": "streets:skosna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skośny” jako ukośny oraz Oblique / Schräg to wierne odczytanie, bez twierdzeń o układzie ulicy."
+  },
+  {
+   "ref": "streets:skrajna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skrajny” jako położony na krańcu zgadza się z EN i DE oraz z literalem Outermost / Äußerste."
+  },
+  {
+   "ref": "streets:skromna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skromny” objaśniony jako niepozorny, prosty, a Modest / Bescheiden jest właściwym odpowiednikiem."
+  },
+  {
+   "ref": "streets:skrzatow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie i nadanie w 1965 r. oraz bajkowe nazwy sąsiednich ulic zgodne z tekstem; doklejone w OCR hasło o Skrzyneckim nie przeniknęło do panelu."
+  },
+  {
+   "ref": "streets:skrzetuskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje bohatera „Ogniem i mieczem” wzorowanego na Mikołaju Skrzetuskim; tekst wymienia obu i nie rozstrzyga, kogo dotyczy ulica."
+  },
+  {
+   "ref": "streets:skrecona",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „skręcony” jako kręty, wygięty oraz Twisted / Gewunden oddaje sens bez twierdzeń o kształcie ulicy."
+  },
+  {
+   "ref": "streets:skwerowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 (1925 Skwerowa, 1959 Sierankiewicza) i B1 z 14.06.1991 o przywróceniu nazwy zgodne z osią; rok 1991 w nagłówku to powrót obecnej nazwy, a pierwsze nadanie widać poniżej."
+  },
+  {
+   "ref": "streets:skladowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: otwarcie obok stacji zestawczej w 1911 r. i nazwa z 1912 r. od składów przy dworcu towarowym oddane w tekście i na osi."
+  },
+  {
+   "ref": "streets:smocza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Rybaki u stóp Wawelu, nadanie w 1912 r. i legenda o smoku ze Smoczej Jamy zgodne; wtrącone przez OCR słowo „Smoleńsk” pominięto."
+  },
+  {
+   "ref": "streets:smolensk",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pełne hasło M1: dwór Smoleńsko Myszkowskiego, formy Smoleńska 1878 i 1881 oraz Smoleńsk 1880 i 1961; M1 traktuje je jako dwie postacie obecnej nazwy, więc rok 1878 w nagłówku jest dopuszczalny."
+  },
+  {
+   "ref": "streets:smolki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: najpierw Franciszek (1810–1899), prawdopodobnie po wojnie Stanisław Smolka (1854–1924); zastrzeżenie zachowano, a pokrewieństwo potwierdza W1."
+  }
+ ]
+}

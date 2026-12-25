@@ -1,0 +1,350 @@
+{
+ "batch": "D077",
+ "items": [
+  {
+   "ref": "streets:tytusa_czyzewskiego",
+   "reason": "Zdarzenia i opis są zgodne z M1; sprzeczność z nagłówkiem usuwa pole header. Poprawiono zapis dekady w EN i DE.",
+   "fixed": {
+    "ref": "streets:tytusa_czyzewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tytus Czyżewski",
+       "birth": 1880,
+       "death": 1945,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz, poeta i krytyk sztuki",
+        "en": "painter, poet and art critic",
+        "de": "Maler, Dichter und Kunstkritiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966). TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nazwano w latach sześćdziesiątych XX w. Jej patronem jest Tytus Czyżewski (1880–1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli krakowskiego awangardowego stowarzyszenia artystycznego „Formiści”.",
+      "en": "The street was laid out and named in the 1960s. It is named after Tytus Czyżewski (1880–1945), a painter, poet and art critic, one of the co-founders of the Kraków avant-garde artists’ association “Formiści”.",
+      "de": "Die Straße wurde in den 1960er-Jahren angelegt und benannt. Ihr Namensgeber ist Tytus Czyżewski (1880–1945), Maler, Dichter und Kunstkritiker, einer der Mitbegründer der Krakauer avantgardistischen Künstlervereinigung „Formiści“."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "TYTUS CZYŻEWSKI (1880-1945), malarz, poeta i krytyk sztuki, jeden ze współzałożycieli w Krakowie awangardowego stowarzyszenia artystycznego \"Formiści\""
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Tytusa Czyżewskiego",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach sześćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w latach sześćdziesiątych XX w. (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "„(W 1966)” to rok źródła, nie zdarzenia, dlatego użyto zakresu lat 60. XX w."
+   }
+  },
+  {
+   "ref": "streets:ujastek_mogilski",
+   "reason": "Akt tylko zmienia nazwę odcinka, a wyjaśnienie „mogilski” od Mogiły jest odczytane z brzmienia, więc etymology.basis = name_only; w DE uzupełniono rodzajniki.",
+   "fixed": {
+    "ref": "streets:ujastek_mogilski",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadano w 1998 r. odcinkowi ul. Ujastek między al. Solidarności a ul. Tadeusza Ptaszyckiego. Do dotychczasowej nazwy Ujastek dodano przymiotnik „mogilski”, utworzony od nazwy Mogiła.",
+      "en": "The name was given in 1998 to the section of ulica Ujastek between Aleja Solidarności and ulica Tadeusza Ptaszyckiego. The adjective “mogilski”, derived from the place name Mogiła, was added to the existing name Ujastek.",
+      "de": "Der Name wurde 1998 dem Abschnitt der ulica Ujastek zwischen der Aleja Solidarności und der ulica Tadeusza Ptaszyckiego gegeben. Der bisherige Name Ujastek wurde um das Adjektiv „mogilski“ ergänzt, das vom Ortsnamen Mogiła abgeleitet ist."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ujastek Mogilski",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 2: Zmienia się w Dzielnicy XVIII nazwę odcinka ul. Ujastek (pomiędzy Al. Solidarności a ul. Tadeusza Ptaszyckiego) - na ul. Ujastek Mogilski."
+      }
+     }
+    ],
+    "flags": [
+     "renamed_section_of_other_street"
+    ],
+    "note": "Akt zmienia nazwę odcinka ul. Ujastek. Wyjaśnienie przymiotnika „mogilski” wynika z brzmienia; pochodzenia samej nazwy Ujastek dowody nie podają."
+   }
+  },
+  {
+   "ref": "streets:vlastimila_hofmana",
+   "reason": "Audytor ma rację co do przypadka w zdaniu polskim; EN i DE są poprawne.",
+   "fixed": {
+    "ref": "streets:vlastimila_hofmana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Vlastimil Hofman",
+       "birth": 1881,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "malarz",
+        "en": "painter",
+        "de": "Maler"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "VLASTIMIL HOFMAN (1881-1970), malarz, wychowanek krakowskiej ASP, uczeń J. Stanisławskiego i J. Malczewskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica powstała jako droga dojazdowa do fortyfikacji budowanych wokół kopca Kościuszki w l. 1866–1867; ze względów strategicznych poprowadzono ją serpentyną. W 1912 r. nadano jej nazwę Lasoty, a w 1926 r. przemianowano ją na Spadzistą (czyli „stromą”), ze względu na spadziste położenie. Stał przy niej wówczas tylko jeden dom, należący do malarza Vlastimila Hofmana (1881–1970), dlatego po jego śmierci, w 1973 r., nazwano ją jego imieniem.",
+      "en": "The street originated as an access road to the fortifications built around the Kościuszko Mound in 1866–1867; for strategic reasons it was laid out with hairpin bends. In 1912 it was named Lasoty, and in 1926 it was renamed Spadzista (“Steep”) because of its steep location. At that time there was only one house on it, owned by the painter Vlastimil Hofman (1881–1970), so after his death, in 1973, the street was named after him.",
+      "de": "Die Straße entstand als Zufahrt zu den Befestigungsanlagen, die 1866–1867 rund um den Kościuszko-Hügel gebaut wurden; aus strategischen Gründen wurde sie in Serpentinen angelegt. 1912 erhielt sie den Namen Lasoty, 1926 wurde sie wegen ihrer steilen Lage in Spadzista („Steile“) umbenannt. Damals stand dort nur ein einziges Haus, das dem Maler Vlastimil Hofman (1881–1970) gehörte; deshalb wurde sie nach seinem Tod, im Jahr 1973, nach ihm benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową, ze względów strategicznych poprowadzoną serpentyną."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty (proponowana nazwa ul. Górskiej nie znalazła uznania w oczach Rady Miejskiej), a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa umotywowana była jej spadzistym położeniem. Znajdował się wówczas przy niej tylko jeden dom - własność V. Rofmana, stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Vlastimila Hofmana",
+      "precision": "range",
+      "start": 1866,
+      "end": 1867,
+      "original_label": "w l. 1866-1867",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstanie swoje zawdzięcza budowie fortyfikacji wokół kopca Kościuszki (w l. 1866-1867), do których stanowiła drogę dojazdową"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Lasoty",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 (DRK 1912) nadano jej nazwę ul. Lasoty"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Spadzista",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "a w r. 1926 przemianowano na ul. Spadzistą (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Vlastimila Hofmana",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "w r. 1973",
+      "ev": {
+       "id": "M1",
+       "quote": "stąd też po śmierci malarza ulicę w r. 1973 obdarzono jego imieniem"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M1 dotyczy tej samej ulicy (Zwierzyniec). „V. Rofmana” to błąd OCR zamiast „V. Hofmana” (potwierdza nota N1). Nazwa Górskiej była tylko odrzuconą propozycją."
+   }
+  },
+  {
+   "ref": "streets:waclawa_poplawskiego",
+   "reason": "Dowody nie wskazują innej osoby o tym imieniu i nazwisku, więc usunięto flagę homonym_risk; o braku ustaleń mówi tekst i flaga no_biography.",
+   "fixed": {
+    "ref": "streets:waclawa_poplawskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wacław Popławski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wacława Popławskiego; nie ustalono bliżej, o kogo chodzi. W skorowidzach ulic ogłoszonych w 1961 i 1966 r. zapisano ją jako „Popławskiego”; w 2001 r. Rada Miasta skorygowała ten zapis, dodając imię patrona.",
+      "en": "The name refers to Wacław Popławski; his identity has not been established. In the street indexes published in 1961 and 1966 it was entered as “Popławskiego”; in 2001 the City Council corrected this entry by adding the namesake’s first name.",
+      "de": "Der Name bezieht sich auf Wacław Popławski; um wen es sich dabei handelt, ist nicht näher geklärt. In den 1961 und 1966 veröffentlichten Straßenverzeichnissen war er als „Popławskiego“ eingetragen; 2001 berichtigte der Stadtrat diesen Eintrag und ergänzte den Vornamen des Namensgebers."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      },
+      {
+       "id": "B1",
+       "quote": "w miejsce zapisu Popławskiego - zapis Popławskiego Wacława."
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1961-06-28",
+      "end": null,
+      "original_label": "28 czerwca 1961 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej w m. Krakowie z dnia 28 czerwca 1961 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Popławskiego",
+      "precision": "day",
+      "start": "1966-03-15",
+      "end": null,
+      "original_label": "15 marca 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w Obwieszczeniu Prezydium Rady Narodowej m. Krakowa z dnia 15 marca 1966 r. w sprawie ogłoszenia skorowidza ulic, alei, placów i osiedli w Krakowie"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Wacława Popławskiego",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 4 Dokonuje się korekty nazwy ulicy wprowadzając:"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography",
+     "registry_correction"
+    ],
+    "note": "Uchwała z 2001 r. koryguje zapis w skorowidzach z 1961 i 1966 r., nie nadaje nazwy. Brak dowodu biograficznego, nie ustalono, o którą osobę chodzi."
+   }
+  }
+ ]
+}

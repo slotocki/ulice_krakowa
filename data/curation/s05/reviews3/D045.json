@@ -1,0 +1,443 @@
+{
+ "batch": "D045",
+ "items": [
+  {
+   "ref": "streets:majora_lupaszki",
+   "reason": "Żaden dokument nie podaje nazwiska patrona, tylko stopień i pseudonim; basis zmieniono na name_only, a identyfikację opatrzono zastrzeżeniem.",
+   "fixed": {
+    "ref": "streets:majora_lupaszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Zygmunt Szendzielarz",
+       "birth": 1910,
+       "death": 1951,
+       "wiki": "W1",
+       "role": {
+        "pl": "major kawalerii Wojska Polskiego i Armii Krajowej, dowódca 5 Wileńskiej Brygady AK",
+        "en": "cavalry major of the Polish Army and the Home Army, commander of the 5th Wilno Brigade of the Home Army",
+        "de": "Kavalleriemajor der Polnischen Armee und der Heimatarmee, Kommandeur der 5. Wilnaer Brigade der Heimatarmee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Zygmunt Edward Szendzielarz, ps. „Łupaszko”, „Łupaszka” i „Łopaszko” (ur. 12 marca 1910 w Stryju, zm. 8 lutego 1951 w Warszawie) – major kawalerii Wojska Polskiego i Armii Krajowej. Dowódca 5 Wileńskiej Brygady AK."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę wprowadzono uchwałą Rady Miasta Krakowa z 14 czerwca 1991 r. w miejsce wcześniejszej: J. Wieczorka. Uchwała podaje tylko stopień i pseudonim; nazwa odnosi się najprawdopodobniej do majora kawalerii Zygmunta Szendzielarza (1910–1951), pseudonim „Łupaszka”, dowódcy 5 Wileńskiej Brygady Armii Krajowej.",
+      "en": "The name was introduced by a resolution of the Kraków City Council on 14 June 1991, replacing the earlier name J. Wieczorka. The resolution gives only a rank and a pseudonym; the name most probably refers to the cavalry major Zygmunt Szendzielarz (1910–1951), known by the pseudonym “Łupaszka”, commander of the 5th Wilno Brigade of the Home Army.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats von Krakau vom 14. Juni 1991 anstelle des früheren Namens J. Wieczorka eingeführt. Der Beschluss nennt nur Dienstgrad und Pseudonym; der Name bezieht sich höchstwahrscheinlich auf den Kavalleriemajor Zygmunt Szendzielarz (1910–1951) mit dem Pseudonym „Łupaszka“, den Kommandeur der 5. Wilnaer Brigade der Heimatarmee."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Majora Łupaszki",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 117/ ul. J. Wieczorka - na ul. mjr Łupaszki"
+      }
+     }
+    ],
+    "flags": [
+     "patron_by_pseudonym"
+    ],
+    "note": "Akt podaje tylko stopień i pseudonim „Łupaszki”; osobę ustalono przez zgodność z W1 (major, pseudonim „Łupaszka”), dlatego basis name_only i zastrzeżenie w tekście."
+   }
+  },
+  {
+   "ref": "streets:marcina_borelowskiego_lelewela",
+   "reason": "Audytor ma rację: czas powstania ulicy jest tylko prawdopodobny, więc zastrzeżenie weszło do original_label. Skrócono też zapis dekady w EN i DE. Naturalny zapis dekad w wersji EN/DE.",
+   "fixed": {
+    "ref": "streets:marcina_borelowskiego_lelewela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Borelowski",
+       "birth": 1829,
+       "death": 1863,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzemieślnik, pułkownik powstania styczniowego",
+        "en": "craftsman and colonel of the January Uprising",
+        "de": "Handwerker und Oberst des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+        },
+        {
+         "id": "W1",
+         "quote": "Marcin Maciej Borelowski, ps. „Lelewel” (ur. 29 października 1829 w Półwsiu Zwierzynieckim, zm. 6 lub 7 września 1863 w Sowiej Górze k. Batorza) – polski rzemieślnik, działacz społeczny i patriotyczny, pułkownik w powstaniu styczniowym"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza. Pod pseudonimem „Lelewel” brał udział w powstaniu 1863 r. jako pułkownik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Marcina Borelowskiego (1829–1863), pseudonim „Lelewel”, rzemieślnika i pułkownika powstania styczniowego, urodzonego na Półwsiu Zwierzynieckim. Ulica powstała prawdopodobnie pod koniec XIX w. W chwili włączenia Półwsia do Krakowa nosiła już tę nazwę, zapewne związaną z lokalną tradycją. W 1912 r. przemianowano ją na ulicę Joachima Lelewela, historyka; nazwę pierwotną przywrócono w latach pięćdziesiątych XX w., choć potocznie nadal mówiono tylko: ulica Lelewela.",
+      "en": "The name refers to Marcin Borelowski (1829–1863), known by the pseudonym “Lelewel”, a craftsman and colonel in the January Uprising who was born in Półwsie Zwierzynieckie. The street was probably created in the late 19th century. When Półwsie was incorporated into Kraków it already bore this name, presumably linked to local tradition. In 1912 it was renamed after the historian Joachim Lelewel; the original name was restored in the 1950s, although in everyday speech people still said only ulica Lelewela.",
+      "de": "Der Name bezieht sich auf Marcin Borelowski (1829–1863) mit dem Pseudonym „Lelewel“, einen Handwerker und Oberst im Januaraufstand, der in Półwsie Zwierzynieckie geboren wurde. Die Straße entstand wahrscheinlich gegen Ende des 19. Jahrhunderts. Bei der Eingemeindung von Półwsie nach Krakau trug sie bereits diesen Namen, der wohl mit der örtlichen Tradition zusammenhing. 1912 wurde sie nach dem Historiker Joachim Lelewel umbenannt; in den 1950er-Jahren erhielt sie den ursprünglichen Namen zurück, obwohl man im Alltag weiterhin nur ulica Lelewela sagte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "w momencie owego włączenia nosiła już swą obecną nazwę, zapewne związaną z lokalną tradycją"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "W języku potocznym funkcjonuje jednak nadal tylko nazwa ul. Lelewela."
+      },
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "prawdopodobnie pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Joachima Lelewela",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1950,
+      "end": 1959,
+      "original_label": "W latach pięćdziesiątych",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      }
+     }
+    ],
+    "flags": [
+     "pseudonym_patron"
+    ],
+    "note": "Patron: Marcin Borelowski (pseudonim „Lelewel”), nie Joachim Lelewel (nazwa z 1912 r.). Dzielnica M zgodna z GIS. Powstanie ulicy pod koniec XIX w. jest w źródle tylko prawdopodobne (zastrzeżenie w original_label)."
+   }
+  },
+  {
+   "ref": "streets:mariana_batki",
+   "reason": "Uchwała z 2000 r. opisuje stan istniejący, więc zamiast zmiany przebiegu zapisano poświadczenie nazwy. Akt podaje imię i nazwisko patrona, stąd podstawa document w obu polach.",
+   "fixed": {
+    "ref": "streets:mariana_batki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Batko",
+       "birth": 1901,
+       "death": 1941,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski pedagog",
+        "en": "Polish educator",
+        "de": "polnischer Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Marian Batko (ur. 25 marca 1901 w Płaszowie, zm. 27 kwietnia 1941 w KL Auschwitz) – polski pedagog."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Mariana Batki /wg PESEL ul. Batki/ - jako położonej w Dzielnicy XIII przecznicy z ul. Żołnierskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Mariana Batki (1901–1941), polskiego pedagoga urodzonego w Płaszowie, zmarłego w obozie koncentracyjnym Auschwitz.",
+      "en": "The name refers to Marian Batko (1901–1941), a Polish educator born in Płaszów who died in the Auschwitz concentration camp.",
+      "de": "Der Name bezieht sich auf Marian Batko (1901–1941), einen in Płaszów geborenen polnischen Pädagogen, der im Konzentrationslager Auschwitz starb."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Mariana Batki /wg PESEL ul. Batki/ - jako położonej w Dzielnicy XIII przecznicy z ul. Żołnierskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Marian Batko (ur. 25 marca 1901 w Płaszowie, zm. 27 kwietnia 1941 w KL Auschwitz) – polski pedagog."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Mariana Batki",
+      "precision": "day",
+      "start": "2000-07-12",
+      "end": null,
+      "original_label": "z dnia 2000-07-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVII/455/00 z dnia 2000-07-12, § 2: 1. W ramach porządkowania nazewnictwa ulic ustala się aktualne przebiegi niżej wymienionych ciągów komunikacyjnych zgodnie z istniejącą sytuacją w terenie: 5/ ul. Mariana Batki"
+      }
+     }
+    ],
+    "flags": [
+     "route_act_no_naming"
+    ],
+    "note": "Uchwała z 2000 r. tylko opisuje przebieg istniejącej ulicy: poświadcza nazwę z imieniem i nazwiskiem patrona, ale jej nie nadaje i nie zmienia przebiegu. Biogram z W1, jedyny kandydat."
+   }
+  },
+  {
+   "ref": "streets:marcina_wencla",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:marcina_wencla",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Wencel",
+       "birth": 1884,
+       "death": 1948,
+       "wiki": null,
+       "role": {
+        "pl": "właściciel Parowej Fabryki Cegły na Prądniku Czerwonym",
+        "en": "owner of a steam brickworks in Prądnik Czerwony",
+        "de": "Besitzer einer Dampfziegelei in Prądnik Czerwony"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Marcin Wencel urodzony prawdopodobnie w 1884 r. był właścicielem zakładu – Parowej Fabryki Cegły zlokalizowanej na Prądniku Czerwonym"
+        },
+        {
+         "id": "J1",
+         "quote": "Zmarł w Krakowie 25 kwietnia 1948 r."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę ul. Marcina Wencla - dla ulicy położonej w Dzielnicy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta Krakowa z 15 grudnia 2021 r. ulicy łączącej Lublańską z ulicą Promienistych. Odnosi się do Marcina Wencla (urodzonego prawdopodobnie w 1884 r., zmarłego w 1948 r.), właściciela Parowej Fabryki Cegły na Prądniku Czerwonym, w latach trzydziestych XX w. prezesa Klubu Sportowego „Prądniczanka”, znanego z działalności charytatywnej, uczestnika powstania śląskiego.",
+      "en": "The name was given by a resolution of the Kraków City Council on 15 December 2021 to the street linking Lublańska and Promienistych. It refers to Marcin Wencel (probably born in 1884, died in 1948), owner of a steam-powered brickworks in Prądnik Czerwony and president of the “Prądniczanka” sports club in the 1930s, who was known for his charitable work and took part in a Silesian Uprising.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats von Krakau vom 15. Dezember 2021 der Verbindungsstraße zwischen Lublańska und Promienistych verliehen. Er bezieht sich auf Marcin Wencel (vermutlich 1884 geboren, 1948 gestorben), den Besitzer einer Dampfziegelei in Prądnik Czerwony, der in den dreißiger Jahren des 20. Jahrhunderts Präsident des Sportklubs „Prądniczanka“ war, durch wohltätiges Wirken bekannt wurde und an einem schlesischen Aufstand teilnahm."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXV/2121/21 z dnia 2021-12-15, § 1: Nadaje się nazwę ul. Marcina Wencla - dla ulicy położonej w Dzielnicy"
+      },
+      {
+       "id": "J1",
+       "quote": "Marcin Wencel urodzony prawdopodobnie w 1884 r. był właścicielem zakładu – Parowej Fabryki Cegły zlokalizowanej na Prądniku Czerwonym, w latach 30. XX wieku piastował funkcję prezesa Klubu Sportowego „Prądniczanka”, znany był również z działalności charytatywnej"
+      },
+      {
+       "id": "J1",
+       "quote": "Marcin Wencel był również patriotą, uczestniczył w Powstaniu Śląskim"
+      },
+      {
+       "id": "J1",
+       "quote": "Zmarł w Krakowie 25 kwietnia 1948 r."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Marcina Wencla",
+      "precision": "day",
+      "start": "2021-12-15",
+      "end": null,
+      "original_label": "z dnia 2021-12-15",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXV/2121/21 z dnia 2021-12-15, § 1: Nadaje się nazwę ul. Marcina Wencla"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Data urodzenia z J1 podana z zastrzeżeniem „prawdopodobnie”."
+   }
+  },
+  {
+   "ref": "streets:mariana_langiewicza",
+   "reason": "Naturalny zapis dekad w wersji angielskiej.",
+   "fixed": {
+    "ref": "streets:mariana_langiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marian Langiewicz",
+       "birth": 1827,
+       "death": 1887,
+       "wiki": "W1",
+       "role": {
+        "pl": "generał i dyktator powstania styczniowego",
+        "en": "general and dictator of the January Uprising",
+        "de": "General und Diktator des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MARIAN LANGIEWICZ (1827-1887), dyktator powstania styczniowego, walczył na terenie Małopolski"
+        },
+        {
+         "id": "W1",
+         "quote": "Marian Melchior Antoni Langiewicz (ur. 5 sierpnia 1827 w Krotoszynie, zm. 10 maja 1887 w Konstantynopolu) – generał i dyktator powstania styczniowego (marzec 1863)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARIAN LANGIEWICZ (1827-1887), dyktator powstania styczniowego, walczył na terenie Małopolski"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono w latach trzydziestych XX w., a nazwę otrzymała w 1937 r. Odnosi się ona do Mariana Langiewicza (1827–1887), generała i dyktatora powstania styczniowego, który walczył na terenie Małopolski. Aresztowany przez Austriaków, był więziony w Krakowie, początkowo na Wawelu; uwolniony po dwóch latach, wyemigrował do Szwajcarii.",
+      "en": "The street was laid out in the 1930s and received its name in 1937. The name refers to Marian Langiewicz (1827–1887), general and dictator of the January Uprising, who fought in Lesser Poland (Małopolska). Arrested by the Austrians, he was imprisoned in Kraków, at first on Wawel Hill; released after two years, he emigrated to Switzerland.",
+      "de": "Die Straße wurde in den dreißiger Jahren des 20. Jahrhunderts angelegt und erhielt 1937 ihren Namen. Er bezieht sich auf Marian Langiewicz (1827–1887), General und Diktator des Januaraufstands, der in Kleinpolen (Małopolska) kämpfte. Von den Österreichern verhaftet, war er in Krakau inhaftiert, anfangs auf dem Wawel; nach zwei Jahren freigelassen, emigrierte er in die Schweiz."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      },
+      {
+       "id": "M1",
+       "quote": "walczył na terenie Małopolski, po aresztowaniu przez Austriaków więziony w Krakowie (początkowo na Wawelu). Uwolniony po dwóch latach, wyjechał na emigrację do Szwajcarii."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Mariana Langiewicza",
+      "precision": "range",
+      "start": 1930,
+      "end": 1937,
+      "original_label": "w latach trzydziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Mariana Langiewicza",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "nazwę otrzymała w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona w latach trzydziestych XX w., nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_district_neighbor"
+    ],
+    "note": "Dzielnica w haśle „Warszawskie” przyjęta jako sąsiednia część Starego Miasta (GIS: I); ta sama nazwa i typ."
+   }
+  }
+ ]
+}

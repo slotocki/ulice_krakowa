@@ -1,0 +1,180 @@
+{
+ "batch": "N037",
+ "items": [
+  {
+   "ref": "streets:podhalanska",
+   "decision": "accepted",
+   "reason": "Nazwa od krainy Podhale, etymologia name_only zgodna z brzmieniem i bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:podkamyk",
+   "decision": "accepted",
+   "reason": "Brak dowodu, a brzmienie nie pozwala ustalić motywu; unknown/none poprawne, bez wykorzystania NIEPOTWIERDZONEGO opisu."
+  },
+  {
+   "ref": "streets:podlesie",
+   "decision": "accepted",
+   "reason": "Znaczenie rzeczownika „podlesie” zgodne z etymologią; literal i tłumaczenia DE/EN wierne."
+  },
+  {
+   "ref": "streets:podleska_2",
+   "decision": "accepted",
+   "reason": "Brak dowodu i nieoczywisty motyw nazwy; unknown/none zgodne z zasadą ostrożności."
+  },
+  {
+   "ref": "streets:podlesna",
+   "decision": "accepted",
+   "reason": "Przymiotnik od „podleśna” zgodny z brzmieniem i tłumaczeniami; name_only uzasadnione."
+  },
+  {
+   "ref": "streets:podmiejska",
+   "decision": "accepted",
+   "reason": "Przymiotnik słownikowy; etymologia, literal „Suburban” i tłumaczenia poprawne."
+  },
+  {
+   "ref": "streets:podmilow",
+   "decision": "accepted",
+   "reason": "Mikrotoponim bez dowodu pochodzenia; none poprawne, bez zgadywania."
+  },
+  {
+   "ref": "streets:podmokla",
+   "decision": "accepted",
+   "reason": "Przymiotnik „podmokła” zgodny z etymologią; EN „Waterlogged” i DE „Staunass” wierne."
+  },
+  {
+   "ref": "streets:podstawie",
+   "decision": "accepted",
+   "reason": "Forma miejscownikowa bez dowodu motywu nazwy; unknown/none poprawne."
+  },
+  {
+   "ref": "streets:podworkowa",
+   "decision": "accepted",
+   "reason": "Przymiotnik od „podwórko” zgodny z etymologią i tłumaczeniami; basis name_only uzasadnione."
+  },
+  {
+   "ref": "streets:podluzna",
+   "decision": "accepted",
+   "reason": "Przymiotnik „podłużna” zgodny z etymologią; EN „Elongated” i DE „Länglich” wierne."
+  },
+  {
+   "ref": "streets:podlacze",
+   "decision": "accepted",
+   "reason": "Rzadki wyraz bez dowodu w partii; unknown/none zachowuje ostrożność."
+  },
+  {
+   "ref": "streets:podleska",
+   "decision": "accepted",
+   "reason": "Brzmienie może nawiązywać do Podłęża, ale bez dowodu kandydat nie jest ustalony; unknown poprawne."
+  },
+  {
+   "ref": "streets:pogodna",
+   "decision": "accepted",
+   "reason": "Przymiotnik „pogodna” zgodny z etymologią; EN „Fair” i DE „Heiter” poprawne."
+  },
+  {
+   "ref": "streets:poleska",
+   "decision": "accepted",
+   "reason": "Nazwa od Polesia, etymologia name_only i tłumaczenia zgodne, bez twierdzeń o miejscu."
+  },
+  {
+   "ref": "streets:polna",
+   "decision": "accepted",
+   "reason": "Etymologia od „pole” zgodna z brzmieniem; X1 dotyczy innych ulic, więc poprawnie nie użyto go jako dowodu."
+  },
+  {
+   "ref": "streets:polnych_kwiatow",
+   "decision": "accepted",
+   "reason": "Wyrażenie „polne kwiaty” zgodne z etymologią; EN „Field Flowers” i DE „Feldblumen” wierne."
+  },
+  {
+   "ref": "streets:polonijna",
+   "decision": "accepted",
+   "reason": "Przymiotnik od Polonii zgodny z W1; literal null uzasadniony, bo „Polonia” jest terminem zapożyczonym, a kalka byłaby sztuczna."
+  },
+  {
+   "ref": "streets:polskiego_czerwonego_krzyza",
+   "decision": "corrected",
+   "reason": "Nazwa od organizacji (PCK) jest analogiczna do nazwy od zakonu/kościoła, więc zgodnie z LABEL.md właściwe jest indirect, a nie collective; reszta etykiety zgodna z dowodem.",
+   "fixed": {
+    "ref": "streets:polskiego_czerwonego_krzyza",
+    "category": "institution",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Polskiego Czerwonego Krzyża, organizacji humanitarnej.",
+      "en": "The name derives from the Polish Red Cross, a humanitarian organization.",
+      "de": "Der Name stammt vom Polnischen Roten Kreuz, einer humanitären Organisation."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Polish Red Cross",
+     "de": "Polnisches Rotes Kreuz"
+    },
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Monografia (M1, M2) dotyczy innego obiektu: ulic i placu św. Krzyża w Śródmieściu. Nie użyto jej."
+   }
+  },
+  {
+   "ref": "streets:poniedzialkowy_dol",
+   "decision": "accepted",
+   "reason": "Człon „Poniedziałkowy” nieustalony z dowodów w partii; unknown/none poprawne."
+  },
+  {
+   "ref": "streets:popielidow",
+   "decision": "corrected",
+   "reason": "Etymologia sama określa dynastię jako rzekomą i legendarną, więc kind family (rzeczywista rodzina) jest sprzeczny; właściwe fictional (postać legendarna).",
+   "fixed": {
+    "ref": "streets:popielidow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od Popielidów, rzekomej, legendarnej dynastii władców panującej przed Piastami.",
+      "en": "The name derives from the Popielids, an alleged legendary dynasty of rulers said to have reigned before the Piasts.",
+      "de": "Der Name stammt von den Popieliden, einer angeblichen, legendären Herrscherdynastie, die vor den Piasten geherrscht haben soll."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:popielnik",
+   "decision": "accepted",
+   "reason": "Rzeczownik „popielnik” zgodny z definicją; EN „Ash pit” i DE „Aschengrube” poprawne."
+  },
+  {
+   "ref": "streets:poprzeczna",
+   "decision": "accepted",
+   "reason": "Przymiotnik „poprzeczna” zgodny z etymologią; EN „Transverse” i DE „Quer” wierne."
+  },
+  {
+   "ref": "streets:poroninska",
+   "decision": "accepted",
+   "reason": "Nazwa od miejscowości Poronin; name_only i literal zgodne z brzmieniem."
+  },
+  {
+   "ref": "streets:poreba",
+   "decision": "accepted",
+   "reason": "Rzeczownik „poręba” zgodny z etymologią; EN „Clearing” i DE „Lichtung” wierne."
+  }
+ ]
+}

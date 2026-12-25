@@ -1,0 +1,548 @@
+{
+ "batch": "S08-AUDIT-C3-005",
+ "objects": [
+  {
+   "ref": "streets:piekarza_ochwata",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (rondo u zbiegu Opolskiej, Ździebły-Danowskiego i Sosabowskiego, 20.03.2024) i J1 (1909–1988, piekarz, nieformalny przywódca, „Był wójtem do 1941 r.”) zgodne z kartą i tekstem w PL, EN i DE."
+  },
+  {
+   "ref": "streets:pierzchowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie zawiera dowodu o Pierzchówce; panel uczciwie podaje nieustalone pochodzenie i datę, bez osi i źródeł."
+  },
+  {
+   "ref": "streets:pijarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: kościół i klasztor Pijarów 1714–1727, druga połowa XIX w. z zapisem W 1880 (stąd 1851–1880), przekaz Grabowskiego o ul. Psiej ograniczony do odcinka za klasztorem Reformatów i podany z zastrzeżeniem."
+  },
+  {
+   "ref": "streets:piotra_kluzeka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "unresolved",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "J1 (uzasadnienie dla ronda Ochwata) mówi wprost o ulicy wójta Piotra Kluzeka; piłkarza z W2 (ur. 1975) słusznie pominięto, a brak dat życia i daty nadania pokazano jawnie."
+  },
+  {
+   "ref": "streets:piotra_michalowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: powstanie ulicy to teraz 1880–1895, przed nadaniem nazwy Graniczna w 1895 r.; zmiana z 1913 r. i lata 1800–1855 zgodne z M1."
+  },
+  {
+   "ref": "streets:piwna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: Wąska (W 1880), Wita Stwosza 1917, obecna nazwa 1952, „brak danych” o motywacji; panel mówi wprost, że motywacja nie jest znana, i oddaje średniowieczny szlak ku Zabłociu i Mogile."
+  },
+  {
+   "ref": "streets:pocieszka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów dla Pocieszki; skojarzenia z „pociechą” nie podano, a panel pokazuje pochodzenie i datę jako nieustalone."
+  },
+  {
+   "ref": "streets:pod_fortem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: fort Krowodrza 1863–1865, rozebrany w 1958 r., nazwa z 1928 r., pozostały odcinek po budowie ul. Wybickiego w 1981 r.; oś 1920–1928 i trzy wersje tekstu zgodne."
+  },
+  {
+   "ref": "streets:pod_kopcem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Fort Krakus 1849–1855, serpentyny i budowa około połowy XIX w. zgodne z M1; zakres nadania nazwy w nagłówku i na osi wykracza jednak poza zapis z 1923 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z lat 1920–1929” (EN “Named between 1920 and 1929”, DE „Name aus den Jahren 1920–1929“) i oś „1920–1929 · Nadanie nazwy” dopuszczają nadanie po 1923 r., choć nazwa jest wtedy już zapisana, a tekst panelu mówi „na początku lat dwudziestych”. W cyklu 2 panel podawał poprawnie 1920–1923, więc to pogorszenie.",
+     "evidence": "M1: „Nazwę otrzymała na początku lat dwudziestych (DRK 1923).”",
+     "fix": "Zdarzenie name_assigned: start 1920, end 1923. Nagłówek PL „Nazwa z lat 1920–1923”, EN “Named between 1920 and 1923”, DE „Name aus den Jahren 1920–1923“; oś PL „1920–1923 · Nadanie nazwy”, EN “1920–1923 · Name assigned”, DE „1920–1923 · Namensgebung“. Teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:pod_sulnikiem",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22.04.1998 nadaje nazwę przecznicy ul. Królowej Jadwigi i nie wyjaśnia słowa Sulnik; panel podaje rok 1998 i nieustalone pochodzenie."
+  },
+  {
+   "ref": "streets:podporucznik_pilot_janiny_lewandowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: w DE nazwa i opis mają ten sam stopień „Leutnant”; rondo z 24.05.2006 (B1) oraz 1908–1940, szybowniczka i jedyna kobieta zabita w Katyniu (W1) zgodne."
+  },
+  {
+   "ref": "streets:podpulkownika_pilota_karola_pniaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (20.11.2024, Dzielnica III), J1 (dowódca 308 Dywizjonu, pierwszy polski as, stopień podpułkownika) i W1 (1910–1980) zgodne z kartą i tekstem w trzech językach."
+  },
+  {
+   "ref": "streets:podwale",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: Kapucyńska kończy się na osi w 1881 r., gdy Rada rozciągnęła na nią nazwę Podwale; Wallgasse z 1807 r. i wydzielenie Dunajewskiego w 1907 r. zgodne z M1."
+  },
+  {
+   "ref": "streets:pomorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: 1925 Pomorska i Ruska (część południowa), 1946 Wybickiego, 1981 przywrócenie z pamięcią o siedzibie gestapo; nagłówek „przywrócona w 1981 r.”, oś i EN/DE zgodne."
+  },
+  {
+   "ref": "streets:popielidow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "unresolved",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: zamiast postaci fikcyjnej jest „Upamiętnienie rodziny” (EN “Family dedication”, DE „Widmung an eine Familie“); rzekoma dynastia sprzed Piastów zgodna z W1, stopień „z samej nazwy” uczciwy."
+  },
+  {
+   "ref": "streets:portowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nieoficjalna Niewiadoma (DRK 1928) z zachowanym „prawdopodobnie”, nazwa z 1932 r., bliskość portu wiślanego; odsyłacz X1 do placu Na Groblach słusznie pominięto."
+  },
+  {
+   "ref": "streets:powisle",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: dawne mokradła, zapis z 1878 r., Nadwiśle z 1880 r., urzędowe Nad Wisłą w 1881 r. i Powiśle w 1903 r. zgadzają się z osią, nagłówkiem oraz EN i DE."
+  },
+  {
+   "ref": "streets:powstania_warszawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: przy latach 1855–1870 na osi EN i DE stoi nazwa alei, nie polski opis drogi; Okopy 1912, koniec lat 50. i akt z 8.09.1990 zgodne z M1 i B1."
+  },
+  {
+   "ref": "streets:powstancow_slaskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: robocza Telewizyjna, Inwalidów Wojennych 1980, zmiana 14.06.1991, częściowo w miejscu ul. Czyżówki; odsyłacz X1 o placu Niepodległości pominięto, a motywu nadania nie dopisano."
+  },
+  {
+   "ref": "streets:prochowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nieoficjalna Polna do 1912 r. i austriacka wytwórnia nabojów z końca lat 50. XIX w. dla garnizonu twierdzy; powstanie 1851–1900 odpowiada drugiej połowie XIX w."
+  },
+  {
+   "ref": "streets:profesora_wlodzimierza_demetrykiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (12.09.2018, bezimienna droga na Kampusie UJ), J1 i W1 (1859–1937, archeolog, profesor UJ) zgodne z kartą, osią i tłumaczeniami."
+  },
+  {
+   "ref": "streets:puszkarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: warsztaty artyleryjskie z końca lat 50. XIX w., szańce FS 23 i 24, objaśnienie słowa „puszkarz”; „prawdopodobnie” zachowano w PL, EN i DE, a rok 1928 podano jako poświadczenie."
+  },
+  {
+   "ref": "streets:pulkownika_pilota_stefana_laszkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: tytuł uzasadnienia ma wersję EN i DE; sprzeczne daty śmierci (J1: 1988, W1: 2002) pokazano jawnie, a nadanie 26.10.2016 i dowodzenie 308. Dywizjonem zgodne z B1 i J1."
+  },
+  {
+   "ref": "streets:pulkownika_stanislawa_nazarkiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (rondo w ciągu ul. Steca, 12.03.2025) i J1 (1896–1994, pułkownik dyplomowany, obrońca Lwowa, dowódca 2 Pułku Lotniczego) zgodne; rolę podano bez stopnia, bo W1 ma podpułkownika."
+  },
+  {
+   "ref": "streets:pulkownika_wladyslawa_beliny_prazmowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: I Osiedle Oficerskie (P 1936), nazwa z 1938 r., Marchlewskiego od 1947 r., przywrócenie 8.09.1990; patron to pułkownik i prezydent Krakowa (1888–1938), nie imiennik z W2."
+  },
+  {
+   "ref": "streets:pysocice",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma żadnego dowodu dla ul. Pysocice; panel nie zgaduje i pokazuje nieustalone pochodzenie oraz datę."
+  },
+  {
+   "ref": "streets:pysonce",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma żadnego dowodu dla ul. Pysońce; nazwy nie powiązano bezpodstawnie z podobnymi Pysocicami, pochodzenie i data są nieustalone."
+  },
+  {
+   "ref": "streets:republiki_slowackiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (rondo, 7.07.2021) i J1 (wniosek konsula generalnego o ulicę lub skwer, wzajemny gest współpracy z miastem) oddane wiernie w PL, EN i DE."
+  },
+  {
+   "ref": "streets:zjazd_rogoziany",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 20.03.1996 nadaje nazwę zjazdowi z autostrady na lotnisko w Balicach i nie wyjaśnia słowa Rogoziany; panel podaje rok 1996 i nieustalone pochodzenie."
+  },
+  {
+   "ref": "streets:romana_ciesielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: karta ma „1924 – 2004” bez „ok.”, zgodnie z J1 i W1; rektorat 1981–1982, senator, Cracovia i nadanie 31.08.2022 zgodne z dowodami."
+  },
+  {
+   "ref": "streets:rybianka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodu dla ul. Rybianka; dwuznacznego pochodzenia nie rozstrzygano, a panel mówi o tym otwarcie."
+  },
+  {
+   "ref": "streets:rymka_z_woli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (rondo, 28.08.2024) i J1 (założyciel i dziedzic Woli Rymkowej, akt z 1364 r., od XV w. Wola Duchacka) zgodne; dat życia nie ma w dowodach i nie zostały dopisane."
+  },
+  {
+   "ref": "streets:rzemieslnicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata trzydzieste i pierwsza wzmianka DRK 1937 dają zakres 1930–1937 w nagłówku i na osi; „być może” przy rzemieślniczym charakterze okolicy zachowano w EN i DE."
+  },
+  {
+   "ref": "streets:salwatorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: ulica prowadząca w stronę Salwatora, wytyczona w latach dwudziestych, nazwana w 1927 r.; nagłówek, oś 1920–1927 i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:samorzadowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: w PL, EN i DE podano formę podstawową „samorządowy”; B1 z 14.05.1997 tylko nadaje nazwę, więc stopień „z samej nazwy” jest właściwy."
+  },
+  {
+   "ref": "streets:sanatoryjna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzednia usterka usunięta: w PL, EN i DE podano formę podstawową „sanatoryjny”; nadanie 19.11.1997 zgodne z B1, a uzdrowiska z W1 nie podano jako motywu."
+  },
+  {
+   "ref": "streets:semperitowcow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rzeźnicza Boczna (1928), Podrzeźnicza (1927) i strajk z 1936 r. w fabryce Semperit zgodne z M1; zakres nadania obecnej nazwy sięga jednak poza jej zapis z 1956 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z lat 1950–1959” (EN “Named between 1950 and 1959”, DE „Name aus den Jahren 1950–1959“) i oś „1950–1959 · Zmiana nazwy” dopuszczają nadanie po 1956 r., choć źródło ma już wtedy zapis obecnej nazwy. Przy innych ulicach zakres kończy się na pierwszym zapisie (Rzemieślnicza 1930–1937).",
+     "evidence": "M1: „Nazwę obecną nadano jej w latach pięćdziesiątych (W 1956)”",
+     "fix": "Zdarzenie name_changed: start 1950, end 1956. Nagłówek PL „Nazwa z lat 1950–1956”, EN “Named between 1950 and 1956”, DE „Name aus den Jahren 1950–1956“; oś PL „1950–1956 · Zmiana nazwy”, EN “1950–1956 · Name changed”, DE „1950–1956 · Namensänderung“. Teksty etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sereno_fenna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1, W1 i B1: fundacja gmachu YMCA (1926), nazwa z 1933 r., Jaracza od 1950 r.; przy sprzecznym roku przywrócenia (M1: 1991) przyjęto datę uchwały 8.09.1990, lata 1844–1927 z W1."
+  },
+  {
+   "ref": "streets:siostry_magdaleny_marii_epstein",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (łącznik ulic Totus Tuus i Do Sanktuarium Bożego Miłosierdzia, 6.07.2022), J1 i W1 (1875–1947, pielęgniarka, dominikanka) zgodne; hasła M1 o placu św. Marii Magdaleny słusznie nie użyto."
+  },
+  {
+   "ref": "streets:skarbowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: projekt z 1912 r., wytyczenie w latach dwudziestych, nazwa z 1926 r. od gmachu Dyrekcji Skarbowej; projektu nie pomylono z powstaniem ulicy, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:skolczanka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "unresolved",
+    "events": "unresolved",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje rezerwat Skołczanka w Tyńcu, a nie ulicę; panel nie podaje tego związku jako faktu i zostawia pochodzenie oraz datę nieustalone."
+  },
+  {
+   "ref": "streets:skwerowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1 i B1: Skwerowa od 1925 r., Pawła Sierankiewicza od 1959 r., przywrócenie 14.06.1991 w punkcie o nazwach historycznych; nagłówek „przywrócona w 1991 r.” i tłumaczenia zgodne."
+  },
+  {
+   "ref": "streets:spokojna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Druga połowa lat trzydziestych” i „prawdopodobnie” przy charakterze ulicy zgodne z M1 w trzech językach; zakres w nagłówku i na osi pomija jednak zapis z planu z 1938 r.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek „Nazwa z lat 1930–1939” (EN “Named between 1930 and 1939”, DE „Name aus den Jahren 1930–1939“) i oba zdarzenia „1930–1939” na osi dopuszczają powstanie i nazwanie ulicy po 1938 r., choć ulica z tą nazwą jest już na planie z 1938 r. Przy ul. Rzemieślniczej taki zakres kończy się na pierwszym zapisie (1937).",
+     "evidence": "M1: „nazwę (…) otrzymała w drugiej połowie lat trzydziestych (P 1938)”",
+     "fix": "Zdarzenia object_created i name_assigned: end 1938 (start 1930 jako dekada albo 1935 według etykiety). Nagłówek PL „Nazwa z lat 1930–1938”, EN “Named between 1930 and 1938”, DE „Name aus den Jahren 1930–1938“; oś „1930–1938” przy obu zdarzeniach w trzech językach. Teksty etymologii bez zmian."
+    }
+   ]
+  }
+ ]
+}

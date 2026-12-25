@@ -1,0 +1,973 @@
+{
+ "batch": "D049",
+ "items": [
+  {
+   "ref": "streets:mikolaja_zyblikiewicza",
+   "decision": "corrected",
+   "reason": "EN tekstu miał kalkę „president of Kraków” (rozbieżną z rolą „mayor”), DE nienaturalne „Sozial- und Politikaktivist”; w tekście brakowało przedłużenia ulicy w 1907 r. i motywacji z M.",
+   "fixed": {
+    "ref": "streets:mikolaja_zyblikiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mikołaj Zyblikiewicz",
+       "birth": 1823,
+       "death": 1887,
+       "wiki": "W1",
+       "role": {
+        "pl": "adwokat, działacz społeczny i polityczny, prezydent Krakowa",
+        "en": "lawyer, social and political activist, mayor of Kraków",
+        "de": "Rechtsanwalt, Sozialaktivist und Politiker, Stadtpräsident von Krakau"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MIKOŁAJ ZYBLIKIEWICZ (1823-1887), adwokat, działacz społeczny i polityczny, w 1. 1874- -1880 prezydent Krakowa, wielce zasłużony dla rozwoju miasta"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MIKOŁAJ ZYBLIKIEWICZ (1823-1887), adwokat, działacz społeczny i polityczny, w 1. 1874- -1880 prezydent Krakowa, wielce zasłużony dla rozwoju miasta"
+      },
+      {
+       "id": "B1",
+       "quote": "na ul. Mikołaja Zyblikiewicza"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Mikołaja Zyblikiewicza (1823–1887), adwokata i prezydenta Krakowa w latach 1874–1880, zasłużonego dla rozwoju miasta. Ulicę wytyczono w 1889 r., a nazwę nadano jej w 1890 r. Początkowo dochodziła tylko do ul. Librowszczyzna; w 1907 r. przedłużono ją do ul. Morsztynowskiej. W 1953 r. zmieniono jej nazwę na Bitwy pod Lenino, a w 1990 r. przywrócono poprzednią.",
+      "en": "The name refers to Mikołaj Zyblikiewicz (1823–1887), a lawyer and mayor of Kraków in 1874–1880, who did much for the city’s development. The street was laid out in 1889 and named in 1890. At first it ran only as far as Librowszczyzna Street; in 1907 it was extended to Morsztynowska Street. In 1953 it was renamed Bitwy pod Lenino, and in 1990 the previous name was restored.",
+      "de": "Der Name bezieht sich auf Mikołaj Zyblikiewicz (1823–1887), Rechtsanwalt und Stadtpräsident von Krakau in den Jahren 1874–1880, der sich um die Entwicklung der Stadt verdient machte. Die Straße wurde 1889 angelegt und erhielt 1890 ihren Namen. Anfangs reichte sie nur bis zur Straße Librowszczyzna; 1907 wurde sie bis zur Straße Morsztynowska verlängert. 1953 wurde sie in Bitwy pod Lenino umbenannt, 1990 erhielt sie ihren früheren Namen zurück."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1889, nazwę nadano jej w r. 1890 (DRK 1889, 1890). Początkowo dochodziła tylko do ul. Librowszczyzny, przedłużenie do ul. Morsztynowskiej powstało w r. 1907 (DRK 1907)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1953 ulicę przemianowano na ul. Bitwy pod Lenino, zaś w r. 1990 przywrócono nazwę poprzednią"
+      },
+      {
+       "id": "M1",
+       "quote": "w 1. 1874- -1880 prezydent Krakowa, wielce zasłużony dla rozwoju miasta"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Mikołaja Zyblikiewicza",
+      "precision": "year",
+      "start": 1889,
+      "end": null,
+      "original_label": "wytyczono w r. 1889",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1889, nazwę nadano jej w r. 1890 (DRK 1889, 1890)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Mikołaja Zyblikiewicza",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "nazwę nadano jej w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w r. 1889, nazwę nadano jej w r. 1890 (DRK 1889, 1890)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Mikołaja Zyblikiewicza",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "w r. 1907",
+      "ev": {
+       "id": "M1",
+       "quote": "przedłużenie do ul. Morsztynowskiej powstało w r. 1907 (DRK 1907)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Bitwy pod Lenino",
+      "precision": "year",
+      "start": 1953,
+      "end": null,
+      "original_label": "W r. 1953",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1953 ulicę przemianowano na ul. Bitwy pod Lenino"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Mikołaja Zyblikiewicza",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 5/ ul. Bitwy pod Lenino na ul. Mikołaja Zyblikiewicza,"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:mikolajska",
+   "decision": "corrected",
+   "reason": "Druga połowa XIV w. to 1351–1400 (nie 1350–1399); w tekście brakowało pierwszego zapisu nazwy z 1358 r. i zastrzeżenia, że nazwa Rzeźnicza znana jest tylko z łaciny; etykieta zapisu z 1358 r. powinna mieć formę źródłową.",
+   "fixed": {
+    "ref": "streets:mikolajska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "kościołem św. Mikołaja, w drugiej połowie XIV w. zaczęto ją nazywać ul. Mikołajską"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do kościoła św. Mikołaja w osadzie za murami miasta, ku której prowadziła ulica. Najstarszy zapis, z 1326 r., podaje nazwę Rzeźnicza, znaną tylko w formie łacińskiej i związaną z położeniem w kwartale zamieszkanym głównie przez rzeźników. W drugiej połowie XIV w. zaczęto ulicę nazywać Mikołajską; pierwszy zapis nowej nazwy pochodzi z 1358 r.",
+      "en": "The name refers to the church of St Nicholas in a settlement outside the city walls, towards which the street led. The earliest record, from 1326, gives the name Rzeźnicza (Butchers’ Street), known only in its Latin form and linked to the street’s location in a quarter inhabited mainly by butchers. In the second half of the 14th century the street began to be called Mikołajska; the first record of the new name dates from 1358.",
+      "de": "Der Name bezieht sich auf die Kirche des heiligen Nikolaus in einer Siedlung vor den Stadtmauern, zu der die Straße führte. Der älteste Beleg von 1326 nennt den Namen Rzeźnicza (Fleischerstraße), der nur in lateinischer Form bekannt ist und mit der Lage in einem überwiegend von Fleischern bewohnten Viertel zusammenhängt. In der zweiten Hälfte des 14. Jahrhunderts begann man, die Straße Mikołajska zu nennen; der erste Beleg des neuen Namens stammt von 1358."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica pojawiła się po raz pierwszy w źródłach w r. 1326 jako ul. Rzeźnicza (nazwa znana nam zresztą tylko w postaci łacińskiej)"
+      },
+      {
+       "id": "M1",
+       "quote": "ulica prowadziła w kierunku znajdującej się już za murami miasta osady z powstałym prawdopodobnie w XII w. kościołem św. Mikołaja, w drugiej połowie XIV w. zaczęto ją nazywać ul. Mikołajską"
+      },
+      {
+       "id": "M1",
+       "quote": "części miasta położonej w bliskości ówczesnej rzeźni miejskiej i zamieszkanej głównie przez rzeźników"
+      },
+      {
+       "id": "M1",
+       "quote": "mówiący o Domus in platea s. Nicolai, pochodzi z r. 1358"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Rzeźnicza",
+      "precision": "year",
+      "start": 1326,
+      "end": null,
+      "original_label": "w r. 1326 jako ul. Rzeźnicza",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica pojawiła się po raz pierwszy w źródłach w r. 1326 jako ul. Rzeźnicza"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mikołajska",
+      "precision": "range",
+      "start": 1351,
+      "end": 1400,
+      "original_label": "w drugiej połowie XIV w.",
+      "ev": {
+       "id": "M1",
+       "quote": "w drugiej połowie XIV w. zaczęto ją nazywać ul. Mikołajską"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "platea s. Nicolai",
+      "precision": "year",
+      "start": 1358,
+      "end": null,
+      "original_label": "pochodzi z r. 1358",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwszy zapis nowej nazv!y (zachowanej, jak widać, do dziś), mówiący o Domus in platea s. Nicolai, pochodzi z r. 1358"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Mikołajska",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "1564 LKról 8",
+      "ev": {
+       "id": "M1",
+       "quote": "Formy polskie pojawiają się w XVI w.: Z ulice Mikołajskiej ... na św. Mikołaja ulice 1564 LKról 8"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:miodowa",
+   "decision": "corrected",
+   "reason": "W 1858 r. zmieniono istniejącą nazwę (name_changed, nie name_assigned); kategoria local_place niezgodna z przypuszczeniem o wytwórcach miodu; brakowało formy Podbrzezie, pochodzenia dawnej nazwy i powstania ulicy.",
+   "fixed": {
+    "ref": "streets:miodowa",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1858 nadano jej obecną nazwę ul. Miodowej o niepewnej motywacji"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Obecną nazwę nadano w 1858 r.; jej motywacja jest niepewna. Mogła mieć związek z osiadłymi na Kazimierzu wytwórcami miodu pitnego. Ulica ukształtowała się w pierwszej połowie XIX w. w miejscu średniowiecznej drogi biegnącej pod murem miejskim i wcześniej nosiła nazwę Podbrzeże, a następnie Podbrzezie, pochodzącą od nazwy przedmieścia. Około 1884 r. przedłużono ją poza ul. Starowiślną do cmentarza żydowskiego.",
+      "en": "The present name was given in 1858; the reason for it is uncertain. It may have been connected with mead makers who had settled in Kazimierz. The street took shape in the first half of the 19th century along a medieval road running below the town wall and was earlier called Podbrzeże, then Podbrzezie, after the name of the suburb. Around 1884 it was extended beyond Starowiślna Street to the Jewish cemetery.",
+      "de": "Der heutige Name wurde 1858 vergeben; seine Motivation ist ungewiss. Er könnte mit den in Kazimierz ansässigen Metherstellern zusammenhängen. Die Straße bildete sich in der ersten Hälfte des 19. Jahrhunderts an der Stelle eines mittelalterlichen Weges entlang der Stadtmauer heraus und hieß zuvor Podbrzeże, dann Podbrzezie, nach dem Namen der Vorstadt. Um 1884 wurde sie über die Straße Starowiślna hinaus bis zum jüdischen Friedhof verlängert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Mogła ona mieć związek z osiadłymi na Kazimierzu wytwórcami miodu pitnego"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1858 nadano jej obecną nazwę ul. Miodowej o niepewnej motywacji"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w miejscu średniowiecznej drogi podmurnej ukształtowała się w pierwszej połowie XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "nosi tam nazwę ul. Podbrzeże, następnie Podbrzezie (pochodzącą od wspomnianej nazwy przedmieścia)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przedłużenie ulicy poza ul. Starowiślną do cmentarza żydowskiego nastąpiło około r. 1884 (DRK 1884)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Honey",
+     "de": "Honig"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Miodowa",
+      "precision": "range",
+      "start": 1801,
+      "end": 1850,
+      "original_label": "ukształtowała się w pierwszej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w miejscu średniowiecznej drogi podmurnej ukształtowała się w pierwszej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podbrzeże",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "P 1836",
+      "ev": {
+       "id": "M1",
+       "quote": "Zaznaczona na P 1836 i P 1844, nosi tam nazwę ul. Podbrzeże"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Miodowa",
+      "precision": "year",
+      "start": 1858,
+      "end": null,
+      "original_label": "W r. 1858",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1858 nadano jej obecną nazwę ul. Miodowej o niepewnej motywacji"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Miodowa",
+      "precision": "circa",
+      "start": 1884,
+      "end": null,
+      "original_label": "około r. 1884",
+      "ev": {
+       "id": "M1",
+       "quote": "Przedłużenie ulicy poza ul. Starowiślną do cmentarza żydowskiego nastąpiło około r. 1884 (DRK 1884)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:miroslawa_dzielskiego",
+   "decision": "corrected",
+   "reason": "Akt mówi o zmianie nazwy z „W. Dzielskiego”; twierdzenie, że była to tylko zmiana zapisu na pełne imię i nazwisko, nie wynika z dowodu (inicjał W. nie pasuje do Mirosława).",
+   "fixed": {
+    "ref": "streets:miroslawa_dzielskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mirosław Dzielski",
+       "birth": 1941,
+       "death": 1989,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski filozof, polityk i działacz opozycyjny",
+        "en": "Polish philosopher, politician and opposition activist",
+        "de": "polnischer Philosoph, Politiker und Oppositioneller"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Mirosław Dzielski (ur. 14 listopada 1941 w Bochni, zm. 15 października 1989 w Bethesda, USA) – polski filozof, polityk i działacz opozycyjny."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. W. Dzielskiego - na ul. Mirosława Dzielskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano imieniem Mirosława Dzielskiego (1941–1989), polskiego filozofa, polityka i działacza opozycyjnego. Obecną nazwę wprowadziła uchwała z 14 czerwca 1991 r.; wcześniej ulica nosiła nazwę W. Dzielskiego.",
+      "en": "The street was named after Mirosław Dzielski (1941–1989), a Polish philosopher, politician and opposition activist. The present name was introduced by a resolution of 14 June 1991; before that the street was called W. Dzielskiego.",
+      "de": "Die Straße wurde nach Mirosław Dzielski (1941–1989) benannt, einem polnischen Philosophen, Politiker und Oppositionellen. Der heutige Name wurde durch einen Beschluss vom 14. Juni 1991 eingeführt; zuvor hieß die Straße W. Dzielskiego."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 25/ ul. W. Dzielskiego - na ul. Mirosława Dzielskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Mirosława Dzielskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 25/ ul. W. Dzielskiego - na ul. Mirosława Dzielskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nie wyjaśnia, do kogo odnosiła się dawna nazwa „W. Dzielskiego”."
+   }
+  },
+  {
+   "ref": "streets:misjonarska",
+   "decision": "corrected",
+   "reason": "Pominięto, że z kościołem wiąże się także powstanie ulicy; brak literal dla nazwy znaczącej.",
+   "fixed": {
+    "ref": "streets:misjonarska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie i nazwa ulicy mają związek z kościołem xx. Misjonarzy, zbudowanym w l. 1892-1893"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Powstanie i nazwa ulicy wiążą się z kościołem księży Misjonarzy, zbudowanym w latach 1892–1893 i konsekrowanym w 1895 r. Po przyłączeniu Nowej Wsi do Krakowa w 1909 r. Rada Miejska oficjalnie zaakceptowała tę nazwę.",
+      "en": "The street’s origin and name are linked to the church of the Missionary priests, built in 1892–1893 and consecrated in 1895. After Nowa Wieś was incorporated into Kraków in 1909, the city council officially accepted the name.",
+      "de": "Entstehung und Name der Straße hängen mit der Kirche der Missionare zusammen, die 1892–1893 erbaut und 1895 geweiht wurde. Nach der Eingemeindung von Nowa Wieś nach Krakau im Jahr 1909 bestätigte der Stadtrat den Namen offiziell."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie i nazwa ulicy mają związek z kościołem xx. Misjonarzy, zbudowanym w l. 1892-1893, konsekrowanym w 1895 r."
+      },
+      {
+       "id": "M1",
+       "quote": "Gdy w r. 1909 Nową Wieś .przyłączono do Krakowa, Rada Miejska oficjalnie zaakceptowała tę nazwę"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Missionaries’",
+     "de": "Missionare"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Misjonarska",
+      "precision": "year",
+      "start": 1909,
+      "end": null,
+      "original_label": "w r. 1909",
+      "ev": {
+       "id": "M1",
+       "quote": "Gdy w r. 1909 Nową Wieś .przyłączono do Krakowa, Rada Miejska oficjalnie zaakceptowała tę nazwę"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:mlaskotow",
+   "decision": "corrected",
+   "reason": "W tekście brakowało powstania ulicy około 1927 r.; brak literal mimo podanego w M znaczenia słowa; EN/DE wprowadzały czas przeszły sugerujący, że kapela już nie towarzyszy lajkonikowi.",
+   "fixed": {
+    "ref": "streets:mlaskotow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna jej nazwa ma związek z tradycyjną kapelą, towarzyszącą zwierzynieckiemu lajkonikowi"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od słowa „mlaskot” (grajek wiejski, muzykant) i ma związek z tradycyjną kapelą towarzyszącą zwierzynieckiemu lajkonikowi. Ulica powstała około 1927 r. i początkowo nazywano ją Prywatną; urzędowo przemianowano ją dopiero w 1959 r.",
+      "en": "The name comes from the word “mlaskot” (a village musician) and is connected with the traditional band that accompanies the Zwierzyniec Lajkonik. The street was created around 1927 and was at first called Prywatna; it was officially renamed only in 1959.",
+      "de": "Der Name leitet sich vom Wort „mlaskot“ (Dorfmusikant) ab und hängt mit der traditionellen Kapelle zusammen, die den Lajkonik von Zwierzyniec begleitet. Die Straße entstand um 1927 und wurde anfangs Prywatna genannt; amtlich umbenannt wurde sie erst 1959."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Obecna jej nazwa ma związek z tradycyjną kapelą, towarzyszącą zwierzynieckiemu lajkonikowi (por. mlaskot 'grajek wiejski, muzykant' SW II, 1004)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała około r. 1927 (DRK 1927: Ulica prywatna wzdłuż ogrodu PP. Norbertanek) i początkowo nazywano ją ul. Prywatną. Przemianowana została urzędowo dopiero w r. 1959"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Village Musicians’",
+     "de": "Dorfmusikanten"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Prywatna",
+      "precision": "circa",
+      "start": 1927,
+      "end": null,
+      "original_label": "około r. 1927",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała około r. 1927 (DRK 1927: Ulica prywatna wzdłuż ogrodu PP. Norbertanek)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mlaskotów",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "w r. 1959",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana została urzędowo dopiero w r. 1959. Obecna jej nazwa ma związek z tradycyjną kapelą, towarzyszącą zwierzynieckiemu lajkonikowi (por. mlaskot"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:modrzewiowa",
+   "decision": "accepted",
+   "reason": "Hasło M dotyczy innej, nieistniejącej już ulicy przy Cmentarzu Rakowickim, więc słusznie je odrzucono; name_only od „modrzew” i tłumaczenia są poprawne."
+  },
+  {
+   "ref": "streets:mogilska",
+   "decision": "corrected",
+   "reason": "„Najprawdopodobniej” to zastrzeżenie, którego nie ma w źródłach; pominięto XIX-wieczną nazwę „droga Mogilska” (1878, 1897), bezpośrednio poprzedzającą urzędowe nadanie.",
+   "fixed": {
+    "ref": "streets:mogilska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu był to trakt z Krakowa przez Mogiłę, Wiślicę, Sandomierz na Ruś"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od Mogiły, przez którą prowadził średniowieczny trakt z Krakowa przez Wiślicę i Sandomierz na Ruś. W XVI w. drogę zapisano jako Gościniec od Mogiły, a w XIX w. jako Trakt Lubelski i drogę Mogilską. Nazwę ulicy Mogilskiej nadano urzędowo w 1912 r.",
+      "en": "The name comes from Mogiła, through which the medieval route from Kraków via Wiślica and Sandomierz to Ruthenia passed. In the 16th century the road was recorded as Gościniec od Mogiły (the high road from Mogiła), and in the 19th century as Trakt Lubelski (the Lublin route) and droga Mogilska (the Mogiła road). The street name Mogilska was officially given in 1912.",
+      "de": "Der Name leitet sich von Mogiła ab, durch das der mittelalterliche Fernweg von Krakau über Wiślica und Sandomierz in die Rus führte. Im 16. Jahrhundert ist die Straße als Gościniec od Mogiły (Landstraße von Mogiła) belegt, im 19. Jahrhundert als Trakt Lubelski (Lubliner Trakt) und droga Mogilska (Mogiłaer Weg). Der Straßenname Mogilska wurde 1912 amtlich vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W średniowieczu był to trakt z Krakowa przez Mogiłę, Wiślicę, Sandomierz na Ruś"
+      },
+      {
+       "id": "M1",
+       "quote": "W XVI w. pojawia się w źródłach jako Gościniec od Mogiły idący (1564 LKról 16), zaś w XIX w. jako Trakt Lubelski (P 1836), droga Mogilska (P 1878, DRK 1897)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę ul. Mogilskiej nadano jej urzędowo w r. 1912 (DRK 1912)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Mogiła",
+     "de": "Mogiła"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Gościniec od Mogiły",
+      "precision": "year",
+      "start": 1564,
+      "end": null,
+      "original_label": "jako Gościniec od Mogiły idący (1564",
+      "ev": {
+       "id": "M1",
+       "quote": "W XVI w. pojawia się w źródłach jako Gościniec od Mogiły idący (1564 LKról 16), zaś w XIX w. jako Trakt Lubelski (P 1836)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Trakt Lubelski",
+      "precision": "year",
+      "start": 1836,
+      "end": null,
+      "original_label": "Trakt Lubelski (P 1836)",
+      "ev": {
+       "id": "M1",
+       "quote": "W XVI w. pojawia się w źródłach jako Gościniec od Mogiły idący (1564 LKról 16), zaś w XIX w. jako Trakt Lubelski (P 1836)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "droga Mogilska",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "droga Mogilska (P 1878",
+      "ev": {
+       "id": "M1",
+       "quote": "W XVI w. pojawia się w źródłach jako Gościniec od Mogiły idący (1564 LKról 16), zaś w XIX w. jako Trakt Lubelski (P 1836), droga Mogilska (P 1878, DRK 1897)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Mogilska",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "urzędowo w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę ul. Mogilskiej nadano jej urzędowo w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:monte_cassino",
+   "decision": "corrected",
+   "reason": "Nazwa upamiętnia bitwę, więc kategoria remote_place jest błędna (military); w tekście brakowało związku z budową mostu Grunwaldzkiego i wyjaśnienia, kim był Skolicki.",
+   "fixed": {
+    "ref": "streets:monte_cassino",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa nazwa jest nazwą typu pamiątkowego, związaną ze słynną bitwą o Monte Cassino"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, związana ze słynną bitwą o Monte Cassino. Ulicę wytyczono w 1973 r. w związku z budową mostu Grunwaldzkiego i nazwano imieniem Zbigniewa Skolickiego (1904–1971), przewodniczącego prezydium Rady Narodowej miasta Krakowa. Obecną nazwę nadano w 1991 r.",
+      "en": "A commemorative name connected with the famous Battle of Monte Cassino. The street was laid out in 1973 in connection with the construction of the Grunwaldzki Bridge and named after Zbigniew Skolicki (1904–1971), chairman of the presidium of the Kraków city National Council. It received its present name in 1991.",
+      "de": "Der Name erinnert an die berühmte Schlacht um Monte Cassino. Die Straße wurde 1973 im Zusammenhang mit dem Bau der Grunwaldzki-Brücke angelegt und nach Zbigniew Skolicki (1904–1971) benannt, dem Vorsitzenden des Präsidiums des Nationalrats der Stadt Krakau. Ihren heutigen Namen erhielt sie 1991."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nowa arteria przelotowa, wytyczona w r. 1973 w zWiązku z budową mostu Grunwaldzkiego i nazwana ul. Z. Skolickiego, przemianowana w r. 1991. Nowa nazwa jest nazwą typu pamiątkowego, związaną ze słynną bitwą o Monte Cassino"
+      },
+      {
+       "id": "M1",
+       "quote": "ZBIGNIEW SKOLICKI (1904-1971), przewodniczący prezydium Rady Narodowej m. Krakowa"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 101/ ul. Z. Skolickiego - na ul. Monte Cassino"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Monte Cassino",
+     "de": "Monte Cassino"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Z. Skolickiego",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "wytyczona w r. 1973",
+      "ev": {
+       "id": "M1",
+       "quote": "Nowa arteria przelotowa, wytyczona w r. 1973 w zWiązku z budową mostu Grunwaldzkiego i nazwana ul. Z. Skolickiego"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Z. Skolickiego",
+      "precision": "year",
+      "start": 1973,
+      "end": null,
+      "original_label": "wytyczona w r. 1973",
+      "ev": {
+       "id": "M1",
+       "quote": "Nowa arteria przelotowa, wytyczona w r. 1973 w zWiązku z budową mostu Grunwaldzkiego i nazwana ul. Z. Skolickiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Monte Cassino",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 101/ ul. Z. Skolickiego - na ul. Monte Cassino"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:montelupich",
+   "decision": "corrected",
+   "reason": "Lata 1888–1890 dotyczą likwidacji fortyfikacji, nie wytyczenia ulicy, więc zdarzenie object_created usunięto; „najprawdopodobniej” dodał autor, „Jej powstanie” odnosiło się błędnie do nazwy, a brakowało Sebastiana Montelupiego.",
+   "fixed": {
+    "ref": "streets:montelupich",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W XVI w. okoliczne posiadłości - łącznie z pałacykiem na Szlaku - należały do rodziny Montelupich"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od rodziny Montelupich, do której w XVI w. należały okoliczne posiadłości wraz z pałacykiem na Szlaku. Sebastian Montelupi (1516–1600), bankier i kupiec pochodzący spod Florencji, przybył do Krakowa około połowy XVI w. Powstanie ulicy wiązało się z likwidacją w latach 1888–1890 pasa fortyfikacji ziemnych; nazwę otrzymała w 1907 r.",
+      "en": "The name comes from the Montelupi family, who in the 16th century owned the surrounding estates, including the small palace on Szlak. Sebastian Montelupi (1516–1600), a banker and merchant from near Florence, came to Kraków around the middle of the 16th century. The creation of the street was linked to the removal of a belt of earthwork fortifications in 1888–1890; it received its name in 1907.",
+      "de": "Der Name geht auf die Familie Montelupi zurück, der im 16. Jahrhundert die umliegenden Güter samt dem kleinen Palais an der Straße Szlak gehörten. Sebastian Montelupi (1516–1600), ein Bankier und Kaufmann aus der Nähe von Florenz, kam um die Mitte des 16. Jahrhunderts nach Krakau. Die Entstehung der Straße hing mit der Beseitigung eines Gürtels von Erdbefestigungen in den Jahren 1888–1890 zusammen; ihren Namen erhielt sie 1907."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W XVI w. okoliczne posiadłości - łącznie z pałacykiem na Szlaku - należały do rodziny Montelupich"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1907 (DRK 1907)"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstanie jej związane było z likwidacją w l. 1888-1890 pasa fortyfikacji ziemnych"
+      },
+      {
+       "id": "M1",
+       "quote": "SEBASTIANMONTELUPI (1516-1600), bankier i kupiec, pochodzący z leżącego koło Florencji"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Montelupich",
+      "precision": "year",
+      "start": 1907,
+      "end": null,
+      "original_label": "w r. 1907",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1907 (DRK 1907)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:morsztynowska",
+   "decision": "accepted",
+   "reason": "Nazwa od jurydyki Morsztynowskiej (indirect), wytyczenie około 1895 r. i nadanie nazwy w 1907 r. zgodne z M; tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:mosieznicza",
+   "decision": "corrected",
+   "reason": "W tekście brakowało powstania ulicy pod koniec lat dwudziestych XX w., a cytat zdarzenia z 1951 r. nie obejmował przejścia do nowej nazwy.",
+   "fixed": {
+    "ref": "streets:mosieznicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna prawdopodobnie nie ma związku z realiami (por. mosiężnik 'ten, co wyrabia przedmioty z mosiądzu' SW II, 1046), jest naśladownictwem nazw typu odzawodowego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona na wzór nazw odzawodowych, od słowa „mosiężnik” (rzemieślnik wyrabiający przedmioty z mosiądzu); prawdopodobnie nie ma związku z miejscowymi realiami. Ulica powstała pod koniec lat dwudziestych XX w. i do 1951 r. nosiła nazwę Piaski Boczna.",
+      "en": "The name is modelled on street names derived from trades and comes from the word “mosiężnik” (a craftsman who makes objects from brass); it probably has no connection with local realities. The street was created in the late twenties of the 20th century and was called Piaski Boczna until 1951.",
+      "de": "Der Name ist nach dem Muster von Berufsstraßennamen vom Wort „mosiężnik“ (Handwerker, der Gegenstände aus Messing herstellt) gebildet; wahrscheinlich hat er keinen Bezug zu den örtlichen Gegebenheiten. Die Straße entstand Ende der zwanziger Jahre des 20. Jahrhunderts und hieß bis 1951 Piaski Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa obecna prawdopodobnie nie ma związku z realiami (por. mosiężnik 'ten, co wyrabia przedmioty z mosiądzu' SW II, 1046), jest naśladownictwem nazw typu odzawodowego"
+      },
+      {
+       "id": "M1",
+       "quote": "Powstała pod koniec lat dwudziestych (DRK 1927: Narożnik nowo otwierającej się ulicy bez nazwy) i do r. 1951 nosiła nazwę ul. Piaski Bocznej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Brassworkers’",
+     "de": "Messingarbeiter"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Piaski Boczna",
+      "precision": "range",
+      "start": 1925,
+      "end": 1929,
+      "original_label": "pod koniec lat dwudziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Powstała pod koniec lat dwudziestych (DRK 1927: Narożnik nowo otwierającej się ulicy bez nazwy)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Mosiężnicza",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "do r. 1951",
+      "ev": {
+       "id": "M1",
+       "quote": "do r. 1951 nosiła nazwę ul. Piaski Bocznej. Nazwa obecna prawdopodobnie nie ma związku z realiami (por. mosiężnik"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:most_marszalka_jozefa_pilsudskiego",
+   "decision": "corrected",
+   "reason": "Rola pomijała najważniejsze urzędy wymienione w cytacie (Naczelnik Państwa, Naczelny Wódz), a eksponowała działalność w PPS; „Chief Commandant” i „Hauptkommandant” to kalki.",
+   "fixed": {
+    "ref": "streets:most_marszalka_jozefa_pilsudskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Józef Piłsudski",
+       "birth": 1867,
+       "death": 1935,
+       "wiki": null,
+       "role": {
+        "pl": "dowódca w Legionach Polskich, Tymczasowy Naczelnik Państwa, Naczelny Wódz, Marszałek Polski",
+        "en": "commander in the Polish Legions, Provisional Chief of State, Commander-in-Chief, Marshal of Poland",
+        "de": "Kommandeur in den Polnischen Legionen, Provisorischer Staatschef, Oberbefehlshaber, Marschall von Polen"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JÓZEF PIŁSUDSKI (1867-1935), początkowo działacz PPS na terenie zaboru rosyjskiego i Galicji. W l. 1910-1914 organizował w Galicji Związki Strzeleckie i był ich Komendantem Głównym"
+        },
+        {
+         "id": "M1",
+         "quote": "16 sierpnia powołano Legiony Polskie, w których Piłsudski został dowódcą I Pułku, później komendantem I Brygady"
+        },
+        {
+         "id": "M1",
+         "quote": "W okresie międzywojennym pełnił urzędy Tymczasowego Naczelnika Państwa, Naczelnego Wodza i od 1920 r. Marszałka Polski"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Józefa Piłsudskiego (1867–1935), dowódcy w Legionach Polskich, Tymczasowego Naczelnika Państwa, Naczelnego Wodza i Marszałka Polski.",
+      "en": "The name refers to Józef Piłsudski (1867–1935), a commander in the Polish Legions, Provisional Chief of State, Commander-in-Chief and Marshal of Poland.",
+      "de": "Der Name bezieht sich auf Józef Piłsudski (1867–1935), Kommandeur in den Polnischen Legionen, Provisorischer Staatschef, Oberbefehlshaber und Marschall von Polen."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy ulicy Józefa Piłsudskiego (Nowy Świat, Piasek), nie mostu; użyto tylko biogramu. W pakiecie brak hasła W o osobie."
+   }
+  },
+  {
+   "ref": "streets:most_powstancow_slaskich",
+   "decision": "accepted",
+   "reason": "Hasło M dotyczy alei, a odsyłacz X placu, więc name_only i collective są właściwe; tłumaczenia poprawne, bez dopisanych faktów o moście."
+  },
+  {
+   "ref": "streets:mostowa",
+   "decision": "corrected",
+   "reason": "Lata 1844–1846 dotyczą budowy mostu, nie wytyczenia ulicy, więc nie mogą być datą object_created; uzupełniono nazwy mostu podane w M.",
+   "fixed": {
+    "ref": "streets:mostowa",
+    "category": "transport_technology",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa wiążą się ze zbudowanym w l. 1844-1846 mostem na Wiśle, łączącym Kazimierz z Podgórzem"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa i powstanie ulicy wiążą się ze zbudowanym w latach 1844–1846 mostem na Wiśle, który łączył Kazimierz z Podgórzem. Aby powiązać nowy most z centrum Kazimierza, poprowadzono do niego ulicę od placu Wolnica. Most nazywano Podgórskim lub Franciszka Józefa; później został rozebrany.",
+      "en": "The street’s name and origin are linked to the bridge over the Vistula built in 1844–1846, which connected Kazimierz with Podgórze. To link the new bridge with the centre of Kazimierz, a street was laid out to it from Wolnica Square. The bridge was known as the Podgórski Bridge or the Franz Joseph Bridge; it was later dismantled.",
+      "de": "Name und Entstehung der Straße hängen mit der 1844–1846 erbauten Weichselbrücke zusammen, die Kazimierz mit Podgórze verband. Um die neue Brücke an das Zentrum von Kazimierz anzubinden, legte man vom Platz Wolnica aus eine Straße zu ihr an. Die Brücke wurde Podgórski-Brücke oder Franz-Joseph-Brücke genannt; später wurde sie abgetragen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Powstanie jej i nazwa wiążą się ze zbudowanym w l. 1844-1846 mostem na Wiśle, łączącym Kazimierz z Podgórzem"
+      },
+      {
+       "id": "M1",
+       "quote": "Aby powiązać nowy most z centrum Kazimierza, przeprowadzono doń od pl. Wolnica nową ulicę"
+      },
+      {
+       "id": "M1",
+       "quote": "Most, nazywany mostem Podgórskim lub mostem Franciszka Józefa, został rozebrany w r. 1936"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bridge",
+     "de": "Brücken"
+    },
+    "events": [],
+    "flags": [],
+    "note": "M nie podaje roku wytyczenia ulicy, a jedynie lata budowy mostu."
+   }
+  }
+ ]
+}

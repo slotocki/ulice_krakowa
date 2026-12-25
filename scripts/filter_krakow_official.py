@@ -4,6 +4,10 @@ Precyzyjne filtrowanie i deduplikacja ulic Krakowa w oparciu o oficjalne granice
 i urzędowy wykaz nazw ulic (2 767 ulic w granicach Krakowa).
 """
 
+# S02: retired mutator. Archived implementation below is deliberately unreachable.
+raise SystemExit("S02: legacy writer disabled; use scripts/build_staging.py with independently accepted packages")
+
+
 import json
 import glob
 import re

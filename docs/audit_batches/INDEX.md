@@ -1,5 +1,10 @@
 # Panel Kontrolny Audytu Ulic, Osiedli i Obiektów Krakowa (30 Zbiorów Audytowych)
 
+> [!WARNING]
+> **Status archiwalny dokumentu (przegląd 2026-10-06 / S00):**
+> Niniejszy panel kontrolny oraz zawarte w nim i w podległych plikach `batch_*.md` oznaczenia „[x] Zweryfikowano”, „100% spójności” oraz „100% zweryfikowanych biogramów” odzwierciedlają stan deklaratywny poprzedniego procesu sprzed rewizji z października 2026 r.
+> Zgodnie z [PLAN_SANITYZACJI_I_MERYTORYKI.md](../../PLAN_SANITYZACJI_I_MERYTORYKI.md) (sekcja 2 i 5) oraz ustaleniami audytu [PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md](../audits/PRZEGLAD_PLANU_SANITYZACJI_2026-10-06.md), dawne deklaracje procentowe i znaczniki `[x]` są materiałem historycznym podlegającym weryfikacji i **nie stanowią dowodu merytorycznego**. Nowy proces wymaga atomowych twierdzeń, sprawdzalnych źródeł z lokalizatorami oraz niezależnych recenzji.
+
 **Kompletna baza danych:** 2 763 ulice + 151 obiektów uzupełniających (osiedla, parki, bulwary, mosty) = 2 914 obiektów toponimicznych miasta Krakowa.
 Wszystkie partie audytowe zostały zorganizowane alfabetycznie i tematycznie z bezpośrednimi odnośnikami do źródeł, datami rocznymi, rolami biograficznymi oraz portretami CDN.
 

@@ -1,0 +1,93 @@
+{
+ "batch": "N018",
+ "items": [
+  {
+   "ref": "streets:juliana_konstantego_ordona",
+   "reason": "Dopisane hasło M1 wprost podaje patrona oraz rok wytyczenia i nazwania ulicy (1965); podstawa podniesiona do document, dodano zdarzenia.",
+   "fixed": {
+    "ref": "streets:juliana_konstantego_ordona",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Konstanty Julian Ordon",
+       "birth": 1810,
+       "death": 1887,
+       "wiki": "W1",
+       "role": {
+        "pl": "oficer Wojska Polskiego, powstaniec listopadowy",
+        "en": "officer of the Polish Army, November Uprising insurgent",
+        "de": "Offizier der polnischen Armee, Teilnehmer des Novemberaufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Konstanty Julian Ordon (ur. 15 października 1810 w Warszawie, zm. 4 maja 1887 we Florencji) – oficer Wojska Polskiego, powstaniec listopadowy, kawaler Orderu Virtuti Militari."
+        },
+        {
+         "id": "M1",
+         "quote": "JULIUSZ KONSTANTYORDON (1810-1887), oficer Wojska Polskiego, uczestnik walk powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966). JULIUSZ KONSTANTYORDON (1810-1887), oficer Wojska Polskiego, uczestnik walk powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono i nazwano w 1965 r. Nazwa upamiętnia Juliana Konstantego Ordona (1810–1887), oficera Wojska Polskiego i uczestnika powstania listopadowego, później w służbie piemonckiej, tureckiej i włoskiej. Zasłynął obroną i wysadzeniem w powietrze reduty na Woli w 1831 r., opisanymi przez Adama Mickiewicza w „Reducie Ordona”. Wbrew rozpowszechnionej legendzie wówczas nie zginął.",
+      "en": "The street was laid out and named in 1965. The name commemorates Julian Konstanty Ordon (1810–1887), an officer of the Polish Army who fought in the November Uprising and was later in Piedmontese, Turkish and Italian service. He became famous for defending and blowing up a redoubt in Wola in 1831, as described by Adam Mickiewicz in “Reduta Ordona” (Ordon’s Redoubt). Contrary to a widespread legend, he did not die on that occasion.",
+      "de": "Die Straße wurde 1965 angelegt und benannt. Der Name erinnert an Julian Konstanty Ordon (1810–1887), einen Offizier der polnischen Armee und Teilnehmer des Novemberaufstands, der später in piemontesischen, türkischen und italienischen Diensten stand. Berühmt wurde er durch die Verteidigung und Sprengung einer Schanze in Wola im Jahr 1831, die Adam Mickiewicz in „Reduta Ordona“ (Ordons Schanze) schilderte. Entgegen einer verbreiteten Legende kam er dabei nicht ums Leben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwisko jego stało się sławne dzięki obronie i wysadzeniu w powietrze reduty na Woli w r. 1831 (\"Reduta Ordona\" A. Mickiewicza). Wbrew rozpowszechnionej legendzie nie poniósł on wówczas śmierci."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Ordona",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Ordona",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono i nadano jej nazwę w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "M1 podaje imiona „Juliusz Konstanty”, W1 „Konstanty Julian”; daty życia i biogram są zgodne, więc to ta sama osoba. W tekście kolejność imion jak w nazwie ulicy."
+   }
+  }
+ ]
+}

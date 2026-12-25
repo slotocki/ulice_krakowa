@@ -1,0 +1,366 @@
+{
+ "batch": "D009",
+ "items": [
+  {
+   "ref": "streets:bronislawa_czecha",
+   "decision": "accepted",
+   "reason": "Akt z 1996 r. dotyczy tej ulicy (Dzielnica VII), a daty życia i rola patrona są w cytacie W1."
+  },
+  {
+   "ref": "streets:bronislawa_malinowskiego",
+   "decision": "accepted",
+   "reason": "Akt z 1991 r. potwierdza zmianę nazwy, a wybór antropologa spośród homonimów jest oznaczony flagą homonym_risk."
+  },
+  {
+   "ref": "streets:bronislawa_pierackiego",
+   "decision": "corrected",
+   "reason": "W EN i DE zostawiono biernik „ul. Radłową” zamiast nazwy „ul. Radłowa”; odsyłacz do ul. Studenckiej dotyczy innej ulicy, więc właściwa jest flaga monograph_other_object.",
+   "fixed": {
+    "ref": "streets:bronislawa_pierackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bronisław Pieracki",
+       "birth": 1895,
+       "death": 1934,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski polityk i legionista",
+        "en": "Polish politician and legionnaire",
+        "de": "polnischer Politiker und Legionär"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bronisław Wilhelm Pieracki (ur. 28 maja 1895 w Gorlicach, zm. 15 czerwca 1934 w Warszawie) – polski polityk, legionista, pułkownik dyplomowany piechoty Wojska Polskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 5/ ul. Radłową - na ul. Bronisława Pierackiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r. przy przywracaniu historycznych nazw: dotychczasową ul. Radłową zmieniono na ul. Bronisława Pierackiego. Patronem jest Bronisław Pieracki (1895–1934), polski polityk i legionista.",
+      "en": "The name was assigned by a resolution of the City Council of 14 June 1991, as part of restoring historical names: the former ul. Radłowa was changed to ul. Bronisława Pierackiego. The patron is Bronisław Pieracki (1895–1934), a Polish politician and legionnaire.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats vom 14. Juni 1991 im Zuge der Wiederherstellung historischer Namen vergeben: Die bisherige ul. Radłowa wurde in ul. Bronisława Pierackiego umbenannt. Patron ist Bronisław Pieracki (1895–1934), ein polnischer Politiker und Legionär."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 5/ ul. Radłową - na ul. Bronisława Pierackiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bronisława Pierackiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 5/ ul. Radłową - na ul. Bronisława Pierackiego"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Odsyłacz monografii „Pierackiego Bronisława, ulica” → „Studencka” dotyczy dawnej nazwy ul. Studenckiej, czyli innego obiektu; nie został użyty."
+   }
+  },
+  {
+   "ref": "streets:bronislawa_piatkiewicza",
+   "decision": "accepted",
+   "reason": "Akt i uzasadnienie z 2024 r. wskazują tę ulicę i patrona, a daty 1878–1966 zgadzają się w J1 i W1."
+  },
+  {
+   "ref": "streets:brunona_schulza",
+   "decision": "accepted",
+   "reason": "Akt z 1991 r. potwierdza zmianę nazwy, a biogram pisarza jest zgodny z W1; ryzyko homonimu oznaczono."
+  },
+  {
+   "ref": "streets:brusnicka",
+   "decision": "accepted",
+   "reason": "Związek z miejscowością Bruśnik podano z zastrzeżeniem „prawdopodobnie”, a akt z 1996 r. dotyczy tej ulicy."
+  },
+  {
+   "ref": "streets:brzask",
+   "decision": "accepted",
+   "reason": "Znaczenie słowa odczytano poprawnie, a akt z 1997 r. dotyczy ulicy w Dzielnicy VIII."
+  },
+  {
+   "ref": "streets:brzozowa",
+   "decision": "corrected",
+   "reason": "W tekście brakowało ogniwa wyjaśniającego nazwę (Pobrzeże przekształcone w Podbrzezie przez skojarzenie z zagajnikiem brzozowym) i wytyczenia ulicy, a DE „hieß 1885” nie oddawało nadania nazwy.",
+   "fixed": {
+    "ref": "streets:brzozowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę utworzono prawdopodobnie przez analogię do sąsiedniej ul. Podbrzezie, będącej pamiątką po Pobrzeżu, średniowiecznym przedmieściu Kazimierza. Nazwę Pobrzeże przekształcono później w Podbrzezie, prawdopodobnie wskutek fałszywego skojarzenia z zagajnikiem brzozowym. Ulicę wytyczono w latach osiemdziesiątych XIX w. Jej najwcześniejszy odcinek, między ul. Podbrzezie a Dietla, nazwano w 1885 r. ul. Boczną, a obecną nazwę całej ulicy nadano w 1890 r.",
+      "en": "The name was probably formed by analogy with the neighbouring ul. Podbrzezie, a reminder of Pobrzeże, a medieval suburb of Kazimierz. The name Pobrzeże was later altered to Podbrzezie, probably through a mistaken association with a birch grove. The street was laid out in the eighties of the 19th century. Its earliest section, between ul. Podbrzezie and ul. Dietla, was named ul. Boczna in 1885, and the present name was given to the whole street in 1890.",
+      "de": "Der Name wurde wahrscheinlich in Analogie zur benachbarten ul. Podbrzezie gebildet, die an Pobrzeże erinnert, eine mittelalterliche Vorstadt von Kazimierz. Der Name Pobrzeże wurde später zu Podbrzezie umgeformt, wahrscheinlich aufgrund einer falschen Assoziation mit einem Birkenhain. Die Straße wurde in den achtziger Jahren des 19. Jahrhunderts angelegt. Ihr frühester Abschnitt zwischen der ul. Podbrzezie und der ul. Dietla erhielt 1885 den Namen ul. Boczna; der heutige Name wurde 1890 der gesamten Straße gegeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Utworzona ona została prawdopodobnie przez analogię do nazwy sąsiedniej ul. Podbrzezie, będącej pamiątką po Pobrzeżu, średniowiecznym przedmieściu Kazimierza, położonym nad Starą Wisłą."
+      },
+      {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano już całej ulicy w r. 1890 (DRK 1890)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta została później przekształcona w Podbrzezie, prawdopodobnie wskutek fałszywego skojarzenia z położeniem w okolicy jakiegoś zagajnika brzozowego."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach osiemdziesiątych XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Najwcześniejszy jej odcinek, pomiędzy ul. Podbrzezie a Dietla, nazwano w r. 1885 (w związku z ówczesnym ubocznym położeniem) ul. Boczną (DRR 1885)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Birch",
+     "de": "Birken"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Brzozowa",
+      "precision": "range",
+      "start": 1880,
+      "end": 1889,
+      "original_label": "w latach osiemdziesiątych XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w latach osiemdziesiątych XIX w., choć droga w tym miejscu, wyprowadzająca na brzeg Starej Wisły, jest widoczna już na P 1836."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Brzozowa",
+      "precision": "year",
+      "start": 1890,
+      "end": null,
+      "original_label": "Obecną nazwę nadano już całej ulicy w r. 1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecną nazwę nadano już całej ulicy w r. 1890 (DRK 1890)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Skojarzenie z zagajnikiem brzozowym dotyczy nazwy Podbrzezie, nie samej ul. Brzozowej. Nazwa Boczna z 1885 r. dotyczyła tylko odcinka, dlatego jest w tekście, a nie w zdarzeniach."
+   }
+  },
+  {
+   "ref": "streets:brazownicza",
+   "decision": "corrected",
+   "reason": "DE „Handwerklicher Name” i „Beruf des brązownik” są błędne językowo; poprawiono na naturalną niemczyznę bez zmiany treści.",
+   "fixed": {
+    "ref": "streets:brazownicza",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa rzemieślnicza utworzona od zawodu „brązownik” (rzemieślnik odlewający wyroby z brązu).",
+      "en": "A craft name derived from the trade of “brązownik” (a craftsman who casts objects from bronze).",
+      "de": "Handwerksname, abgeleitet von der polnischen Berufsbezeichnung „brązownik“ (Handwerker, der Gegenstände aus Bronze gießt)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Bronze-founders",
+     "de": "Bronzegießer"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Brązownicza",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "z dnia 1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 17/ ul. Brązownicza"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:budziszynska",
+   "decision": "corrected",
+   "reason": "W EN/DE i literal użyto polskiej formy „Budziszyn” zamiast właściwej nazwy miasta Bautzen, niezrozumiałej w tej postaci dla obcojęzycznego czytelnika.",
+   "fixed": {
+    "ref": "streets:budziszynska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od miasta Budziszyn (niem. Bautzen) w Niemczech.",
+      "en": "The name is derived from the town of Bautzen (Polish: Budziszyn) in Germany.",
+      "de": "Der Name ist von der Stadt Bautzen (polnisch: Budziszyn) in Deutschland abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Bautzen",
+     "de": "Bautzen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Budziszyńska",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 16/ ul. Budziszyńska"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:bukietowa",
+   "decision": "accepted",
+   "reason": "Znaczenie słowa odczytano poprawnie, a akt z 1996 r. dotyczy ulicy w Dzielnicy IV."
+  },
+  {
+   "ref": "streets:bukowa",
+   "decision": "corrected",
+   "reason": "Dopisek o gatunku „buk zwyczajny” (EN „common beech”) nie wynika z nazwy ani z dowodów i nie zgadza się z wersją DE; usunięto go.",
+   "fixed": {
+    "ref": "streets:bukowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy drzewa „buk”.",
+      "en": "The name is derived from the Polish tree name “buk” (beech).",
+      "de": "Der Name ist vom polnischen Baumnamen „buk“ (Buche) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Beech",
+     "de": "Buchen"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bukowa",
+      "precision": "day",
+      "start": "2004-06-30",
+      "end": null,
+      "original_label": "z dnia 2004-06-30",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LII/502/04 z dnia 2004-06-30, § 1: 1. Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Bukowa"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:bukszpanowa",
+   "decision": "accepted",
+   "reason": "Znaczenie słowa odczytano poprawnie, a akt z 1997 r. dotyczy ulicy w Dzielnicy XVII."
+  },
+  {
+   "ref": "streets:burgundzka",
+   "decision": "accepted",
+   "reason": "Pochodzenie od Burgundii jest jednoznaczne i zgodne z W1, a akt z 1997 r. dotyczy ulicy w Dzielnicy VIII."
+  },
+  {
+   "ref": "streets:butrymow",
+   "decision": "corrected",
+   "reason": "Akt z 1997 r. błędnie odrzucono jako dotyczący innego obiektu: na mapie projektu ul. Butrymów odchodzi od ul. Kamienieckiej obok ul. Michała Korpala, tak jak w akcie, a różni się tylko numer dzielnicy.",
+   "fixed": {
+    "ref": "streets:butrymow",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Butrymów",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "z dnia 1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Butrymów"
+      }
+     }
+    ],
+    "flags": [
+     "act_district_mismatch"
+    ],
+    "note": "Akt podaje Dzielnicę VIII, a GIS X Swoszowice, ale opis przebiegu (przecznica z ul. Kamienieckiej przy ul. Michała Korpala) zgadza się z geometrią ulicy. Akt nie podaje motywu nazwy; dowody nie potwierdzają związku z „Potopem”."
+   }
+  }
+ ]
+}

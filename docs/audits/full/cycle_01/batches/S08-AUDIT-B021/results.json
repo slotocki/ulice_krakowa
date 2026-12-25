@@ -1,0 +1,720 @@
+{
+ "batch": "S08-AUDIT-B021",
+ "objects": [
+  {
+   "ref": "streets:kazimierza_kordylewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: daty 1903–1981, pyłowe księżyce, praca na UJ i granica 1985 (część ul. Przy Rondzie) zgodne; 1985 pokazano jako zmianę geometrii, a datę nadania słusznie jako nieustaloną."
+  },
+  {
+   "ref": "streets:kazimierza_kostaneckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1863–1940, lekarz, anatom, cytolog zgodne w trzech językach; brak dokumentu i zdarzeń, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:kazimierza_morawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: filolog 1852–1925, rektor UJ, prezes PAU, projekt 1911, wytyczenie w międzywojniu, nazwa 1926 zgodne; nie użyto W1 o ekonomiście ani roku druku DRK 1927."
+  },
+  {
+   "ref": "streets:kazimierza_moszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia czterech Kazimierzów Moszyńskich, brak dokumentu wskazującego jednego; panel uczciwie podaje, że osoby nie ustalono."
+  },
+  {
+   "ref": "streets:kazimierza_odnowiciela",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (pkt 53, Kowalczyka na Kazimierza Odnowiciela, 1991) i nagłówek zgodne; daty życia w karcie patrona porównano z W1 i mają błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1016 – ok. 1058”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca 1016”, „marca 1058”).",
+     "evidence": "W1: „ur. 25 lipca 1016, zm. 19 marca 1058 w Poznaniu”",
+     "fix": "Karta patrona: „1016 – 1058” we wszystkich językach (birth_circa i death_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kazimierza_pochwalskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1855–1940, malarz znany głównie jako portrecista zgodne; brak dokumentu, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:kazimierza_pulaskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: dawna nazwa Mała, przedłużenie 1910, obecna nazwa 1912, konfederaci barscy na Dębnikach zgodne; sporny rok urodzenia (M 1746, W 1745) pominięto, śmierć 1779 zgodna."
+  },
+  {
+   "ref": "streets:kazimierza_puzaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 pkt 111 (Traktorzystów na Kazimierza Pużaka, 14.06.1991) i W1 (1883–1950, działacz socjalistyczny, poseł II RP) zgodne z panelem i tłumaczeniami."
+  },
+  {
+   "ref": "streets:kazimierza_siemienowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: akt z 2001 r. zmienia brzmienie pkt 20 uchwały z 13.03.1975, co panel opisuje bez zmyślania daty nadania; W1 „ur. ok. 1600, zm. po 1651” oddane z zastrzeżeniami."
+  },
+  {
+   "ref": "streets:kazimierza_sprawiedliwego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1138–5.05.1194, książę wiślicki i sandomierski, od 1177 zwierzchni zgodne; niepewny jest tylko dzień urodzenia, nie rok."
+  },
+  {
+   "ref": "streets:kazimierza_waltera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1: nadanie 10.10.2012, przecznica Żyznej w VIII, zgodne; W1 o AZS słusznie odrzucone, brak biogramu podany wprost."
+  },
+  {
+   "ref": "streets:kazimierza_wielkiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: szlak do Łobzowa, Trakt Pruski w 1. poł. XIX w., odcinki Nowowiejska i Kazimierza Wielkiego, rozszerzenie nazwy na całość w 1912 zgodne; daty fortyfikacji nie trafiły do dziejów nazwy."
+  },
+  {
+   "ref": "streets:kazimierza_wierzynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 pkt 64 (Kazimierza Lagomskiego na Kazimierza Wierzyńskiego, 1991) oraz W1 (1894–1969, poeta, prozaik, eseista) zgodne w trzech językach."
+  },
+  {
+   "ref": "streets:kazimierza_wyki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: historyk i krytyk literatury zgodny w opisie i tłumaczeniach, ale rok urodzenia w karcie patrona ma błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1910 – 1975”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1910”).",
+     "evidence": "W1: „ur. 19 marca 1910 w Krzeszowicach, zm. 19 stycznia 1975 w Krakowie”",
+     "fix": "Karta patrona: „1910 – 1975” we wszystkich językach (birth_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kazimierza_wyzgi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak jakichkolwiek dowodów; panel ogranicza się do imienia i nazwiska z nazwy (Wyżga) i podaje brak biogramu."
+  },
+  {
+   "ref": "streets:ketlinga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 (nadanie 19.11.1997, przecznica Kamienieckiej) i W1 (bohater Trylogii) zgodne z treścią; inny numer dzielnicy w akcie nie jest błędem, sprzeczna z aktem jest etykieta stanu wiedzy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stanu wiedzy brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel cytuje uchwałę nr XCVII/914/97 z dopiskiem „nadaje nazwę” i podaje „Nazwa z 1997 r.”. Bez dokumentu jest tylko motyw nazwy, nie samo jej nadanie. Uwaga: w bieżącym js/i18n.js (zapis późniejszy niż pakiet) etykieta jest już zmieniona na „Odczytane z samej nazwy”; ustalenie dotyczy treści pakietu.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Ketlinga”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:kiejstuta_zemaitisa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 porównano z nagłówkiem: akt z 1994 r. koryguje tylko pisownię nazwy ogłoszonej już w 1977 r.; W1 zgodne co do roli i lat, lecz karta patrona ma błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P1",
+     "aspect": "events",
+     "problem": "Nagłówek panelu podaje „Nazwa z 1994 r.” (w EN “Named in 1994”), a akt z 1994 r. nie nadał nazwy, tylko poprawił jej pisownię; sam panel niżej pokazuje poświadczenie z 1977 r. i pisze „Pisownię nazwy poprawiono w 1994 r.”. Ta sama relacja daje przy źródle mylący dopisek „zmienia nazwę”.",
+     "evidence": "B1: „Wprowadza się następujące zmiany w pisowni nazw ulic: 26. „ul. Kiejstuta Żemajtisa” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Kiejstuta Żemaitisa””",
+     "fix": "Nagłówek (year = null, użyć earliest_attestation_year = 1977): PL „Nazwa poświadczona w 1977 r.”, EN “Name attested in 1977”, DE „Name 1977 belegt“. Dopisek przy uchwale: PL „poprawia pisownię nazwy”, EN “corrects the spelling of the name”, DE „berichtigt die Schreibweise des Namens“."
+    },
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1906 – 1973”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1906”).",
+     "evidence": "W1: „ur. 18 marca 1906 w Piotrkowie Trybunalskim, zm. 23 września 1973 w Warszawie”",
+     "fix": "Karta patrona: „1906 – 1973” we wszystkich językach (birth_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kielecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga do szańca FS 14 (1849–1855), ulica przy budowie Osiedla Oficerskiego w latach 20., nazwa 1928 od Kielc, nie kierunkowa: wszystko zgodne."
+  },
+  {
+   "ref": "streets:kieszonkowy_przy_ul_jahody",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; opis jest wyłącznie odczytaniem słów „kieszonkowy” i „przy ul. Jahody”, bez dopisanych faktów, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:kijanki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano oba słownikowe znaczenia „kijanki” (larwa żaby, łopatka do prania) i jawnie nie rozstrzygnięto; EN i DE oddają oba."
+  },
+  {
+   "ref": "streets:kijowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie pod koniec lat 50., al. Inwalidów, przemianowanie 1980, „prawdopodobnie” kontakty z Kijowem zgodne; 1961 (W 1961) pokazano tylko jako poświadczenie."
+  },
+  {
+   "ref": "streets:klasztorna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Tekst jest samym odczytaniem przymiotnika, a informacji z W1/W2 o cystersach słusznie nie podano jako motywu; zdanie o patronie nie ma jednak oparcia w pakiecie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Panel dodaje „Nazwa odnosi się do patrona tylko pośrednio, np. przez kościół lub inny obiekt”, choć opis wyprowadza nazwę wyłącznie od przymiotnika „klasztorna” i nie ma żadnego patrona, nawet pośredniego.",
+     "evidence": "W1/W2 mówią tylko o klasztorze cystersów przy ulicy, nie o patronie nazwy; nota recenzenta: „Nazwa od klasztoru, bez osoby”.",
+     "fix": "Usunąć to zdanie w tym panelu (patronage.kind = none zamiast indirect) w PL, EN i DE; tekst etymologii bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:klemensa_bakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: 1860–1938, autor „Dziejów Krakowa”, przewodniczący TMHiZK, wytyczenie i nazwa w 1965 zgodne; roku druku W 1966 nie użyto jako daty."
+  },
+  {
+   "ref": "streets:klemensa_janickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: opis zachowuje „zm. prawdopodobnie 1543”, a karta patrona podaje ten rok jako pewny.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1516 – 1543” bez zastrzeżenia, choć rok śmierci jest tylko prawdopodobny (rekord ma flagę circa_life_dates, a opis niżej mówi „zm. prawdopodobnie 1543”). Wzorzec w release_projection.py nie rozpoznaje zwrotu „prawdopodobnie w 1543” z przyimkiem.",
+     "evidence": "W1: „ur. 17 listopada 1516 w Januszkowie, zm. prawdopodobnie w 1543 w Krakowie”",
+     "fix": "Karta patrona: PL „1516 – prawdopodobnie 1543”, EN “1516 – probably 1543”, DE „1516 – vermutlich 1543“ (co najmniej death_circa = true)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:klemensa_junoszy_szaniawskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: pseudonim i nazwisko, powieściopisarz, nowelista, felietonista zgodne; rok śmierci w karcie patrona ma błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1849 – ok. 1898”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1898”).",
+     "evidence": "W1: „ur. 23 listopada 1849 w Lublinie, zm. 21 marca 1898 w Otwocku”",
+     "fix": "Karta patrona: „1849 – 1898” we wszystkich językach (death_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:klemensa_z_ruszczy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: zm. 1256, rycerz z rodu Świebodziców, wojewoda krakowski zgodne; nie dopisano roku urodzenia."
+  },
+  {
+   "ref": "streets:klementyny_hoffmanowej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1798–1845, pisarka, pedagożka, działaczka zgodne; brak dokumentu, patronka oznaczona jako prawdopodobna."
+  },
+  {
+   "ref": "streets:kleparski",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza, że to rynek dawnego miasta Kleparza; daty lokacji 1366 nie podano jako daty nazwy."
+  },
+  {
+   "ref": "streets:klimka_bachledy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 pkt 24 (Dymitrowa na Klimka Bachledy, 1991) i W1 (zm. 1910, przewodnik i ratownik) zgodne; niepewny rok urodzenia (1849 lub 1851) pominięto."
+  },
+  {
+   "ref": "streets:kliniec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; podano słownikowe znaczenie „kliniec” (drobny tłuczeń drogowy), literal „Crushed stone”/„Schotter” zgodny."
+  },
+  {
+   "ref": "streets:klinowskie",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (nadanie 27.08.2026, Zawiła i Borkowska) i J1 (osiedle Kliny, wzmianka 1848, funkcja wskazania kierunku) zgodne; 1848 nie pokazano jako daty ronda."
+  },
+  {
+   "ref": "streets:klonowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "fail"
+   },
+   "note": "M1 opisuje inną Klonową (Dębniki, nieistniejącą od 1977) i słusznie jej nie użyto; odczytanie z drzewa poprawne, usterka jest w tekście DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "DE: „Der Name ist ein Adjektiv zu Klon (Ahorn)” zapisuje polskie słowo wielką literą i bez cudzysłowu, przez co czyta się je jako niemieckie „Klon” (klon genetyczny); inne opisy tej partii cytują polskie słowa małą literą w cudzysłowie.",
+     "evidence": "PL panelu: „Nazwa utworzona od przymiotnika „klonowa”, pochodzącego od rzeczownika klon (nazwa drzewa).”",
+     "fix": "PL: Nazwa utworzona od przymiotnika „klonowa”, pochodzącego od rzeczownika „klon” (nazwa drzewa). EN: The name derives from the adjective “klonowa”, formed from the noun “klon” (maple), the name of a tree. DE: Der Name leitet sich vom Adjektiv „klonowa“ ab, gebildet vom Substantiv „klon“ (Ahorn), dem Namen eines Baumes."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kluczborska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: początek lat 50., Rusznikarska Boczna, nazwa ok. 1952 od Kluczborka, nie kierunkowa zgodne w tekście i dziejach; nagłówek panelu temu przeczy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek mówi „Data nadania nieustalona”, a ten sam panel podaje „ok. 1952 · Nadanie nazwy” i „Obecną nazwę otrzymała około 1952 r.”; projekcja pomija daty przybliżone.",
+     "evidence": "M1: „Obecną nazwę (pochodzącą od nazwy miejscowej Kluczbork) otrzymała około r. 1952 (W 1956).”",
+     "fix": "Nagłówek: PL „Nazwa z ok. 1952 r.”, EN “Named c. 1952”, DE „Name von etwa 1952“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kmicica",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: fikcyjny główny bohater „Potopu” Sienkiewicza zgodny; pokazany jako postać fikcyjna, bez dopisanego motywu ani daty."
+  },
+  {
+   "ref": "streets:kmieca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: od „kmieć/kmiecy”, bezimienna droga nazwana w 1912, „prawdopodobnie” podmiejski charakter: zastrzeżenie zachowane w PL, EN i DE."
+  },
+  {
+   "ref": "streets:kminkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie „kminek” (roślina przyprawowa), odpowiedniki caraway i Kümmel poprawne."
+  },
+  {
+   "ref": "streets:kobierzynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga do Kobierzyna i Skawiny w średniowieczu, wieś znana od XIV w., oficjalna nazwa 1912 zgodne; wieku XIV nie przypisano ulicy."
+  },
+  {
+   "ref": "streets:kocmyrzowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1 potwierdza wieś Kocmyrzów w powiecie krakowskim; dat kolei 1899 i 1949 słusznie nie użyto dla ulicy."
+  },
+  {
+   "ref": "streets:kocmyrzowskie_ksiedza_jozefa_gorzelanego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (2006, nowe brzmienie punktu uchwały z 1996, skrzyżowanie Bieńczyckiej, Kocmyrzowskiej i Andersa) zgodne, brak daty nadania uczciwy; rok urodzenia w karcie patrona ma błędne „ok.”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1916 – 2005”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1916”).",
+     "evidence": "W1: „ur. 9 marca 1916 w Krakowie, zm. 7 listopada 2005 tamże”",
+     "fix": "Karta patrona: „1916 – 2005” we wszystkich językach (birth_circa = false)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kogucia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie od „kogut”, odpowiedniki Rooster i Hahn poprawne."
+  },
+  {
+   "ref": "streets:kokosowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie „kokosowa” od „kokos” poprawne, nie dopisano zespołu nazw owocowych."
+  },
+  {
+   "ref": "streets:kokotowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1: zmiana „Kotowska” (Dz. Urz. 1977) na „Kokotowska” w 1994 daje inne brzmienie, więc rok 1994 dla obecnej nazwy jest do obrony; W1 potwierdza wieś Kokotów, sprzeczna z aktem jest etykieta stanu wiedzy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Etykieta stanu wiedzy brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel cytuje uchwałę nr CXII/744/94 z dopiskiem „zmienia nazwę” i podaje „Nazwa z 1994 r.”. Bez dokumentu jest tylko motyw nazwy, nie samo jej nadanie. Uwaga: w bieżącym js/i18n.js (zapis późniejszy niż pakiet) etykieta jest już zmieniona na „Odczytane z samej nazwy”; ustalenie dotyczy treści pakietu.",
+     "evidence": "B1: „ul. Kotowska” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Kokotowska”",
+     "fix": "PL: „Odczytane z samej nazwy” + „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.” EN: “Read from the name alone” + “The explanation follows from the wording of the name alone. We found no source that states why the name was given.” DE: „Nur aus dem Namen erschlossen“ + „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:kolejarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odczytanie jako grupa zawodowa, upamiętnienie zbiorowe; W1 o kolei w Krakowie słusznie nie użyto jako źródła nazwy."
+  },
+  {
+   "ref": "streets:kolejowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 odsyła do dawnych Kolejowych (dziś Ruchliwa, Westerplatte), innych niż ulica w XII, i słusznie go nie użyto; odczytanie przymiotnika poprawne."
+  },
+  {
+   "ref": "streets:koletek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: klasztor Bernardynek św. Kolety ok. 1593, bezimienna przecznica, nazwa Kopernika od ks. Dubieckiego, zmiana urzędowa 1858 zgodne; brak roku nazwy Kopernika nie został uzupełniony domysłem."
+  },
+  {
+   "ref": "streets:kolista",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; samo odczytanie „kolisty”, bez twierdzenia o przebiegu ulicy, Circular i Kreisförmig poprawne."
+  },
+  {
+   "ref": "streets:kolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 wymienia ulicę tylko jako adres toru kajakowego; podano dwa odczytania przymiotnika „kolny” i jawnie nie rozstrzygnięto, EN i DE zgodne."
+  },
+  {
+   "ref": "streets:kolonijna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczytanie od „kolonia” jako osiedla, bez dopisywania osiedla pracowniczego; EN i DE objaśniają właściwy sens słowa."
+  },
+  {
+   "ref": "streets:komandora_bohdana_wronskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (nadanie 7.07.1999, łącznik Laskowej i Ogórkowej w XII) i W1 (1908–1985, komandor, dyrektor Instytutu) zgodne; stopień oddany jako captain i Kapitän zur See."
+  },
+  {
+   "ref": "streets:komandosow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa pamiątkowa, formacja z II wojny w Wielkiej Brytanii, polskie oddziały 1942, wytyczenie i nazwa pod koniec lat 50. zgodne w tekście i dziejach; nagłówek panelu temu przeczy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Nagłówek mówi „Data nadania nieustalona”, a ten sam panel podaje „1955–1959 · Nadanie nazwy” i „otrzymała nazwę pod koniec lat pięćdziesiątych XX w.”; projekcja pomija daty zakresowe.",
+     "evidence": "M1: „Ulica wytyczona została i otrzymała nazwę pod koniec lat pięćdziesiątych (W 1961).”",
+     "fix": "Nagłówek: PL „Nazwa z końca lat 50. XX w.”, EN “Named in the late 1950s”, DE „Name aus den späten 1950er Jahren“."
+    }
+   ]
+  }
+ ]
+}

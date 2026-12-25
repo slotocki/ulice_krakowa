@@ -1,0 +1,392 @@
+{
+ "batch": "L005",
+ "items": [
+  {
+   "ref": "landmarks:os_bohaterow_wrzesnia",
+   "decision": "corrected",
+   "reason": "Tekst mówił tylko o „walkach obronnych we wrześniu”, nie wyjaśniając, że chodzi o kampanię wrześniową, na którą nazwa jednoznacznie wskazuje.",
+   "fixed": {
+    "ref": "landmarks:os_bohaterow_wrzesnia",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do uczestników kampanii wrześniowej, czyli obrony Polski na początku II wojny światowej.",
+      "en": "The name refers to those who fought in the September Campaign, the defence of Poland at the start of the Second World War.",
+      "de": "Der Name bezieht sich auf die Teilnehmer des Septemberfeldzugs, also der Verteidigung Polens zu Beginn des Zweiten Weltkriegs."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Heroes of September",
+     "de": "Helden des Septembers"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_kombatantow",
+   "decision": "corrected",
+   "reason": "Fałszywy przyjaciel w EN/DE: „combatants”/„Kombattanten” to walczący, a polskie „kombatanci” znaczy weterani; poprawiono literal i tłumaczenia.",
+   "fixed": {
+    "ref": "landmarks:os_kombatantow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do kombatantów, czyli weteranów walk zbrojnych.",
+      "en": "The name refers to “kombatanci”, that is, veterans of armed struggle.",
+      "de": "Der Name bezieht sich auf „kombatanci“, also auf Veteranen bewaffneter Kämpfe."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Veterans",
+     "de": "Veteranen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Kombatantów",
+      "precision": "range",
+      "start": 1980,
+      "end": 1989,
+      "original_label": "w latach 80. XX wieku",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 80. XX wieku jako uzupełnienie powstałego w latach 1968–1982 zespołu architektoniczno-urbanistycznego Mistrzejowic"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_oswiecenia",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę jako „rozjaśnienie umysłu” (DE „Erleuchtung”), sprzecznie z literal „Enlightenment/Aufklärung”; najbliższe odczytanie nazwy to epoka oświecenia.",
+   "fixed": {
+    "ref": "landmarks:os_oswiecenia",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do oświecenia, epoki w dziejach kultury europejskiej.",
+      "en": "The name refers to the Enlightenment, an era in the history of European culture.",
+      "de": "Der Name bezieht sich auf die Aufklärung, eine Epoche der europäischen Kulturgeschichte."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Enlightenment",
+     "de": "Aufklärung"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Oświecenia",
+      "precision": "range",
+      "start": 1987,
+      "end": 1999,
+      "original_label": "Powstało w latach 1987–1999",
+      "ev": {
+       "id": "W2",
+       "quote": "Powstało w latach 1987–1999 (pierwsze 30 budynków mieszkalnych wybudowanych w technologii wielkopłytowej)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pochodzenie nazwy wynika tylko z jej brzmienia; pakiet nie podaje motywacji nadania."
+   }
+  },
+  {
+   "ref": "landmarks:os_piastow",
+   "decision": "accepted",
+   "reason": "Dynastia Piastów jednoznacznie wynika z nazwy, kind family i name_only są właściwe, a tłumaczenia wierne."
+  },
+  {
+   "ref": "landmarks:os_srebrnych_orlow",
+   "decision": "corrected",
+   "reason": "Kategoria nature jest błędna, bo „srebrne orły” nie są motywem przyrodniczym (ulica o tej samej nazwie ma other); ujednolicono też niezgodne ze sobą wersje PL/EN/DE.",
+   "fixed": {
+    "ref": "landmarks:os_srebrnych_orlow",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „srebrny” i rzeczownika „orzeł” w liczbie mnogiej.",
+      "en": "The name is formed from the adjective “srebrny” (silver) and the noun “orzeł” (eagle) in the plural.",
+      "de": "Der Name ist aus dem Adjektiv „srebrny“ (silbern) und dem Substantiv „orzeł“ (Adler) im Plural gebildet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Silver Eagles",
+     "de": "Silberne Adler"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_tysiaclecia",
+   "decision": "accepted",
+   "reason": "Dowody nie wskazują, o które tysiąclecie chodzi, więc ograniczenie się do znaczenia słowa jest właściwe, a nota to wyjaśnia."
+  },
+  {
+   "ref": "landmarks:os_zlotego_wieku",
+   "decision": "accepted",
+   "reason": "Znaczenie wyrażenia oddano poprawnie, bez dopisywania niepotwierdzonego odniesienia do XVI wieku; tłumaczenia wierne."
+  },
+  {
+   "ref": "landmarks:os_na_stoku",
+   "decision": "corrected",
+   "reason": "Pominięto najważniejszy fakt z W1: osiedle leży na jednym ze zboczy Wzgórz Krzesławickich, co objaśnia nazwę.",
+   "fixed": {
+    "ref": "landmarks:os_na_stoku",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „na stoku”, czyli na zboczu; osiedle leży na jednym ze zboczy Wzgórz Krzesławickich.",
+      "en": "The name is derived from the phrase “na stoku” (on the slope); the estate lies on one of the slopes of the Wzgórza Krzesławickie hills.",
+      "de": "Der Name ist vom Ausdruck „na stoku“ (am Hang) abgeleitet; die Siedlung liegt an einem der Hänge der Hügelkette Wzgórza Krzesławickie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Slope",
+     "de": "Am Hang"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_na_wzgorzach",
+   "decision": "corrected",
+   "reason": "W tekście brakowało czasu budowy osiedla podanego w W1, a basis patronatu powinien być document, bo W1 wprost podaje pochodzenie nazwy.",
+   "fixed": {
+    "ref": "landmarks:os_na_wzgorzach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wzgórz leżących na obszarze dawnej wsi Krzesławice; osiedle leży na ich południowym stoku. Zbudowano je w latach 60. XX wieku.",
+      "en": "The name comes from the hills lying in the area of the former village of Krzesławice; the estate lies on their southern slope. It was built in the 60s of the 20th century.",
+      "de": "Der Name leitet sich von den Hügeln auf dem Gebiet des ehemaligen Dorfes Krzesławice ab; die Siedlung liegt an deren Südhang. Sie wurde in den 60er Jahren des 20. Jahrhunderts erbaut."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      },
+      {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Hills",
+     "de": "Auf den Hügeln"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Na Wzgórzach",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach 60. XX wieku",
+      "ev": {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_krzeslawice",
+   "decision": "accepted",
+   "reason": "Pakiet nie zawiera żadnego dowodu, a pochodzenia nazwy miejscowej nie da się uczciwie odczytać z samego brzmienia."
+  },
+  {
+   "ref": "landmarks:os_wadow",
+   "decision": "accepted",
+   "reason": "W1 podaje tylko położenie obszaru, bez pochodzenia nazwy, więc basis none jest właściwe."
+  },
+  {
+   "ref": "landmarks:os_luczanowice",
+   "decision": "corrected",
+   "reason": "Nazwa miejscowa nikogo nie upamiętnia (kind none, nie unknown), a tekst podawał jako pewne pochodzenie od imienia Lucjan, choć źródło opatruje to zastrzeżeniem „może oznaczać”.",
+   "fixed": {
+    "ref": "landmarks:os_luczanowice",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa ma charakter patronimiczny, co może oznaczać, iż właścicielem wsi był pierwotnie syn mężczyzny o imieniu Lucjan/Łucjan."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa ma charakter patronimiczny, co może oznaczać, że pierwotnym właścicielem wsi był syn mężczyzny o imieniu Lucjan (Łucjan). Wcześniejsza nazwa wsi to Łucjanowice.",
+      "en": "The name is patronymic, which may mean that the village originally belonged to the son of a man named Lucjan (Łucjan). The earlier name of the village was Łucjanowice.",
+      "de": "Der Name ist patronymisch, was bedeuten kann, dass das Dorf ursprünglich dem Sohn eines Mannes namens Lucjan (Łucjan) gehörte. Der frühere Name des Dorfes war Łucjanowice."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa ma charakter patronimiczny, co może oznaczać, iż właścicielem wsi był pierwotnie syn mężczyzny o imieniu Lucjan/Łucjan."
+      },
+      {
+       "id": "W1",
+       "quote": "Łucjanowice to wcześniejsza nazwa wsi."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_koscielniki",
+   "decision": "corrected",
+   "reason": "To nazwa miejscowa, a nie upamiętnienie grupy (kind none, local_place jak pozostałe dawne wsie); bez dokumentu tekst może stwierdzać tylko zbieżność formy z rzeczownikiem „kościelnik”.",
+   "fixed": {
+    "ref": "landmarks:os_koscielniki",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma postać liczby mnogiej rzeczownika „kościelnik” (osoba posługująca w kościele).",
+      "en": "The name has the form of the plural of the noun “kościelnik” (a person serving in a church, a sexton).",
+      "de": "Der Name hat die Form des Plurals des Substantivs „kościelnik“ (Kirchendiener, Küster)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Sextons",
+     "de": "Küster"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Pochodzenie wynika tylko z brzmienia nazwy; pakiet nie zawiera dokumentu."
+   }
+  },
+  {
+   "ref": "landmarks:os_ruszcza",
+   "decision": "accepted",
+   "reason": "Pakiet nie zawiera żadnego dowodu, a nazwa miejscowa nie jest czytelna słownikowo, więc basis none jest właściwe."
+  },
+  {
+   "ref": "landmarks:os_pradnik_czerwony",
+   "decision": "corrected",
+   "reason": "Nazwę błędnie uznano za nieustaloną: W1 wskazuje dawną podkrakowską wieś Prądnik Czerwony, której nazwę nosi osiedle.",
+   "fixed": {
+    "ref": "landmarks:os_pradnik_czerwony",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa nawiązuje do Prądnika Czerwonego, dawnej podkrakowskiej wsi.",
+      "en": "The name refers to Prądnik Czerwony, a former village near Kraków.",
+      "de": "Der Name bezieht sich auf Prądnik Czerwony, ein ehemaliges Dorf bei Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Red Prądnik",
+     "de": "Roter Prądnik"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Pakiet nie wyjaśnia, skąd pochodzi nazwa samej wsi."
+   }
+  }
+ ]
+}

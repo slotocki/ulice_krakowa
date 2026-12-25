@@ -1,0 +1,48 @@
+{
+ "batch": "D083",
+ "items": [
+  {
+   "ref": "streets:zaczarowane_kolo",
+   "reason": "Nazwa składa się z dwóch zwykłych polskich słów i ma literal; należało ją wyjaśnić zamiast zostawiać none.",
+   "fixed": {
+    "ref": "streets:zaczarowane_kolo",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się ze słów „zaczarowany” (objęty czarami) i „koło” (okrąg, krąg).",
+      "en": "The name consists of the words “zaczarowany” (enchanted) and “koło” (circle, ring).",
+      "de": "Der Name besteht aus den Wörtern „zaczarowany“ (verzaubert) und „koło“ (Kreis, Ring)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Enchanted Circle",
+     "de": "Verzauberter Kreis"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaczarowane Koło",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Zaczarowane Koło"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Wyjaśniono tylko słowa; motywacja nieustalona, dowody nie łączą nazwy z dramatem „Wesele”."
+   }
+  }
+ ]
+}

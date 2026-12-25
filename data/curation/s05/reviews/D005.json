@@ -1,0 +1,975 @@
+{
+ "batch": "D005",
+ "items": [
+  {
+   "ref": "streets:bastionowa",
+   "decision": "corrected",
+   "reason": "Tekst DE („auf den Bastion genannten Teil einer Befestigung”) i EN były nienaturalne i trudne do zrozumienia; treść, akt i zdarzenie są poprawne.",
+   "fixed": {
+    "ref": "streets:bastionowa",
+    "category": "military",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od słowa „bastion”, oznaczającego element fortyfikacji.",
+      "en": "The name is derived from the word “bastion”, meaning a part of a fortification.",
+      "de": "Der Name ist vom Wort „Bastion“ abgeleitet, das einen Teil einer Befestigungsanlage bezeichnet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Bastion",
+     "de": "Bastion"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Bastionowa",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Bastionowa"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała nadaje nazwę ulicy dotąd bezimiennej. Brak dowodu o patronie; etymologia tylko z brzmienia nazwy. Opis z legacy_hint pominięty."
+   }
+  },
+  {
+   "ref": "streets:basztowa",
+   "decision": "corrected",
+   "reason": "Tekst przesuwał na początek XIX w. ukształtowanie się ulicy, podczas gdy hasło datuje tak zniesienie murów, a ulicę umieszcza po nim; brakowało też dawnych nazw Podwale i Wałowa, a EN „remains associated” zniekształcało sens.",
+   "fixed": {
+    "ref": "streets:basztowa",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pozostaje ona w związku z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników. Ulica jest częścią średniowiecznej drogi, biegnącej na zewnątrz murów; na początku XIX w. prawie całą ulicę wokół nich nazywano Podwale lub Wałowa. Kształt zbliżony do późniejszego uzyskała po zniesieniu murów i założeniu Plant. Jej odcinki nosiły nazwy Górnych Młynów, Widok i Basztowa; tę ostatnią przeniesiono w 1881 r. na całą ulicę.",
+      "en": "The name is connected with the only surviving fragment of the city walls, with its Stolarska, Ciesielska and Pasamoników towers. The street is part of a medieval road that ran outside the walls; at the beginning of the 19th century almost the entire street around them was called Podwale or Wałowa. It took on a form close to its later one after the walls were demolished and the Planty park was laid out. Its sections were called Górnych Młynów, Widok and Basztowa; the last of these names was extended to the whole street in 1881.",
+      "de": "Der Name hängt mit dem einzigen erhaltenen Abschnitt der Stadtmauer mit den Türmen Stolarska, Ciesielska und Pasamoników zusammen. Die Straße ist Teil eines mittelalterlichen Weges, der außerhalb der Mauern verlief; zu Beginn des 19. Jh. wurde fast die gesamte Straße um die Mauern Podwale oder Wałowa genannt. Ihre der späteren ähnliche Gestalt erhielt sie nach dem Abriss der Mauern und der Anlage der Planty. Ihre Abschnitte hießen Górnych Młynów, Widok und Basztowa; der letzte dieser Namen wurde 1881 auf die ganze Straße übertragen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Pozostaje ona w związku z jedynym zachowanym fragmentem murów miejskich wraz z basztami Stolarską, Ciesielską i Pasamoników."
+      },
+      {
+       "id": "M1",
+       "quote": "Tę ostatnią nazwę przeniesiono w r. 1881 na całośc ulicy (W 1880, DRK 1881)."
+      },
+      {
+       "id": "M1",
+       "quote": "prawie cała ulica wokół murów nazywana jest ulicą Podwale lub Wałową (Wallgasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w postaci zbliżonej do dzisiejszej ukształtowała się po zniesieniu na początku XIX w. murów miejskich i założeniu plant."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tower",
+     "de": "Turm"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Basztowa",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Tę ostatnią nazwę przeniesiono w r. 1881 na całośc ulicy (W 1880, DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M dotyczy tej samej ulicy (Kleparz to dziś I). Opis W pominięto: W nie dowodzi nazwy."
+   }
+  },
+  {
+   "ref": "streets:batalionu_parasol",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę nią samą i nie mówił, czym był batalion, choć W1 opisuje go jednoznacznie; w EN pozostawiono „Batalion” i polskie cudzysłowy.",
+   "fixed": {
+    "ref": "streets:batalionu_parasol",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "21/ ul. Batalionu „Parasol” /wg Pesel ul. Batalionu „Parasol”/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Batalionu „Parasol”, oddziału Armii Krajowej do zadań specjalnych, który brał udział w powstaniu warszawskim i składał się głównie z harcerzy Szarych Szeregów. Nadano ją w 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name refers to the “Parasol” Battalion, a special-operations unit of the Home Army that took part in the Warsaw Uprising and consisted mainly of scouts from the Szare Szeregi (Grey Ranks). It was given in 1998 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf das Bataillon „Parasol“, eine Einheit der Polnischen Heimatarmee für Sonderaufgaben, die am Warschauer Aufstand teilnahm und überwiegend aus Pfadfindern der Szare Szeregi (Graue Reihen) bestand. Er wurde 1998 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 21/ ul. Batalionu „Parasol”"
+      },
+      {
+       "id": "W1",
+       "quote": "batalion Armii Krajowej, który był oddziałem do zadań specjalnych Kierownictwa Dywersji Komendy Głównej AK biorącym udział w powstaniu warszawskim. Składał się głównie z harcerzy Szarych Szeregów."
+      }
+     ]
+    },
+    "literal": {
+     "en": "“Umbrella” Battalion",
+     "de": "Bataillon „Regenschirm“"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Batalionu „Parasol”",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 21/ ul. Batalionu „Parasol”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy wskazany wprost w uchwale; krótki opis oddziału z W1."
+   }
+  },
+  {
+   "ref": "streets:batalionu_skala_ak",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę nią samą i pomijał, czym był oddział i skąd jego nazwa (W1); w EN pozostawiono „Batalion” i polskie cudzysłowy, a w EN/DE skrót AK bez objaśnienia.",
+   "fixed": {
+    "ref": "streets:batalionu_skala_ak",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "120/ ul. Stefana Wolasa - na ul. Batalionu „Skała” AK"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Samodzielnego Batalionu Partyzanckiego „Skała”, oddziału Armii Krajowej sformowanego w sierpniu 1944 r. Batalion przyjął nazwę od pseudonimu swego organizatora i dowódcy, majora Jana Pańczakiewicza. Uchwałą z 1991 r. nazwa ta zastąpiła wcześniejszą: Stefana Wolasa.",
+      "en": "The name refers to the “Skała” Independent Partisan Battalion, a Home Army (AK) unit formed in August 1944. The battalion took its name from the codename of its organiser and commander, Major Jan Pańczakiewicz. By a resolution of 1991 this name replaced the earlier one, Stefana Wolasa.",
+      "de": "Der Name bezieht sich auf das Selbstständige Partisanenbataillon „Skała“, eine im August 1944 aufgestellte Einheit der Polnischen Heimatarmee (AK). Das Bataillon benannte sich nach dem Decknamen seines Organisators und Kommandeurs, Major Jan Pańczakiewicz. Durch einen Beschluss von 1991 ersetzte dieser Name den früheren Namen Stefana Wolasa."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "120/ ul. Stefana Wolasa - na ul. Batalionu „Skała” AK"
+      },
+      {
+       "id": "W1",
+       "quote": "oddział partyzancki Kedywu Okręgu Kraków Armii Krajowej, sformowany w pierwszych dniach sierpnia 1944 roku w ramach akcji „Burza”"
+      },
+      {
+       "id": "W1",
+       "quote": "jego organizatorem i dowódcą był major Jan Pańczakiewicz ps. „Skała”, od którego batalion przyjął swą nazwę"
+      }
+     ]
+    },
+    "literal": {
+     "en": "“Rock” Battalion of the Home Army",
+     "de": "Bataillon „Fels“ der Heimatarmee"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Batalionu „Skała” AK",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 120/ ul. Stefana Wolasa - na ul. Batalionu „Skała” AK"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy wskazany wprost w uchwale; krótki opis oddziału z W1."
+   }
+  },
+  {
+   "ref": "streets:batalionu_zoska",
+   "decision": "corrected",
+   "reason": "Tekst objaśniał nazwę nią samą i nie mówił, czym był batalion, choć W1 opisuje go jednoznacznie; w EN pozostawiono „Batalion” i polskie cudzysłowy.",
+   "fixed": {
+    "ref": "streets:batalionu_zoska",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "22/ ul. Batalionu „Zośka” /wg Pesel ul. Batalionu „Zośka”/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Batalionu „Zośka”, oddziału Armii Krajowej, który brał udział w powstaniu warszawskim i składał się przede wszystkim z członków Szarych Szeregów, czyli konspiracyjnego harcerstwa. Nadano ją w 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name refers to the “Zośka” Battalion, a Home Army unit that took part in the Warsaw Uprising and consisted mainly of members of the Szare Szeregi (Grey Ranks), the underground scouting movement. It was given in 1998 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf das Bataillon „Zośka“, eine Einheit der Polnischen Heimatarmee, die am Warschauer Aufstand teilnahm und vor allem aus Mitgliedern der Szare Szeregi (Graue Reihen), der Pfadfinderbewegung im Untergrund, bestand. Er wurde 1998 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 22/ ul. Batalionu „Zośka”"
+      },
+      {
+       "id": "W1",
+       "quote": "batalion Armii Krajowej (AK) biorący udział w powstaniu warszawskim, składający się przede wszystkim z członków Szarych Szeregów, konspiracyjnego Związku Harcerstwa Polskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Batalionu „Zośka”",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 22/ ul. Batalionu „Zośka”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy wskazany wprost w uchwale; krótki opis oddziału z W1."
+   }
+  },
+  {
+   "ref": "streets:bawol",
+   "decision": "corrected",
+   "reason": "Tekst pomijał pierwszy zapis nazwy (1880) i ukształtowanie placu po 1845 r., DE miało „spätere” zamiast „obecna”, a EN błędne cudzysłowy, niezrozumiałe „bawół” i „original origin”; dodano regulacje z 1871 i 1883 r.",
+   "fixed": {
+    "ref": "streets:bawol",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "N azwa placu jest pamiątką po dawnej wsi Bąw6ł lub Bawół (notowanej w źródłach od r. 1198)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa jest pamiątką po dawnej wsi Bawół (Bąwół), notowanej od 1198 r., której część w 1340 r. włączono do nowo powstającego miasta Kazimierza. Obecna, zniekształcona forma powstała wskutek skojarzenia z pospolitym słowem „bawół”; pochodzenie nazwy wsi jest niejasne. Nowy kształt nadano placowi po 1845 r., a jego nazwę po raz pierwszy odnotowano w 1880 r.",
+      "en": "The name recalls the former village of Bawół (Bąwół), recorded from 1198, part of which was incorporated in 1340 into the newly emerging town of Kazimierz. The present, distorted form arose through association with the common Polish word “bawół” (buffalo); the origin of the village’s name is unclear. The square was given a new shape after 1845, and its name was first recorded in 1880.",
+      "de": "Der Name erinnert an das frühere Dorf Bawół (Bąwół), das seit 1198 belegt ist und von dem ein Teil 1340 in die neu entstehende Stadt Kazimierz eingegliedert wurde. Die heutige, entstellte Form entstand durch Assoziation mit dem polnischen Wort „bawół“ (Büffel); die Herkunft des Dorfnamens ist unklar. Der Platz erhielt nach 1845 eine neue Gestalt, sein Name wurde erstmals 1880 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "N azwa placu jest pamiątką po dawnej wsi Bąw6ł lub Bawół (notowanej w źródłach od r. 1198)"
+      },
+      {
+       "id": "M1",
+       "quote": "Obecna, zniekształcona wersja nazwy powstała wskutek skojarzenia z nazwą pospolitą 'bawół'."
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszą postać nadano placowi po r. 1845, regulacje przeprowadzano w l. 1871 i 1883 (DRK 1883)."
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa wymieniona po raz pierwszy w W 1880 i DRK 1881."
+      },
+      {
+       "id": "M1",
+       "quote": "której część włączona została w r. 1340 przez Kazimierza Wielkiego do nowo powstającego miasta Kazimierza"
+      },
+      {
+       "id": "M1",
+       "quote": "Pochodzenie nazwy jest niejasne."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Buffalo",
+     "de": "Büffel"
+    },
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Bawół",
+      "precision": "year",
+      "start": 1871,
+      "end": null,
+      "original_label": "1871",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszą postać nadano placowi po r. 1845, regulacje przeprowadzano w l. 1871 i 1883 (DRK 1883)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Bawół",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa wymieniona po raz pierwszy w W 1880 i DRK 1881."
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Bawół",
+      "precision": "year",
+      "start": 1883,
+      "end": null,
+      "original_label": "1883",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszą postać nadano placowi po r. 1845, regulacje przeprowadzano w l. 1871 i 1883 (DRK 1883)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M dotyczy tego samego placu (Kazimierz to dziś I). Hipoteza o pokrewieństwie z nazwą Wawel pominięta jako niepewna."
+   }
+  },
+  {
+   "ref": "streets:beera_meiselsa",
+   "decision": "corrected",
+   "reason": "Tekst pomijał najważniejszą rolę patrona (rabin), powstanie ulicy w 2. połowie XIX w., pierwotną nazwę Miedzuch (1878) z objaśnieniem oraz podział z 1917 r.; dodano brakujące zdarzenia.",
+   "fixed": {
+    "ref": "streets:beera_meiselsa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Beer Meisels",
+       "birth": 1798,
+       "death": 1870,
+       "wiki": "W1",
+       "role": {
+        "pl": "rabin krakowski, następnie warszawski, przedsiębiorca i polityk",
+        "en": "rabbi of Kraków, later of Warsaw, entrepreneur and politician",
+        "de": "Rabbiner in Krakau, später in Warschau, Unternehmer und Politiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+        },
+        {
+         "id": "W1",
+         "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Beera Meiselsa (1798–1870), rabina krakowskiego, a następnie warszawskiego, zwolennika asymilacji Żydów. Ulica powstała w drugiej połowie XIX w. i pierwotnie nazywała się Miedzuch, co oznaczało uliczkę graniczną; jej część do 1881 r. nosiła nazwę Nowa. W 1881 r. nazwę Miedzuch przyjęto oficjalnie dla całej ulicy, a w 1912 r. zmieniono ją na Rabina Meiselsa. W 1917 r. część za ul. Augustiańską przemianowano na Paulińską.",
+      "en": "The name refers to Beer Meisels (1798–1870), rabbi of Kraków and later of Warsaw, an advocate of the assimilation of Jews. The street came into being in the second half of the 19th century and was originally called Miedzuch, meaning a boundary lane; until 1881 part of it was called Nowa. In 1881 the name Miedzuch was officially adopted for the whole street, and in 1912 it was changed to Rabina Meiselsa. In 1917 the section beyond ul. Augustiańska was renamed Paulińska.",
+      "de": "Der Name bezieht sich auf Beer Meisels (1798–1870), Rabbiner in Krakau und später in Warschau, einen Befürworter der Assimilation der Juden. Die Straße entstand in der zweiten Hälfte des 19. Jh. und hieß ursprünglich Miedzuch, was so viel wie Grenzgasse bedeutete; ein Teil von ihr trug bis 1881 den Namen Nowa. 1881 wurde der Name Miedzuch offiziell für die ganze Straße angenommen, 1912 wurde er in Rabina Meiselsa geändert. 1917 wurde der Abschnitt jenseits der ul. Augustiańska in Paulińska umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta znaczyła więc coś w rodzaju uliczki granicznej"
+      },
+      {
+       "id": "M1",
+       "quote": "nosiła do r. 1881 nazwę ul. Nowej"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      },
+      {
+       "id": "M1",
+       "quote": "Był działaczem żydowskim i polskim - zwolennikiem asymilacji Żydów w polskim społeczeństwie."
+      },
+      {
+       "id": "W1",
+       "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Miedzuch",
+      "precision": "range",
+      "start": 1850,
+      "end": 1899,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obecna forma „Beera Meiselsa” nie występuje w dowodach; ostatni zapis w M to „Rabina Meiselsa” (1912). Daty z M, rola z W."
+   }
+  },
+  {
+   "ref": "streets:belwederczykow",
+   "decision": "corrected",
+   "reason": "Tekst nie wyjaśniał, kim byli Belwederczycy, choć W1 opisuje tę grupę jednoznacznie, i zawierał zbędny komentarz o braku uzasadnienia uchwały.",
+   "fixed": {
+    "ref": "streets:belwederczykow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Belwederczyków- położonej w Dzielnicy IV"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Belwederczyków, grupy spiskowców ze Sprzysiężenia Wysockiego, która 29 listopada 1830 r. zaatakowała Belweder, rozpoczynając powstanie listopadowe. Nadano ją w 1995 r. ulicy dotąd bezimiennej.",
+      "en": "The name refers to the Belwederczycy, a group of conspirators from the Wysocki Conspiracy who attacked the Belweder Palace on 29 November 1830, starting the November Uprising. It was given in 1995 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf die Belwederczycy, eine Gruppe von Verschwörern der Wysocki-Verschwörung, die am 29. November 1830 das Belweder angriff und damit den Novemberaufstand auslöste. Er wurde 1995 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Belwederczyków"
+      },
+      {
+       "id": "W1",
+       "quote": "grupa spiskowców, członków Sprzysiężenia Wysockiego, która 29 listopada 1830 zaatakowała Belweder, rozpoczynając powstanie listopadowe"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Belwederczyków",
+      "precision": "day",
+      "start": "1995-09-27",
+      "end": null,
+      "original_label": "1995-09-27",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXX/280/95 z dnia 1995-09-27, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Belwederczyków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron zbiorowy wskazany wprost w uchwale; krótki opis grupy z W1."
+   }
+  },
+  {
+   "ref": "streets:benedykta_cesarza",
+   "decision": "corrected",
+   "reason": "Techniczny zapis „wg Pesel” z uchwały podano jako fakt o nazwie w czasie teraźniejszym, a EN miało polskie cudzysłowy; osoba słusznie pozostawiona bez biogramu.",
+   "fixed": {
+    "ref": "streets:benedykta_cesarza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Benedykt Cesarz",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "9/ ul. Benedykta Cesarza /wg Pesel ul. Cesarza/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Benedykta Cesarza. Nadano ją w 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name refers to Benedykt Cesarz. It was given in 1998 to a previously unnamed street.",
+      "de": "Der Name bezieht sich auf Benedykt Cesarz. Er wurde 1998 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Benedykta Cesarza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Benedykta Cesarza",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Benedykta Cesarza"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk",
+     "no_biography"
+    ],
+    "note": "Nie ustalono, która osoba o tym imieniu i nazwisku jest patronem; biogram pominięty (W dotyczy dzielnicy, nie osoby)."
+   }
+  },
+  {
+   "ref": "streets:benedykta_dybowskiego",
+   "decision": "corrected",
+   "reason": "Zdarzenie z uchwały Rady Miasta oznaczono jako name_changed zamiast act_adopted (jedna uchwała = jedno act_adopted), a w EN użyto polskich cudzysłowów.",
+   "fixed": {
+    "ref": "streets:benedykta_dybowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Benedykt Dybowski",
+       "birth": 1833,
+       "death": 1930,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski przyrodnik, podróżnik, odkrywca i lekarz",
+        "en": "Polish naturalist, traveller, explorer and physician",
+        "de": "polnischer Naturforscher, Reisender, Entdecker und Arzt"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Benedykt Tadeusz Dybowski (ur. 30 kwietnia?/12 maja 1833 w Adamarynie, zm. 30 stycznia 1930 we Lwowie) – polski przyrodnik, podróżnik, odkrywca i lekarz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "zmienia się na „ul. Benedykta Dybowskiego”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Benedykta Dybowskiego (1833–1930), polskiego przyrodnika, podróżnika i lekarza. Uchwałą Rady Miasta z 1994 r. poprawiono pisownię nazwy ulicy z „Dybońskiego” na „Dybowskiego”.",
+      "en": "The name refers to Benedykt Dybowski (1833–1930), a Polish naturalist, traveller and physician. A City Council resolution of 1994 corrected the spelling of the street name from “Dybońskiego” to “Dybowskiego”.",
+      "de": "Der Name bezieht sich auf Benedykt Dybowski (1833–1930), einen polnischen Naturforscher, Reisenden und Arzt. Ein Beschluss des Stadtrats von 1994 korrigierte die Schreibweise des Straßennamens von „Dybońskiego“ zu „Dybowskiego“."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "„ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego”"
+      },
+      {
+       "id": "W1",
+       "quote": "polski przyrodnik, podróżnik, odkrywca i lekarz"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Benedykta Dybowskiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 6. „ul. Benedykta Dybońskiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 22 z 1977 r. zmienia się na „ul. Benedykta Dybowskiego”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt koryguje pisownię nazwiska w nazwie ulicy. Biogram z W1 (osoba o tym samym nazwisku i imieniu, wskazana w B1)."
+   }
+  },
+  {
+   "ref": "streets:berdyczowska",
+   "decision": "corrected",
+   "reason": "Zdanie o zmianie nazwy w 1991 r. nie miało cytatu z uchwały w dowodach etymologii, a EN zostawiało polską nazwę miasta zamiast egzonimu Berdychiv zgodnego z literal.",
+   "fixed": {
+    "ref": "streets:berdyczowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miasta Berdyczów na Ukrainie. Uchwałą z 1991 r. zastąpiła wcześniejszą nazwę ulicy: Herynga.",
+      "en": "The name is derived from the city of Berdychiv (Polish: Berdyczów) in Ukraine. By a resolution of 1991 it replaced the street’s earlier name, Herynga.",
+      "de": "Der Name ist von der Stadt Berditschew (polnisch Berdyczów) in der Ukraine abgeleitet. Durch einen Beschluss von 1991 ersetzte er den früheren Straßennamen Herynga."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "miasto w obwodzie żytomierskim Ukrainy"
+      },
+      {
+       "id": "B1",
+       "quote": "40/ ul. Herynga - na ul. Berdyczowską"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Berdychiv",
+     "de": "Berditschew"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Berdyczowska",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 40/ ul. Herynga - na ul. Berdyczowską"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Forma w uchwale to biernik („Berdyczowską”); label podano w mianowniku. Opis miasta z W użyty tylko jako miejsce."
+   }
+  },
+  {
+   "ref": "streets:berka_joselewicza",
+   "decision": "accepted",
+   "reason": "Hasło M dotyczy tej ulicy na Kazimierzu; patron, daty życia, wytyczenie w latach 80. XIX w. i nadanie nazwy w 1890 r. zgodne z cytatem, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:bernardynska",
+   "decision": "corrected",
+   "reason": "DE „an der Wende zu den Zwanzigerjahren und Dreißigerjahren” zmieniało datowanie (przełom lat 20. i 30.), EN było nienaturalne; dodano wytyczenie ulicy jako alei topolowej.",
+   "fixed": {
+    "ref": "streets:bernardynska",
+    "category": "religious",
+    "patronage": {
+     "kind": "indirect",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma związek z powstałym w połowie XV w. (1453) u stóp Wawelu kościołem i klasztorem Bernardynów."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z kościołem i klasztorem Bernardynów, powstałymi w połowie XV w. (1453) u stóp Wawelu. Ulicę wytyczono na przełomie lat 20. i 30. XIX w. jako aleję obsadzoną topolami, kosztem wyburzenia części zabudowań bernardyńskich; pierwszy znany zapis nazwy pochodzi z 1880 r.",
+      "en": "The name is connected with the Bernardine church and monastery, established in the mid-15th century (1453) at the foot of Wawel Hill. The street was laid out in the late twenties or early thirties of the 19th century as an avenue lined with poplars, for which some of the Bernardine buildings were demolished; the first known record of the name dates from 1880.",
+      "de": "Der Name hängt mit der Kirche und dem Kloster der Bernardiner zusammen, die Mitte des 15. Jh. (1453) am Fuß des Wawel entstanden. Die Straße wurde an der Wende von den Zwanziger- zu den Dreißigerjahren des 19. Jh. als mit Pappeln bepflanzte Allee angelegt, wofür ein Teil der Klostergebäude abgerissen wurde; der erste bekannte Beleg des Namens stammt von 1880."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa ma związek z powstałym w połowie XV w. (1453) u stóp Wawelu kościołem i klasztorem Bernardynów."
+      },
+      {
+       "id": "M1",
+       "quote": "Została wytyczona na przełomie lat dwudziestych i trzydziestych XIX w kosztem wyburzenia części zabudowań bernardyńskich jako obsadzona topolami aleja."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwszy znany zapis nazwy pochodzi z W 1880, z P 1887 wynika też, że nazwa ta obejmowała wówczas także część drogi otaczającej Wawel od strony Wisły."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bernardine",
+     "de": "Bernardiner"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Bernardyńska",
+      "precision": "range",
+      "start": 1820,
+      "end": 1839,
+      "original_label": "na przełomie lat dwudziestych i trzydziestych XIX w",
+      "ev": {
+       "id": "M1",
+       "quote": "Została wytyczona na przełomie lat dwudziestych i trzydziestych XIX w kosztem wyburzenia części zabudowań bernardyńskich jako obsadzona topolami aleja."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Bernardyńska",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwszy znany zapis nazwy pochodzi z W 1880, z P 1887 wynika też, że nazwa ta obejmowała wówczas także część drogi otaczającej Wawel od strony Wisły."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron nie jest osobą: nazwa od kościoła i klasztoru (indirect). Odcinek wokół Wawelu z 1887 r. pominięty jako odrębny."
+   }
+  },
+  {
+   "ref": "streets:betlejemska",
+   "decision": "corrected",
+   "reason": "Oczywistą nazwę uznano za nieustaloną: przymiotnik „betlejemska” odnosi się do Betlejem znanego jako miejsce narodzin Jezusa (W1), a drobne przysiółki z W2 tego nie podważają; basis patronatu poprawiono na name_only, w EN poprawiono cudzysłowy.",
+   "fixed": {
+    "ref": "streets:betlejemska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miasta Betlejem w Palestynie, miejsca narodzin Jezusa Chrystusa.",
+      "en": "The name is derived from Bethlehem, the city in Palestine where Jesus Christ was born.",
+      "de": "Der Name ist von Bethlehem abgeleitet, der Stadt in Palästina, in der Jesus Christus geboren wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "miasto w muhafazie Betlejem w Palestynie"
+      },
+      {
+       "id": "W1",
+       "quote": "Miejsce narodzin Jezusa Chrystusa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bethlehem",
+     "de": "Bethlehem"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Betlejemska",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Betlejemska"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Znaczenie odczytane z samej nazwy; uchwała nie podaje motywacji."
+   }
+  },
+  {
+   "ref": "streets:biala_droga",
+   "decision": "corrected",
+   "reason": "Cytat przy patronacie nie mówił o motywacji nazwy, w tekście brakowało czasu powstania ulicy (wkrótce po wojnie) i daty fortu (ok. 1890), a w dowodach cytatu o forcie i nazwie Szwedzka Boczna.",
+   "fixed": {
+    "ref": "streets:biala_droga",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związana była ona prawdopodobnie z rodzajem jej ówczesnej nawierzchni, zrobionej z białego tłucznia wapiennego, pochodzącego zresztą z sąsiedniego kamieniołomu w Skałach Twardowskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa prawdopodobnie wiąże się z ówczesną nawierzchnią z białego tłucznia wapiennego, pochodzącego z sąsiedniego kamieniołomu w Skałach Twardowskiego. Ulica powstała wkrótce po wojnie na terenie dawnego fortu, wzniesionego około 1890 r. Początkowo nazywała się Szwedzka Boczna; nazwę Biała Droga otrzymała w 1951 r.",
+      "en": "The name is probably connected with the road surface of the time, made of crushed white limestone from the neighbouring quarry at Skały Twardowskiego. The street came into being soon after the war on the site of a former fort built around 1890. It was initially called Szwedzka Boczna and received the name Biała Droga in 1951.",
+      "de": "Der Name hängt wahrscheinlich mit dem damaligen Straßenbelag aus weißem Kalksteinschotter zusammen, der aus dem benachbarten Steinbruch in den Skały Twardowskiego stammte. Die Straße entstand kurz nach dem Krieg auf dem Gelände eines ehemaligen, um 1890 errichteten Forts. Zunächst hieß sie Szwedzka Boczna; den Namen Biała Droga erhielt sie 1951."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Związana była ona prawdopodobnie z rodzajem jej ówczesnej nawierzchni, zrobionej z białego tłucznia wapiennego, pochodzącego zresztą z sąsiedniego kamieniołomu w Skałach Twardowskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "Stała się ulicą wkrótce po wojnie. Wytyczono ją na terenie dawnego fortu (wzniesionego około 1890 r.) i początkowo nazwano ul. Szwedzką Boczną. Nazwę obecną otrzymała w r. 1951."
+      }
+     ]
+    },
+    "literal": {
+     "en": "White Road",
+     "de": "Weißer Weg"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Biała Droga",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "1951",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę obecną otrzymała w r. 1951."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Motyw nazwy (nawierzchnia) to tylko prawdopodobieństwo według M, zaznaczone w tekście. Nazwa poprzednia: Szwedzka Boczna."
+   }
+  }
+ ]
+}

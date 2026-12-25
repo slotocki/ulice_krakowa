@@ -1,0 +1,668 @@
+{
+ "batch": "S08-AUDIT-B054",
+ "objects": [
+  {
+   "ref": "streets:zygmunta_augusta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: wytyczenie 1889, nazwa 1903, posąg króla w Ogrodzie Strzeleckim i lata 1520–1572 zgodne z tekstem i osią; W2 potwierdza 1903 r. i położenie na Wesołej (II)."
+  },
+  {
+   "ref": "streets:zygmunta_glogera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 3 XI 1845 – 16 VIII 1910, historyk, archeolog, etnograf, zgodnie z kartą; W2 potwierdza ulicę w Dz. IV; brak dokumentu nadania pokazany jako odczyt z nazwy."
+  },
+  {
+   "ref": "streets:zygmunta_krasinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga przy wale, Swoboda od 1890, obecna nazwa 1912 na stulecie urodzin; śmierć 1859 słusznie z W2 zamiast błędnego 1856 z M1. Typ zdarzenia z 1912 r. niewłaściwy.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś pokazuje „1912 · Nadanie nazwy: aleja Zygmunta Krasińskiego”, mimo że ulica miała już oficjalną nazwę Swoboda, wymienioną wiersz wyżej (1890). To zmiana nazwy, nie pierwsze nadanie.",
+     "evidence": "M1: „od r. 1890 (DRK 1890) nosiła oficjalnie nazwę ul. Swoboda […] Obecną nazwę nadano ulicy w r. 1912”; W3: „Do roku 1912 była to ulica Swoboda.”",
+     "fix": "Zdarzenie z 1912 r.: event_type „name_changed” (PL „Zmiana nazwy”), label i data bez zmian; zdarzenie z 1890 r. bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:zygmunta_milkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia pisarza (1824–1915) i pułkownika (1894–1945); panel uczciwie nie rozstrzyga. B1 z 12 VII 2000 ustala tylko przebieg, więc brak roku nadania jest prawidłowy."
+  },
+  {
+   "ref": "streets:zygmunta_myslakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1890–1971, pedagog, profesor UJ, zgodnie z kartą; B1 z 17 V 2000 tylko ustala przebieg ulicy od Przybyszewskiego i nie jest podany jako nadanie."
+  },
+  {
+   "ref": "streets:zygmunta_radnickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: ur. 1894, zm. w listopadzie 1969, malarz i pedagog; lata i rola zgodne w trzech językach, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:zygmunta_starego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: 1467–1548, król Polski i wielki książę litewski; przydomek w nazwie jednoznacznie wskazuje Zygmunta I, formy Sigismund I the Old / Sigismund I. der Alte poprawne."
+  },
+  {
+   "ref": "streets:zygmunta_wroblewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: początek XX w. (P 1916), Pędzichów Boczna, zmiana w 1937, biogram 1845–1888 i skroplenie tlenu i azotu w 1883 z K. Olszewskim, wszystko zgodne; Kleparz = Dz. I."
+  },
+  {
+   "ref": "streets:zygmunta_wyrobka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: ur. 3 marca 1872, zm. 19 lutego 1939, współtwórca krakowskiego harcerstwa; B1 z 2000 r. tylko ustala przebieg. Rok urodzenia na karcie błędnie oznaczono jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „ok. 1872 – 1939”, choć źródło podaje dokładną datę urodzenia, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+     "evidence": "W1: „ur. 3 marca 1872 w Krakowie, zm. 19 lutego 1939 tamże”",
+     "fix": "PL, EN i DE: „1872 – 1939” (bez „ok.” / “c.” / „um“); w wyrażeniu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:zygmuntowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ogranicza się do przymiotnika „zygmuntowski” od imienia Zygmunt i nie wskazuje konkretnej osoby."
+  },
+  {
+   "ref": "streets:zyndrama_z_maszkowic",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: zm. przed 5 czerwca 1414, urodzony w latach 50. XIV w. (rok pominięty); etymologia zachowuje „przed 5 czerwca 1414”, a „zm. ok. 1414” na karcie uczciwie oddaje przybliżenie."
+  },
+  {
+   "ref": "streets:zlocieniowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; sprawdzono słowo „złocień” (chryzantema) i odpowiedniki Chrysanthemum / Chrysantheme."
+  },
+  {
+   "ref": "streets:zloczowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 22 IV 1998 (pkt 30) nadaje nazwę ulicy bezimiennej przy Mikołajczyka na os. Wysokim; Złoczów podany jako odczyt z nazwy, Zolochiv / Solotschiw poprawne."
+  },
+  {
+   "ref": "streets:zlota",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 kieruje dawną nazwę Złota do ul. Borowego, czyli innego obiektu, i słusznie go nie użyto; zostaje samo znaczenie przymiotnika „złoty”."
+  },
+  {
+   "ref": "streets:zloty_rog",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy dramatu „Wesele”, nie ulicy; panel podaje trzy znaczenia słowa „róg” i mówi wprost, że nie ustalono właściwego. EN i DE oddają wszystkie trzy."
+  },
+  {
+   "ref": "streets:cwiklowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „ćwikła” jako burak ćwikłowy i przyprawa z chrzanem poprawnie objaśniona, Beetroot / Rote Bete zgodne."
+  },
+  {
+   "ref": "streets:labedzia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; nazwa odczytana od słowa „łabędź”, Swan / Schwan poprawne."
+  },
+  {
+   "ref": "streets:ladna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczyt przymiotnika „ładny”, Pretty / Hübsch poprawne."
+  },
+  {
+   "ref": "streets:lagiewnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje Łagiewniki jako obszar Krakowa, co odpowiada tekstowi; kierunek nadania nie jest wymyślany, brak roku nadania prawidłowy. Panel nie przytacza źródeł."
+  },
+  {
+   "ref": "streets:trasa_lagiewnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst wywodzi nazwę trasy tylko od nazwy Łagiewniki i nie dodaje żadnych dat budowy ani nadania."
+  },
+  {
+   "ref": "streets:lagiewnicki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów w pakiecie dla placu; odczyt od Łagiewnik zgodny z położeniem w Dz. IX Łagiewniki-Borek Fałęcki."
+  },
+  {
+   "ref": "streets:wezel_lagiewnicki_imienia_ksiedza_kardynala_adama_stefana_sapiehy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 25 VIII 2004 nadaje nazwę węzłowi obwodnicy z ulicami Herberta i Myślenicką, zgodnie z tekstem; W1: 1867–1951, metropolita od 1926. Rok śmierci na karcie błędnie jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1867 – ok. 1951”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+     "evidence": "W1: „ur. 14 maja 1867 w Krasiczynie, zm. 23 lipca 1951 w Krakowie”",
+     "fix": "PL, EN i DE: „1867 – 1951” (bez „ok.” / “c.” / „um“); w wyrażeniu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:lamana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczyt przymiotnika „łamany”, bez twierdzeń o rzeczywistym przebiegu ulicy; Broken / Gebrochen poprawne."
+  },
+  {
+   "ref": "streets:lanowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „łan” objaśniony jako pole i dawna miara gruntu, obie treści są w EN i DE."
+  },
+  {
+   "ref": "streets:lany",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 opisuje tylko Tyniec i nie wspomina o Łanach, więc słusznie go nie przytoczono; liczba mnoga słowa „łan” odczytana poprawnie."
+  },
+  {
+   "ref": "streets:lapanowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik odczytany od miejscowości Łapanów, bez dopisywania jej położenia ani powodu nadania."
+  },
+  {
+   "ref": "streets:lazowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; „łaz” jako pole lub polana po wykarczowanym lesie, Forest clearing / Rodung oddają sens."
+  },
+  {
+   "ref": "streets:lazy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 o Bieżanowie nie wspomina o Łazach i nie został użyty; liczba mnoga słowa „łaz” oraz Forest clearings / Rodungen poprawne."
+  },
+  {
+   "ref": "streets:lobzowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: droga w XIV w., ulica Półwsie 1414, za kościołem św. Piotra w XVII w., św. Piotra 1807 i 1836, Łobzowska 1858; tekst i cztery zdarzenia osi zgodne, Piasek i Nowa Wieś = Dz. I i V."
+  },
+  {
+   "ref": "streets:losiowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 20 III 1996 (pkt 12) nadaje nazwę ulicy w Dz. VIII bez motywacji, a W1 o seminarium nie tłumaczy nazwy; „pochodzenie nieustalone” jest uczciwe."
+  },
+  {
+   "ref": "streets:lowienicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 27 IX 2000 nadaje nazwę ulicy przy Porucznika Halszki w Dz. XI; miejscowość Łowienice podana z „prawdopodobnie”, zachowanym jako probably / wahrscheinlich."
+  },
+  {
+   "ref": "streets:lubinowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczyt od słowa „łubin”, Lupin / Lupine poprawne."
+  },
+  {
+   "ref": "streets:luczanowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1: Łuczanowice to obszar w Dz. XVII, tej samej co ulica; tekst nie przenosi na ulicę wywodu o imieniu Lucjan. Panel nie przytacza źródeł."
+  },
+  {
+   "ref": "streets:lucznikow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; dopełniacz liczby mnogiej słowa „łucznik”, grupa zamiast konkretnej osoby; Archers / Bogenschützen poprawne."
+  },
+  {
+   "ref": "streets:lukasza_cieplinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 14 VI 1991 (pkt 110) zmienia J. Topolnickiego na Łukasza Cieplińskiego; W1: 1913–1951, ppłk, prezes IV Komendy WiN, zgodnie z tekstem. Rok śmierci na karcie błędnie jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1913 – ok. 1951”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+     "evidence": "W1: „ur. 26 listopada 1913 w Kwilczu, zm. 1 marca 1951 w Warszawie”",
+     "fix": "PL, EN i DE: „1913 – 1951” (bez „ok.” / “c.” / „um“); w wyrażeniu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:lukasza_gornickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W1: ur. 1527, zm. 22 lipca 1603, humanista, poeta, pisarz polityczny i tłumacz; rola i tekst zgodne. Rok śmierci na karcie błędnie jako przybliżony.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta patrona pokazuje „1527 – ok. 1603”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+     "evidence": "W1: „ur. 1527 w Oświęcimiu, zm. 22 lipca 1603 w Lipnikach pod Tykocinem”",
+     "fix": "PL, EN i DE: „1527 – 1603” (bez „ok.” / “c.” / „um“); w wyrażeniu wymagać granicy słowa przed „ca”, np. (?<!\\w)ca\\.?"
+    }
+   ]
+  },
+  {
+   "ref": "streets:lukasza_opalinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 18 IX 1996 (pkt 14) nadaje nazwę bez wskazania osoby, a W1 wymienia starszego (1581–1654) i młodszego (1612–1662); panel słusznie nie rozstrzyga."
+  },
+  {
+   "ref": "streets:lukowiec",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "not_applicable"
+   },
+   "note": "B1 z 6 XI 1996 nadaje nazwę ulicy przy Grzegorzewskiej bez motywacji, a W1 o Tyńcu milczy o Łukowcu; brak wyjaśnienia jest właściwy."
+  },
+  {
+   "ref": "streets:lutnia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; forma „Łutnia” różni się od „lutnia” i panel nie zgaduje związku z instrumentem."
+  },
+  {
+   "ref": "streets:luzycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik od Łużyc, Lusatian / Lausitzer oraz Lusatia / Lausitz poprawne."
+  },
+  {
+   "ref": "streets:lysogorska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 7 VII 1999 (pkt 6) nadaje nazwę ulicy przy Chałubińskiego w Dz. X; pasmo Łysogóry podane jako odczyt z nazwy, rok 1999 zgodny."
+  },
+  {
+   "ref": "streets:lodzka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; przymiotnik od miasta Łódź, nazwa zachowana w EN i DE."
+  },
+  {
+   "ref": "streets:lacka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 7 VII 1999 (pkt 11) nadaje nazwę ulicy przy Kantorowickiej w Dz. XVII; Łącko podane z „prawdopodobnie”, także w EN i DE."
+  },
+  {
+   "ref": "streets:lakowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 mówi o dawnej nazwie ul. Na Łąkach, innego obiektu, i słusznie go pominięto; przymiotnik „łąkowy” oraz Meadow / Wiesen poprawne."
+  },
+  {
+   "ref": "streets:leczycka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "X1 mówi o dawnej nazwie ul. Wyspiańskiego, innego obiektu, i słusznie go pominięto; odczyt od Łęczycy bez dopisanych faktów."
+  },
+  {
+   "ref": "streets:legowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 z 9 X 2002 nadaje nazwę ulicy przy Podbipięty w Dz. XIV; W1 potwierdza dawną wieś Łęg w tej dzielnicy, a związek z nią oznaczono jako prawdopodobny w trzech językach."
+  },
+  {
+   "ref": "streets:lezce",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "not_applicable"
+   },
+   "note": "Brak dowodów; brak wyjaśnienia jest uczciwy, ale kategoria panelu sugeruje ustalone pochodzenie od miejsca w Krakowie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Panel ma kategorię „Miejsce w Krakowie”, a zarazem „Pochodzenie nieustalone”. Kategoria przesądza pochodzenie, na które nie ma dowodu; inne nazwy nieustalone w tej partii (Łosiówka, Łukowiec, Łutnia) mają „Inne”.",
+     "evidence": "Pakiet: DOWODY „(brak)”, knowledge=unresolved, kind=unknown, category=local_place; nota: „pochodzenia nazwy nie da się ustalić z dostępnych dowodów”.",
+     "fix": "category: „other” (PL „Inne”); teksty PL, EN i DE bez zmian (brak wyjaśnienia)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sliczna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczyt przymiotnika „śliczny”, Lovely / Hübsch mieszczą się w jego znaczeniu."
+  },
+  {
+   "ref": "streets:sliska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "fail",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: nazwa od położenia na stromym stoku Krzemionek i powstanie na początku XX w., zgodnie z tekstem PL, EN i DE; zakres lat na osi jest węższy niż w źródle.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "events",
+     "problem": "Oś podaje „1900–1909 · Powstanie obiektu”. Źródło nie wyznacza końca na 1909 r., a jedynym rokiem w haśle jest plan z 1916 r.; identyczny zapis przy ul. Wróblewskiego w tej samej partii oddano jako 1901–1916.",
+     "evidence": "M1: „Ulica powstała na początku XX w. (P 1916)”",
+     "fix": "Zdarzenie object_created: range 1901–1916, original_label „na początku XX w. (P 1916)”, label „Śliska”."
+    }
+   ]
+  },
+  {
+   "ref": "streets:sliwkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; odczyt od słowa „śliwka”, Plum / Pflaumen oraz objaśnienie owocu poprawne."
+  }
+ ]
+}

@@ -1,0 +1,1972 @@
+{
+ "pack": "R27",
+ "items": [
+  {
+   "ref": "landmarks:most_retmanski",
+   "decision": "kept",
+   "reason": "Artykuł o tym moście wprost objaśnia nazwę (funkcja retmana), więc stopień „document” jest właściwy; teksty poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. nadała nazwę mostowi, który dotąd nazwy nie miał."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:most_niepodleglosci",
+   "decision": "fixed",
+   "reason": "EN i DE podawały obcy wyraz jako podstawę polskiej nazwy; przywrócono słowo „niepodległość” z tłumaczeniem w nawiasie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano polskie słowo w EN i DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:most_niepodleglosci",
+    "category": "event_date",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „niepodległość” (stan państwa niezależnego od obcej władzy).",
+      "en": "The name is derived from the Polish noun “niepodległość” (independence, the condition of a state free from foreign rule).",
+      "de": "Der Name ist vom polnischen Substantiv „niepodległość“ (Unabhängigkeit, der Zustand eines Staates ohne fremde Herrschaft) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Independence",
+     "de": "Unabhängigkeit"
+    },
+    "events": [],
+    "flags": [
+     "object_unconfirmed",
+     "monograph_other_object"
+    ],
+    "note": "Nie potwierdzono obiektu o tej nazwie. Hasło M dotyczy placu Niepodległości, nie mostu, więc nie użyto."
+   }
+  },
+  {
+   "ref": "landmarks:estakada_obroncow_lwowa",
+   "decision": "kept",
+   "reason": "Uchwała nadaje imię Obrońców Lwowa, czyli wprost wskazuje upamiętnianą grupę; stopień „document” jest właściwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "Uchwała z 26 czerwca 2002 r. nadała imię projektowanej estakadzie."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:estakada_kaczmarskiego",
+   "decision": "kept",
+   "reason": "Uchwała podaje patrona z imienia i nazwiska, teksty zgodne z dowodami; brakowało tylko decyzji o nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2007,
+    "reason": "Uchwała z 24 października 2007 r. nadała imię Jacka Kaczmarskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:kladka_ludwinow_kazimierz",
+   "decision": "kept",
+   "reason": "Nazwa to zestawienie dwóch nazw miejsc, etykieta poprawna; daty w dowodzie dotyczą budowy, nie nazwy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje tylko lata budowy (2024–2026), bez daty nadania lub poświadczenia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_wandy",
+   "decision": "fixed",
+   "reason": "Dopisano dawne oznaczenie A-1 i zastrzeżenie, że nie ustalono, o którą Wandę chodzi; 23 czerwca 1949 r. to początek budowy, więc data przeszła ze zdarzeń do tekstu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Uzupełniono oznaczenie A-1 i zastrzeżenie o Wandzie w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle A-1” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_wandy",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od imienia żeńskiego Wanda; nie ustalono, o którą Wandę chodzi. Do 1959 r. osiedle nosiło oznaczenie A-1. Od niego 23 czerwca 1949 r. rozpoczęto budowę Nowej Huty.",
+      "en": "The name is formed from the female given name Wanda; it has not been established which Wanda is meant. Until 1959 the estate was designated A-1. The construction of Nowa Huta began here on 23 June 1949.",
+      "de": "Der Name ist vom weiblichen Vornamen Wanda gebildet; es ist nicht geklärt, welche Wanda gemeint ist. Bis 1959 trug die Siedlung die Bezeichnung A-1. Mit ihr begann am 23. Juni 1949 der Bau von Nowa Huta."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Wandy (do roku 1959 Osiedle A-1)"
+      },
+      {
+       "id": "W1",
+       "quote": "Jest to najstarsze nowohuckie osiedle od którego rozpoczęto 23 czerwca 1949 budowę Nowej Huty."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Wandy",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-1",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Wandy (do roku 1959 Osiedle A-1) – osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M dotyczy zlikwidowanej ulicy Wandy na Grzegórzkach, nie osiedla. Pakiet nie wskazuje, do której Wandy odnosi się nazwa. Data 23.06.1949 to rozpoczęcie budowy, dlatego jest w tekście, a nie jako powstanie obiektu."
+   }
+  },
+  {
+   "ref": "landmarks:os_willowe",
+   "decision": "fixed",
+   "reason": "Dopisano, że do 1959 r. była to część osiedla A-1, bo oś czasu pokazywała zmianę nazwy bez wyjaśnienia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dopisano przynależność do osiedla A-1 do 1959 r. w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Do 1959 r. teren był częścią osiedla A-1; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_willowe",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „willowy” (od rzeczownika „willa”). Do 1959 r. była to część osiedla oznaczonego A-1.",
+      "en": "The name is formed from the Polish adjective “willowy”, derived from the noun “willa” (villa). Until 1959 the area was part of the estate designated A-1.",
+      "de": "Der Name ist vom polnischen Adjektiv „willowy“ gebildet, das vom Substantiv „willa“ (Villa) abgeleitet ist. Bis 1959 gehörte das Gebiet zur Siedlung mit der Bezeichnung A-1."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Osiedle Willowe (do roku 1959 część Osiedla A-1 od os. A-11)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Villa",
+     "de": "Villen"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Osiedle Willowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 część Osiedla A-1",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Willowe (do roku 1959 część Osiedla A-1 od os. A-11) – zabytkowe osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "W1 to strona ujednoznaczniająca, pominięta. W2 dotyczy tego osiedla, ale nie podaje pochodzenia nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_skarpie",
+   "decision": "fixed",
+   "reason": "Artykuł o osiedlu wprost podaje pochodzenie nazwy, więc „document” zostaje; poprawiono niezręczne „stammt von der Lage … auf dem Weichselhang” w DE i apostrof w EN.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle A-0” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_na_skarpie",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od położenia osiedla na wiślanej skarpie. Do 1959 r. osiedle nosiło oznaczenia A-0 i A-Południe.",
+      "en": "The name comes from the estate’s location on the Vistula escarpment. Until 1959 the estate was known as A-0 and also as A-Południe.",
+      "de": "Der Name geht auf die Lage der Siedlung am Steilhang über der Weichsel zurück. Bis 1959 trug die Siedlung die Bezeichnungen A-0 und A-Południe."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Nazwa osiedla pochodzi od położenia na wiślaną skarpą."
+      },
+      {
+       "id": "W2",
+       "quote": "Osiedle Na Skarpie (do roku 1959 osiedle A-0 także osiedle A-Południe)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Escarpment",
+     "de": "Am Steilhang"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Na Skarpie",
+      "precision": "range",
+      "start": 1950,
+      "end": 1952,
+      "original_label": "w latach 1950–1952",
+      "ev": {
+       "id": "W2",
+       "quote": "Było wznoszone jako jedno z pierwszych w Nowej Hucie w latach 1950–1952 według projektu Tadeusza Ptaszyckiego, Bolesława Skrzybalskiego, Adama Fołtyna i Zbigniewa Sieradzkiego."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Na Skarpie",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle A-0",
+      "ev": {
+       "id": "W2",
+       "quote": "Osiedle Na Skarpie (do roku 1959 osiedle A-0 także osiedle A-Południe)"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_mlodosci",
+   "decision": "fixed",
+   "reason": "Dopisano poprzednie oznaczenie A-25 z W1 i przywrócono polskie słowo „młodość” w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano A-25 i cytat z W1."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN i DE podają polskie słowo „młodość” z tłumaczeniem."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_mlodosci",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „młodość”. Poprzednio osiedle nosiło oznaczenie A-25.",
+      "en": "The name is derived from the Polish noun “młodość” (youth). The estate was previously designated A-25.",
+      "de": "Der Name ist vom polnischen Substantiv „młodość“ (Jugend) abgeleitet. Zuvor trug die Siedlung die Bezeichnung A-25."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Młodości, poprzednio osiedle A-25"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Youth",
+     "de": "Jugend"
+    },
+    "events": [],
+    "flags": [],
+    "note": "W1 nie podaje dat budowy ani zmiany nazwy z A-25, więc zdarzeń nie wpisano."
+   }
+  },
+  {
+   "ref": "landmarks:os_ogrodowe",
+   "decision": "fixed",
+   "reason": "Dopisano dawne oznaczenie A-Z i lata budowy z W1; podano formę słownikową przymiotnika „ogrodowy”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Uzupełniono oznaczenie A-Z i lata 1950–1956 w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle A-Z” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_ogrodowe",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „ogrodowy” (od rzeczownika „ogród”). Do 1959 r. osiedle nosiło oznaczenie A-Z. Powstało w latach 1950–1956.",
+      "en": "The name comes from the Polish adjective “ogrodowy”, derived from the noun “ogród” (garden). Until 1959 the estate was designated A-Z. It was built between 1950 and 1956.",
+      "de": "Der Name stammt vom polnischen Adjektiv „ogrodowy“, das vom Substantiv „ogród“ (Garten) abgeleitet ist. Bis 1959 trug die Siedlung die Bezeichnung A-Z. Sie wurde zwischen 1950 und 1956 errichtet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Ogrodowe (do roku 1959 Osiedle A-Z)"
+      },
+      {
+       "id": "W1",
+       "quote": "w latach 1950–1956"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Garden",
+     "de": "Garten"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Ogrodowe",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "w latach 1950–1956",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle zostało zbudowane w drugim okresie budowy Nowej Huty, tj. w latach 1950–1956."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Ogrodowe",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle A-Z",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Ogrodowe (do roku 1959 Osiedle A-Z) – zabytkowe osiedle w Krakowie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_stalowe",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „stalowy” i tak oznaczono; lata budowy i dawne oznaczenie zgodne z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle A-11” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_szkolne",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „szkolny” i tak oznaczono; lata 1950–1955 i oznaczenie B-1 zgodne z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle B-1” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_hutnicze",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „hutniczy” i tak oznaczono; oznaczenie A-33 zgodne z W2.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle A-33” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_teatralne",
+   "decision": "kept",
+   "reason": "W1 mówi wprost, że osiedle wzięło nazwę od Teatru Ludowego, więc „document” jest właściwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle C-1” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_gorali",
+   "decision": "kept",
+   "reason": "W1 mówi wprost, że nazwę przyjęto od tytułu „Krakowiacy i górale”, więc „document” jest właściwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle C 2 Południe” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_urocze",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „uroczy” i tak oznaczono; reszta zgodna z W2.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle C-33” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_zielone",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „zielony” i tak oznaczono; reszta zgodna z W2.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle B-2 Południe” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_zgody",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z rzeczownika „zgoda” i tak oznaczono; odsyłacz X1 o placu słusznie pominięto.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle C-32” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_sloneczne",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „słoneczny” i tak oznaczono; reszta zgodna z W2.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle B-33” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_szklane_domy",
+   "decision": "kept",
+   "reason": "W1 mówi wprost, że nazwa nawiązuje do szklanych domów z „Przedwiośnia”, więc „document” jest właściwy.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle B-32” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_handlowe",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „handlowy” i tak oznaczono; reszta zgodna z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle D-2” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_spoldzielcze",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z przymiotnika „spółdzielczy” i tak oznaczono; reszta zgodna z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle D-1” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_centrum_a",
+   "decision": "kept",
+   "reason": "Nazwę odczytano z brzmienia i tak oznaczono; oznaczenie A-31 i lata budowy zgodne z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle A-31” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_centrum_b",
+   "decision": "kept",
+   "reason": "Nazwę odczytano z brzmienia i tak oznaczono; oznaczenie B-31 i lata budowy zgodne z W1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle B-31” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_centrum_c",
+   "decision": "fixed",
+   "reason": "W1 podaje dawne oznaczenie (osiedle C-31) i lata budowy, ale nie pochodzenie nazwy; objaśnienie „centrum” + C to odczyt z brzmienia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis zmieniono na name_only; teksty bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „osiedle C-31” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_centrum_c",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z rzeczownika „centrum” i wyróżniającej litery C. Osiedle powstało w latach 1950–1954 i leży na północny zachód od Placu Centralnego. Do 1959 r. nosiło oznaczenie C-31.",
+      "en": "The name consists of the noun “centrum” (centre) and the distinguishing letter C. The estate was built in 1950–1954 and lies north-west of Plac Centralny. Until 1959 it was designated C-31.",
+      "de": "Der Name besteht aus dem Substantiv „centrum“ (Zentrum) und dem Unterscheidungsbuchstaben C. Die Siedlung entstand in den Jahren 1950–1954 und liegt nordwestlich des Plac Centralny. Bis 1959 trug sie die Bezeichnung C-31."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1954"
+      },
+      {
+       "id": "W1",
+       "quote": "do roku 1959 osiedle C-31"
+      },
+      {
+       "id": "W1",
+       "quote": "Znajduje się na północny zachód od Placu Centralnego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre C",
+     "de": "Zentrum C"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle C-31",
+      "precision": "range",
+      "start": 1950,
+      "end": 1954,
+      "original_label": "Osiedle powstało w latach 1950–1954",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1954"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum C",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 osiedle C-31",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum C (do roku 1959 osiedle C-31)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana nazwy z C-31 na Centrum C według W1; rok 1959 wynika z określenia „do roku 1959”."
+   }
+  },
+  {
+   "ref": "landmarks:os_centrum_d",
+   "decision": "fixed",
+   "reason": "W1 podaje dawne oznaczenie (Osiedle D-3) i lata budowy, ale nie pochodzenie nazwy; objaśnienie „centrum” + D to odczyt z brzmienia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis zmieniono na name_only; teksty bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1959,
+    "reason": "Źródło podaje dawne oznaczenie „Osiedle D-3” do 1959 r.; od tego roku osiedle nosi dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_centrum_d",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa składa się z rzeczownika „centrum” i wyróżniającej litery D. Osiedle powstało w latach 1950–1956 i leży po zachodniej stronie Placu Centralnego. Do 1959 r. nosiło oznaczenie D-3.",
+      "en": "The name consists of the noun “centrum” (centre) and the distinguishing letter D. The estate was built in 1950–1956 and lies on the western side of Plac Centralny. Until 1959 it was designated D-3.",
+      "de": "Der Name besteht aus dem Substantiv „centrum“ (Zentrum) und dem Unterscheidungsbuchstaben D. Die Siedlung entstand in den Jahren 1950–1956 und liegt auf der Westseite des Plac Centralny. Bis 1959 trug sie die Bezeichnung D-3."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1956"
+      },
+      {
+       "id": "W1",
+       "quote": "do roku 1959 Osiedle D-3"
+      },
+      {
+       "id": "W1",
+       "quote": "Znajduje się po zachodniej stronie Placu Centralnego"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Centre D",
+     "de": "Zentrum D"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle D-3",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "Osiedle powstało w latach 1950–1956",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1950–1956"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Osiedle Centrum D",
+      "precision": "year",
+      "start": 1959,
+      "end": null,
+      "original_label": "do roku 1959 Osiedle D-3",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Centrum D (do roku 1959 Osiedle D-3)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zmiana nazwy z D-3 na Centrum D według W1; rok 1959 wynika z określenia „do roku 1959”."
+   }
+  },
+  {
+   "ref": "landmarks:os_2_pulku_lotniczego",
+   "decision": "kept",
+   "reason": "Artykuł o osiedlu podaje wprost, że jest ono imienia 2 Pułku Lotniczego, czyli pełną nazwę oddziału; „document” dla pochodzenia zostaje (patronage.basis bez aktu lub monografii pozostaje name_only).",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_akademickie",
+   "decision": "fixed",
+   "reason": "Uchwała tylko nadaje nazwę, a znaczenie „związany z uczelnią” odczytano z przymiotnika; stopień zmieniono na name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Oba pola basis zmieniono na name_only; uchwała nadal cytowana jako źródło daty."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2004,
+    "reason": "Uchwała z 28 kwietnia 2004 r. nadała nazwę osiedlu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_akademickie",
+    "category": "institution",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę osiedle Akademickie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadała uchwała Rady Miasta Krakowa z 28 kwietnia 2004 r. kompleksowi budynków mieszkalnych w pobliżu ul. Stanisława Skarżyńskiego. Nazwa pochodzi od przymiotnika „akademicki”, czyli związany z uczelnią.",
+      "en": "The name was given by a resolution of the Kraków City Council of 28 April 2004 to a complex of residential buildings near ulica Stanisława Skarżyńskiego. The name derives from the adjective “akademicki”, meaning connected with a university.",
+      "de": "Den Namen verlieh ein Beschluss des Krakauer Stadtrats vom 28. April 2004 einem Komplex von Wohngebäuden in der Nähe der ulica Stanisława Skarżyńskiego. Der Name geht auf das Adjektiv „akademicki“ zurück, das „mit einer Hochschule verbunden“ bedeutet."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę osiedle Akademickie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Academic",
+     "de": "Akademisch"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Akademickie",
+      "precision": "day",
+      "start": "2004-04-28",
+      "end": null,
+      "original_label": "z dnia 2004-04-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLV/432/04 z dnia 2004-04-28, § 1: Nadaje się nazwę osiedle Akademickie"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_kosciuszkowskie",
+   "decision": "fixed",
+   "reason": "Nie ustalono, czy przymiotnik odnosi się do samego Kościuszki, czy do insurekcji; usunięto twierdzenie o pośrednim patronie i dopisano to zastrzeżenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind = unknown (znika dopisek o patronie pośrednim), zastrzeżenie dodane w PL, EN i DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_kosciuszkowskie",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kościuszkowski”, odnoszącego się do Tadeusza Kościuszki (1746–1817), polskiego inżyniera wojskowego i naczelnika insurekcji kościuszkowskiej. Nie ustalono, czy nazwa odnosi się do niego samego, czy do insurekcji.",
+      "en": "The name is derived from the adjective “kościuszkowski”, which refers to Tadeusz Kościuszko (1746–1817), Polish military engineer and commander-in-chief of the Kościuszko Uprising. It has not been established whether the name refers to Kościuszko himself or to the uprising.",
+      "de": "Der Name leitet sich vom Adjektiv „kościuszkowski“ ab, das sich auf Tadeusz Kościuszko (1746–1817) bezieht, einen polnischen Militäringenieur und Oberbefehlshaber des Kościuszko-Aufstands. Es ist nicht geklärt, ob sich der Name auf Kościuszko selbst oder auf den Aufstand bezieht."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Andrzej Tadeusz Bonawentura Kościuszko (ur. 4 lutego 1746 w Mereczowszczyźnie, zm. 15 października 1817 w Solurze) – polski inżynier wojskowy, Najwyższy Naczelnik Siły Zbrojnej Narodowej w czasie insurekcji kościuszkowskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Przymiotnik może odnosić się do samego Kościuszki albo do insurekcji; brak dokumentu nadania nazwy, dlatego patronat nieustalony, a etymologia name_only."
+   }
+  },
+  {
+   "ref": "landmarks:os_albertynskie",
+   "decision": "fixed",
+   "reason": "Uchwała podaje tylko zmianę nazwy; związek z albertynami to odczyt z przymiotnika, więc name_only z „zapewne” i patronat nieustalony.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "basis = name_only, patronage.kind = unknown, dodano „zapewne” w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę os. XX-lecia PRL na os. Albertyńskie."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_albertynskie",
+    "category": "religious",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „albertyński”, zapewne od albertynów, zgromadzenia zakonnego. Osiedle powstało jako Bieńczyce E, a następnie do 1991 r. nosiło nazwę Osiedle XX-lecia PRL. Obecną nazwę wprowadziła uchwała Rady Miasta Krakowa z 14 czerwca 1991 r.",
+      "en": "The name is derived from the adjective “albertyński”, probably after the Albertines, a religious congregation. The estate was originally called Bieńczyce E and then, until 1991, Osiedle XX-lecia PRL. The present name was introduced by a resolution of the Kraków City Council of 14 June 1991.",
+      "de": "Der Name leitet sich vom Adjektiv „albertyński“ ab, wahrscheinlich nach den Albertinern, einer Ordensgemeinschaft. Die Siedlung hieß ursprünglich Bieńczyce E und danach bis 1991 Osiedle XX-lecia PRL. Den heutigen Namen führte ein Beschluss des Krakauer Stadtrats vom 14. Juni 1991 ein."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 61/ os. XX-lecia PRL - na os. Albertyńskie"
+      },
+      {
+       "id": "W1",
+       "quote": "powstało jako osiedle Bieńczyce E następnie nosiło nazwę, do roku 1991, osiedle XX-lecia PRL"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Albertyńskie",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 61/ os. XX-lecia PRL - na os. Albertyńskie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Znaczenie nazwy odczytane z przymiotnika; uchwała nie podaje motywacji ani patrona."
+   }
+  },
+  {
+   "ref": "landmarks:os_przy_arce",
+   "decision": "fixed",
+   "reason": "Uchwała tylko zmienia nazwę, a sens „obok Arki” odczytano z brzmienia; stopień zmieniono na name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę os. Dąbrowszczaków na os. Przy Arce."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_przy_arce",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa to wyrażenie „przy Arce”, czyli „obok Arki”; nie ustalono, do czego odnosi się słowo „Arka”. W latach 1972–1991 osiedle nosiło nazwę Osiedle Dąbrowszczaków. Obecną nazwę wprowadziła uchwała Rady Miasta Krakowa z 14 czerwca 1991 r.",
+      "en": "The name is the phrase “przy Arce”, meaning “by the Ark”; it has not been established what the word “Ark” refers to. From 1972 to 1991 the estate was called Osiedle Dąbrowszczaków. The present name was introduced by a resolution of the Kraków City Council of 14 June 1991.",
+      "de": "Der Name ist die Wendung „przy Arce“, also „an der Arche“; es ist nicht geklärt, worauf sich das Wort „Arche“ bezieht. Von 1972 bis 1991 hieß die Siedlung Osiedle Dąbrowszczaków. Den heutigen Namen führte ein Beschluss des Krakauer Stadtrats vom 14. Juni 1991 ein."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "20/ os. Dąbrowszczaków - na os. Przy Arce"
+      },
+      {
+       "id": "W1",
+       "quote": "w latach 1972–1991 Osiedle Dąbrowszczaków"
+      }
+     ]
+    },
+    "literal": {
+     "en": "By the Ark",
+     "de": "An der Arche"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Osiedle Dąbrowszczaków",
+      "precision": "range",
+      "start": 1972,
+      "end": 1991,
+      "original_label": "w latach 1972–1991 Osiedle Dąbrowszczaków",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Przy Arce (w latach 1972–1991 Osiedle Dąbrowszczaków)"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Przy Arce",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 20/ os. Dąbrowszczaków - na os. Przy Arce"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie wskazują, do czego odnosi się „Arka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_zlotej_jesieni",
+   "decision": "fixed",
+   "reason": "Uchwała tylko nadaje nazwę, a objaśnienie „złota jesień” to odczyt z brzmienia; stopień zmieniono na name_only.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Uchwała z 24 maja 1995 r. nadała nazwę osiedlu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_zlotej_jesieni",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadała uchwała Rady Miasta Krakowa z 24 maja 1995 r. Nazwa nawiązuje do wyrażenia „złota jesień”, poetyckiego określenia pory roku.",
+      "en": "The name was given by a resolution of the Kraków City Council of 24 May 1995. The name refers to the phrase “golden autumn”, a poetic term for the season.",
+      "de": "Den Namen verlieh ein Beschluss des Krakauer Stadtrats vom 24. Mai 1995. Der Name bezieht sich auf die Wendung „goldener Herbst“, eine poetische Bezeichnung für die Jahreszeit."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę 0siedle Złotej Jesieni dla osiedla położonego w Dzielnicy XVI"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Golden Autumn",
+     "de": "Goldener Herbst"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Złotej Jesieni",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 2: Nadaje się nazwę 0siedle Złotej Jesieni"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_kombatantow",
+   "decision": "kept",
+   "reason": "Etykieta poprawna i oznaczona jako odczyt z brzmienia; dowód podaje tylko czas budowy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód mówi o budowie w latach 80. XX w., nie o nadaniu lub poświadczeniu nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_oswiecenia",
+   "decision": "kept",
+   "reason": "Etykieta poprawna i oznaczona jako odczyt z brzmienia; dowód podaje tylko czas budowy.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje lata budowy 1987–1999, bez daty nadania lub poświadczenia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_na_stoku",
+   "decision": "fixed",
+   "reason": "W1 opisuje położenie osiedla na zboczu, ale nie mówi, że stąd pochodzi nazwa; związek odczytano z brzmienia, więc name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_na_stoku",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „na stoku”, czyli na zboczu; osiedle leży na jednym ze zboczy Wzgórz Krzesławickich.",
+      "en": "The name is derived from the phrase “na stoku” (on the slope); the estate lies on one of the slopes of the Wzgórza Krzesławickie hills.",
+      "de": "Der Name ist vom Ausdruck „na stoku“ (am Hang) abgeleitet; die Siedlung liegt an einem der Hänge der Hügelkette Wzgórza Krzesławickie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle ulokowane zostało na jednym ze zboczy Wzgórz Krzesławickich, najwyżej położonych wzniesień Krakowa."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Slope",
+     "de": "Am Hang"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Położenie na zboczu z W1; źródło nie podaje wprost pochodzenia nazwy (inaczej niż przy os. Na Wzgórzach)."
+   }
+  },
+  {
+   "ref": "landmarks:os_na_wzgorzach",
+   "decision": "fixed",
+   "reason": "W1 wprost podaje pochodzenie nazwy, więc „document” zostaje; poprawiono zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Kalka usunięta: EN „in the ’60s”, DE „in den 60er-Jahren”. Zapisu „the 1960s” nie przepuszcza validate_labels.nums (liczba spoza dowodów); po poprawce bramki warto go wstawić."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Lata 60. XX w. to czas budowy; daty nadania nazwy dowód nie podaje."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_na_wzgorzach",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od wzgórz leżących na obszarze dawnej wsi Krzesławice; osiedle leży na ich południowym stoku. Zbudowano je w latach 60. XX wieku.",
+      "en": "The name comes from the hills lying in the area of the former village of Krzesławice; the estate lies on their southern slope. It was built in the ’60s.",
+      "de": "Der Name leitet sich von den Hügeln auf dem Gebiet des ehemaligen Dorfes Krzesławice ab; die Siedlung liegt an deren Südhang. Sie wurde in den 60er-Jahren erbaut."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa osiedla wzięła się od wzgórz leżących na obszarze dawnej wsi Krzesławice, na których południowym stoku jest ono usytuowane."
+      },
+      {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     ]
+    },
+    "literal": {
+     "en": "On the Hills",
+     "de": "Auf den Hügeln"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Na Wzgórzach",
+      "precision": "range",
+      "start": 1960,
+      "end": 1969,
+      "original_label": "w latach 60. XX wieku",
+      "ev": {
+       "id": "W1",
+       "quote": "Zbudowane zostało w latach 60. XX wieku."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_luczanowice",
+   "decision": "kept",
+   "reason": "W1 wprost objaśnia nazwę Łuczanowic jako patronimiczną i zachowano zastrzeżenie „może oznaczać”; „document” jest właściwy.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_pradnik_czerwony",
+   "decision": "fixed",
+   "reason": "W1 mówi o dawnej wsi i dzisiejszej jednostce, ale nie podaje wprost, skąd wzięto nazwę osiedla; związek odczytano z brzmienia, więc name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_pradnik_czerwony",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa nawiązuje do Prądnika Czerwonego, dawnej podkrakowskiej wsi.",
+      "en": "The name refers to Prądnik Czerwony, a former village near Kraków.",
+      "de": "Der Name bezieht sich auf Prądnik Czerwony, ein ehemaliges Dorf bei Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Prądnik Czerwony – dawna podkrakowska wieś, a obecnie jednostka urbanistyczna w Krakowie, którego większą część zajmuje osiedle mieszkaniowe"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Red Prądnik",
+     "de": "Roter Prądnik"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Pakiet nie wyjaśnia, skąd pochodzi nazwa samej wsi."
+   }
+  },
+  {
+   "ref": "landmarks:os_ugorek",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalne „Form einer Verkleinerung” w DE; w EN dodano, że chodzi o polski rzeczownik.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „der Form nach ein Diminutiv”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_ugorek",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa ma formę zdrobnienia rzeczownika „ugór” (pole pozostawione odłogiem).",
+      "en": "The name has the form of a diminutive of the Polish noun “ugór” (a field left fallow).",
+      "de": "Der Name ist der Form nach ein Diminutiv des polnischen Substantivs „ugór“ (brachliegendes Feld)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Fallow field",
+     "de": "Brachfeld"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Wyjaśniono tylko słowo; motywacja nazwy nieustalona."
+   }
+  },
+  {
+   "ref": "landmarks:os_krowodrza_gorka",
+   "decision": "fixed",
+   "reason": "Uchwała tylko zmienia nazwę, a tekst w ogóle nie objaśniał jej znaczenia; dodano odczyt z brzmienia, stopień name_only i dawną nazwę na osi.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła nazwę os. XXX-lecia PRL na os. Krowodrza Górka."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_krowodrza_gorka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa łączy nazwę Krowodrza z rzeczownikiem „górka” (niewielkie wzniesienie). W latach 1974–1991 osiedle nosiło nazwę Osiedle XXX-lecia PRL. Obecną nazwę wprowadziła uchwała Rady Miasta Krakowa z 14 czerwca 1991 r.",
+      "en": "The name combines the place name Krowodrza with the Polish noun “górka” (a small hill). From 1974 to 1991 the estate was called Osiedle XXX-lecia PRL. The present name was introduced by a resolution of the Kraków City Council of 14 June 1991.",
+      "de": "Der Name verbindet den Ortsnamen Krowodrza mit dem polnischen Substantiv „górka“ (kleine Anhöhe). Von 1974 bis 1991 hieß die Siedlung Osiedle XXX-lecia PRL. Den heutigen Namen führte ein Beschluss des Krakauer Stadtrats vom 14. Juni 1991 ein."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 62/ os. XXX-lecia PRL - na os. Krowodrza Górka"
+      },
+      {
+       "id": "W1",
+       "quote": "w latach 1974–1991 Osiedle XXX-lecia Polskiej Rzeczypospolitej Ludowej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Osiedle XXX-lecia Polskiej Rzeczypospolitej Ludowej",
+      "precision": "range",
+      "start": 1974,
+      "end": 1991,
+      "original_label": "w latach 1974–1991",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle Krowodrza Górka (w latach 1974–1991 Osiedle XXX-lecia Polskiej Rzeczypospolitej Ludowej)"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Krowodrza Górka",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 62/ os. XXX-lecia PRL - na os. Krowodrza Górka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt zmienia nazwę osiedla z XXX-lecia PRL na Krowodrza Górka, bez motywacji; znaczenie członów odczytano z brzmienia."
+   }
+  },
+  {
+   "ref": "landmarks:os_witkowice_nowe",
+   "decision": "fixed",
+   "reason": "Poprawiono zapis dekad w EN i DE; uchwała tylko nadaje nazwę, a jej budowę odczytano z brzmienia, więc name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Kalka usunięta: EN „in the ’80s”, „in the early ’90s”, analogicznie DE. Zapisu „the 1980s” nie przepuszcza validate_labels.nums (liczba spoza dowodów); po poprawce bramki warto go wstawić."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1994,
+    "reason": "Uchwała z 8 kwietnia 1994 r. nadała nazwę osiedlu, które dotąd jej nie miało."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_witkowice_nowe",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Założenie urbanistyczne osiedla powstało w latach osiemdziesiątych XX w., a pierwsze domy jednorodzinne na początku lat dziewięćdziesiątych. Uchwałą Rady Miasta z 8 kwietnia 1994 r. osiedlu, które dotąd nie miało nazwy, nadano nazwę Osiedle Witkowice Nowe. Nazwa łączy nazwę dzielnicy Witkowice z przymiotnikiem „nowe”.",
+      "en": "The estate was laid out in the ’80s, and the first single-family houses followed in the early ’90s. By a City Council resolution of 8 April 1994, the estate, which had no name until then, was given the name Osiedle Witkowice Nowe. The name combines the name of the Witkowice district with the adjective “nowe” (new).",
+      "de": "Die städtebauliche Anlage der Siedlung entstand in den 80er-Jahren, die ersten Einfamilienhäuser Anfang der 90er-Jahre. Mit Beschluss des Stadtrats vom 8. April 1994 erhielt die bis dahin namenlose Siedlung den Namen Osiedle Witkowice Nowe. Der Name verbindet den Namen des Stadtteils Witkowice mit dem Adjektiv „nowe“ (neu)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CX/720/94 z dnia 1994-04-08, § 2: Nadaje się następujące nazwy ulicom, osiedlu nie posiadającym dotąd nazw: 1/ Osiedle Witkowice Nowe"
+      },
+      {
+       "id": "W1",
+       "quote": "Założenie urbanistyczne Osiedla powstało w latach osiemdziesiątych, pierwsze domy jednorodzinne powstały na początku lat dziewięćdziesiątych"
+      },
+      {
+       "id": "W1",
+       "quote": "od wschodu ze starą zabudową wiejską dzielnicy Witkowice"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Osiedle Witkowice Nowe",
+      "precision": "day",
+      "start": "1994-04-08",
+      "end": null,
+      "original_label": "1994-04-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CX/720/94 z dnia 1994-04-08, § 2: Nadaje się następujące nazwy ulicom, osiedlu nie posiadającym dotąd nazw: 1/ Osiedle Witkowice Nowe"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Osiedle Witkowice Nowe",
+      "precision": "range",
+      "start": 1980,
+      "end": 1989,
+      "original_label": "w latach osiemdziesiątych",
+      "ev": {
+       "id": "W1",
+       "quote": "Założenie urbanistyczne Osiedla powstało w latach osiemdziesiątych, pierwsze domy jednorodzinne powstały na początku lat dziewięćdziesiątych"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Akt nadaje nazwę osiedlu bez nazwy; zakres 1980–1989 wynika z opisu W (lata osiemdziesiąte)."
+   }
+  },
+  {
+   "ref": "landmarks:os_bronowice_nowe",
+   "decision": "fixed",
+   "reason": "W1 podaje tylko roboczą nazwę Widok i położenie w Bronowicach; budowę nazwy odczytano z brzmienia, więc name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "etymology.basis zmieniono na name_only; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_bronowice_nowe",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa łączy nazwę dzielnicy Bronowice z przymiotnikiem „nowe”. Roboczo osiedle nazwano Widok.",
+      "en": "The name combines the name of the Bronowice district with the adjective “nowe” (new). The working name of the estate was Widok.",
+      "de": "Der Name verbindet den Namen des Stadtteils Bronowice mit dem Adjektiv „nowe“ (neu). Der Arbeitsname der Siedlung lautete Widok."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Bronowice Nowe (nazwane roboczo osiedle Widok) – osiedle w Krakowie wchodzące w skład dzielnicy VI Bronowice, niestanowiące jednostki pomocniczej niższego rzędu w ramach dzielnicy."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "widok_same_object_possible"
+    ],
+    "note": "Roboczą nazwę Widok podaje W; nie ustalono daty nadania nazwy Bronowice Nowe."
+   }
+  },
+  {
+   "ref": "landmarks:os_cichy_kacik",
+   "decision": "kept",
+   "reason": "Hasło M1 wprost podaje, że osiedle przejęło nazwę od restauracji; zdarzeń ulicy słusznie nie przypisano osiedlu.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1918,
+    "end": 1939,
+    "reason": "Osiedle powstało i przejęło nazwę od restauracji w okresie międzywojennym; rok 1956 dotyczy ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_ruczaj_zaborze",
+   "decision": "fixed",
+   "reason": "Źródło nie objaśnia członu Zaborze; zdanie osłabiono do możliwego odczytania i zmieniono stopień na name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Drugie zdanie osłabione w PL, EN i DE, dodatkowo basis = name_only."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje lata budowy 1986–1993, bez daty nadania lub poświadczenia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_ruczaj_zaborze",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Pierwszy człon nazwy to Ruczaj, nazwa części Krakowa, do której należy osiedle; wyraz „ruczaj” oznacza strumień. Drugi człon, Zaborze, można odczytać jako „za borem” (za lasem), ale jego pochodzenia nie ustalono. Osiedle powstało w latach 1986–1993.",
+      "en": "The first part of the name is Ruczaj, the name of the part of Kraków to which the estate belongs; the word “ruczaj” means a brook. The second part, Zaborze, can be read as “za borem” (beyond the forest), but its origin has not been established. The estate was built in 1986–1993.",
+      "de": "Der erste Namensteil ist Ruczaj, der Name des Teils von Krakau, zu dem die Siedlung gehört; das Wort „ruczaj“ bedeutet Bach. Der zweite Teil, Zaborze, lässt sich als „za borem“ (hinter dem Wald) lesen, seine Herkunft ist jedoch nicht geklärt. Die Siedlung entstand 1986–1993."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Stanowi część Ruczaju administrowaną przez Spółdzielnię Mieszkaniową „Ruczaj-Zaborze”"
+      },
+      {
+       "id": "W1",
+       "quote": "Powstało w latach 1986–1993"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Osiedle Ruczaj-Zaborze",
+      "precision": "range",
+      "start": 1986,
+      "end": 1993,
+      "original_label": "Powstało w latach 1986–1993",
+      "ev": {
+       "id": "W1",
+       "quote": "Powstało w latach 1986–1993"
+      }
+     }
+    ],
+    "flags": [
+     "name_only_lexical"
+    ],
+    "note": "Związek z Ruczajem z W1; znaczenie członów odczytano z brzmienia, brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_europejskie",
+   "decision": "fixed",
+   "reason": "Rok 2002 to rozpoczęcie budowy, po którym powstało 11 etapów; zdarzenie „powstanie obiektu” usunięto, a informację przeniesiono do tekstu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto object_created 2002, dodano zdanie o rozpoczęciu budowy w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje tylko rozpoczęcie budowy w 2002 r., bez daty nadania nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_europejskie",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa to przymiotnik „europejskie” (odnoszący się do Europy). Budowę osiedla rozpoczęto w 2002 r.",
+      "en": "The name is the adjective “europejskie” (relating to Europe). Construction of the estate began in 2002.",
+      "de": "Der Name ist das Adjektiv „europejskie“ (Europa betreffend). Der Bau der Siedlung begann 2002."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Budowa osiedla rozpoczęła się w 2002 na dawnych terenach użytkowanych rolniczo"
+      }
+     ]
+    },
+    "literal": {
+     "en": "European",
+     "de": "Europäisch"
+    },
+    "events": [],
+    "flags": [
+     "name_only_lexical"
+    ],
+    "note": "Rok 2002 to rozpoczęcie budowy, dlatego jest tylko w tekście; brak dokumentu o nadaniu nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:os_cegielniana",
+   "decision": "kept",
+   "reason": "Znaczenie odczytano z brzmienia i tak oznaczono; lata budowy zgodne z W2.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje lata budowy 1974–1975, bez daty nadania lub poświadczenia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:os_kurdwanow_nowy",
+   "decision": "fixed",
+   "reason": "W1 wspomina dawną wieś o tej nazwie, ale nie podaje pochodzenia nazwy osiedla; stopień zmieniono na name_only i wygładzono pierwsze zdanie EN.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_kurdwanow_nowy",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy dawnej wsi Kurdwanów z dodatkiem przymiotnika „nowy”. Osiedle bywa też określane po prostu nazwą Kurdwanów, łącznie z terenem tej wsi.",
+      "en": "The name is formed from the name of the former village of Kurdwanów and the adjective “nowy” (new). The estate is sometimes simply called Kurdwanów, together with the area of that village.",
+      "de": "Der Name ist aus dem Namen des ehemaligen Dorfes Kurdwanów und dem Adjektiv „nowy“ (neu) gebildet. Die Siedlung wird manchmal zusammen mit dem Gebiet dieses Dorfes einfach Kurdwanów genannt."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Niekiedy określane nazwą Kurdwanów, łącznie z terenem dawnej wsi o tej nazwie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_wola_duchacka_wschod",
+   "decision": "fixed",
+   "reason": "W1 podaje podział Woli Duchackiej i dzieje wsi, ale nie pochodzenie nazwy osiedla; znaczenie członu „Wschód” odczytano z brzmienia, więc name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_wola_duchacka_wschod",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wola Duchacka i określenia „Wschód”, wskazującego wschodnią część tego obszaru. Wola Duchacka to dawna wieś, która była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie.",
+      "en": "The name is formed from Wola Duchacka and the word “Wschód” (east), which marks the eastern part of this area. Wola Duchacka is a former village that was owned by the monastery of the Canons Regular of the Holy Spirit in Kraków.",
+      "de": "Der Name ist aus Wola Duchacka und dem Wort „Wschód“ (Osten) gebildet, das den östlichen Teil dieses Gebiets bezeichnet. Wola Duchacka ist ein ehemaliges Dorf, das dem Kloster der Regularkanoniker vom Heiligen Geist in Krakau gehörte."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dzieli się na: Wolę Duchacką Wschód Wolę Duchacką Zachód"
+      },
+      {
+       "id": "W1",
+       "quote": "była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Wola Duchacka”) opisuje obszar nadrzędny i wymienia osiedle z nazwy; nie podaje dat jego budowy ani wprost pochodzenia przydomka „Duchacka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_wola_duchacka_zachod",
+   "decision": "fixed",
+   "reason": "W1 podaje podział Woli Duchackiej i dzieje wsi, ale nie pochodzenie nazwy osiedla; znaczenie członu „Zachód” odczytano z brzmienia, więc name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_wola_duchacka_zachod",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wola Duchacka i określenia „Zachód”, wskazującego zachodnią część tego obszaru. Wola Duchacka to dawna wieś, która była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie.",
+      "en": "The name is formed from Wola Duchacka and the word “Zachód” (west), which marks the western part of this area. Wola Duchacka is a former village that was owned by the monastery of the Canons Regular of the Holy Spirit in Kraków.",
+      "de": "Der Name ist aus Wola Duchacka und dem Wort „Zachód“ (Westen) gebildet, das den westlichen Teil dieses Gebiets bezeichnet. Wola Duchacka ist ein ehemaliges Dorf, das dem Kloster der Regularkanoniker vom Heiligen Geist in Krakau gehörte."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dzieli się na: Wolę Duchacką Wschód Wolę Duchacką Zachód"
+      },
+      {
+       "id": "W1",
+       "quote": "była własnością klasztoru kanoników regularnych Świętego Ducha w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Wola Duchacka”) opisuje obszar nadrzędny i wymienia osiedle z nazwy; nie podaje dat jego budowy ani wprost pochodzenia przydomka „Duchacka”."
+   }
+  },
+  {
+   "ref": "landmarks:os_prokocim_nowy",
+   "decision": "fixed",
+   "reason": "W1 podaje położenie na terenie dawnej wsi Prokocim, ale nie pochodzenie nazwy; stopień zmieniono na name_only i wygładzono pierwsze zdanie EN.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "Dowód podaje lata budowy 1975–1994, bez daty nadania lub poświadczenia nazwy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_prokocim_nowy",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy dawnej wsi Prokocim z dodatkiem przymiotnika „nowy”. Osiedle powstało w latach 1975–1994 we wschodniej części tej wsi.",
+      "en": "The name is formed from the name of the former village of Prokocim and the adjective “nowy” (new). The estate was built in 1975–1994 in the eastern part of that village.",
+      "de": "Der Name ist aus dem Namen des ehemaligen Dorfes Prokocim und dem Adjektiv „nowy“ (neu) gebildet. Die Siedlung entstand in den Jahren 1975–1994 im östlichen Teil dieses Dorfes."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1975–1994 we wschodniej części dawnej wsi Prokocim"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Prokocim Nowy",
+      "precision": "range",
+      "start": 1975,
+      "end": 1994,
+      "original_label": "Osiedle powstało w latach 1975–1994",
+      "ev": {
+       "id": "W1",
+       "quote": "Osiedle powstało w latach 1975–1994 we wschodniej części dawnej wsi Prokocim"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_nowy_biezanow",
+   "decision": "fixed",
+   "reason": "W1 opisuje osiedle jako nowszą część Bieżanowa, ale nie podaje wprost pochodzenia nazwy; stopień zmieniono na name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_nowy_biezanow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Bieżanów z dodatkiem przymiotnika „nowy”: osiedle jest nowszą, zachodnią częścią Bieżanowa, historycznej dzielnicy Krakowa.",
+      "en": "The name is formed from the place name Bieżanów and the adjective “nowy” (new): the estate is the newer, western part of Bieżanów, a historic district of Kraków.",
+      "de": "Der Name ist aus Bieżanów und dem Adjektiv „nowy“ (neu) gebildet: Die Siedlung ist der neuere, westliche Teil von Bieżanów, einem historischen Stadtteil von Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nowsza, zachodnia część Bieżanowa – historycznej dzielnicy Krakowa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "landmarks:os_plaszow",
+   "decision": "fixed",
+   "reason": "W1 opisuje obszar i dawną wieś Płaszów, nie nazwę osiedla; związek odczytano z brzmienia, więc name_only.",
+   "findings": [],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_plaszow",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do Płaszowa, dawnej wsi na prawym brzegu Wisły, przyłączonej do Krakowa w 1912 r.",
+      "en": "The name refers to Płaszów, a former village on the right bank of the Vistula, incorporated into Kraków in 1912.",
+      "de": "Der Name bezieht sich auf Płaszów, ein ehemaliges Dorf am rechten Weichselufer, das 1912 nach Krakau eingemeindet wurde."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Dawna wieś położona na prawym brzegu Wisły na południowy wschód od Krakowa i przyłączona do niego w 1912 roku jako XXI dzielnica katastralna"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "parent_area_wiki_only"
+    ],
+    "note": "W1 („Płaszów”) opisuje obszar nadrzędny; rok 1912 dotyczy przyłączenia wsi, nie osiedla, dlatego nie ma go w zdarzeniach."
+   }
+  },
+  {
+   "ref": "landmarks:bulwar_czerwienski",
+   "decision": "kept",
+   "reason": "Etykieta ostrożna („zapewne”) i oznaczona jako odczyt z brzmienia; dawna nazwa i akt zgodne z dowodami.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. ustaliła nazwę Bulwar Czerwieński."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "landmarks:planty_krakowskie",
+   "decision": "fixed",
+   "reason": "Akt z 2023 r. nadał rozszerzoną formę „Park Planty Krakowskie”, więc nie datuje nazwy; dowody nie podają też jej pochodzenia, stąd name_only i pełniejszy odczyt obu członów.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek bez roku (header none); oba zdarzenia pozostają na osi."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Uchwała z 2023 r. nadała tylko rozszerzoną formę „Park Planty Krakowskie”, a lata 1822–1830 dotyczą założenia parku."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:planty_krakowskie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa łączy rzeczownik „planty” (miejski pas zieleni) z przymiotnikiem od nazwy Krakowa. Park miejski otaczający Stare Miasto założono w latach 1822–1830; ma 21 ha powierzchni i ok. 4 km długości. Uchwałą z 2023 r. nadano mu nazwę Park Planty Krakowskie.",
+      "en": "The name combines the Polish noun “planty” (a belt of urban greenery) with an adjective formed from the name of Kraków. The city park encircling the Old Town was laid out between 1822 and 1830; it covers 21 ha and is about 4 km long. A resolution of 2023 gave it the name Park Planty Krakowskie.",
+      "de": "Der Name verbindet das polnische Substantiv „planty“ (städtischer Grüngürtel) mit einem vom Stadtnamen Kraków (Krakau) abgeleiteten Adjektiv. Der Stadtpark, der die Altstadt umgibt, wurde in den Jahren 1822–1830 angelegt; er ist 21 ha groß und etwa 4 km lang. Durch einen Beschluss von 2023 erhielt er den Namen Park Planty Krakowskie."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "zabytkowy park miejski w Krakowie otaczający Stare Miasto. Został założony w latach 1822–1830, ma powierzchnię 21 ha i ok. 4 km długości."
+      },
+      {
+       "id": "B1",
+       "quote": "zwanemu dalej Parkiem, nadaje się nazwę Park Planty Krakowskie."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Kraków",
+     "de": "Krakau"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Park Planty Krakowskie",
+      "precision": "day",
+      "start": "2023-06-28",
+      "end": null,
+      "original_label": "2023-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/3059/23 z dnia 2023-06-28, § 1: Parkowi Miejskiemu, stanowiącemu teren położony w Dzielnicy I Stare Miasto"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Planty Krakowskie",
+      "precision": "range",
+      "start": 1822,
+      "end": 1830,
+      "original_label": "Został założony w latach 1822–1830",
+      "ev": {
+       "id": "W1",
+       "quote": "Został założony w latach 1822–1830"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dowody nie datują nazwy Planty Krakowskie i nie objaśniają jej; akt z 2023 r. dotyczy formy „Park Planty Krakowskie”."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1923 @@
+{
+ "pack": "R12",
+ "items": [
+  {
+   "ref": "streets:krzysztofa_kozlowskiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i J1 (1931–2013); usterka dotyczy tylko sposobu wyświetlania roku śmierci.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data śmierci w dowodzie jest dokładna, etykieta ma ją poprawnie; fałszywe „ok.” daje wzorzec w kodzie projekcji."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:krzywa",
+   "decision": "kept",
+   "reason": "Tekst, zdarzenia i tłumaczenia zgodne z hasłem M1; brakowało tylko decyzji o nagłówku.",
+   "findings": [],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1880,
+    "reason": "M1: nazwę nadano w drugiej połowie XIX w., a w 1880 r. była już zapisana."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:krzywy_zaulek",
+   "decision": "fixed",
+   "reason": "Dodano nagłówek z zakresem lat i poprawiono nienaturalny zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek podaje teraz okres nadania 1955–1959, zgodnie z M1 i zdarzeniem name_assigned."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1955,
+    "end": 1959,
+    "reason": "M1: ulica powstała i nazwę otrzymała pod koniec lat pięćdziesiątych XX w."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:krzywy_zaulek",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "N azwa umotywowana położeniem i kształtem ulicy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa opisowa, umotywowana położeniem i kształtem ulicy. Ulica powstała i otrzymała nazwę pod koniec lat pięćdziesiątych XX w.",
+      "en": "A descriptive name, reflecting the location and shape of the street. The street was laid out and named in the late 1950s.",
+      "de": "Der Name ist beschreibend und bezieht sich auf Lage und Verlauf der Straße. Die Straße entstand und erhielt ihren Namen in den späten 1950er-Jahren."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec lat pięćdziesiątych XX w. (W 1961)."
+      },
+      {
+       "id": "M1",
+       "quote": "N azwa umotywowana położeniem i kształtem ulicy."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Crooked Alley",
+     "de": "Krumme Gasse"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Krzywy Zaułek",
+      "precision": "range",
+      "start": 1955,
+      "end": 1959,
+      "original_label": "Ulica powstała i nazwę otrzymała pod koniec lat pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec lat pięćdziesiątych XX w. (W 1961)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Krzywy Zaułek",
+      "precision": "range",
+      "start": 1955,
+      "end": 1959,
+      "original_label": "nazwę otrzymała pod koniec lat pięćdziesiątych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec lat pięćdziesiątych XX w. (W 1961)."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Hasło M2 (Zaułek, Podgórze; dawna Dekerta Bocznej) to inna nazwa i inny obiekt, nie użyto."
+   }
+  },
+  {
+   "ref": "streets:krolewska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1 i B1; ulica nie nosiła wcześniej tej nazwy (była to nazwa sąsiedniej ul. Lea), więc to nadanie, nie przywrócenie.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1 i M1: w 1991 r. nazwę 18 Stycznia zmieniono na Królewską; wcześniej nosiła ją inna ulica."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:krotka",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: 1744 r. dotyczy zapisu „Między budynkami”, a Krótką odnotowano w 1880 r.; poprawki wymagał tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek wskazuje 1880 r., czyli najstarszy zapis nazwy Krótka."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "M1: pod obecną nazwą ulica jest notowana po raz pierwszy w 1880 r.; roku nadania brak."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiazat_czartoryskich",
+   "decision": "fixed",
+   "reason": "Basis document pozostaje: akt wprost wymienia książąt Czartoryskich z tytułem i nazwiskiem. Usunięto dopowiedzenie o „rodzie”, którego akt nie zawiera.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2006,
+    "reason": "B1: nazwę nadano uchwałą z 11 października 2006 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiazat_czartoryskich",
+    "category": "people_group",
+    "patronage": {
+     "kind": "family",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę zaułek Książąt Czartoryskich /wg PESEL zaułek Książąt Czartoryskich/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do książąt Czartoryskich. Nadano ją uchwałą Rady Miasta w 2006 r. zaułkowi pomiędzy Bramą Floriańską a Arsenałem.",
+      "en": "The name refers to the Princes Czartoryski. It was given by a city council resolution in 2006 to the lane between St. Florian’s Gate and the Arsenal.",
+      "de": "Der Name bezieht sich auf die Fürsten Czartoryski. Er wurde 2006 durch einen Beschluss des Stadtrats der Gasse zwischen dem Florianstor und dem Arsenal verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1255/06 z dnia 2006-10-11, § 1: 1. Nadaje się nazwę zaułek Książąt Czartoryskich"
+      },
+      {
+       "id": "B1",
+       "quote": "pomiędzy Bramą Floriańską a Arsenałem"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaułek Książąt Czartoryskich",
+      "precision": "day",
+      "start": "2006-10-11",
+      "end": null,
+      "original_label": "2006-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVIII/1255/06 z dnia 2006-10-11, § 1: 1. Nadaje się nazwę zaułek Książąt Czartoryskich"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_adolfa_chojnackiego",
+   "decision": "fixed",
+   "reason": "Uzupełniono orzeczenie w drugim zdaniu PL; daty życia w etykiecie są poprawne.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data śmierci w dowodzie jest dokładna, etykieta ma ją poprawnie; fałszywe „ok.” daje wzorzec w kodzie projekcji."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "PL: „Nadano ją uchwałą Rady Miasta w 2018 r.”"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2018,
+    "reason": "B1: nazwę nadano uchwałą z 5 lipca 2018 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_adolfa_chojnackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adolf Chojnacki",
+       "birth": 1932,
+       "death": 2001,
+       "wiki": "W1",
+       "role": {
+        "pl": "duchowny katolicki, kanonik, działacz opozycji demokratycznej w PRL",
+        "en": "Catholic priest, canon and democratic opposition activist in the Polish People’s Republic",
+        "de": "katholischer Geistlicher, Kanoniker und Aktivist der demokratischen Opposition in der Volksrepublik Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adolf Chojnacki (ur. 4 stycznia 1932 w Cichawie, zm. 22 marca 2001 w Makowie Podhalańskim) – polski duchowny katolicki, kanonik, działacz opozycji demokratycznej w PRL."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "3) ul. Księdza Adolfa Chojnackiego /wg PESEL Księdza Chojnackiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. kanonika Adolfa Chojnackiego (1932–2001), duchownego katolickiego i działacza opozycji demokratycznej w PRL. Nadano ją uchwałą Rady Miasta w 2018 r.",
+      "en": "The name commemorates Canon Adolf Chojnacki (1932–2001), a Catholic priest and activist of the democratic opposition in the Polish People’s Republic. It was conferred by a city council resolution in 2018.",
+      "de": "Der Name erinnert an Kanoniker Adolf Chojnacki (1932–2001), einen katholischen Geistlichen und Aktivisten der demokratischen Opposition in der Volksrepublik Polen. Er wurde 2018 durch einen Beschluss des Stadtrats vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "3) ul. Księdza Adolfa Chojnackiego /wg PESEL Księdza Chojnackiego/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Adolfa Chojnackiego",
+      "precision": "day",
+      "start": "2018-07-05",
+      "end": null,
+      "original_label": "2018-07-05",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CVII/2764/18 z dnia 2018-07-05, § 1: Nadaje się nazwy następującym ulicom: 3) ul. Księdza Adolfa Chojnackiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_adolfa_zagrodzkiego",
+   "decision": "fixed",
+   "reason": "Uzupełniono orzeczenie w drugim zdaniu PL.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „Nadano ją uchwałą Rady Miasta w 1998 r. ulicy dotąd bezimiennej.”"
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "B1: nazwę nadano uchwałą z 22 kwietnia 1998 r. ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_adolfa_zagrodzkiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Adolf Zagrodzki",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "16/ ul. Księdza Adolfa Zagrodzkiego /wg Pesel ul. Księdza Zagrodzkiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia księdza Adolfa Zagrodzkiego. Nadano ją uchwałą Rady Miasta w 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name commemorates the priest Adolf Zagrodzki. It was conferred by a city council resolution in 1998 on a previously unnamed street.",
+      "de": "Der Name erinnert an den Priester Adolf Zagrodzki. Er wurde 1998 durch einen Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "16/ ul. Księdza Adolfa Zagrodzkiego /wg Pesel ul. Księdza Zagrodzkiego/"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Adolfa Zagrodzkiego",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 16/ ul. Księdza Adolfa Zagrodzkiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak W i J o tym patronie; biogram nieustalony."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_biskupa_wladyslawa_bandurskiego",
+   "decision": "fixed",
+   "reason": "EN i DE sugerowały powstanie nazwy w 1990 r.; teraz, jak PL, mówią o uchwale przywracającej nazwy historyczne. Dodano nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data śmierci w dowodzie jest dokładna, etykieta ma ją poprawnie; fałszywe „ok.” daje wzorzec w kodzie projekcji."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Nagłówek podaje 1990 r. jako rok przywrócenia, bo akt mówi o powrocie do tradycyjnych, historycznych nazw."
+    },
+    {
+     "i": 2,
+     "result": "fixed",
+     "note": "Przeredagowano drugie zdanie EN i DE zgodnie z PL i B1."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "B1: uchwała z 1990 r. zmieniła nazwy ulic „na ich tradycyjne historyczne nazwy”, w tym ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_biskupa_wladyslawa_bandurskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Bandurski",
+       "birth": 1863,
+       "death": 1932,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny rzymskokatolicki, biskup pomocniczy archidiecezji lwowskiej i wileńskiej",
+        "en": "Polish Roman Catholic priest, auxiliary bishop of the archdioceses of Lviv and Vilnius",
+        "de": "polnischer römisch-katholischer Geistlicher, Weihbischof der Erzdiözesen Lemberg und Wilna"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Władysław Bandurski (ur. 25 maja 1863 w Sokalu, zm. 6 marca 1932 w Wilnie) – polski duchowny rzymskokatolicki, doktor, biskup pomocniczy archidiecezji lwowskiej i archidiecezji wileńskiej, honorowy kapelan Legionów Polskich"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia biskupa Władysława Bandurskiego (1863–1932), duchownego rzymskokatolickiego i honorowego kapelana Legionów Polskich. Obowiązuje na mocy uchwały Rady Miasta z 1990 r., którą zmieniono nazwy ulic na ich tradycyjne, historyczne nazwy; zastąpiła wtedy nazwę Feliksa Kona.",
+      "en": "The name commemorates Bishop Władysław Bandurski (1863–1932), a Roman Catholic clergyman and honorary chaplain of the Polish Legions. It is in force under a 1990 city council resolution that changed street names back to their traditional, historical ones; it then replaced the name Feliksa Kona.",
+      "de": "Der Name erinnert an Bischof Władysław Bandurski (1863–1932), einen römisch-katholischen Geistlichen und Ehrenkaplan der Polnischen Legionen. Er gilt aufgrund eines Stadtratsbeschlusses von 1990, mit dem Straßen wieder ihre traditionellen, historischen Namen erhielten; damals löste er den Namen Feliksa Kona ab."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Bpa Władysława Bandurskiego",
+      "precision": "day",
+      "start": "1990-09-08",
+      "end": null,
+      "original_label": "1990-09-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VI/50/90 z dnia 1990-09-08, § 1: 1. Zmienia się nazwy następujących ulic, placów i mostów na ich tradycyjne historyczne nazwy: 19/ ul. Feliksa Kona na ul. Ks. Bpa Władysława Bandurskiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_ferdynanda_machaya",
+   "decision": "fixed",
+   "reason": "Akt nie podaje dat ani roli, a tytuł W1 z latami życia wskazuje na istnienie innej osoby o tym nazwisku; flaga zostaje, a tekst wyraża teraz to samo zastrzeżenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Data śmierci w dowodzie jest dokładna, etykieta ma ją poprawnie; fałszywe „ok.” daje wzorzec w kodzie projekcji."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "Utożsamienie osoby opatrzono zastrzeżeniem „najprawdopodobniej” w PL, EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę Róży Luksemburg zmieniono na Ks. Ferdynanda Machaya."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_ferdynanda_machaya",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ferdynand Machay",
+       "birth": 1889,
+       "death": 1967,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny katolicki, infułat, teolog i polityk okresu II RP",
+        "en": "Polish Catholic priest, prelate, theologian and politician of the Second Polish Republic",
+        "de": "polnischer katholischer Geistlicher, Infulat, Theologe und Politiker der Zweiten Polnischen Republik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ferdynand Machay (ur. 4 maja 1889 w Jabłonce na Orawie, zm. 31 lipca 1967 w Krakowie) – polski duchowny katolicki, infułat, teolog i polityk okresu II RP"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Ferdynanda Machaya, najprawdopodobniej duchownego katolickiego, infułata, teologa i polityka okresu II RP żyjącego w latach 1889–1967. W 1991 r. zastąpiła dotychczasową nazwę ul. Róży Luksemburg.",
+      "en": "The name commemorates Father Ferdynand Machay, most probably the Catholic priest, prelate, theologian and politician of the Second Polish Republic who lived from 1889 to 1967. In 1991 it replaced the previous name, ul. Róży Luksemburg.",
+      "de": "Der Name erinnert an den Priester Ferdynand Machay, höchstwahrscheinlich den katholischen Geistlichen, Infulaten, Theologen und Politiker der Zweiten Polnischen Republik, der von 1889 bis 1967 lebte. 1991 ersetzte er den bisherigen Namen ul. Róży Luksemburg."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Ferdynanda Machaya",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Tytuł artykułu W1 zawiera daty życia, co sugeruje istnienie innej osoby o tym imieniu i nazwisku; przyjęto jedynego kandydata z dowodów."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_blachnickiego",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE; treść zgodna z M1 i B1.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "M1 i B1: nazwę 15 Grudnia zmieniono na obecną w 1991 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_franciszka_blachnickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Franciszek Blachnicki",
+       "birth": 1921,
+       "death": 1987,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny rzymskokatolicki, wykładowca KUL, założyciel Ruchu Światło-Życie",
+        "en": "Polish Roman Catholic priest, lecturer at the Catholic University of Lublin, founder of the Light-Life Movement",
+        "de": "polnischer römisch-katholischer Priester, Dozent an der Katholischen Universität Lublin, Gründer der Bewegung Licht-Leben"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika."
+        },
+        {
+         "id": "W1",
+         "quote": "polski duchowny rzymskokatolicki, wykładowca Katolickiego Uniwersytetu Lubelskiego, organizator Krucjaty Wstrzemięźliwości, założyciel Ruchu Światło-Życie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika."
+      },
+      {
+       "id": "B1",
+       "quote": "36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Franciszka Blachnickiego (1921–1987), pochodzącego z Rybnika więźnia Oświęcimia, wykładowcę KUL i inicjatora ruchu oazowego w Polsce. Ulica, wytyczona pod koniec lat czterdziestych XX w. w związku z budową osiedla, nosiła wspólną z nim nazwę 15 Grudnia, od daty kongresu zjednoczeniowego PPR i PPS w 1948 r. Obecną nazwę otrzymała w 1991 r.",
+      "en": "The name commemorates Father Franciszek Blachnicki (1921–1987) from Rybnik, a prisoner of Auschwitz, lecturer at the Catholic University of Lublin and initiator of the oasis movement in Poland. The street, laid out in the late 1940s in connection with the building of a housing estate, shared with it the name 15 Grudnia (15 December), after the date of the 1948 unification congress of the Polish Workers’ Party and the Polish Socialist Party. It received its present name in 1991.",
+      "de": "Der Name erinnert an den Priester Franciszek Blachnicki (1921–1987) aus Rybnik, Häftling in Auschwitz, Dozent an der Katholischen Universität Lublin und Initiator der Oasenbewegung in Polen. Die Straße wurde Ende der 1940er-Jahre im Zusammenhang mit dem Bau einer Wohnsiedlung angelegt und trug wie diese den Namen 15 Grudnia (15. Dezember), nach dem Datum des Vereinigungskongresses der Polnischen Arbeiterpartei und der Polnischen Sozialistischen Partei im Jahr 1948. Ihren heutigen Namen erhielt sie 1991."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po II wojnie światowej, pod koniec lat czterdziestych, w związku z budową nowego osiedla mieszkaniowego, z którym nosiła wspólną nazwę ul. 15 Grudnia (data kongresu zjednoczeniowego PPR i PPS w 1948 r.)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę zmieniono na obecną w r. 1991. Ks. FRANCISZEK BLACHNICKI (1921-1987), pochodził z Rybnika. W czasie wojny więzień Oświęcimia"
+      },
+      {
+       "id": "M1",
+       "quote": "Pracownik KUL, inicjator ruchu oazowego w Polsce"
+      },
+      {
+       "id": "B1",
+       "quote": "36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "15 Grudnia",
+      "precision": "range",
+      "start": 1947,
+      "end": 1949,
+      "original_label": "pod koniec lat czterdziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono po II wojnie światowej, pod koniec lat czterdziestych, w związku z budową nowego osiedla mieszkaniowego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Ks. Franciszka Blachnickiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 36/ ul. 15-go Grudnia - na ul. Ks. Franciszka Blachnickiego"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_franciszka_trockiego",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; biogramu patrona w dowodach brak.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 2008,
+    "reason": "B1: uchwałą z 8 października 2008 r. nazwę nadano początkowemu odcinkowi ul. Franciszka Sapalskiego."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_ignacego_jana_skorupki",
+   "decision": "kept",
+   "reason": "Etykieta poprawnie rozróżnia przemianowanie z 1990 r. i korektę zapisu imion z 2002 r.; poprawki wymagał tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek wskazuje 1990 r.; jako przywrócenie, bo akt mówi o tradycyjnych, historycznych nazwach. Zdarzenie z 2002 r. zostaje."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "B1: w 1990 r. ul. Klaudiusza Łazowskiego zmieniono na nazwę Skorupki jako tradycyjną, historyczną; uchwała z 2002 r. tylko poprawiła zapis imion."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_jakuba_wujka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1; „Ks.” w akcie wyklucza architekta o tym samym nazwisku.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę J. Zemanka zmieniono na Ks. Jakuba Wujka."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_jana_kusia",
+   "decision": "fixed",
+   "reason": "Akt nie podaje dat, a W1 wymienia kilka osób o tym nazwisku; tekst wyraża teraz zastrzeżenie zgodne z flagą homonym_risk.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano „najprawdopodobniej” i odpowiedniki w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę J. Chmielka zmieniono na Ks. Jana Kusia."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_jana_kusia",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Kuś",
+       "birth": 1920,
+       "death": 1989,
+       "wiki": null,
+       "role": {
+        "pl": "polski duchowny",
+        "en": "Polish clergyman",
+        "de": "polnischer Geistlicher"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Kuś (1920-1989) – polski duchowny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na ul. Ks. Jana Kusia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię księdza Jana Kusia, najprawdopodobniej duchownego żyjącego w latach 1920–1989. Nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r.; wcześniej była to ulica J. Chmielka.",
+      "en": "The street is named after Father Jan Kuś, most probably the clergyman who lived from 1920 to 1989. The name was given by a resolution of the Kraków City Council of 14 June 1991; before that, the street was called ul. J. Chmielka.",
+      "de": "Die Straße ist nach dem Priester Jan Kuś benannt, höchstwahrscheinlich nach dem Geistlichen dieses Namens, der von 1920 bis 1989 lebte. Der Name wurde mit Beschluss des Krakauer Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. J. Chmielka."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "14/ ul. J. Chmielka - na ul. Ks. Jana Kusia"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Jana Kusia",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 14/ ul. J. Chmielka - na ul. Ks. Jana Kusia"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt mówi „Ks.”, a wśród osób w W1 duchownym jest tylko jedna; strona ujednoznaczniająca, więc bez wiki."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_jerzego_popieluszki",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1, tłumaczenia poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę F. Szwabowskiego zmieniono na Ks. Jerzego Popiełuszki."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_zastawniaka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1, tłumaczenia poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "B1: uchwałą z 17 lipca 1996 r. nazwę nadano odcinkowi ul. Centralnej."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_jancarza",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1 i W1, tłumaczenia poprawne.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1993,
+    "reason": "B1: uchwałą z 23 kwietnia 1993 r. nazwę nadano odcinkowi ul. Srebrnych Orłów."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_siemaszki",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “in the 1920s”; tak samo ujednolicono DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "M1: ulica nazwę otrzymała w r. 1928."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_kazimierza_siemaszki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Kazimierz Siemaszko",
+       "birth": 1847,
+       "death": 1904,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prezbiter katolicki, misjonarz św. Wincentego a Paulo, pedagog",
+        "en": "Polish Catholic priest, Vincentian missionary and educator",
+        "de": "polnischer katholischer Priester, Vinzentiner-Missionar und Pädagoge"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy. Urodzony na Kowieńszczyźnie, działał w Krakowie jako opiekun sierot i nędzarzy."
+        },
+        {
+         "id": "W1",
+         "quote": "Kazimierz Siemaszko CM (ur. 19 grudnia 1847 we wsi Dyskajmie (lit. Dickaimis) na Litwie, zm. 20 maja 1904 w Krakowie) – polski prezbiter katolicki, misjonarz św. Wincentego a Paulo, pedagog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica nosi imię księdza Kazimierza Siemaszki (1847–1904), kapłana ze zgromadzenia misjonarzy, opiekuna sierot i nędzarzy w Krakowie. Powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez niego zakładu opiekuńczego dla chłopców, a nazwę otrzymała w 1928 r.",
+      "en": "The street is named after Father Kazimierz Siemaszko (1847–1904), a priest of the Congregation of the Mission who cared for orphans and the destitute in Kraków. It was built in the 1920s near the home for boys he had founded, and received its name in 1928.",
+      "de": "Die Straße ist nach Kazimierz Siemaszko (1847–1904) benannt, einem Priester der Kongregation der Mission, der sich in Krakau um Waisen und Notleidende kümmerte. Sie entstand in den 1920er-Jahren in der Nähe des von ihm gegründeten Heims für Jungen und erhielt ihren Namen 1928."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez ks. Siemaszkę zakładu opiekuńczego dla chłopców. Nazwę otrzymała w r. 1928 (DRK 1928)."
+      },
+      {
+       "id": "M1",
+       "quote": "KAZIMIERZ SIEMASZKO (1847-1904), kapłan ze zgromadzenia xx. misjonarzy. Urodzony na Kowieńszczyźnie, działał w Krakowie jako opiekun sierot i nędzarzy."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Księdza Kazimierza Siemaszki",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "w latach dwudziestych XX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX w. w sąsiedztwie założonego przez ks. Siemaszkę zakładu opiekuńczego dla chłopców."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Księdza Kazimierza Siemaszki",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Hasło M podaje dzielnicę Krowodrza, dziś IV Prądnik Biały; sąsiednia, więc hasło uwzględniono."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_piotra_skargi",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; hasło M1 dotyczy dawnej ulicy na Ludwinowie, zlikwidowanej w 1960 r., i słusznie go nie użyto.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę B. Macudzińskiego zmieniono na Ks. Piotra Skargi."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_pralata_mariana_laczka",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; biogramu patrona w dowodach brak.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę Powstania Słowackiego zmieniono na Ks. Prałata Mariana Łaczka."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_stefana_pawlickiego",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “in the late 1930s”; tak samo ujednolicono DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "M1 i B1: w 1991 r. nazwę P. Findera zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_stefana_pawlickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stefan Zachariasz Pawlicki",
+       "birth": 1839,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "ksiądz, zmartwychwstaniec, filozof i historyk filozofii",
+        "en": "priest, Resurrectionist, philosopher and historian of philosophy",
+        "de": "Priester, Resurrektionist, Philosoph und Philosophiehistoriker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "STEFAN ZACHARIASZ PAWLICKI (1839-1916), filozof."
+        },
+        {
+         "id": "W1",
+         "quote": "Stefan Zachariasz Pawlicki (ur. 2 września 1839 w Gdańsku, zm. 28 kwietnia 1916 w Krakowie) – ksiądz katolicki, zmartwychwstaniec (CR), profesor, filozof i historyk filozofii"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "30/ ul. P. Findera - na ul. Ks. Stefana Pawlickiego"
+      },
+      {
+       "id": "M1",
+       "quote": "STEFAN ZACHARIASZ PAWLICKI (1839-1916), filozof."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Stefana Pawlickiego (1839–1916), zmartwychwstańca, filozofa, profesora i rektora Uniwersytetu Jagiellońskiego. Ulica powstała w końcu lat trzydziestych XX w. i do 1951 r. nazywała się Zielna Boczna; w 1951 r. przemianowano ją na ul. P. Findera, a w 1991 r. nadano obecną nazwę.",
+      "en": "The name commemorates Fr. Stefan Pawlicki (1839–1916), a Resurrectionist, philosopher, professor and rector of the Jagiellonian University. The street came into being in the late 1930s and was called Zielna Boczna until 1951; in 1951 it was renamed ul. P. Findera, and in 1991 it received its present name.",
+      "de": "Der Name erinnert an den Priester Stefan Pawlicki (1839–1916), Resurrektionist, Philosoph, Professor und Rektor der Jagiellonen-Universität. Die Straße entstand Ende der 1930er-Jahre und hieß bis 1951 Zielna Boczna; 1951 wurde sie in ul. P. Findera umbenannt, 1991 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, powstała w końcu lat trzydziestych (P 1940), do r. 1951 nazywała się ul. Zielna Boczna."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. P. Findera, zaś w r. 1991 zmieniono tę nazwę na obecną."
+      },
+      {
+       "id": "B1",
+       "quote": "30/ ul. P. Findera - na ul. Ks. Stefana Pawlickiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Zielna Boczna",
+      "precision": "range",
+      "start": 1935,
+      "end": 1939,
+      "original_label": "powstała w końcu lat trzydziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, powstała w końcu lat trzydziestych (P 1940), do r. 1951 nazywała się ul. Zielna Boczna."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "P. Findera",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. P. Findera",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. P. Findera"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Ks. Stefana Pawlickiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 30/ ul. P. Findera - na ul. Ks. Stefana Pawlickiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_gurgacza",
+   "decision": "fixed",
+   "reason": "Poprawiono składnię zdania o pierwszej nazwie w PL i zapis dekady w EN i DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL: „początkowo nosiła ona nazwę Wiślisko Boczna”."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "EN: “in the second half of the 1940s”; tak samo ujednolicono DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "M1 i B1: w 1991 r. nazwę Armii Ludowej zmieniono na obecną."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_wladyslawa_gurgacza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Gurgacz",
+       "birth": 1914,
+       "death": 1949,
+       "wiki": "W1",
+       "role": {
+        "pl": "jezuita, kapelan Polskiej Podziemnej Armii Niepodległościowej",
+        "en": "Jesuit, chaplain of the Polish Underground Independence Army (PPAN)",
+        "de": "Jesuit, Kaplan der Polnischen Untergrund-Unabhängigkeitsarmee (PPAN)"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "Ks. WŁADYSŁAW GURGACZ (1914-1949), kapelan oddziału leśnego Polskiej Podziemnej Armii Niepodległościowej, skazany na śmierć w Krakowie w okresie terroru stalinowskiego."
+        },
+        {
+         "id": "W1",
+         "quote": "Władysław Gurgacz, ps. Ojciec, Sem (ur. 2 kwietnia 1914 w Jabłonicy Polskiej, zm. 14 września 1949 w Krakowie) – polski zakonnik rzymskokatolicki, jezuita"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Armii Ludowej - na ul. Ks. Władysława Gurgacza"
+      },
+      {
+       "id": "M1",
+       "quote": "Ks. WŁADYSŁAW GURGACZ (1914-1949), kapelan oddziału leśnego Polskiej Podziemnej Armii Niepodległościowej, skazany na śmierć w Krakowie w okresie terroru stalinowskiego."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Władysława Gurgacza (1914–1949), jezuitę, kapelana oddziału leśnego Polskiej Podziemnej Armii Niepodległościowej, skazanego na śmierć w Krakowie w okresie terroru stalinowskiego. Ulicę wytyczono w drugiej połowie lat czterdziestych XX w. i początkowo nosiła ona nazwę Wiślisko Boczna; w 1951 r. przemianowano ją na ul. Armii Ludowej, a w 1991 r. nadano obecną nazwę.",
+      "en": "The name commemorates Fr. Władysław Gurgacz (1914–1949), a Jesuit and chaplain of a forest unit of the Polish Underground Independence Army (PPAN), sentenced to death in Kraków during the Stalinist terror. The street was laid out in the second half of the 1940s and was first named Wiślisko Boczna; in 1951 it was renamed ul. Armii Ludowej, and in 1991 it received its present name.",
+      "de": "Der Name erinnert an den Priester Władysław Gurgacz (1914–1949), Jesuit und Kaplan einer Waldabteilung der Polnischen Untergrund-Unabhängigkeitsarmee (PPAN), der während des stalinistischen Terrors in Krakau zum Tode verurteilt wurde. Die Straße wurde in der zweiten Hälfte der 1940er-Jahre angelegt und hieß zunächst Wiślisko Boczna; 1951 wurde sie in ul. Armii Ludowej umbenannt, 1991 erhielt sie ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w drugiej połowie lat czterdziestych"
+      },
+      {
+       "id": "N1",
+       "quote": "Pierwsza nazwa Wiślisko Boczna/P1947, następnie Armii Ludowej1951 i Gurgacza1991."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Armii Ludowej"
+      },
+      {
+       "id": "B1",
+       "quote": "2/ ul. Armii Ludowej - na ul. Ks. Władysława Gurgacza"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Wiślisko Boczna",
+      "precision": "range",
+      "start": 1945,
+      "end": 1949,
+      "original_label": "wytyczono w drugiej połowie lat czterdziestych",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulicę wytyczono w drugiej połowie lat czterdziestych"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Wiślisko Boczna",
+      "precision": "year",
+      "start": 1947,
+      "end": null,
+      "original_label": "P1947",
+      "ev": {
+       "id": "N1",
+       "quote": "Pierwsza nazwa Wiślisko Boczna/P1947, następnie Armii Ludowej1951 i Gurgacza1991."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Armii Ludowej",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. Armii Ludowej",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Armii Ludowej"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Ks. Władysława Gurgacza",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 2/ ul. Armii Ludowej - na ul. Ks. Władysława Gurgacza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Pierwsza nazwa według odebranej noty N1, która koryguje zniekształcony OCR hasła („WiśZisko Gwardii Narodowej Boczną”). Projekt ulicy z 1937 r. nie jest datą jej powstania."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+   "decision": "fixed",
+   "reason": "Akt nie podaje dat, a W1 wymienia dwie osoby o tym nazwisku; tekst wyraża teraz zastrzeżenie zgodne z flagą homonym_risk.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano „najprawdopodobniej” i odpowiedniki w EN i DE."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "B1: nazwę nadano uchwałą z 16 lipca 1997 r. ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunt Kaczyński",
+       "birth": 1894,
+       "death": 1953,
+       "wiki": null,
+       "role": {
+        "pl": "duchowny",
+        "en": "clergyman",
+        "de": "Geistlicher"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Zygmunt Kaczyński (1894−1953) − duchowny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Zygmunta Kaczyńskiego, najprawdopodobniej duchownego żyjącego w latach 1894–1953. Nadano ją uchwałą Rady Miasta z 16 lipca 1997 r. ulicy dotąd bezimiennej, położonej w Dzielnicy XVII jako przecznica ul. Folwarcznej.",
+      "en": "The name commemorates Fr. Zygmunt Kaczyński, most probably the clergyman who lived from 1894 to 1953. It was given by a resolution of the city council of 16 July 1997 to a previously unnamed street in District XVII, a side street off ulica Folwarczna.",
+      "de": "Der Name erinnert an den Priester Zygmunt Kaczyński, höchstwahrscheinlich den Geistlichen, der von 1894 bis 1953 lebte. Er wurde durch Beschluss des Stadtrats vom 16. Juli 1997 einer bis dahin namenlosen Straße im XVII. Stadtbezirk gegeben, einer Querstraße der ulica Folwarczna."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Zygmunta Kaczyńskiego",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII, przecznicy z ul. Folwarcznej"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt mówi „Księdza”, a z dwóch osób w W1 duchownym jest tylko jedna (druga to harcmistrz); flaga pozostaje, bo akt nie podaje biogramu."
+   }
+  },
+  {
+   "ref": "streets:ku_raciborowicom",
+   "decision": "fixed",
+   "reason": "Raciborowice to wieś w gminie Michałowice, poza Krakowem, więc kategoria to remote_place; akt nie objaśnia nazwy, dlatego także basis patronatu to name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Kategoria zmieniona z local_place na remote_place."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2006,
+    "reason": "B1: nazwę nadano uchwałą z 28 czerwca 2006 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ku_raciborowicom",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Ku Raciborowicom /wg PESEL ul. Ku Raciborowicom/ - położonej w Dzielnicy XVII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwę nadano uchwałą Rady Miasta z 28 czerwca 2006 r. ulicy położonej w Dzielnicy XVII, biegnącej łukiem do granicy miasta. Nazwa wskazuje kierunek „ku Raciborowicom”, czyli ku wsi Raciborowice w gminie Michałowice.",
+      "en": "The name was given by a resolution of the city council of 28 June 2006 to a street in District XVII that curves towards the city boundary. The name points towards Raciborowice, a village in the Michałowice commune.",
+      "de": "Der Name wurde durch Beschluss des Stadtrats vom 28. Juni 2006 einer Straße im XVII. Stadtbezirk gegeben, die in einem Bogen bis zur Stadtgrenze verläuft. Der Name verweist auf das Dorf Raciborowice in der Gemeinde Michałowice."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Ku Raciborowicom /wg PESEL ul. Ku Raciborowicom/ - położonej w Dzielnicy XVII, przecznicy z ul. Gustawa Morcinka"
+      },
+      {
+       "id": "W1",
+       "quote": "Raciborowice – wieś w Polsce, położona w województwie małopolskim, w powiecie krakowskim, w gminie Michałowice."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Towards Raciborowice",
+     "de": "Richtung Raciborowice"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ku Raciborowicom",
+      "precision": "day",
+      "start": "2006-06-28",
+      "end": null,
+      "original_label": "2006-06-28",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIII/1161/06 z dnia 2006-06-28, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 2/ ul. Ku Raciborowicom"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa miejscowa, bez osoby. Związek z wsią wynika z brzmienia nazwy, a W dowodzi tylko położenia wsi."
+   }
+  },
+  {
+   "ref": "streets:kujawska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z M1; nieoficjalna nazwa Matusińskiego odróżniona od nadanej w 1914 r.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1914,
+    "reason": "M1: w r. 1914 nadano ulicy obecną nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:kupa",
+   "decision": "fixed",
+   "reason": "Nazwa pochodzi od bóżnicy, a nie od osoby, więc patronage.kind to none; poprawiono składnię PL i dodano poświadczenie nazwy Kupa z około połowy XIX w.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "patronage.kind zmieniony na none."
+    },
+    {
+     "i": 1,
+     "result": "fixed",
+     "note": "PL: „nazywano Wielkim Placem (1785), a na początku XIX w. Szeroką”."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1840,
+    "end": 1860,
+    "reason": "M1: około połowy XIX w. część ulicy nosiła już nazwę Kupa; w 1881 r. tylko rozciągnięto ją na całość, a rok nadania jest nieznany."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kupa",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "tzw. bóżnicą Kupa, wzniesioną w r. 1643. Bóżnicę miał ufundować kahał, zaś słowo kupa to po hebrajsku 'skarb, kiesa kahału'"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Według historyków powstanie i nazwa ulicy miały związek z tzw. bóżnicą Kupa, wzniesioną w 1643 r., którą miał ufundować kahał (zarząd gminy żydowskiej); hebrajskie słowo „kupa” oznacza skarb, kiesę kahału. W XVIII w. ulicę nazywano Wielkim Placem (1785), a na początku XIX w. Szeroką; obie nazwy odnosiły się zapewne do jej kształtu. Około połowy XIX w. powstała obecna, znacznie węższa ulica: odcinek między ul. Izaaka i Józefa nazywał się Mała, a pozostała część Kupa. W 1881 r. nazwę Kupa rozciągnięto na całą ulicę.",
+      "en": "According to historians, the origin and name of the street were linked to the so-called Kupa synagogue, built in 1643 and reportedly founded by the kahal (the Jewish community authority); the Hebrew word “kupa” means the treasury or purse of the kahal. In the 18th century the street was called Wielki Plac (1785), and at the beginning of the 19th century Szeroka; both names presumably referred to its shape. Around the middle of the 19th century the present, much narrower street took form: the section between ulica Izaaka and ulica Józefa was called Mała, and the remaining part Kupa. In 1881 the name Kupa was extended to the whole street.",
+      "de": "Nach Ansicht von Historikern hingen Entstehung und Name der Straße mit der sogenannten Kupa-Synagoge zusammen, die 1643 errichtet wurde und vom Kahal (der jüdischen Gemeindeverwaltung) gestiftet worden sein soll; das hebräische Wort „kupa“ bedeutet Schatz oder Kasse des Kahals. Im 18. Jahrhundert hieß die Straße Wielki Plac (1785), zu Beginn des 19. Jahrhunderts Szeroka; beide Namen bezogen sich vermutlich auf ihre Form. Um die Mitte des 19. Jahrhunderts entstand die heutige, deutlich schmalere Straße: Der Abschnitt zwischen der ulica Izaaka und der ulica Józefa hieß Mała, der übrige Teil Kupa. 1881 wurde der Name Kupa auf die gesamte Straße ausgedehnt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "tzw. bóżnicą Kupa, wzniesioną w r. 1643"
+      },
+      {
+       "id": "M1",
+       "quote": "Bóżnicę miał ufundować kahał"
+      },
+      {
+       "id": "M1",
+       "quote": "słowo kupa to po hebrajsku 'skarb, kiesa kahału'"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica nazywała się wówczas Wielki Plac (P 1785)"
+      },
+      {
+       "id": "M1",
+       "quote": "na początku XIX w. - ul. Szeroką (W 1807 Breite Gasse)"
+      },
+      {
+       "id": "M1",
+       "quote": "jej część położona pomiędzy ul. Izaaka i Józefa nosiła osobną nazwę ul. Małej (uzasadnioną zapewne jej wyglądem), a część pozostała - już ul. Kupa."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1881 tę ostatnią nazwę przeniesiono na całą ulicę (DRK 1881)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Wielki Plac",
+      "precision": "year",
+      "start": 1785,
+      "end": null,
+      "original_label": "Wielki Plac (P 1785)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica nazywała się wówczas Wielki Plac (P 1785)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Szeroka",
+      "precision": "year",
+      "start": 1807,
+      "end": null,
+      "original_label": "ul. Szeroką (W 1807 Breite Gasse)",
+      "ev": {
+       "id": "M1",
+       "quote": "na początku XIX w. - ul. Szeroką (W 1807 Breite Gasse)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Kupa",
+      "precision": "range",
+      "start": 1840,
+      "end": 1860,
+      "original_label": "około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnej postaci (znacznie węższa niż pierwotnie) ukształtowana została około połowy XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kupa",
+      "precision": "range",
+      "start": 1840,
+      "end": 1860,
+      "original_label": "około połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "ukształtowana została około połowy XIX w., przy czym jej część położona pomiędzy ul. Izaaka i Józefa nosiła osobną nazwę ul. Małej (uzasadnioną zapewne jej wyglądem), a część pozostała - już ul. Kupa."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Kupa",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "W r. 1881 tę ostatnią nazwę przeniesiono na całą ulicę",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 tę ostatnią nazwę przeniesiono na całą ulicę (DRK 1881)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Związek z bóżnicą to relacjonowany pogląd historyków (Świszczowski 1981); 1643 to rok bóżnicy, nie nadania nazwy. Nazwa Mała dotyczyła tylko odcinka, więc jest w tekście, a nie w zdarzeniach. Rok 1881 to objęcie nazwą całej ulicy, nie jej nadanie."
+   }
+  },
+  {
+   "ref": "streets:kurniki",
+   "decision": "kept",
+   "reason": "Etykieta poprawna: rok 1744 dotyczy nazwy Droga do Strzelnicy Wielkiej; poprawki wymagał tylko nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek podaje okres nadania obecnej nazwy zamiast roku poświadczenia innej nazwy."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1851,
+    "end": 1880,
+    "reason": "M1: obecną nazwę nadano w drugiej połowie XIX w., a w 1880 r. była już zapisana."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:kacik",
+   "decision": "fixed",
+   "reason": "Usunięto kalki językowe w EN i DE; dodano nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “is explained by”; DE: „erklärt sich aus“."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1880,
+    "reason": "M1: nazwa wymieniona po raz pierwszy w 1880 r.; w 1926 r. została tylko urzędowo zatwierdzona, a rok nadania jest nieznany."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kacik",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880, aczkolwiek oficjalnie została zatwierdzona dopiero w r. 1926 (DRK 1926)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa uzasadniona jest położeniem ulicy „w kąciku”. Ulica powstała pod koniec XIX w. Nazwę po raz pierwszy odnotowano w 1880 r., a oficjalnie zatwierdzono ją w 1926 r.",
+      "en": "The name is explained by the street’s location “in a nook”. The street was built at the end of the 19th century; the name was first recorded in 1880 and officially approved in 1926.",
+      "de": "Der Name erklärt sich aus der Lage der Straße „in einem Winkel“. Die Straße entstand Ende des 19. Jahrhunderts; der Name ist erstmals 1880 belegt und wurde 1926 offiziell bestätigt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880, aczkolwiek oficjalnie została zatwierdzona dopiero w r. 1926 (DRK 1926)."
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec XIX w. Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Little corner",
+     "de": "Winkelchen"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kącik",
+      "precision": "range",
+      "start": 1880,
+      "end": 1899,
+      "original_label": "Ulica powstała pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała pod koniec XIX w. Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Kącik",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "jest wymieniona po raz pierwszy w W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880, aczkolwiek oficjalnie została zatwierdzona dopiero w r. 1926 (DRK 1926)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kącik",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "oficjalnie została zatwierdzona dopiero w r. 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwa jej (uzasadniona położeniem w kąciku) jest wymieniona po raz pierwszy w W 1880, aczkolwiek oficjalnie została zatwierdzona dopiero w r. 1926 (DRK 1926)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Odsyłacz monografii do Ciemnej / św. Tomasza nie dotyczy tego hasła."
+   }
+  },
+  {
+   "ref": "streets:kluszynska",
+   "decision": "kept",
+   "reason": "Etykieta zgodna z B1; akt nie objaśnia nazwy, więc name_only jest właściwe.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę J. Haneckiego zmieniono na Kłuszyńską."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lajkonika",
+   "decision": "fixed",
+   "reason": "Pierwsze zdanie PL nie miało orzeczenia; EN i DE poprawne. Dodano nagłówek.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1965,
+    "reason": "M1: ulicę wytyczono i nazwano w r. 1965."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lajkonika",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965 (W 1966)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się ze zwierzyniecką legendą o lajkoniku. Ulicę wytyczono i nazwano w 1965 r.",
+      "en": "The name is linked to the Zwierzyniec legend of the lajkonik. The street was laid out and named in 1965.",
+      "de": "Der Name steht im Zusammenhang mit der Zwierzyniecer Legende vom Lajkonik. Die Straße wurde 1965 angelegt und benannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965 (W 1966)."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Lajkonika",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "wytyczona została i otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965 (W 1966)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Lajkonika",
+      "precision": "year",
+      "start": 1965,
+      "end": null,
+      "original_label": "otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica wytyczona została i otrzymała nazwę (związaną ze zwierzyniecką legendą o lajkoniku) w r. 1965 (W 1966)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie wiąże nazwy z osobą historyczną."
+   }
+  },
+  {
+   "ref": "streets:lanckoronska",
+   "decision": "fixed",
+   "reason": "Poprawiono nienaturalny zapis dekady w EN i DE oraz kalkę „stammt vom Ortsnamen”.",
+   "findings": [],
+   "header": {
+    "kind": "named",
+    "year": 1927,
+    "reason": "M1: ulica nazwę otrzymała w r. 1927."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lanckoronska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwę (od nazwy miejscowej Lanckorona) otrzymała w r. 1927 (DRK 1927)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od miejscowości Lanckorona. Ulica powstała w latach dwudziestych XX w., a nazwę otrzymała w 1927 r. Nie jest to nazwa kierunkowa.",
+      "en": "The name comes from the place name Lanckorona. The street was laid out in the 1920s and received its name in 1927. It is not a directional name.",
+      "de": "Der Name leitet sich vom Ortsnamen Lanckorona ab. Die Straße entstand in den 1920er-Jahren und erhielt ihren Namen 1927. Es handelt sich nicht um einen Richtungsnamen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX W., nazwę (od nazwy miejscowej Lanckorona) otrzymała w r. 1927 (DRK 1927)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Lanckorona",
+     "de": "Lanckorona"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Lanckorońska",
+      "precision": "range",
+      "start": 1920,
+      "end": 1929,
+      "original_label": "powstała w latach dwudziestych XX W.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX W., nazwę (od nazwy miejscowej Lanckorona) otrzymała w r. 1927 (DRK 1927)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Lanckorońska",
+      "precision": "year",
+      "start": 1927,
+      "end": null,
+      "original_label": "nazwę (od nazwy miejscowej Lanckorona) otrzymała w r. 1927",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w latach dwudziestych XX W., nazwę (od nazwy miejscowej Lanckorona) otrzymała w r. 1927 (DRK 1927)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:lasoty",
+   "decision": "fixed",
+   "reason": "Zdarzenie z 1952 r. zastąpiło istniejącą nazwę, więc ma typ name_changed; wygładzono EN i DE i dodano nagłówek.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Typ zdarzenia z 1952 r. zmieniony na name_changed."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1991,
+    "reason": "M1 i B1: nazwę Lasoty nadano po I wojnie światowej, w 1952 r. zmieniono, a w 1991 r. przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lasoty",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Krzemionki Podgórskie w średniowieczu nazywano G6rą Lasoty, Lasotniq lub Lasotą"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od średniowiecznej nazwy tego terenu: Góra Lasoty (także Lasotnia lub Lasota). Plac wytyczono na początku XX w. w związku z budową osiedla willowego na Krzemionkach, a nazwę placu Lasoty otrzymał po I wojnie światowej. W 1952 r. nazwano go placem Kostki Napierskiego, a w 1991 r. przywrócono nazwę Lasoty.",
+      "en": "The name comes from the medieval name of this area: Góra Lasoty (also Lasotnia or Lasota). The square was laid out at the beginning of the 20th century in connection with the construction of a villa estate at Krzemionki, and received the name Plac Lasoty after World War I. In 1952 it was renamed Plac Kostki Napierskiego, and in 1991 the name Lasoty was restored.",
+      "de": "Der Name geht auf den mittelalterlichen Namen dieses Gebiets zurück: Góra Lasoty (auch Lasotnia oder Lasota). Der Platz wurde Anfang des 20. Jahrhunderts im Zusammenhang mit dem Bau einer Villensiedlung auf den Krzemionki angelegt und erhielt nach dem Ersten Weltkrieg den Namen Plac Lasoty. 1952 wurde er in Plac Kostki Napierskiego umbenannt, 1991 wurde der Name Lasoty wiederhergestellt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Krzemionki Podgórskie w średniowieczu nazywano G6rą Lasoty, Lasotniq lub Lasotą"
+      },
+      {
+       "id": "M1",
+       "quote": "Plac wytyczony został na początku XX w. w związku z budową osiedla willowego na Krzemionkach i po I wojnie światowej (DRK 1923) otrzymał nazwę placu Lasoty"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1952 nadano mu nazwę pl. Kostki Napierskiego, a w r. 1991 przywrócono nazwę pierwotną."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Plac Lasoty",
+      "precision": "range",
+      "start": 1918,
+      "end": 1923,
+      "original_label": "po I wojnie światowej (DRK 1923) otrzymał nazwę placu Lasoty",
+      "ev": {
+       "id": "M1",
+       "quote": "Plac wytyczony został na początku XX w. w związku z budową osiedla willowego na Krzemionkach i po I wojnie światowej (DRK 1923) otrzymał nazwę placu Lasoty"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Plac Kostki Napierskiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 nadano mu nazwę pl. Kostki Napierskiego",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1952 nadano mu nazwę pl. Kostki Napierskiego, a w r. 1991 przywrócono nazwę pierwotną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Plac Lasoty",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 1. Przywraca się historyczne nazwy poprzez dokonanie następujących zmian: 4/ Pl. Kostki-Napierskiego - na Pl. Lasoty"
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:lasowisko",
+   "decision": "kept",
+   "reason": "Nazwę objaśnia tylko jej brzmienie, a jedyny akt koryguje przebieg istniejącej ulicy; etykieta to oddaje.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "B1 z 2001 r. to korekta przebiegu ulicy, która już nosiła tę nazwę; dowody nie mówią, kiedy ją nadano."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:lecznicza",
+   "decision": "kept",
+   "reason": "Nazwę objaśnia tylko jej brzmienie, a akt z 1995 r. zmienia zapis w uchwale z 1977 r.; etykieta to oddaje.",
+   "findings": [],
+   "header": {
+    "kind": "none",
+    "reason": "B1 z 1995 r. porządkuje opis ulicy w uchwale z 1977 r.; dowody nie mówią wprost, kiedy nadano nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  }
+ ]
+}
