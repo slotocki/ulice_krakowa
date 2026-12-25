@@ -89,6 +89,115 @@
     "flags": [],
     "note": "M1 drukuje dawną dzielnicę Dąbie, sąsiednią wobec dzisiejszej XIV; ten sam obiekt."
    }
+  },
+  {
+   "ref": "streets:wlodzimierza_gruszczynskiego",
+   "reason": "Nie ma źródła o patronie ulicy, a W2 wymienia drugą osobę o tym imieniu i nazwisku; dotychczasowy tekst podawał architekta bez zastrzeżenia.",
+   "fixed": {
+    "ref": "streets:wlodzimierza_gruszczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Włodzimierz Gruszczyński",
+       "birth": 1906,
+       "death": 1973,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski architekt, profesor Politechniki Krakowskiej",
+        "en": "Polish architect, professor at the Kraków University of Technology",
+        "de": "polnischer Architekt, Professor an der Technischen Universität Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 19 stycznia 1906 w Krakowie, zm. 24 lutego 1973 tamże) – polski architekt. Profesor Wydziału Architektury Politechniki Krakowskiej"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Włodzimierza Gruszczyńskiego (1906–1973), polskiego architekta, profesora Wydziału Architektury Politechniki Krakowskiej; to samo imię i nazwisko nosi też polski filolog (ur. 1953).",
+      "en": "The name most probably refers to Włodzimierz Gruszczyński (1906–1973), a Polish architect and professor at the Faculty of Architecture of the Kraków University of Technology; a Polish philologist (born 1953) bears the same name.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Włodzimierz Gruszczyński (1906–1973), einen polnischen Architekten und Professor an der Fakultät für Architektur der Technischen Universität Krakau; denselben Namen trägt auch ein polnischer Philologe (geb. 1953)."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Włodzimierz Gruszczyński – polski architekt (1906–1973) Włodzimierz Gruszczyński – polski filolog (ur. 1953)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "W2 wymienia też filologa (ur. 1953), osobę młodszą, bez daty śmierci."
+   }
+  },
+  {
+   "ref": "streets:wlodzimierza_tetmajera",
+   "reason": "Audyt cyklu 6: źródło mówi to także o tej ulicy.",
+   "fixed": {
+    "ref": "streets:wlodzimierza_tetmajera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Włodzimierz Tetmajer",
+       "birth": 1861,
+       "death": 1923,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz i grafik, przedstawiciel Młodej Polski",
+        "en": "Polish painter and graphic artist, a representative of Young Poland",
+        "de": "polnischer Maler und Grafiker, Vertreter der Epoche Junges Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Włodzimierz Przerwa-Tetmajer (ur. 31 grudnia 1861 w Harklowej, zm. 26 grudnia 1923 w Krakowie) – polski malarz i grafik, jeden z czołowych przedstawicieli Młodej Polski"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Włodzimierza Tetmajera (1861–1923), polskiego malarza i grafika młodopolskiego. Nazwa ulicy, podobnie jak nazwy okolicznych ulic, jest związana z „Weselem” Stanisława Wyspiańskiego.",
+      "en": "The name refers to Włodzimierz Tetmajer (1861–1923), a Polish painter and graphic artist of Young Poland. Like the names of nearby streets, the name of this street is connected with Stanisław Wyspiański’s play “Wesele” (“The Wedding”).",
+      "de": "Der Name bezieht sich auf Włodzimierz Tetmajer (1861–1923), einen polnischen Maler und Grafiker der Epoche Junges Polen. Wie die Namen umliegender Straßen ist auch der Name dieser Straße mit Stanisław Wyspiańskis Drama „Wesele“ („Die Hochzeit“) verbunden."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object"
+    ],
+    "note": "Źródła z internetu wprost łączą nazwę z „Weselem”."
+   }
   }
  ]
 }

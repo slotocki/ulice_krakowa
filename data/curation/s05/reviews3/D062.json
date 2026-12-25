@@ -2,100 +2,6 @@
  "batch": "D062",
  "items": [
   {
-   "ref": "streets:pulkownika_stanislawa_dabka",
-   "reason": "Akt podaje „Płk. Stanisława Dąbka” bez biogramu, a W2 wymienia innych oficerów o tym nazwisku, więc tekst dostał „najprawdopodobniej” zgodnie z flagą homonym_risk; poprawiono też niemiecki.",
-   "fixed": {
-    "ref": "streets:pulkownika_stanislawa_dabka",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Stanisław Dąbek",
-       "birth": 1892,
-       "death": 1939,
-       "wiki": "W1",
-       "role": {
-        "pl": "pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej",
-        "en": "Polish infantry colonel, commander of the Marine Brigade of National Defence",
-        "de": "Oberst der polnischen Infanterie, Kommandeur der Marinebrigade der Nationalen Verteidigung"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "(ur. 28 marca 1892 w Nisku, zm. 19 września 1939 na Kępie Oksywskiej) – pułkownik piechoty Wojska Polskiego, działacz niepodległościowy, dwukrotny kawaler Orderu Virtuti Militari"
-        },
-        {
-         "id": "W1",
-         "quote": "dowódca Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Ulica upamiętnia najprawdopodobniej pułkownika Stanisława Dąbka (1892–1939), dowódcę Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej 1939 r. Nazwę wprowadzono uchwałą Rady Narodowej Miasta Krakowa z 13 marca 1975 r.; brzmienie tego zapisu zmieniono uchwałą z 14 maja 1997 r.",
-      "en": "The street most probably commemorates Colonel Stanisław Dąbek (1892–1939), commander of the Marine Brigade of National Defence and acting commander of the Land Defence of the Coast during the September Campaign of 1939. The name was introduced by a resolution of the National Council of the City of Kraków of 13 March 1975; the wording of that entry was amended by a resolution of 14 May 1997.",
-      "de": "Die Straße erinnert höchstwahrscheinlich an Oberst Stanisław Dąbek (1892–1939), den Kommandeur der Marinebrigade der Nationalen Verteidigung und kommissarischen Befehlshaber der Landverteidigung der Küste während des Septemberfeldzugs 1939. Der Name wurde durch einen Beschluss des Nationalrats der Stadt Krakau vom 13. März 1975 eingeführt; der Wortlaut dieses Eintrags wurde durch einen Beschluss vom 14. Mai 1997 geändert."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
-      },
-      {
-       "id": "B1",
-       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
-      },
-      {
-       "id": "B1",
-       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "name_assigned",
-      "label": "Płk. Stanisława Dąbka",
-      "precision": "day",
-      "start": "1975-03-13",
-      "end": null,
-      "original_label": "uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r.",
-      "ev": {
-       "id": "B1",
-       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
-      }
-     },
-     {
-      "type": "act_adopted",
-      "label": "Płk. Stanisława Dąbka",
-      "precision": "day",
-      "start": "1997-05-14",
-      "end": null,
-      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Akt podaje stopień, imię i nazwisko (document), ale bez biogramu; W2 wymienia innych oficerów o tym imieniu i nazwisku, stąd homonym_risk i „najprawdopodobniej”. Akt z 1997 r. zmienia zapis uchwały z 1975 r."
-   }
-  },
-  {
    "ref": "streets:pulkownika_wladyslawa_beliny_prazmowskiego",
    "reason": "Nagłówek wskazuje teraz przywrócenie nazwy w 1990 r.; usunięto angielską kalkę dekady, poprawiono biernik w DE i typ zdarzenia z 1938 r. (zmiana wcześniejszej nazwy). Naturalny zapis dekad w wersji EN/DE. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1936.",
    "fixed": {
@@ -389,6 +295,190 @@
     ],
     "flags": [],
     "note": "Skróty P i p w cytacie to źródła monografii; dane o historii ulicy pochodzą wyłącznie z hasła M."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_stanislawa_nazarkiewicza",
+   "reason": "W DE poprawiono przypadek dopowiedzenia po „erinnert an”.",
+   "fixed": {
+    "ref": "streets:pulkownika_stanislawa_nazarkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Nazarkiewicz",
+       "birth": 1896,
+       "death": 1994,
+       "wiki": "W1",
+       "role": {
+        "pl": "pilot Wojska Polskiego, dowódca 2 Pułku Lotniczego w Krakowie",
+        "en": "pilot of the Polish Army, commander of the 2nd Aviation Regiment in Kraków",
+        "de": "Pilot der polnischen Armee, Kommandeur des 2. Fliegerregiments in Krakau"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Stanisław Nazarkiewcz (ur. 7 sierpnia 1896 r., zm. 11 kwietnia 1994 r.) krakowianin, pułkownik dyplomowany, obrońca Lwowa, dowódca 2 Pułku Lotniczego w Krakowie."
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 7 sierpnia 1896 w Podgórzu, zm. 11 kwietnia 1994 w Bournemouth) – podpułkownik pilot Wojska Polskiego, dowódca 2. Pułku Lotniczego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca w Dzielnicy XIV Czyżyny"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Rondo upamiętnia pilota, pułkownika dyplomowanego Stanisława Nazarkiewicza (1896–1994), obrońcę Lwowa i dowódcę 2 Pułku Lotniczego w Krakowie. Rondo leży w ciągu ul. Stefana Steca w Dzielnicy XIV (Czyżyny); nazwę nadano uchwałą Rady Miasta Krakowa z 12 marca 2025 r.",
+      "en": "The roundabout commemorates Stanisław Nazarkiewicz (1896–1994), a pilot and certified staff colonel, defender of Lwów and commander of the 2nd Aviation Regiment in Kraków. The roundabout lies on ulica Stefana Steca in District XIV (Czyżyny); the name was given by a resolution of the Kraków City Council of 12 March 2025.",
+      "de": "Der Kreisverkehr erinnert an Stanisław Nazarkiewicz (1896–1994), einen Piloten und Oberst mit Generalstabsausbildung, Verteidiger Lembergs und Kommandeur des 2. Fliegerregiments in Krakau. Der Kreisverkehr liegt im Zuge der ulica Stefana Steca im Stadtbezirk XIV (Czyżyny); der Name wurde durch einen Beschluss des Krakauer Stadtrats vom 12. März 2025 verliehen."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Stanisław Nazarkiewcz (ur. 7 sierpnia 1896 r., zm. 11 kwietnia 1994 r.) krakowianin, pułkownik dyplomowany, obrońca Lwowa, dowódca 2 Pułku Lotniczego w Krakowie."
+      },
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca w Dzielnicy XIV Czyżyny"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Pułkownika Stanisława Nazarkiewicza",
+      "precision": "day",
+      "start": "2025-03-12",
+      "end": null,
+      "original_label": "Uchwała nr XXI/490/25 z dnia 2025-03-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/490/25 z dnia 2025-03-12, § 1: Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Stopień: W1 podaje podpułkownika, uzasadnienie uchwały pułkownika dyplomowanego; rola podana bez stopnia."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_stanislawa_dabka",
+   "reason": "S1 (miejski wykaz patronów) wprost przypisuje ulicę pułkownikowi Stanisławowi Dąbkowi (1892–1939).",
+   "fixed": {
+    "ref": "streets:pulkownika_stanislawa_dabka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Dąbek",
+       "birth": 1892,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej",
+        "en": "Polish infantry colonel, commander of the Marine Brigade of National Defence",
+        "de": "Oberst der polnischen Infanterie, Kommandeur der Marinebrigade der Nationalen Verteidigung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 28 marca 1892 w Nisku, zm. 19 września 1939 na Kępie Oksywskiej) – pułkownik piechoty Wojska Polskiego, działacz niepodległościowy, dwukrotny kawaler Orderu Virtuti Militari"
+        },
+        {
+         "id": "W1",
+         "quote": "dowódca Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona ulicy Pułkownika Dąbka w Krakowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Stanisław Dąbek (1892–1939) – pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica upamiętnia pułkownika Stanisława Dąbka (1892–1939), dowódcę Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej 1939 r. Nazwę wprowadzono uchwałą Rady Narodowej Miasta Krakowa z 13 marca 1975 r.; brzmienie tego zapisu zmieniono uchwałą z 14 maja 1997 r.",
+      "en": "The street commemorates Colonel Stanisław Dąbek (1892–1939), commander of the Marine Brigade of National Defence and acting commander of the Land Defence of the Coast during the September Campaign of 1939. The name was introduced by a resolution of the National Council of the City of Kraków of 13 March 1975; the wording of that entry was amended by a resolution of 14 May 1997.",
+      "de": "Die Straße erinnert an Oberst Stanisław Dąbek (1892–1939), den Kommandeur der Marinebrigade der Nationalen Verteidigung und kommissarischen Befehlshaber der Landverteidigung der Küste während des Septemberfeldzugs 1939. Der Name wurde durch einen Beschluss des Nationalrats der Stadt Krakau vom 13. März 1975 eingeführt; der Wortlaut dieses Eintrags wurde durch einen Beschluss vom 14. Mai 1997 geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona ulicy Pułkownika Dąbka w Krakowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Stanisław Dąbek (1892–1939) – pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1975-03-13",
+      "end": null,
+      "original_label": "uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów ulic (S1). Akt z 1997 r. zmienia zapis uchwały z 1975 r."
    }
   }
  ]

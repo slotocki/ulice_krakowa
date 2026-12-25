@@ -1,0 +1,2517 @@
+{
+ "pack": "R35",
+ "items": [
+  {
+   "ref": "streets:czeremchowa",
+   "decision": "fixed",
+   "reason": "Opis rośliny pochodzi z W1, więc dodano cytat, aby panel pokazał źródło.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:czeremchowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „czeremcha” (drzewo lub krzew z rodziny różowatych).",
+      "en": "The name is formed from the noun “czeremcha” (bird cherry, a tree or shrub of the rose family).",
+      "de": "Der Name ist vom Substantiv „czeremcha“ (Traubenkirsche, ein Baum oder Strauch aus der Familie der Rosengewächse) abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "gatunek drzewa lub dużego krzewu z rodziny różowatych"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bird cherry",
+     "de": "Traubenkirsche"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:dolnomlynska",
+   "decision": "fixed",
+   "reason": "Żaden dowód nie wskazuje krakowskiego miejsca o tej nazwie, a tekst wyprowadza ją od młyna, czyli budowli.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "category: building."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dolnomlynska",
+    "category": "building",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „dolny młyn” (młyn położony niżej).",
+      "en": "The name is derived from the phrase “dolny młyn” (lower mill, a mill situated lower down).",
+      "de": "Der Name ist von der Wendung „dolny młyn“ (untere Mühle, eine tiefer gelegene Mühle) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Lower Mill",
+     "de": "Untere Mühle"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:edmunda_biernackiego",
+   "decision": "fixed",
+   "reason": "W DE użyto ustalonej niemieckiej nazwy miasta, zgodnie z „Warschau” w tym samym zdaniu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „in Lemberg”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "W 1991 r. ul. Henryka Biernackiego przemianowano na Edmunda Biernackiego, czyli zmieniono patrona."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:edmunda_biernackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Edmund Biernacki",
+       "birth": 1866,
+       "death": 1911,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz, patolog i neurolog",
+        "en": "Polish physician, pathologist and neurologist",
+        "de": "polnischer Arzt, Pathologe und Neurologe"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+        },
+        {
+         "id": "W1",
+         "quote": "Edmund Faustyn Biernacki (ur. 19 grudnia 1866 w Opocznie, zm. 29 grudnia 1911 we Lwowie) – polski lekarz, patolog i neurolog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica wytyczona w 1938 r. pod nazwą ul. Artura Grottgera Boczna. W latach 1952–1991 nosiła nazwę ul. Henryka Biernackiego. W 1991 r. nazwę zmieniono na obecną, od Edmunda Biernackiego (1866–1911), wybitnego lekarza, działającego w Warszawie, a następnie we Lwowie.",
+      "en": "The street was laid out in 1938 under the name Artura Grottgera Boczna. From 1952 to 1991 it was called ul. Henryka Biernackiego. In 1991 the name was changed to the present one, after Edmund Biernacki (1866–1911), an outstanding physician who worked in Warsaw and later in Lwów.",
+      "de": "Die Straße wurde 1938 angelegt und trug zunächst den Namen Artura Grottgera Boczna. Von 1952 bis 1991 hieß sie ul. Henryka Biernackiego. 1991 erhielt sie die heutige Bezeichnung nach Edmund Biernacki (1866–1911), einem hervorragenden Arzt, der in Warschau und später in Lemberg tätig war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      },
+      {
+       "id": "M1",
+       "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Artura Grottgera Boczna",
+      "precision": "year",
+      "start": 1938,
+      "end": null,
+      "original_label": "wytyczona w r. 1938",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Henryka Biernackiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "zaś w l. 1952-1991 - ul. Henryka Biernackiego",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Edmunda Biernackiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica w haśle M to Nowa Wieś (spoza listy kontrolnej); przyjęto ten sam obiekt ze względu na tę samą nazwę, typ i akt z 1991. Osoba to Edmund (1866–1911), nie Henryk (N1)."
+   }
+  },
+  {
+   "ref": "streets:lipska",
+   "decision": "fixed",
+   "reason": "Informacje o miejscowościach pochodzą z W2, a nazwa niemiecka z W1; oba źródła zacytowano.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano W2 i W1 (stąd „niem. Leipzig”); teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:lipska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Lipsk. Noszą ją m.in. miasto w Saksonii (niem. Leipzig) i miasto w województwie podlaskim; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name is derived from the place name Lipsk. In Polish it denotes, among others, the city of Leipzig in Saxony and a town in Podlaskie Voivodeship; it has not been established which place is meant.",
+      "de": "Der Name ist vom Ortsnamen Lipsk abgeleitet. So heißen im Polnischen unter anderem Leipzig in Sachsen und eine Stadt in der Woiwodschaft Podlachien; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Lipsk (niem. Leipzig; górnołuż. Lipsk; cz. Lipsko; łac. Lipsia) – miasto na prawach powiatu"
+      },
+      {
+       "id": "W2",
+       "quote": "Lipsk – miasto na prawach powiatu w Niemczech, w kraju związkowym Saksonia Lipsk – miasto w województwie podlaskim, w powiecie augustowskim"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "toponym_ambiguous"
+    ],
+    "note": "Nazwa „Lipsk” oznacza kilka miejscowości (W1, W2); nie ustalono, o którą chodzi. Brak dokumentu o ulicy. Stary opis niepotwierdzony."
+   }
+  },
+  {
+   "ref": "streets:mikolaja_gerlaha",
+   "decision": "fixed",
+   "reason": "Dowody nie wymieniają innej osoby o imieniu i nazwisku Mikołaja Gerlaha, a brak biogramu nie jest homonimią; akt podaje pełne imię i nazwisko.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; zostają no_biography i basis=document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:mikolaja_gerlaha",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mikołaj Gerlah",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "8/ ul. Mikołaja Gerlaha /wg PESEL ul. Gerlaha/ - położonej w Dzielnicy XVII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę, dotąd bezimienną, nazwano w 2000 r. uchwałą Rady Miasta imieniem Mikołaja Gerlaha.",
+      "en": "The street, previously unnamed, was named after Mikołaj Gerlah in 2000 by resolution of the City Council.",
+      "de": "Die bis dahin namenlose Straße wurde 2000 durch Beschluss des Stadtrats nach Mikołaj Gerlah benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 8/ ul. Mikołaja Gerlaha"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Mikołaja Gerlaha",
+      "precision": "day",
+      "start": "2000-10-11",
+      "end": null,
+      "original_label": "z dnia 2000-10-11",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXII/521/00 z dnia 2000-10-11, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 8/ ul. Mikołaja Gerlaha"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach. W1 dotyczy Kantorowic (miejscowość), nieużyty."
+   }
+  },
+  {
+   "ref": "streets:michala_zaka",
+   "decision": "fixed",
+   "reason": "Dowody nie wymieniają innej osoby o imieniu i nazwisku Michała Żaka, a brak biogramu nie jest homonimią; akt podaje pełne imię i nazwisko.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; zostają no_biography i basis=document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:michala_zaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Michał Żak",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Michała Żaka - położonej w Dzielnicy XI"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę, dotąd bezimienną, nazwano w 1996 r. uchwałą Rady Miasta imieniem Michała Żaka.",
+      "en": "The street, previously unnamed, was named after Michał Żak in 1996 by resolution of the City Council.",
+      "de": "Die bis dahin namenlose Straße wurde 1996 durch Beschluss des Stadtrats nach Michał Żak benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Żaka"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Michała Żaka",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "z dnia 1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Żaka"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach. Stary opis (PPAN, Kurdwanów) niepotwierdzony, nieużyty."
+   }
+  },
+  {
+   "ref": "streets:na_przejsciu",
+   "decision": "fixed",
+   "reason": "W EN usunięto kalkę „ending blindly”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN: “an unnamed lane, a dead end stopping at the city wall”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1928,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:na_przejsciu",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Po rozebraniu murów stała się przejściem pomiędzy ul. Szeroką a późniejszą ul. Dajwór"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „przejście”. Na planie z 1785 r. był to bezimienny zaułek, kończący się ślepo przy murze miejskim. Po rozebraniu murów stał się przejściem między ul. Szeroką a późniejszą ul. Dajwór. Nazwę otrzymał dopiero w 1928 r.",
+      "en": "The name is derived from the noun przejście (passage). On a plan of 1785 it was an unnamed lane, a dead end stopping at the city wall. After the walls were demolished it became a passage between ulica Szeroka and what later became ul. Dajwór. It did not receive its name until 1928.",
+      "de": "Der Name ist vom Substantiv przejście (Durchgang) abgeleitet. Auf einem Plan von 1785 war dies eine namenlose Sackgasse, die an der Stadtmauer endete. Nach dem Abriss der Mauern wurde sie zum Durchgang zwischen der ulica Szeroka und der späteren ulica Dajwór. Ihren Namen erhielt sie erst 1928."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jako bezimienny zaułek, kończący się ślepo przy murze miejskim, widoczna jest na P 1785. Po rozebraniu murów stała się przejściem pomiędzy ul. Szeroką a późniejszą ul. Dajwór"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwę otrzymała dopiero w r. 1928 (DRK 1928)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "At the Passage",
+     "de": "Am Durchgang"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Na Przejściu",
+      "precision": "year",
+      "start": 1928,
+      "end": null,
+      "original_label": "w r. 1928",
+      "ev": {
+       "id": "M1",
+       "quote": "Nazwę otrzymała dopiero w r. 1928 (DRK 1928)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:nieszawska",
+   "decision": "fixed",
+   "reason": "W2 wymienia trzy miejscowości i żaden dowód nie wskazuje właściwej, więc tekst mówi to teraz wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Podano wszystkie trzy miejscowości z W2 zamiast „m.in.” i dodano W2 do źródeł."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:nieszawska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowości Nieszawa. Noszą ją miasto w województwie kujawsko-pomorskim oraz wsie w województwach lubelskim i wielkopolskim; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name is derived from the place name Nieszawa. It is borne by a town in Kuyavian-Pomeranian Voivodeship and by villages in Lublin Voivodeship and Greater Poland Voivodeship; it has not been established which place is meant.",
+      "de": "Der Name ist vom Ortsnamen Nieszawa abgeleitet. So heißen eine Stadt in der Woiwodschaft Kujawien-Pommern sowie Dörfer in den Woiwodschaften Lublin und Großpolen; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "3 miejscowości w Polsce: Nieszawa – miasto w woj. kujawsko-pomorskim, w pow. aleksandrowskim Nieszawa – wieś w woj. lubelskim, w pow. opolskim, w gminie Józefów nad Wisłą Nieszawa – wieś w woj. wielkopolskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Nieszawa",
+     "de": "Nieszawa"
+    },
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Trzy miejscowości o nazwie Nieszawa; brak dokumentu wskazującego, która z nich."
+   }
+  },
+  {
+   "ref": "streets:strzelecka",
+   "decision": "fixed",
+   "reason": "M1: ulica nosiła wcześniej nazwę Krzyżowa, więc w 1881 r. nazwę zmieniono; w EN poprawiono też apostrof.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "1881: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1881,
+    "reason": "Dzisiejszą nazwę nadano ulicy w 1881 r. (M1); zapis z 1782 r. dotyczy prawdopodobnie innego miejsca."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:strzelecka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nawiązującą do historycznych tradycji dzielnicy, nadano jej w r. 1881"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, nadana w 1881 r., nawiązuje do historycznych tradycji dzielnicy: okolicę od XVI w. zwano Strzelnicą, bo należała do Bractwa Kurkowego, które miało tam swoją strzelnicę. Ulica istniała prawdopodobnie już od początku XVII w. jako droga do klasztoru karmelitów. Wcześniej nosiła nazwę Krzyżowa, prawdopodobnie od stojącego w pobliżu krzyża.",
+      "en": "The name, given in 1881, refers to the historical traditions of the district: from the 16th century the area was called Strzelnica (“shooting range”), because it belonged to the Bractwo Kurkowe, a shooting fraternity that had its range there. The street probably existed from the beginning of the 17th century as a road to the Carmelite monastery. Earlier it was called Krzyżowa, probably after a cross that stood nearby.",
+      "de": "Der 1881 verliehene Name bezieht sich auf die historischen Traditionen des Stadtteils: Seit dem 16. Jahrhundert hieß die Gegend Strzelnica („Schießstand“), weil sie der Schützenbruderschaft Bractwo Kurkowe gehörte, die dort ihren Schießstand hatte. Die Straße bestand wahrscheinlich schon seit Anfang des 17. Jahrhunderts als Weg zum Karmelitenkloster. Zuvor hieß sie Krzyżowa, wahrscheinlich nach einem in der Nähe stehenden Kreuz."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Okolicę tę zwano od XVI w. Strzelnicą"
+      },
+      {
+       "id": "M1",
+       "quote": "był to bowiem teren należący do Bractwa Kurkowego"
+      },
+      {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę, nawiązującą do historycznych tradycji dzielnicy, nadano jej w r. 1881"
+      },
+      {
+       "id": "M1",
+       "quote": "Jako droga prowadząca do założonego w 1606 r. klasztoru i kościoła 00. Karmelitów"
+      },
+      {
+       "id": "M1",
+       "quote": "prawdopodobnie w związku ze stojącym nieopodal - przy ul. Kopernika - krzyżem"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Shooters’",
+     "de": "Schützen"
+    },
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "ul. Krzyżowa",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "zrazu nosiła nazwę ul. Krzyżowej (W 1880)",
+      "ev": {
+       "id": "M1",
+       "quote": "Obecna ulica, jako bezimienna droga widoczna na XIX-wiecznych planach (P 1836), zrazu nosiła nazwę ul. Krzyżowej (W 1880)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Strzelecka",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "nadano jej w r. 1881",
+      "ev": {
+       "id": "M1",
+       "quote": "Dzisiejszą nazwę, nawiązującą do historycznych tradycji dzielnicy, nadano jej w r. 1881 (DRK 1881)."
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:walentego_florkowskiego",
+   "decision": "fixed",
+   "reason": "Dowody nie wymieniają innej osoby o imieniu i nazwisku Walentego Florkowskiego, a brak biogramu nie jest homonimią; akt podaje pełne imię i nazwisko.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; zostają no_biography i basis=document."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:walentego_florkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Walenty Florkowski",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "5/ ul. Walentego Florkowskiego /wg PESEL ul. Florkowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę nazwano od Walentego Florkowskiego w 2003 r.; wcześniej była bezimienna.",
+      "en": "The street was named after Walenty Florkowski in 2003; it had previously been unnamed.",
+      "de": "Die Straße wurde 2003 nach Walenty Florkowski benannt; zuvor war sie namenlos."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "z dnia 2003-07-02, § 1: 1. Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic projektowanych, nazywanych w niniejszej uchwale: 5/ ul. Walentego Florkowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Walentego Florkowskiego",
+      "precision": "day",
+      "start": "2003-07-02",
+      "end": null,
+      "original_label": "2003-07-02",
+      "ev": {
+       "id": "B1",
+       "quote": "z dnia 2003-07-02, § 1: 1. Nadaje się nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic projektowanych, nazywanych w niniejszej uchwale: 5/ ul. Walentego Florkowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; stary opis z datą urodzenia niepotwierdzony, nieużyty."
+   }
+  },
+  {
+   "ref": "streets:wrozenicka",
+   "decision": "fixed",
+   "reason": "Informacja, że Wróżenice są częścią Krakowa, pochodzi z W1; dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wrozenicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wróżenice, części Krakowa.",
+      "en": "The name is derived from Wróżenice, a part of Kraków.",
+      "de": "Der Name ist von Wróżenice abgeleitet, einem Teil Krakaus."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Wróżenice – część Krakowa wchodząca w skład Dzielnicy XVIII Nowa Huta"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wróżenice",
+     "de": "Wróżenice"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:wyciaska",
+   "decision": "fixed",
+   "reason": "Informacja o położeniu Wyciąża pochodzi z W1; dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wyciaska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Wyciąże, obszaru Krakowa.",
+      "en": "The name is derived from Wyciąże, an area of Kraków.",
+      "de": "Der Name ist von Wyciąże abgeleitet, einem Gebiet in Krakau."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Osiedle Wyciąże – obszar wchodzący w skład Dzielnicy XVIII Nowa Huta"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wyciąże",
+     "de": "Wyciąże"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_syrokomli",
+   "decision": "fixed",
+   "reason": "Lirnik grał na lirze korbowej; EN i DE nazywają teraz ten instrument tak jak przy Wernyhorze. Dodano cytat z przydomkiem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN “village hurdy-gurdy player”, DE „Drehleierspieler vom Dorf“."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1918,
+    "reason": "Monografia wprost podaje, że obecną nazwę nadano w 1918 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wladyslawa_syrokomli",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Władysław Syrokomla",
+       "birth": 1823,
+       "death": 1862,
+       "wiki": "W1",
+       "role": {
+        "pl": "poeta i tłumacz epoki romantyzmu",
+        "en": "poet and translator of the Romantic era",
+        "de": "Dichter und Übersetzer der Romantik"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "WŁADYSŁAW SYROKOMLA, właściwie Ludwik Kondratowicz (1823-1862), poeta"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 17 września?/29 września 1823 w Smolhowie, zm. 15 września 1862 w Wilnie) – polsko-białoruski poeta i tłumacz epoki romantyzmu"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SYROKOMLA, właściwie Ludwik Kondratowicz (1823-1862), poeta"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę wytyczono około 1911 r. na gruntach norbertanek, w miejscu dawnych okopów kościuszkowskich i późniejszego austriackiego bastionu. Obecną nazwę otrzymała w 1918 r.; przez krótki czas nazywano ją także, ze względu na położenie, ul. Norbertańską. Nazwa odnosi się do Władysława Syrokomli, właściwie Ludwika Kondratowicza (1823–1862), poety zwanego „lirnikiem wioskowym”.",
+      "en": "The street was laid out around 1911 on land belonging to the Norbertine nuns, on the site of the former Kościuszko entrenchments and a later Austrian bastion. It received its current name in 1918; for a short time it was also called ul. Norbertańska because of its location. The name refers to Władysław Syrokomla, whose real name was Ludwik Kondratowicz (1823–1862), a poet known as the “village hurdy-gurdy player”.",
+      "de": "Die Straße wurde um 1911 auf Grundstücken der Norbertinerinnen angelegt, an der Stelle der früheren Kościuszko-Schanzen und einer späteren österreichischen Bastion. Ihren heutigen Namen erhielt sie 1918; für kurze Zeit wurde sie wegen ihrer Lage auch ul. Norbertańska genannt. Der Name bezieht sich auf Władysław Syrokomla, eigentlich Ludwik Kondratowicz (1823–1862), einen Dichter, der als „Drehleierspieler vom Dorf“ bekannt war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1911 (Otwarcie ulicy na gruntach p Norbertanek DRK 1911)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała w r. 1918 (DRK 1918)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przez pewien (krótki zresztą) okres ulicę nazywano także - w związku z jej położeniem - ul. Norbertanskq (DRK 1926)"
+      },
+      {
+       "id": "M1",
+       "quote": "WŁADYSŁAW SYROKOMLA, właściwie Ludwik Kondratowicz (1823-1862), poeta, zwany \"lirnikiem wioskowym\""
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Władysława Syrokomli",
+      "precision": "circa",
+      "start": 1911,
+      "end": null,
+      "original_label": "wytyczona około r. 1911",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1911 (Otwarcie ulicy na gruntach p Norbertanek DRK 1911)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Władysława Syrokomli",
+      "precision": "year",
+      "start": 1918,
+      "end": null,
+      "original_label": "nazwę obecną otrzymała w r. 1918",
+      "ev": {
+       "id": "M1",
+       "quote": "nazwę obecną otrzymała w r. 1918 (DRK 1918)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Norbertańska",
+      "precision": "year",
+      "start": 1926,
+      "end": null,
+      "original_label": "DRK 1926",
+      "ev": {
+       "id": "M1",
+       "quote": "Przez pewien (krótki zresztą) okres ulicę nazywano także - w związku z jej położeniem - ul. Norbertanskq (DRK 1926)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Forma „Norbertanskq” w M1 to błąd OCR (Norbertańską); 1926 to rok źródła, stąd poświadczenie, nie nadanie."
+   }
+  },
+  {
+   "ref": "streets:zenona_klemensiewicza",
+   "decision": "fixed",
+   "reason": "M1: ulica nazywała się początkowo 29 Listopada Boczna, więc w 1975 r. nazwę zmieniono.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "1975: name_changed."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1975,
+    "reason": "Obecną nazwę nadano w 1975 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zenona_klemensiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zenon Klemensiewicz",
+       "birth": 1891,
+       "death": 1969,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski językoznawca, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish linguist, professor at the Jagiellonian University",
+        "de": "polnischer Sprachwissenschaftler, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ZENON KLEMENSIEWICZ (1891-1969), słynny językoznawca, profesor Uniwersytetu Jagiellońskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "Zenon Ludwik Klemensiewicz (ur. 2 września lub 2 listopada 1891 w Tarnowie, zm. 2 kwietnia 1969 w Zawoi-Podpolicach) – polski językoznawca, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ZENON KLEMENSIEWICZ (1891-1969), słynny językoznawca, profesor Uniwersytetu Jagiellońskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Zenona Klemensiewicza (1891–1969), językoznawcę, profesora Uniwersytetu Jagiellońskiego. Ulicę wytyczono około 1970 r. pod nazwą ul. 29 Listopada Boczna, a nazwę Klemensiewicza nadano w 1975 r.",
+      "en": "The name commemorates Zenon Klemensiewicz (1891–1969), a linguist and professor at the Jagiellonian University. The street was laid out around 1970 under the name ul. 29 Listopada Boczna, and the name Klemensiewicz was given in 1975.",
+      "de": "Der Name erinnert an Zenon Klemensiewicz (1891–1969), einen Sprachwissenschaftler und Professor an der Jagiellonen-Universität. Die Straße wurde um 1970 unter dem Namen ul. 29 Listopada Boczna angelegt; der Name Klemensiewicz wurde 1975 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. 29 Listopada Boczna",
+      "precision": "circa",
+      "start": 1970,
+      "end": null,
+      "original_label": "wytyczona około r. 1970",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Zenona Klemensiewicza",
+      "precision": "year",
+      "start": 1975,
+      "end": null,
+      "original_label": "Obecną nazwę nadano jej w r. 1975",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica w druku: Warszawskie; GIS: III. Odsyłacze Kleparz i Nowy Kleparz pominięte jako nieistotne dla tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:luczanowicka",
+   "decision": "fixed",
+   "reason": "Informacja, że Łuczanowice są obszarem Krakowa, pochodzi z W1; dodano cytat.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "W1 dodano do etymology.ev; teksty bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:luczanowicka",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Łuczanowice, obszaru w Krakowie.",
+      "en": "The name is formed from the name Łuczanowice, an area of Kraków.",
+      "de": "Der Name ist vom Namen Łuczanowice, einem Gebiet in Krakau, abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Łuczanowice – obszar Krakowa wchodzący w skład Dzielnicy XVII Wzgórza Krzesławickie"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Łuczanowice",
+     "de": "Łuczanowice"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:swietego_andrzeja_boboli",
+   "decision": "fixed",
+   "reason": "Człon „Świętego” wyklucza pozostałe osoby z W2, więc ostrzeżenie o homonimii było fałszywe.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; basis nadal name_only."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_andrzeja_boboli",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Andrzej Bobola",
+       "birth": 1591,
+       "death": 1657,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski jezuita, misjonarz i męczennik",
+        "en": "Polish Jesuit, missionary and martyr",
+        "de": "polnischer Jesuit, Missionar und Märtyrer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 30 listopada 1591 w Strachocinie, zm. 16 maja 1657 w Janowie Poleskim) – polski duchowny katolicki, jezuita, misjonarz, kaznodzieja, męczennik, superior klasztoru jezuitów w Bobrujsku, święty Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do świętego Andrzeja Boboli (1591–1657), polskiego jezuity, misjonarza i męczennika.",
+      "en": "The name refers to Saint Andrzej Bobola (1591–1657), a Polish Jesuit, missionary and martyr.",
+      "de": "Der Name bezieht sich auf den heiligen Andrzej Bobola (1591–1657), einen polnischen Jesuiten, Missionar und Märtyrer."
+     },
+     "ev": []
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "W2 wymienia trzech Andrzejów Bobolów, ale tylko jeden (1591–1657) jest świętym, a nazwa ulicy mówi o świętym."
+   }
+  },
+  {
+   "ref": "streets:do_zamku",
+   "decision": "kept",
+   "reason": "Długość na mapie i komunikat o niej nie leżą w etykiecie, a etykieta jest poprawna.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Komunikat short_fragment w PL/EN/DE jest już w kodzie (flaga dla dróg poniżej 15 m)."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marcina_borelowskiego_lelewela",
+   "decision": "fixed",
+   "reason": "Ulica nosiła tę nazwę już przed 1912 r., a w latach pięćdziesiątych ją przywrócono; zakres kończy się na zapisie z 1956 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nagłówek „restored” 1950–1956 zamiast proponowanych 1950–1959: M1 przytacza zapis z 1956 r. (ta sama reguła co przy ul. Solnej). Oś ma ten sam zakres."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1950,
+    "end": 1956,
+    "reason": "M1: ulica nosiła tę nazwę przed włączeniem Półwsia, w 1912 r. ją zmieniono, a w latach pięćdziesiątych (zapis z 1956 r.) przywrócono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marcina_borelowskiego_lelewela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Borelowski",
+       "birth": 1829,
+       "death": 1863,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzemieślnik, pułkownik powstania styczniowego",
+        "en": "craftsman and colonel of the January Uprising",
+        "de": "Handwerker und Oberst des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+        },
+        {
+         "id": "W1",
+         "quote": "Marcin Maciej Borelowski, ps. „Lelewel” (ur. 29 października 1829 w Półwsiu Zwierzynieckim, zm. 6 lub 7 września 1863 w Sowiej Górze k. Batorza) – polski rzemieślnik, działacz społeczny i patriotyczny, pułkownik w powstaniu styczniowym"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza. Pod pseudonimem „Lelewel” brał udział w powstaniu 1863 r. jako pułkownik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Marcina Borelowskiego (1829–1863), pseudonim „Lelewel”, rzemieślnika i pułkownika powstania styczniowego, urodzonego na Półwsiu Zwierzynieckim. Ulica powstała prawdopodobnie pod koniec XIX w. W chwili włączenia Półwsia do Krakowa nosiła już tę nazwę, zapewne związaną z lokalną tradycją. W 1912 r. przemianowano ją na ulicę Joachima Lelewela, historyka; nazwę pierwotną przywrócono w latach pięćdziesiątych XX w., choć potocznie nadal mówiono tylko: ulica Lelewela.",
+      "en": "The name refers to Marcin Borelowski (1829–1863), known by the pseudonym “Lelewel”, a craftsman and colonel in the January Uprising who was born in Półwsie Zwierzynieckie. The street was probably created in the late 19th century. When Półwsie was incorporated into Kraków it already bore this name, presumably linked to local tradition. In 1912 it was renamed after the historian Joachim Lelewel; the original name was restored in the 1950s, although in everyday speech people still said only ulica Lelewela.",
+      "de": "Der Name bezieht sich auf Marcin Borelowski (1829–1863) mit dem Pseudonym „Lelewel“, einen Handwerker und Oberst im Januaraufstand, der in Półwsie Zwierzynieckie geboren wurde. Die Straße entstand wahrscheinlich gegen Ende des 19. Jahrhunderts. Bei der Eingemeindung von Półwsie nach Krakau trug sie bereits diesen Namen, der wohl mit der örtlichen Tradition zusammenhing. 1912 wurde sie nach dem Historiker Joachim Lelewel umbenannt; in den 1950er-Jahren erhielt sie den ursprünglichen Namen zurück, obwohl man im Alltag weiterhin nur ulica Lelewela sagte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "w momencie owego włączenia nosiła już swą obecną nazwę, zapewne związaną z lokalną tradycją"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "W języku potocznym funkcjonuje jednak nadal tylko nazwa ul. Lelewela."
+      },
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "prawdopodobnie pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Joachima Lelewela",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "W latach pięćdziesiątych (W 1956)",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      }
+     }
+    ],
+    "flags": [
+     "pseudonym_patron"
+    ],
+    "note": "Patron: Marcin Borelowski (pseudonim „Lelewel”), nie Joachim Lelewel (nazwa z 1912 r.). Dzielnica M zgodna z GIS. Powstanie ulicy pod koniec XIX w. jest w źródle tylko prawdopodobne (zastrzeżenie w original_label). Przywrócenie nazwy: lata pięćdziesiąte, najpóźniej 1956, bo z tego roku jest zapis przytoczony w M1."
+   }
+  },
+  {
+   "ref": "streets:podbrzezie",
+   "decision": "fixed",
+   "reason": "Nazwa była zapisana już w 1880 r., więc nadania w latach osiemdziesiątych nie można rozciągać do 1889 r.; oś i nagłówek podają ok. 1880.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "object_created, name_assigned i nagłówek: circa 1880."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1880,
+    "reason": "M1: ulica otrzymała nazwę w latach osiemdziesiątych XIX w., a zapisano ją już w 1880 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:podbrzezie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia dawne przedmieście Kazimierza położone na brzegu Starej Wisły, pierwotnie zwane Pobrzeże lub Podbrzeże (od wyrazu oznaczającego teren przy brzegu). Z czasem nazwa uległa zniekształceniu i mylnie kojarzono ją z zagajnikiem brzozowym. W pierwszej połowie XIX w. nosiła ją obecna ul. Miodowa. Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w.; pod tą nazwą notuje ją już źródło z 1880 r.",
+      "en": "The name commemorates a former suburb of Kazimierz on the bank of the Old Vistula, originally called Pobrzeże or Podbrzeże (from a word for land along a riverbank). Over time the name became distorted and was wrongly associated with a birch grove. In the first half of the 19th century it was borne by what is now Miodowa Street. The street in its present form was created and named in the 1880s; a source from 1880 already records it under this name.",
+      "de": "Der Name erinnert an eine ehemalige Vorstadt von Kazimierz am Ufer der Alten Weichsel, die ursprünglich Pobrzeże oder Podbrzeże hieß (von einem Wort für Uferland). Im Laufe der Zeit wurde der Name entstellt und fälschlich mit einem Birkenhain in Verbindung gebracht. In der ersten Hälfte des 19. Jahrhunderts trug ihn die heutige ulica Miodowa. Die Straße entstand in ihrer heutigen Form in den 1880er-Jahren und erhielt damals auch ihren Namen; unter diesem Namen ist sie bereits in einer Quelle von 1880 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jego pierwotna nazwa brzmiała: Pobrzeże, Podbrzeże"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
+      },
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnego przedmieścia kazimierskiego, położonego na brzegu Starej Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "zacierała się wyrazistość nazwy, ustępując miejsca wtórnemu (fałszywemu) skojarzeniu z szatą roślinną (rzekomym zagajnikiem brzozowym)"
+      },
+      {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w. nazwę tę nosiła obecna ul. Miodowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Riverbank area",
+     "de": "Uferbereich"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Podbrzezie",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "w latach osiemdziesiątych XIX w. (W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Podbrzezie",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "w latach osiemdziesiątych XIX w. (W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podbrzezie",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     }
+    ],
+    "flags": [
+     "source_conflict"
+    ],
+    "note": "Wikipedia podaje wytyczenie ok. 1869 r.; przyjęto datę z monografii (lata 80. XIX w.). Lata osiemdziesiąte i zapis z 1880 r. dają razem ok. 1880."
+   }
+  },
+  {
+   "ref": "streets:solna",
+   "decision": "fixed",
+   "reason": "M1 przytacza źródło z 1928 r., więc zmiana nazwy nastąpiła najpóźniej w tym roku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Oś i nagłówek: 1920–1928."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1920,
+    "end": 1928,
+    "reason": "M1: część ul. Targowej przemianowano w latach dwudziestych XX w., najpóźniej w 1928 r. (DRK 1928)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:solna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z istniejącym tu od średniowiecza portem solnym, gdzie na wiślane statki ładowano sól dostarczaną z Wieliczki i gdzie jeszcze w XX w. istniały tzw. składy solne. Ulicę Solną utworzono w latach dwudziestych XX w. przez przemianowanie części ulicy Targowej.",
+      "en": "The name refers to the salt port that had existed here since the Middle Ages, where salt brought from Wieliczka was loaded onto Vistula boats and where salt warehouses still stood in the 20th century. In the 1920s part of ulica Targowa was renamed Solna.",
+      "de": "Der Name bezieht sich auf den hier seit dem Mittelalter bestehenden Salzhafen, in dem aus Wieliczka geliefertes Salz auf Weichselschiffe verladen wurde und wo es noch im 20. Jahrhundert Salzlager gab. In den 1920er-Jahren wurde ein Teil der ulica Targowa in Solna umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      },
+      {
+       "id": "M1",
+       "quote": "gdzie istniały jeszcze w XX w. tzw. składy solne (W 1880, P 1921)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Salt",
+     "de": "Salz"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Solna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1928,
+      "original_label": "w latach dwudziestych (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:stefana_czarnieckiego",
+   "decision": "fixed",
+   "reason": "W1 i W2 podają rok urodzenia jako przybliżony; zaznaczono to w tekście, a cytat i flaga dają „ok.” na karcie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "„ok. / c. / um 1599” w tekstach; W1 w dowodach osoby i flaga circa_life_dates."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1890,
+    "end": 1899,
+    "reason": "Ulica otrzymała nazwę pod koniec XIX w. (zapis z 1900 r.); w 1994 r. poprawiono tylko pisownię."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stefana_czarnieckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stefan Czarniecki",
+       "birth": 1599,
+       "death": 1665,
+       "wiki": "W1",
+       "role": {
+        "pl": "wybitny wódz, hetman polny koronny",
+        "en": "outstanding commander, Field Hetman of the Crown",
+        "de": "bedeutender Feldherr, Feldhetman der Krone"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "STEFAN CZARNIECKI (1599-1665), wybitny wódz, hetman polny koronny, wsławił SIę zwłaszcza podczas wojny ze Szwedami"
+        },
+        {
+         "id": "W1",
+         "quote": "Stefan Czarniecki herbu Łodzia (ur. ok. 1599 w Czarncy, zm. 16 lutego 1665 w Sokołówce) – polski dowódca wojskowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "STEFAN CZARNIECKI (1599-1665), wybitny wódz, hetman polny koronny, wsławił SIę zwłaszcza podczas wojny ze Szwedami"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stefana Czarnieckiego (ok. 1599–1665), wybitnego wodza, hetmana polnego koronnego, wsławionego podczas wojny ze Szwedami (potopu), m.in. obroną Krakowa. Ulicę wytyczono i nazwano pod koniec XIX w. Po przyłączeniu Podgórza do Krakowa proponowano w 1917 r. zmianę nazwy, bo w mieście była już taka ulica; ostatecznie w 1918 r. to tamtą przemianowano na św. Teresy. W 1994 r. poprawiono pisownię ze Stefana Czarneckiego na Stefana Czarnieckiego.",
+      "en": "The name commemorates Stefan Czarniecki (c. 1599–1665), an outstanding commander and Field Hetman of the Crown, renowned for his part in the war against the Swedes (the Deluge), including the defence of Kraków. The street was laid out and named at the end of the 19th century. After Podgórze was incorporated into Kraków, a change of name was proposed in 1917 because the city already had a street of that name; in the end it was the other street that was renamed Św. Teresy in 1918. In 1994 the spelling was corrected from Stefana Czarneckiego to Stefana Czarnieckiego.",
+      "de": "Der Name erinnert an Stefan Czarniecki (um 1599–1665), einen herausragenden Feldherrn und Feldhetman der Krone, der sich im Krieg gegen die Schweden (der „Sintflut“) auszeichnete, unter anderem durch die Verteidigung Krakaus. Die Straße wurde Ende des 19. Jahrhunderts angelegt und benannt. Nach der Eingliederung von Podgórze in Krakau wurde 1917 eine Umbenennung vorgeschlagen, weil es in der Stadt bereits eine Straße dieses Namens gab; schließlich wurde 1918 jene andere Straße in Św. Teresy umbenannt. 1994 wurde die Schreibweise von Stefana Czarneckiego zu Stefana Czarnieckiego korrigiert."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę - zachowaną do dziś - pod koniec XIX w. (W 1900)."
+      },
+      {
+       "id": "M1",
+       "quote": "STEFAN CZARNIECKI (1599-1665), wybitny wódz, hetman polny koronny, wsławił SIę zwłaszcza podczas wojny ze Szwedami"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 4. „ul. Stefana Czarneckiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Stefana Czarnieckiego”"
+      },
+      {
+       "id": "W1",
+       "quote": "Stefan Czarniecki herbu Łodzia (ur. ok. 1599 w Czarncy, zm. 16 lutego 1665 w Sokołówce) – polski dowódca wojskowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Czarnieckiego",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę - zachowaną do dziś - pod koniec XIX w. (W 1900)."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Czarnieckiego",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę - zachowaną do dziś - pod koniec XIX w. (W 1900)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Czarnieckiego",
+      "precision": "year",
+      "start": 1900,
+      "end": null,
+      "original_label": "(W 1900)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica została wytyczona i otrzymała nazwę - zachowaną do dziś - pod koniec XIX w. (W 1900)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Stefana Czarneckiego",
+      "precision": "year",
+      "start": 1966,
+      "end": null,
+      "original_label": "z 1966 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "„ul. Stefana Czarneckiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Stefana Czarnieckiego",
+      "precision": "day",
+      "start": "1994-05-13",
+      "end": null,
+      "original_label": "z dnia 1994-05-13",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/744/94 z dnia 1994-05-13, § 1: Wprowadza się następujące zmiany w pisowni nazw ulic: 4. „ul. Stefana Czarneckiego” wymienioną w Dz. Urz. RN m. Krakowa Nr 12 z 1966 r. zmienia się na „ul. Stefana Czarnieckiego”"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Odsyłacz X (św. Teresy) i zmiana z 1918 r. dotyczą innej ulicy w Krakowie; w tekście tylko jako kontekst, bez zdarzenia. Rok urodzenia: M1 podaje 1599 bez zastrzeżenia, W1 i W2 „ok. 1599”; przyjęto datę przybliżoną."
+   }
+  },
+  {
+   "ref": "streets:tadeusza_wyrwy_furgalskiego",
+   "decision": "fixed",
+   "reason": "Ulica jest już na planie z 1938 r., więc wytyczono ją najpóźniej wtedy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "object_created: 1930–1938."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwała z 14 czerwca 1991 r. zmieniła ul. J. Tyszki na obecną nazwę; monografia też podaje 1991."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_wyrwy_furgalskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Tadeusz Furgalski-Wyrwa",
+       "birth": 1890,
+       "death": 1916,
+       "wiki": "W1",
+       "role": {
+        "pl": "major Legionów Polskich, działacz niepodległościowy",
+        "en": "major of the Polish Legions, independence activist",
+        "de": "Major der Polnischen Legionen, Aktivist der Unabhängigkeitsbewegung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Józef Ludwik Furgalski ps. „Wyrwa” (ur. 3 lipca 1890 w Rzeszowie, zm. 6/7 lipca 1916 w Maniewiczach) – major Legionów Polskich, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "TADEUSZ FURGALSKI-WYRWA (1890-1916), ukończył studia przyrodnicze na Uniwersytecie Jagiellońskim i został asystentem uniwersyteckiego Zakładu Geologii."
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 112/ ul. J. Tyszki - na ul. Tadeusza „Wyrwy”-Furgalskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Tadeusza Furgalskiego-Wyrwę (1890–1916), przyrodnika, asystenta Zakładu Geologii UJ i legionistę poległego pod Kostiuchnówką. Ulicę wytyczono w latach trzydziestych XX w.; początkowo nosiła nazwę ul. Wolska Boczna, w 1951 r. przemianowano ją na ul. Jana Tyszki, a w 1991 r. nadano jej obecną nazwę.",
+      "en": "The name honours Tadeusz Furgalski-Wyrwa (1890–1916), a naturalist, assistant at the Geology Department of the Jagiellonian University and a Legionnaire who fell near Kostiuchnówka. The street was laid out in the 1930s and was initially called Wolska Boczna; it was renamed after Jan Tyszka in 1951 and received its present name in 1991.",
+      "de": "Der Name ehrt Tadeusz Furgalski-Wyrwa (1890–1916), einen Naturforscher, Assistenten am Geologischen Institut der Jagiellonen-Universität und Legionär, der bei Kostiuchnówka fiel. Die Straße wurde in den 1930er-Jahren angelegt und hieß zunächst Wolska Boczna; 1951 wurde sie nach Jan Tyszka umbenannt und erhielt 1991 ihren heutigen Namen."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w (P 1938) początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Jana Tyszki, a w r. 1991 nadano nazwę obecną."
+      },
+      {
+       "id": "M1",
+       "quote": "Działał w Związku Strzeleckim. Po wybuchu I wojny światowej wstąpił do Legionów. Zginął w bitwie pod Kostiuchnówką."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. Wolska Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1938,
+      "original_label": "wytyczona w latach trzydziestych XX w (P 1938)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w (P 1938) początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "ul. Wolska Boczna",
+      "precision": "year",
+      "start": 1947,
+      "end": null,
+      "original_label": "P 1947",
+      "ev": {
+       "id": "M1",
+       "quote": "początkowo nosiła nazwę ul. Wolskiej Bocznej (P 1947)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ul. Jana Tyszki",
+      "precision": "year",
+      "start": 1951,
+      "end": null,
+      "original_label": "W r. 1951 przemianowano ją na ul. Jana Tyszki",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1951 przemianowano ją na ul. Jana Tyszki, a w r. 1991 nadano nazwę obecną."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "ulica Tadeusza Wyrwy-Furgalskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 112/ ul. J. Tyszki - na ul. Tadeusza „Wyrwy”-Furgalskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia i N1 rozdzielają Furgalskiego-Wyrwę od Jana Tyszki (Leon Jogiches); etykieta dotyczy Furgalskiego-Wyrwy."
+   }
+  },
+  {
+   "ref": "streets:targowa",
+   "decision": "fixed",
+   "reason": "M1 mówi tylko, że to dzisiejszy pl. Bohaterów Getta, a hasło placu (D007) podaje w międzyczasie nazwę pl. Zgody; usunięto fałszywe następstwo nazw.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE według propozycji; M1 obiektu wystarcza jako dowód."
+    }
+   ],
+   "header": {
+    "kind": "period",
+    "start": 1840,
+    "end": 1850,
+    "reason": "Monografia: powstała i nazwę otrzymała pod koniec pierwszej połowy XIX w.; zakres jak w zdarzeniu name_assigned."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:targowa",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Łączyła ul. Józefińską z placem targowym, istniejącym w rejonie dawnego portu solnego na Wiśle"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z placem targowym w rejonie dawnego portu solnego na Wiśle, który ulica łączyła z ul. Józefińską. Plac ten, dzisiejszy pl. Bohaterów Getta, nazywano początkowo rynkiem targowym, a później Małym Rynkiem. Ulica powstała i otrzymała nazwę pod koniec pierwszej połowy XIX w.",
+      "en": "The name is connected with the market square near the former salt port on the Vistula, which the street linked with ulica Józefińska. The square, today’s pl. Bohaterów Getta, was initially called simply the market square (rynek targowy) and later Mały Rynek. The street was built and named towards the end of the first half of the 19th century.",
+      "de": "Der Name hängt mit dem Marktplatz im Bereich des ehemaligen Salzhafens an der Weichsel zusammen, den die Straße mit der ulica Józefińska verband. Der Platz, der heutige pl. Bohaterów Getta, hieß zunächst einfach Marktplatz (rynek targowy) und später Mały Rynek. Die Straße entstand und erhielt ihren Namen gegen Ende der ersten Hälfte des 19. Jahrhunderts."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec pierwszej połowy XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Łączyła ul. Józefińską z placem targowym, istniejącym w rejonie dawnego portu solnego na Wiśle, określanym początkowo tylko jako rynek targowy (W 1880), później nazywanym Małym Rynkiem (dziś pl. Bohaterów Getta)."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Market",
+     "de": "Markt"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Targowa",
+      "precision": "range",
+      "start": 1840,
+      "end": 1850,
+      "original_label": "pod koniec pierwszej połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec pierwszej połowy XIX w."
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "ulica Targowa",
+      "precision": "range",
+      "start": 1840,
+      "end": 1850,
+      "original_label": "pod koniec pierwszej połowy XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała i nazwę otrzymała pod koniec pierwszej połowy XIX w."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Zakres 1840–1850 oddaje przybliżone „pod koniec pierwszej połowy XIX w.”."
+   }
+  },
+  {
+   "ref": "streets:zaszkolna",
+   "decision": "fixed",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: „zaszkolny”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1985,
+    "reason": "Uchwała z 11 grudnia 1985 r. w sprawie nazw ulic nadała tę nazwę ulicy w Dzielnicy VII; akt z 1996 r. zmienił tylko opis."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zaszkolna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaszkolny”, pochodzącego od wyrażenia „za szkołą”.",
+      "en": "The name is derived from the adjective “zaszkolny”, from the phrase “za szkołą” (behind the school).",
+      "de": "Der Name ist vom Adjektiv „zaszkolny“ abgeleitet, das auf die Wendung „za szkołą“ (hinter der Schule) zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Behind the school",
+     "de": "Hinter der Schule"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaszkolna",
+      "precision": "day",
+      "start": "1985-12-11",
+      "end": null,
+      "original_label": "11 grudnia 1985 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w par. 1. uchwały Nr 69 Rady Narodowej Miasta Krakowa z dnia 11 grudnia 1985 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data uchwały z 1985 r. pochodzi z przywołania w akcie z 1996 r., który skorygował jedynie zapis punktu 17 (opis położenia)."
+   }
+  },
+  {
+   "ref": "streets:zaradna",
+   "decision": "fixed",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "PL/EN/DE: „zaradny”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2015,
+    "reason": "Nazwę nadano uchwałą z 2015 r. bezimiennej przecznicy ulicy Braci Polskich."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zaradna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaradny” (przedsiębiorczy, umiejący sobie radzić).",
+      "en": "The name is derived from the adjective “zaradny” (enterprising, able to cope).",
+      "de": "Der Name ist vom Adjektiv „zaradny“ (findig, lebenstüchtig) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Resourceful",
+     "de": "Findig"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaradna",
+      "precision": "day",
+      "start": "2015-10-21",
+      "end": null,
+      "original_label": "2015-10-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXVII/448/15 z dnia 2015-10-21, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 2) ul. Zaradna"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:beera_meiselsa",
+   "decision": "fixed",
+   "reason": "M1 podaje dla 1912 r. formę „Rabina Meiselsa”, a daty dzisiejszej formy nie ma w dowodach; tekst mówi to teraz wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zdanie dodano w PL/EN/DE; nagłówek i oś bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1912,
+    "reason": "M1: w 1912 r. nazwę Miedzuch zmieniono na Rabina Meiselsa; późniejsza wymiana tytułu na imię nie jest nowym nadaniem."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:beera_meiselsa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Beer Meisels",
+       "birth": 1798,
+       "death": 1870,
+       "wiki": "W1",
+       "role": {
+        "pl": "rabin krakowski, następnie warszawski, przedsiębiorca i polityk",
+        "en": "rabbi of Kraków, later of Warsaw, entrepreneur and politician",
+        "de": "Rabbiner in Krakau, später in Warschau, Unternehmer und Politiker"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+        },
+        {
+         "id": "W1",
+         "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "DOB BEER MEISELS (1798-1870), kształcił się w szkole rabinackiej w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Beera Meiselsa (1798–1870), rabina krakowskiego, a następnie warszawskiego, zwolennika asymilacji Żydów. Ulica powstała w drugiej połowie XIX w. i pierwotnie nazywała się Miedzuch, co oznaczało uliczkę graniczną; jej część do 1881 r. nosiła nazwę Nowa. W 1881 r. nazwę Miedzuch przyjęto oficjalnie dla całej ulicy, a w 1912 r. zmieniono ją na Rabina Meiselsa. W 1917 r. część za ul. Augustiańską przemianowano na Paulińską. Nie ustalono, kiedy przyjęto dzisiejszą formę „Beera Meiselsa”.",
+      "en": "The name refers to Beer Meisels (1798–1870), rabbi of Kraków and later of Warsaw, an advocate of the assimilation of Jews. The street came into being in the second half of the 19th century and was originally called Miedzuch, meaning a boundary lane; until 1881 part of it was called Nowa. In 1881 the name Miedzuch was officially adopted for the whole street, and in 1912 it was changed to Rabina Meiselsa. In 1917 the section beyond ulica Augustiańska was renamed Paulińska. It has not been established when the present form “Beera Meiselsa” was adopted.",
+      "de": "Der Name bezieht sich auf Beer Meisels (1798–1870), Rabbiner in Krakau und später in Warschau, einen Befürworter der Assimilation der Juden. Die Straße entstand in der zweiten Hälfte des 19. Jahrhunderts und hieß ursprünglich Miedzuch, was so viel wie Grenzgasse bedeutete; ein Teil von ihr trug bis 1881 den Namen Nowa. 1881 wurde der Name Miedzuch offiziell für die ganze Straße angenommen, 1912 wurde er in Rabina Meiselsa geändert. 1917 wurde der Abschnitt jenseits der ul. Augustiańska in Paulińska umbenannt. Es ist nicht geklärt, wann die heutige Form „Beera Meiselsa“ eingeführt wurde."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      },
+      {
+       "id": "M1",
+       "quote": "Nazwa ta znaczyła więc coś w rodzaju uliczki granicznej"
+      },
+      {
+       "id": "M1",
+       "quote": "nosiła do r. 1881 nazwę ul. Nowej"
+      },
+      {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      },
+      {
+       "id": "M1",
+       "quote": "Był działaczem żydowskim i polskim - zwolennikiem asymilacji Żydów w polskim społeczeństwie."
+      },
+      {
+       "id": "W1",
+       "quote": "rabin (krakowski, następnie warszawski), przedsiębiorca, polityk"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Miedzuch",
+      "precision": "range",
+      "start": 1851,
+      "end": 1878,
+      "original_label": "w drugiej połowie XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała w drugiej połowie XIX w."
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1878,
+      "end": null,
+      "original_label": "1878",
+      "ev": {
+       "id": "M1",
+       "quote": "Pierwotnie nazywana była ul. Miedzuch (P 1878)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Miedzuch",
+      "precision": "year",
+      "start": 1881,
+      "end": null,
+      "original_label": "1881",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1881 oficjalnie przyjęto dla całej ulicy nazwę Miedzuch (DRK 1881)"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 zmieniono ją na ul. Rabina Meiselsa (DRK 1912)"
+      }
+     },
+     {
+      "type": "geometry_changed",
+      "label": "Rabina Meiselsa",
+      "precision": "year",
+      "start": 1917,
+      "end": null,
+      "original_label": "w r. 1917",
+      "ev": {
+       "id": "M1",
+       "quote": "w r. 1917 część położoną za ul. Augustiańską przemianowano na ul Paulińską (DRK 1917)"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obecna forma „Beera Meiselsa” nie występuje w dowodach; ostatni zapis w M to „Rabina Meiselsa” (1912). Daty z M, rola z W."
+   }
+  },
+  {
+   "ref": "streets:inwalidow",
+   "decision": "kept",
+   "reason": "Etykieta ma już “Disabled Veterans” i jest zgodna z M1 i B1; niespójny jest tylko tytuł EN.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł EN: “Disabled Veterans Square”; DE bez zmian: „Invalidenplatz“."
+    }
+   ],
+   "header": {
+    "kind": "restored",
+    "year": 1990,
+    "reason": "Nazwa z 1937 r., zmieniona w 1955 r. na Wolności, wróciła uchwałą B1 z 8 września 1990 r.; M1 podaje 1991, przyjęto datę aktu."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+   "decision": "kept",
+   "reason": "Etykieta używa poprawnie „Priester” i „katholischer Geistlicher”; proboszczem nazywa patrona tylko tytuł DE.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "code",
+     "note": "Tytuł DE: „Priester-Grzegorz-Gerwazy-Gorczycki-Kreisverkehr“; EN bez zmian: “Father Grzegorz Gerwazy Gorczycki Roundabout”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2024,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:kotlarska",
+   "decision": "fixed",
+   "reason": "M1 przytacza wiadomość o otwarciu ulicy z 1931 r., więc zakres kończy się na tym roku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Drugie object_created: 1930–1931."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1937,
+    "reason": "Hasło: nazwę ulica „otrzymała w r. 1937”."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:kotlarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1937 r. dla uczczenia 100-lecia istnienia znajdującej się w sąsiedztwie fabryki L. Zieleniewskiego (późniejszych Zakładów im. S. Szadkowskiego), której początkiem był warsztat kotlarsko-kowalski przy ul. św. Marka. Trasę wytyczono w latach 1880–1890 jako część strategicznej drogi rokadowej; ulicą stała się dopiero na początku lat trzydziestych XX w.",
+      "en": "The name was given in 1937 to mark the 100th anniversary of the nearby L. Zieleniewski factory (later the S. Szadkowski Works), which had begun as a boilermaking and blacksmithing workshop on ulica św. Marka. The route was laid out in 1880–1890 as part of a strategic ring road; it became a street only in the early 1930s.",
+      "de": "Der Name wurde 1937 zum 100-jährigen Bestehen der benachbarten Fabrik L. Zieleniewski (später S.-Szadkowski-Werke) vergeben, die aus einer Kesselschmiede- und Schmiedewerkstatt an der ulica św. Marka hervorgegangen war. Die Trasse wurde 1880–1890 als Teil einer strategischen Ringstraße angelegt; zur Straße wurde sie erst Anfang der 1930er-Jahre."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)"
+      },
+      {
+       "id": "M1",
+       "quote": "Początkiem działalności fabryki był warsztat kotlarsko-kowalski, mieszczący się przy ul. św. Marka."
+      },
+      {
+       "id": "M1",
+       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym, ulicą stała się dopiero na początku lat trzydziestych XX w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Boilermakers’",
+     "de": "Kesselschmiede"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kotlarska",
+      "precision": "range",
+      "start": 1880,
+      "end": 1890,
+      "original_label": "w l. 1880-1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Kotlarska",
+      "precision": "range",
+      "start": 1930,
+      "end": 1931,
+      "original_label": "na początku lat trzydziestych XX w. (DRK 1931",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą stała się dopiero na początku lat trzydziestych XX w. (DRK 1931: Otwarcie ulicy w przedłużeniu wylotu ul. Żółkiewskiego)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kotlarska",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa dla uczczenia rocznicy fabryki, nie osoby. Dwa zdarzenia object_created: wytyczenie drogi rokadowej i otwarcie ulicy. Otwarcie ulicy: początek lat trzydziestych, najpóźniej 1931 (rocznik źródła z wiadomością o otwarciu)."
+   }
+  },
+  {
+   "ref": "streets:profesora_wlodzimierza_demetrykiewicza",
+   "decision": "fixed",
+   "reason": "W DE poprawiono przypadek po „erinnert an”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „an den Archäologen Professor Włodzimierz Demetrykiewicz”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2018,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:profesora_wlodzimierza_demetrykiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Włodzimierz Demetrykiewicz",
+       "birth": 1859,
+       "death": 1937,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski archeolog, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish archaeologist, professor at the Jagiellonian University",
+        "de": "polnischer Archäologe, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Krótka biografia proponowanego patrona Włodzimierz Józef Demetrykiewicz (ur. 9 września 1859 w Złoczowie, zm. 13 kwietnia 1937 w Krakowie) – archeolog polski, profesor Uniwersytetu Jagiellońskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 9 września 1859 w Złoczowie, zm. 13 kwietnia 1937 w Krakowie) – archeolog polski, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę ul. prof. Włodzimierza Demetrykiewicza dla bezimiennej drogi znajdującej się na terenie Kampusu UJ w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia profesora Włodzimierza Demetrykiewicza, archeologa. Uchwałą Rady Miasta z 12 września 2018 r. nadano ją bezimiennej drodze na terenie Kampusu UJ w Krakowie.",
+      "en": "The name commemorates Professor Włodzimierz Demetrykiewicz, an archaeologist. By a resolution of the City Council of 12 September 2018 it was given to a previously unnamed road on the campus of the Jagiellonian University in Kraków.",
+      "de": "Der Name erinnert an den Archäologen Professor Włodzimierz Demetrykiewicz. Mit Beschluss des Stadtrats vom 12. September 2018 wurde er einer bislang namenlosen Straße auf dem Campus der Jagiellonen-Universität in Krakau gegeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CIX/2877/18 z dnia 2018-09-12, § 1: Nadaje się nazwę ul. prof. Włodzimierza Demetrykiewicza dla bezimiennej drogi znajdującej się na terenie Kampusu UJ w Krakowie"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Profesora Włodzimierza Demetrykiewicza",
+      "precision": "day",
+      "start": "2018-09-12",
+      "end": null,
+      "original_label": "Uchwała nr CIX/2877/18 z dnia 2018-09-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CIX/2877/18 z dnia 2018-09-12, § 1: Nadaje się nazwę ul. prof. Włodzimierza Demetrykiewicza"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:pulkownika_stanislawa_nazarkiewicza",
+   "decision": "fixed",
+   "reason": "W DE poprawiono przypadek dopowiedzenia po „erinnert an”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "DE: „einen Piloten und Oberst mit Generalstabsausbildung”; rodzajnik nieokreślony, jak “a pilot” w EN."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2025,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pulkownika_stanislawa_nazarkiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Nazarkiewicz",
+       "birth": 1896,
+       "death": 1994,
+       "wiki": "W1",
+       "role": {
+        "pl": "pilot Wojska Polskiego, dowódca 2 Pułku Lotniczego w Krakowie",
+        "en": "pilot of the Polish Army, commander of the 2nd Aviation Regiment in Kraków",
+        "de": "Pilot der polnischen Armee, Kommandeur des 2. Fliegerregiments in Krakau"
+       },
+       "ev": [
+        {
+         "id": "J1",
+         "quote": "Stanisław Nazarkiewcz (ur. 7 sierpnia 1896 r., zm. 11 kwietnia 1994 r.) krakowianin, pułkownik dyplomowany, obrońca Lwowa, dowódca 2 Pułku Lotniczego w Krakowie."
+        },
+        {
+         "id": "W1",
+         "quote": "(ur. 7 sierpnia 1896 w Podgórzu, zm. 11 kwietnia 1994 w Bournemouth) – podpułkownik pilot Wojska Polskiego, dowódca 2. Pułku Lotniczego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca w Dzielnicy XIV Czyżyny"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Rondo upamiętnia pilota, pułkownika dyplomowanego Stanisława Nazarkiewicza (1896–1994), obrońcę Lwowa i dowódcę 2 Pułku Lotniczego w Krakowie. Rondo leży w ciągu ul. Stefana Steca w Dzielnicy XIV (Czyżyny); nazwę nadano uchwałą Rady Miasta Krakowa z 12 marca 2025 r.",
+      "en": "The roundabout commemorates Stanisław Nazarkiewicz (1896–1994), a pilot and certified staff colonel, defender of Lwów and commander of the 2nd Aviation Regiment in Kraków. The roundabout lies on ulica Stefana Steca in District XIV (Czyżyny); the name was given by a resolution of the Kraków City Council of 12 March 2025.",
+      "de": "Der Kreisverkehr erinnert an Stanisław Nazarkiewicz (1896–1994), einen Piloten und Oberst mit Generalstabsausbildung, Verteidiger Lembergs und Kommandeur des 2. Fliegerregiments in Krakau. Der Kreisverkehr liegt im Zuge der ulica Stefana Steca im Stadtbezirk XIV (Czyżyny); der Name wurde durch einen Beschluss des Krakauer Stadtrats vom 12. März 2025 verliehen."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "Stanisław Nazarkiewcz (ur. 7 sierpnia 1896 r., zm. 11 kwietnia 1994 r.) krakowianin, pułkownik dyplomowany, obrońca Lwowa, dowódca 2 Pułku Lotniczego w Krakowie."
+      },
+      {
+       "id": "B1",
+       "quote": "Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca w Dzielnicy XIV Czyżyny"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Rondo Pułkownika Stanisława Nazarkiewicza",
+      "precision": "day",
+      "start": "2025-03-12",
+      "end": null,
+      "original_label": "Uchwała nr XXI/490/25 z dnia 2025-03-12",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/490/25 z dnia 2025-03-12, § 1: Nadaje się nazwę Rondo Pułkownika Stanisława Nazarkiewicza dla ronda zlokalizowanego w ciągu ulicy Stefana Steca"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Stopień: W1 podaje podpułkownika, uzasadnienie uchwały pułkownika dyplomowanego; rola podana bez stopnia."
+   }
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "decision": "fixed",
+   "reason": "M1 przytacza zapis ulicy z 1938 r., więc wytyczono ją najpóźniej wtedy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "object_created: 1930–1938."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1952,
+    "reason": "Obecną nazwę nadano w 1952 r. zamiast Miedziana Boczna."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:zwyciestwa",
+    "category": "event_date",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa, utworzona od słowa „zwycięstwo”, ma charakter pamiątkowy; nadano ją w 1952 r. Ulicę wytyczono w latach trzydziestych XX w. i początkowo nazywała się Miedziana Boczna.",
+      "en": "The name, formed from the word “zwycięstwo” (victory), is commemorative in character; it was given in 1952. The street was laid out in the 1930s and was initially called Miedziana Boczna.",
+      "de": "Der Name, gebildet vom Wort „zwycięstwo“ (Sieg), hat Gedenkcharakter; er wurde 1952 vergeben. Die Straße wurde in den 1930er-Jahren angelegt und hieß zunächst Miedziana Boczna."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Victory",
+     "de": "Sieg"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ulica Miedziana Boczna",
+      "precision": "range",
+      "start": 1930,
+      "end": 1938,
+      "original_label": "wytyczona w latach trzydziestych XX w. (DRK 1938)",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Zwycięstwa",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "W r. 1952 nadano jej nazwę",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Monografia nie precyzuje, którego zwycięstwa dotyczy nazwa."
+   }
+  },
+  {
+   "ref": "landmarks:os_olsza_2",
+   "decision": "fixed",
+   "reason": "EN i DE objaśniają teraz „II” jako liczebnik porządkowy, tak jak PL.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "EN “(second)”, DE „Zahlwort „II“ (zweite)“."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:os_olsza_2",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa złożona z nazwy Olsza, zbieżnej z rzeczownikiem „olsza” (olcha, drzewo z rodziny brzozowatych), i liczebnika „II” (drugi).",
+      "en": "The name combines the name Olsza, which matches the noun “olsza” (alder, a tree of the birch family), with the numeral “II” (second).",
+      "de": "Der Name verbindet den Namen Olsza, der mit dem Substantiv „olsza“ (Erle, ein Baum aus der Familie der Birkengewächse) übereinstimmt, mit dem Zahlwort „II“ (zweite)."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Alder II",
+     "de": "Erle II"
+    },
+    "events": [],
+    "flags": [
+     "name_only_lexical"
+    ],
+    "note": "Brak dokumentu o pochodzeniu nazwy; odczytano tylko jej brzmienie."
+   }
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # Prompty dla agentów — sanityzacja i merytoryka
 
+> **Uwaga (2026-12-25):** ten dokument opisuje dawną ścieżkę z modelami GPT i zostaje jako zapis historii. Obowiązuje [plan 3.0, sekcja 10](PLAN_SANITYZACJI_I_MERYTORYKI.md#10-zmienione-warunki-formalne-wersja-30), [dobór modeli Haiku/Opus](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md) i [instrukcja pracy](docs/CURATION.md).
+
 Przygotowane do planu v2.4; aktualizacja 2026-10-08 obejmuje niezależny audyt **każdej ulicy, parku, osiedla i pozostałego landmarku**, w osobnych partiach domyślnie po 50, opcjonalnie po 100, oraz ochronę obecnych obiektów podczas migracji i builda. [Obowiązujący plan](PLAN_SANITYZACJI_I_MERYTORYKI.md).
 
 [Dobór modeli do każdego z poniższych promptów](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md) wskazuje wykonawcę, ustawienie rozumowania, recenzenta i warunki eskalacji. W trybie ręcznym model wybierasz przy uruchomieniu zlecenia; w trybie automatycznym wybiera go koordynator; zakres i bramy promptu pozostają takie same.

@@ -50,54 +50,6 @@
    }
   },
   {
-   "ref": "streets:sudolska",
-   "reason": "Uchwała tylko nadaje nazwę, a związek z nazwą Sudół odczytano z brzmienia, więc stopień to name_only; cytat i data aktu pozostają.",
-   "fixed": {
-    "ref": "streets:sudolska",
-    "category": "local_place",
-    "patronage": {
-     "kind": "none",
-     "basis": "name_only",
-     "people": [],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa utworzona od nazwy Sudół. Ulicę nazwano uchwałą Rady Miasta w 1996 r.",
-      "en": "The name is derived from the name Sudół. The street was named by a City Council resolution in 1996.",
-      "de": "Der Name ist vom Namen Sudół abgeleitet. Die Straße wurde 1996 durch Beschluss des Stadtrats benannt."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "1/ ul. Sudolska - położonej w Dzielnicy III, przecznicy z ul. Majora"
-      }
-     ]
-    },
-    "literal": {
-     "en": "Sudół",
-     "de": "Sudół"
-    },
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Sudolska",
-      "precision": "day",
-      "start": "1996-07-17",
-      "end": null,
-      "original_label": "z dnia 1996-07-17",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Sudolska"
-      }
-     }
-    ],
-    "flags": [],
-    "note": ""
-   }
-  },
-  {
    "ref": "streets:sulislawa",
    "reason": "Uchwała tylko nadaje nazwę i opisuje położenie; pochodzenie od imienia odczytano z brzmienia, więc podstawa to name_only. Dopisano, że osoby nie ustalono.",
    "fixed": {
@@ -404,6 +356,58 @@
     ],
     "flags": [],
     "note": "Akt zmiany nazwy; poprzednia nazwa ul. A. Taborowicza (ta sama uchwała)."
+   }
+  },
+  {
+   "ref": "streets:sudolska",
+   "reason": "Ta sama uchwała zniosła nazwę dawnej ulicy (§ 1) i nadała ją ulicy bezimiennej o niemal tym samym opisie (§ 3).",
+   "fixed": {
+    "ref": "streets:sudolska",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Sudół. Uchwałą z 17 lipca 1996 r. Rada Miasta nadała ją bezimiennej dotąd ulicy między ul. Majora a ul. Władysława Łuszczkiewicza. Ta sama uchwała zniosła nazwę Sudolska wcześniejszej ulicy o podobnym przebiegu, zaliczonej do nieistniejących.",
+      "en": "The name is derived from the name Sudół. By a resolution of 17 July 1996 the City Council gave it to a previously unnamed street between ulica Majora and ulica Władysława Łuszczkiewicza. The same resolution abolished the name Sudolska for an earlier street with a similar course, listed among those that no longer existed.",
+      "de": "Der Name ist vom Namen Sudół abgeleitet. Mit Beschluss vom 17. Juli 1996 gab ihn der Stadtrat einer bis dahin namenlosen Straße zwischen der ulica Majora und der ulica Władysława Łuszczkiewicza. Derselbe Beschluss hob den Namen Sudolska für eine frühere Straße mit ähnlichem Verlauf auf, die zu den nicht mehr bestehenden gezählt wurde."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Sudolska - położonej w Dzielnicy III, przecznicy z ul. Majora"
+      },
+      {
+       "id": "B2",
+       "quote": "Znosi się następujące nazwy ulic nie istniejących: 2/ ul. Sudolska - była to przecznica z ul. Majora biegnąca w kierunku wschodnim, dochodząca do ul. Władysława Łuszczkiewicza."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Sudół",
+     "de": "Sudół"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Sudolska",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "z dnia 1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1/ ul. Sudolska"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Ten sam akt zniósł nazwę (§ 1) i nadał ją ulicy bezimiennej (§ 3): jedno zdarzenie, bez flagi name_abolished."
    }
   }
  ]

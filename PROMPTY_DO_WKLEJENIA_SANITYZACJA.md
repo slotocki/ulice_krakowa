@@ -1,5 +1,7 @@
 # Zlecenia do wklejenia — wszystkie etapy po S00
 
+> **Uwaga (2026-12-25):** ten dokument opisuje dawną ścieżkę z modelami GPT i zostaje jako zapis historii. Obowiązuje [plan 3.0, sekcja 10](PLAN_SANITYZACJI_I_MERYTORYKI.md#10-zmienione-warunki-formalne-wersja-30), [dobór modeli Haiku/Opus](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md) i [instrukcja pracy](docs/CURATION.md).
+
 Instrukcja do [obowiązującego planu](PLAN_SANITYZACJI_I_MERYTORYKI.md) i [pełnych promptów ról](PROMPTY_SANITYZACJI_I_MERYTORYKI.md). Modele i ustawienia: [dobór modeli](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md). Przygotowanie tych zleceń nie uruchamia agentów i nie potwierdza odbioru żadnego etapu.
 
 Każdy blok poniżej można wkleić jako pierwszą wiadomość nowego chatu pracującego w tym projekcie. W trybie ręcznym model ustaw przed wysłaniem. [Automatyczny koordynator](AUTOMATYCZNY_KOORDYNATOR_SANITYZACJI.md) uruchamia subagentów z jawnymi ustawieniami, a [osobne prompty recenzentów](PROMPTY_RECENZENTOW_SANITYZACJA.md) doprecyzowują odbiór każdego etapu. Agent czyta wskazany istniejący plik z pełnymi instrukcjami i wykonuje jego zakres; krótki blok nie zastępuje kontraktu, dozwolonych ścieżek i bram odbioru.

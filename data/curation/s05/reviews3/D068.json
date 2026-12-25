@@ -2,67 +2,6 @@
  "batch": "D068",
  "items": [
   {
-   "ref": "streets:solna",
-   "reason": "Nagłówek dostaje dekadę nadania podaną w haśle; poprawiono zapis dekady w EN.",
-   "fixed": {
-    "ref": "streets:solna",
-    "category": "local_place",
-    "patronage": {
-     "kind": "none",
-     "basis": "document",
-     "people": [],
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa wiąże się z istniejącym tu od średniowiecza portem solnym, gdzie na wiślane statki ładowano sól dostarczaną z Wieliczki i gdzie jeszcze w XX w. istniały tzw. składy solne. Ulicę Solną utworzono w latach dwudziestych XX w. przez przemianowanie części ulicy Targowej.",
-      "en": "The name refers to the salt port that had existed here since the Middle Ages, where salt brought from Wieliczka was loaded onto Vistula boats and where salt warehouses still stood in the 20th century. In the 1920s part of ulica Targowa was renamed Solna.",
-      "de": "Der Name bezieht sich auf den hier seit dem Mittelalter bestehenden Salzhafen, in dem aus Wieliczka geliefertes Salz auf Weichselschiffe verladen wurde und wo es noch im 20. Jahrhundert Salzlager gab. In den 1920er-Jahren wurde ein Teil der ulica Targowa in Solna umbenannt."
-     },
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
-      },
-      {
-       "id": "M1",
-       "quote": "gdzie istniały jeszcze w XX w. tzw. składy solne (W 1880, P 1921)"
-      },
-      {
-       "id": "M1",
-       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
-      }
-     ]
-    },
-    "literal": {
-     "en": "Salt",
-     "de": "Salz"
-    },
-    "events": [
-     {
-      "type": "name_changed",
-      "label": "Solna",
-      "precision": "range",
-      "start": 1920,
-      "end": 1929,
-      "original_label": "w latach dwudziestych (DRK 1928)",
-      "ev": {
-       "id": "M1",
-       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
-      }
-     }
-    ],
-    "flags": [],
-    "note": ""
-   }
-  },
-  {
    "ref": "streets:spokojna",
    "reason": "Nagłówek dostaje okres nadania podany w haśle; poprawiono zapis dekady w EN. Jednolity zapis: 1935–1939 → 1930–1939; 1935–1939 → 1930–1939. Poprawka P2 z cyklu 3 audytu.",
    "fixed": {
@@ -229,6 +168,145 @@
      "no_biography"
     ],
     "note": "Uchwała podaje imię i nazwisko patrona; brak biogramu w dowodach."
+   }
+  },
+  {
+   "ref": "streets:solna",
+   "reason": "M1 przytacza źródło z 1928 r., więc zmiana nazwy nastąpiła najpóźniej w tym roku.",
+   "fixed": {
+    "ref": "streets:solna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa wiąże się z istniejącym tu od średniowiecza portem solnym, gdzie na wiślane statki ładowano sól dostarczaną z Wieliczki i gdzie jeszcze w XX w. istniały tzw. składy solne. Ulicę Solną utworzono w latach dwudziestych XX w. przez przemianowanie części ulicy Targowej.",
+      "en": "The name refers to the salt port that had existed here since the Middle Ages, where salt brought from Wieliczka was loaded onto Vistula boats and where salt warehouses still stood in the 20th century. In the 1920s part of ulica Targowa was renamed Solna.",
+      "de": "Der Name bezieht sich auf den hier seit dem Mittelalter bestehenden Salzhafen, in dem aus Wieliczka geliefertes Salz auf Weichselschiffe verladen wurde und wo es noch im 20. Jahrhundert Salzlager gab. In den 1920er-Jahren wurde ein Teil der ulica Targowa in Solna umbenannt."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Nadana jej nazwa związana była z istniejącym tu od średniowiecza portem solnym"
+      },
+      {
+       "id": "M1",
+       "quote": "gdzie istniały jeszcze w XX w. tzw. składy solne (W 1880, P 1921)"
+      },
+      {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Salt",
+     "de": "Salz"
+    },
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Solna",
+      "precision": "range",
+      "start": 1920,
+      "end": 1928,
+      "original_label": "w latach dwudziestych (DRK 1928)",
+      "ev": {
+       "id": "M1",
+       "quote": "Przemianowana w latach dwudziestych (DRK 1928) część ul. Targowej."
+      }
+     }
+    ],
+    "flags": [],
+    "note": ""
+   }
+  },
+  {
+   "ref": "streets:spytka_z_melsztyna",
+   "reason": "Uchwała (B1, S2, S3) nazwała naraz trzy sąsiednie ulice z epoki Andegawenów, co wskazuje na wojewodę i kasztelana z S1; wprost patrona nie podaje nikt.",
+   "fixed": {
+    "ref": "streets:spytka_z_melsztyna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Spytek z Melsztyna",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "wojewoda krakowski, później kasztelan krakowski",
+        "en": "voivode and later castellan of Kraków",
+        "de": "Woiwode, später Kastellan von Krakau"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "wojewoda krakowski od 1384, jeden z sygnatariuszy unii w Krewie, kasztelan krakowski od 1389"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "28/ ul. Spytka z Melsztyna /wg Pesel ul. Spytka z Melsztyna/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Spytka z Melsztyna, wojewody krakowskiego od 1384 r. i kasztelana krakowskiego od 1389 r. Przypuszczenie opiera się na nazwach sąsiednich ulic, też związanych z epoką Andegawenów: Andegaweńskiej i Elżbiety Łokietkówny. Wszystkie trzy nadano tą samą uchwałą Rady Miasta z 22 kwietnia 1998 r.",
+      "en": "The name most probably refers to Spytek of Melsztyn, voivode of Kraków from 1384 and castellan of Kraków from 1389. This assumption is based on the names of neighbouring streets, which are also connected with the Angevin period: Andegaweńska and Elżbiety Łokietkówny. All three were given by the same City Council resolution of 22 April 1998.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Spytek von Melsztyn, ab 1384 Woiwode und ab 1389 Kastellan von Krakau. Die Annahme stützt sich auf die Namen benachbarter Straßen, die ebenfalls mit der Zeit der Anjou verbunden sind: Andegaweńska und Elżbiety Łokietkówny. Alle drei wurden durch denselben Beschluss des Stadtrats vom 22. April 1998 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 28/ ul. Spytka z Melsztyna"
+      },
+      {
+       "id": "S2",
+       "quote": "ul. Andegaweńska /wg Pesel ul. Andegaweńska/ - położonej w Dzielnicy XVI /os. Kazimierzowskie/"
+      },
+      {
+       "id": "S3",
+       "quote": "ul. Elżbiety Łokietkówny/ - położonej w Dzielnicy XVI (os. Kazimierzowskie), przecznicy z ul. Andegaweńskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Spytka z Melsztyna",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 28/ ul. Spytka z Melsztyna"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt podaje tylko imię i przydomek. Rok śmierci (1399) jest tylko w tytule S1, a nie w tekście dowodu, dlatego pole death jest puste."
    }
   }
  ]

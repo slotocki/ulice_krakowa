@@ -1,5 +1,7 @@
 # Automatyczny koordynator — wykonawcy i niezależni recenzenci
 
+> **Uwaga (2026-12-25):** ten dokument opisuje dawną ścieżkę z modelami GPT i zostaje jako zapis historii. Obowiązuje [plan 3.0, sekcja 10](PLAN_SANITYZACJI_I_MERYTORYKI.md#10-zmienione-warunki-formalne-wersja-30), [dobór modeli Haiku/Opus](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md) i [instrukcja pracy](docs/CURATION.md).
+
 Przygotowane 2026-10-08. Jeden chat koordynatora prowadzi przydziały, uruchamia subagentów z właściwymi modelami, odbiera wyniki, uruchamia niezależne recenzje i kieruje poprawki do wykonawców. Nie trzeba osobno wybierać modelu dla każdego zadania. Codex pozwala określić model i rozumowanie przy uruchamianiu subagenta. [Dokumentacja OpenAI](https://learn.chatgpt.com/docs/agent-configuration/subagents).
 
 Model koordynatora: **GPT-6 Luna high**. Polityka: [model_policy.json](docs/orchestration/model_policy.json). Ten plik jest instrukcją dla koordynatora, a nie automatycznie ładowaną konfiguracją Codexa. Koordynator musi go przeczytać i jawnie przekazać model oraz reasoning effort w wywołaniu narzędzia. W obecnym środowisku są dostępne `gpt-6-luna/high` i `gpt-6.1-sol/high/xhigh`; nie potrzeba zmiany globalnych ustawień ani osobnych chatów użytkownika.

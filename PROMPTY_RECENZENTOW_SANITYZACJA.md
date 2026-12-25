@@ -1,5 +1,7 @@
 Uwaga: aktywne REV-S01/REV-S02 r01 zostały uruchomione przed zmianą profilu i kończą się jako sol_xhigh.
 
+> **Uwaga (2026-12-25):** ten dokument opisuje dawną ścieżkę z modelami GPT i zostaje jako zapis historii. Obowiązuje [plan 3.0, sekcja 10](PLAN_SANITYZACJI_I_MERYTORYKI.md#10-zmienione-warunki-formalne-wersja-30), [dobór modeli Haiku/Opus](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md) i [instrukcja pracy](docs/CURATION.md).
+
 # Prompty recenzentów — każdy etap i brama końcowa
 
 Aktualizacja 2026-10-08. [Plan](PLAN_SANITYZACJI_I_MERYTORYKI.md), [modele](DOBOR_MODELI_SANITYZACJI_I_MERYTORYKI.md), [automatyczny koordynator](AUTOMATYCZNY_KOORDYNATOR_SANITYZACJI.md). Każdy poniższy blok jest gotowy do wklejenia; agent odczyta pełny prompt ze wskazanego pliku.

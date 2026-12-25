@@ -1,0 +1,1215 @@
+{
+ "pack": "R41",
+ "items": [
+  {
+   "ref": "streets:tadeusza_makowskiego",
+   "decision": "fixed",
+   "reason": "S1 i S2 potwierdzają, że ulice na Azorach noszą nazwiska malarzy, ale nie mówią wprost, kogo upamiętnia ta ulica.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "strong_context: name_only i homonym_risk zostają; dodano zdanie o ulicach malarzy z cytatami S1 i S2."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tadeusza_makowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tadeusz Makowski",
+       "birth": 1882,
+       "death": 1932,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski malarz działający w Paryżu, przedstawiciel École de Paris",
+        "en": "Polish painter active in Paris, representative of the École de Paris",
+        "de": "in Paris tätiger polnischer Maler, Vertreter der École de Paris"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tadeusz Józef Makowski (ur. 29 stycznia 1882 w Oświęcimiu, zm. 1 listopada 1932 w Paryżu) – polski malarz działający w Paryżu, przedstawiciel École de Paris"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "To jest osiedle malarzy, wszak każdy z nich ma tu swoją ulicę"
+      },
+      {
+       "id": "S2",
+       "quote": "dzieła młodopolskich artystów, którzy mają na Azorach swoje ulice"
+      },
+      {
+       "id": "W2",
+       "quote": "Tadeusz Makowski (1882–1932) – polski malarz Tadeusz Makowski (1898–1975) – major, organizator i dyrektor (1945–1951) CBW w Warszawie"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Tadeusza Makowskiego (1882–1932), polskiego malarza działającego w Paryżu, przedstawiciela École de Paris. Przemawia za tym otoczenie: na osiedlu Azory ulice noszą nazwiska malarzy. To samo imię i nazwisko nosiły też inne osoby.",
+      "en": "The name most probably refers to Tadeusz Makowski (1882–1932), a Polish painter active in Paris, a representative of the École de Paris. The surroundings point to him: streets on the Azory estate are named after painters. The same name was also borne by other people.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Tadeusz Makowski (1882–1932), einen in Paris tätigen polnischen Maler, Vertreter der École de Paris. Dafür spricht die Umgebung: In der Siedlung Azory sind Straßen nach Malern benannt. Denselben Namen trugen auch andere Personen."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Patron przyjęty na podstawie tematu nazw ulic na Azorach (S1, S2); żadne źródło nie mówi o nim wprost."
+   }
+  },
+  {
+   "ref": "streets:wlodzimierza_gruszczynskiego",
+   "decision": "fixed",
+   "reason": "Nie ma źródła o patronie ulicy, a W2 wymienia drugą osobę o tym imieniu i nazwisku; dotychczasowy tekst podawał architekta bez zastrzeżenia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Niczego nie znaleziono, ale tekst mówił więcej, niż pozwalają dowody: dodano „najprawdopodobniej” (PL/EN/DE) i zdanie o filologu z W2."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wlodzimierza_gruszczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Włodzimierz Gruszczyński",
+       "birth": 1906,
+       "death": 1973,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski architekt, profesor Politechniki Krakowskiej",
+        "en": "Polish architect, professor at the Kraków University of Technology",
+        "de": "polnischer Architekt, Professor an der Technischen Universität Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 19 stycznia 1906 w Krakowie, zm. 24 lutego 1973 tamże) – polski architekt. Profesor Wydziału Architektury Politechniki Krakowskiej"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Włodzimierza Gruszczyńskiego (1906–1973), polskiego architekta, profesora Wydziału Architektury Politechniki Krakowskiej; to samo imię i nazwisko nosi też polski filolog (ur. 1953).",
+      "en": "The name most probably refers to Włodzimierz Gruszczyński (1906–1973), a Polish architect and professor at the Faculty of Architecture of the Kraków University of Technology; a Polish philologist (born 1953) bears the same name.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Włodzimierz Gruszczyński (1906–1973), einen polnischen Architekten und Professor an der Fakultät für Architektur der Technischen Universität Krakau; denselben Namen trägt auch ein polnischer Philologe (geb. 1953)."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Włodzimierz Gruszczyński – polski architekt (1906–1973) Włodzimierz Gruszczyński – polski filolog (ur. 1953)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "W2 wymienia też filologa (ur. 1953), osobę młodszą, bez daty śmierci."
+   }
+  },
+  {
+   "ref": "streets:benedykta_cesarza",
+   "decision": "fixed",
+   "reason": "S1 (miejski wykaz patronów) wprost wskazuje Józefa Benedykta Cesarza, a rok 1998 zgadza się z uchwałą B1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, osoba z datami i rolą; usunięto homonym_risk i no_biography."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:benedykta_cesarza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Benedykt Cesarz",
+       "birth": 1914,
+       "death": 1987,
+       "wiki": null,
+       "role": {
+        "pl": "listonosz, działacz, prezes Klubu Sportowego „Borek”",
+        "en": "postman, community activist, president of the Borek sports club",
+        "de": "Postbote, engagierter Bürger, Vorsitzender des Sportklubs Borek"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "Józef Benedykt Cesarz (1914–1987), listonosz, działacz, prezes KS „Borek”"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "9/ ul. Benedykta Cesarza /wg Pesel ul. Cesarza/"
+      },
+      {
+       "id": "S1",
+       "quote": "Swoją ulicę ma w Krakowie od 1998 r."
+      },
+      {
+       "id": "S1",
+       "quote": "Józef Benedykt Cesarz (1914–1987), listonosz, działacz, prezes KS „Borek”"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Benedykta Cesarza (1914–1987), listonosza i działacza, prezesa Klubu Sportowego „Borek”. Nadano ją w 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Józef Benedykt Cesarz (1914–1987), a postman and community activist, president of the Borek sports club. It was given in 1998 to a previously unnamed street.",
+      "de": "Der Name erinnert an Józef Benedykt Cesarz (1914–1987), einen Postboten und engagierten Bürger, Vorsitzenden des Sportklubs Borek. Er wurde 1998 an eine bis dahin namenlose Straße vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Benedykta Cesarza"
+      },
+      {
+       "id": "S1",
+       "quote": "Swoją ulicę ma w Krakowie od 1998 r."
+      },
+      {
+       "id": "S1",
+       "quote": "Józef Benedykt Cesarz (1914–1987), listonosz, działacz, prezes KS „Borek”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Benedykta Cesarza",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Benedykta Cesarza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron i daty życia według miejskiego wykazu patronów ulic (S1). S2 potwierdza Józefa Cesarza w zarządzie klubu, ale nie prezesurę."
+   }
+  },
+  {
+   "ref": "streets:michala_zaka",
+   "decision": "fixed",
+   "reason": "S1 mówi wprost, że imię Michała Żaka nadano ulicy na Kurdwanowie w 1996 r., co zgadza się z B1; S2 i S3 uzupełniają biogram.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, osoba 1911–1994 z rolą; usunięto no_biography. Data uchwały bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:michala_zaka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Michał Żak",
+       "birth": 1911,
+       "death": 1994,
+       "wiki": null,
+       "role": {
+        "pl": "organizator siatki Polskiej Podziemnej Armii Niepodległościowców w Krakowie, więzień polityczny",
+        "en": "organiser of the Polish Underground Army of Independence Fighters network in Kraków, political prisoner",
+        "de": "Organisator des Netzes der Polnischen Untergrundarmee der Unabhängigkeitskämpfer in Krakau, politischer Häftling"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "Michała Żaka (ur. 1911 na Sądecczyźnie, zm. 1994), organizatora siatki PPAN w Krakowie"
+        },
+        {
+         "id": "S2",
+         "quote": "Michał Żak zmarł w pożarze swojego mieszkania w 1994 r."
+        },
+        {
+         "id": "S2",
+         "quote": "sądzony w procesie PPAN w 1949 r."
+        },
+        {
+         "id": "S3",
+         "quote": "Decyzją Bolesława Bieruta z 10.09.1949 karę złagodzono do więzienia dożywotniego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Michała Żaka - położonej w Dzielnicy XI"
+      },
+      {
+       "id": "S1",
+       "quote": "wspomnienie w czerwcu 1996 r. z okazji nadania jego imienia ulicy na Kurdwanowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Michała Żaka (ur. 1911 na Sądecczyźnie, zm. 1994), organizatora siatki PPAN w Krakowie"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Michała Żaka (1911–1994), organizatora siatki Polskiej Podziemnej Armii Niepodległościowców (PPAN) w Krakowie. W 1949 r. skazano go w procesie tej organizacji; karę złagodzono do dożywotniego więzienia. Nazwę nadano w 1996 r. uchwałą Rady Miasta ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Michał Żak (1911–1994), who organised the network of the Polish Underground Army of Independence Fighters (PPAN) in Kraków. In 1949 he was convicted in the trial of that organisation; his sentence was commuted to life imprisonment. The name was given to a previously unnamed street in 1996 by a resolution of the City Council.",
+      "de": "Der Name erinnert an Michał Żak (1911–1994), der das Netz der Polnischen Untergrundarmee der Unabhängigkeitskämpfer (PPAN) in Krakau organisierte. 1949 wurde er im Prozess gegen diese Organisation verurteilt; die Strafe wurde in lebenslange Haft umgewandelt. Der Name wurde 1996 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Żaka"
+      },
+      {
+       "id": "S1",
+       "quote": "wspomnienie w czerwcu 1996 r. z okazji nadania jego imienia ulicy na Kurdwanowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Michała Żaka (ur. 1911 na Sądecczyźnie, zm. 1994), organizatora siatki PPAN w Krakowie"
+      },
+      {
+       "id": "S2",
+       "quote": "sądzony w procesie PPAN w 1949 r."
+      },
+      {
+       "id": "S3",
+       "quote": "Decyzją Bolesława Bieruta z 10.09.1949 karę złagodzono do więzienia dożywotniego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Michała Żaka",
+      "precision": "day",
+      "start": "1996-07-17",
+      "end": null,
+      "original_label": "z dnia 1996-07-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVI/531/96 z dnia 1996-07-17, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Żaka"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron według prasy lokalnej (S1), biogram z S1–S3. Dowody nie podają wprost pierwotnego wymiaru kary, więc tekst mówi tylko o jej złagodzeniu; skrót PPAN rozwinięto za badaczem."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_czaplickiego",
+   "decision": "fixed",
+   "reason": "S1 (miejski wykaz patronów) wprost łączy ulicę w Mistrzejowicach, nazwaną w 2009 r., z Ferdynandem Władysławem Czaplickim.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, osoba 1828–1886 z W1; usunięto homonym_risk i no_biography."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2009,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wladyslawa_czaplickiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ferdynand Władysław Czaplicki",
+       "birth": 1828,
+       "death": 1886,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski kapitan, pisarz, powstaniec styczniowy",
+        "en": "Polish captain and writer, participant in the January Uprising",
+        "de": "polnischer Hauptmann und Schriftsteller, Teilnehmer am Januaraufstand"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ferdynand Władysław Czaplicki (ur. 15 sierpnia 1828 w Przeworsku, zm. 14 kwietnia 1886 we Lwowie) – polski kapitan, pisarz, powstaniec styczniowy."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "ul. Władysława Czaplickiego /wg PESEL Czaplickiego /"
+      },
+      {
+       "id": "S1",
+       "quote": "Ulicę swojego imienia w Mistrzejowicach otrzymał w 2009 r."
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona: Ferdynand Władysław Czaplicki (1828–1886)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Ferdynanda Władysława Czaplickiego (1828–1886), polskiego kapitana i pisarza, powstańca styczniowego. Nadano ją uchwałą Rady Miasta Krakowa z 18 listopada 2009 r.",
+      "en": "The name commemorates Ferdynand Władysław Czaplicki (1828–1886), a Polish captain and writer who took part in the January Uprising. It was given by a resolution of the Kraków City Council of 18 November 2009.",
+      "de": "Der Name erinnert an Ferdynand Władysław Czaplicki (1828–1886), einen polnischen Hauptmann und Schriftsteller, der am Januaraufstand teilnahm. Er wurde durch Beschluss des Krakauer Stadtrats vom 18. November 2009 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/1121/09 z dnia 2009-11-18, § 1: Nadaje się nazwę: 1) ul. Władysława Czaplickiego"
+      },
+      {
+       "id": "S1",
+       "quote": "Ulicę swojego imienia w Mistrzejowicach otrzymał w 2009 r."
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona: Ferdynand Władysław Czaplicki (1828–1886)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Władysława Czaplickiego",
+      "precision": "day",
+      "start": "2009-11-18",
+      "end": null,
+      "original_label": "z dnia 2009-11-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/1121/09 z dnia 2009-11-18, § 1: Nadaje się nazwę: 1) ul. Władysława Czaplickiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron według miejskiego wykazu patronów ulic (S1), biogram z W1."
+   }
+  },
+  {
+   "ref": "streets:anny_jagiellonki",
+   "decision": "fixed",
+   "reason": "S1 potwierdza sąsiedztwo ulicy Królowej Bony, matki Anny (1523–1596), ale patronki nie wskazuje wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "strong_context: name_only i homonym_risk zostają; dodano zdanie o ul. Królowej Bony z cytatem S1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:anny_jagiellonki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Anna Jagiellonka",
+       "birth": 1523,
+       "death": 1596,
+       "wiki": "W1",
+       "role": {
+        "pl": "królowa Polski od 1575, ostatnia polska monarchini z dynastii Jagiellonów",
+        "en": "Queen of Poland from 1575, last Polish monarch of the Jagiellonian dynasty",
+        "de": "Königin von Polen ab 1575, letzte polnische Monarchin aus der Dynastie der Jagiellonen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Anna Jagiellonka (łac. Anna Dei gratia Infans Regni Poloniae; ur. 18 października 1523 w Krakowie, zm. 9 września 1596 w Warszawie) – córka Zygmunta I Starego i Bony Sforzy, od 1575 królowa Polski"
+        },
+        {
+         "id": "W1",
+         "quote": "ostatnia polska monarchini z dynastii Jagiellonów"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Anny Jagiellonki"
+      },
+      {
+       "id": "W2",
+       "quote": "Anna Jagiellonka (1476–1503) – królewna polska, księżniczka litewska, księżna pomorska"
+      },
+      {
+       "id": "W2",
+       "quote": "Anna Jagiellonka (1523–1596) – królowa Polski od 1575 i wielka księżna litewska z dynastii Jagiellonów"
+      },
+      {
+       "id": "S1",
+       "quote": "Miesiąc po ul. Anny Jagiellonki nadano nazwę ul. Królowej Bony (matki Anny) na os. Jagiellońskim; dochodzi ona do ul. Anny Jagiellonki"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Anny Jagiellonki (1523–1596), królowej Polski, ostatniej polskiej monarchini z dynastii Jagiellonów. Przemawia za tym sąsiednia ulica Królowej Bony, matki Anny, nazwana miesiąc później; to samo miano nosiły jednak też inne przedstawicielki tej dynastii. Nazwę nadano uchwałą Rady Miasta Krakowa z 14 maja 1997 r. ulicy dotąd bezimiennej.",
+      "en": "The name most probably refers to Anna Jagiellonka (1523–1596), Queen of Poland and the last Polish monarch of the Jagiellonian dynasty. The neighbouring ulica Królowej Bony, named a month later after Anna’s mother, Queen Bona, points to her; however, other members of the dynasty also bore the same name. The name was given to a previously unnamed street by a resolution of the Kraków City Council of 14 May 1997.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Anna Jagiellonka (1523–1596), Königin von Polen und letzte polnische Monarchin aus der Dynastie der Jagiellonen. Dafür spricht die benachbarte ulica Królowej Bony, die einen Monat später nach Annas Mutter, Königin Bona, benannt wurde; denselben Namen trugen jedoch auch andere Angehörige dieser Dynastie. Der Name wurde einer bis dahin namenlosen Straße durch Beschluss des Krakauer Stadtrats vom 14. Mai 1997 verliehen."
+     }
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Anny Jagiellonki",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Anny Jagiellonki"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Królowa przyjęta na podstawie sąsiedztwa ul. Królowej Bony (S1); żadne źródło nie mówi wprost, którą Annę Jagiellonkę upamiętniono."
+   }
+  },
+  {
+   "ref": "streets:fryderyka_zolla",
+   "decision": "fixed",
+   "reason": "S1 wymienia Fryderyka Zolla starszego jako patrona ulicy w Prokocimiu-Bieżanowie, co rozstrzyga, o którego Zolla chodzi.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, „upamiętnia” w PL/EN/DE; usunięto homonym_risk."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:fryderyka_zolla",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Fryderyk Zoll starszy",
+       "birth": 1834,
+       "death": 1917,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prawnik, profesor i rektor Uniwersytetu Jagiellońskiego",
+        "en": "Polish lawyer, professor and rector of the Jagiellonian University",
+        "de": "polnischer Jurist, Professor und Rektor der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Fryderyk Zoll, starszy (ur. 2 grudnia 1834 w Dolnej Wsi, zm. 1 kwietnia 1917 w Krakowie) – polski prawnik, profesor i rektor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Fryderyk ZOLL st. (1867) – ulica (Prokocim-Bieżanów)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Fryderyka Zolla starszego (1834–1917), polskiego prawnika, profesora i rektora Uniwersytetu Jagiellońskiego.",
+      "en": "The name commemorates Fryderyk Zoll the Elder (1834–1917), a Polish lawyer, professor and rector of the Jagiellonian University.",
+      "de": "Der Name erinnert an Fryderyk Zoll den Älteren (1834–1917), einen polnischen Juristen, Professor und Rektor der Jagiellonen-Universität."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Fryderyk ZOLL st. (1867) – ulica (Prokocim-Bieżanów)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje wykaz w „Poczcie Krakowskim” (S1); 1867 to rok honorowego obywatelstwa, nie nadania nazwy. Data nadania nieznana."
+   }
+  },
+  {
+   "ref": "streets:jana_kiepury",
+   "decision": "kept",
+   "reason": "Brak nowych źródeł. Tekst podaje śpiewaka jako najprawdopodobniejszego patrona i zaznacza, że nazwisko nosiła też inna osoba; badacz uznaje to za najbardziej prawdopodobne.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono; opis bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jerzego_turowicza",
+   "decision": "fixed",
+   "reason": "S1 opisuje otwarcie ulicy redaktora „Tygodnika Powszechnego”, a S2 wymienia go wśród patronów ulic.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, tekst bez „najprawdopodobniej”; usunięto homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "Uchwała z 26 czerwca 2002 r. nadała nazwę projektowanej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jerzego_turowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jerzy Turowicz",
+       "birth": 1912,
+       "death": 1999,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego”",
+        "en": "Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”",
+        "de": "polnischer Journalist und Publizist, Chefredakteur des „Tygodnik Powszechny“"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Turowicz (ur. 10 grudnia 1912 w Krakowie, zm. 27 stycznia 1999 tamże) – polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego” (1945–1953 i 1956–1999)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      },
+      {
+       "id": "S1",
+       "quote": "otrzymał ulicę w Łagiewnikach"
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy TUROWICZ (1995) – ulica (Podgórze)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jerzego Turowicza (1912–1999), polskiego dziennikarza i publicystę, redaktora naczelnego „Tygodnika Powszechnego”. Uchwałą Rady Miasta z 2002 r. nadano ją projektowanej ulicy, przecznicy ul. Księdza Józefa Tischnera.",
+      "en": "The name commemorates Jerzy Turowicz (1912–1999), a Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”. A City Council resolution of 2002 gave it to a planned street branching off ulica Księdza Józefa Tischnera.",
+      "de": "Der Name erinnert an Jerzy Turowicz (1912–1999), einen polnischen Journalisten und Publizisten, Chefredakteur des „Tygodnik Powszechny“. Durch einen Beschluss des Stadtrats von 2002 erhielt ihn eine geplante Querstraße der ulica Księdza Józefa Tischnera."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      },
+      {
+       "id": "S1",
+       "quote": "otrzymał ulicę w Łagiewnikach"
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy TUROWICZ (1995) – ulica (Podgórze)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jerzego Turowicza",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "z dnia 2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom projektowanym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Jerzego Turowicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona potwierdzają „Tygodnik Powszechny” (S1) i „Poczet Krakowski” (S2)."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+   "decision": "fixed",
+   "reason": "Kogo upamiętnia ulica, mówi wprost tylko hasło Wikipedii (S1); S2 podaje jedynie nazwę i położenie, a B1 nie ma biogramu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + tylko wiki_street: name_only, „według Wikipedii” z cytatem S1; usunięto homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1992,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stanisław Truszkowski",
+       "birth": 1917,
+       "death": 1986,
+       "wiki": null,
+       "role": {
+        "pl": "duchowny rzymskokatolicki, wieloletni proboszcz parafii św. Antoniego w Bronowicach Małych",
+        "en": "Roman Catholic priest, long-time parish priest of St Anthony’s in Bronowice Małe",
+        "de": "römisch-katholischer Geistlicher, langjähriger Pfarrer der Pfarrei St. Antonius in Bronowice Małe"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stanisław Truszkowski (1917–1986) – duchowny Kościoła rzymskokatolickiego, wieloletni proboszcz parafii św. Antoniego w Bronowicach Małych"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na prośbę parafian nazwano w 1992 roku jedną z ulic Krakowa jego nazwiskiem"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Ks. Stanisława TRUSZKOWSKIEGO"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia ks. Stanisława Truszkowskiego (1917–1986), wieloletniego proboszcza parafii św. Antoniego w Bronowicach Małych, a nadano ją na prośbę parafian. Uchwałą Rady Miasta z 8 maja 1992 r. otrzymała ją ulica dotąd bezimienna, równoległa do ul. Żeleńskiego i prowadząca od ul. Tetmajera do cmentarza przy ul. Pasternik.",
+      "en": "According to Wikipedia, the name commemorates Fr. Stanisław Truszkowski (1917–1986), long-time parish priest of St Anthony’s in Bronowice Małe, and was given at the request of parishioners. By a resolution of the City Council of 8 May 1992 it was given to a previously unnamed street running parallel to ulica Żeleńskiego, from ulica Tetmajera to the cemetery at ulica Pasternik.",
+      "de": "Laut Wikipedia erinnert der Name an den Priester Stanisław Truszkowski (1917–1986), den langjährigen Pfarrer der Pfarrei St. Antonius in Bronowice Małe, und wurde auf Bitten der Pfarrangehörigen vergeben. Durch Beschluss des Stadtrats vom 8. Mai 1992 erhielt ihn eine bis dahin namenlose Straße, die parallel zur ulica Żeleńskiego von der ulica Tetmajera zum Friedhof an der ulica Pasternik führt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na prośbę parafian nazwano w 1992 roku jedną z ulic Krakowa jego nazwiskiem"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LI/355/92 z dnia 1992-05-08, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1. Ulicy równoległej do ulicy Żeleńskiego i prowadzącej od ulicy Tetmajera do cmentarza przy ul. Pasternik - ul. Ks. Stanisława TRUSZKOWSKIEGO."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Stanisława Truszkowskiego",
+      "precision": "day",
+      "start": "1992-05-08",
+      "end": null,
+      "original_label": "1992-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LI/355/92 z dnia 1992-05-08, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1. Ulicy równoległej do ulicy Żeleńskiego i prowadzącej od ulicy Tetmajera do cmentarza przy ul. Pasternik - ul. Ks. Stanisława TRUSZKOWSKIEGO."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "O tym, kogo upamiętnia ulica, mówi tylko Wikipedia (S1), stąd name_only. Akt podaje „Ks.”, a duchownym jest tylko jedna z dwóch osób w W1."
+   }
+  },
+  {
+   "ref": "streets:marszalka_mikolaja_wolskiego",
+   "decision": "fixed",
+   "reason": "Kogo upamiętnia ulica, mówi wprost tylko hasło Wikipedii (S1); uchwała B1 podaje tytuł, imię i nazwisko bez biogramu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + tylko wiki_street: name_only, „według Wikipedii” z cytatem S1, rola uzupełniona z S2; usunięto homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "Uchwałą z 26 marca 2003 r. nadano nazwę bezimiennej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marszalka_mikolaja_wolskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Mikołaj Wolski",
+       "birth": 1553,
+       "death": 1630,
+       "wiki": null,
+       "role": {
+        "pl": "marszałek wielki koronny, fundator klasztoru kamedułów na Bielanach",
+        "en": "Grand Marshal of the Crown of Poland, founder of the Camaldolese monastery in Bielany",
+        "de": "Großmarschall der polnischen Krone, Stifter des Kamaldulenserklosters in Bielany"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Mikołaj Wolski (1553–1630) z Podhajec, h. Półkozic – marszałek wielki koronny, marszałek nadworny koronny"
+        },
+        {
+         "id": "S2",
+         "quote": "Fundatorem był marszałek wielki koronny Mikołaj Wolski."
+        },
+        {
+         "id": "S2",
+         "quote": "fundacja klasztoru kamedułów na Srebrnej Górze (1603–42)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 2003 roku jego imieniem nazwano ulicę w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia Mikołaja Wolskiego (1553–1630), marszałka wielkiego koronnego, fundatora klasztoru kamedułów na Bielanach. Nadano ją w 2003 r. bezimiennej dotąd ulicy w Dzielnicy VII, przecznicy ul. Orlej.",
+      "en": "According to Wikipedia, the name commemorates Mikołaj Wolski (1553–1630), Grand Marshal of the Crown of Poland and founder of the Camaldolese monastery in Bielany. It was given in 2003 to a previously unnamed street in District VII, a side street off ulica Orla.",
+      "de": "Laut Wikipedia erinnert der Name an Mikołaj Wolski (1553–1630), Großmarschall der polnischen Krone und Stifter des Kamaldulenserklosters in Bielany. Er wurde 2003 einer bis dahin namenlosen Straße im Stadtbezirk VII verliehen, die von der ulica Orla abzweigt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 2003 roku jego imieniem nazwano ulicę w Krakowie"
+      },
+      {
+       "id": "S2",
+       "quote": "Fundatorem był marszałek wielki koronny Mikołaj Wolski."
+      },
+      {
+       "id": "S2",
+       "quote": "fundacja klasztoru kamedułów na Srebrnej Górze (1603–42)"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego /wg PESEL ul. Marszałka Wolskiego/ - położonej w Dzielnicy VII, przecznicy z ul. Orlej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Marszałka Mikołaja Wolskiego",
+      "precision": "day",
+      "start": "2003-03-26",
+      "end": null,
+      "original_label": "Uchwała nr IX/77/03 z dnia 2003-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr IX/77/03 z dnia 2003-03-26, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Marszałka Mikołaja Wolskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "O tym, kogo upamiętnia ulica, mówi tylko Wikipedia (S1), stąd name_only. Spośród osób z W1 marszałkiem był tylko Mikołaj Wolski (1553–1630)."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_stanislawa_dabka",
+   "decision": "fixed",
+   "reason": "S1 (miejski wykaz patronów) wprost przypisuje ulicę pułkownikowi Stanisławowi Dąbkowi (1892–1939).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + web: document, tekst bez „najprawdopodobniej”; usunięto homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1975,
+    "reason": "Nazwę wprowadzono uchwałą z 13 marca 1975 r.; uchwała z 1997 r. zmieniła tylko brzmienie tego zapisu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pulkownika_stanislawa_dabka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Dąbek",
+       "birth": 1892,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej",
+        "en": "Polish infantry colonel, commander of the Marine Brigade of National Defence",
+        "de": "Oberst der polnischen Infanterie, Kommandeur der Marinebrigade der Nationalen Verteidigung"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 28 marca 1892 w Nisku, zm. 19 września 1939 na Kępie Oksywskiej) – pułkownik piechoty Wojska Polskiego, działacz niepodległościowy, dwukrotny kawaler Orderu Virtuti Militari"
+        },
+        {
+         "id": "W1",
+         "quote": "dowódca Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona ulicy Pułkownika Dąbka w Krakowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Stanisław Dąbek (1892–1939) – pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica upamiętnia pułkownika Stanisława Dąbka (1892–1939), dowódcę Morskiej Brygady Obrony Narodowej i p.o. dowódcy Lądowej Obrony Wybrzeża podczas kampanii wrześniowej 1939 r. Nazwę wprowadzono uchwałą Rady Narodowej Miasta Krakowa z 13 marca 1975 r.; brzmienie tego zapisu zmieniono uchwałą z 14 maja 1997 r.",
+      "en": "The street commemorates Colonel Stanisław Dąbek (1892–1939), commander of the Marine Brigade of National Defence and acting commander of the Land Defence of the Coast during the September Campaign of 1939. The name was introduced by a resolution of the National Council of the City of Kraków of 13 March 1975; the wording of that entry was amended by a resolution of 14 May 1997.",
+      "de": "Die Straße erinnert an Oberst Stanisław Dąbek (1892–1939), den Kommandeur der Marinebrigade der Nationalen Verteidigung und kommissarischen Befehlshaber der Landverteidigung der Küste während des Septemberfeldzugs 1939. Der Name wurde durch einen Beschluss des Nationalrats der Stadt Krakau vom 13. März 1975 eingeführt; der Wortlaut dieses Eintrags wurde durch einen Beschluss vom 14. Mai 1997 geändert."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "w części dotyczącej Dzielnicy Podgórze punkt 3 otrzymuje brzmienie: „3. Płk. Stanisława Dąbka - stanowiącej przecznicę z ul. Mierzeja Wiślana"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejski biogram patrona ulicy Pułkownika Dąbka w Krakowie"
+      },
+      {
+       "id": "S1",
+       "quote": "Stanisław Dąbek (1892–1939) – pułkownik piechoty Wojska Polskiego, dowódca Morskiej Brygady Obrony Narodowej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1975-03-13",
+      "end": null,
+      "original_label": "uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "W § 1 uchwały Nr 46 Rady Narodowej Miasta Krakowa z dnia 13 marca 1975 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Płk. Stanisława Dąbka",
+      "precision": "day",
+      "start": "1997-05-14",
+      "end": null,
+      "original_label": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXI/770/97 z dnia 1997-05-14, § 3: W ramach porządkowania nazewnictwa ulic i numeracji budynków wprowadza się następujące zmiany"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów ulic (S1). Akt z 1997 r. zmienia zapis uchwały z 1975 r."
+   }
+  },
+  {
+   "ref": "streets:stanczyka",
+   "decision": "fixed",
+   "reason": "S1 i S2 potwierdzają, że okoliczne ulice nazwano w związku z „Weselem”, a S3, że Stańczyk jest postacią tego dramatu; patrona wprost nie wskazują.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "strong_context: name_only i homonym_risk zostają; dodano zdanie o „Weselu” z cytatami S1–S3."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stanczyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stańczyk",
+       "birth": 1480,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "nadworny błazen Zygmunta I Starego i Zygmunta II Augusta",
+        "en": "court jester to Sigismund I the Old and Sigismund II Augustus",
+        "de": "Hofnarr Sigismunds I. des Alten und Sigismunds II. August"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stańczyk (prawdopodobnie Stanisław; ur. ok. 1480, zm. między 1556 a 1562) – nadworny błazen na dworze Zygmunta I Starego i Zygmunta II Augusta"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "nadworny błazen na dworze Zygmunta I Starego i Zygmunta II Augusta"
+      },
+      {
+       "id": "S1",
+       "quote": "nadały okolicznym ulicom nazwy związane z “Weselem”"
+      },
+      {
+       "id": "S2",
+       "quote": "nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      },
+      {
+       "id": "S3",
+       "quote": "Stańczyk jest postacią „Wesela”, dramatu rozgrywającego się w Bronowicach"
+      },
+      {
+       "id": "W2",
+       "quote": "osoby o nazwisku Stańczyk: Jan Stańczyk (1886–1953) – polski górnik, polityk, były minister pracy i opieki społecznej"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Stańczyka (ur. ok. 1480, zm. między 1556 a 1562), nadwornego błazna Zygmunta I Starego i Zygmunta II Augusta. Jest on też postacią „Wesela”, dramatu rozgrywającego się w Bronowicach, a okoliczne ulice noszą nazwy związane z tym utworem, np. Złoty Róg i Wernyhory. Stańczyk to także nazwisko.",
+      "en": "The name most probably refers to Stańczyk (born c. 1480, died between 1556 and 1562), court jester to Sigismund I the Old and Sigismund II Augustus. He is also a character in “Wesele” (“The Wedding”), a play set in Bronowice, and nearby streets bear names connected with it, such as Złoty Róg and Wernyhory. Stańczyk is also a surname.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Stańczyk (geb. um 1480, gest. zwischen 1556 und 1562), den Hofnarren Sigismunds I. des Alten und Sigismunds II. August. Er ist auch eine Figur in „Wesele“ („Die Hochzeit“), einem in Bronowice spielenden Drama, und Straßen in der Umgebung tragen Namen, die mit diesem Werk verbunden sind, z. B. Złoty Róg und Wernyhory. Stańczyk ist auch ein Familienname."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk",
+     "circa_life_dates"
+    ],
+    "note": "Patron przyjęty na podstawie „weselnego” tematu nazw ulic w Bronowicach (S1–S3); żadne źródło nie wymienia ul. Stańczyka wprost."
+   }
+  },
+  {
+   "ref": "streets:tomasza_janiszewskiego",
+   "decision": "fixed",
+   "reason": "Kogo upamiętnia ulica, mówi wprost tylko hasło Wikipedii (S1); S2 nie wspomina o ulicy, a B1 nie ma biogramu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "direct + tylko wiki_street: name_only, „według Wikipedii” z cytatem S1; usunięto homonym_risk."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tomasza_janiszewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tomasz Janiszewski",
+       "birth": 1867,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz, naczelny lekarz miejski w Krakowie, minister zdrowia publicznego",
+        "en": "Polish physician, chief municipal physician in Kraków, minister of public health",
+        "de": "polnischer Arzt, leitender Stadtarzt in Krakau, Minister für öffentliche Gesundheit"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tomasz Wiktor Junosza Janiszewski (ur. 21 maja 1867 w Warszawie, zm. 23 lipca 1939 w Broku) – polski lekarz, docent higieny społecznej Uniwersytetu Jagiellońskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "Od 16 stycznia 1919 do 9 grudnia 1919 był ministrem zdrowia publicznego w rządzie Ignacego Jana Paderewskiego. Naczelny lekarz miejski w Krakowie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "jest patronem ulicy w Krakowie w Dzielnicy XVI Bieńczyce, w osiedlu Józefa Strusia"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Tomasza Janiszewskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia Tomasza Janiszewskiego (1867–1939), polskiego lekarza, naczelnego lekarza miejskiego w Krakowie i ministra zdrowia publicznego w 1919 r. Nadano ją uchwałą Rady Miasta z 18 czerwca 1997 r.",
+      "en": "According to Wikipedia, the name commemorates Tomasz Janiszewski (1867–1939), a Polish physician, chief municipal physician in Kraków and minister of public health in 1919. It was given by a resolution of the City Council of 18 June 1997.",
+      "de": "Laut Wikipedia erinnert der Name an Tomasz Janiszewski (1867–1939), einen polnischen Arzt, leitenden Stadtarzt in Krakau und Minister für öffentliche Gesundheit im Jahr 1919. Er wurde durch Beschluss des Stadtrats vom 18. Juni 1997 vergeben."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "jest patronem ulicy w Krakowie w Dzielnicy XVI Bieńczyce, w osiedlu Józefa Strusia"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Tomasza Janiszewskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Tomasza Janiszewskiego",
+      "precision": "day",
+      "start": "1997-06-18",
+      "end": null,
+      "original_label": "z dnia 1997-06-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXV/801/97 z dnia 1997-06-18, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 3/ ul. Tomasza Janiszewskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "O tym, kogo upamiętnia ulica, mówi tylko Wikipedia (S1), stąd name_only; S2 dotyczy zasług lekarza, nie ulicy."
+   }
+  }
+ ]
+}

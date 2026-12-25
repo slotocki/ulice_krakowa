@@ -122,48 +122,6 @@
    }
   },
   {
-   "ref": "streets:zaradna",
-   "reason": "Niemieckie „unternehmerisch” znaczy „przedsiębiorczy” w sensie biznesowym; objaśnienie zastąpiono naturalnym.",
-   "fixed": {
-    "ref": "streets:zaradna",
-    "category": "quality",
-    "patronage": {
-     "kind": "none",
-     "basis": "name_only",
-     "people": [],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa utworzona od przymiotnika „zaradna” (przedsiębiorcza, umiejąca sobie radzić).",
-      "en": "The name is derived from the adjective “zaradna” (enterprising, able to cope).",
-      "de": "Der Name ist vom Adjektiv „zaradna“ (findig, lebenstüchtig) abgeleitet."
-     },
-     "ev": []
-    },
-    "literal": {
-     "en": "Resourceful",
-     "de": "Findig"
-    },
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Zaradna",
-      "precision": "day",
-      "start": "2015-10-21",
-      "end": null,
-      "original_label": "2015-10-21",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr XXVII/448/15 z dnia 2015-10-21, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 2) ul. Zaradna"
-      }
-     }
-    ],
-    "flags": []
-   }
-  },
-  {
    "ref": "streets:zbyszka_z_bogdanca",
    "reason": "Akt podaje pełne miano postaci, więc podstawa to „document”; opis wyjaśnia teraz, że w 1994 r. poprawiono tylko pisownię.",
    "fixed": {
@@ -373,8 +331,93 @@
    }
   },
   {
+   "ref": "streets:zaszkolna",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "fixed": {
+    "ref": "streets:zaszkolna",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaszkolny”, pochodzącego od wyrażenia „za szkołą”.",
+      "en": "The name is derived from the adjective “zaszkolny”, from the phrase “za szkołą” (behind the school).",
+      "de": "Der Name ist vom Adjektiv „zaszkolny“ abgeleitet, das auf die Wendung „za szkołą“ (hinter der Schule) zurückgeht."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Behind the school",
+     "de": "Hinter der Schule"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaszkolna",
+      "precision": "day",
+      "start": "1985-12-11",
+      "end": null,
+      "original_label": "11 grudnia 1985 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w par. 1. uchwały Nr 69 Rady Narodowej Miasta Krakowa z dnia 11 grudnia 1985 r. w sprawie nazw niektórych ulic w Krakowie"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Data uchwały z 1985 r. pochodzi z przywołania w akcie z 1996 r., który skorygował jedynie zapis punktu 17 (opis położenia)."
+   }
+  },
+  {
+   "ref": "streets:zaradna",
+   "reason": "Nazwę wyprowadzono od formy podstawowej przymiotnika, a nie od niej samej.",
+   "fixed": {
+    "ref": "streets:zaradna",
+    "category": "quality",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „zaradny” (przedsiębiorczy, umiejący sobie radzić).",
+      "en": "The name is derived from the adjective “zaradny” (enterprising, able to cope).",
+      "de": "Der Name ist vom Adjektiv „zaradny“ (findig, lebenstüchtig) abgeleitet."
+     },
+     "ev": []
+    },
+    "literal": {
+     "en": "Resourceful",
+     "de": "Findig"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Zaradna",
+      "precision": "day",
+      "start": "2015-10-21",
+      "end": null,
+      "original_label": "2015-10-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXVII/448/15 z dnia 2015-10-21, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom: 2) ul. Zaradna"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
    "ref": "streets:zaulek",
-   "reason": "Jednolity zapis: 1947–1949 → 1940–1949. Poprawka P2 z cyklu 3 audytu.",
+   "reason": "M1 mówi o pojawieniu się ulicy na mapie pod koniec lat czterdziestych; tekst teraz to podaje, więc zgadza się z osią.",
    "fixed": {
     "ref": "streets:zaulek",
     "category": "other",
@@ -392,11 +435,15 @@
     "etymology": {
      "basis": "document",
      "text": {
-      "pl": "Do 1951 r. ulica nosiła nazwę Dekerta Boczna. W 1951 r. otrzymała obecną nazwę, odzwierciedlającą jej charakter bocznej uliczki – zaułku.",
-      "en": "Until 1951 the street was called Dekerta Boczna. In 1951 it received its present name, reflecting its character as a side lane (zaułek).",
-      "de": "Bis 1951 hieß die Straße Dekerta Boczna. 1951 erhielt sie den heutigen Namen, der ihren Charakter als Seitengasse (zaułek) widerspiegelt."
+      "pl": "Ulica pojawiła się na mapie miasta pod koniec lat czterdziestych XX w. i do 1951 r. nosiła nazwę Dekerta Boczna. W 1951 r. otrzymała obecną nazwę, odzwierciedlającą jej charakter bocznej uliczki – zaułku.",
+      "en": "The street appeared on the city map in the late 1940s and was called Dekerta Boczna until 1951. In 1951 it received its present name, reflecting its character as a side lane (zaułek).",
+      "de": "Die Straße erschien Ende der 1940er-Jahre auf dem Stadtplan und hieß bis 1951 Dekerta Boczna. 1951 erhielt sie den heutigen Namen, der ihren Charakter als Seitengasse (zaułek) widerspiegelt."
      },
      "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica pojawiła się na mapie miasta pod koniec lat czterdziestych XX w. i do r. 1951 nosiła nazwę ul. Dekerta Bocznej."
+      },
       {
        "id": "M1",
        "quote": "W r. 1951 otrzymała swą obecną nazwę, odzwierciedlającą jej charakter bocznej uliczki - zaułku."

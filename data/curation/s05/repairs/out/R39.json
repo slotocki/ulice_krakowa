@@ -1,0 +1,1005 @@
+{
+ "pack": "R39",
+ "items": [
+  {
+   "ref": "streets:stanislawa_klosowskiego",
+   "decision": "fixed",
+   "reason": "S1 (artykuł o nazwach lotniczych) i S2 (dokument miejski) mówią wprost, że ulica upamiętnia pilota; S1 podaje też uchwałę z 1980 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, bez homonym_risk; dodano zdarzenie z 25.09.1980 i nagłówek 1980."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1980,
+    "reason": "S1: nazwę nadała uchwała nr 14 RN m. Krakowa z 25 września 1980 r.; żaden akt w dowodach nie podaje innej daty."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stanislawa_klosowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Kłosowski",
+       "birth": 1913,
+       "death": 1971,
+       "wiki": null,
+       "role": {
+        "pl": "polski pilot, kawaler Krzyża Złotego Orderu Virtuti Militari",
+        "en": "Polish pilot, recipient of the Golden Cross of the Order of Virtuti Militari",
+        "de": "polnischer Pilot, Träger des Goldenen Kreuzes des Ordens Virtuti Militari"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stanisław Kłosowski (1913–1971) – polski pilot, kawaler Krzyża Złotego Orderu Virtuti Militari."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Zdanie wymienia Stanisława Kłosowskiego, a przypis 61 podaje: chor. pil. (1913–1971). Przypis 58: uchwała nr 14 RN m. Krakowa z 25 września 1980 r."
+      },
+      {
+       "id": "S2",
+       "quote": "Miasto potwierdza, że patron ul. Stanisława Kłosowskiego to lotnik, kawaler tego orderu."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stanisława Kłosowskiego (1913–1971), polskiego pilota, kawalera Krzyża Złotego Orderu Virtuti Militari. Nadano ją uchwałą Rady Narodowej Miasta Krakowa z 25 września 1980 r., gdy ulicom w Czyżynach nadawano nazwy od osób związanych z lotnictwem.",
+      "en": "The name commemorates Stanisław Kłosowski (1913–1971), a Polish pilot and recipient of the Golden Cross of the Order of Virtuti Militari. It was given by a resolution of the National Council of the City of Kraków of 25 September 1980, when streets in Czyżyny were being named after people connected with aviation.",
+      "de": "Der Name erinnert an Stanisław Kłosowski (1913–1971), einen polnischen Piloten und Träger des Goldenen Kreuzes des Ordens Virtuti Militari. Er wurde durch Beschluss des Nationalrats der Stadt Krakau vom 25. September 1980 vergeben, als Straßen in Czyżyny nach Personen aus der Luftfahrt benannt wurden."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Zdanie wymienia Stanisława Kłosowskiego, a przypis 61 podaje: chor. pil. (1913–1971). Przypis 58: uchwała nr 14 RN m. Krakowa z 25 września 1980 r."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Stanisława Kłosowskiego",
+      "precision": "day",
+      "start": "1980-09-25",
+      "end": null,
+      "original_label": "z 25 września 1980 r.",
+      "ev": {
+       "id": "S1",
+       "quote": "Zdanie wymienia Stanisława Kłosowskiego, a przypis 61 podaje: chor. pil. (1913–1971). Przypis 58: uchwała nr 14 RN m. Krakowa z 25 września 1980 r."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona i uchwałę z 1980 r. podaje artykuł M. Drożdża (S1), potwierdza uzasadnienie miejskie z 2016 r. (S2). Samej uchwały nie ma w dowodach."
+   }
+  },
+  {
+   "ref": "streets:stefana_starzynskiego",
+   "decision": "kept",
+   "reason": "Badanie nie przyniosło źródeł, a badacz uznaje prezydenta Warszawy za najbardziej prawdopodobnego patrona; opis już mówi „najprawdopodobniej” i ma homonym_risk.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "niczego nie znaleziono"
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:tomasza_zana",
+   "decision": "fixed",
+   "reason": "S1 wymienia Podgórze Duchackie wśród miejsc z ulicą poety, ale bez przypisu, więc zostaje „najprawdopodobniej” z podaną podstawą.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano zdanie o podstawie przypuszczenia i dowód S1; name_only i homonym_risk bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:tomasza_zana",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Tomasz Zan",
+       "birth": 1796,
+       "death": 1855,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski poeta, przyrodnik i badacz minerałów",
+        "en": "Polish poet, naturalist and researcher of minerals",
+        "de": "polnischer Dichter, Naturforscher und Erforscher von Mineralien"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Tomasz Zan (ur. 21 grudnia 1796 w Miasocie, zm. 19 lipca 1855 w Kochaczynie pod Orszą) – polski poeta, badacz minerałów i przyrodnik"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jest patronem ulic w Białymstoku (Wygoda), Częstochowie, Lublinie | Ustalenie ze strony: Dalej zdanie wymienia „Krakowie (Podgórze Duchackie)”"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Tomasza Zana (1796–1855), polskiego poety, przyrodnika i badacza minerałów. Przypuszczenie opiera się na Wikipedii, która wymienia go jako patrona ulicy w krakowskim Podgórzu Duchackim, ale nie podaje źródła tej informacji. To samo imię i nazwisko nosiła też inna osoba.",
+      "en": "The name most probably refers to Tomasz Zan (1796–1855), a Polish poet, naturalist and researcher of minerals. This assumption is based on Wikipedia, which lists him as the namesake of a street in the Podgórze Duchackie area of Kraków but gives no source for this. The same name was also borne by another person.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Tomasz Zan (1796–1855), einen polnischen Dichter, Naturforscher und Erforscher von Mineralien. Die Annahme stützt sich auf Wikipedia, die ihn als Namensgeber einer Straße im Krakauer Stadtteil Podgórze Duchackie nennt, dafür aber keine Quelle angibt. Denselben Namen trug auch eine weitere Person."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Patrona wskazuje tylko zdanie w Wikipedii bez przypisu (S1); brak aktu nadania nazwy."
+   }
+  },
+  {
+   "ref": "landmarks:park_zeromskiego",
+   "decision": "fixed",
+   "reason": "S1 i S4 łączą park ze szpitalem, którego patronem jest pisarz, ale o patronie parku nie mówią wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano „najprawdopodobniej” w trzech językach i zdanie o sąsiedztwie szpitala z dowodami S1 i S4."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:park_zeromskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stefan Żeromski",
+       "birth": 1864,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, publicysta, dramaturg",
+        "en": "Polish prose writer, journalist and playwright",
+        "de": "polnischer Prosaiker, Publizist und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefan Żeromski (ur. 14 października 1864 w Strawczynie, zm. 20 listopada 1925 w Warszawie) – polski prozaik, publicysta, dramaturg"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Stefana Żeromskiego (1864–1925), polskiego prozaika, publicysty i dramaturga. Przypuszczenie opiera się na tym, że park leży przy Szpitalu im. Stefana Żeromskiego, którego patronem jest pisarz.",
+      "en": "The name most probably refers to Stefan Żeromski (1864–1925), a Polish prose writer, journalist and playwright. This assumption is based on the park’s location next to the Stefan Żeromski Hospital, which is named after the writer.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Stefan Żeromski (1864–1925), einen polnischen Prosaiker, Publizisten und Dramatiker. Die Annahme stützt sich darauf, dass der Park neben dem Stefan-Żeromski-Krankenhaus liegt, das nach dem Schriftsteller benannt ist."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na patrona szpitala wybrano pisarza o lewicowych poglądach. | Ustalenie ze strony: Patronem szpitala, przy którym leży park, jest pisarz."
+      },
+      {
+       "id": "S4",
+       "quote": "park położony w rejonie os. Na Skarpie i szpitala Żeromskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Patronem sąsiedniego szpitala jest pisarz (S1); o patronie samego parku żadne źródło nie mówi wprost. W2 wymienia też żużlowca (1954–2004)."
+   }
+  },
+  {
+   "ref": "streets:andrzeja_mycielskiego",
+   "decision": "fixed",
+   "reason": "S2 i S4 wiążą prof. Mycielskiego (1900–1993) z dworem przy tej ulicy, ale żadne źródło nie nazywa go wprost patronem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Wpisano osobę z datami i rolą, „najprawdopodobniej” i podstawę przypuszczenia; name_only, bez no_biography."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1999,
+    "reason": "Uchwała z 1999 r. zmieniła nazwę Kosów na Andrzeja Mycielskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:andrzeja_mycielskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Andrzej Mycielski",
+       "birth": 1900,
+       "death": 1993,
+       "wiki": "W2",
+       "role": {
+        "pl": "prawnik, profesor, specjalista prawa konstytucyjnego, ostatni właściciel dóbr łuczanowickich",
+        "en": "lawyer, professor, specialist in constitutional law, last owner of the Łuczanowice estate",
+        "de": "Jurist, Professor, Fachmann für Verfassungsrecht, letzter Besitzer des Guts Łuczanowice"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Andrzej Mycielski (ur. 20 grudnia 1900 w Krakowie, zm. 6 października 1993 w Warszawie) – polski profesor nauk prawnych, specjalista prawa konstytucyjnego."
+        },
+        {
+         "id": "S2",
+         "quote": "ostatniemu właścicielowi dóbr łuczanowickich, po wojnie profesorowi prawa"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "na ul. Andrzeja Mycielskiego /wg Pesel ul. Mycielskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Andrzeja Mycielskiego (1900–1993), profesora nauk prawnych i specjalisty prawa konstytucyjnego. Przypuszczenie opiera się na tym, że przy tej ulicy stoi dwór Mycielskich w Łuczanowicach, a profesor był ostatnim właścicielem tamtejszych dóbr. Uchwałą Rady Miasta Krakowa z 17 marca 1999 r. nazwa ta zastąpiła wcześniejszą: ul. Kosów.",
+      "en": "The name most probably refers to Andrzej Mycielski (1900–1993), a professor of law and specialist in constitutional law. This assumption is based on the fact that the Mycielski manor in Łuczanowice stands on this street and that the professor was the last owner of the estate there. By a resolution of the Kraków City Council of 17 March 1999 the name replaced the earlier ul. Kosów.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Andrzej Mycielski (1900–1993), einen Professor der Rechtswissenschaften und Fachmann für Verfassungsrecht. Die Annahme stützt sich darauf, dass an dieser Straße der Gutshof der Familie Mycielski in Łuczanowice steht und der Professor der letzte Besitzer des dortigen Guts war. Durch Beschluss des Krakauer Stadtrats vom 17. März 1999 ersetzte der Name den früheren Namen ul. Kosów."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Zmienia się: 2/ w Dzielnicy XVII nazwę ul. Kosów - łączącej ul. Jana Stanisława Bystronia z ul. Cypriana Godebskiego - na ul. Andrzeja Mycielskiego"
+      },
+      {
+       "id": "S4",
+       "quote": "dwór rodziny Mycielskich znajduje się w Krakowie przy ul. Mycielskiego 11"
+      },
+      {
+       "id": "S1",
+       "quote": "Prawnik Andrzej Mycielski (1900-1993) przejął posiadłość dworską w Łuczanowicach"
+      },
+      {
+       "id": "S2",
+       "quote": "ostatniemu właścicielowi dóbr łuczanowickich, po wojnie profesorowi prawa"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Andrzeja Mycielskiego",
+      "precision": "day",
+      "start": "1999-03-17",
+      "end": null,
+      "original_label": "Uchwała nr XIII/104/99 z dnia 1999-03-17",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XIII/104/99 z dnia 1999-03-17, § 3: Zmienia się: 2/ w Dzielnicy XVII nazwę ul. Kosów - łączącej ul. Jana Stanisława Bystronia z ul. Cypriana Godebskiego - na ul. Andrzeja Mycielskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt podaje tylko imię i nazwisko; na prawnika (W2) wskazuje dwór przy tej ulicy (S4) i własność dóbr (S2). Uzasadnienia uchwały brak."
+   }
+  },
+  {
+   "ref": "streets:karola_i_jerzego_drozdowskich",
+   "decision": "fixed",
+   "reason": "Miejska strona o patronach tej ulicy (S1, S2) podaje tożsamość i daty obu Drozdowskich.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Uzupełniono Karola (1855–1923) i rolę Jerzego, usunięto homonym_risk, no_biography i „zapewne”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2002,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:karola_i_jerzego_drozdowskich",
+    "category": "person",
+    "patronage": {
+     "kind": "multiple_people",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Karol Drozdowski",
+       "birth": 1855,
+       "death": 1923,
+       "wiki": null,
+       "role": {
+        "pl": "dyrektor szkoły im. św. Mikołaja, starszy Arcybractwa Miłosierdzia",
+        "en": "headmaster of St Nicholas School, elder of the Archconfraternity of Mercy",
+        "de": "Direktor der St.-Nikolaus-Schule, Ältester der Erzbruderschaft der Barmherzigkeit"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "Karol Drozdowski (1855-1923) był dyrektorem szkoły im. św. Mikołaja, starszym Arcybractwa Miłosierdzia"
+        }
+       ]
+      },
+      {
+       "name": "Jerzy Drozdowski",
+       "birth": 1894,
+       "death": 1970,
+       "wiki": "W1",
+       "role": {
+        "pl": "lekarz stomatolog, doktor nauk medycznych, dyrektor Krakowskiego Pogotowia Ratunkowego",
+        "en": "dentist, doctor of medical sciences, director of the Kraków Ambulance Service",
+        "de": "Zahnarzt, Doktor der Medizin, Direktor des Krakauer Rettungsdienstes"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Drozdowski (ur. 9 maja 1894 w Krakowie, zm. 8 lutego 1970 tamże) – lekarz stomatolog, asystent Instytutu Stomatologicznego UJ."
+        },
+        {
+         "id": "S2",
+         "quote": "Jerzy Drozdowski (1894-1970) pracował również w Arcybractwie Miłosierdzia, był doktorem nauk medycznych | Ustalenie ze strony: Tożsamość i daty Jerzego; dalej: dyrektor Krakowskiego Pogotowia Ratunkowego, pracownik UJ."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "1/ ul. Karola i Jerzego Drozdowskich /wg PESEL ul. Drozdowskich/ - położonej w Dzielnicy VIII, przecznicy z ul. Komuny Paryskiej"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejska strona o patronach tej ulicy: tożsamość i daty Karola."
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy Drozdowski (1894-1970) pracował również w Arcybractwie Miłosierdzia, był doktorem nauk medycznych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Karola Drozdowskiego (1855–1923), dyrektora szkoły im. św. Mikołaja i starszego Arcybractwa Miłosierdzia, oraz Jerzego Drozdowskiego (1894–1970), lekarza stomatologa, doktora nauk medycznych i dyrektora Krakowskiego Pogotowia Ratunkowego. Nadano ją uchwałą Rady Miasta z 9 października 2002 r. bezimiennej przecznicy ul. Komuny Paryskiej.",
+      "en": "The name commemorates Karol Drozdowski (1855–1923), headmaster of St Nicholas School and elder of the Archconfraternity of Mercy, and Jerzy Drozdowski (1894–1970), a dentist, doctor of medical sciences and director of the Kraków Ambulance Service. It was given by a City Council resolution of 9 October 2002 to an unnamed side street of ulica Komuny Paryskiej.",
+      "de": "Der Name erinnert an Karol Drozdowski (1855–1923), Direktor der St.-Nikolaus-Schule und Ältester der Erzbruderschaft der Barmherzigkeit, und an Jerzy Drozdowski (1894–1970), Zahnarzt, Doktor der Medizin und Direktor des Krakauer Rettungsdienstes. Er wurde durch Beschluss des Stadtrats vom 9. Oktober 2002 einer namenlosen Querstraße der ulica Komuny Paryskiej verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXXIII/1159/02 z dnia 2002-10-09, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Karola i Jerzego Drozdowskich"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejska strona o patronach tej ulicy: tożsamość i daty Karola."
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy Drozdowski (1894-1970) pracował również w Arcybractwie Miłosierdzia, był doktorem nauk medycznych"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Karola i Jerzego Drozdowskich",
+      "precision": "day",
+      "start": "2002-10-09",
+      "end": null,
+      "original_label": "z dnia 2002-10-09",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXXIII/1159/02 z dnia 2002-10-09, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 1/ ul. Karola i Jerzego Drozdowskich"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Obu patronów podaje miejska strona o tej ulicy (S1, S2). Pokrewieństwa źródła nie podają."
+   }
+  },
+  {
+   "ref": "streets:spytka_z_melsztyna",
+   "decision": "fixed",
+   "reason": "Uchwała (B1, S2, S3) nazwała naraz trzy sąsiednie ulice z epoki Andegawenów, co wskazuje na wojewodę i kasztelana z S1; wprost patrona nie podaje nikt.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Wpisano rolę, „najprawdopodobniej” i podstawę przypuszczenia; name_only, bez no_biography. Dat życia nie ma w tekście dowodów."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:spytka_z_melsztyna",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Spytek z Melsztyna",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": {
+        "pl": "wojewoda krakowski, później kasztelan krakowski",
+        "en": "voivode and later castellan of Kraków",
+        "de": "Woiwode, später Kastellan von Krakau"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "wojewoda krakowski od 1384, jeden z sygnatariuszy unii w Krewie, kasztelan krakowski od 1389"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "28/ ul. Spytka z Melsztyna /wg Pesel ul. Spytka z Melsztyna/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Spytka z Melsztyna, wojewody krakowskiego od 1384 r. i kasztelana krakowskiego od 1389 r. Przypuszczenie opiera się na nazwach sąsiednich ulic, też związanych z epoką Andegawenów: Andegaweńskiej i Elżbiety Łokietkówny. Wszystkie trzy nadano tą samą uchwałą Rady Miasta z 22 kwietnia 1998 r.",
+      "en": "The name most probably refers to Spytek of Melsztyn, voivode of Kraków from 1384 and castellan of Kraków from 1389. This assumption is based on the names of neighbouring streets, which are also connected with the Angevin period: Andegaweńska and Elżbiety Łokietkówny. All three were given by the same City Council resolution of 22 April 1998.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Spytek von Melsztyn, ab 1384 Woiwode und ab 1389 Kastellan von Krakau. Die Annahme stützt sich auf die Namen benachbarter Straßen, die ebenfalls mit der Zeit der Anjou verbunden sind: Andegaweńska und Elżbiety Łokietkówny. Alle drei wurden durch denselben Beschluss des Stadtrats vom 22. April 1998 vergeben."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 28/ ul. Spytka z Melsztyna"
+      },
+      {
+       "id": "S2",
+       "quote": "ul. Andegaweńska /wg Pesel ul. Andegaweńska/ - położonej w Dzielnicy XVI /os. Kazimierzowskie/"
+      },
+      {
+       "id": "S3",
+       "quote": "ul. Elżbiety Łokietkówny/ - położonej w Dzielnicy XVI (os. Kazimierzowskie), przecznicy z ul. Andegaweńskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Spytka z Melsztyna",
+      "precision": "day",
+      "start": "1998-04-22",
+      "end": null,
+      "original_label": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIV/1018/98 z dnia 1998-04-22, § 1: Nadaje się następujące nazwy ulicom dotąd bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic, oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 28/ ul. Spytka z Melsztyna"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Akt podaje tylko imię i przydomek. Rok śmierci (1399) jest tylko w tytule S1, a nie w tekście dowodu, dlatego pole death jest puste."
+   }
+  },
+  {
+   "ref": "streets:aleksandra_orlowskiego",
+   "decision": "kept",
+   "reason": "Badanie nie znalazło źródła o patronie, a badacz dopuszcza obecne „najprawdopodobniej”; S1 mówi tylko o patronie sąsiedniej ulicy.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "niczego nie znaleziono"
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2001) koryguje przebieg ulicy już noszącej tę nazwę; daty nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:dobieslawa_kurozweckiego",
+   "decision": "fixed",
+   "reason": "S1 podaje Dobiesława jako dziedzica Mydlnik w latach 1464–1485, a S2 pokazuje taki sam motyw nazwy pobliskiej ulicy, więc bardziej prawdopodobny jest wojewoda lubelski niż regent.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zmieniono osobę, datę śmierci, rolę i wiki; tekst podaje podstawę i starszego imiennika. Flagi homonym_risk i circa_life_dates zostają."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:dobieslawa_kurozweckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Dobiesław Kurozwęcki",
+       "birth": null,
+       "death": 1496,
+       "wiki": null,
+       "role": {
+        "pl": "wojewoda lubelski, dziedzic Mydlnik",
+        "en": "voivode of Lublin, lord of Mydlniki",
+        "de": "Woiwode von Lublin, Grundherr von Mydlniki"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Dobiesław Kurozwęcki (zm. między 1494 a 1496) – między innymi wojewoda lubelski"
+        },
+        {
+         "id": "S3",
+         "quote": "KUROZWĘCKI Dobiesław (zm. 1496)"
+        },
+        {
+         "id": "S1",
+         "quote": "1464—85 Dobiesław Kurozwęcki z Kurozwęk dz. M. h. Biała Róża | Ustalenie ze strony: Dobiesław, syn Krzesława, był dziedzicem Mydlnik w l. 1464-1485"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "1464—85 Dobiesław Kurozwęcki z Kurozwęk dz. M. h. Biała Róża | Ustalenie ze strony: Dobiesław, syn Krzesława, był dziedzicem Mydlnik w l. 1464-1485"
+      },
+      {
+       "id": "S2",
+       "quote": "Pobliska ul. Zakliki z Mydlnik też nosi imię średniowiecznego dziedzica tej wsi."
+      },
+      {
+       "id": "W2",
+       "quote": "Dobiesław Kurozwęcki (zm. 1397) – między innymi regent Królestwa Polskiego"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Dobiesława Kurozwęckiego, wojewody lubelskiego, zmarłego w 1496 r. (według innego źródła między 1494 a 1496 r.). Przypuszczenie opiera się na tym, że w latach 1464–1485 był on dziedzicem Mydlnik, a pobliska ul. Zakliki z Mydlnik też nosi imię średniowiecznego dziedzica tej wsi. Nie można wykluczyć, że chodzi o starszego Dobiesława Kurozwęckiego (zm. 1397), regenta Królestwa Polskiego.",
+      "en": "The name most probably refers to Dobiesław Kurozwęcki, voivode of Lublin, who died in 1496 (according to another source, between 1494 and 1496). This assumption is based on the fact that he was lord of Mydlniki in 1464–1485 and that nearby ulica Zakliki z Mydlnik is also named after a medieval lord of that village. It cannot be ruled out that an older Dobiesław Kurozwęcki (d. 1397), regent of the Kingdom of Poland, is meant.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Dobiesław Kurozwęcki, Woiwode von Lublin, der 1496 starb (nach einer anderen Quelle zwischen 1494 und 1496). Die Annahme stützt sich darauf, dass er 1464–1485 Grundherr von Mydlniki war und die nahe gelegene ulica Zakliki z Mydlnik ebenfalls nach einem mittelalterlichen Grundherrn dieses Dorfes benannt ist. Es ist nicht auszuschließen, dass ein älterer Dobiesław Kurozwęcki (gest. 1397), Regent des Königreichs Polen, gemeint ist."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk",
+     "circa_life_dates"
+    ],
+    "note": "Na dziedzica Mydlnik wskazują S1 i S2; rok śmierci: 1496 (S3) albo między 1494 a 1496 (W2). Starszego Dobiesława (W1, zm. 1397) nie da się wykluczyć."
+   }
+  },
+  {
+   "ref": "streets:ireny_kosmowskiej",
+   "decision": "fixed",
+   "reason": "Badacz nie wyklucza matki posłanki i nie znalazł żadnej poszlaki rozstrzygającej, więc „najprawdopodobniej” mówiło więcej, niż pozwalają dowody.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Nowych źródeł brak; zgodnie z regułą dla wątpliwości badacza: patron unknown, tekst podaje obie osoby."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ireny_kosmowskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Irena Kosmowska (ur. 20 grudnia 1879 w Warszawie, zm. 21 sierpnia 1945 w Berlinie) – polska działaczka niepodległościowa, ludowa i oświatowa, posłanka na Sejm Ustawodawczy"
+      },
+      {
+       "id": "W1",
+       "quote": "Jej matką była Irena W. Kosmowska, również znana działaczka społeczna."
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Irena Kosmowska; nie ustalono, o którą osobę chodzi. Nosiły je działaczka niepodległościowa, ludowa i oświatowa, posłanka na Sejm (1879–1945), oraz jej matka, również działaczka społeczna.",
+      "en": "The name refers to a person named Irena Kosmowska; it has not been established which person is meant. The name was borne by an activist in the independence, peasant and educational movements and member of the Sejm (1879–1945), and by her mother, who was also a social activist.",
+      "de": "Der Name bezieht sich auf eine Person namens Irena Kosmowska; es ist nicht geklärt, welche Person gemeint ist. So hießen eine Aktivistin der Unabhängigkeits-, Bauern- und Bildungsbewegung und Sejmabgeordnete (1879–1945) sowie ihre Mutter, die ebenfalls gesellschaftlich engagiert war."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Żadne źródło nie wskazuje patronki; posłanka (W1) jest bardziej znana, ale nie da się wykluczyć jej matki."
+   }
+  },
+  {
+   "ref": "streets:jerzego_dobrzyckiego",
+   "decision": "fixed",
+   "reason": "Miejska strona o patronie tej ulicy (S1) wskazuje wprost historyka sztuki.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano dowód S1, usunięto homonym_risk i „najprawdopodobniej”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Uchwała z 20 marca 1996 r. nadała nazwę dotąd bezimiennej ulicy."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jerzego_dobrzyckiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jerzy Dobrzycki",
+       "birth": 1900,
+       "death": 1972,
+       "wiki": "W1",
+       "role": {
+        "pl": "historyk sztuki, w latach 1946–1964 dyrektor Muzeum Historycznego Miasta Krakowa",
+        "en": "art historian, director of the Historical Museum of the City of Kraków 1946–1964",
+        "de": "Kunsthistoriker, 1946–1964 Direktor des Historischen Museums der Stadt Krakau"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Dobrzycki (ur. 22 września 1900 w Inwałdzie, zm. 18 września 1972 w Krakowie) – historyk sztuki. W latach 1946–1964 dyrektor Muzeum Historycznego Miasta Krakowa."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5/ ul. Jerzego Dobrzyckiego- położonej w Dzielnicy VII"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejska strona o patronie tej ulicy: Jerzy Dobrzycki (1900-1972), historyk sztuki."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jerzego Dobrzyckiego (1900–1972), historyka sztuki, w latach 1946–1964 dyrektora Muzeum Historycznego Miasta Krakowa. Nadano ją dotąd bezimiennej ulicy uchwałą Rady Miasta z 1996 r.",
+      "en": "The name commemorates Jerzy Dobrzycki (1900–1972), an art historian who was director of the Historical Museum of the City of Kraków in 1946–1964. It was given to a previously unnamed street by a City Council resolution of 1996.",
+      "de": "Der Name erinnert an Jerzy Dobrzycki (1900–1972), einen Kunsthistoriker, der 1946–1964 Direktor des Historischen Museums der Stadt Krakau war. Er wurde 1996 durch Beschluss des Stadtrats einer bis dahin namenlosen Straße verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5/ ul. Jerzego Dobrzyckiego- położonej w Dzielnicy VII"
+      },
+      {
+       "id": "S1",
+       "quote": "Miejska strona o patronie tej ulicy: Jerzy Dobrzycki (1900-1972), historyk sztuki."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jerzego Dobrzyckiego",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 3: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 5/ ul. Jerzego Dobrzyckiego- położonej w Dzielnicy VII"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona wskazuje wprost miejska strona o tej ulicy (S1)."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_ferdynanda_machaya",
+   "decision": "fixed",
+   "reason": "Uchwała B1 podaje patrona z imienia, nazwiska i tytułu, S1 utożsamia go wprost, a dowody nie wymieniają innej osoby o tym nazwisku.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk i „najprawdopodobniej”, dodano „według Wikipedii” i dowody S1, S2. Basis zostaje document, bo patrona nazywa sama uchwała (B1), nie tylko Wikipedia."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: w 1991 r. nazwę Róży Luksemburg zmieniono na Ks. Ferdynanda Machaya."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_ferdynanda_machaya",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ferdynand Machay",
+       "birth": 1889,
+       "death": 1967,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny katolicki, infułat, teolog i polityk okresu II RP",
+        "en": "Polish Catholic priest, prelate, theologian and politician of the Second Polish Republic",
+        "de": "polnischer katholischer Geistlicher, Infulat, Theologe und Politiker der Zweiten Polnischen Republik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ferdynand Machay (ur. 4 maja 1889 w Jabłonce na Orawie, zm. 31 lipca 1967 w Krakowie) – polski duchowny katolicki, infułat, teolog i polityk okresu II RP"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      },
+      {
+       "id": "S1",
+       "quote": "uczczono w Krakowie przez nazwanie jego imieniem ulicy w Bronowicach Małych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Ferdynanda Machaya; według Wikipedii jest to duchowny katolicki, infułat, teolog i polityk okresu II RP żyjący w latach 1889–1967. Na jego wniosek erygowano parafię św. Wojciecha w Bronowicach Małych. W 1991 r. nazwa ta zastąpiła dotychczasową: ul. Róży Luksemburg.",
+      "en": "The name commemorates Father Ferdynand Machay; according to Wikipedia, this is the Catholic priest, prelate, theologian and politician of the Second Polish Republic who lived from 1889 to 1967. The parish of St Adalbert (św. Wojciecha) in Bronowice Małe was established at his request. In 1991 the name replaced the previous one, ul. Róży Luksemburg.",
+      "de": "Der Name erinnert an den Priester Ferdynand Machay; laut Wikipedia ist es der katholische Geistliche, Infulat, Theologe und Politiker der Zweiten Polnischen Republik, der von 1889 bis 1967 lebte. Auf seinen Antrag wurde die Pfarrei St. Adalbert (św. Wojciecha) in Bronowice Małe errichtet. 1991 ersetzte der Name den bisherigen Namen ul. Róży Luksemburg."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      },
+      {
+       "id": "S1",
+       "quote": "uczczono w Krakowie przez nazwanie jego imieniem ulicy w Bronowicach Małych"
+      },
+      {
+       "id": "S2",
+       "quote": "została erygowana na wniosek ks. infułata Ferdynanda Machaya"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Ferdynanda Machaya",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Imię, nazwisko i „Ks.” podaje uchwała (B1); że chodzi o ks. Machaya z lat 1889–1967, mówi Wikipedia (S1), a związek z okolicą potwierdza parafia (S2)."
+   }
+  },
+  {
+   "ref": "streets:leszka_bialego",
+   "decision": "fixed",
+   "reason": "S2 i S3 pokazują, że pobliskie ulice noszą imiona książąt piastowskich, ale o tej ulicy żadne źródło nie mówi wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano zdanie o podstawie przypuszczenia i dowody S2, S3; name_only i homonym_risk bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:leszka_bialego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Leszek Biały",
+       "birth": null,
+       "death": 1227,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę zwierzchni Polski z dynastii Piastów",
+        "en": "High Duke of Poland from the Piast dynasty",
+        "de": "Seniorherzog von Polen aus dem Geschlecht der Piasten"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Leszek Biały (ur. zap. w 1184 lub 1185, zm. 24 listopada 1227 w Marcinkowie k. Gąsawy) – książę zwierzchni Polski w latach 1194–1198, 1199, 1206–1210 i 1211–1227, książę mazowiecki 1194–1200, książę kujawski 1199–1200 z dynastii Piastów"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "S2",
+       "quote": "Bolesław V Wstydliwy (1226–1279) – książę krakowski | Ustalenie ze strony: Patronem ulicy stykającej się z ul. Leszka Białego jest książę piastowski."
+      },
+      {
+       "id": "S3",
+       "quote": "Bolesław III Krzywousty (1086–1138) – książę małopolski, śląski i sandomierski | Ustalenie ze strony: Patronem kolejnej bliskiej ulicy też jest książę piastowski."
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Leszka Białego (zm. 1227), księcia zwierzchniego Polski z dynastii Piastów. Przypuszczenie opiera się na nazwach pobliskich ulic, które też upamiętniają książąt piastowskich: Bolesława Wstydliwego i Bolesława Krzywoustego. Tak samo jak książę nazywały się też inne osoby.",
+      "en": "The name most probably refers to Leszek Biały (d. 1227), High Duke of Poland from the Piast dynasty. This assumption is based on the names of nearby streets which also commemorate Piast dukes: Bolesława Wstydliwego and Bolesława Krzywoustego. Other people also bore the same name as the duke.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Leszek Biały (gest. 1227), Seniorherzog von Polen aus dem Geschlecht der Piasten. Die Annahme stützt sich auf die Namen nahe gelegener Straßen, die ebenfalls an Piastenherzöge erinnern: Bolesława Wstydliwego und Bolesława Krzywoustego. Denselben Namen wie der Herzog trugen auch andere Personen."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Na księcia wskazują patroni pobliskich ulic (S2, S3); żadne źródło nie mówi wprost o tej ulicy."
+   }
+  },
+  {
+   "ref": "streets:piotra_brzezinskiego",
+   "decision": "fixed",
+   "reason": "Miejska strona o patronie tej ulicy (S1) podaje daty i zawód zgodne z W1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document z dowodem S1; usunięto homonym_risk, name_only_patron i „zapewne”."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:piotra_brzezinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Piotr Brzeziński",
+       "birth": 1862,
+       "death": 1939,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski biolog i ogrodnik, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish biologist and horticulturist, professor at the Jagiellonian University",
+        "de": "polnischer Biologe und Gartenbauwissenschaftler, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Józef Piotr Brzeziński (ur. 22 lutego 1862 w Białogonie, zm. 25 listopada 1939 w Krakowie) – polski biolog i ogrodnik, wykładowca i profesor Uniwersytetu Jagiellońskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Piotr Brzeziński (1862–1939) – biolog, ogrodnik, profesor Uniwersytetu Jagiellońskiego | Ustalenie ze strony: Miejska strona o patronie tej ulicy; daty i zawód zgodne z Józefem Piotrem Brzezińskim."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Piotra Brzezińskiego (1862–1939), polskiego biologa i ogrodnika, profesora Uniwersytetu Jagiellońskiego.",
+      "en": "The name commemorates Józef Piotr Brzeziński (1862–1939), a Polish biologist and horticulturist, professor at the Jagiellonian University.",
+      "de": "Der Name erinnert an Józef Piotr Brzeziński (1862–1939), einen polnischen Biologen und Gartenbauwissenschaftler, Professor an der Jagiellonen-Universität."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Piotr Brzeziński (1862–1939) – biolog, ogrodnik, profesor Uniwersytetu Jagiellońskiego | Ustalenie ze strony: Miejska strona o patronie tej ulicy; daty i zawód zgodne z Józefem Piotrem Brzezińskim."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Miejska strona o tej ulicy (S1) podaje patrona jako Piotra Brzezińskiego; daty i zawód zgodne z Józefem Piotrem Brzezińskim (W1)."
+   }
+  }
+ ]
+}

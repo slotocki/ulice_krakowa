@@ -1,0 +1,996 @@
+{
+ "decision": "plan 3.0, sekcja 10, 2026-12-25",
+ "note": "superseded = zastąpiona nową ścieżką, nie „odebrana”; status w tasks.json pozostaje historyczny.",
+ "counts": {
+  "superseded": 145,
+  "out_of_scope": 14,
+  "owner": 1,
+  "open": 4
+ },
+ "tasks": [
+  {
+   "task_id": "REV-S01",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "REV-S02",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "S03-PILOT",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "REV-S03-PILOT",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "S04-B",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S04-C",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Dowody cytowane pojedynczo w teczkach s05/batches; cytaty sprawdza validate_labels.py."
+  },
+  {
+   "task_id": "REV-S04-C",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Dowody cytowane pojedynczo w teczkach s05/batches; cytaty sprawdza validate_labels.py."
+  },
+  {
+   "task_id": "S04-D",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Dowody cytowane pojedynczo w teczkach s05/batches; cytaty sprawdza validate_labels.py."
+  },
+  {
+   "task_id": "REV-S04-D",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Dowody cytowane pojedynczo w teczkach s05/batches; cytaty sprawdza validate_labels.py."
+  },
+  {
+   "task_id": "S05",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Pakiet zbiorczy S05-S08-FINAL: data/curation/s05/{labels,reviews,reviews2,reviews3}."
+  },
+  {
+   "task_id": "S05-B001",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Pakiet zbiorczy S05-S08-FINAL: data/curation/s05/{labels,reviews,reviews2,reviews3}."
+  },
+  {
+   "task_id": "REV-S05",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Pakiet zbiorczy S05-S08-FINAL: data/curation/s05/{labels,reviews,reviews2,reviews3}."
+  },
+  {
+   "task_id": "S06",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "data/curation/patches/S06/r02 (dzielnice, użyte w wydaniu) i data/curation/evidence/landmarks/positions.json; audyt całości w S08."
+  },
+  {
+   "task_id": "REV-S06",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "data/curation/patches/S06/r02 (dzielnice, użyte w wydaniu) i data/curation/evidence/landmarks/positions.json; audyt całości w S08."
+  },
+  {
+   "task_id": "S07",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Pakiet zbiorczy S05-S08-FINAL: data/curation/s05/{labels,reviews,reviews2,reviews3}."
+  },
+  {
+   "task_id": "REV-S07",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Pakiet zbiorczy S05-S08-FINAL: data/curation/s05/{labels,reviews,reviews2,reviews3}."
+  },
+  {
+   "task_id": "S08",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "scripts/curation2/assemble.py, testy tests/release i install_release.py."
+  },
+  {
+   "task_id": "REV-S08",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "scripts/curation2/assemble.py, testy tests/release i install_release.py."
+  },
+  {
+   "task_id": "S08-AUDIT-B001",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B001",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B002",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B002",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B003",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B003",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B004",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B004",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B005",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B005",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B006",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B006",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B007",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B007",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B008",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B008",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B009",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B009",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B010",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B010",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B011",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B011",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B012",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B012",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B013",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B013",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B014",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B014",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B015",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B015",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B016",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B016",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B017",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B017",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B018",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B018",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B019",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B019",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B020",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B020",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B021",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B021",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B022",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B022",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B023",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B023",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B024",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B024",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B025",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B025",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B026",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B026",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B027",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B027",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B028",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B028",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B029",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B029",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B030",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B030",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B031",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B031",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B032",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B032",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B033",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B033",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B034",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B034",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B035",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B035",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B036",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B036",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B037",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B037",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B038",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B038",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B039",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B039",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B040",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B040",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B041",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B041",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B042",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B042",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B043",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B043",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B044",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B044",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B045",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B045",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B046",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B046",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B047",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B047",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B048",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B048",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B049",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B049",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B050",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B050",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B051",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B051",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B052",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B052",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B053",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B053",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B054",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B054",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B055",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B055",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-B056",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-B056",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-L001",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-L001",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-L002",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-L002",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "S08-AUDIT-L003",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "REV-S08-AUDIT-L003",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "Audyt partii w docs/audits/full/cycle_01–NN oraz recenzja raportów w docs/audits/full/reviews/."
+  },
+  {
+   "task_id": "G-RETENTION-AUDIT",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "docs/audits/releases/retention_gate.json"
+  },
+  {
+   "task_id": "G-AUDIT-ALL-CHECK",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "superseded",
+   "replaced_by": "docs/audits/releases/coverage_gate.json"
+  },
+  {
+   "task_id": "RELEASE-FINAL",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "owner",
+   "replaced_by": "Odbiór i publikacja należą do właściciela; bramki techniczne: docs/audits/releases/release_gate.json."
+  },
+  {
+   "task_id": "REV-S02-R02",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "REV-S03-PILOT-R02",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "S03-PILOT-PACKAGE-R02",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "REV-S03-PILOT-PACKAGE-R02",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "S03-PILOT-REAL-R03",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "REV-S03-PILOT-REAL-R03",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "Późniejsze, przyjęte rewizje tych samych etapów (S01, S02 r03, S03-PILOT-REAL-R04, S03-MIGRATION)."
+  },
+  {
+   "task_id": "S04-B-SCAN-ACQ",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-SCAN-ACQ",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S06-LEGAL-BOUNDARY-SOURCES",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "open",
+   "replaced_by": "Porównanie granicy z aktami prawnymi nadal niewykonane; wydanie używa granic MSIP."
+  },
+  {
+   "task_id": "REV-S06-LEGAL-BOUNDARY-SOURCES",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "open",
+   "replaced_by": "Porównanie granicy z aktami prawnymi nadal niewykonane; wydanie używa granic MSIP."
+  },
+  {
+   "task_id": "S06-LANDMARK-SOURCES-01",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "data/curation/patches/S06/r02 (dzielnice, użyte w wydaniu) i data/curation/evidence/landmarks/positions.json; audyt całości w S08."
+  },
+  {
+   "task_id": "REV-S06-LANDMARK-SOURCES-01",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "superseded",
+   "replaced_by": "data/curation/patches/S06/r02 (dzielnice, użyte w wydaniu) i data/curation/evidence/landmarks/positions.json; audyt całości w S08."
+  },
+  {
+   "task_id": "S06-CITY-BOUNDARY-LAW-MATCH",
+   "status_in_tasks_json": "blocked",
+   "resolution": "open",
+   "replaced_by": "Porównanie granicy z aktami prawnymi nadal niewykonane; wydanie używa granic MSIP."
+  },
+  {
+   "task_id": "REV-S06-CITY-BOUNDARY-LAW-MATCH",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "open",
+   "replaced_by": "Porównanie granicy z aktami prawnymi nadal niewykonane; wydanie używa granic MSIP."
+  },
+  {
+   "task_id": "S04-B-OTHER-SCANS",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-OTHER-SCANS",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S04-B-BAKOWSKI-ROWS",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-BAKOWSKI-ROWS",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S04-B-ESTREICHER-SCAN",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-ESTREICHER-SCAN",
+   "status_in_tasks_json": "not_ready",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S04-B-SOURCE-METADATA-RECOVERY-001",
+   "status_in_tasks_json": "blocked",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-SOURCE-METADATA-RECOVERY-001",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "S04-B-LOCAL-RECONCILIATION-001",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  },
+  {
+   "task_id": "REV-S04-B-LOCAL-RECONCILIATION-001",
+   "status_in_tasks_json": "needs_changes",
+   "resolution": "out_of_scope",
+   "replaced_by": "Opracowania bez potwierdzonych skanów nie są dowodem w wydaniu; wynik ponownych poszukiwań: data/curation/evidence/web/out/SRC-1.json."
+  }
+ ]
+}

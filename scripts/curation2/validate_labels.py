@@ -7,6 +7,7 @@ BASIS = {'document', 'name_only', 'none'}
 CATS = {'person', 'event_date', 'local_place', 'remote_place', 'craft_trade', 'nature', 'quality', 'military', 'institution', 'building', 'religious', 'fiction_culture', 'transport_technology', 'people_group', 'other'}
 ETYPES = {'object_created', 'name_attested', 'name_assigned', 'name_changed', 'act_adopted', 'geometry_changed'}
 PREC = {'day', 'year', 'range', 'circa', 'century'}
+DOC = ('monograph', 'act', 'justification', 'monograph_xref', 'web')  # web: strona urzedu, instytucji lub prasy; hasla Wikipedii maja typ wiki_street i nie sa dokumentem
 sq = lambda s: re.sub(r'[\s\u00a0]+', ' ', s or '').strip()
 loose = lambda s: re.sub(r'[„”"“‘’\']', '"', sq(s)).replace('–', '-').replace('—', '-').lower()
 ROMAN = {r: i for i, r in enumerate('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI'.split(), 1)}
@@ -71,8 +72,8 @@ def check(bid, review=False):
         if kind == 'multiple_people' and len(people) < 2: err('multiple_people wymaga >=2 osób')
         if kind in ('none', 'unknown', 'family', 'collective') and people: err(f'{kind} nie może mieć listy people')
         if kind in ('person', 'multiple_people') and basis == 'none': err('osoba wymaga basis document albo name_only')
-        doc = [e['id'] for e in pat.get('ev') or [] if isinstance(e, dict) and e.get('id') in D and D[e['id']]['type'] in ('monograph', 'act', 'justification', 'monograph_xref')]
-        if basis == 'document' and kind not in ('none', 'unknown') and not doc: err('basis=document wymaga cytatu z M/X/B/J w patronage.ev')
+        doc = [e['id'] for e in pat.get('ev') or [] if isinstance(e, dict) and e.get('id') in D and D[e['id']]['type'] in DOC]
+        if basis == 'document' and kind not in ('none', 'unknown') and not doc: err('basis=document wymaga cytatu z M/X/B/J/S w patronage.ev')
         for e in pat.get('ev') or []: ev_ok(e, D, err, 'patronage.ev')
         for p in people:
             if not p.get('name'): err('osoba bez name')
@@ -91,7 +92,7 @@ def check(bid, review=False):
             if not all(sq(text.get(l)) for l in ('pl', 'en', 'de')): err('etymology.text wymaga pl/en/de')
             if len(text.get('pl') or '') > 750: err('etymology.text.pl > 750 znaków')
         elif any(text.get(l) for l in ('pl', 'en', 'de')): err('basis none => text puste')
-        if ety.get('basis') == 'document' and not any(isinstance(e, dict) and D.get(e.get('id'), {}).get('type') in ('monograph', 'act', 'justification', 'monograph_xref') for e in ety.get('ev') or []) and not (d['ref'].startswith('landmarks') and ety.get('ev')): err('etymology.basis=document wymaga cytatu z M/X/B/J')
+        if ety.get('basis') == 'document' and not any(isinstance(e, dict) and D.get(e.get('id'), {}).get('type') in DOC for e in ety.get('ev') or []) and not (d['ref'].startswith('landmarks') and ety.get('ev')): err('etymology.basis=document wymaga cytatu z M/X/B/J/S')
         for e in ety.get('ev') or []: ev_ok(e, D, err, 'etymology.ev')
         allowed = nums(' '.join(e['text'] for e in d['evidence'])) | nums(d['full_name']) | nums(' '.join(str(e.get('date_adopted')) for e in d['evidence']))
         for l in ('pl', 'en', 'de'):

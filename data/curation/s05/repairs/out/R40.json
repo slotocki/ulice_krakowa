@@ -1,0 +1,898 @@
+{
+ "pack": "R40",
+ "items": [
+  {
+   "ref": "streets:stanislawa_skarzynskiego",
+   "decision": "fixed",
+   "reason": "S1 w przypisie do nazwy tej ulicy wskazuje pilota (1899–1942), a S2 podaje uchwałę z 24 października 1977 r., więc patron i data mają dokument.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, usunięto homonym_risk, dodano nadanie nazwy 24.10.1977."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1977,
+    "reason": "S1 i S2: nazwę nadano uchwałą z 24 października 1977 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stanislawa_skarzynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Skarżyński",
+       "birth": 1899,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik pilot Wojska Polskiego, pierwszy Polak, który przeleciał Atlantyk",
+        "en": "colonel and pilot of the Polish Army, first Pole to fly across the Atlantic",
+        "de": "Oberst und Pilot der polnischen Armee, überflog als erster Pole den Atlantik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stanisław Jakub Skarżyński (ur. 1 maja 1899 w Warcie, zm. 26 czerwca 1942 na Morzu Północnym) – pułkownik pilot Wojska Polskiego, kawaler Orderu Virtuti Militari, pierwszy Polak, który przeleciał Atlantyk"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Płk pil. Stanisław Skarżyński (1899–1942), lotnik znany z rekordowych przelotów | Ustalenie ze strony: Przypis 55 do nazwy ul. Stanisława Skarżyńskiego w Czyżynach, nadanej w 1977 r. (s. 90-91)."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Płk pil. Stanisław Skarżyński (1899–1942), lotnik znany z rekordowych przelotów | Ustalenie ze strony: Przypis 55 do nazwy ul. Stanisława Skarżyńskiego w Czyżynach, nadanej w 1977 r. (s. 90-91)."
+      },
+      {
+       "id": "S2",
+       "quote": "Uchwała nr 38 Rady Narodowej Miasta Krakowa z 24 października 1977 r. | Ustalenie ze strony: Akt, którym nadano nazwę (przypis 46)."
+      }
+     ],
+     "text": {
+      "pl": "Nazwa upamiętnia Stanisława Skarżyńskiego (1899–1942), pułkownika pilota Wojska Polskiego, pierwszego Polaka, który przeleciał Atlantyk. Nadano ją uchwałą Rady Narodowej Miasta Krakowa z 24 października 1977 r.",
+      "en": "The name commemorates Stanisław Skarżyński (1899–1942), a colonel and pilot of the Polish Army, the first Pole to fly across the Atlantic. It was given by a resolution of the National Council of the City of Kraków of 24 October 1977.",
+      "de": "Der Name erinnert an Stanisław Skarżyński (1899–1942), einen Oberst und Piloten der polnischen Armee, der als erster Pole den Atlantik überflog. Er wurde durch Beschluss des Nationalrats der Stadt Krakau vom 24. Oktober 1977 vergeben."
+     }
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Stanisława Skarżyńskiego",
+      "precision": "day",
+      "start": "1977-10-24",
+      "end": null,
+      "original_label": "24 października 1977 r.",
+      "ev": {
+       "id": "S2",
+       "quote": "Uchwała nr 38 Rady Narodowej Miasta Krakowa z 24 października 1977 r. | Ustalenie ze strony: Akt, którym nadano nazwę (przypis 46)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patron i akt nadania według artykułu M. Drożdża (S1, S2); samej uchwały z 1977 r. nie ma w dowodach."
+   }
+  },
+  {
+   "ref": "streets:stefana_zeromskiego",
+   "decision": "fixed",
+   "reason": "S1 mówi wprost, że pisarz ma ulicę w Nowej Hucie, a S2 opisuje zastąpienie Wielkiego Proletariatu Żeromskim.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, usunięto homonym_risk i no_document, dodano dawnego patrona i zmianę nazwy około 1958 r."
+    }
+   ],
+   "header": {
+    "kind": "circa",
+    "year": 1958,
+    "reason": "S2: wniosek o zmianę nazwy z listopada 1958 r.; dokładna data aktu nieznana."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stefana_zeromskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stefan Żeromski",
+       "birth": 1864,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, publicysta, dramaturg",
+        "en": "Polish novelist, journalist and playwright",
+        "de": "polnischer Prosaiker, Publizist und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefan Żeromski (ur. 14 października 1864 w Strawczynie, zm. 20 listopada 1925 w Warszawie) – polski prozaik, publicysta, dramaturg"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ma Żeromski swoją ulicę w Nowej Hucie, jest patronem szpitala"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stefana Żeromskiego (1864–1925), polskiego prozaika, publicystę i dramaturga. Wcześniej patronem ulicy był Wielki Proletariat; wniosek o zmianę nazwy pochodzi z listopada 1958 r.",
+      "en": "The name commemorates Stefan Żeromski (1864–1925), a Polish novelist, journalist and playwright. The street was previously named after Wielki Proletariat (“the Great Proletariat”); the change was proposed in November 1958.",
+      "de": "Der Name erinnert an Stefan Żeromski (1864–1925), einen polnischen Prosaiker, Publizisten und Dramatiker. Zuvor war die Straße nach Wielki Proletariat („Großes Proletariat“) benannt; die Umbenennung wurde im November 1958 beantragt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ma Żeromski swoją ulicę w Nowej Hucie, jest patronem szpitala"
+      },
+      {
+       "id": "S2",
+       "quote": "Wielki Proletariat zastąpił Stefan Żeromski | Ustalenie ze strony: Nazwa pochodzi z wniosku o zmianę dziewięciu nowohuckich nazw z listopada 1958 r.; wcześniej patronem był Wielki Proletariat."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Stefana Żeromskiego",
+      "precision": "circa",
+      "start": 1958,
+      "end": null,
+      "original_label": "z listopada 1958 r.",
+      "ev": {
+       "id": "S2",
+       "quote": "Wielki Proletariat zastąpił Stefan Żeromski | Ustalenie ze strony: Nazwa pochodzi z wniosku o zmianę dziewięciu nowohuckich nazw z listopada 1958 r.; wcześniej patronem był Wielki Proletariat."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S2 mówi o wniosku z listopada 1958 r., nie o akcie, dlatego data zmiany jest przybliżona."
+   }
+  },
+  {
+   "ref": "streets:wladyslawa_mitkowskiego",
+   "decision": "fixed",
+   "reason": "S1–S3 łączą Mitkowskiego z ul. Twardowskiego 99, z którą styka się ta ulica, ale nie mówią o patronie; to nadal przypuszczenie.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zostaje name_only i homonym_risk; dodano „najprawdopodobniej” i podstawę przypuszczenia z dowodem S1."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:wladyslawa_mitkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Władysław Mitkowski",
+       "birth": 1914,
+       "death": 1942,
+       "wiki": "W1",
+       "role": {
+        "pl": "radiotechnik, żołnierz AK, podharcmistrz",
+        "en": "radio technician, Home Army soldier, scout leader",
+        "de": "Radiotechniker, Soldat der Heimatarmee, Pfadfinderführer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 22 września 1914 w Krakowie, zm. 24 czerwca 1942 tamże) – radiotechnik, kapral rezerwy WP, żołnierz AK, podharcmistrz"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Władysława Mitkowskiego (1914–1942), radiotechnika, żołnierza Armii Krajowej i podharcmistrza. Wskazuje na to położenie ulicy: styka się ona z ulicą Twardowskiego, przy której (pod numerem 99) mieszkał i zginął.",
+      "en": "The name most probably refers to Władysław Mitkowski (1914–1942), a radio technician, Home Army soldier and scout leader. The location points to him: the street adjoins ulica Twardowskiego, where he lived and was killed (at number 99).",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Władysław Mitkowski (1914–1942), einen Radiotechniker, Soldaten der Heimatarmee und Pfadfinderführer. Dafür spricht die Lage: Die Straße grenzt an die ulica Twardowskiego, in der er (Hausnummer 99) wohnte und ums Leben kam."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "po raz kolejny zjawiło się przed jego domem rodzinnym przy ul. Twardowskiego 99 | Ustalenie ze strony: Patron mieszkał i zginął przy ul. Twardowskiego 99, przy tej samej ulicy, z którą styka się ul. Mitkowskiego."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Przypuszczenie opiera się na miejscu zamieszkania i śmierci (S1–S3); żadne źródło nie mówi wprost, kogo upamiętnia ulica."
+   }
+  },
+  {
+   "ref": "streets:andrzeja_szewczyka",
+   "decision": "fixed",
+   "reason": "S1 (uzasadnienie wnioskodawców) i S2 wskazują patrona tej właśnie ulicy, a S3 podaje datę śmierci; artysta z W1 odpada.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Wpisano patrona, rok śmierci i rolę; usunięto homonym_risk i no_biography. Fakty z research bez cytatu (robotnik, „Słowianki”) pominięto."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2023,
+    "reason": "B1: nazwę nadano uchwałą z 14 czerwca 2023 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:andrzeja_szewczyka",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Andrzej Szewczyk",
+       "birth": null,
+       "death": 1982,
+       "wiki": null,
+       "ev": [
+        {
+         "id": "S3",
+         "quote": "8 czerwca 1982 r. zmarł w szpitalu Andrzej Szewczyk, absolwent Technikum Górniczego"
+        },
+        {
+         "id": "S1",
+         "quote": "był pierwszą ofiarą stanu wojennego w Nowej Hucie | Ustalenie ze strony: Uzasadnienie wnioskodawców dla tej właśnie ulicy: kim był patron, pobicie przez ZOMO w nocy 17/18 kwietnia 1982 r., śmierć w wieku 22 lat"
+        }
+       ],
+       "role": {
+        "pl": "absolwent technikum górniczego, ofiara stanu wojennego, pobity przez ZOMO",
+        "en": "graduate of a mining technical school, victim of martial law, beaten by the ZOMO riot police",
+        "de": "Absolvent einer Bergbaufachschule, Opfer des Kriegsrechts, von der ZOMO-Bereitschaftspolizei misshandelt"
+       }
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następującą nazwę 1. ul. Andrzeja Szewczyka położonej w Dzielnicy XVIII Nowa Huta"
+      },
+      {
+       "id": "S1",
+       "quote": "był pierwszą ofiarą stanu wojennego w Nowej Hucie | Ustalenie ze strony: Uzasadnienie wnioskodawców dla tej właśnie ulicy: kim był patron, pobicie przez ZOMO w nocy 17/18 kwietnia 1982 r., śmierć w wieku 22 lat"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Andrzeja Szewczyka, którego uzasadnienie projektu uchwały nazywa pierwszą ofiarą stanu wojennego w Nowej Hucie. W nocy z 17 na 18 kwietnia 1982 r. pobiło go ZOMO; zmarł w szpitalu 8 czerwca 1982 r., w wieku 22 lat. Nazwę nadano uchwałą Rady Miasta Krakowa z 14 czerwca 2023 r. ulicy dotąd bezimiennej.",
+      "en": "The name commemorates Andrzej Szewczyk, described in the explanatory statement to the draft resolution as the first victim of martial law in Nowa Huta. He was beaten by the ZOMO riot police on the night of 17–18 April 1982 and died in hospital on 8 June 1982, aged 22. The name was given to a previously unnamed street by a resolution of the Kraków City Council of 14 June 2023.",
+      "de": "Der Name erinnert an Andrzej Szewczyk, den die Begründung des Beschlussentwurfs als erstes Opfer des Kriegsrechts in Nowa Huta bezeichnet. In der Nacht vom 17. auf den 18. April 1982 wurde er von der Bereitschaftspolizei ZOMO misshandelt; er starb am 8. Juni 1982 im Alter von 22 Jahren im Krankenhaus. Der Name wurde einer bis dahin namenlosen Straße durch Beschluss des Krakauer Stadtrats vom 14. Juni 2023 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/3045/23 z dnia 2023-06-14, § 1: Nadaje się następującą nazwę 1. ul. Andrzeja Szewczyka"
+      },
+      {
+       "id": "S1",
+       "quote": "był pierwszą ofiarą stanu wojennego w Nowej Hucie | Ustalenie ze strony: Uzasadnienie wnioskodawców dla tej właśnie ulicy: kim był patron, pobicie przez ZOMO w nocy 17/18 kwietnia 1982 r., śmierć w wieku 22 lat"
+      },
+      {
+       "id": "S3",
+       "quote": "8 czerwca 1982 r. zmarł w szpitalu Andrzej Szewczyk, absolwent Technikum Górniczego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Andrzeja Szewczyka",
+      "precision": "day",
+      "start": "2023-06-14",
+      "end": null,
+      "original_label": "Uchwała nr CXII/3045/23 z dnia 2023-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXII/3045/23 z dnia 2023-06-14, § 1: Nadaje się następującą nazwę 1. ul. Andrzeja Szewczyka położonej w Dzielnicy XVIII Nowa Huta"
+      }
+     }
+    ],
+    "flags": [
+     "formal_objection_in_justification"
+    ],
+    "note": "Data śmierci według S3; badacz odnotował, że druk 3195 podaje za nagrobkiem 8 czerwca 1983 r., ale też „po 52 dniach” od kwietnia 1982 r. W1 (artysta, 1950–2001) to inna osoba. J1 zawiera negatywną opinię formalną o projekcie."
+   }
+  },
+  {
+   "ref": "streets:michala_zientary",
+   "decision": "fixed",
+   "reason": "Opis bez zmian; usunięto tylko flagę homonym_risk, bo żaden dowód nie wymienia innej osoby o tym imieniu i nazwisku, a brak biogramu to nie homonimia.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "W internecie niczego nie znaleziono; treść opisu bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "B1: nazwę nadano uchwałą z 3 czerwca 1998 r."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:michala_zientary",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Michał Zientara",
+       "birth": null,
+       "death": null,
+       "wiki": null,
+       "role": null,
+       "ev": []
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "7/ ul. Michała Zientary /wg Pesel ul. Zientary/ - położonej w Dzielnicy VIII"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulicę, dotąd bezimienną, nazwano w 1998 r. uchwałą Rady Miasta imieniem Michała Zientary.",
+      "en": "The street, previously unnamed, was named after Michał Zientara in 1998 by resolution of the City Council.",
+      "de": "Die bis dahin namenlose Straße wurde 1998 durch Beschluss des Stadtrats nach Michał Zientara benannt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 7/ ul. Michała Zientary"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Michała Zientary",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "z dnia 1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 7/ ul. Michała Zientary"
+      }
+     }
+    ],
+    "flags": [
+     "no_biography"
+    ],
+    "note": "Brak biogramu w dowodach; W1 dotyczy Sidziny, nieużyty. W PESEL forma: Zientary."
+   }
+  },
+  {
+   "ref": "streets:walentego_florkowskiego",
+   "decision": "kept",
+   "reason": "Badanie nie dało źródła, a obecny opis nie mówi więcej niż uchwała B1.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono; opis bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2003,
+    "reason": "B1: nazwę nadano uchwałą z 2 lipca 2003 r."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrzeja_waligorskiego",
+   "decision": "fixed",
+   "reason": "Brak źródła o patronie, a antropolog zmarły w Krakowie (W2, S2) jest co najmniej równie dobrym kandydatem jak satyryk, więc nie wolno wskazywać satyryka jako najprawdopodobniejszego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Patron unknown, bez osób; tekst mówi, że nie ustalono, o którą osobę chodzi."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:andrzeja_waligorskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Andrzej Waligórski (1926-1992) - satyryk, dziennikarz Andrzej Waligórski (1908-1974) - antropolog, afrykanista"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Andrzej Waligórski; nie ustalono, o którą osobę chodzi. Tak nazywali się m.in. satyryk i dziennikarz (1926–1992) oraz antropolog i afrykanista (1908–1974).",
+      "en": "The name refers to a person named Andrzej Waligórski; it has not been established which person is meant. People of that name include a satirist and journalist (1926–1992) and an anthropologist and Africanist (1908–1974).",
+      "de": "Der Name bezieht sich auf eine Person namens Andrzej Waligórski; es ist nicht geklärt, welche Person gemeint ist. So hießen unter anderem ein Satiriker und Journalist (1926–1992) sowie ein Anthropologe und Afrikanist (1908–1974)."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Dwaj równorzędni kandydaci: satyryk (W1) i antropolog zmarły w Krakowie (W2, S2); brak źródła o patronie."
+   }
+  },
+  {
+   "ref": "streets:franciszka_karpinskiego",
+   "decision": "kept",
+   "reason": "Badanie nie dało źródła; poeta pozostaje najbardziej znanym nosicielem nazwiska i nic mu nie przeczy, a opis już mówi „najprawdopodobniej”.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono; opis bez zmian."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jana_janowskiego",
+   "decision": "fixed",
+   "reason": "Brak źródła o patronie, a według badacza czas nadania przemawia przeciw rektorowi AGH (zm. 1998), więc nie wolno wskazywać go jako najprawdopodobniejszego.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Patron unknown, bez osób; tekst mówi, że nie ustalono, o którą osobę chodzi."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jana_janowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Jan Nepomucen Janowski (1803-1888) – polski publicysta i działacz polityczny, wolnomularz"
+      },
+      {
+       "id": "W2",
+       "quote": "Jan Stanisław Janowski (1928-1998) – polski polityk, metalurg, rektor Akademii Górniczo-Hutniczej"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Jan Janowski; nie ustalono, o którą osobę chodzi. Tak nazywali się m.in. publicysta i działacz polityczny Jan Nepomucen Janowski (1803–1888) oraz metalurg i polityk Jan Stanisław Janowski (1928–1998), rektor Akademii Górniczo-Hutniczej.",
+      "en": "The name refers to a person named Jan Janowski; it has not been established which person is meant. People of that name include the journalist and political activist Jan Nepomucen Janowski (1803–1888) and the metallurgist and politician Jan Stanisław Janowski (1928–1998), rector of the AGH University of Science and Technology.",
+      "de": "Der Name bezieht sich auf eine Person namens Jan Janowski; es ist nicht geklärt, welche Person gemeint ist. So hießen unter anderem der Publizist und politische Aktivist Jan Nepomucen Janowski (1803–1888) sowie der Metallurge und Politiker Jan Stanisław Janowski (1928–1998), Rektor der Akademie für Bergbau und Hüttenwesen (AGH)."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Rektor AGH zmarł dopiero w 1998 r., a w uchwałach Rady Miasta od 1990 r. nie znaleziono nadania tej nazwy; patrona nie ustalono."
+   }
+  },
+  {
+   "ref": "streets:jerzego_szablowskiego",
+   "decision": "fixed",
+   "reason": "S1 mówi wprost, że historyk sztuki ma od 1991 r. ulicę w Krakowie, co zgadza się z B1; S2 potwierdza tylko zmianę nazwy, więc tożsamość opiera się na Wikipedii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; name_only i „według Wikipedii” z cytatem S1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: uchwałą z 14 czerwca 1991 r. zmieniono ul. Złotej Kielni na Jerzego Szablowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jerzego_szablowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Jerzy Szablowski",
+       "birth": 1906,
+       "death": 1989,
+       "wiki": null,
+       "role": {
+        "pl": "polski historyk sztuki, muzeolog, dyrektor Państwowych Zbiorów Sztuki na Wawelu",
+        "en": "Polish art historian and museologist, director of the State Art Collections at Wawel",
+        "de": "polnischer Kunsthistoriker und Museologe, Direktor der Staatlichen Kunstsammlungen auf dem Wawel"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Szablowski (1906–1989) – polski historyk sztuki, muzeolog, dyrektor Państwowych Zbiorów Sztuki na Wawelu, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Imię Jerzego Szablowskiego od 1991 roku nosi jedna z krakowskich ulic"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 123/ ul. Złotej Kielni - na ul. Jerzego Szablowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Wikipedii ulica nosi imię Jerzego Szablowskiego (1906–1989), historyka sztuki i muzeologa, dyrektora Państwowych Zbiorów Sztuki na Wawelu. Nazwę nadano uchwałą Rady Miasta z 14 czerwca 1991 r.; wcześniej była to ul. Złotej Kielni.",
+      "en": "According to Wikipedia, the street is named after Jerzy Szablowski (1906–1989), an art historian and museologist, director of the State Art Collections at Wawel. The name was given by a City Council resolution of 14 June 1991; before that, the street was called ul. Złotej Kielni.",
+      "de": "Laut Wikipedia ist die Straße nach Jerzy Szablowski (1906–1989) benannt, einem Kunsthistoriker und Museologen, Direktor der Staatlichen Kunstsammlungen auf dem Wawel. Der Name wurde durch Beschluss des Stadtrats vom 14. Juni 1991 vergeben; zuvor hieß die Straße ul. Złotej Kielni."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Imię Jerzego Szablowskiego od 1991 roku nosi jedna z krakowskich ulic"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 123/ ul. Złotej Kielni - na ul. Jerzego Szablowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jerzego Szablowskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 123/ ul. Złotej Kielni - na ul. Jerzego Szablowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała podaje imię i nazwisko, ale nie mówi, o którego Szablowskiego chodzi; wskazuje go tylko Wikipedia (S1). W1 to strona ujednoznaczniająca, więc wiki=null."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_jana_kusia",
+   "decision": "kept",
+   "reason": "S1 podaje tylko biogram księdza (zm. 1989) i nie mówi o ulicy; badacz uznaje tę samą osobę za bardzo prawdopodobną, więc „najprawdopodobniej” i homonym_risk zostają.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego o patronie ulicy nie znaleziono; opis bez zmian."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: uchwałą z 14 czerwca 1991 r. zmieniono ul. J. Chmielka na Ks. Jana Kusia."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:marii_dabrowskiej",
+   "decision": "fixed",
+   "reason": "Miejski serwis „Patroni krakowskich ulic” (S1) przypisuje tę ulicę pisarce (1889–1965).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, usunięto homonym_risk i zastrzeżenie o innych osobach."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:marii_dabrowskiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maria Dąbrowska",
+       "birth": 1889,
+       "death": 1965,
+       "wiki": "W1",
+       "role": {
+        "pl": "polska powieściopisarka, eseistka, dramatopisarka i tłumaczka",
+        "en": "Polish novelist, essayist, playwright and translator",
+        "de": "polnische Romanautorin, Essayistin, Dramatikerin und Übersetzerin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Maria Dąbrowska z domu Szumska (ur. 6 października 1889 w Russowie, zm. 19 maja 1965 w Warszawie) – polska powieściopisarka, eseistka, dramatopisarka, tłumaczka dzieł literatury duńskiej, angielskiej i rosyjskiej"
+        },
+        {
+         "id": "W1",
+         "quote": "autorka tetralogii powieściowej Noce i dnie"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maria Dąbrowska z domu Szumska (1889–1965) – polska powieściopisarka, eseistka, dramatopisarka | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę pisarce"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maria Dąbrowska z domu Szumska (1889–1965) – polska powieściopisarka, eseistka, dramatopisarka | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę pisarce"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa upamiętnia Marię Dąbrowską (1889–1965), polską powieściopisarkę, eseistkę, dramatopisarkę i tłumaczkę, autorkę „Nocy i dni”.",
+      "en": "The name commemorates Maria Dąbrowska (1889–1965), a Polish novelist, essayist, playwright and translator, author of “Noce i dnie” (Nights and Days).",
+      "de": "Der Name erinnert an Maria Dąbrowska (1889–1965), eine polnische Romanautorin, Essayistin, Dramatikerin und Übersetzerin, Verfasserin von „Noce i dnie“ (Nächte und Tage)."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patronkę wskazuje miejski serwis „Patroni krakowskich ulic” (S1); aktu i roku nadania nie ustalono."
+   }
+  },
+  {
+   "ref": "streets:pulkownika_barty",
+   "decision": "fixed",
+   "reason": "S1 i S2 przypisują ulicę Przemysławowi Barthelowi de Weydenthal, a B1 z 14 czerwca 1991 r. zmienia nazwę ul. J. Fučika (z literówką „Sarty”).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, usunięto homonym_risk i „zapewne”, dodano zmianę nazwy z 1991 r. i dawną nazwę."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1 i S2: uchwałą z 14 czerwca 1991 r. zmieniono ul. J. Fučika na dzisiejszą nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:pulkownika_barty",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Przemysław Barthel de Weydenthal",
+       "birth": 1893,
+       "death": 1919,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik artylerii Wojska Polskiego, działacz niepodległościowy",
+        "en": "artillery colonel of the Polish Army, independence activist",
+        "de": "Oberst der Artillerie der Polnischen Armee, Unabhängigkeitsaktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Przemysław Marian Antoni Barthel de Weydenthal pseud. „Borucki”, „Barta”, „Wolski” (ur. 13 czerwca 1893 w Bądkowie, zm. 7 kwietnia 1919) – pułkownik artylerii Wojska Polskiego, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Przemysław Marian Antoni Barthel de Weydenthal (1893–1919) – pułkownik artylerii Wojska Polskiego | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę tej osobie"
+      },
+      {
+       "id": "S2",
+       "quote": "właściwie Przemysław Marian Antoni Barthel de Weydenthal | Ustalenie ze strony: To samo utożsamienie; nazwa od 1991 r., wcześniej ul. Juliana Fucika"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia pułkownika Przemysława Barthela de Weydenthala (1893–1919), pseudonim „Barta”, oficera artylerii Wojska Polskiego i działacza niepodległościowego. Nadano ją uchwałą Rady Miasta z 14 czerwca 1991 r. w miejsce nazwy ul. J. Fučika; w uchwale omyłkowo zapisano „Sarty” zamiast „Barty”.",
+      "en": "The name commemorates Colonel Przemysław Barthel de Weydenthal (1893–1919), pseudonym “Barta”, an artillery officer of the Polish Army and independence activist. It was given by a City Council resolution of 14 June 1991, replacing the name ul. J. Fučika; the resolution mistakenly reads “Sarty” instead of “Barty”.",
+      "de": "Der Name erinnert an Oberst Przemysław Barthel de Weydenthal (1893–1919), Deckname „Barta“, einen Artillerieoffizier der Polnischen Armee und Unabhängigkeitsaktivisten. Er wurde durch Beschluss des Stadtrats vom 14. Juni 1991 anstelle des Namens ul. J. Fučika vergeben; im Beschluss steht irrtümlich „Sarty“ statt „Barty“."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Przemysław Marian Antoni Barthel de Weydenthal (1893–1919) – pułkownik artylerii Wojska Polskiego | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę tej osobie"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: Dokonuje się następujących zmian ulic, placów, parków i osiedli: 32/ J. Fučika - na ul. Płk „Sarty”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Pułkownika Barty",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: Dokonuje się następujących zmian ulic, placów, parków i osiedli: 32/ J. Fučika - na ul. Płk „Sarty”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona wskazuje miejski serwis patronów (S1), zgodnie S2. W akcie B1 literówka „Sarty”."
+   }
+  },
+  {
+   "ref": "streets:stanislawa_wojciechowskiego",
+   "decision": "fixed",
+   "reason": "S1, hasło o tej ulicy, wskazuje jako patrona drugiego prezydenta RP; uchwała B1 patrona nie opisuje, więc tożsamość opiera się na Wikipedii.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk; name_only i „według Wikipedii” z cytatem S1."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "B1: uchwałą z 14 czerwca 1991 r. zmieniono ul. Juliana Leńskiego na ul. Stanisława Wojciechowskiego."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:stanislawa_wojciechowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stanisław Wojciechowski",
+       "birth": 1869,
+       "death": 1953,
+       "wiki": "W1",
+       "role": {
+        "pl": "polityk i działacz spółdzielczy, drugi prezydent Rzeczypospolitej Polskiej",
+        "en": "politician and cooperative activist, second President of the Republic of Poland",
+        "de": "Politiker und Genossenschaftsaktivist, zweiter Präsident der Republik Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stanisław Wojciechowski, ps. „Wacław” (ur. 15 marca 1869 w Kaliszu, zm. 9 kwietnia 1953 w Gołąbkach) – polski polityk i działacz spółdzielczy, w latach 1922–1926 drugi prezydent Rzeczypospolitej Polskiej"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 1991 roku Rada Miasta Krakowa nadała ulicy obecną nazwę dla upamiętnienia Stanisława Wojciechowskiego | Ustalenie ze strony: Hasło o tej ulicy wskazuje jako patrona drugiego prezydenta RP; przypisy: uchwała XXV/170/91 i Encyklopedia PWN"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 65/ ul. Juliana Leńskiego - na ul. Stanisława Wojciechowskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia Stanisława Wojciechowskiego (1869–1953), polityka i działacza spółdzielczego, drugiego prezydenta Rzeczypospolitej Polskiej. Nadano ją uchwałą Rady Miasta z 14 czerwca 1991 r. zamiast dawnej nazwy ul. Juliana Leńskiego.",
+      "en": "According to Wikipedia, the name commemorates Stanisław Wojciechowski (1869–1953), a politician and cooperative activist and the second President of the Republic of Poland. It was given by a City Council resolution of 14 June 1991, replacing the former name ul. Juliana Leńskiego.",
+      "de": "Laut Wikipedia erinnert der Name an Stanisław Wojciechowski (1869–1953), einen Politiker und Genossenschaftsaktivisten sowie zweiten Präsidenten der Republik Polen. Er wurde durch Beschluss des Stadtrats vom 14. Juni 1991 anstelle des früheren Namens ul. Juliana Leńskiego vergeben."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 1991 roku Rada Miasta Krakowa nadała ulicy obecną nazwę dla upamiętnienia Stanisława Wojciechowskiego | Ustalenie ze strony: Hasło o tej ulicy wskazuje jako patrona drugiego prezydenta RP; przypisy: uchwała XXV/170/91 i Encyklopedia PWN"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 65/ ul. Juliana Leńskiego - na ul. Stanisława Wojciechowskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Stanisława Wojciechowskiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 65/ ul. Juliana Leńskiego - na ul. Stanisława Wojciechowskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Uchwała podaje imię i nazwisko bez biogramu; prezydenta wskazuje hasło Wikipedii o tej ulicy (S1)."
+   }
+  }
+ ]
+}

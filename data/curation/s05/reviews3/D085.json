@@ -283,8 +283,92 @@
    }
   },
   {
+   "ref": "streets:zenona_klemensiewicza",
+   "reason": "M1: ulica nazywała się początkowo 29 Listopada Boczna, więc w 1975 r. nazwę zmieniono.",
+   "fixed": {
+    "ref": "streets:zenona_klemensiewicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zenon Klemensiewicz",
+       "birth": 1891,
+       "death": 1969,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski językoznawca, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish linguist, professor at the Jagiellonian University",
+        "de": "polnischer Sprachwissenschaftler, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "ZENON KLEMENSIEWICZ (1891-1969), słynny językoznawca, profesor Uniwersytetu Jagiellońskiego"
+        },
+        {
+         "id": "W1",
+         "quote": "Zenon Ludwik Klemensiewicz (ur. 2 września lub 2 listopada 1891 w Tarnowie, zm. 2 kwietnia 1969 w Zawoi-Podpolicach) – polski językoznawca, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "ZENON KLEMENSIEWICZ (1891-1969), słynny językoznawca, profesor Uniwersytetu Jagiellońskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Zenona Klemensiewicza (1891–1969), językoznawcę, profesora Uniwersytetu Jagiellońskiego. Ulicę wytyczono około 1970 r. pod nazwą ul. 29 Listopada Boczna, a nazwę Klemensiewicza nadano w 1975 r.",
+      "en": "The name commemorates Zenon Klemensiewicz (1891–1969), a linguist and professor at the Jagiellonian University. The street was laid out around 1970 under the name ul. 29 Listopada Boczna, and the name Klemensiewicz was given in 1975.",
+      "de": "Der Name erinnert an Zenon Klemensiewicz (1891–1969), einen Sprachwissenschaftler und Professor an der Jagiellonen-Universität. Die Straße wurde um 1970 unter dem Namen ul. 29 Listopada Boczna angelegt; der Name Klemensiewicz wurde 1975 vergeben."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "ul. 29 Listopada Boczna",
+      "precision": "circa",
+      "start": 1970,
+      "end": null,
+      "original_label": "wytyczona około r. 1970",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "ulica Zenona Klemensiewicza",
+      "precision": "year",
+      "start": 1975,
+      "end": null,
+      "original_label": "Obecną nazwę nadano jej w r. 1975",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona około r. 1970 (P 1970), początkowo nazywała SIę ul. 29 Listopada Boczna. Obecną nazwę nadano jej w r. 1975."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica w druku: Warszawskie; GIS: III. Odsyłacze Kleparz i Nowy Kleparz pominięte jako nieistotne dla tej ulicy."
+   }
+  },
+  {
    "ref": "streets:zwyciestwa",
-   "reason": "Ulica nazywała się wcześniej Miedziana Boczna, więc w 1952 r. nazwę zmieniono; w DE poprawiono zapis dekady.",
+   "reason": "M1 przytacza zapis ulicy z 1938 r., więc wytyczono ją najpóźniej wtedy.",
    "fixed": {
     "ref": "streets:zwyciestwa",
     "category": "event_date",
@@ -323,8 +407,8 @@
       "label": "ulica Miedziana Boczna",
       "precision": "range",
       "start": 1930,
-      "end": 1939,
-      "original_label": "wytyczona w latach trzydziestych XX w.",
+      "end": 1938,
+      "original_label": "wytyczona w latach trzydziestych XX w. (DRK 1938)",
       "ev": {
        "id": "M1",
        "quote": "Ulica, wytyczona w latach trzydziestych XX w. (DRK 1938), naz ywała się początkowo Miedziana Boczna. W r. 1952 nadano jej nazwę obecną o charakterze pamiątkowym."

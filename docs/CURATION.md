@@ -67,3 +67,12 @@ python scripts/curation2/gates.py release-RRRR-MM-DD N                    # zapi
 - **Poprawiona nazwa obiektu** (`display_names.json`) wchodzi dopiero po pełnym `assemble.py`; szybkie `reproject.py` jej nie obejmuje.
 - `scripts/curation/` jest zamrożony (sumy kontrolne wcześniejszych etapów). Zmiany wprowadzaj w `scripts/curation2/`.
 - Dawne skrypty, które zapisywały `data/*.geojson` wprost, są celowo wyłączone (`legacy writer disabled`).
+
+## Uzupełnienie z 2026-12-25
+
+- **Plan 3.0**: role mają Claude Haiku i Claude Opus, a sekcja 10 [planu](../PLAN_SANITYZACJI_I_MERYTORYKI.md) wymienia zmienione i niezmienione warunki. Karty zadań starej ścieżki są rozliczone w `docs/orchestration/superseded_tasks.json` (`scripts/curation2/supersede_tasks.py`).
+- **Recenzja raportów audytu**: `scripts/curation2/audit_review.py`, wyniki w `docs/audits/full/reviews/`.
+- **Badanie w internecie**: `web_packs.py` buduje paczki, badacz pracuje według `docs/agent_prompts/final/RESEARCH.md`, `web_evidence.py verify` sprawdza każdy cytat na stronie, a `web_evidence.py add` dopisuje dowody typu `web` (urząd, instytucja, prasa) i `wiki_street` (Wikipedia, nie dowodzi patronatu).
+- **Nieprzypisane uchwały**: `build_repairs2.py` i `add_acts.py`. Flaga `name_abolished` oznacza nazwę zniesioną uchwałą, którą mapa nadal pokazuje.
+- **Nazwy bez potwierdzenia**: `positions.json`, pole `name_status: no_such_name`. Panel ostrzega, że nazwy nie znaleziono w żadnym źródle. Usunięcie takiego obiektu wymaga decyzji właściciela.
+- **`data/raw_sources/`**: to nie są wypisy z książek; patrz README w tym katalogu.

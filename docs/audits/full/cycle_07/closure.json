@@ -1,0 +1,2490 @@
+{
+ "release_id": "release-2026-12-25",
+ "closed": [
+  {
+   "ref": "streets:adama_vetulaniego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1901 – 1976”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901"
+  },
+  {
+   "ref": "streets:adolfa_dygasinskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1839 – ok. 1902”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1839, ok. 1902"
+  },
+  {
+   "ref": "streets:adolfa_nowaczynskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1876 – ok. 1944”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1944"
+  },
+  {
+   "ref": "streets:agatowa",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Oznaczenie „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwe: ten sam panel podaje „Nazwa z 1996 r.” i przytacza uchwałę, która nadaje nazwę. Brakuje źródła motywacji, a nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:aleksandra_fredry",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1793 – ok. 1876”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1793, ok. 1876"
+  },
+  {
+   "ref": "streets:aleksandra_gryglewskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1833 – ok. 1879”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1833, ok. 1879"
+  },
+  {
+   "ref": "streets:aleksandra_orlowskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1777 – ok. 1832”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”. Wątpliwość w źródle dotyczy tylko dnia śmierci, nie roku.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1777, ok. 1832"
+  },
+  {
+   "ref": "streets:aleksandra_prystora",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1874 – ok. 1941”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”. Źródło nie zna dokładnego dnia śmierci, ale podaje rok 1941.",
+   "resolution": "sprawdzone ręcznie: karta podaje „1874 – 1941”"
+  },
+  {
+   "ref": "streets:aleksandra_zelwerowicza",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B001",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1877 – ok. 1955”, choć źródło nie podaje roku jako przybliżonego, a tekst etymologii w tym samym panelu ma daty bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1955"
+  },
+  {
+   "ref": "streets:andrzeja_badurskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1740 – ok. 1789”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1789"
+  },
+  {
+   "ref": "streets:anny_libera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1805 – ok. 1886”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1886"
+  },
+  {
+   "ref": "streets:antoniego_augustynka_wichury",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1909 – ok. 1969”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1969"
+  },
+  {
+   "ref": "streets:antoniego_jozefa_madalinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1739 – ok. 1804”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1804"
+  },
+  {
+   "ref": "streets:antoniego_pajdaka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1894 – ok. 1988”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1988"
+  },
+  {
+   "ref": "streets:antoniego_szyllinga",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1884 – ok. 1971”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1971"
+  },
+  {
+   "ref": "streets:artura_malawskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B002",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1904 – 1957”, choć źródło podaje dokładną datę, a tekst obok lata bez „ok.”. Fałszywa niepewność: wyrażenie regularne w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” z końcówki nazwy miesiąca (marca, czerwca, lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1904"
+  },
+  {
+   "ref": "streets:biskupa_albina_malysiaka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B004",
+   "state": "unchanged_object",
+   "problem": "Panel patrona pokazuje daty życia jako przybliżone: „ok. 1917 – ok. 2011”, choć źródło podaje datę dzienną, a opis pochodzenia w tym samym panelu podaje rok bez zastrzeżenia. Przyczyna w scripts/curation2/release_projection.py: wyrażenie „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1917, ok. 2011"
+  },
+  {
+   "ref": "streets:bogdana_lyszkiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B004",
+   "state": "unchanged_object",
+   "problem": "Panel patrona pokazuje daty życia jako przybliżone: „1964 – ok. 2000”, choć źródło podaje datę dzienną, a opis pochodzenia w tym samym panelu podaje rok bez zastrzeżenia. Przyczyna w scripts/curation2/release_projection.py: wyrażenie „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 2000"
+  },
+  {
+   "ref": "streets:bogumila_pawlowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B004",
+   "state": "unchanged_object",
+   "problem": "Panel patrona pokazuje daty życia jako przybliżone: „1898 – ok. 1971”, choć źródło podaje datę dzienną, a opis pochodzenia w tym samym panelu podaje rok bez zastrzeżenia. Przyczyna w scripts/curation2/release_projection.py: wyrażenie „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1971"
+  },
+  {
+   "ref": "streets:bohdana_zaleskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B004",
+   "state": "unchanged_object",
+   "problem": "Panel patrona pokazuje daty życia jako przybliżone: „1802 – ok. 1886”, choć źródło podaje datę dzienną, a opis pochodzenia w tym samym panelu podaje rok bez zastrzeżenia. Przyczyna w scripts/curation2/release_projection.py: wyrażenie „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1886"
+  },
+  {
+   "ref": "streets:boleslawa_wstydliwego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1226 – 1279”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1226"
+  },
+  {
+   "ref": "streets:borkowskie_blonia",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:bozywoja",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:braci_kiemliczow",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:braci_polskich",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „zmienia nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:bronislawa_czecha",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1908 – ok. 1944”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1908, ok. 1944"
+  },
+  {
+   "ref": "streets:bronislawa_malinowskiego",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „zmienia nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:bronislawa_schnborna",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1909 – 1971”, choć źródło podaje pełną, pewną datę dzienną, a etymologia w tym samym panelu podaje rok bez „ok.”. Pewna data jest pokazana jako niepewna.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1909"
+  },
+  {
+   "ref": "streets:brusnicka",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:brzask",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B005",
+   "state": "unchanged_object",
+   "problem": "Odznaka panelu brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel przytacza uchwałę wprowadzającą tę nazwę (źródło 1: „nadaje nazwę”). Brakuje dokumentu motywacji, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:cyryla_ratajskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B007",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1875 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1875"
+  },
+  {
+   "ref": "streets:czeslawa_milosza",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B007",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1911 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1911"
+  },
+  {
+   "ref": "streets:czeslawa_tanskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B007",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje pewny rok urodzenia jako przybliżony: „ok. 1862 – …”, sprzecznie z własną etymologią i ze źródłem. Etykieta nie ma flagi circa_life_dates; znacznik powstaje w scripts/curation2/release_projection.py, gdzie wzorzec „ca\\.?” bez granicy słowa dopasowuje końcówkę miesiąca (marca/czerwca/lipca). Błąd systemowy: w tym wydaniu znacznik ma 337 z 977 patronów.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1862"
+  },
+  {
+   "ref": "streets:czyzynskie",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B008",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LXXIV/730/05 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:daliowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B008",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LVI/531/96 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:dezyderego_szymkiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B008",
+   "state": "unchanged_object",
+   "problem": "Karta patrona podaje „ok. 1885 – 1948”, choć źródło zna dokładną datę urodzenia, a tekst poniżej pisze „1885–1948” – fałszywa niepewność i sprzeczność w panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1885"
+  },
+  {
+   "ref": "streets:dominika_zdziebly_danowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B008",
+   "state": "unchanged_object",
+   "problem": "Karta patrona podaje „ok. 1914 – 1962”, choć źródło zna dokładną datę urodzenia, a tekst poniżej pisze „1914–1962” – fałszywa niepewność i sprzeczność w panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1914"
+  },
+  {
+   "ref": "streets:domowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B008",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr LVI/531/96 z adnotacją „nadaje nazwę”; dokument nadania istnieje, brakuje tylko źródła motywacji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:edwarda_heila",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B009",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1903 – 1944”, choć rok jest w dowodzie podany dokładnie, a tekst etymologii w tym samym panelu podaje go bez „ok.”. Fałszywa niepewność daty (Edward Heil). Przyczyna: wzorzec „ca\\.?\\s*ROK” w scripts/curation2/release_projection.py (wiersz 30) łapie końcówkę nazwy miesiąca (marca/czerwca/lipca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1903"
+  },
+  {
+   "ref": "streets:edwarda_rydza_smiglego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B009",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1886 – 1941”, choć rok jest w dowodzie podany dokładnie, a tekst etymologii w tym samym panelu podaje go bez „ok.”. Fałszywa niepewność daty (Edward Rydz-Śmigły). Przyczyna: wzorzec „ca\\.?\\s*ROK” w scripts/curation2/release_projection.py (wiersz 30) łapie końcówkę nazwy miesiąca (marca/czerwca/lipca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1886"
+  },
+  {
+   "ref": "streets:edwarda_warchalowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B009",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1885 – ok. 1953”, choć rok jest w dowodzie podany dokładnie, a tekst etymologii w tym samym panelu podaje go bez „ok.”. Fałszywa niepewność daty (Edward Warchałowski). Przyczyna: wzorzec „ca\\.?\\s*ROK” w scripts/curation2/release_projection.py (wiersz 30) łapie końcówkę nazwy miesiąca (marca/czerwca/lipca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1953"
+  },
+  {
+   "ref": "streets:edwarda_wittiga",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B009",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1879 – ok. 1941”, choć rok jest w dowodzie podany dokładnie, a tekst etymologii w tym samym panelu podaje go bez „ok.”. Fałszywa niepewność daty (Edward Wittig). Przyczyna: wzorzec „ca\\.?\\s*ROK” w scripts/curation2/release_projection.py (wiersz 30) łapie końcówkę nazwy miesiąca (marca/czerwca/lipca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1941"
+  },
+  {
+   "ref": "streets:elzbiety_druzbackiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B009",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1695 – ok. 1765”, choć rok jest w dowodzie podany dokładnie, a tekst etymologii w tym samym panelu podaje go bez „ok.”. Fałszywa niepewność daty (Elżbieta Drużbacka, tylko rok śmierci; „ok. 1695” jest słuszne). Przyczyna: wzorzec „ca\\.?\\s*ROK” w scripts/curation2/release_projection.py (wiersz 30) łapie końcówkę nazwy miesiąca (marca/czerwca/lipca).",
+   "resolution": "sprawdzone ręcznie: karta podaje „ok. 1695 – 1765”"
+  },
+  {
+   "ref": "streets:erazma_jerzmanowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1844 – 1909”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1844"
+  },
+  {
+   "ref": "streets:eugeniusza_baziaka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1890 – ok. 1962”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1890, ok. 1962"
+  },
+  {
+   "ref": "streets:eugeniusza_eibischa",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1896 – ok. 1987”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1987"
+  },
+  {
+   "ref": "streets:fatimska",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a równocześnie podaje rok nadania i w źródłach uchwałę, która nazwę nadała. Dokument nadania istnieje; brakuje tylko dokumentu wyjaśniającego znaczenie nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:feliksa_jasienskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1861 – 1929”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1861"
+  },
+  {
+   "ref": "streets:feliksa_kopery",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1871 – ok. 1952”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1952"
+  },
+  {
+   "ref": "streets:ferdynanda_weigla",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1826 – ok. 1901”, choć dowód podaje dokładne daty dzienne, a tekst etymologii ten sam rok bez zastrzeżenia: fałszywa niepewność. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” do końcówki nazwy miesiąca (marca/czerwca/lipca) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901"
+  },
+  {
+   "ref": "streets:folwarczna",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B010",
+   "state": "unchanged_object",
+   "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a równocześnie podaje rok nadania i w źródłach uchwałę, która nazwę nadała. Dokument nadania istnieje; brakuje tylko dokumentu wyjaśniającego znaczenie nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:fosa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:franciszka_kowalskiego",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:franciszka_niepokolczyckiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („1900 – ok. 1974”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1974"
+  },
+  {
+   "ref": "streets:franciszka_ptaka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („1859 – ok. 1936”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1936"
+  },
+  {
+   "ref": "streets:franciszka_stefczyka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („1861 – ok. 1924”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1924"
+  },
+  {
+   "ref": "streets:franka_linke_crawforda",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („1893 – ok. 1918”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1918"
+  },
+  {
+   "ref": "streets:gabriela_narutowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1865 – 1922”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1865"
+  },
+  {
+   "ref": "streets:gabriela_slonskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "Rok śmierci w karcie pokazany jako przybliżony („ok. 1598”), choć dowód podaje pewny rok, a tekst panelu ma „ok. 1520–1598”. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "sprawdzone ręcznie: karta podaje „ok. 1520 – 1598”"
+  },
+  {
+   "ref": "streets:gabrieli_zapolskiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1857 – 1921”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1857"
+  },
+  {
+   "ref": "streets:galicyjska",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania”, a w źródłach i dziejach nazwy ma uchwałę o nadaniu/zmianie tej nazwy; dokumentu brakuje tylko dla znaczenia (powodu) nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:generala_augusta_fieldorfa_nila",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1895 – 1953”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1895"
+  },
+  {
+   "ref": "streets:generala_bernarda_monda",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („1887 – ok. 1957”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1957"
+  },
+  {
+   "ref": "streets:generala_boleslawa_wieniawy_dlugoszowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1881 – ok. 1942”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1881, ok. 1942"
+  },
+  {
+   "ref": "streets:generala_jakuba_jasinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1761 – 1794”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1761"
+  },
+  {
+   "ref": "streets:generala_jozefa_bema",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B011",
+   "state": "unchanged_object",
+   "problem": "W karcie patrona data pokazana jako przybliżona („ok. 1794 – 1850”), choć dowód podaje dokładny dzień, a tekst panelu rok bez zastrzeżenia. Przyczyna: wzorzec `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) łapie końcówkę słów „marca”, „czerwca”, „lipca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1794"
+  },
+  {
+   "ref": "streets:generala_jozefa_dwernickiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B012",
+   "state": "unchanged_object",
+   "problem": "Nagłówek patrona pokazuje „ok. 1779 – 1857”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1779"
+  },
+  {
+   "ref": "streets:generala_jozefa_sowinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B012",
+   "state": "unchanged_object",
+   "problem": "Nagłówek patrona pokazuje „ok. 1777 – 1831”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1777"
+  },
+  {
+   "ref": "streets:generala_stanislawa_maczka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B012",
+   "state": "unchanged_object",
+   "problem": "Nagłówek patrona pokazuje „ok. 1892 – 1994”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „marca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1892"
+  },
+  {
+   "ref": "streets:generala_tadeusza_bora_komorowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B012",
+   "state": "unchanged_object",
+   "problem": "Nagłówek patrona pokazuje „ok. 1895 – 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „czerwca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1895"
+  },
+  {
+   "ref": "streets:generala_wladyslawa_sikorskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B012",
+   "state": "unchanged_object",
+   "problem": "Nagłówek patrona pokazuje „1881 – ok. 1943”, choć źródło podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?\\s*rok” dopasowuje końcówkę słowa „lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1943"
+  },
+  {
+   "ref": "streets:gustawa_herlinga_grudzinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B013",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1919 – ok. 2000”, choć źródło podaje dokładną datę śmierci, a tekst obok ma „1919–2000”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 2000"
+  },
+  {
+   "ref": "streets:gustawa_pokrzywki",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B013",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1899 – ok. 1987”, choć źródło podaje dokładną datę śmierci, a tekst obok ma „1899–1987”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1987"
+  },
+  {
+   "ref": "streets:haliny_cieslinskiej_brzeskiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B013",
+   "state": "unchanged_object",
+   "problem": "Karta patronki pokazuje „ok. 1923 – 2004”, choć źródło podaje dokładną datę urodzenia, a tekst obok ma „1923–2004”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1923"
+  },
+  {
+   "ref": "streets:heleny_chanieckiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1910 – 1971”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1910"
+  },
+  {
+   "ref": "streets:henryka_arctowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1871 – 1958”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1871"
+  },
+  {
+   "ref": "streets:henryka_barycza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1994”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901, ok. 1994"
+  },
+  {
+   "ref": "streets:henryka_brodatego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „zm. ok. 1238”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1238"
+  },
+  {
+   "ref": "streets:henryka_czeczotta",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1875 – ok. 1928”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1875, ok. 1928"
+  },
+  {
+   "ref": "streets:henryka_hoyera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1864 – 1947”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1864"
+  },
+  {
+   "ref": "streets:henryka_reymana",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1897 – 1963”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1897"
+  },
+  {
+   "ref": "streets:henryka_rodakowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1823 – 1894”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1823"
+  },
+  {
+   "ref": "streets:henryka_wieniawskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1835 – ok. 1880”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1835, ok. 1880"
+  },
+  {
+   "ref": "streets:henryka_swidzinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1905 – ok. 1969”, choć źródło podaje dokładną datę, a opis pod kartą lata bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1969"
+  },
+  {
+   "ref": "streets:hiacyntowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 1995 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:hoza",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B014",
+   "state": "unchanged_object",
+   "problem": "Panel w pakiecie mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a równocześnie „Nazwa z 2005 r.” i w źródle 1 uchwałę z relacją „nadaje nazwę”; nieustalony jest tylko powód nazwy, nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:ignacego_lukasiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1822”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1822 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1822"
+  },
+  {
+   "ref": "streets:imienia_ojca_adama_studzinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1911”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1911 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1911"
+  },
+  {
+   "ref": "streets:ivo_andricia",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1975”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1975 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1975"
+  },
+  {
+   "ref": "streets:iwony_borowickiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1929”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1929 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1929"
+  },
+  {
+   "ref": "streets:jacka_augustyna_lopackiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1761”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1761 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1761"
+  },
+  {
+   "ref": "streets:jacka_malczewskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok urodzenia jako przybliżony („ok. 1854”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1854 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1854"
+  },
+  {
+   "ref": "streets:jadwigi_majowny",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B015",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje rok śmierci jako przybliżony („ok. 1943”), choć źródło podaje go jednoznacznie, a tekst etymologii poniżej ma 1943 bez zastrzeżenia: fałszywa niepewność i sprzeczność wewnątrz panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1943"
+  },
+  {
+   "ref": "streets:jana_brzechwy",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1898 – ok. 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1966"
+  },
+  {
+   "ref": "streets:jana_i_jozefa_kotlarczykow",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona Jana Kotlarczyka pokazuje „1903 – ok. 1966”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1966"
+  },
+  {
+   "ref": "streets:jana_kantego_federowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1858 – ok. 1924”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1924"
+  },
+  {
+   "ref": "streets:jana_kazimierza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1609 – 1672”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1609"
+  },
+  {
+   "ref": "streets:jana_krzysztofa_kluka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1739 – ok. 1796”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1796"
+  },
+  {
+   "ref": "streets:jana_lechonia",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1899 – ok. 1956”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1899, ok. 1956"
+  },
+  {
+   "ref": "streets:jana_matejki",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1838 – 1893”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1838"
+  },
+  {
+   "ref": "streets:jana_miodonskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1902 – 1963”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1902"
+  },
+  {
+   "ref": "streets:jana_olbrachta",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1459 – ok. 1501”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1501"
+  },
+  {
+   "ref": "streets:jana_piwnika_ponurego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1912 – ok. 1944”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1944"
+  },
+  {
+   "ref": "streets:jana_sas_zubrzyckiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1860 – 1935”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1860"
+  },
+  {
+   "ref": "streets:jana_smolenia",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1945”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901, ok. 1945"
+  },
+  {
+   "ref": "streets:jana_sobieskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B016",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1629 – ok. 1696”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; pewna data przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1696"
+  },
+  {
+   "ref": "streets:jana_szastera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1741 – ok. 1793”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1793"
+  },
+  {
+   "ref": "streets:jana_xxiii",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1881 – ok. 1963”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1963"
+  },
+  {
+   "ref": "streets:janosika",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1688 – ok. 1713”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1713"
+  },
+  {
+   "ref": "streets:janusza_supniewskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1899 – ok. 1964”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1964"
+  },
+  {
+   "ref": "streets:jaroslawa_iwaszkiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1894 – ok. 1980”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1980"
+  },
+  {
+   "ref": "streets:jerzego_bajana",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1901 – ok. 1967”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901, ok. 1967"
+  },
+  {
+   "ref": "streets:jerzego_giedroycia",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B017",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1906 – 2000”, choć dowód podaje dokładną datę, a tekst etymologii w tym samym panelu podaje rok bez „ok.”. Fałszywa niepewność: wyrażenie `ca\\.?` w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca (czerwca/lipca/marca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1906"
+  },
+  {
+   "ref": "streets:jerzego_harasymowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1933 – 1999”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1933"
+  },
+  {
+   "ref": "streets:jerzego_zawieyskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1902 – ok. 1969”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1969"
+  },
+  {
+   "ref": "streets:jerzego_zulawskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1874 – 1915”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. „Ok.” nie pochodzi też od rozbieżności z M1 (1847), której panel nie objaśnia. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1874"
+  },
+  {
+   "ref": "streets:juliana_przybosia",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1901 – 1970”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901"
+  },
+  {
+   "ref": "streets:juliana_tokarskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1883 – 1961”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1883"
+  },
+  {
+   "ref": "streets:juliusza_kleinera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1886 – ok. 1957”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1957"
+  },
+  {
+   "ref": "streets:juliusza_osterwy",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B018",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1885 – 1947”, choć dowód podaje dokładną datę, a tekst etymologii ten rok bez zastrzeżenia; „ok.” to niepewność, której nie ma w źródle. Przyczyna: w scripts/curation2/release_projection.py wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę „lipca/czerwca/marca” przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1885"
+  },
+  {
+   "ref": "streets:jozefa_bellerta",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1887 – 1970”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1887"
+  },
+  {
+   "ref": "streets:jozefa_elsnera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1769 – 1854”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1769"
+  },
+  {
+   "ref": "streets:jozefa_herzoga",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1901 – 1983”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901"
+  },
+  {
+   "ref": "streets:jozefa_ignacego_kraszewskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1812 – ok. 1887”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa i death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1812, ok. 1887"
+  },
+  {
+   "ref": "streets:jozefa_mehoffera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1869 – ok. 1946”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa i death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1869, ok. 1946"
+  },
+  {
+   "ref": "streets:jozefa_ostafina",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1894 – 1947”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1894"
+  },
+  {
+   "ref": "streets:jozefa_pankiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1866 – ok. 1940”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1940"
+  },
+  {
+   "ref": "streets:jozefa_szujskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1835 – 1883”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1835"
+  },
+  {
+   "ref": "streets:jozefa_wybickiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1747 – ok. 1822”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "sprawdzone ręcznie: herb usunięty, karta bez ilustracji"
+  },
+  {
+   "ref": "streets:jozefa_wybickiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "W polu portretu patrona wydanie wskazuje rysunek herbu, plik „POL_COA_Rogala.svg”; drawer.js wstawia go jako portret z tekstem alternatywnym „Józef Wybicki”, a herb nie przedstawia tej osoby.",
+   "resolution": "sprawdzone ręcznie: herb usunięty, karta bez ilustracji"
+  },
+  {
+   "ref": "streets:jozefa_lepkowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1826 – 1894”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1826"
+  },
+  {
+   "ref": "streets:jozefa_lobodowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1909 – 1988”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1909"
+  },
+  {
+   "ref": "streets:jozefinska",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1741 – 1790”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe birth_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1741"
+  },
+  {
+   "ref": "streets:kajetana_kozmiana",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B019",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1771 – ok. 1856”, choć źródło podaje pewną datę dzienną, a opis nazwy na tym samym panelu ma lata bez „ok.”. Fałszywe death_circa=true: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę miesiąca („marca”, „czerwca”, „lipca”) przed rokiem.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1856"
+  },
+  {
+   "ref": "streets:karola_kurpinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B020",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1785 – 1857”, choć dowód podaje dokładną datę dzienną; zmyślona przybliżoność, sprzeczna też z tekstem etymologii (jeśli podaje lata) i ze źródłem. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” jako końcówkę słów „marca/czerwca/lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1785"
+  },
+  {
+   "ref": "streets:karola_lowinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B020",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1871 – ok. 1936”, choć dowód podaje dokładną datę dzienną; zmyślona przybliżoność, sprzeczna też z tekstem etymologii (jeśli podaje lata) i ze źródłem. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” jako końcówkę słów „marca/czerwca/lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1871, ok. 1936"
+  },
+  {
+   "ref": "streets:kazimierza_herwina_piatka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B020",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1886 – 1915”, choć dowód podaje dokładną datę dzienną; zmyślona przybliżoność, sprzeczna też z tekstem etymologii (jeśli podaje lata) i ze źródłem. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” jako końcówkę słów „marca/czerwca/lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1886"
+  },
+  {
+   "ref": "streets:kazimierza_jagiellonczyka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B020",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1427 – ok. 1492”, choć dowód podaje dokładną datę dzienną; zmyślona przybliżoność, sprzeczna też z tekstem etymologii (jeśli podaje lata) i ze źródłem. Przyczyna: wyrażenie regularne w scripts/curation2/release_projection.py dopasowuje „ca” jako końcówkę słów „marca/czerwca/lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1492"
+  },
+  {
+   "ref": "streets:kazimierza_odnowiciela",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B021",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1016 – ok. 1058”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca 1016”, „marca 1058”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1016, ok. 1058"
+  },
+  {
+   "ref": "streets:kazimierza_wyki",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B021",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1910 – 1975”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1910”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1910"
+  },
+  {
+   "ref": "streets:ketlinga",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B021",
+   "state": "unchanged_object",
+   "problem": "Etykieta stanu wiedzy brzmi „Odczytane z nazwy – bez dokumentu nadania”, a ten sam panel cytuje uchwałę nr XCVII/914/97 z dopiskiem „nadaje nazwę” i podaje „Nazwa z 1997 r.”. Bez dokumentu jest tylko motyw nazwy, nie samo jej nadanie. Uwaga: w bieżącym js/i18n.js (zapis późniejszy niż pakiet) etykieta jest już zmieniona na „Odczytane z samej nazwy”; ustalenie dotyczy treści pakietu.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:klemensa_janickiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B021",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1516 – 1543” bez zastrzeżenia, choć rok śmierci jest tylko prawdopodobny (rekord ma flagę circa_life_dates, a opis niżej mówi „zm. prawdopodobnie 1543”). Wzorzec w release_projection.py nie rozpoznaje zwrotu „prawdopodobnie w 1543” z przyimkiem.",
+   "resolution": "sprawdzone ręcznie: karta podaje „1516 – ok. 1543”"
+  },
+  {
+   "ref": "streets:klemensa_junoszy_szaniawskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B021",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1849 – ok. 1898”, choć źródło podaje pełną, pewną datę dzienną; opis etymologii w tym samym panelu nie ma zastrzeżenia „ok.”. Przyczyna: wzorzec „ca\\.?” bez granicy słowa w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („marca 1898”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1898"
+  },
+  {
+   "ref": "streets:konstantego_laszczki",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B022",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1865 – ok. 1956”, choć rok śmierci jest pewny; tekst etymologii w tym samym panelu podaje 1956 bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1956"
+  },
+  {
+   "ref": "streets:kornela_makuszynskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B022",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1884 – ok. 1953”, choć rok śmierci jest pewny; tekst etymologii w tym samym panelu podaje 1953 bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1953"
+  },
+  {
+   "ref": "streets:ksiedza_jakuba_wujka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B024",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1541 – ok. 1597”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1597"
+  },
+  {
+   "ref": "streets:ksiedza_jozefa_tischnera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B024",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1931 – ok. 2000”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca / czerwca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1931, ok. 2000"
+  },
+  {
+   "ref": "streets:ksiedza_kardynala_adama_stefana_sapiehy",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B024",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1867 – ok. 1951”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „lipca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1951"
+  },
+  {
+   "ref": "streets:ksiedza_kazimierza_jancarza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B024",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1947 – ok. 1993”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1993"
+  },
+  {
+   "ref": "streets:ksiedza_wladyslawa_maczynskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B024",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1884 – ok. 1942”, choć dowód podaje datę dokładną, a tekst etymologii ten sam rok bez zastrzeżenia. Przyczyna systemowa: wyrażenie w scripts/curation2/release_projection.py (funkcja ca, wzorzec „ca\\.?”) trafia w końcówkę nazwy miesiąca „marca”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1884, ok. 1942"
+  },
+  {
+   "ref": "streets:leona_chwistka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B025",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1884 – 1944”, choć źródło podaje dokładną datę dzienną; to fałszywa niepewność, sprzeczna też z tekstem etymologii tego samego panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1884"
+  },
+  {
+   "ref": "streets:leona_tochowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B025",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1897 – ok. 1965”, choć źródło podaje dokładną datę dzienną; to fałszywa niepewność, sprzeczna też z tekstem etymologii tego samego panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1897, ok. 1965"
+  },
+  {
+   "ref": "streets:leona_wachholza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B025",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1867 – 1942”, choć źródło podaje dokładną datę dzienną; to fałszywa niepewność, sprzeczna też z tekstem etymologii tego samego panelu.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1867"
+  },
+  {
+   "ref": "streets:ludwika_bierkowskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1801 – ok. 1860”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1860"
+  },
+  {
+   "ref": "streets:ludwika_idzikowskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1891 – ok. 1929”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1929"
+  },
+  {
+   "ref": "streets:ludwika_krzywickiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1859 – ok. 1941”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1941"
+  },
+  {
+   "ref": "streets:ludwika_rydygiera",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1850 – ok. 1920”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1920"
+  },
+  {
+   "ref": "streets:ludwika_wegierskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1326 – 1382”, choć źródło podaje dokładną datę dzienną, a tekst obok ma rok bez „ok.”. Rok jest właściwy, fałszywa jest niepewność. Przyczyna: wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca) trafia w końcówkę nazwy miesiąca („lipca”, „czerwca”, „marca”); błąd może dotyczyć też innych partii.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1326"
+  },
+  {
+   "ref": "streets:ludzmierska",
+   "severity": "P1",
+   "aspect": "etymology",
+   "batch": "S08-AUDIT-B026",
+   "state": "unchanged_object",
+   "problem": "Zły stopień wiedzy: panel głosi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu”, a zarazem pokazuje „Nazwa z 1991 r.” i uchwałę nadającą tę nazwę. Z nazwy odczytano tylko pochodzenie od Ludźmierza. Analogiczna ul. Leśna ma stopień documented.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:macieja_jakubowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1837 – 1915”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1837"
+  },
+  {
+   "ref": "streets:macieja_kalenkiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1906 – 1944”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1906"
+  },
+  {
+   "ref": "streets:macieja_slomczynskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1920 – ok. 1998”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1998"
+  },
+  {
+   "ref": "streets:magdaleny_samozwaniec",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1894 – 1972”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1894"
+  },
+  {
+   "ref": "streets:majora_mieczyslawa_slabego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1905 – ok. 1948”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1948"
+  },
+  {
+   "ref": "streets:majora_pilota_stefana_janusa",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1910 – 1978”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1910"
+  },
+  {
+   "ref": "streets:maksyma_rylskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1895 – ok. 1964”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1895, ok. 1964"
+  },
+  {
+   "ref": "streets:maksymiliana_i_aleksandra_gierymskich",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1850 – ok. 1901”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1901"
+  },
+  {
+   "ref": "streets:maksymiliana_i_stanislawa_cerchow",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B027",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1818 – ok. 1907”, czyli datę przybliżoną, choć dowód podaje ją dokładnie, a opis na tym samym panelu ma ją bez zastrzeżenia.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1907"
+  },
+  {
+   "ref": "streets:marii_bobrzeckiej",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B028",
+   "state": "unchanged_object",
+   "problem": "Panel podaje „1898 – ok. 1957”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1957"
+  },
+  {
+   "ref": "streets:marii_jasnorzewskiej",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B028",
+   "state": "unchanged_object",
+   "problem": "Panel podaje „1891 – ok. 1945”, choć rok śmierci jest w dowodzie dokładny, a tekst etymologii w tym samym panelu podaje go bez zastrzeżenia. Pewna data pokazana jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1945"
+  },
+  {
+   "ref": "streets:michala_stachowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B029",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1768 – ok. 1825”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1825"
+  },
+  {
+   "ref": "streets:mieczyslawa_medweckiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B029",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1904 – 1939”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1904"
+  },
+  {
+   "ref": "streets:mieczyslawa_niedzialkowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B029",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1893 – ok. 1940”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1940"
+  },
+  {
+   "ref": "streets:mieczyslawy_cwiklinskiej",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B029",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1879 – ok. 1972”, czyli datę przybliżoną, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1972"
+  },
+  {
+   "ref": "streets:na_leszczu",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B030",
+   "state": "unchanged_object",
+   "problem": "Panel głosi „Odczytane z nazwy – bez dokumentu nadania”, choć jednocześnie pokazuje „Nazwa z 1994 r.” i uchwałę z opisem „nadaje nazwę”. Dokument nadania istnieje; brak jedynie dokumentu wyjaśniającego pochodzenie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:na_szaniec",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-B031",
+   "state": "unchanged_object",
+   "problem": "Oś dziejów pokazuje „17 maja 2000 · Zmiana geometrii” (EN „Geometry changed”, DE „Geometrieänderung”), a akt tylko ustala opis przebiegu; o zmianie przebiegu nic nie mówi. Typ zdarzenia jest zgodny z regułą projektu, myląca jest etykieta widoczna dla użytkownika.",
+   "resolution": "etykieta zdarzenia zmieniona na „Opis lub zmiana przebiegu”"
+  },
+  {
+   "ref": "streets:na_wirach",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-B031",
+   "state": "unchanged_object",
+   "problem": "Oś dziejów pokazuje „26 marca 2003 · Zmiana geometrii” (EN „Geometry changed”, DE „Geometrieänderung”), a akt tylko ustala opis przebiegu; o zmianie przebiegu nic nie mówi. Typ zdarzenia jest zgodny z regułą projektu, myląca jest etykieta widoczna dla użytkownika.",
+   "resolution": "etykieta zdarzenia zmieniona na „Opis lub zmiana przebiegu”"
+  },
+  {
+   "ref": "streets:opalowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B033",
+   "state": "unchanged_object",
+   "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 2003 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:opata_salwinskiego",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B033",
+   "state": "unchanged_object",
+   "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1998 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:opty",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B033",
+   "state": "unchanged_object",
+   "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1996 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:orleanska",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B033",
+   "state": "unchanged_object",
+   "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1997 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:orlich_gniazd",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B033",
+   "state": "unchanged_object",
+   "problem": "Etykieta w pakiecie „Odczytane z nazwy – bez dokumentu nadania” przeczy reszcie karty, która podaje „Nazwa z 1995 r.” i uchwałę „nadaje nazwę”. Nieudokumentowany jest motyw nazwy, nie jej nadanie. Uwaga: w bieżącym js/i18n.js etykieta brzmi już „Odczytane z samej nazwy”; trzeba tylko potwierdzić, że wydanie używa nowej wersji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:oskara_kolberga",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B034",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1814 – ok. 1890”, choć rok śmierci jest pewny, a tekst etymologii obok podaje „(1814–1890)”. Fałszywa niepewność powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę słowa „czerwca” przed „1890”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1890"
+  },
+  {
+   "ref": "streets:profesor_janiny_bieniarzowny",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1916 – ok. 1997”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1997"
+  },
+  {
+   "ref": "streets:profesora_boleslawa_wiktora_wicherkiewicza",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1847 – 1915”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1847"
+  },
+  {
+   "ref": "streets:profesora_kazimierza_tadeusza_opalka",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1918 – 1995”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1918"
+  },
+  {
+   "ref": "streets:profesora_marka_stachowskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1936 – 2004”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1936"
+  },
+  {
+   "ref": "streets:profesora_michala_bobrzynskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1849 – ok. 1935”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1935"
+  },
+  {
+   "ref": "streets:profesora_wladyslawa_konopczynskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B037",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1880 – ok. 1952”, choć źródło podaje dokładną datę dzienną; „ok.” jest fałszywą niepewnością (we wzorcu `ca\\.?` w scripts/curation2/release_projection.py końcówka „marca/czerwca/lipca” przed rokiem jest brana za „ca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1952"
+  },
+  {
+   "ref": "streets:przy_mlynowce",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:przy_poczcie",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:przyjazni_polsko_wegierskiej",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:przylasek",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:przylaszczki",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:przyrodnicza",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania … Nie znaleźliśmy dokumentu, który by je potwierdzał” (EN “no naming document”, DE „ohne Benennungsdokument“), a niżej cytuje uchwałę nadającą tę nazwę; plakietka zaprzecza źródłu nr 1.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:pulkownika_edwarda_gardy_godlewskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1895 – 1945” (EN “c. 1895”, DE „um 1895“), choć rok urodzenia jest w dowodzie pewny, a tekst etymologii podaje go bez „ok.”. Fałszywa niepewność: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje końcówkę „ca” słowa „lipca” jako skrót „ca” (circa).",
+   "resolution": "fałszywe „ok.” usunięte: c. 1895, ok. 1895, um 1895"
+  },
+  {
+   "ref": "streets:pulkownika_francesco_nullo",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1826 – 1863” (EN “c. 1826”, DE „um 1826“), choć rok urodzenia jest w dowodzie pewny, a tekst etymologii podaje go bez „ok.”. Fałszywa niepewność: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje końcówkę „ca” słowa „marca” jako skrót „ca” (circa).",
+   "resolution": "fałszywe „ok.” usunięte: c. 1826, ok. 1826, um 1826"
+  },
+  {
+   "ref": "streets:pulkownika_jozefa_spychalskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B038",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1898 – 1944” (EN “c. 1898”, DE „um 1898“), choć rok urodzenia jest w dowodzie pewny, a tekst etymologii podaje go bez „ok.”. Fałszywa niepewność: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje końcówkę „ca” słowa „marca” jako skrót „ca” (circa).",
+   "resolution": "fałszywe „ok.” usunięte: c. 1898, ok. 1898, um 1898"
+  },
+  {
+   "ref": "streets:roberta_jahody",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B039",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1862”, choć źródło podaje dokładną datę urodzenia, a zdanie niżej w tym samym panelu ma „(1862–1947)” bez zastrzeżenia. Fałszywa niepewność; wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca, brak granicy słowa) dopasowuje końcówkę słowa „czerwca” – błąd systemowy.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1862"
+  },
+  {
+   "ref": "streets:romana_florera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B039",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1888”, choć źródło podaje dokładną datę urodzenia, a zdanie niżej w tym samym panelu ma „(1888–1973)” bez zastrzeżenia. Fałszywa niepewność; wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca, brak granicy słowa) dopasowuje końcówkę słowa „marca” – błąd systemowy.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1888"
+  },
+  {
+   "ref": "streets:romana_zelazowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B039",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1930”, choć źródło podaje dokładną datę śmierci, a zdanie niżej w tym samym panelu ma „(1854–1930)” bez zastrzeżenia. Fałszywa niepewność; wyrażenie „ca\\.?” w scripts/curation2/release_projection.py (funkcja ca, brak granicy słowa) dopasowuje końcówkę słowa „marca” – błąd systemowy.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1930"
+  },
+  {
+   "ref": "streets:rymanowska",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B040",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem podaje „Nazwa z 1996 r.” i w źródłach uchwałę „nadaje nazwę”. Dokument nadania istnieje; brakuje tylko źródła motywacji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:rowna",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B040",
+   "state": "unchanged_object",
+   "problem": "Panel mówi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a zarazem podaje „Nazwa z 2006 r.” i w źródłach uchwałę „nadaje nazwę”. Dokument nadania istnieje; brakuje tylko źródła motywacji.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:sochy",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B042",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 2010 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:spizowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B042",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 1995 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:stanislawa_barei",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B042",
+   "state": "unchanged_object",
+   "problem": "Karta patrona podaje „1929 – ok. 1987”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1987 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1987”, DE „um 1987“).",
+   "resolution": "fałszywe „ok.” usunięte: c. 1987, ok. 1987, um 1987"
+  },
+  {
+   "ref": "streets:stanislawa_dzialowskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B042",
+   "state": "unchanged_object",
+   "problem": "Karta patrona podaje „1900 – ok. 1942”, choć dowód ma pełną datę dzienną, a tekst etymologii w tym samym panelu podaje 1942 bez zastrzeżenia. Dokładna data jest fałszywie pokazana jako przybliżona (także EN “c. 1942”, DE „um 1942“).",
+   "resolution": "fałszywe „ok.” usunięte: c. 1942, ok. 1942, um 1942"
+  },
+  {
+   "ref": "streets:stanislawa_kasznicy",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B042",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” jest nieprawdziwa: ten sam panel pokazuje jako źródło 1 uchwałę z 1995 r. z opisem „nadaje nazwę”. Brakuje dokumentu wyjaśniającego POWÓD nazwy, nie dokumentu nadania.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:starego_debu",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B043",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr XXVII/351/07 z opisem „nadaje nazwę” i datę nadania. Bez źródła pozostaje tylko powód nazwy, a nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:starego_wiarusa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B043",
+   "state": "unchanged_object",
+   "problem": "Etykieta stopnia wiedzy „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje uchwałę nr CXIII/1161/06 z opisem „nadaje nazwę” i datę nadania. Bez źródła pozostaje tylko powód nazwy, a nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:stefana_banacha",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B043",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1892 – 1945”, choć źródło podaje dokładną datę dzienną, a opis w tym samym panelu rok bez zastrzeżenia. Fałszywe „ok.” powstaje w scripts/curation2/release_projection.py: wzorzec „ca\\.?” dopasowuje końcówkę nazwy miesiąca (marca, czerwca, lipca).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1892"
+  },
+  {
+   "ref": "streets:stefana_kisielewskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B044",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1911 – 1991”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1911"
+  },
+  {
+   "ref": "streets:stefana_kolaczkowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B044",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1887 – 1940”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1887"
+  },
+  {
+   "ref": "streets:stefana_okrzei",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B044",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1886 – ok. 1905”, czyli rok przybliżony, choć źródło podaje dokładną datę dzienną; tekst etymologii obok podaje ten rok bez „ok.”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1905"
+  },
+  {
+   "ref": "streets:szymona_czechowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B045",
+   "state": "unchanged_object",
+   "problem": "Panel patrona podaje „1689 – ok. 1775”, choć data śmierci jest pewna, a tekst obok ma „(1689–1775)”. Przyczyna: wzorzec `ca` w scripts/curation2/release_projection.py (`ca\\.?` bez granicy słowa) trafia w końcówkę nazwy miesiąca.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1775"
+  },
+  {
+   "ref": "streets:szymona_syrenskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B045",
+   "state": "unchanged_object",
+   "problem": "Panel patrona podaje „ok. 1540 – ok. 1611”; niepewny jest tylko rok urodzenia, a tekst obok ma „(ok. 1540–1611)”. Przyczyna: wzorzec `ca` w scripts/curation2/release_projection.py (`ca\\.?` bez granicy słowa) trafia w końcówkę nazwy miesiąca.",
+   "resolution": "sprawdzone ręcznie: karta podaje „ok. 1540 – 1611”"
+  },
+  {
+   "ref": "streets:szymona_zimorowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B045",
+   "state": "unchanged_object",
+   "problem": "Panel patrona podaje „1608 – ok. 1629”, choć data śmierci jest pewna, a tekst obok ma „(1608–1629)”. Przyczyna: wzorzec `ca` w scripts/curation2/release_projection.py (`ca\\.?` bez granicy słowa) trafia w końcówkę nazwy miesiąca.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1629"
+  },
+  {
+   "ref": "streets:slona_woda",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B046",
+   "state": "unchanged_object",
+   "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a niżej podaje uchwałę z adnotacją o nadaniu/zmianie nazwy. Dokument nadania istnieje; nieudokumentowane jest tylko znaczenie nazwy lub tożsamość patrona.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:slotna",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B046",
+   "state": "unchanged_object",
+   "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a niżej podaje uchwałę z adnotacją o nadaniu/zmianie nazwy. Dokument nadania istnieje; nieudokumentowane jest tylko znaczenie nazwy lub tożsamość patrona.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:tadeusza_stryjenskiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B046",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1849 – ok. 1943”, choć dowód podaje dokładną datę dzienną, a tekst etymologii w tym samym panelu ma lata bez „ok.”; pewna data jest przedstawiona jako przybliżona.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1943"
+  },
+  {
+   "ref": "streets:tadeusza_szafrana",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B046",
+   "state": "unchanged_object",
+   "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania” i „Nie znaleźliśmy dokumentu, który by je potwierdzał”, a niżej podaje uchwałę z adnotacją o nadaniu/zmianie nazwy. Dokument nadania istnieje; nieudokumentowane jest tylko znaczenie nazwy lub tożsamość patrona.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:teodora_talowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B047",
+   "state": "unchanged_object",
+   "problem": "W ramce patrona (Teodor Talowski) rok pokazano jako przybliżony: „ok. 1857 – 1910”, choć źródło podaje dokładną datę, a opis pod ramką podaje rok bez „ok.”. Fałszywa niepewność.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1857"
+  },
+  {
+   "ref": "streets:totus_tuus",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B047",
+   "state": "unchanged_object",
+   "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:truskawiecka",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B047",
+   "state": "unchanged_object",
+   "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:trzech_kroli",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B047",
+   "state": "unchanged_object",
+   "problem": "Nagłówek stopnia wiedzy mówi „Odczytane z nazwy – bez dokumentu nadania”, a niżej panel sam wymienia uchwałę z adnotacją „nadaje nazwę”. Nieustalony jest powód nazwy, nie jej nadanie.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:waclawa_gasiorowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1869” jako rok urodzenia, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1869 – 1939). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1869"
+  },
+  {
+   "ref": "streets:waclawa_krola",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1991” jako rok śmierci, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1915 – 1991). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1991"
+  },
+  {
+   "ref": "streets:walerego_eliasza_radzikowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1905” jako rok śmierci, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1840 – 1905). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1905"
+  },
+  {
+   "ref": "streets:walerego_gadomskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1911” jako rok śmierci, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1833 – 1911). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1911"
+  },
+  {
+   "ref": "streets:waleriana_tumanowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1894” jako rok urodzenia, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1894 – 1947). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1894"
+  },
+  {
+   "ref": "streets:warszauera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B048",
+   "state": "unchanged_object",
+   "problem": "Blok patrona pokazuje „ok. 1820” jako rok urodzenia, choć dowód podaje dokładną datę dzienną; w opisie na tym samym panelu rok jest pewny (1820 – 1888). Przyczyna: wyrażenie „ca\\.?\\s*rok” w scripts/curation2/release_projection.py łapie końcówkę nazwy miesiąca (marca, czerwca, lipca), więc usterka dotyczy wielu obiektów wydania.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1820"
+  },
+  {
+   "ref": "streets:wiedenska",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:wielkanocna",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:wierchowa",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:wiktora_heltmana",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1796 – ok. 1874”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1874"
+  },
+  {
+   "ref": "streets:wilenski",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:wilhelma_i_jana_ripperow",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1903 – 1987”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1903"
+  },
+  {
+   "ref": "streets:wincentego_kadlubka",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1150 – ok. 1223”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "sprawdzone ręcznie: karta podaje „ok. 1150 – 1223”"
+  },
+  {
+   "ref": "streets:wincentego_kirchmajera",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1820 – ok. 1893”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1893"
+  },
+  {
+   "ref": "streets:wincentego_weryhy_darowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1787 – ok. 1862”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1862"
+  },
+  {
+   "ref": "streets:wincentego_wodzinowskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1866 – ok. 1940”, choć źródło podaje dokładną datę dzienną, a tekst etymologii ten sam rok bez „ok.”; to fałszywa niepewność. Przyczyna: w scripts/curation2/release_projection.py (funkcja ca) wzorzec „ca\\.?” bez granicy słowa trafia w końcówkę nazwy miesiąca („marca”, „czerwca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1940"
+  },
+  {
+   "ref": "streets:winowcow",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-B049",
+   "state": "unchanged_object",
+   "problem": "Etykieta „Odczytane z nazwy – bez dokumentu nadania” przeczy temu samemu panelowi, który podaje rok nadania i uchwałę w źródłach. Dokument nadania istnieje; brakuje tylko źródła podającego powód nazwy.",
+   "resolution": "etykieta stopnia wiedzy ma nowe brzmienie, zgodne z podaną uchwałą"
+  },
+  {
+   "ref": "streets:witolda_gombrowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B050",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1904 – ok. 1969”, choć data śmierci jest znana co do dnia, a opis niżej podaje „1904–1969”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1969"
+  },
+  {
+   "ref": "streets:wojciecha_gersona",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B050",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1831 – 1901”, choć data urodzenia jest znana co do dnia, a opis niżej podaje „1831–1901”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1831"
+  },
+  {
+   "ref": "streets:wojciecha_mlynarskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B050",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1941 – ok. 2017”, choć obie daty są znane co do dnia, a opis niżej podaje „1941–2017”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1941, ok. 2017"
+  },
+  {
+   "ref": "streets:wladyslawa_ekielskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1855 – ok. 1927”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1927"
+  },
+  {
+   "ref": "streets:wladyslawa_iv",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1595 – 1648”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1595"
+  },
+  {
+   "ref": "streets:wladyslawa_jagielly",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „zm. ok. 1434”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1434"
+  },
+  {
+   "ref": "streets:wladyslawa_jarockiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1879 – 1965”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1879"
+  },
+  {
+   "ref": "streets:wladyslawa_ludwika_anczyca",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1823 – ok. 1883”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1883"
+  },
+  {
+   "ref": "streets:wladyslawa_natansona",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1864 – 1937”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1864"
+  },
+  {
+   "ref": "streets:wladyslawa_pytlasinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1863 – 1933”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1863"
+  },
+  {
+   "ref": "streets:wladyslawa_raczkiewicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „1885 – ok. 1947”, choć rok śmierci jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1947"
+  },
+  {
+   "ref": "streets:wladyslawa_rozena",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1896 – 1919”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1896"
+  },
+  {
+   "ref": "streets:wladyslawa_zelenskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B051",
+   "state": "unchanged_object",
+   "problem": "Panel pokazuje „ok. 1837 – 1921”, choć rok urodzenia jest w dowodzie pewny; fałszywe „ok.” (EN „c.”, DE „um”) przeczy też tekstowi etymologii. Przyczyna: w scripts/curation2/release_projection.py:30 wzorzec „ca\\.?” trafia w końcówkę nazwy miesiąca („czerwca”, „lipca”, „marca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1837"
+  },
+  {
+   "ref": "streets:zbigniewa_herberta",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B053",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1924 – ok. 1998”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1998"
+  },
+  {
+   "ref": "streets:zbigniewa_seiferta",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B053",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1946 – 1979”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1946"
+  },
+  {
+   "ref": "streets:zdzislawa_jachimeckiego",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B053",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „ok. 1882 – 1953”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1882"
+  },
+  {
+   "ref": "streets:zdzislawa_opiala",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B053",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1930 – ok. 1974”, choć dowód podaje dokładną datę dzienną, a opis w tym samym panelu podaje rok bez zastrzeżenia: fałszywa niepewność.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1974"
+  },
+  {
+   "ref": "streets:wezel_lagiewnicki_imienia_ksiedza_kardynala_adama_stefana_sapiehy",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B054",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1867 – ok. 1951”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1951"
+  },
+  {
+   "ref": "streets:lukasza_cieplinskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B054",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1913 – ok. 1951”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1951"
+  },
+  {
+   "ref": "streets:lukasza_gornickiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-B054",
+   "state": "unchanged_object",
+   "problem": "Karta patrona pokazuje „1527 – ok. 1603”, choć źródło podaje dokładną datę śmierci, a etymologia w tym samym panelu ma lata bez „ok.”. Przyczyna: wyrażenie w scripts/curation2/release_projection.py (funkcja ca) dopasowuje „ca” jako skrót od „circa” w końcówce nazwy miesiąca („marca”, „lipca”).",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1603"
+  },
+  {
+   "ref": "landmarks:estakada_kaczmarskiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-L001",
+   "state": "unchanged_object",
+   "problem": "Dokładny rok pokazany jako przybliżony: „ok. 1957 – 2004”, choć w tekście niżej stoi „(1957–2004)”. Wyrażenie regularne w scripts/curation2/release_projection.py („ca\\.?\\s*rok” bez granicy słowa) łapie końcówkę „marca 1957”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1957"
+  },
+  {
+   "ref": "landmarks:park_jordana",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-L003",
+   "state": "unchanged_object",
+   "problem": "Panel podaje „ok. 1842 – 1907”, choć data urodzenia jest znana co do dnia; tekst poniżej ma poprawnie „(1842–1907)”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1842"
+  },
+  {
+   "ref": "landmarks:park_szymborskiej_karmelicka",
+   "severity": "P1",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-L003",
+   "state": "unchanged_object",
+   "problem": "Panel podaje „ok. 1923 – 2012”, choć data urodzenia jest znana co do dnia; tekst poniżej ma poprawnie „(1923–2012)”.",
+   "resolution": "fałszywe „ok.” usunięte: ok. 1923"
+  },
+  {
+   "ref": "streets:generala_kiwerskiego",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-C2-003",
+   "state": "unchanged_object",
+   "problem": "Nagłówek „ulica Generała Kiwerskiego – Nazwa z 1995 r.” podaje rok wcześniejszej nazwy „Jana Wojciecha Kiwerskiego”. Dzisiejszą nazwę wprowadziła odrębna uchwała o zmianie nazwy z 1996 r., co mówi ten sam panel („w 1996 r. zmieniono jej nazwę na ulicę Generała Kiwerskiego”); wiersz ma dotyczyć nadania lub zmiany na dzisiejszą nazwę, a to nie jest korekta pisowni. W poprzednim cyklu był poprawny rok 1996. Patron w obu latach ten sam, stąd P2.",
+   "resolution": "sprawdzone ręcznie: ustalenie odrzucone przez recenzenta R33: 1995 to rok nadania nazwy, zmiana z 1996 r. dotyczy jej postaci; panel opisuje oba akty"
+  },
+  {
+   "ref": "streets:henryka_dabrowskiego",
+   "severity": "P2",
+   "aspect": "translations",
+   "batch": "S08-AUDIT-C2-004",
+   "state": "unchanged_object",
+   "problem": "Podpis ilustracji w polskim i niemieckim panelu jest po angielsku: „Ilustracja: Unidentified painter”, „Abbildung: Unidentified painter”. W innych panelach ten sam brak autora ma polskie i niemieckie brzmienie.",
+   "resolution": "sprawdzone ręcznie: podpis „autor nieznany” w języku panelu"
+  },
+  {
+   "ref": "streets:hugona_kollataja",
+   "severity": "P2",
+   "aspect": "translations",
+   "batch": "S08-AUDIT-C2-004",
+   "state": "unchanged_object",
+   "problem": "Podpis ilustracji w polskim i niemieckim panelu jest po angielsku: „Ilustracja: Unknown source”, „Abbildung: Unknown source”. W innych panelach stoi „autor nieznany” / „Urheber unbekannt”.",
+   "resolution": "sprawdzone ręcznie: podpis „autor nieznany” w języku panelu"
+  },
+  {
+   "ref": "streets:dietla",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-C2-005",
+   "state": "unchanged_object",
+   "problem": "Nagłówek „ulica Józefa Dietla / Nazwa z 1887 r.” przypisuje dzisiejszej nazwie rok nadania innej formy: na osi tego panelu przy 1887 stoi „Dietlowska”, a „Zmiana nazwy – Józefa Dietla” dopiero przy 1933. Według przyjętej reguły rok przy „Nazwa z” oznacza nadanie lub zmianę na dzisiejszą nazwę; przejście z „Dietlowska” na „Józefa Dietla” nie jest korektą pisowni.",
+   "resolution": "sprawdzone ręcznie: ustalenie odrzucone przez recenzenta R33; panel pokazuje na osi obie formy nazwy"
+  },
+  {
+   "ref": "streets:kazimierza_wielkiego",
+   "severity": "P2",
+   "aspect": "events",
+   "batch": "S08-AUDIT-C2-006",
+   "state": "unchanged_object",
+   "problem": "Nagłówek „Nazwa poświadczona w latach 1890–1910” (EN “Name attested between 1890 and 1910”, DE „Name 1890–1910 belegt“) i oś „1890–1910” podają ścisłe lata, których nie ma w źródle; to umowny zakres, a panel nie mówi, że jest umowny.",
+   "resolution": "sprawdzone ręcznie: ustalenie odrzucone przez recenzenta R33; źródło nie podaje dokładniejszej daty"
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-C2-008",
+   "state": "unchanged_object",
+   "problem": "Karta patrona nadal podaje „1844 – 1926” jako datę pewną, a opis w tym samym panelu mówi „zm. przed 2 grudnia 1926 r.”. Poprzednie ustalenie nie zostało usunięte w wydaniu (w staging/release-2026-12-24 patron nie ma death_circa).",
+   "resolution": "sprawdzone ręcznie: karta podaje „1844 – ok. 1926”"
+  },
+  {
+   "ref": "streets:profesora_adama_bochnaka",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-C2-011",
+   "state": "unchanged_object",
+   "problem": "Podpis ilustracji zawiera urwany tekst techniczny z Commons, z niedomkniętym nawiasem, w PL, EN i DE: „Ilustracja: Stanisław Kolowca (authorship: original URL (p. 2, archived URL ) · Public domain”.",
+   "resolution": "sprawdzone ręcznie: podpis „Stanisław Kolowca”"
+  },
+  {
+   "ref": "streets:stanislawa_tomkowicza",
+   "severity": "P2",
+   "aspect": "sources",
+   "batch": "S08-AUDIT-C2-013",
+   "state": "unchanged_object",
+   "problem": "Podpis ilustracji na karcie patrona ma zbłąkany znak: „Ilustracja: Awit Szubert ; · Public domain”.",
+   "resolution": "sprawdzone ręcznie: podpis „Awit Szubert”"
+  },
+  {
+   "ref": "streets:sndora_petfiego",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-C2-013",
+   "state": "unchanged_object",
+   "problem": "Karta patrona podaje „1823 – 1849” jako daty pewne, choć źródło zna datę śmierci tylko jako prawdopodobną, a tekst w tym samym panelu ma „1823 – prawdopodobnie 1849”. Obiekt ma flagę circa_life_dates, ale w danych wydania brak pola death_circa.",
+   "resolution": "sprawdzone ręcznie: karta podaje „1823 – ok. 1849”"
+  },
+  {
+   "ref": "streets:janusza_kurtyki",
+   "severity": "P2",
+   "aspect": "translations",
+   "batch": "S08-AUDIT-C3-002",
+   "state": "unchanged_object",
+   "problem": "Podpis ilustracji w wersji PL i DE zawiera nieprzetłumaczony angielski komunikat techniczny z Wikimedia Commons zamiast autora: „Ilustracja: No machine-readable author provided. Bulas assumed (based on copyright claims).”; także w EN to komunikat szablonu, a nie nazwa autora.",
+   "resolution": "sprawdzone ręcznie: podpis ilustracji podaje autora „Bulas”"
+  },
+  {
+   "ref": "streets:krolowej_jadwigi",
+   "severity": "P2",
+   "aspect": "patronage",
+   "batch": "S08-AUDIT-C5-002",
+   "state": "unchanged_object",
+   "problem": "Poprzednie ustalenie usunięto tylko na karcie („ok. 1374 – 1399”); opis nadal podaje „(1374–1399)” jako datę pewną i przeczy karcie, tak samo w EN i DE.",
+   "resolution": "sprawdzone ręcznie: opis podaje „ok. 1374–1399”, „c. 1374–1399”, „um 1374–1399”, zgodnie z kartą"
+  }
+ ],
+ "open": []
+}

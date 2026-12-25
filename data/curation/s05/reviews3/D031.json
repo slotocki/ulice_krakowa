@@ -2,92 +2,6 @@
  "batch": "D031",
  "items": [
   {
-   "ref": "streets:jozefa_kostrzewskiego",
-   "reason": "Akt podaje pełne imię i nazwisko, więc oba basis to document (z zachowaną flagą homonym_risk); dodano poświadczenie z uchwały z 1986 r., o której mówi tekst.",
-   "fixed": {
-    "ref": "streets:jozefa_kostrzewskiego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Józef Kostrzewski",
-       "birth": 1885,
-       "death": 1969,
-       "wiki": "W1",
-       "role": {
-        "pl": "polski archeolog i muzeolog, profesor Uniwersytetu Poznańskiego",
-        "en": "Polish archaeologist and museologist, professor at the University of Poznań",
-        "de": "polnischer Archäologe und Museologe, Professor an der Universität Poznań"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Józef Władysław Kostrzewski (ur. 25 lutego 1885 w Węglewie, zm. 19 października 1969 w Poznaniu) – polski archeolog, muzeolog, profesor Uniwersytetu Poznańskiego"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie"
-      },
-      {
-       "id": "B1",
-       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
-      }
-     ],
-     "text": {
-      "pl": "Nazwa odnosi się najprawdopodobniej do Józefa Kostrzewskiego (1885–1969), polskiego archeologa i muzeologa, profesora Uniwersytetu Poznańskiego; to samo imię i nazwisko nosiła też inna osoba. W 1996 r. skorygowano zapis o tej ulicy w uchwale z 26 listopada 1986 r. w sprawie nazw niektórych ulic.",
-      "en": "The name most probably refers to Józef Kostrzewski (1885–1969), a Polish archaeologist and museologist, professor at the University of Poznań; the same name was also borne by another person. In 1996 the entry on this street in the resolution of 26 November 1986 on the names of certain streets was corrected.",
-      "de": "Der Name bezieht sich höchstwahrscheinlich auf Józef Kostrzewski (1885–1969), einen polnischen Archäologen und Museologen, Professor an der Universität Poznań; denselben Namen trug auch eine weitere Person. 1996 wurde der Eintrag zu dieser Straße im Beschluss vom 26. November 1986 über die Namen einiger Straßen berichtigt."
-     }
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "name_attested",
-      "label": "Józefa Kostrzewskiego",
-      "precision": "day",
-      "start": "1986-11-26",
-      "end": null,
-      "original_label": "26 listopada 1986 r.",
-      "ev": {
-       "id": "B1",
-       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie /Dziennik Urzędowy Województwa Krakowskiego z dnia 30 grudnia 1986 r. Nr 17 poz. 124/, w części dotyczącej Dzielnicy Kraków-Podgórze punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego"
-      }
-     },
-     {
-      "type": "act_adopted",
-      "label": "Józefa Kostrzewskiego",
-      "precision": "day",
-      "start": "1996-05-08",
-      "end": null,
-      "original_label": "1996-05-08",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 5: W ramach porządkowania nazewnictwa ulic i numeracji budynków"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Akt podaje imię i nazwisko bez biogramu; W2 wymienia też lekarza Józefa Kostrzewskiego (1883–1959), stąd homonym_risk. Akt z 1996 r. zmienia tylko brzmienie punktu 10 uchwały z 1986 r.; tekstu z 1986 r. brak w dowodach, dlatego rok ten ujęto jako poświadczenie."
-   }
-  },
-  {
    "ref": "streets:jozefa_morozewicza",
    "reason": "Uchwała z 1994 r. poprawia tylko pisownię; dopisano poświadczenie nazwy w dzienniku urzędowym z 1977 r. w tekście i na osi czasu.",
    "fixed": {
@@ -420,6 +334,106 @@
      "district_unverified"
     ],
     "note": "Dzielnica wydrukowana w monografii (Nowa Wieś) nie jest w zestawieniu dzielnic; przyjęto zgodność z GIS V Krowodrza. Nazwa od zakładu (instytucji), nie od osoby (kind indirect, people puste)."
+   }
+  },
+  {
+   "ref": "streets:jozefa_kostrzewskiego",
+   "reason": "Dwa niezależne źródła (S1, S2) wskazują lekarza epidemiologa, a nie archeologa; przeciw jest tylko zdanie bez przypisu w Wikipedii (S3).",
+   "fixed": {
+    "ref": "streets:jozefa_kostrzewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Kostrzewski",
+       "birth": 1883,
+       "death": 1959,
+       "wiki": null,
+       "role": {
+        "pl": "polski lekarz, epidemiolog i mikrobiolog",
+        "en": "Polish physician, epidemiologist and microbiologist",
+        "de": "polnischer Arzt, Epidemiologe und Mikrobiologe"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Józef Kostrzewski (1883–1959) – polski lekarz epidemiolog, mikrobiolog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jego imieniem nazwano również ulicę na Opatkowicach w Krakowie. | Ustalenie ze strony: Wprost: krakowska ulica upamiętnia lekarza, nie archeologa."
+      },
+      {
+       "id": "B1",
+       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jego imieniem nazwano również ulicę na Opatkowicach w Krakowie. | Ustalenie ze strony: Wprost: krakowska ulica upamiętnia lekarza, nie archeologa."
+      },
+      {
+       "id": "S2",
+       "quote": "samo nazywał się też znakomity archeolog (ten pierwszy to epidemiolog) | Ustalenie ze strony: Relacja prasowa z obrad komisji Rady Miasta I kadencji: patronem jest epidemiolog, archeolog to tylko imiennik."
+      },
+      {
+       "id": "S3",
+       "quote": "ulice Józefa Kostrzewskiego znajdują się w | Ustalenie ze strony: ŹRÓDŁO SPRZECZNE: hasło o archeologu wymienia Kraków wśród miast z jego ulicą, bez przypisu."
+      },
+      {
+       "id": "B1",
+       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Kostrzewskiego (1883–1959), polskiego lekarza, epidemiologa i mikrobiologa. Wikipedia wymienia natomiast Kraków wśród miast z ulicą archeologa o tym samym imieniu i nazwisku (1885–1969), lecz nie podaje źródła. W 1996 r. skorygowano zapis o tej ulicy w uchwale z 26 listopada 1986 r. w sprawie nazw niektórych ulic.",
+      "en": "The name commemorates Józef Kostrzewski (1883–1959), a Polish physician, epidemiologist and microbiologist. Wikipedia, however, lists Kraków among the cities with a street named after the archaeologist of the same name (1885–1969), but gives no source. In 1996 the entry on this street in the resolution of 26 November 1986 on the names of certain streets was corrected.",
+      "de": "Der Name erinnert an Józef Kostrzewski (1883–1959), einen polnischen Arzt, Epidemiologen und Mikrobiologen. Die Wikipedia nennt Krakau hingegen unter den Städten mit einer Straße, die nach dem gleichnamigen Archäologen (1885–1969) benannt ist, gibt dafür aber keine Quelle an. 1996 wurde der Eintrag zu dieser Straße im Beschluss vom 26. November 1986 über die Namen einiger Straßen berichtigt."
+     }
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Józefa Kostrzewskiego",
+      "precision": "day",
+      "start": "1986-11-26",
+      "end": null,
+      "original_label": "26 listopada 1986 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie /Dziennik Urzędowy Województwa Krakowskiego z dnia 30 grudnia 1986 r. Nr 17 poz. 124/, w części dotyczącej Dzielnicy Kraków-Podgórze punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Józefa Kostrzewskiego",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 5: W ramach porządkowania nazewnictwa ulic i numeracji budynków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patronem jest lekarz (S1, S2), nie archeolog z W1. Dat lekarza dowodzi W2 (strona ujednoznaczniająca), dlatego wiki = null. Tekstu uchwały z 1986 r. brak, więc rok ten jest poświadczeniem."
    }
   }
  ]

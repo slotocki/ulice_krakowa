@@ -1,0 +1,887 @@
+{
+ "pack": "R38",
+ "items": [
+  {
+   "ref": "landmarks:wiadukt_29_listopada",
+   "decision": "fixed",
+   "reason": "S1–S5 potwierdzają istnienie wiaduktów kolejowych nad aleją i brak ich nazw własnych, więc opis objaśnia nazwę opisową.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto flagę object_unconfirmed, dodano objaśnienie nazwy alei i przebudowę."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "landmarks:wiadukt_29_listopada",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa opisowa: wiadukt kolejowy nad aleją 29 Listopada. Aleja otrzymała tę nazwę w 1930 r., w setną rocznicę wybuchu powstania listopadowego. Podczas rozbudowy alei, zakończonej w grudniu 2023 r., przebudowano dwa wiadukty kolejowe nad nią.",
+      "en": "A descriptive name: the railway viaduct over aleja 29 Listopada (29 November Avenue). The avenue received its name in 1930, on the centenary of the outbreak of the November Uprising. Two railway viaducts over the avenue were rebuilt during its redevelopment, which was completed in December 2023.",
+      "de": "Eine beschreibende Bezeichnung: das Eisenbahnviadukt über die aleja 29 Listopada (Allee des 29. November). Die Allee erhielt ihren Namen 1930 zum hundertsten Jahrestag des Ausbruchs des Novemberaufstands. Beim Ausbau der Allee, der im Dezember 2023 abgeschlossen wurde, wurden zwei Eisenbahnviadukte über der Allee umgebaut."
+     },
+     "ev": [
+      {
+       "id": "S5",
+       "quote": "Bezimienne wydają się też wiadukty kolejowe | Ustalenie ze strony: Krakowskie wiadukty kolejowe nie mają nazw własnych i określa się je nazwami ulic."
+      },
+      {
+       "id": "M1",
+       "quote": "W związku z obchodami setnej rocznicy wybuchu powstania listopadowego, zmieniono nazwę na obecną (DRK 1930). Zmiany dokonano 29 listopada 1930 r."
+      },
+      {
+       "id": "S4",
+       "quote": "Przebudowane zostały dwa wiadukty kolejowe, a także infrastruktura techniczna. | Ustalenie ze strony: Są dwa wiadukty kolejowe nad aleją; koniec inwestycji w grudniu 2023 r."
+      }
+     ]
+    },
+    "literal": {
+     "en": "29 November",
+     "de": "29. November"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa opisowa, nie urzędowa. M1 dotyczy alei i służy tylko do objaśnienia jej nazwy. Nad aleją są dwa wiadukty; tekst nie rozstrzyga, który z nich odpowiada rekordowi."
+   }
+  },
+  {
+   "ref": "landmarks:bulwar_lotnikow_wislanych",
+   "decision": "fixed",
+   "reason": "Opis dotyczy teraz nazwy z uchwały (S1). Nagłówka „named 2014” nie nadano: rok jest tylko w tytule S1, a nie w treści dowodów, i bramka go odrzuca.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Opis przepisano na Bulwar Lotników Alianckich; data nadania czeka na dowód."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": null,
+     "from_ref": "data/curation/evidence/bip/text/20363.txt",
+     "from_id": "uchwała CXII/1742/14",
+     "why": "§ 1 z datą 9 lipca 2014 r.: potrzebny jako dowód aktu, żeby dodać act_adopted 2014-07-09, rok w tekście i nagłówek named 2014."
+    }
+   ],
+   "fixed": {
+    "ref": "landmarks:bulwar_lotnikow_wislanych",
+    "category": "military",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "bulwarowi wiślanemu położonemu pomiędzy mostem kolejowym i mostem Kotlarskim w Dzielnicy XIII Podgórze | Ustalenie ze strony: Jedyny znaleziony krakowski bulwar lotników nosi nazwę Bulwar Lotników Alianckich i leży na prawym brzegu."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do lotników alianckich, czyli lotników państw sprzymierzonych w czasie II wojny światowej. Nadała ją Rada Miasta Krakowa bulwarowi wiślanemu między mostem kolejowym a mostem Kotlarskim. Na bulwarze odsłonięto obelisk upamiętniający lotników, którzy zginęli w katastrofie Liberatora w sierpniu 1944 r.",
+      "en": "The name refers to Allied airmen, that is, airmen of the Allied countries during the Second World War. The Kraków City Council gave it to the Vistula boulevard between the railway bridge and Most Kotlarski. An obelisk commemorating the airmen killed in the Liberator crash of August 1944 has been unveiled on the boulevard.",
+      "de": "Der Name bezieht sich auf die alliierten Flieger, also die Flieger der alliierten Staaten im Zweiten Weltkrieg. Der Krakauer Stadtrat gab ihn dem Weichselboulevard zwischen der Eisenbahnbrücke und dem Most Kotlarski. Auf dem Boulevard wurde ein Obelisk für die Flieger enthüllt, die im August 1944 beim Absturz einer Liberator ums Leben kamen."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "bulwarowi wiślanemu położonemu pomiędzy mostem kolejowym i mostem Kotlarskim w Dzielnicy XIII Podgórze | Ustalenie ze strony: Jedyny znaleziony krakowski bulwar lotników nosi nazwę Bulwar Lotników Alianckich i leży na prawym brzegu."
+      },
+      {
+       "id": "S2",
+       "quote": "Na bulwarze Lotników Alianckich nad Wisłą w Krakowie odsłonięty został | Ustalenie ze strony: Ten sam motyw upamiętnienia (załoga Liberatora, sierpień 1944)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Allied Airmen",
+     "de": "Alliierte Flieger"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Opis dotyczy Bulwaru Lotników Alianckich (uchwała CXII/1742/14 z 9 lipca 2014 r.). Data jest tylko w tytule S1, dlatego brak jej w tekście i zdarzeniach do czasu dopisania aktu do dowodów."
+   }
+  },
+  {
+   "ref": "streets:turzymy_marii",
+   "decision": "fixed",
+   "reason": "S1 i S2 potwierdzają, że to plac i że nazwa istniała w 1993 r.; patronki nie potwierdzono wprost, więc zostaje name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Opis mówi o placu; dodano poświadczenie z 1993 r. i nagłówek attested."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1993,
+    "reason": "S2: uchwała z grudnia 1993 r. wymienia plac pod tą nazwą; aktu nadania nie znaleziono."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:turzymy_marii",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Maria Turzyma",
+       "birth": 1860,
+       "death": 1922,
+       "wiki": "W1",
+       "role": {
+        "pl": "działaczka na rzecz praw kobiet, pisarka, publicystka",
+        "en": "women’s rights activist, writer, journalist",
+        "de": "Frauenrechtlerin, Schriftstellerin, Publizistin"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Maria Turzyma, właśc. Maria Wiśniewska z domu Głowacka (ur. ok. 1860 w Krakowie, zm. 23 sierpnia 1922 w Trzęsówce) – działaczka na rzecz praw kobiet, pisarka, publicystka."
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa placu odnosi się do Marii Turzymy (ok. 1860–1922), właściwie Marii Wiśniewskiej, działaczki na rzecz praw kobiet, pisarki i publicystki. Plac nosił tę nazwę już w 1993 r.; daty jej nadania nie ustalono.",
+      "en": "The name of the square refers to Maria Turzyma (c. 1860–1922), whose real name was Maria Wiśniewska, a women’s rights activist, writer and journalist. The square already bore this name in 1993; the date it was given has not been established.",
+      "de": "Der Name des Platzes bezieht sich auf Maria Turzyma (ca. 1860–1922), eigentlich Maria Wiśniewska, eine Frauenrechtlerin, Schriftstellerin und Publizistin. Der Platz trug diesen Namen bereits 1993; das Datum der Benennung ist nicht geklärt."
+     },
+     "ev": [
+      {
+       "id": "S2",
+       "quote": "nad pl. Marii Turzymy | Ustalenie ze strony: Akt miejski nazywa obiekt placem; nazwa istniała już przed grudniem 1993 r."
+      },
+      {
+       "id": "W1",
+       "quote": "Maria Turzyma, właśc. Maria Wiśniewska z domu Głowacka (ur. ok. 1860 w Krakowie, zm. 23 sierpnia 1922 w Trzęsówce) – działaczka na rzecz praw kobiet, pisarka, publicystka."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Marii Turzymy",
+      "precision": "year",
+      "start": 1993,
+      "end": null,
+      "original_label": "grudniem 1993 r.",
+      "ev": {
+       "id": "S2",
+       "quote": "nad pl. Marii Turzymy | Ustalenie ze strony: Akt miejski nazywa obiekt placem; nazwa istniała już przed grudniem 1993 r."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Obiekt jest placem (S1, S2). Żadne źródło nie mówi wprost, kogo upamiętnia; osoba odczytana z nazwy (rzadki pseudonim). Rok urodzenia przybliżony."
+   }
+  },
+  {
+   "ref": "streets:krakowiakow",
+   "decision": "kept",
+   "reason": "Objaśnienie słowa jest poprawne i niczego nie twierdzi o Krakowie. Położenia w Kryspinowie nie dopisano, bo teczka nie ma na to żadnego dowodu.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "needs_evidence",
+     "note": "Brak źródła S o Kryspinowie w teczce; jest tylko wniosek badacza."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [
+    {
+     "from_batch": null,
+     "from_ref": "data/curation/evidence/web/out/LOC-2.json",
+     "from_id": "streets:krakowiakow, źródło 1 (GUGiK UUG)",
+     "why": "Potrzebne, żeby napisać, że to końcówka ul. Krakowiaków w Kryspinowie, poza granicą Krakowa."
+    }
+   ],
+   "fixed": null
+  },
+  {
+   "ref": "streets:andrzeja_michalika",
+   "decision": "fixed",
+   "reason": "S1–S4 łączą prof. Michalika z wodami Swoszowic, a uchwałę z tematem uzdrowiskowym; to mocny kontekst, nie dowód wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano osobę z datami, name_only, „najprawdopodobniej” z uzasadnieniem; flaga homonym_risk zostaje."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:andrzeja_michalika",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Andrzej Michalik",
+       "birth": 1917,
+       "death": 1988,
+       "wiki": null,
+       "role": {
+        "pl": "profesor, badacz wód mineralnych Swoszowic",
+        "en": "professor, researcher of the mineral waters of Swoszowice",
+        "de": "Professor, Erforscher der Mineralwässer von Swoszowice"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "Studium powstało z inicjatywy Michalika: związek z wodami Swoszowic. Także daty (6 VIII 1917 – 27 VI 1988) i zawód."
+        },
+        {
+         "id": "S2",
+         "quote": "Michalik, Andrzej | Ustalenie ze strony: Jest współautorem (z J. Lachem) pracy o wodach mineralnych Swoszowic, gdzie leży ulica."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Andrzeja Michalika - położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do prof. Andrzeja Michalika (1917–1988), badacza wód mineralnych Swoszowic. Wskazują na to położenie ulicy w Swoszowicach oraz to, że ta sama uchwała nadała w tej dzielnicy nazwy związane z uzdrowiskiem: Uzdrowiskową, Czyrniańskiego i Korczyńskiego. Uchwałę przyjęto 18 września 1996 r.; ulica była dotąd bezimienna.",
+      "en": "The name most probably refers to Professor Andrzej Michalik (1917–1988), who studied the mineral waters of Swoszowice. This is suggested by the street’s location in Swoszowice and by the fact that the same resolution gave other names connected with the spa in this district: Uzdrowiskowa (Spa Street), Czyrniańskiego and Korczyńskiego. The resolution was adopted on 18 September 1996; the street had previously been unnamed.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Prof. Andrzej Michalik (1917–1988), der die Mineralwässer von Swoszowice erforschte. Dafür sprechen die Lage der Straße in Swoszowice und der Umstand, dass derselbe Beschluss in diesem Stadtbezirk weitere mit dem Kurort verbundene Namen vergab: Uzdrowiskowa (Kurortstraße), Czyrniańskiego und Korczyńskiego. Der Beschluss wurde am 18. September 1996 gefasst; die Straße war bis dahin namenlos."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw"
+      },
+      {
+       "id": "S3",
+       "quote": "Ta sama uchwała nazwała w Dzielnicy X ulice E. Czyrniańskiego, L. Korczyńskiego oraz Uzdrowiskową: wspólny temat uzdrowiskowy."
+      },
+      {
+       "id": "S2",
+       "quote": "Michalik, Andrzej | Ustalenie ze strony: Jest współautorem (z J. Lachem) pracy o wodach mineralnych Swoszowic, gdzie leży ulica."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Andrzeja Michalika",
+      "precision": "day",
+      "start": "1996-09-18",
+      "end": null,
+      "original_label": "Uchwała nr LVIII/581/96 z dnia 1996-09-18",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LVIII/581/96 z dnia 1996-09-18, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 12/ ul. Andrzeja Michalika - położonej w Dzielnicy X"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Żadne źródło nie mówi wprost o patronie. Duchowny z W2 (ur. 1955) żył w chwili nadania nazwy. Określenia „geolog” nie ma w treści dowodów, dlatego rola opisuje badania wód."
+   }
+  },
+  {
+   "ref": "streets:henryka_kulakowskiego",
+   "decision": "fixed",
+   "reason": "S1–S4 łączą dyrektora fabryki Solvay z dzielnicą, w której leży ulica; to mocny kontekst, nie dowód wprost.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Dodano osobę z datami, name_only, „najprawdopodobniej” z uzasadnieniem; flaga homonym_risk zostaje."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1998,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:henryka_kulakowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Henryk Kułakowski",
+       "birth": 1881,
+       "death": 1945,
+       "wiki": null,
+       "role": {
+        "pl": "inżynier górniczy, dyrektor fabryki Solvay w Krakowie",
+        "en": "mining engineer, director of the Solvay factory in Kraków",
+        "de": "Bergbauingenieur, Direktor der Solvay-Fabrik in Krakau"
+       },
+       "ev": [
+        {
+         "id": "S3",
+         "quote": "KUŁAKOWSKI Henryk (1881-1945) inżynier górniczy | Ustalenie ze strony: Daty życia: 5 VI 1881 Warszawa – 6 VI 1945 Czestiakow (ZSRR)."
+        },
+        {
+         "id": "S1",
+         "quote": "na wniosek ówczesnego dyrektora fabryki, Henryka Kułakowskiego | Ustalenie ze strony: Kułakowski był w 1925 r. dyrektorem fabryki Solvay, zakładu z tej samej dzielnicy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "9/ ul. Henryka Kułakowskiego /wg Pesel ul. Kułakowskiego/"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Henryka Kułakowskiego (1881–1945), inżyniera górniczego i dyrektora fabryki Solvay. Wskazuje na to położenie ulicy w tej samej dzielnicy co fabryka; patronem innej ulicy w tej dzielnicy jest Ernest Solvay. Nazwę nadano uchwałą Rady Miasta z 3 czerwca 1998 r. ulicy dotąd bezimiennej.",
+      "en": "The name most probably refers to Henryk Kułakowski (1881–1945), a mining engineer and director of the Solvay factory. This is suggested by the street’s location in the same district as the factory; another street in the district is named after Ernest Solvay. The name was given to a previously unnamed street by a City Council resolution of 3 June 1998.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Henryk Kułakowski (1881–1945), einen Bergbauingenieur und Direktor der Solvay-Fabrik. Dafür spricht die Lage der Straße im selben Stadtbezirk wie die Fabrik; eine andere Straße in diesem Bezirk ist nach Ernest Solvay benannt. Der Name wurde einer bis dahin namenlosen Straße durch Beschluss des Stadtrats vom 3. Juni 1998 verliehen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Henryka Kułakowskiego"
+      },
+      {
+       "id": "S1",
+       "quote": "na wniosek ówczesnego dyrektora fabryki, Henryka Kułakowskiego | Ustalenie ze strony: Kułakowski był w 1925 r. dyrektorem fabryki Solvay, zakładu z tej samej dzielnicy"
+      },
+      {
+       "id": "S4",
+       "quote": "W tej samej dzielnicy patronem ulicy jest Ernest Solvay: nazwy związane z zakładem."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Henryka Kułakowskiego",
+      "precision": "day",
+      "start": "1998-06-03",
+      "end": null,
+      "original_label": "z dnia 1998-06-03",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXIX/1058/98 z dnia 1998-06-03, § 1: Nadaje się ulicom dotąd bezimiennym następujące nazwy, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic oraz w odniesieniu do ulic nazywanych niniejszą uchwałą: 9/ ul. Henryka Kułakowskiego"
+      }
+     }
+    ],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Żadne źródło nie mówi wprost o patronie. Lekarz z W1 (1808–1890) nie ma znanego związku z okolicą."
+   }
+  },
+  {
+   "ref": "streets:mikolaja_gerlaha",
+   "decision": "kept",
+   "reason": "Opis podaje tylko imię i nazwisko z uchwały i rok 2000. S1 (młynarz Mikołaj Gerlach) nie wspomina o ulicy, więc go nie użyto.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 2000,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:aleksandra_fredry",
+   "decision": "kept",
+   "reason": "Badacz uznaje komediopisarza za najbardziej prawdopodobnego, więc „najprawdopodobniej” zostaje. S2 podaje adres szkoły w opisie wspomnieniowym, co nie dowodzi brzmienia nazwy w 1961 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono."
+    }
+   ],
+   "header": {
+    "kind": "none",
+    "reason": "Jedyny akt (2002) koryguje przebieg ulicy już noszącej tę nazwę; daty nadania dowody nie podają."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:brunona_schulza",
+   "decision": "kept",
+   "reason": "Badacz uznaje pisarza za najbardziej prawdopodobnego, a psychiatrę za homonim teoretyczny; S1 potwierdza tylko zmianę nazwy w 1991 r.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1991,
+    "reason": "Uchwałą z 1991 r. nazwę J. Strzelczyka zastąpiono nazwą Brunona Schulza."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:inzyniera_adama_bielanskiego",
+   "decision": "fixed",
+   "reason": "S1 mówi wprost, kogo upamiętnia ulica, ale ma typ wiki_street, więc name_only. Sprzeczność ze stroną miasta (S2) podano jednym zdaniem.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk i „najprawdopodobniej”; źródło nazwano zgodnie z prawdą: Encyklopedia Krakowa."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "B1: nazwę nadano uchwałą z 19 kwietnia 1995 r.; akt z 2003 r. dotyczy przebiegu."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:inzyniera_adama_bielanskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Adam Bielański",
+       "birth": 1881,
+       "death": 1964,
+       "wiki": "W1",
+       "role": {
+        "pl": "inżynier, wieloletni dyrektor Dróg Wodnych w Krakowie",
+        "en": "engineer, long-time director of the Kraków waterways authority (Drogi Wodne)",
+        "de": "Ingenieur, langjähriger Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne)"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Adam Bielański, właśc. Adam Kazimierz Firlej-Bielański h. Lewart (ur. 1881 w Łańcucie, zm. 1964 w Krakowie) – hydrochemik, wieloletni Dyrektor Dróg Wodnych w Krakowie."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      },
+      {
+       "id": "S1",
+       "quote": "Kraków uczcił jego pamięć nadając jego imieniem ulicę w VII dzielnicy Zwierzyniec"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Encyklopedii Krakowa ulica upamiętnia inżyniera Adama Bielańskiego (1881–1964), wieloletniego dyrektora Dróg Wodnych w Krakowie. Strona miasta podaje przy tej ulicy biogram jego syna, chemika Adama Bielańskiego (1912–2016). Nazwę nadano w 1995 r. przecznicy ul. Księcia Józefa; w 2003 r. ustalono przebieg ulicy.",
+      "en": "According to the Encyklopedia Krakowa, the street commemorates the engineer Adam Bielański (1881–1964), long-time director of the Kraków waterways authority (Drogi Wodne). The city’s website gives a biography of his son, the chemist Adam Bielański (1912–2016), for this street. The name was given in 1995 to a side street of ulica Księcia Józefa; the course of the street was defined in 2003.",
+      "de": "Laut der Encyklopedia Krakowa erinnert die Straße an den Ingenieur Adam Bielański (1881–1964), den langjährigen Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne). Die Website der Stadt führt zu dieser Straße eine Biografie seines Sohnes an, des Chemikers Adam Bielański (1912–2016). Der Name wurde 1995 einer Querstraße der ulica Księcia Józefa verliehen; 2003 wurde der Verlauf der Straße festgelegt."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      },
+      {
+       "id": "B2",
+       "quote": "Uchwała nr IX/76/03 z dnia 2003-03-26, § 1: 2. Ustala się ciąg komunikacyjny: 1/ ul. inż. Adama Bielańskiego"
+      },
+      {
+       "id": "S1",
+       "quote": "Kraków uczcił jego pamięć nadając jego imieniem ulicę w VII dzielnicy Zwierzyniec"
+      },
+      {
+       "id": "S2",
+       "quote": "Adam Bielański herbu Lewart (1912–2016) – polski chemik, profesor nauk chemicznych | Ustalenie ze strony: ŹRÓDŁO SPRZECZNE: strona miasta pod nazwą tej ulicy zamieszcza biogram syna, chemika."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Inżyniera Adama Bielańskiego",
+      "precision": "day",
+      "start": "1995-04-19",
+      "end": null,
+      "original_label": "z dnia 1995-04-19",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S1 to Encyklopedia Krakowa (w dowodach typ wiki_street), stąd name_only i podanie tego źródła zamiast Wikipedii. S2 jest sprzeczne; za inżynierem przemawia „inż.” w nazwie. „Hydrochemika” z W1 pominięto, bo badacz ustalił, że był hydrotechnikiem."
+   }
+  },
+  {
+   "ref": "streets:jaroslawa_iwaszkiewicza",
+   "decision": "kept",
+   "reason": "Badacz uznaje pisarza za najbardziej prawdopodobnego, ale nie ma na to zdania wprost, więc „najprawdopodobniej” zostaje.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "rejected",
+     "note": "Niczego nie znaleziono."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1996,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": null
+  },
+  {
+   "ref": "streets:jozefa_kostrzewskiego",
+   "decision": "fixed",
+   "reason": "Dwa niezależne źródła (S1, S2) wskazują lekarza epidemiologa, a nie archeologa; przeciw jest tylko zdanie bez przypisu w Wikipedii (S3).",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zmieniono patrona, daty, rolę i wiki; usunięto homonym_risk; sprzeczność podano jednym zdaniem."
+    }
+   ],
+   "header": {
+    "kind": "attested",
+    "year": 1986,
+    "reason": "Akt z 1996 r. zmienia brzmienie punktu 10 uchwały z 26 listopada 1986 r. w sprawie nazw ulic, dotyczącego tej ulicy; dowody nie mówią wprost, że wtedy nadano nazwę."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:jozefa_kostrzewskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Józef Kostrzewski",
+       "birth": 1883,
+       "death": 1959,
+       "wiki": null,
+       "role": {
+        "pl": "polski lekarz, epidemiolog i mikrobiolog",
+        "en": "Polish physician, epidemiologist and microbiologist",
+        "de": "polnischer Arzt, Epidemiologe und Mikrobiologe"
+       },
+       "ev": [
+        {
+         "id": "W2",
+         "quote": "Józef Kostrzewski (1883–1959) – polski lekarz epidemiolog, mikrobiolog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jego imieniem nazwano również ulicę na Opatkowicach w Krakowie. | Ustalenie ze strony: Wprost: krakowska ulica upamiętnia lekarza, nie archeologa."
+      },
+      {
+       "id": "B1",
+       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jego imieniem nazwano również ulicę na Opatkowicach w Krakowie. | Ustalenie ze strony: Wprost: krakowska ulica upamiętnia lekarza, nie archeologa."
+      },
+      {
+       "id": "S2",
+       "quote": "samo nazywał się też znakomity archeolog (ten pierwszy to epidemiolog) | Ustalenie ze strony: Relacja prasowa z obrad komisji Rady Miasta I kadencji: patronem jest epidemiolog, archeolog to tylko imiennik."
+      },
+      {
+       "id": "S3",
+       "quote": "ulice Józefa Kostrzewskiego znajdują się w | Ustalenie ze strony: ŹRÓDŁO SPRZECZNE: hasło o archeologu wymienia Kraków wśród miast z jego ulicą, bez przypisu."
+      },
+      {
+       "id": "B1",
+       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego - ulicy położonej w Dzielnicy X"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa upamiętnia Józefa Kostrzewskiego (1883–1959), polskiego lekarza, epidemiologa i mikrobiologa. Wikipedia wymienia natomiast Kraków wśród miast z ulicą archeologa o tym samym imieniu i nazwisku (1885–1969), lecz nie podaje źródła. W 1996 r. skorygowano zapis o tej ulicy w uchwale z 26 listopada 1986 r. w sprawie nazw niektórych ulic.",
+      "en": "The name commemorates Józef Kostrzewski (1883–1959), a Polish physician, epidemiologist and microbiologist. Wikipedia, however, lists Kraków among the cities with a street named after the archaeologist of the same name (1885–1969), but gives no source. In 1996 the entry on this street in the resolution of 26 November 1986 on the names of certain streets was corrected.",
+      "de": "Der Name erinnert an Józef Kostrzewski (1883–1959), einen polnischen Arzt, Epidemiologen und Mikrobiologen. Die Wikipedia nennt Krakau hingegen unter den Städten mit einer Straße, die nach dem gleichnamigen Archäologen (1885–1969) benannt ist, gibt dafür aber keine Quelle an. 1996 wurde der Eintrag zu dieser Straße im Beschluss vom 26. November 1986 über die Namen einiger Straßen berichtigt."
+     }
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_attested",
+      "label": "Józefa Kostrzewskiego",
+      "precision": "day",
+      "start": "1986-11-26",
+      "end": null,
+      "original_label": "26 listopada 1986 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "w par. 1 uchwały Nr 128 Rady Narodowej Miasta Krakowa z dnia 26 listopada 1986 r. w sprawie nazw niektórych ulic i parku w Krakowie /Dziennik Urzędowy Województwa Krakowskiego z dnia 30 grudnia 1986 r. Nr 17 poz. 124/, w części dotyczącej Dzielnicy Kraków-Podgórze punkt 10 otrzymuje brzmienie: \"10/ Józefa Kostrzewskiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Józefa Kostrzewskiego",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "1996-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 5: W ramach porządkowania nazewnictwa ulic i numeracji budynków"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patronem jest lekarz (S1, S2), nie archeolog z W1. Dat lekarza dowodzi W2 (strona ujednoznaczniająca), dlatego wiki = null. Tekstu uchwały z 1986 r. brak, więc rok ten jest poświadczeniem."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+   "decision": "fixed",
+   "reason": "S1 to zestawienie duchownych będących patronami ulic Krakowa i podaje tego księdza z datami 1894–1953.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Basis document, pełniejsza rola, usunięto homonym_risk i „najprawdopodobniej”."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1997,
+    "reason": "B1: nazwę nadano uchwałą z 16 lipca 1997 r. ulicy dotąd bezimiennej."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunt Kaczyński",
+       "birth": 1894,
+       "death": 1953,
+       "wiki": null,
+       "role": {
+        "pl": "ksiądz, szambelan papieski, działacz społeczny",
+        "en": "Catholic priest, papal chamberlain, social activist",
+        "de": "katholischer Priester, päpstlicher Kammerherr, sozial engagierter Geistlicher"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      },
+      {
+       "id": "S1",
+       "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny | Ustalenie ze strony: Tabela duchownych będących patronami ulic Krakowa: wiersz podaje daty i zakres działania tego księdza."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Zygmunta Kaczyńskiego (1894–1953), szambelana papieskiego i działacza społecznego. Nadano ją uchwałą Rady Miasta z 16 lipca 1997 r. ulicy dotąd bezimiennej, położonej w Dzielnicy XVII jako przecznica ul. Folwarcznej.",
+      "en": "The name commemorates Fr. Zygmunt Kaczyński (1894–1953), a papal chamberlain and social activist. It was given by a resolution of the City Council of 16 July 1997 to a previously unnamed street in District XVII, a side street off ulica Folwarczna.",
+      "de": "Der Name erinnert an den Priester Zygmunt Kaczyński (1894–1953), einen päpstlichen Kammerherrn und sozial engagierten Geistlichen. Er wurde durch Beschluss des Stadtrats vom 16. Juli 1997 einer bis dahin namenlosen Straße im XVII. Stadtbezirk gegeben, einer Querstraße der ulica Folwarczna."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      },
+      {
+       "id": "S1",
+       "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny | Ustalenie ze strony: Tabela duchownych będących patronami ulic Krakowa: wiersz podaje daty i zakres działania tego księdza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Zygmunta Kaczyńskiego",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII, przecznicy z ul. Folwarcznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S1 (artykuł naukowy) wymienia księdza z datami wśród patronów ulic Krakowa. Drugi Zygmunt Kaczyński z W1 był harcmistrzem."
+   }
+  },
+  {
+   "ref": "streets:michala_korpala",
+   "decision": "fixed",
+   "reason": "S1 mówi wprost, że ulicę nazwano imieniem rzeźbiarza Michała Stefana Korpala, ale ma typ wiki_street, więc name_only.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Usunięto homonym_risk i „najpewniej”; źródło nazwano zgodnie z prawdą: Encyklopedia Krakowa."
+    }
+   ],
+   "header": {
+    "kind": "named",
+    "year": 1995,
+    "reason": "Jedyne zdarzenie w dowodach: nadanie nazwy (reguła)."
+   },
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:michala_korpala",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Michał Korpal",
+       "birth": 1854,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzeźbiarz",
+        "en": "sculptor",
+        "de": "Bildhauer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Michał Stefan Korpal (ur. 14 marca 1854 w Krakowie, zm. 31 marca 1915 w Pelhřimovie) – rzeźbiarz."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala"
+      },
+      {
+       "id": "S1",
+       "quote": "jego imieniem nazwano ulicę w VIII dzielnicy Dębniki, będącą przecznicą ul. Komuny Paryskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Według Encyklopedii Krakowa ulica upamiętnia Michała Korpala (1854–1915), rzeźbiarza urodzonego w Krakowie. Uchwałą Rady Miasta z 24 maja 1995 r. nadano tę nazwę dotąd bezimiennej przecznicy ul. Komuny Paryskiej.",
+      "en": "According to the Encyklopedia Krakowa, the street commemorates Michał Korpal (1854–1915), a sculptor born in Kraków. By a City Council resolution of 24 May 1995 the name was given to a previously unnamed side street of ulica Komuny Paryskiej.",
+      "de": "Laut der Encyklopedia Krakowa erinnert die Straße an Michał Korpal (1854–1915), einen in Krakau geborenen Bildhauer. Mit Beschluss des Stadtrats vom 24. Mai 1995 erhielt eine bis dahin namenlose Querstraße der ulica Komuny Paryskiej diesen Namen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala - położonej w Dzielnicy VIII, przecznicy z ul. Komuny Paryskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Michał Stefan Korpal (ur. 14 marca 1854 w Krakowie, zm. 31 marca 1915 w Pelhřimovie) – rzeźbiarz."
+      },
+      {
+       "id": "S1",
+       "quote": "jego imieniem nazwano ulicę w VIII dzielnicy Dębniki, będącą przecznicą ul. Komuny Paryskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Michała Korpala",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S1 to Encyklopedia Krakowa (w dowodach typ wiki_street), stąd name_only i podanie tego źródła zamiast Wikipedii. Ojciec, Michał Adam, też był rzeźbiarzem, ale S1 wiąże ulicę z synem."
+   }
+  }
+ ]
+}

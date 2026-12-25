@@ -2,36 +2,6 @@
  "batch": "N021",
  "items": [
   {
-   "ref": "streets:klasztorna",
-   "reason": "Nazwa pochodzi od przymiotnika i nie wskazuje żadnego patrona, nawet pośredniego; kind zmieniono na none.",
-   "fixed": {
-    "ref": "streets:klasztorna",
-    "category": "religious",
-    "patronage": {
-     "kind": "none",
-     "basis": "name_only",
-     "people": [],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa utworzona od przymiotnika „klasztorna” (związana z klasztorem).",
-      "en": "The name derives from the adjective “klasztorna” (related to a monastery).",
-      "de": "Der Name leitet sich vom Adjektiv „klasztorna“ ab (zum Kloster gehörig)."
-     },
-     "ev": []
-    },
-    "literal": {
-     "en": "Monastic",
-     "de": "Klösterlich"
-    },
-    "events": [],
-    "flags": [],
-    "note": "Nazwa od przymiotnika „klasztorna”, bez osoby. Wzmianki o opactwie i o 1222 r. z W2 dotyczą miejsca, nie nazewnictwa ulicy; pominięte."
-   }
-  },
-  {
    "ref": "streets:kleparski",
    "reason": "Dopisane hasło M1 dotyczy tego placu: przepisano opis (Kleparz, dawne nazwy, podział rynku, 1880) i dodano zdarzenia.",
    "fixed": {
@@ -173,6 +143,41 @@
      "homonym_risk"
     ],
     "note": "Strona ujednoznaczniająca W1: obok utworu Mickiewicza jest też historyczny wielki mistrz zakonu krzyżackiego o podobnym imieniu i nazwisku; biogram pominięty."
+   }
+  },
+  {
+   "ref": "streets:klasztorna",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:klasztorna",
+    "category": "religious",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „klasztorna” (związana z klasztorem).",
+      "en": "The name derives from the adjective “klasztorna” (related to a monastery).",
+      "de": "Der Name leitet sich vom Adjektiv „klasztorna“ ab (zum Kloster gehörig)."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "była drogą prowadzącą od szlaku na Ruś (obecna aleja Jana Pawła II) do klasztoru cystersów"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Monastic",
+     "de": "Klösterlich"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Nazwa od przymiotnika „klasztorna”, bez osoby. Wzmianki o opactwie i o 1222 r. z W2 dotyczą miejsca, nie nazewnictwa ulicy; pominięte."
    }
   }
  ]

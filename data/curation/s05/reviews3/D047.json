@@ -580,6 +580,86 @@
     "flags": [],
     "note": "M1 ma „J. Daszyńskiego Bocznej” (druk lub OCR); inicjał pominięto, bo odsyłacz monografii (X1 obiektu ignacego_daszynskiego) wskazuje Ignacego. Po dopisaniu dowodu podać „I. Daszyńskiego Boczna”."
    }
+  },
+  {
+   "ref": "streets:michala_korpala",
+   "reason": "Uchwała podaje pełne imię i nazwisko, a źródło z internetu wskazuje, o którą osobę chodzi; tekst podaje, kto to twierdzi.",
+   "fixed": {
+    "ref": "streets:michala_korpala",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Michał Korpal",
+       "birth": 1854,
+       "death": 1915,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzeźbiarz",
+        "en": "sculptor",
+        "de": "Bildhauer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Michał Stefan Korpal (ur. 14 marca 1854 w Krakowie, zm. 31 marca 1915 w Pelhřimovie) – rzeźbiarz."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala"
+      },
+      {
+       "id": "S1",
+       "quote": "jego imieniem nazwano ulicę w VIII dzielnicy Dębniki, będącą przecznicą ul. Komuny Paryskiej"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Według Encyklopedii Krakowa ulica upamiętnia Michała Korpala (1854–1915), rzeźbiarza urodzonego w Krakowie. Uchwałą Rady Miasta z 24 maja 1995 r. nadano tę nazwę dotąd bezimiennej przecznicy ul. Komuny Paryskiej.",
+      "en": "According to the Encyklopedia Krakowa, the street commemorates Michał Korpal (1854–1915), a sculptor born in Kraków. By a City Council resolution of 24 May 1995 the name was given to a previously unnamed side street of ulica Komuny Paryskiej.",
+      "de": "Laut der Encyklopedia Krakowa erinnert die Straße an Michał Korpal (1854–1915), einen in Krakau geborenen Bildhauer. Mit Beschluss des Stadtrats vom 24. Mai 1995 erhielt eine bis dahin namenlose Querstraße der ulica Komuny Paryskiej diesen Namen."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala - położonej w Dzielnicy VIII, przecznicy z ul. Komuny Paryskiej"
+      },
+      {
+       "id": "W1",
+       "quote": "Michał Stefan Korpal (ur. 14 marca 1854 w Krakowie, zm. 31 marca 1915 w Pelhřimovie) – rzeźbiarz."
+      },
+      {
+       "id": "S1",
+       "quote": "jego imieniem nazwano ulicę w VIII dzielnicy Dębniki, będącą przecznicą ul. Komuny Paryskiej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Michała Korpala",
+      "precision": "day",
+      "start": "1995-05-24",
+      "end": null,
+      "original_label": "z dnia 1995-05-24",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXI/213/95 z dnia 1995-05-24, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 7/ ul. Michała Korpala"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S1 to Encyklopedia Krakowa (w dowodach typ wiki_street), stąd name_only i podanie tego źródła zamiast Wikipedii. Ojciec, Michał Adam, też był rzeźbiarzem, ale S1 wiąże ulicę z synem."
+   }
   }
  ]
 }

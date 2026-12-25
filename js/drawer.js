@@ -43,7 +43,7 @@
     if (n?.kind === 'period') return t('year_period', n.start, n.end);
     if (n?.kind === 'circa') return t('year_circa', n.year);
     if (n?.kind === 'attested') return n.end && n.end !== n.year ? t('year_attested_range', n.year, n.end) : t('year_attested', n.year);
-    if (n?.kind === 'restored') return t('year_restored', n.year);
+    if (n?.kind === 'restored') return n.end && n.end !== n.year ? t('year_restored_range', n.year, n.end) : t('year_restored', n.year);
     if (props.chronology && props.year) return t('year_named', props.year);
     if (props.chronology?.earliest_attestation_year) return t('year_attested', props.chronology.earliest_attestation_year);
     return t('naming_date_unknown');
@@ -80,7 +80,7 @@
     if (props.reviewed !== true) {
       out.push(node('p', 'text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2', t('unreviewed_material')));
     }
-    for (const flag of ['position_unverified', 'border_fragment'].filter(f => list(props.flags).includes(f))) {
+    for (const flag of ['name_abolished', 'position_unverified', 'border_fragment', 'short_fragment'].filter(f => list(props.flags).includes(f))) {
       out.push(node('p', 'position-note text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 mb-2', t(flag)));
     }
     if (KNOWLEDGE.includes(props.knowledge)) {

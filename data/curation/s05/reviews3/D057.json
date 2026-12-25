@@ -2,105 +2,6 @@
  "batch": "D057",
  "items": [
   {
-   "ref": "streets:podbrzezie",
-   "reason": "Najstarszym źródłem przy nazwie ulicy jest w M1 „W 1880”, nie DRK 1881; poprawiono zdarzenie, cytat i tekst w trzech językach.",
-   "fixed": {
-    "ref": "streets:podbrzezie",
-    "category": "local_place",
-    "patronage": {
-     "kind": "none",
-     "basis": "document",
-     "people": [],
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa upamiętnia dawne przedmieście Kazimierza położone na brzegu Starej Wisły, pierwotnie zwane Pobrzeże lub Podbrzeże (od wyrazu oznaczającego teren przy brzegu). Z czasem nazwa uległa zniekształceniu i mylnie kojarzono ją z zagajnikiem brzozowym. W pierwszej połowie XIX w. nosiła ją obecna ul. Miodowa. Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w.; pod tą nazwą notuje ją już źródło z 1880 r.",
-      "en": "The name commemorates a former suburb of Kazimierz on the bank of the Old Vistula, originally called Pobrzeże or Podbrzeże (from a word for land along a riverbank). Over time the name became distorted and was wrongly associated with a birch grove. In the first half of the 19th century it was borne by what is now Miodowa Street. The street in its present form was created and named in the 1880s; a source from 1880 already records it under this name.",
-      "de": "Der Name erinnert an eine ehemalige Vorstadt von Kazimierz am Ufer der Alten Weichsel, die ursprünglich Pobrzeże oder Podbrzeże hieß (von einem Wort für Uferland). Im Laufe der Zeit wurde der Name entstellt und fälschlich mit einem Birkenhain in Verbindung gebracht. In der ersten Hälfte des 19. Jahrhunderts trug ihn die heutige ulica Miodowa. Die Straße entstand in ihrer heutigen Form in den 1880er-Jahren und erhielt damals auch ihren Namen; unter diesem Namen ist sie bereits in einer Quelle von 1880 verzeichnet."
-     },
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "Jego pierwotna nazwa brzmiała: Pobrzeże, Podbrzeże"
-      },
-      {
-       "id": "M1",
-       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
-      },
-      {
-       "id": "M1",
-       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
-      },
-      {
-       "id": "M1",
-       "quote": "Znajduje się na terenie dawnego przedmieścia kazimierskiego, położonego na brzegu Starej Wisły"
-      },
-      {
-       "id": "M1",
-       "quote": "zacierała się wyrazistość nazwy, ustępując miejsca wtórnemu (fałszywemu) skojarzeniu z szatą roślinną (rzekomym zagajnikiem brzozowym)"
-      },
-      {
-       "id": "M1",
-       "quote": "w pierwszej połowie XIX w. nazwę tę nosiła obecna ul. Miodowa"
-      }
-     ]
-    },
-    "literal": {
-     "en": "Riverbank area",
-     "de": "Uferbereich"
-    },
-    "events": [
-     {
-      "type": "object_created",
-      "label": "Podbrzezie",
-      "precision": "range",
-      "start": 1880,
-      "end": 1889,
-      "original_label": "w latach osiemdziesiątych XIX w.",
-      "ev": {
-       "id": "M1",
-       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w."
-      }
-     },
-     {
-      "type": "name_assigned",
-      "label": "Podbrzezie",
-      "precision": "range",
-      "start": 1880,
-      "end": 1889,
-      "original_label": "otrzymała nazwę w latach osiemdziesiątych XIX w.",
-      "ev": {
-       "id": "M1",
-       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w."
-      }
-     },
-     {
-      "type": "name_attested",
-      "label": "Podbrzezie",
-      "precision": "year",
-      "start": 1880,
-      "end": null,
-      "original_label": "W 1880",
-      "ev": {
-       "id": "M1",
-       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
-      }
-     }
-    ],
-    "flags": [
-     "source_conflict"
-    ],
-    "note": "Wikipedia podaje wytyczenie ok. 1869 r.; przyjęto datę z monografii (lata 80. XIX w.)."
-   }
-  },
-  {
    "ref": "streets:podchorazych",
    "reason": "M1 przy dacie nadania podaje określenie „Droga przed CK Szkołą Kadecką”; dopisano je w trzech językach.",
    "fixed": {
@@ -399,6 +300,105 @@
     ],
     "flags": [],
     "note": ""
+   }
+  },
+  {
+   "ref": "streets:podbrzezie",
+   "reason": "Nazwa była zapisana już w 1880 r., więc nadania w latach osiemdziesiątych nie można rozciągać do 1889 r.; oś i nagłówek podają ok. 1880.",
+   "fixed": {
+    "ref": "streets:podbrzezie",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia dawne przedmieście Kazimierza położone na brzegu Starej Wisły, pierwotnie zwane Pobrzeże lub Podbrzeże (od wyrazu oznaczającego teren przy brzegu). Z czasem nazwa uległa zniekształceniu i mylnie kojarzono ją z zagajnikiem brzozowym. W pierwszej połowie XIX w. nosiła ją obecna ul. Miodowa. Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w.; pod tą nazwą notuje ją już źródło z 1880 r.",
+      "en": "The name commemorates a former suburb of Kazimierz on the bank of the Old Vistula, originally called Pobrzeże or Podbrzeże (from a word for land along a riverbank). Over time the name became distorted and was wrongly associated with a birch grove. In the first half of the 19th century it was borne by what is now Miodowa Street. The street in its present form was created and named in the 1880s; a source from 1880 already records it under this name.",
+      "de": "Der Name erinnert an eine ehemalige Vorstadt von Kazimierz am Ufer der Alten Weichsel, die ursprünglich Pobrzeże oder Podbrzeże hieß (von einem Wort für Uferland). Im Laufe der Zeit wurde der Name entstellt und fälschlich mit einem Birkenhain in Verbindung gebracht. In der ersten Hälfte des 19. Jahrhunderts trug ihn die heutige ulica Miodowa. Die Straße entstand in ihrer heutigen Form in den 1880er-Jahren und erhielt damals auch ihren Namen; unter diesem Namen ist sie bereits in einer Quelle von 1880 verzeichnet."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jego pierwotna nazwa brzmiała: Pobrzeże, Podbrzeże"
+      },
+      {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      },
+      {
+       "id": "M1",
+       "quote": "nazwa jest więc upamiętnieniem dawnej, zniekształconej nieco nazwy przedmieścia"
+      },
+      {
+       "id": "M1",
+       "quote": "Znajduje się na terenie dawnego przedmieścia kazimierskiego, położonego na brzegu Starej Wisły"
+      },
+      {
+       "id": "M1",
+       "quote": "zacierała się wyrazistość nazwy, ustępując miejsca wtórnemu (fałszywemu) skojarzeniu z szatą roślinną (rzekomym zagajnikiem brzozowym)"
+      },
+      {
+       "id": "M1",
+       "quote": "w pierwszej połowie XIX w. nazwę tę nosiła obecna ul. Miodowa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Riverbank area",
+     "de": "Uferbereich"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Podbrzezie",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "w latach osiemdziesiątych XIX w. (W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Podbrzezie",
+      "precision": "circa",
+      "start": 1880,
+      "end": null,
+      "original_label": "w latach osiemdziesiątych XIX w. (W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     },
+     {
+      "type": "name_attested",
+      "label": "Podbrzezie",
+      "precision": "year",
+      "start": 1880,
+      "end": null,
+      "original_label": "W 1880",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica w obecnym kształcie powstała i otrzymała nazwę w latach osiemdziesiątych XIX w. (W 1880, DRK 1881, P 1885)"
+      }
+     }
+    ],
+    "flags": [
+     "source_conflict"
+    ],
+    "note": "Wikipedia podaje wytyczenie ok. 1869 r.; przyjęto datę z monografii (lata 80. XIX w.). Lata osiemdziesiąte i zapis z 1880 r. dają razem ok. 1880."
    }
   }
  ]

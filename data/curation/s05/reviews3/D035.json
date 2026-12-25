@@ -75,38 +75,6 @@
    }
   },
   {
-   "ref": "streets:klonowa",
-   "reason": "Audytor ma rację: niemieckie „Klon“ bez cudzysłowu znaczy co innego; polskie wyrazy zapisano małą literą i w cudzysłowie we wszystkich wersjach.",
-   "fixed": {
-    "ref": "streets:klonowa",
-    "category": "nature",
-    "patronage": {
-     "kind": "none",
-     "basis": "name_only",
-     "people": [],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa utworzona od przymiotnika „klonowy”, pochodzącego od rzeczownika „klon” (nazwa drzewa).",
-      "en": "The name is formed from the adjective “klonowy”, derived from the noun “klon” (maple), the name of a tree.",
-      "de": "Der Name ist vom Adjektiv „klonowy“ abgeleitet, das zum Substantiv „klon“ (Ahorn), dem Namen eines Baumes, gebildet ist."
-     },
-     "ev": []
-    },
-    "literal": {
-     "en": "Maple",
-     "de": "Ahorn"
-    },
-    "events": [],
-    "flags": [
-     "monograph_other_object"
-    ],
-    "note": "Hasło monografii o tej nazwie podaje dzielnicę Dębniki (VIII); GIS: VII Zwierzyniec. Niezgodne, hasła nie użyto."
-   }
-  },
-  {
    "ref": "streets:kijowska",
    "reason": "Rok 1955 nie występuje w dowodach; „pod koniec lat pięćdziesiątych” zapisuje się jako całą dekadę.",
    "fixed": {
@@ -343,6 +311,57 @@
     ],
     "flags": [],
     "note": ""
+   }
+  },
+  {
+   "ref": "streets:klonowa",
+   "reason": "B1 zniósł nazwę 25 maja 2011 r., nie podając powodu; hasło monografii nadal dotyczy innej ulicy, w Dębnikach.",
+   "fixed": {
+    "ref": "streets:klonowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „klonowy”, pochodzącego od rzeczownika „klon” (nazwa drzewa). Rada Miasta zniosła tę nazwę, noszoną przez przecznicę ul. Jodłowej, uchwałą z 25 maja 2011 r.",
+      "en": "The name is formed from the adjective “klonowy”, derived from the noun “klon” (maple), the name of a tree. The City Council abolished this name, borne by a side street of ulica Jodłowa, by a resolution of 25 May 2011.",
+      "de": "Der Name ist vom Adjektiv „klonowy“ abgeleitet, das zum Substantiv „klon“ (Ahorn), dem Namen eines Baumes, gebildet ist. Der Stadtrat hob diesen Namen, den eine Seitenstraße der ulica Jodłowa trug, mit Beschluss vom 25. Mai 2011 auf."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/169/11 z dnia 2011-05-25, § 1: Znosi się nazwę ul. Klonowa /wg PESEL ulica Klonowa/ położonej w Dzielnicy VII Zwierzyniec przecznicy z ulicy Jodłowej."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Maple",
+     "de": "Ahorn"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Klonowa",
+      "precision": "day",
+      "start": "2011-05-25",
+      "end": null,
+      "original_label": "z dnia 2011-05-25",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XVI/169/11 z dnia 2011-05-25, § 1: Znosi się nazwę ul. Klonowa /wg PESEL ulica Klonowa/ położonej w Dzielnicy VII Zwierzyniec przecznicy z ulicy Jodłowej."
+      }
+     }
+    ],
+    "flags": [
+     "monograph_other_object",
+     "name_abolished"
+    ],
+    "note": "Hasło monografii o tej nazwie podaje dzielnicę Dębniki (VIII); GIS: VII Zwierzyniec. Niezgodne, hasła nie użyto. B1 (Dzielnica VII, przecznica Jodłowej) dotyczy tego obiektu."
    }
   }
  ]

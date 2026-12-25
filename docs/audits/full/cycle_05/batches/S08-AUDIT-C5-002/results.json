@@ -1,0 +1,639 @@
+{
+ "batch": "S08-AUDIT-C5-002",
+ "objects": [
+  {
+   "ref": "streets:jozefa_kostrzewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano lekarza 1883–1959 (S1, S2, W2) z archeologiem z W1 i S3: panel wskazuje lekarza, ujawnia sprzeczność Wikipedii, a rok 1986 z B1 podaje jako poświadczenie."
+  },
+  {
+   "ref": "streets:karola_i_jerzego_drozdowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty i role Karola (1855–1923) i Jerzego (1894–1970) zgodne z miejską stroną S1/S2 i W1; nadanie 9.10.2002 przecznicy ul. Komuny Paryskiej zgodne z B1."
+  },
+  {
+   "ref": "streets:klasztorna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Panel ogranicza się do przymiotnika „klasztorna”; rok 1222 z W2 dotyczy istnienia drogi, nie nazwy, więc brak daty nadania jest właściwy."
+  },
+  {
+   "ref": "streets:klonowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 (zniesienie nazwy przecznicy Jodłowej, 25.05.2011) zgodne z tekstem i ostrzeżeniem; hasło M1 o ulicy w miejscu hotelu Forum słusznie pominięte."
+  },
+  {
+   "ref": "streets:kocmyrzowskie_ksiedza_jozefa_gorzelanego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Skrzyżowanie Bieńczyckiej, Kocmyrzowskiej i al. Andersa oraz zmiana brzmienia z 1.03.2006 zgodne z B1; daty 1916–2005 i rola budowniczego zgodne z W1."
+  },
+  {
+   "ref": "streets:kotlarska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Stulecie fabryki Zieleniewskiego, wytyczenie 1880–1890, otwarcie na początku lat trzydziestych i nazwa z 1937 r. zgodne z M1; fabrykanta nie zrobiono patronem."
+  },
+  {
+   "ref": "streets:kowalska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „kowal” (kucie metalu) zgodne z W1 o kowalstwie; brak dokumentu o ulicy pokazano uczciwie."
+  },
+  {
+   "ref": "streets:krakowiakow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Etnonim zgodny z W1, przynależność do Kryspinowa z S1; odcinek 47 m przy granicy miasta oznaczono, daty nadania nie zmyślono."
+  },
+  {
+   "ref": "streets:krakusa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Legendarny Krak i kopiec na Krzemionkach, forma zlatynizowana, zapis z 1880 r. oraz dwa etapy powstania ulicy zgodne z M1; opis przebiegu z B1 nie udaje nadania."
+  },
+  {
+   "ref": "streets:krakusow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pokazano oba znaczenia: mieszkańców Krakowa i lekką kawalerię na wzór Kozaków (W1), z jawnym brakiem rozstrzygnięcia."
+  },
+  {
+   "ref": "streets:krasowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie nowo zbudowanej ulicy przy Sodowej 9.11.1994 zgodne z B1; wyjaśnienie krasu jest odczytaniem słowa."
+  },
+  {
+   "ref": "streets:krawiecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Zestawiono objaśnienie z W1 o krawiectwie: samo odniesienie do „krawiec” jest trafne, lecz nawias odwraca kierunek pochodzenia wyrazów i psuje zdania EN i DE.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Nawias „krawiec” (od krawiectwa, rzemiosła…) odwraca pochodzenie wyrazów: to „krawiectwo” pochodzi od „krawiec”, a sam krawiec nie został objaśniony.",
+     "evidence": "W1: „Krawiectwo – dziedzina rzemiosła i przemysłu zajmująca się szyciem odzieży i bielizny z tkanin i dzianin” (nie mówi, że „krawiec” pochodzi od „krawiectwo”).",
+     "fix": "PL: Nazwa utworzona od rzeczownika „krawiec”, oznaczającego rzemieślnika szyjącego odzież i bieliznę. EN: The name is formed from the noun “krawiec” (tailor), a craftsman who sews clothing and linen. DE: Der Name ist vom Substantiv „krawiec“ (Schneider) abgeleitet, einem Handwerker, der Kleidung und Wäsche näht."
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "EN „tailor; from tailoring, a craft that sews clothing and linen” i DE „vom Schneiderhandwerk, das Kleidung und Wäsche näht” powtarzają odwróconą etymologię i są niezręczne: szyje rzemieślnik, nie rzemiosło.",
+     "evidence": "W1: „dziedzina rzemiosła i przemysłu zajmująca się szyciem odzieży i bielizny”.",
+     "fix": "EN: The name is formed from the noun “krawiec” (tailor), a craftsman who sews clothing and linen. DE: Der Name ist vom Substantiv „krawiec“ (Schneider) abgeleitet, einem Handwerker, der Kleidung und Wäsche näht."
+    }
+   ]
+  },
+  {
+   "ref": "streets:krancowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Pakiet nie ma dowodów; panel podaje tylko znaczenie „leżący na krańcu, skrajny”, wiernie oddane w EN (outermost) i DE (am Rand gelegen)."
+  },
+  {
+   "ref": "streets:kredowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 27.04.1970 bocznej Świetlanej, zniesienie 21.11.2001 i prywatny dojazd do domów z adresami przy Sodowej zgodne z B1."
+  },
+  {
+   "ref": "streets:kremerowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Daty Józefa (ojca), Józefa, Karola i Aleksandra Kremerów, Ogród Kremerowski, dawna nazwa Grabowskiego i rok 1909 zgodne z M1; patronem jest rodzina."
+  },
+  {
+   "ref": "streets:kresowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Data 7.07.1999 zgodna z B1 (przecznica ul. Unruga); „kresowy” objaśniono jako odnoszący się do pogranicza, bez dopisywania motywu."
+  },
+  {
+   "ref": "streets:krochmalniki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów w pakiecie; panel wiąże nazwę z „krochmal” i wprost przyznaje, że znaczenia formy „Krochmalniki” nie ustalono."
+  },
+  {
+   "ref": "streets:krokusowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów w pakiecie; odczytanie od rośliny krokus oraz „Crocus” i „Krokus” poprawne."
+  },
+  {
+   "ref": "streets:krosnienska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów w pakiecie; przymiotnik „krośnieńska” odniesiono do miejscowości Krosno bez dopisywania regionu ani motywu."
+  },
+  {
+   "ref": "streets:krucza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów w pakiecie; „kruczy” od kruka, a nie od wrony, poprawnie oddano jako raven i Rabe."
+  },
+  {
+   "ref": "streets:kruszwicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Miasto Kruszwica zgodne z W1; pozostałe znaczenia z W2 (gmina, stacja, gromada) pochodzą od tego samego miasta."
+  },
+  {
+   "ref": "streets:krystyna_z_ostrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rozpoznano dopełniacz imienia Krystyn; lata 1352–1430 i urzędy krakowski oraz sandomierskie zgodne z W1, patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:krysztalowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów w pakiecie; „kryształowy” od kryształu, a „Crystal” i „Kristall” są poprawne."
+  },
+  {
+   "ref": "streets:krzemieniecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z Ligi Kobiet 14.06.1991 zgodna z B1; miasto na Ukrainie podano z „zapewne”, co odpowiada wielu znaczeniom w W1."
+  },
+  {
+   "ref": "streets:krzeslawicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Krzesławice jako dawna wieś nad Dłubnią zgodne z W1; brak dokumentu o ulicy pokazano uczciwie."
+  },
+  {
+   "ref": "streets:krzewowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Określenie krzewu jako wieloletniej rośliny drzewiastej o zdrewniałej łodydze pochodzi z W1; literal „Shrub” i „Strauch” poprawne."
+  },
+  {
+   "ref": "streets:krzyszkowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Krzyszkowice jako osiedle w zachodniej Wieliczce zgodne z W1; dwumetrowy odcinek opatrzono ostrzeżeniem o granicy miasta."
+  },
+  {
+   "ref": "streets:krzysztofa_kamila_baczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1921–1944 oraz role poety, prozaika i autora sztuki teatralnej zgodne z W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:krzywda",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podano znaczenie rzeczownika i herb Krzywda z W1, bez rozstrzygania; EN „harm, injustice” i DE „Unrecht, Schaden” poprawne."
+  },
+  {
+   "ref": "streets:krzyzowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacz X1 do Strzeleckiej dotyczy innej ulicy i słusznie go nie użyto; 31 m przy granicy miasta oznaczono, odczytanie od krzyża poprawne."
+  },
+  {
+   "ref": "streets:krzyztoporska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 8.05.1996 zgodne z B1; ruiny rezydencji z lat 1621–1644 w Ujeździe zgodne z W1, również w EN i DE."
+  },
+  {
+   "ref": "streets:krzyzowka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Odsyłacz X1 dotyczy Krzyżowej i nie został użyty; trzy znaczenia słowa podano bez rozstrzygania, zgodnie w trzech językach."
+  },
+  {
+   "ref": "streets:krolewska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Projekty z 1913 r., Wybickiego 1924, 18 Stycznia 1946 i Królewska 1991 (dawna nazwa sąsiedniej Lea) zgodne z M1 i B1."
+  },
+  {
+   "ref": "streets:krolowej_bony",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bona Sforza 1494–1557 zgodna z W1; nadanie bezimiennej ulicy 18.06.1997 zgodne z B1."
+  },
+  {
+   "ref": "streets:krolowej_jadwigi",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta ma już „ok. 1374”, ale opis nadal podaje rok 1374 jako pewny; nadanie w 1912 r. i odcinek Wolska 1933–1948 zgodne z M1.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Poprzednie ustalenie usunięto tylko na karcie („ok. 1374 – 1399”); opis nadal podaje „(1374–1399)” jako datę pewną i przeczy karcie, tak samo w EN i DE.",
+     "evidence": "W1: „ur. między 3 października 1373 a 18 lutego 1374 w Budzie”; M1 podaje „1374-1399”; flaga circa_life_dates.",
+     "fix": "W pierwszym zdaniu opisu zmienić tylko nawias z datami. PL: „(ok. 1374–1399)”. EN: “(c. 1374–1399)”. DE: „(um 1374–1399)“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:kreta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "W1 dotyczy dzielnicy Prądnik Czerwony i słusznie nie trafił do źródeł; „kręty” oraz „Winding” i „Gewunden” poprawne."
+  },
+  {
+   "ref": "streets:ksawerego_pruszynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Poprzedni błąd „ok. 1950” usunięty: karta i opis zgodnie podają 1907–1950, jak w W1; patron oznaczony jako prawdopodobny."
+  },
+  {
+   "ref": "streets:ksiedza_ferdynanda_machaya",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Zastąpienie Róży Luksemburg w 1991 r. zgodne z B1, osoba 1889–1967 z S1 i W1, parafia z S2; na liście źródeł dwukrotnie widnieje ten sam artykuł.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Lista źródeł pokazuje dwa razy tę samą pozycję: 3. i 4. „Wikipedia: Ferdynand Machay (1889–1967)”, także w EN i DE.",
+     "evidence": "W1 i S1 to ten sam artykuł Wikipedii „Ferdynand Machay (1889–1967)” (S1: https://pl.wikipedia.org/wiki/Ferdynand_Machay_(1889–1967)).",
+     "fix": "Scalić W1 i S1 w jedną pozycję i usunąć punkt 4. We wszystkich językach zostaje: 3. Wikipedia: Ferdynand Machay (1889–1967)."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ksiedza_grzegorza_gerwazego_gorczyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Urodzenie ok. 1665–1667, zgon w 1734 r. i wniosek Rady Dzielnicy IV zgodne z J1; nadanie rondu 6.03.2024 zgodne z B1."
+  },
+  {
+   "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Akt B1 podaje „Ks.” i pełne nazwisko, a proboszcza 1917–1986 wskazują S1 i W1; tekst uczciwie mówi „Według Wikipedii”, przebieg do cmentarza zgodny z B1."
+  },
+  {
+   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Ksiądz 1894–1953, szambelan papieski, z tabeli S1 odróżniony od harcmistrza z W1; nadanie 16.07.1997 przecznicy Folwarcznej zgodne z B1."
+  },
+  {
+   "ref": "streets:kakolowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kąkol polny jako chwast zbóż zgodny z W1; „Corncockle” i „Kornrade” to właściwe nazwy gatunku."
+  },
+  {
+   "ref": "streets:klosowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Kłos jako kwiatostan zgodny z W1; „Ear of grain” i „Ähre” poprawne."
+  },
+  {
+   "ref": "streets:laskowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Związek „laskowy” z orzechem laskowym, czyli leszczyną, zgodny z W1; „Hazel” i „Hasel” poprawne."
+  },
+  {
+   "ref": "streets:leszka_bialego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Najprawdopodobniej” oparto na pobliskich ulicach książąt piastowskich (S2, S3) i wspomniano imienników z W2; zgon w 1227 r. zgodny z W1."
+  },
+  {
+   "ref": "streets:lipska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podano Lipsk w Saksonii i Lipsk w Podlaskiem, zgodnie z W1 i W2, z jawnym brakiem rozstrzygnięcia; DE poprawnie używa nazwy Leipzig."
+  },
+  {
+   "ref": "streets:lubuska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Ziemia lubuska jako kraina historyczna zgodna z W1; „Lubusz Land” i „Land Lebus” to właściwe odpowiedniki."
+  },
+  {
+   "ref": "streets:ludwisarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Ludwisarz jako odlewnik dzwonów i przedmiotów z brązu zgodny z W1; liczba mnoga nazwy uzasadnia upamiętnienie zbiorowe."
+  },
+  {
+   "ref": "streets:macedonska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Macedonia jako kraina historyczna zgodna z W1; „Macedonian” i „Mazedonisch” poprawne."
+  },
+  {
+   "ref": "streets:macierzanki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Macierzanka (Thymus) z rodziny jasnotowatych zgodna z W1; „Thyme” i „Thymian” oraz nazwy rodziny poprawne."
+  }
+ ]
+}

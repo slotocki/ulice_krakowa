@@ -1,0 +1,925 @@
+{
+ "pack": "ARV-03",
+ "batches": [
+  {
+   "batch": "S08-AUDIT-B018",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:jerzego_waszyngtona",
+     "verdict": "agree",
+     "checked": "Rok 1932, 200-lecie urodzin, część ul. św. Bronisławy i lata 1732–1799 porównano z M1 i W1 w PL, EN i DE; różnicę końca prezydentury (1796/1797) panel słusznie pomija.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:slowackiego",
+     "verdict": "agree",
+     "checked": "Kolejność Wałowa (DRK 1885), J. Kilińskiego 1890, obecna nazwa 1912 porównano z M1, rok śmierci 1849 z W1, a akt z 2000 r. jako korektę przebiegu z B1.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jerzego_jurowicza",
+     "verdict": "agree",
+     "checked": "Datę 20.03.1996, bezimienność ulicy i Dzielnicę VII sprawdzono w B1, a lata 1920–1989 i role bramkarza oraz drukarza w W1, także w przekładach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jerzego_korohody",
+     "verdict": "agree",
+     "checked": "Datę 14.05.1997 i położenie w Dzielnicy XVII porównano z B1, a lata 1900–1991 i rolę hodowcy roślin z W1; EN i DE bez dodatków.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jeziorko",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczytanie słowa „jeziorko” i odpowiedniki small lake / kleiner See oraz brak ulicy w aktach BIP i hasłach monografii w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jutrzenka",
+     "verdict": "agree",
+     "checked": "Znaczenie „poranna zorza, świt” i Dawn/Morgenröte poprawne; w aktach BIP nazwa występuje tylko jako punkt odniesienia dla dawnej ul. Radiowej.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:juliana_tuwima",
+     "verdict": "agree",
+     "checked": "Lata 1894–1953 i rolę poety i pisarza porównano z W1; patron oznaczony jako prawdopodobny, a w aktach i monografii nie ma dokumentu nadania.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:josepha_conrada",
+     "verdict": "agree",
+     "checked": "Zmianę z ul. I. Korownikowa (B1 poz. 51, 14.06.1991) i lata 1857–1924 z W1 porównano z panelem; B2 to tylko korekta przebiegu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jodlowa",
+     "verdict": "agree",
+     "checked": "Odczytanie od „jodła” i odpowiedniki fir/Tanne sprawdzono w trzech językach; w aktach i monografii brak nadania tej nazwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:juliana_ursyna_niemcewicza",
+     "verdict": "agree",
+     "checked": "Lata 1758–1841 i cztery role porównano z W1; akty BIP wymieniają ulicę tylko jako granicę Parku Solvay, więc brak daty jest uczciwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jurajska",
+     "verdict": "missed",
+     "checked": "Uchwałę X/102/94 i otwarte pozostawienie wyboru okres/kraina porównano z tekstem PL, EN i DE (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr X/102/94 z 21.12.1994, „Nadaje się istniejącej nienazwanej ulicy […] nazwę: ulica Jurajska”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:juliusza_kossaka",
+     "verdict": "agree",
+     "checked": "Rok 1899, dworek przy placu, Latarnię od Laternów (DRK 1881, W 1880) i jurydykę Wygoda porównano z M1; „prawdopodobnie” zachowano w tekście PL, EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "11 z 12 ocen potwierdzono. Przeoczono tylko usterkę P2 w etykiecie przy ul. Jurajskiej, już usuniętą we wspólnym napisie."
+  },
+  {
+   "batch": "S08-AUDIT-B019",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:jozefa_stepnia",
+     "verdict": "agree",
+     "checked": "W1 to ujednoznacznienie z trzema osobami, więc brak patrona i dat oraz zdanie „nie ustalono, o którą osobę chodzi” są właściwe w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kaimska",
+     "verdict": "agree",
+     "checked": "Położenie wzgórza Kaim w południowej części dawnego Bieżanowa porównano z W1 i z Dzielnicą XII w panelu; przekłady wierne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefinska",
+     "verdict": "agree",
+     "checked": "Koniec XVIII w., „alte post strasse” i cześć dla Józefa II porównano z M1; ustalenie o fałszywym „ok. 1741” trafne, bo W1 podaje 13 marca 1741.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kalinowa",
+     "verdict": "agree",
+     "checked": "Opis krzewu kalina i odpowiedniki guelder rose / Schneeball sprawdzono słownikowo; brak aktu i hasła monografii w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_lobodowskiego",
+     "verdict": "agree",
+     "checked": "Datę 16.10.1996 i Dzielnicę X porównano z B1, role z W1; ustalenie o „ok. 1909” trafne, bo W1 podaje 19 marca 1909.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_sawy_calinskiego",
+     "verdict": "agree",
+     "checked": "Zmianę z ul. H. Rogowa porównano z B1 poz. 97, a „ok. 1736” i 1771 z W1; przybliżenie roku urodzenia jest tu uzasadnione.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kaczencowa",
+     "verdict": "agree",
+     "checked": "Utożsamienie kaczeńca z kniecią błotną oraz marsh marigold / Sumpfdotterblume sprawdzono we wszystkich wersjach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kajetana_kozmiana",
+     "verdict": "agree",
+     "checked": "Datę 16.10.1996 porównano z B1 poz. 5, lata i role z W1; ustalenie o „ok. 1856” trafne, bo W1 podaje 7 marca 1856.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_bellerta",
+     "verdict": "agree",
+     "checked": "Rolę lekarza i żołnierza I Brygady porównano z W1; ustalenie o „ok. 1887” trafne, bo W1 podaje 19 marca 1887.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_warszewicza",
+     "verdict": "agree",
+     "checked": "Lata 1812–1866 i role podróżnika, botanika i ogrodnika porównano z W1; akty BIP wymieniają ulicę tylko jako punkt odniesienia.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_lepkowskiego",
+     "verdict": "agree",
+     "checked": "Role archeologa, historyka i rektora UJ porównano z W1; ustalenie o „ok. 1826” trafne, bo W1 podaje 4 lipca 1826.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jozefa_rzebika",
+     "verdict": "agree",
+     "checked": "Lata 1883–1966 i role kolejowe porównano z W1; wzmianki W1 o ulicy (dawniej Anny Libery) nie użyto zgodnie z regułą, że W nie dowodzi nadania nazwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Wszystkie 12 ocen potwierdzono, w tym pięć trafnych ustaleń o fałszywym „ok.” w datach patronów."
+  },
+  {
+   "batch": "S08-AUDIT-B020",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:kazimierza_kierzkowskiego",
+     "verdict": "agree",
+     "checked": "Lata 1890–1942 (śmierć „w marcu 1942”) i role działacza oraz majora piechoty porównano z W1; patron oznaczony jako prawdopodobny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:karola_i_jerzego_drozdowskich",
+     "verdict": "agree",
+     "checked": "Datę 9.10.2002 i przecznicę Komuny Paryskiej porównano z B1, lata 1894–1970 Jerzego z W1; „zapewne” i brak danych o Karolu zachowane w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kanarkowa",
+     "verdict": "agree",
+     "checked": "Odczytanie od „kanarek” i odpowiedniki canary/Kanarienvogel sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:karola_szczerbinskiego",
+     "verdict": "agree",
+     "checked": "Datę 22.04.1998, bezimienność i położenie przy ul. Żywieckiej w Dzielnicy IX porównano z B1 poz. 15; brak biogramu jest pokazany.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kazimierza_jagiellonczyka",
+     "verdict": "agree",
+     "checked": "Tożsamość króla i lata 1427–1492 porównano z W1; ustalenie o „ok. 1492” trafne, bo W1 podaje 7 czerwca 1492.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kameralna",
+     "verdict": "missed",
+     "checked": "Datę 3.11.2021 porównano z B1, a brak motywu z J1 (tekst zgodny); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr LXXI/1998/21 z 3.11.2021, „Nadaje się nazwę ul. Kameralna”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:kamieniarska",
+     "verdict": "agree",
+     "checked": "Znaczenie „kamieniarz” jako rzemieślnika obrabiającego kamień oraz stonemason/Steinmetz sprawdzono słownikowo; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:karpacka",
+     "verdict": "agree",
+     "checked": "Odniesienie przymiotnika do Karpat oraz Carpathian/Karpaten sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kazimierza_chalupnika",
+     "verdict": "agree",
+     "checked": "W1 opisuje pilota bez związku z ulicą, a akt BIP wymienia ją tylko jako punkt odniesienia, więc „nie ustalono, o którą osobę chodzi” jest uczciwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kamieniecka",
+     "verdict": "missed",
+     "checked": "Datę 16.07.1997 porównano z B1, a położenie z geometrią w data/krakow_streets.geojson: ulica leży w całości w Dzielnicy X, więc audytor słusznie nie przyjął uwagi o błędnym GIS; sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr LXXXVI/821/97 z 16.07.1997, „Nadaje się następujące nazwy ulicom […] 5/ ul. Kamieniecka”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:karola_darwina",
+     "verdict": "agree",
+     "checked": "Lata 1809–1882 i role przyrodnika i geologa, twórcy teorii ewolucji porównano z W1; patron oznaczony jako prawdopodobny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kaliska",
+     "verdict": "agree",
+     "checked": "Odczytanie od miasta Kalisz porównano z W1 i ujednoznacznieniem W2; DE Kalisch i EN Kalisz poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "10 z 12 ocen potwierdzono. Przeoczono usterkę P2 w etykiecie przy Kameralnej i Kamienieckiej, już usuniętą we wspólnym napisie."
+  },
+  {
+   "batch": "S08-AUDIT-B021",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:ketlinga",
+     "verdict": "agree",
+     "checked": "Nadanie 19.11.1997 porównano z B1, postać z Trylogii z W1; ustalenie o etykiecie „bez dokumentu nadania” trafne, bo B1 nadaje nazwę.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:klemensa_z_ruszczy",
+     "verdict": "agree",
+     "checked": "Rok śmierci 1256, ród Świebodziców i urząd wojewody krakowskiego porównano z W1; brak roku urodzenia poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:komandora_bohdana_wronskiego",
+     "verdict": "agree",
+     "checked": "Datę 7.07.1999 i łącznik Laskowej z Ogórkową porównano z B1, lata i funkcje z W1; stopień captain / Kapitän zur See poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kokosowa",
+     "verdict": "agree",
+     "checked": "Odczytanie od „kokos” oraz coconut/Kokosnuss sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:klemensa_janickiego",
+     "verdict": "agree",
+     "checked": "Rok 1516 i „prawdopodobnie w 1543” porównano z W1; ustalenie, że karta patrona gubi zastrzeżenie przy 1543, jest trafne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kolista",
+     "verdict": "agree",
+     "checked": "Znaczenie „kolisty” oraz circular/kreisförmig sprawdzono słownikowo; tekst nie twierdzi nic o przebiegu ulicy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kazimierza_moszynskiego",
+     "verdict": "agree",
+     "checked": "W2 wymienia czterech Kazimierzów Moszyńskich, a w aktach i monografii nie ma wskazania jednego, więc brak patrona jest właściwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kmieca",
+     "verdict": "agree",
+     "checked": "Rok 1912, bezimienną wcześniej drogę i „prawdopodobnie” przy podmiejskim charakterze porównano z M1 we wszystkich wersjach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:koletek",
+     "verdict": "agree",
+     "checked": "Klasztor ok. 1593, bezimienną przecznicę, nazwę Kopernika od ks. Dubieckiego i zmianę z 1858 r. porównano z M1; wskazanie patronki pośredniej (św. Koleta) uzasadnione.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kijanki",
+     "verdict": "agree",
+     "checked": "Oba znaczenia „kijanki” (larwa płaza, łopatka do prania) sprawdzono w PL, EN i DE; brak rozstrzygnięcia jawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kazimierza_wyzgi",
+     "verdict": "agree",
+     "checked": "Mianownik „Wyżga” i brak biogramu sprawdzono z nazwą ulicy; w aktach i monografii nie ma wzmianki o patronie.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:klementyny_hoffmanowej",
+     "verdict": "agree",
+     "checked": "Lata 1798–1845 i role pisarki, pedagożki i działaczki porównano z W1; patronka oznaczona jako prawdopodobna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Wszystkie 12 ocen potwierdzono; ustalenia przy Ketlinga i Klemensa Janickiego są trafne."
+  },
+  {
+   "batch": "S08-AUDIT-B022",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:konstantego_brandla",
+     "verdict": "agree",
+     "checked": "Lata 1880–1970 i rolę malarza i grafika porównano z W1; dopełniacz „Brandla” poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kolobrzeska",
+     "verdict": "agree",
+     "checked": "Odczytanie od Kołobrzegu sprawdzono w trzech językach; brak aktu i hasła monografii w repo potwierdza nieustaloną datę.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:konwisarzy",
+     "verdict": "missed",
+     "checked": "Datę 27.09.1995 porównano z B1 poz. 18, a znaczenie „konwisarz” z pewterer/Zinngießer (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr XXX/280/95 z 27.09.1995, „Nadaje się następujące nazwy ulicom […] 18/ ul. Konwisarzy”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:kozlarska",
+     "verdict": "agree",
+     "checked": "Dwa znaczenia „koźlarz” (grzyb, muzykant grający na koźle) sprawdzono w PL, EN i DE; brak rozstrzygnięcia jawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kornela_makuszynskiego",
+     "verdict": "agree",
+     "checked": "Lata i role porównano z W1; ustalenie o „ok. 1953” trafne, bo W1 podaje 31 lipca 1953.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kopiec_krakusa",
+     "verdict": "agree",
+     "checked": "Opis kopca na Krzemionkach i nazwę „kopiec Kraka” porównano z W1; M1 o ul. Krakusa słusznie nie użyto.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kozienicka",
+     "verdict": "agree",
+     "checked": "Odczytanie od miasta Kozienice porównano z W1 i W2; brak daty zgodny z brakiem aktu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:konstantego_laszczki",
+     "verdict": "agree",
+     "checked": "Role rzeźbiarza, malarza, grafika i rektora ASP porównano z W1; ustalenie o „ok. 1956” trafne, bo W1 podaje 23 marca 1956.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kosciuszkowcow",
+     "verdict": "agree",
+     "checked": "Rok 1794 porównano z W1, a oba znaczenia słowa sprawdzono w trzech językach; akty BIP nie wyjaśniają nazwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:koralowa",
+     "verdict": "agree",
+     "checked": "Objaśnienie „koral” jako tworu morskich polipów oraz coral/Koralle sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:komuny_paryskiej",
+     "verdict": "agree",
+     "checked": "Rok 1871 i charakter zrywu ludności Paryża porównano z W1; akty BIP wymieniają ulicę tylko jako punkt odniesienia.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:konstantego_jelskiego",
+     "verdict": "agree",
+     "checked": "Datę 18.09.1996 i Dzielnicę X porównano z B1 poz. 10, lata 1837–1896 i role z W1; przekłady wierne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "11 z 12 ocen potwierdzono. Przeoczono tylko usterkę P2 w etykiecie przy ul. Konwisarzy, już usuniętą we wspólnym napisie."
+  },
+  {
+   "batch": "S08-AUDIT-B023",
+   "decision": "needs_reaudit",
+   "objects": [
+    {
+     "ref": "streets:kredowa",
+     "verdict": "missed",
+     "checked": "Słowo „kredowy” i przekłady są poprawne, ale brak dokumentu porównano z aktami BIP w repo i z geometrią: akt opisuje dokładnie tę boczną ul. Świetlanej w Dzielnicy VIII.",
+     "severity": "P1",
+     "problem": "Panel podaje „Data nadania nieustalona” i nie ma dziejów ani źródeł, a nota audytora mówi „Brak dowodów”. W repo jest uchwała, która podaje akt nadania nazwy (27.04.1970) i znosi ją w 2001 r. Pominięto więc główne udokumentowane fakty. Pakiet audytora miał „(brak)” dowodów, bo przepis zostawiono bez przypisania (legacy_ref: null), dlatego przyczyną jest zgubiony dowód, a nie samo niedopatrzenie audytora.",
+     "evidence": "data/curation/evidence/bip/naming_acts.json, bip:uchwala:10951, uchwała nr XCI/873/01 z 21.11.2001, § 1: „3. Znosi się, w Dzielnicy VIII, nazwę ul. Kredowa […] nadaną ulicy bocznej ul. Świetlanej, biegnącej w kierunku zachodnim - zgodnie z uchwałą nr 43 Rady Narodowej m. Krakowa z dnia 27 kwietnia 1970 r. […] stanowiącej prywatną drogę dojazdową”. W data/krakow_streets.geojson ul. Kredowa zaczyna się na końcu ul. Świetlanej i biegnie na zachód.",
+     "fix": "Przypisać przepis do streets:kredowa; nagłówek „Nazwa z 1970 r.”; zdarzenia: 27.04.1970 nadanie nazwy, 21.11.2001 zniesienie nazwy; źródło: uchwała nr XCI/873/01. PL: „Nazwa utworzona od przymiotnika „kredowy” (od kredy). Nadano ją uchwałą Rady Narodowej m. Krakowa z 27 kwietnia 1970 r. bocznej ul. Świetlanej. Uchwałą z 21 listopada 2001 r. Rada Miasta zniosła tę nazwę, bo była to prywatna droga dojazdowa; nie znaleźliśmy aktu, który by ją przywracał.” EN: “The name is formed from the adjective “kredowy” (from chalk). It was given to a side street of ulica Świetlana by a resolution of the Kraków National Council (Rada Narodowa) of 27 April 1970. By a resolution of 21 November 2001 the City Council abolished the name, as the street was a private access road; we have found no act restoring it.” DE: „Der Name ist vom Adjektiv „kredowy“ (von Kreide) abgeleitet. Er wurde durch Beschluss des Krakauer Nationalrats (Rada Narodowa) vom 27. April 1970 einer Seitenstraße der ulica Świetlana gegeben. Mit Beschluss vom 21. November 2001 hob der Stadtrat den Namen auf, da es sich um eine private Zufahrt handelte; einen Beschluss über seine Wiedereinführung haben wir nicht gefunden.“"
+    },
+    {
+     "ref": "streets:krasowa",
+     "verdict": "missed",
+     "checked": "Datę 9.11.1994 i nowo zbudowaną ulicę od Sodowej porównano z B1, a objaśnienie krasu w trzech językach (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr VI/56/94 z 9.11.1994, „Nadaje się nowozbudowanej ulicy […] nazwę: ulica Krasowa”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:krzyzowa",
+     "verdict": "agree",
+     "checked": "X1 to odsyłacz do Strzeleckiej, czyli innej ulicy; odczytanie „krzyżowy” i zastrzeżenie o ulicy sąsiedniej gminy przy 31 m sprawdzono z panelem.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krzeslawicka",
+     "verdict": "agree",
+     "checked": "Krzesławice jako dawną wieś nad Dłubnią porównano z W1; panel nie podaje daty ani motywu, których brak w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krzemieniecka",
+     "verdict": "missed",
+     "checked": "Zmianę z ul. Ligi Kobiet porównano z B1 poz. 68, a „zapewne” przy mieście na Ukrainie z ujednoznacznieniem W1 (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „zmienia nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr XXV/170/91 z 14.06.1991, „68/ ul. Ligi Kobiet - na ul. Krzemieniecką”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:krakowiakow",
+     "verdict": "agree",
+     "checked": "Określenie „najliczniejsza grupa etnograficzna Małopolski” porównano z W1; zastrzeżenie o ulicy sąsiedniej gminy przy 47 m właściwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krochmalniki",
+     "verdict": "agree",
+     "checked": "Znaczenie „krochmal” i jawnie nieustaloną formę „Krochmalniki” sprawdzono w PL, EN i DE; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krancowa",
+     "verdict": "agree",
+     "checked": "Znaczenie „leżący na krańcu, skrajny” oraz outermost / am Rand gelegen sprawdzono słownikowo; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krysztalowa",
+     "verdict": "agree",
+     "checked": "Odczytanie od kryształu oraz crystal/Kristall sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krolowej_jadwigi",
+     "verdict": "agree",
+     "checked": "Rok 1912 i odcinek Wolska 1933–1948 porównano z M1; ustalenie o roku urodzenia trafne, bo W1 podaje przedział od 3.10.1373 do 18.02.1374.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krakusa",
+     "verdict": "agree",
+     "checked": "Pierwszy zapis z 1880 r., dwie fazy budowy i zlatynizowaną formę porównano z M1; B1 z 2005 r. to tylko opis przebiegu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:krzywda",
+     "verdict": "agree",
+     "checked": "Rzeczownik i herb Krzywda porównano z W1; brak rozstrzygnięcia zachowany w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Przeoczono P1 przy ul. Kredowej: uchwała z 2001 r. podaje nadanie nazwy w 1970 r. i jej zniesienie, ale nie trafiła do pakietu dowodów. Ponadto dwie usterki P2 w etykiecie (Krasowa, Krzemieniecka); pozostałe 9 ocen potwierdzono."
+  },
+  {
+   "batch": "S08-AUDIT-B024",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:ksiedza_franciszka_trockiego",
+     "verdict": "agree",
+     "checked": "Zmianę nazwy początkowego odcinka ul. Sapalskiego od Skotnickiej z 8.10.2008 porównano z B1 w trzech językach; brak biogramu pokazany.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_piotra_skargi",
+     "verdict": "agree",
+     "checked": "Zmianę z ul. B. Macudzińskiego porównano z B1 poz. 72, lata 1536–1612 z W1; M1 o ulicy zlikwidowanej w 1960 r. słusznie odrzucono.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_jozefa_tischnera",
+     "verdict": "agree",
+     "checked": "Datę 5.07.2000 i przebieg od Wadowickiej do Kamieńskiego porównano z B1; ustalenie o „ok.” trafne, bo W1 podaje 12 marca 1931 i 28 czerwca 2000.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_kardynala_adama_stefana_sapiehy",
+     "verdict": "agree",
+     "checked": "Role i lata porównano z W1; ustalenie o „ok. 1951” trafne, bo W1 podaje 23 lipca 1951, a akt w repo dotyczy Węzła Łagiewnickiego, nie ulicy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_pralata_mariana_laczka",
+     "verdict": "agree",
+     "checked": "Zmianę z ul. Powstania Słowackiego z 14.06.1991 porównano z B1 poz. 91 w trzech językach; brak biogramu pokazany.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kwiatowa",
+     "verdict": "missed",
+     "checked": "Datę 10.07.1992 i położenie między Zagaje a Kostrzewskiego porównano z B1 (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr LVII/391/92 z 10.07.1992, „Nadaje się następujące nazwy ulicom […] ulica Kwiatowa”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    },
+    {
+     "ref": "streets:ksiedza_wojciecha_karabuly",
+     "verdict": "agree",
+     "checked": "Datę 22.04.1998 i przecznicę ul. Szczerbińskiego w Dzielnicy IX porównano z B1 poz. 11; przekłady wierne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_mikolaja_kuczkowskiego",
+     "verdict": "agree",
+     "checked": "Datę 14.05.1997 i przecznicę ul. Kurzei porównano z B1 poz. 5, lata 1910–1995 i role z W1.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_mariana_luzara",
+     "verdict": "agree",
+     "checked": "Datę 20.03.1996 porównano z B1 poz. 17, lata 1895–1939 i funkcję naczelnego kapelana ZHP 1931–1939 z W1, także w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ksiedza_jozefa_meiera",
+     "verdict": "agree",
+     "checked": "W aktach BIP ulica jest tylko punktem odniesienia dla Grabczaka i Felińskiego, co potwierdza notę audytora i brak daty.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kwatery",
+     "verdict": "agree",
+     "checked": "Oba znaczenia „kwatera” oraz Quarters/Quartiere sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kupaly",
+     "verdict": "agree",
+     "checked": "Noc Kupały jako święto przesilenia letniego porównano z W1; możliwość nazwiska i brak rozstrzygnięcia zachowane w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "11 z 12 ocen potwierdzono. Przeoczono tylko usterkę P2 w etykiecie przy ul. Kwiatowej, już usuniętą we wspólnym napisie."
+  },
+  {
+   "batch": "S08-AUDIT-B025",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:katowa",
+     "verdict": "agree",
+     "checked": "Rok 1912, drogę na Morgensternówce i dwie części pod kątem prostym porównano z M1; angular/winklig poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kapielowa",
+     "verdict": "agree",
+     "checked": "Znaczenie „związany z kąpielą” sprawdzono w trzech językach; brak dokumentu w repo i brak domysłu o uzdrowisku.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:leopolda_kmietowicza",
+     "verdict": "agree",
+     "checked": "Rok 1819 z pierwszego zdania W1 porównano ze święceniami w 1843 r. i powstaniem 1846 r.; „1919” w W1 to literówka.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:leona_chwistka",
+     "verdict": "agree",
+     "checked": "Role filozofa, matematyka i malarza porównano z W1; ustalenie o „ok. 1884” trafne, bo W1 podaje 13 czerwca 1884.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lecha",
+     "verdict": "agree",
+     "checked": "Legendarnego protoplastę Polaków, brata Czecha i Rusa, porównano z W1; „zapewne” zachowane w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:legnicka",
+     "verdict": "agree",
+     "checked": "Odczytanie od miasta Legnica porównano z W1; brak daty zgodny z brakiem aktu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lasogorska",
+     "verdict": "agree",
+     "checked": "Złożenie „las” i „góra” oraz forest/Wald i mountain/Berg sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kwietna",
+     "verdict": "agree",
+     "checked": "Znaczenie „kwitnący, pełen kwiatów” sprawdzono w trzech językach; W1 o Łagiewnikach nie dotyczy nazwy i słusznie go pominięto.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lazurowa",
+     "verdict": "agree",
+     "checked": "Odczytanie od lazuru oraz azure/azurblau sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:leona_petrazyckiego",
+     "verdict": "agree",
+     "checked": "Zmianę z ul. 9-go Maja porównano z B1 poz. 74, korektę przebiegu z B2, lata 1867–1931 z W1.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:kwiecista",
+     "verdict": "agree",
+     "checked": "Znaczenie „obfitujący w kwiaty” oraz flowery/blumenreich sprawdzono w trzech językach; brak dokumentu w repo.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:laudanska",
+     "verdict": "missed",
+     "checked": "Datę 16.07.1997 porównano z B1 poz. 6, a położenie w Dzielnicy X z geometrią (zgodne); sprzeczna z B1 jest etykieta stanu wiedzy.",
+     "severity": "P2",
+     "problem": "Panel ma etykietę „Odczytane z nazwy – bez dokumentu nadania”, a niżej cytuje uchwałę z dopiskiem „nadaje nazwę”. Bez dokumentu jest tylko motyw nazwy, nie jej nadanie. Tę samą usterkę audytor partii B021 zgłosił przy ul. Ketlinga i Kokotowskiej.",
+     "evidence": "B1: uchwała nr LXXXVI/821/97 z 16.07.1997, „Nadaje się następujące nazwy ulicom […] 6/ ul. Laudańska”.",
+     "fix": "Etykieta PL „Odczytane z samej nazwy” / EN “Read from the name alone” / DE „Nur aus dem Namen erschlossen“. Wspólny napis w js/i18n.js ma już to brzmienie, więc dalsza poprawka nie jest potrzebna."
+    }
+   ],
+   "summary": "11 z 12 ocen potwierdzono. Przeoczono usterkę P2 w etykiecie przy ul. Laudańskiej; w 8 nazwach bez patrona audytor wpisał patronage „pass” zamiast „not_applicable”, co nie zmienia wyniku."
+  }
+ ]
+}

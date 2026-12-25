@@ -234,76 +234,6 @@
    }
   },
   {
-   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
-   "reason": "Akt nie podaje dat, a W1 wymienia dwie osoby o tym nazwisku; tekst wyraża teraz zastrzeżenie zgodne z flagą homonym_risk.",
-   "fixed": {
-    "ref": "streets:ksiedza_zygmunta_kaczynskiego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Zygmunt Kaczyński",
-       "birth": 1894,
-       "death": 1953,
-       "wiki": null,
-       "role": {
-        "pl": "duchowny",
-        "en": "clergyman",
-        "de": "Geistlicher"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Zygmunt Kaczyński (1894−1953) − duchowny"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa upamiętnia ks. Zygmunta Kaczyńskiego, najprawdopodobniej duchownego żyjącego w latach 1894–1953. Nadano ją uchwałą Rady Miasta z 16 lipca 1997 r. ulicy dotąd bezimiennej, położonej w Dzielnicy XVII jako przecznica ul. Folwarcznej.",
-      "en": "The name commemorates Fr. Zygmunt Kaczyński, most probably the clergyman who lived from 1894 to 1953. It was given by a resolution of the city council of 16 July 1997 to a previously unnamed street in District XVII, a side street off ulica Folwarczna.",
-      "de": "Der Name erinnert an den Priester Zygmunt Kaczyński, höchstwahrscheinlich den Geistlichen, der von 1894 bis 1953 lebte. Er wurde durch Beschluss des Stadtrats vom 16. Juli 1997 einer bis dahin namenlosen Straße im XVII. Stadtbezirk gegeben, einer Querstraße der ulica Folwarczna."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Księdza Zygmunta Kaczyńskiego",
-      "precision": "day",
-      "start": "1997-07-16",
-      "end": null,
-      "original_label": "1997-07-16",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII, przecznicy z ul. Folwarcznej"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Akt mówi „Księdza”, a z dwóch osób w W1 duchownym jest tylko jedna (druga to harcmistrz); flaga pozostaje, bo akt nie podaje biogramu."
-   }
-  },
-  {
    "ref": "streets:ku_raciborowicom",
    "reason": "Raciborowice to wieś w gminie Michałowice, poza Krakowem, więc kategoria to remote_place; akt nie objaśnia nazwy, dlatego także basis patronatu to name_only.",
    "fixed": {
@@ -480,6 +410,158 @@
     ],
     "flags": [],
     "note": "Związek z bóżnicą to relacjonowany pogląd historyków (Świszczowski 1981); 1643 to rok bóżnicy, nie nadania nazwy. Nazwa Mała dotyczyła tylko odcinka, więc jest w tekście, a nie w zdarzeniach. Rok 1881 to objęcie nazwą całej ulicy, nie jej nadanie."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+   "reason": "S1 to zestawienie duchownych będących patronami ulic Krakowa i podaje tego księdza z datami 1894–1953.",
+   "fixed": {
+    "ref": "streets:ksiedza_zygmunta_kaczynskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Zygmunt Kaczyński",
+       "birth": 1894,
+       "death": 1953,
+       "wiki": null,
+       "role": {
+        "pl": "ksiądz, szambelan papieski, działacz społeczny",
+        "en": "Catholic priest, papal chamberlain, social activist",
+        "de": "katholischer Priester, päpstlicher Kammerherr, sozial engagierter Geistlicher"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      },
+      {
+       "id": "S1",
+       "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny | Ustalenie ze strony: Tabela duchownych będących patronami ulic Krakowa: wiersz podaje daty i zakres działania tego księdza."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Zygmunta Kaczyńskiego (1894–1953), szambelana papieskiego i działacza społecznego. Nadano ją uchwałą Rady Miasta z 16 lipca 1997 r. ulicy dotąd bezimiennej, położonej w Dzielnicy XVII jako przecznica ul. Folwarcznej.",
+      "en": "The name commemorates Fr. Zygmunt Kaczyński (1894–1953), a papal chamberlain and social activist. It was given by a resolution of the City Council of 16 July 1997 to a previously unnamed street in District XVII, a side street off ulica Folwarczna.",
+      "de": "Der Name erinnert an den Priester Zygmunt Kaczyński (1894–1953), einen päpstlichen Kammerherrn und sozial engagierten Geistlichen. Er wurde durch Beschluss des Stadtrats vom 16. Juli 1997 einer bis dahin namenlosen Straße im XVII. Stadtbezirk gegeben, einer Querstraße der ulica Folwarczna."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII"
+      },
+      {
+       "id": "S1",
+       "quote": "ks. Zygmunt KACZYŃSKI 1894–1953 szambelan papieski, działacz społeczny | Ustalenie ze strony: Tabela duchownych będących patronami ulic Krakowa: wiersz podaje daty i zakres działania tego księdza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Księdza Zygmunta Kaczyńskiego",
+      "precision": "day",
+      "start": "1997-07-16",
+      "end": null,
+      "original_label": "1997-07-16",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LXXXVI/821/97 z dnia 1997-07-16, § 2: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 19/ ul. Księdza Zygmunta Kaczyńskiego /wg Pesel ul. Księdza Kaczyńskiego/ - położonej w Dzielnicy XVII, przecznicy z ul. Folwarcznej"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S1 (artykuł naukowy) wymienia księdza z datami wśród patronów ulic Krakowa. Drugi Zygmunt Kaczyński z W1 był harcmistrzem."
+   }
+  },
+  {
+   "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+   "reason": "Uchwała podaje pełne imię i nazwisko, a źródło z internetu wskazuje, o którą osobę chodzi; tekst podaje, kto to twierdzi.",
+   "fixed": {
+    "ref": "streets:ksiedza_stanislawa_truszkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stanisław Truszkowski",
+       "birth": 1917,
+       "death": 1986,
+       "wiki": null,
+       "role": {
+        "pl": "duchowny rzymskokatolicki, wieloletni proboszcz parafii św. Antoniego w Bronowicach Małych",
+        "en": "Roman Catholic priest, long-time parish priest of St Anthony’s in Bronowice Małe",
+        "de": "römisch-katholischer Geistlicher, langjähriger Pfarrer der Pfarrei St. Antonius in Bronowice Małe"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stanisław Truszkowski (1917–1986) – duchowny Kościoła rzymskokatolickiego, wieloletni proboszcz parafii św. Antoniego w Bronowicach Małych"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na prośbę parafian nazwano w 1992 roku jedną z ulic Krakowa jego nazwiskiem"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Ks. Stanisława TRUSZKOWSKIEGO"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia ks. Stanisława Truszkowskiego (1917–1986), wieloletniego proboszcza parafii św. Antoniego w Bronowicach Małych, a nadano ją na prośbę parafian. Uchwałą Rady Miasta z 8 maja 1992 r. otrzymała ją ulica dotąd bezimienna, równoległa do ul. Żeleńskiego i prowadząca od ul. Tetmajera do cmentarza przy ul. Pasternik.",
+      "en": "According to Wikipedia, the name commemorates Fr. Stanisław Truszkowski (1917–1986), long-time parish priest of St Anthony’s in Bronowice Małe, and was given at the request of parishioners. By a resolution of the City Council of 8 May 1992 it was given to a previously unnamed street running parallel to ulica Żeleńskiego, from ulica Tetmajera to the cemetery at ulica Pasternik.",
+      "de": "Laut Wikipedia erinnert der Name an den Priester Stanisław Truszkowski (1917–1986), den langjährigen Pfarrer der Pfarrei St. Antonius in Bronowice Małe, und wurde auf Bitten der Pfarrangehörigen vergeben. Durch Beschluss des Stadtrats vom 8. Mai 1992 erhielt ihn eine bis dahin namenlose Straße, die parallel zur ulica Żeleńskiego von der ulica Tetmajera zum Friedhof an der ulica Pasternik führt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na prośbę parafian nazwano w 1992 roku jedną z ulic Krakowa jego nazwiskiem"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr LI/355/92 z dnia 1992-05-08, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1. Ulicy równoległej do ulicy Żeleńskiego i prowadzącej od ulicy Tetmajera do cmentarza przy ul. Pasternik - ul. Ks. Stanisława TRUSZKOWSKIEGO."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Stanisława Truszkowskiego",
+      "precision": "day",
+      "start": "1992-05-08",
+      "end": null,
+      "original_label": "1992-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr LI/355/92 z dnia 1992-05-08, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 1. Ulicy równoległej do ulicy Żeleńskiego i prowadzącej od ulicy Tetmajera do cmentarza przy ul. Pasternik - ul. Ks. Stanisława TRUSZKOWSKIEGO."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "O tym, kogo upamiętnia ulica, mówi tylko Wikipedia (S1), stąd name_only. Akt podaje „Ks.”, a duchownym jest tylko jedna z dwóch osób w W1."
    }
   }
  ]

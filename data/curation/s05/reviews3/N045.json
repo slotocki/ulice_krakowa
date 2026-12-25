@@ -111,6 +111,78 @@
     ],
     "note": "Swarożyc to bóstwo o poświadczonym kulcie, nie osoba ani postać literacka, stąd kind=none (jak przy ul. Światowida). Brak dokumentu o nadaniu nazwy; W1 użyto tylko do identyfikacji bóstwa."
    }
+  },
+  {
+   "ref": "streets:stefana_zeromskiego",
+   "reason": "Ujednolicono zapis daty na osi.",
+   "fixed": {
+    "ref": "streets:stefana_zeromskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Stefan Żeromski",
+       "birth": 1864,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, publicysta, dramaturg",
+        "en": "Polish novelist, journalist and playwright",
+        "de": "polnischer Prosaiker, Publizist und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefan Żeromski (ur. 14 października 1864 w Strawczynie, zm. 20 listopada 1925 w Warszawie) – polski prozaik, publicysta, dramaturg"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ma Żeromski swoją ulicę w Nowej Hucie, jest patronem szpitala"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Stefana Żeromskiego (1864–1925), polskiego prozaika, publicystę i dramaturga. Wcześniej patronem ulicy był Wielki Proletariat; wniosek o zmianę nazwy pochodzi z listopada 1958 r.",
+      "en": "The name commemorates Stefan Żeromski (1864–1925), a Polish novelist, journalist and playwright. The street was previously named after Wielki Proletariat (“the Great Proletariat”); the change was proposed in November 1958.",
+      "de": "Der Name erinnert an Stefan Żeromski (1864–1925), einen polnischen Prosaiker, Publizisten und Dramatiker. Zuvor war die Straße nach Wielki Proletariat („Großes Proletariat“) benannt; die Umbenennung wurde im November 1958 beantragt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ma Żeromski swoją ulicę w Nowej Hucie, jest patronem szpitala"
+      },
+      {
+       "id": "S2",
+       "quote": "Wielki Proletariat zastąpił Stefan Żeromski | Ustalenie ze strony: Nazwa pochodzi z wniosku o zmianę dziewięciu nowohuckich nazw z listopada 1958 r.; wcześniej patronem był Wielki Proletariat."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Stefana Żeromskiego",
+      "precision": "circa",
+      "start": 1958,
+      "end": null,
+      "original_label": "1958",
+      "ev": {
+       "id": "S2",
+       "quote": "Wielki Proletariat zastąpił Stefan Żeromski | Ustalenie ze strony: Nazwa pochodzi z wniosku o zmianę dziewięciu nowohuckich nazw z listopada 1958 r.; wcześniej patronem był Wielki Proletariat."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "S2 mówi o wniosku z listopada 1958 r., nie o akcie, dlatego data zmiany jest przybliżona."
+   }
   }
  ]
 }

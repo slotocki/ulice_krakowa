@@ -1,0 +1,111 @@
+{
+ "release_id": "release-2026-12-25",
+ "generated_at": "2026-12-25T17:54:32Z",
+ "bundle_sha256": "a21641c01233b12919951a6f860a419ab7e10c388dcfeaa476ea907f0fde0d4a",
+ "counts": {
+  "generated": "2026-12-25",
+  "release_id": "release-2026-12-25",
+  "streets": 2763,
+  "landmarks": 150,
+  "documented": 1087,
+  "name_only": 1723,
+  "unresolved": 103,
+  "sources": [
+   {
+    "name": "E. Supranowicz, Nazwy ulic Krakowa (1995)",
+    "url": "https://rcin.org.pl/dlibra/publication/43027/edition/24551",
+    "count": 622
+   },
+   {
+    "name": "Uchwały Rady Miasta Krakowa (BIP)",
+    "url": "https://www.bip.krakow.pl/",
+    "count": 846
+   },
+   {
+    "name": "Wikipedia — biogramy i opisy miejsc",
+    "url": "https://pl.wikipedia.org/",
+    "count": 1141
+   },
+   {
+    "name": "Strony instytucji, prasy i encyklopedii",
+    "url": null,
+    "count": 48
+   }
+  ]
+ },
+ "publication_authorized": false,
+ "files": {
+  "audit/bundle.json": {
+   "sha256": "a21641c01233b12919951a6f860a419ab7e10c388dcfeaa476ea907f0fde0d4a",
+   "bytes": 76642013
+  },
+  "audit/retention.json": {
+   "sha256": "77d34a9e3e6ceef4301eecded330bde6a061566191eb22b3405d00e955889829",
+   "bytes": 1466905
+  },
+  "data/krakow_border.geojson": {
+   "sha256": "4be1897c5290be9c5a206dba26adb67fa620744a52e20a01e717d544a0f79bc6",
+   "bytes": 73792
+  },
+  "data/krakow_districts.geojson": {
+   "sha256": "5e6fd89338760bbaa895b14cbd02f5ba606902223352dc149b9e8200dd6603de",
+   "bytes": 196784
+  },
+  "data/krakow_landmarks.geojson": {
+   "sha256": "6b1b686b2dffaee0db82a4a5554e680652cc7dd7eaf4f1dcc534cfaf79ad524b",
+   "bytes": 224813
+  },
+  "data/krakow_streets.geojson": {
+   "sha256": "3094ba0ae4f336a34de054cc57eb3f0ad6faa12b67c50bfaafc47663798ed589",
+   "bytes": 6784376
+  },
+  "data/legacy_map.json": {
+   "sha256": "09c624c542eb83b14bf4d21dc8bb4a212d5714a6692ecf7c644e2253352da1e0",
+   "bytes": 309336
+  },
+  "data/published_sources.json": {
+   "sha256": "ec5948d149242d80621ffbba2ee882a55d27bdb5d54cf616ba4a2c574dff08c8",
+   "bytes": 1707159
+  },
+  "data/release_summary.json": {
+   "sha256": "a5f36bab48c581457ba7b52848e0ee0020115e7cf42b2cbe1530743455c9a512",
+   "bytes": 690
+  },
+  "data/sources/catalog.json": {
+   "sha256": "daef70af17ce39d6eba10c18ee1bd79726eca5bd27d50ead5b7ea84a148ac0f3",
+   "bytes": 6319
+  },
+  "data/sources/dekomunizacja_1991.json": {
+   "sha256": "f90c4f5e1a4c445beef3b7f84237869333f919c664804986ad14a0aec12ba355",
+   "bytes": 25137
+  },
+  "data/sources/drk_1880.json": {
+   "sha256": "f1442c75cb136235df3c2141b63fc64d258e865d48b7b8f370e04e909b557a30",
+   "bytes": 27598
+  },
+  "data/sources/drk_1912.json": {
+   "sha256": "f8bdb866123addead036598cd59927cea97e010c7b33bc5dd302a8965bba78fb",
+   "bytes": 153106
+  },
+  "data/sources/drk_1926_1933.json": {
+   "sha256": "1e3e63d4eeeb51c50da6973c7867a54df7d32ba8ea30d8766d073ddb2468f9a6",
+   "bytes": 17146
+  },
+  "data/sources/okupacja_1940_1941.json": {
+   "sha256": "1566a7fd3a708bfa4358624d8d9315cf4b1f8f3b3e4bb165182e16712bdca314",
+   "bytes": 17471
+  },
+  "data/sources/podgorze_1917.json": {
+   "sha256": "591e3b01b5625dab8bd342c1a77f5281aac423a9dbd33402073c87985888eb37",
+   "bytes": 22341
+  },
+  "data/sources/prl_1951_1955.json": {
+   "sha256": "f6b0fa3ecb3101fa224b084bf07731ff4da5f28f389d031587e79074ac5b124f",
+   "bytes": 20401
+  },
+  "data/sources/rozszerzenie_1973_1975.json": {
+   "sha256": "3117ef9775493f30a6df90f9c4e9e7aa3d88827e428c28865035a2b0a0db0fcc",
+   "bytes": 15045
+  }
+ }
+}

@@ -38,10 +38,13 @@ def ev(e, D, ref):
         sid = source('bip:' + a['act_id'] + (':uzasadnienie' if j else ''), (f"Uzasadnienie do uchwały nr {a['number']}" if j else f"Uchwała nr {a['number']} Rady Miasta Krakowa z dnia {a['date_adopted']}"), 'other' if j else 'adopted_act',
                      https((a.get('justification_url') if j else a['page_url']) or a['page_url']), None if j else https(a.get('pdf_url')), 'Rada Miasta Krakowa', a['number'], None if j else a['date_adopted'])
         loc['section'] = 'uzasadnienie' if j else 'treść uchwały'; m = 'original'
+    elif t in ('web', 'wiki_street'):  # strona instytucji lub prasy (docs/agent_prompts/final/RESEARCH.md)
+        import hashlib
+        sid = source('web:' + hashlib.sha256(x['url'].encode()).hexdigest()[:12], f"{x['publisher']}: {x['title']}", 'other', https(x['url']), author=x['publisher']); loc['section'] = 'treść strony'; m = 'original'
     else:
         from urllib.parse import quote
         sid = source('wiki:' + (x['qid'] or x['title']), 'Wikipedia: ' + x['title'], 'other', 'https://pl.wikipedia.org/wiki/' + quote(x['title'].replace(' ', '_')), author='Wikipedia (CC BY-SA)'); loc['section'] = f"wstęp, rewizja {x['revid']}"; m = 'original'
-    return {'source_id': sid, 'locator': loc, 'excerpt': re.sub(r'\s+', ' ', e['quote'])[:400], 'representation': 'paraphrase' if t == 'act' else 'quote', 'method': m, 'accessed_at': x.get('accessed') or NOW, 'search_scope': None}
+    return {'source_id': sid, 'locator': loc, 'excerpt': re.sub(r'\s+', ' ', e['quote'])[:400], 'representation': 'paraphrase' if t == 'act' or (t in ('web', 'wiki_street') and x['text'].split(' | ')[0].find(e['quote']) < 0) else 'quote', 'method': m, 'accessed_at': x.get('accessed') or NOW, 'search_scope': None}
 def claim(cid, ek, kind, value, evidence, status, reason):
     assert cid not in claims, cid
     claims[cid] = {'claim_id': cid, 'entity_key': ek, 'source_id': None, 'claim_type': kind, 'value': value, 'evidence': evidence, 'status': status, 'review': review(reason), 'supersedes': [], 'confidence': None}

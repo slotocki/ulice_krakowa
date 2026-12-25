@@ -35,3 +35,28 @@ Odpowiedz krótko (do 8 wierszy): Rnn, PASS, ile fixed/kept, ile ustaleń fixed/
 - Etykiety zdarzeń pokazujemy w każdym języku po polsku tak, jak brzmi nazwa. Dopisek w nawiasie po polsku usuń, a informację o części ulicy podaj w tekście PL/EN/DE.
 - Nazwa zmieniona z innej = `name_changed`, nie `name_assigned`. „Pod koniec lat pięćdziesiątych” → zakres całej dekady. „W drugiej połowie XIX w.”, ale poświadczona w 1880 r. → 1851–1880.
 - Rozbieżne daty życia w źródłach, które panel cytuje: jedno krótkie zdanie w tekście albo flaga `circa_life_dates` z objaśnieniem w tekście.
+
+## Tura po recenzji raportów (paczki od R35)
+- Ustalenia pochodzą od recenzenta audytu; sprawdzaj je tak samo krytycznie. Homonimia wymaga dowodu: usuń flagę `homonym_risk`, gdy teczka nie wymienia innej osoby o tym imieniu i nazwisku (brak biogramu to nie homonimia).
+- Ustalenia dotyczące tytułu EN/DE obiektu albo komunikatu w interfejsie nie leżą w etykiecie: wynik `code` i dokładny proponowany tytuł w `note`.
+- Nagłówek „przywrócona” z zakresem lat: `{"kind":"restored","year":A,"end":B}` (B = koniec zakresu).
+
+## Paczka R37: uchwały dotąd nieprzypisane
+- `effect: abolished`, a nazwy później nie przywrócono: dodaj flagę `name_abolished` (interfejs pokaże: Rada Miasta zniosła tę nazwę, mapa wciąż ją zawiera), zdarzenie `act_adopted` z datą aktu i zdanie w PL/EN/DE: kiedy i, jeśli akt to mówi, dlaczego zniesiono nazwę. Nie pisz, że ulica nie istnieje. Nazwę przywróconą tym samym lub późniejszym aktem opisz bez tej flagi.
+- Akt znoszący nazwę bywa jedynym dowodem jej nadania („zgodnie z uchwałą nr 43 … z dnia 27 kwietnia 1970 r.”): wtedy `name_assigned` z tą datą i nagłówek `named`. „Obwieszczenie z 15 marca 1966 r. w sprawie skorowidza ulic” to tylko poświadczenie nazwy (`name_attested`, nagłówek `attested`), nie nadanie.
+- `part_renamed`: przemianowano tylko odcinek; w tekście napisz, który i na co; nagłówek dotyczy nazwy obiektu, nie odcinka.
+- Akt wymieniający nazwę będącą zwykłym słowem nie objaśnia pochodzenia: `etymology.basis` zostaje `name_only`.
+
+## Tura internetowa (paczki od R38)
+Nowe dowody mają id `S…`. Typ `web` (urząd, instytucja, prasa) może być dowodem `document` w `patronage` i `etymology`. Typ `wiki_street` (Wikipedia) nie może: opisuje osobę, ale nie dowodzi patronatu. `text` = dosłowny cytat, a po „ | Ustalenie ze strony:” streszczenie badacza; cytuj część przed kreską, gdy wystarcza. `research` to wniosek badacza, sprawdź go z dowodami.
+- `direct` i dowód `web` mówi wprost, że ulica (nazwa) upamiętnia tę osobę: `basis: document` w obu polach, wpisz osobę (daty, rola PL/EN/DE), usuń `homonym_risk` i `no_biography`, tekst bez „najprawdopodobniej”. Dowód `web` musi mówić o ULICY; sam biogram nie wystarcza.
+- `direct`, ale o ulicy mówi tylko `wiki_street`: `basis: name_only`, osoba wpisana, usuń `homonym_risk`, w tekście „według Wikipedii” / “according to Wikipedia” / „laut Wikipedia“ przy zdaniu, kogo ulica upamiętnia; cytuj ten dowód.
+- `strong_context`: `name_only`, zostaw `homonym_risk`, „najprawdopodobniej” w trzech językach i jedno zdanie, na czym to przypuszczenie się opiera (np. sąsiednie ulice), z dowodem.
+- `none`: opis bez zmian (`kept`, ustalenie `rejected` z notą „niczego nie znaleziono”), chyba że obecny tekst mówi więcej, niż pozwalają dowody.
+- Rok nadania ze strony internetowej wolno dodać tylko, gdy nie ma uchwały; nie zmieniaj dat z uchwał.
+- Obiekty z LOC: `turzymy_marii` to plac, nie ulica (kogo upamiętnia, nie potwierdzono wprost); `krakowiakow` to końcówka ulicy w Kryspinowie, poza Krakowem; `bulwar_lotnikow_wislanych` to dziś Bulwar Lotników Alianckich (uchwała CXII/1742/14 z 9 lipca 2014 r.; opis ma dotyczyć tej nazwy, nagłówek `named` 2014); `wiadukt_29_listopada` ma nazwę opisową. Nie wspominaj o dawnych błędach mapy.
+Badacze mogli zobaczyć, że stary opis się mylił; użytkownik ma dostać poprawną treść, a nie historię poprawek.
+- `none` z wątpliwością badacza (`research.reason`) co do osoby podanej w etykiecie: nie nazywaj jej „najprawdopodobniejszą”. Gdy równie dobrym kandydatem jest ktoś inny albo daty wykluczają osobę, `patronage.kind: unknown`, bez osób, a w tekście: do kogo z imienia i nazwiska odnosi się nazwa i że nie ustalono, o którą osobę chodzi. Gdy `reason` uznaje osobę z etykiety za najbardziej prawdopodobną, zostaw „najprawdopodobniej”.
+- Zmiana patrona (np. inny Kostrzewski, Kurozwęcki): popraw osobę, daty, rolę, `wiki` (usuń id hasła o innej osobie) i `category`; sprzeczność źródeł podaj jednym zdaniem.
+- `streets:pulkownika_barty`: uchwała (B1) ma literówkę „Sarty”; zdarzenie `name_changed` z dawnej nazwy, `label` w obecnym brzmieniu.
+- Dwóch patronów (Drozdowscy): `multiple_people` i obie osoby z danymi z dowodów.

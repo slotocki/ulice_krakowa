@@ -34,6 +34,143 @@
     ],
     "note": "M1 to hasło innej ulicy (Gzymsików): dowodzi istnienia wodewilu, nie motywu ani daty nadania tej nazwy (rok 1975 dotyczy ul. Gzymsików). Stąd nadal name_only."
    }
+  },
+  {
+   "ref": "streets:kredowa",
+   "reason": "B1 podaje akt nadania nazwy (27 kwietnia 1970 r.) i znosi ją 21 listopada 2001 r. jako nazwę prywatnej drogi dojazdowej.",
+   "fixed": {
+    "ref": "streets:kredowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „kredowy” (od kredy). Nadano ją uchwałą Rady Narodowej m. Krakowa z 27 kwietnia 1970 r. ulicy bocznej ul. Świetlanej. Rada Miasta zniosła tę nazwę uchwałą z 21 listopada 2001 r.; była to wówczas prywatna droga dojazdowa do budynków z adresami przy ul. Sodowej.",
+      "en": "The name is formed from the adjective “kredowy” (from “kreda”, chalk). It was given to a side street of ulica Świetlana by a resolution of the National Council of the City of Kraków (Rada Narodowa) of 27 April 1970. The City Council abolished the name by a resolution of 21 November 2001; at that time it was a private access road to buildings with addresses on ulica Sodowa.",
+      "de": "Der Name ist vom Adjektiv „kredowy“ (von „kreda“, Kreide) abgeleitet. Er wurde durch Beschluss des Nationalrats der Stadt Krakau (Rada Narodowa) vom 27. April 1970 einer Seitenstraße der ulica Świetlana gegeben. Der Stadtrat hob den Namen mit Beschluss vom 21. November 2001 auf; es handelte sich damals um eine private Zufahrt zu Gebäuden mit Adressen an der ulica Sodowa."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "nazwę ul. Kredowa /wg PESEL ul. Kredowa/ - nadaną ulicy bocznej ul. Świetlanej, biegnącej w kierunku zachodnim - zgodnie z uchwałą nr 43 Rady Narodowej m. Krakowa z dnia 27 kwietnia 1970 r."
+      },
+      {
+       "id": "B1",
+       "quote": "stanowiącej prywatną drogę dojazdową do budynków posiadających porządkową numerację adresową przypisaną do ul. Sodowej"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chalky",
+     "de": "Kreidig"
+    },
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Kredowa",
+      "precision": "day",
+      "start": "1970-04-27",
+      "end": null,
+      "original_label": "27 kwietnia 1970 r.",
+      "ev": {
+       "id": "B1",
+       "quote": "nazwę ul. Kredowa /wg PESEL ul. Kredowa/ - nadaną ulicy bocznej ul. Świetlanej, biegnącej w kierunku zachodnim - zgodnie z uchwałą nr 43 Rady Narodowej m. Krakowa z dnia 27 kwietnia 1970 r."
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Kredowa",
+      "precision": "day",
+      "start": "2001-11-21",
+      "end": null,
+      "original_label": "z dnia 2001-11-21",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XCI/873/01 z dnia 2001-11-21, § 1: 3. Znosi się, w Dzielnicy VIII, nazwę ul. Kredowa"
+      }
+     }
+    ],
+    "flags": [
+     "name_abolished"
+    ]
+   }
+  },
+  {
+   "ref": "streets:krakowiakow",
+   "reason": "Dopisano, że to ulica w Kryspinowie (rejestr GUGiK).",
+   "fixed": {
+    "ref": "streets:krakowiakow",
+    "category": "people_group",
+    "patronage": {
+     "kind": "collective",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od etnonimu „Krakowiacy” (najliczniejsza grupa etnograficzna Małopolski). Według rejestru państwowego jest to ulica w Kryspinowie; mapa pokazuje jej krótki odcinek przy granicy Krakowa.",
+      "en": "The name is formed from the ethnonym “Krakowiacy” (the most numerous ethnographic group in Lesser Poland). According to the national register it is a street in Kryspinów; the map shows a short section of it at the Kraków city limits.",
+      "de": "Der Name ist vom Volksnamen „Krakowiacy“ (die zahlenmäßig größte ethnografische Gruppe Kleinpolens) abgeleitet. Laut dem staatlichen Register ist es eine Straße in Kryspinów; die Karte zeigt ein kurzes Stück davon an der Krakauer Stadtgrenze."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "najliczniejsza grupa etnograficzna Małopolski"
+      },
+      {
+       "id": "S1",
+       "quote": "ulica Krakowiaków należy do Kryspinowa w gminie Liszki"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Cracovians",
+     "de": "Krakowiaken"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:krawiecka",
+   "reason": "Audyt cyklu 5: odwrócona etymologia.",
+   "fixed": {
+    "ref": "streets:krawiecka",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „krawiec”, oznaczającego rzemieślnika szyjącego odzież i bieliznę.",
+      "en": "The name is formed from the noun “krawiec” (tailor), a craftsman who sews clothing and linen.",
+      "de": "Der Name ist vom Substantiv „krawiec“ (Schneider) abgeleitet, einem Handwerker, der Kleidung und Wäsche näht."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "dziedzina rzemiosła i przemysłu zajmująca się szyciem odzieży i bielizny"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Tailor",
+     "de": "Schneider"
+    },
+    "events": [],
+    "flags": []
+   }
   }
  ]
 }

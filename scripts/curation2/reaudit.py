@@ -8,16 +8,22 @@ N = int(sys.argv[3]) if len(sys.argv) > 3 else 2
 P1, P2 = ROOTS = [A.ROOT / f'docs/audits/full/cycle_{i:02}' for i in (N - 1, N)]
 SYS = ['Odczytane z nazwy – bez dokumentu nadania', 'Odczytane z samej nazwy', 'Nie znaleźliśmy dokumentu, który by je potwierdzał.', 'Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.', 'Read from the name – no naming document', 'Read from the name alone', 'We found no document confirming it.', 'We found no source that states why the name was given.',
        'Aus dem Namen erschlossen – ohne Benennungsdokument', 'Nur aus dem Namen erschlossen', 'Ein bestätigendes Dokument haben wir nicht gefunden.', 'Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.', 'Zmiana geometrii', 'Opis lub zmiana przebiegu', 'Geometry changed', 'Route described or changed', 'Geometrieänderung', 'Verlauf beschrieben oder geändert']
+def forced():
+    """Obiekty do ponownego audytu niezaleznie od zmiany tekstu: partie zwrocone przez recenzje raportow (needs_reaudit)."""
+    f = A.ROOT / 'docs/audits/full/reviews/summary.json'
+    if N != 5 or not f.exists(): return set()
+    back = {b for b, v in A.J(f)['decisions'].items() if v == 'needs_reaudit'}; return {r for r, c in A.J(P1 / 'coverage.json')['objects'].items() if c.get('batch') in back}
 def norm(t):
     t = re.sub(r'(?m)^(Ilustracja|Image|Abbildung): .*$', '', t)  # podpis portretu: dane licencji z Commons, bez tresci o nazwie
     for x in SYS: t = t.replace(x, 'NAZWA')
     t = re.sub(r'(?i)\b(ok\.|c\.|ca\.|um) ?(?=1\d\d\d|20\d\d)', '', t)
     return re.sub(r'\s+', ' ', t).strip()
 if __name__ == '__main__':
+    FORCE = forced()
     cmd, rel = sys.argv[1:3]; ui = A.J(A.ROOT / f'staging/{rel}/audit/ui_objects.json'); old = A.J(P1 / 'packs/ui_objects_audited.json'); X = A.dossiers(); cov1 = A.J(P1 / 'coverage.json')['objects']
     feats = {f"{c}:{f['properties']['id']}": f['properties'] for c in ('streets', 'landmarks') for f in A.J(A.ROOT / f'staging/{rel}/data/krakow_{c}.geojson')['features']}; assert set(feats) == set(ui) == set(old) == set(cov1)
     if cmd == 'build':
-        ch = [r for r in cov1 if any(norm(ui[r]['text'][l]) != norm(old[r]['text'][l]) for l in ('pl', 'en', 'de'))]; B = {}
+        ch = [r for r in cov1 if any(norm(ui[r]['text'][l]) != norm(old[r]['text'][l]) for l in ('pl', 'en', 'de')) or r in FORCE]; B = {}
         F = collections.defaultdict(list); [F[f['ref']].append(f) for f in A.J(P1 / 'findings.json')]; (P2 / 'packs').mkdir(parents=True, exist_ok=True)
         size = 0; cur = []; t = []
         def flush():

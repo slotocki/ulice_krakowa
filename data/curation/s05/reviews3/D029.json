@@ -2,76 +2,6 @@
  "batch": "D029",
  "items": [
   {
-   "ref": "streets:jerzego_turowicza",
-   "reason": "Akt podaje samo imię i nazwisko, a W2 zna też aktora Jerzego Turowicza (ur. 1957); tekst dostał zastrzeżenie zgodne z flagą homonym_risk.",
-   "fixed": {
-    "ref": "streets:jerzego_turowicza",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Jerzy Turowicz",
-       "birth": 1912,
-       "death": 1999,
-       "wiki": "W1",
-       "role": {
-        "pl": "polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego”",
-        "en": "Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”",
-        "de": "polnischer Journalist und Publizist, Chefredakteur des „Tygodnik Powszechny“"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Jerzy Turowicz (ur. 10 grudnia 1912 w Krakowie, zm. 27 stycznia 1999 tamże) – polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego” (1945–1953 i 1956–1999)"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa odnosi się najprawdopodobniej do Jerzego Turowicza (1912–1999), polskiego dziennikarza i publicysty, redaktora naczelnego „Tygodnika Powszechnego”. Uchwałą Rady Miasta z 2002 r. nadano ją projektowanej ulicy, przecznicy ul. Księdza Józefa Tischnera.",
-      "en": "The name most probably refers to Jerzy Turowicz (1912–1999), a Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”. A City Council resolution of 2002 gave it to a planned street branching off ulica Księdza Józefa Tischnera.",
-      "de": "Der Name bezieht sich höchstwahrscheinlich auf Jerzy Turowicz (1912–1999), einen polnischen Journalisten und Publizisten, Chefredakteur des „Tygodnik Powszechny“. Durch einen Beschluss des Stadtrats von 2002 erhielt ihn eine geplante Querstraße der ulica Księdza Józefa Tischnera."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Jerzego Turowicza",
-      "precision": "day",
-      "start": "2002-06-26",
-      "end": null,
-      "original_label": "z dnia 2002-06-26",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom projektowanym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Jerzego Turowicza"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Uchwała podaje samo imię i nazwisko; spośród dwóch osób z W2 (dziennikarz 1912–1999, aktor ur. 1957) wskazano oczywiście bardziej znanego dziennikarza."
-   }
-  },
-  {
    "ref": "streets:jezuitow",
    "reason": "Uchwała nie wspomina kościoła ani klasztoru, więc nazwa odnosi się wprost do zakonu jako grupy; zmieniono indirect na collective, basis name_only bez zmian.",
    "fixed": {
@@ -386,6 +316,90 @@
      "date_conflict"
     ],
     "note": "M1 podaje rok urodzenia 1822, W1 pełną datę 4 czerwca 1821; na karcie 1821, rozbieżność w tekście."
+   }
+  },
+  {
+   "ref": "streets:jerzego_turowicza",
+   "reason": "S1 opisuje otwarcie ulicy redaktora „Tygodnika Powszechnego”, a S2 wymienia go wśród patronów ulic.",
+   "fixed": {
+    "ref": "streets:jerzego_turowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jerzy Turowicz",
+       "birth": 1912,
+       "death": 1999,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego”",
+        "en": "Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”",
+        "de": "polnischer Journalist und Publizist, Chefredakteur des „Tygodnik Powszechny“"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jerzy Turowicz (ur. 10 grudnia 1912 w Krakowie, zm. 27 stycznia 1999 tamże) – polski dziennikarz i publicysta, redaktor naczelny „Tygodnika Powszechnego” (1945–1953 i 1956–1999)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      },
+      {
+       "id": "S1",
+       "quote": "otrzymał ulicę w Łagiewnikach"
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy TUROWICZ (1995) – ulica (Podgórze)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jerzego Turowicza (1912–1999), polskiego dziennikarza i publicystę, redaktora naczelnego „Tygodnika Powszechnego”. Uchwałą Rady Miasta z 2002 r. nadano ją projektowanej ulicy, przecznicy ul. Księdza Józefa Tischnera.",
+      "en": "The name commemorates Jerzy Turowicz (1912–1999), a Polish journalist and commentator, editor-in-chief of “Tygodnik Powszechny”. A City Council resolution of 2002 gave it to a planned street branching off ulica Księdza Józefa Tischnera.",
+      "de": "Der Name erinnert an Jerzy Turowicz (1912–1999), einen polnischen Journalisten und Publizisten, Chefredakteur des „Tygodnik Powszechny“. Durch einen Beschluss des Stadtrats von 2002 erhielt ihn eine geplante Querstraße der ulica Księdza Józefa Tischnera."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "2/ ul. Jerzego Turowicza /wg PESEL ul. Turowicza/ - ulicy projektowanej w Dzielnicy IX, XI i XIII"
+      },
+      {
+       "id": "S1",
+       "quote": "otrzymał ulicę w Łagiewnikach"
+      },
+      {
+       "id": "S2",
+       "quote": "Jerzy TUROWICZ (1995) – ulica (Podgórze)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jerzego Turowicza",
+      "precision": "day",
+      "start": "2002-06-26",
+      "end": null,
+      "original_label": "z dnia 2002-06-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr CXVI/1067/02 z dnia 2002-06-26, § 1: 1. Nadaje się następujące nazwy niżej wymienionym ulicom projektowanym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Jerzego Turowicza"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona potwierdzają „Tygodnik Powszechny” (S1) i „Poczet Krakowski” (S2)."
    }
   }
  ]

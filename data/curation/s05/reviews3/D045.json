@@ -72,124 +72,6 @@
    }
   },
   {
-   "ref": "streets:marcina_borelowskiego_lelewela",
-   "reason": "Audytor ma rację: czas powstania ulicy jest tylko prawdopodobny, więc zastrzeżenie weszło do original_label. Skrócono też zapis dekady w EN i DE. Naturalny zapis dekad w wersji EN/DE.",
-   "fixed": {
-    "ref": "streets:marcina_borelowskiego_lelewela",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Marcin Borelowski",
-       "birth": 1829,
-       "death": 1863,
-       "wiki": "W1",
-       "role": {
-        "pl": "rzemieślnik, pułkownik powstania styczniowego",
-        "en": "craftsman and colonel of the January Uprising",
-        "de": "Handwerker und Oberst des Januaraufstands"
-       },
-       "ev": [
-        {
-         "id": "M1",
-         "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
-        },
-        {
-         "id": "W1",
-         "quote": "Marcin Maciej Borelowski, ps. „Lelewel” (ur. 29 października 1829 w Półwsiu Zwierzynieckim, zm. 6 lub 7 września 1863 w Sowiej Górze k. Batorza) – polski rzemieślnik, działacz społeczny i patriotyczny, pułkownik w powstaniu styczniowym"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza. Pod pseudonimem „Lelewel” brał udział w powstaniu 1863 r. jako pułkownik"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa odnosi się do Marcina Borelowskiego (1829–1863), pseudonim „Lelewel”, rzemieślnika i pułkownika powstania styczniowego, urodzonego na Półwsiu Zwierzynieckim. Ulica powstała prawdopodobnie pod koniec XIX w. W chwili włączenia Półwsia do Krakowa nosiła już tę nazwę, zapewne związaną z lokalną tradycją. W 1912 r. przemianowano ją na ulicę Joachima Lelewela, historyka; nazwę pierwotną przywrócono w latach pięćdziesiątych XX w., choć potocznie nadal mówiono tylko: ulica Lelewela.",
-      "en": "The name refers to Marcin Borelowski (1829–1863), known by the pseudonym “Lelewel”, a craftsman and colonel in the January Uprising who was born in Półwsie Zwierzynieckie. The street was probably created in the late 19th century. When Półwsie was incorporated into Kraków it already bore this name, presumably linked to local tradition. In 1912 it was renamed after the historian Joachim Lelewel; the original name was restored in the 1950s, although in everyday speech people still said only ulica Lelewela.",
-      "de": "Der Name bezieht sich auf Marcin Borelowski (1829–1863) mit dem Pseudonym „Lelewel“, einen Handwerker und Oberst im Januaraufstand, der in Półwsie Zwierzynieckie geboren wurde. Die Straße entstand wahrscheinlich gegen Ende des 19. Jahrhunderts. Bei der Eingemeindung von Półwsie nach Krakau trug sie bereits diesen Namen, der wohl mit der örtlichen Tradition zusammenhing. 1912 wurde sie nach dem Historiker Joachim Lelewel umbenannt; in den 1950er-Jahren erhielt sie den ursprünglichen Namen zurück, obwohl man im Alltag weiterhin nur ulica Lelewela sagte."
-     },
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
-      },
-      {
-       "id": "M1",
-       "quote": "w momencie owego włączenia nosiła już swą obecną nazwę, zapewne związaną z lokalną tradycją"
-      },
-      {
-       "id": "M1",
-       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
-      },
-      {
-       "id": "M1",
-       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
-      },
-      {
-       "id": "M1",
-       "quote": "W języku potocznym funkcjonuje jednak nadal tylko nazwa ul. Lelewela."
-      },
-      {
-       "id": "M1",
-       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "object_created",
-      "label": "Marcina Borelowskiego-Lelewela",
-      "precision": "range",
-      "start": 1890,
-      "end": 1899,
-      "original_label": "prawdopodobnie pod koniec XIX w.",
-      "ev": {
-       "id": "M1",
-       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
-      }
-     },
-     {
-      "type": "name_changed",
-      "label": "Joachima Lelewela",
-      "precision": "year",
-      "start": 1912,
-      "end": null,
-      "original_label": "W r. 1912",
-      "ev": {
-       "id": "M1",
-       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
-      }
-     },
-     {
-      "type": "name_changed",
-      "label": "Marcina Borelowskiego-Lelewela",
-      "precision": "range",
-      "start": 1950,
-      "end": 1959,
-      "original_label": "W latach pięćdziesiątych",
-      "ev": {
-       "id": "M1",
-       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
-      }
-     }
-    ],
-    "flags": [
-     "pseudonym_patron"
-    ],
-    "note": "Patron: Marcin Borelowski (pseudonim „Lelewel”), nie Joachim Lelewel (nazwa z 1912 r.). Dzielnica M zgodna z GIS. Powstanie ulicy pod koniec XIX w. jest w źródle tylko prawdopodobne (zastrzeżenie w original_label)."
-   }
-  },
-  {
    "ref": "streets:mariana_batki",
    "reason": "Uchwała z 2000 r. opisuje stan istniejący, więc zamiast zmiany przebiegu zapisano poświadczenie nazwy. Akt podaje imię i nazwisko patrona, stąd podstawa document w obu polach.",
    "fixed": {
@@ -437,6 +319,124 @@
      "monograph_district_neighbor"
     ],
     "note": "Dzielnica w haśle „Warszawskie” przyjęta jako sąsiednia część Starego Miasta (GIS: I); ta sama nazwa i typ."
+   }
+  },
+  {
+   "ref": "streets:marcina_borelowskiego_lelewela",
+   "reason": "Ulica nosiła tę nazwę już przed 1912 r., a w latach pięćdziesiątych ją przywrócono; zakres kończy się na zapisie z 1956 r.",
+   "fixed": {
+    "ref": "streets:marcina_borelowskiego_lelewela",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Borelowski",
+       "birth": 1829,
+       "death": 1863,
+       "wiki": "W1",
+       "role": {
+        "pl": "rzemieślnik, pułkownik powstania styczniowego",
+        "en": "craftsman and colonel of the January Uprising",
+        "de": "Handwerker und Oberst des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+        },
+        {
+         "id": "W1",
+         "quote": "Marcin Maciej Borelowski, ps. „Lelewel” (ur. 29 października 1829 w Półwsiu Zwierzynieckim, zm. 6 lub 7 września 1863 w Sowiej Górze k. Batorza) – polski rzemieślnik, działacz społeczny i patriotyczny, pułkownik w powstaniu styczniowym"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza. Pod pseudonimem „Lelewel” brał udział w powstaniu 1863 r. jako pułkownik"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Marcina Borelowskiego (1829–1863), pseudonim „Lelewel”, rzemieślnika i pułkownika powstania styczniowego, urodzonego na Półwsiu Zwierzynieckim. Ulica powstała prawdopodobnie pod koniec XIX w. W chwili włączenia Półwsia do Krakowa nosiła już tę nazwę, zapewne związaną z lokalną tradycją. W 1912 r. przemianowano ją na ulicę Joachima Lelewela, historyka; nazwę pierwotną przywrócono w latach pięćdziesiątych XX w., choć potocznie nadal mówiono tylko: ulica Lelewela.",
+      "en": "The name refers to Marcin Borelowski (1829–1863), known by the pseudonym “Lelewel”, a craftsman and colonel in the January Uprising who was born in Półwsie Zwierzynieckie. The street was probably created in the late 19th century. When Półwsie was incorporated into Kraków it already bore this name, presumably linked to local tradition. In 1912 it was renamed after the historian Joachim Lelewel; the original name was restored in the 1950s, although in everyday speech people still said only ulica Lelewela.",
+      "de": "Der Name bezieht sich auf Marcin Borelowski (1829–1863) mit dem Pseudonym „Lelewel“, einen Handwerker und Oberst im Januaraufstand, der in Półwsie Zwierzynieckie geboren wurde. Die Straße entstand wahrscheinlich gegen Ende des 19. Jahrhunderts. Bei der Eingemeindung von Półwsie nach Krakau trug sie bereits diesen Namen, der wohl mit der örtlichen Tradition zusammenhing. 1912 wurde sie nach dem Historiker Joachim Lelewel umbenannt; in den 1950er-Jahren erhielt sie den ursprünglichen Namen zurück, obwohl man im Alltag weiterhin nur ulica Lelewela sagte."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      },
+      {
+       "id": "M1",
+       "quote": "w momencie owego włączenia nosiła już swą obecną nazwę, zapewne związaną z lokalną tradycją"
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      },
+      {
+       "id": "M1",
+       "quote": "W języku potocznym funkcjonuje jednak nadal tylko nazwa ul. Lelewela."
+      },
+      {
+       "id": "M1",
+       "quote": "MARCIN BORELOWSKI (1829--1863), blacharz i studniarz; urodzony na Półwsiu Zwierzynieckim, syn murarza."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1890,
+      "end": 1899,
+      "original_label": "prawdopodobnie pod koniec XIX w.",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica powstała przed włączeniem Półwsia w obręb miasta Krakowa, prawdopodobnie pod koniec XIX w."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Joachima Lelewela",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "W r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "W r. 1912 przemianowano ją na ul. Joachima Lelewela (DRK 1912)."
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Marcina Borelowskiego-Lelewela",
+      "precision": "range",
+      "start": 1950,
+      "end": 1956,
+      "original_label": "W latach pięćdziesiątych (W 1956)",
+      "ev": {
+       "id": "M1",
+       "quote": "W latach pięćdziesiątych (W 1956) przywrócono nazwę pierwotną."
+      }
+     }
+    ],
+    "flags": [
+     "pseudonym_patron"
+    ],
+    "note": "Patron: Marcin Borelowski (pseudonim „Lelewel”), nie Joachim Lelewel (nazwa z 1912 r.). Dzielnica M zgodna z GIS. Powstanie ulicy pod koniec XIX w. jest w źródle tylko prawdopodobne (zastrzeżenie w original_label). Przywrócenie nazwy: lata pięćdziesiąte, najpóźniej 1956, bo z tego roku jest zapis przytoczony w M1."
    }
   }
  ]

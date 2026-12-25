@@ -1,0 +1,1270 @@
+{
+ "pack": "ARV-04",
+ "batches": [
+  {
+   "batch": "S08-AUDIT-B026",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:ludowa",
+     "verdict": "agree",
+     "checked": "Z M1 porównano wytyczenie w 1926 r., nazwę z 1928 r. i zastrzeżenie „prawdopodobnie” w PL, EN i DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lwa_landaua",
+     "verdict": "agree",
+     "checked": "Z W1 porównano rok urodzenia w obu kalendarzach (1908), śmierć 1968, Nobla z fizyki i role EN/DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludwika_nabielaka",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1804–1883 i pięć ról na karcie oraz skrót ról w tekstach; zgodne, stopień name_only właściwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludwika_pasteura",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1822–1895, chemika i prekursora mikrobiologii oraz formę Louis w EN/DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lipska",
+     "verdict": "missed",
+     "checked": "Z W1/W2 porównano dwa miasta o nazwie Lipsk i zastrzeżenie o nierozstrzygnięciu (zgodne) oraz obecność źródeł w panelu (brak sekcji).",
+     "severity": "P2",
+     "problem": "Panel podaje fakty z Wikipedii: „Noszą ją m.in. miasto w Saksonii (niem. Leipzig) i miasto w województwie podlaskim”, ale nie ma sekcji „Źródła”. Audytor dał sources=pass i sam powołał się na W2. Taki sam brak zgłoszono jako P2 w B032 (obroncow_poczty_gdanskiej), B034 (pana_tadeusza) i B036 (popielidow).",
+     "evidence": "W2: „Lipsk – miasto na prawach powiatu w Niemczech, w kraju związkowym Saksonia Lipsk – miasto w województwie podlaskim, w powiecie augustowskim”",
+     "fix": "Dodać W2 do etymology.ev, aby panel pokazał źródło „Wikipedia: Lipsk (ujednoznacznienie)”. Teksty PL, EN i DE bez zmian."
+    },
+    {
+     "ref": "streets:ludwika_idzikowskiego",
+     "verdict": "agree",
+     "checked": "Z W1 (zm. 13 lipca 1929) porównano kartę „ok. 1929”; ustalenie audytora o fałszywym „ok.” jest trafne, innych błędów brak.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:lusinska",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że pakiet nie ma dowodu, a panel pokazuje „Pochodzenie nieustalone” i nie dopisuje treści; ocena unresolved właściwa.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludwika_wegierskiego",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 17.03.1999 i brzmienie nazwy, z W1 datę 5 marca 1326 i tytuły; fałszywe „ok. 1326” audytor wykrył.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludwika_bierkowskiego",
+     "verdict": "agree",
+     "checked": "Z W1 (zm. 27 czerwca 1860) porównano kartę, tekst i role; fałszywe „ok. 1860” audytor wykrył, reszta zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludwika_hieronima_morstina",
+     "verdict": "agree",
+     "checked": "Z B1 porównano datę 11.07.2001, początkowy odcinek Lasowiska i przedłużenie na południowy wschód, z W1 lata i role; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:libertowska",
+     "verdict": "agree",
+     "checked": "Sprawdzono brak dowodów i pusty, uczciwy panel „Pochodzenie nieustalone”; ocena unresolved właściwa.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ludzmierska",
+     "verdict": "false",
+     "checked": "Z B1 porównano 14.06.1991 i zmianę K. Marksa na Ludźmierską (zgodne), a ustalenie audytora z regułą AUDIT.md o stopniu name_only.",
+     "severity": "P1",
+     "problem": "Ustalenie P1 „Zły stopień wiedzy” i poprawka knowledge=documented są nietrafne: uchwała nie objaśnia nazwy, więc name_only jest prawidłowe. Słuszna była tylko uwaga, że etykieta „bez dokumentu nadania” przeczy uchwale; to P2, zgłaszane tak w B030 i B033. Wzorem nie może być ul. Leśna, bo jej stopień documented jest zawyżony z tego samego powodu.",
+     "evidence": "AUDIT.md: „„Odczytane z samej nazwy” przy cytowanej uchwale jest prawidłowe, jeśli uchwała nie wyjaśnia nazwy”; B1: „79/ ul. K. Marksa - na ul. Ludźmierską” (bez motywacji)",
+     "fix": "Zostawić knowledge=name_only i teksty PL/EN/DE. Wystarcza obecna etykieta z js/i18n.js: „Odczytane z samej nazwy” / “Read from the name alone” / „Nur aus dem Namen erschlossen“."
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1. Jedno ustalenie P1 (ludzmierska) jest nietrafne co do stopnia wiedzy; przeoczono brak źródła przy ul. Lipskiej (P2)."
+  },
+  {
+   "batch": "S08-AUDIT-B027",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:malborska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od miasta Malbork i zgodność EN/DE; brak dowodów i daty pokazane wprost.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:magnolii",
+     "verdict": "agree",
+     "checked": "Z W1 porównano „ozdobne drzewo lub krzew” oraz literal Magnolia/Magnolie; zgodne, W2 słusznie pominięte.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mariana_czuchnowskiego",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 16.10.1996, Dzielnicę X i dotychczasowy brak nazwy, z W1 lata 1909–1991 i role; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mahatmy_gandhiego",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1869–1948 i role na karcie oraz w tekstach; zgodne, patron jednoznaczny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:margaretek",
+     "verdict": "agree",
+     "checked": "Sprawdzono formę dopełniacza liczby mnogiej i odpowiedniki ox-eye daisy/Margerite; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:macieja_wielgusa",
+     "verdict": "agree",
+     "checked": "Z B1 porównano datę 4.07.2007 i pełne nazwisko; astrofizyk z W1 (ur. 1986) słusznie odrzucony, niewiedza o osobie podana w PL, EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:madera",
+     "verdict": "agree",
+     "checked": "Z B1 porównano datę 23.01.2002 i rok w nagłówku; akt nie objaśnia nazwy, więc „Pochodzenie nieustalone” jest właściwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:malownicza",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 22.04.1998 i Dzielnicę VII; odczyt przymiotnika poprawny, a mylącą etykietę „bez dokumentu nadania” audytor odnotował jako już zmienioną.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:maksymiliana_i_aleksandra_gierymskich",
+     "verdict": "agree",
+     "checked": "Z W1 porównano braterstwo, lata 1850–1901 i opis malarza; fałszywe „ok. 1901” audytor wykrył, brak biogramu Maksymiliana jest jawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:macieja_miechowity",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1457–1523 i pięć ról na karcie oraz ich skrót w tekstach; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:macieja_moraczewskiego",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 11.10.2000 i Dzielnicę VIII, z W1 lata 1840–1928 i zawód; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:macieja_kalenkiewicza",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 27.09.1995, z W1 stopień, cichociemnego i AK; niepewny jest tylko dzień urodzenia, więc ustalenie o fałszywym „ok. 1906” jest trafne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny i ustalenia w próbie są trafne, noty odnoszą się do konkretnych dowodów; brak uwag."
+  },
+  {
+   "batch": "S08-AUDIT-B028",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:marzanny",
+     "verdict": "agree",
+     "checked": "Sprawdzono dwa odczytania słowa (imię, kukła) i zastrzeżenie o nierozstrzygnięciu w PL, EN i DE; komplet i zgodność.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:michala_hutnika",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że przy braku dowodów panel podaje samo imię i nazwisko z komunikatem o braku biogramu; EN/DE zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:merkuriusza_polskiego",
+     "verdict": "agree",
+     "checked": "Z W1 porównano 3.01.1661, Kraków i „najstarszą zachowaną” gazetę oraz zastrzeżenie zapewne/probably/vermutlich; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mala",
+     "verdict": "agree",
+     "checked": "Z M1 porównano pierwszą połowę XIX w., przecznicę Smoleńską (1880), nadanie w 1881 r. i plan z 1885 r.; X1 o innych ulicach słusznie pominięty.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:marii_kownackiej",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 19.04.1995, Dzielnicę XVII i przedłużenie ul. Mortkowicz-Olczakowej, z W1 lata i role; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:matematykow_krakowskich",
+     "verdict": "agree",
+     "checked": "Porównano tekst z W1: panel nie przypisuje nazwy szkole matematycznej, tylko odczytuje wyrażenie; EN/DE wierne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:michala_i_stanislawa_jaglarzow",
+     "verdict": "agree",
+     "checked": "Sprawdzono dwóch patronów, liczbę mnogą i jawny brak biogramów; W1 o Bieżanowie słusznie nieużyty.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mateusza_birkuta",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 16.07.1997 i Dzielnicę XVII, z W1/W2 postać fikcyjną, zawód, film i rok 1976 oraz tytuły EN/DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:marii_jasnorzewskiej",
+     "verdict": "agree",
+     "checked": "Z W1 porównano nazwisko, lata 1891–1945 i role; fałszywe „ok. 1945” audytor wykrył, reszta zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mala_gora",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt wyrażenia i literal Little Hill/Kleiner Hügel; W1 o Bieżanowie nie wspomina nazwy i słusznie nie jest źródłem.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:marii_jaremy",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1908–1958 i trzy role z ich odpowiednikami EN/DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:medyczna",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i literal Medical/Medizinisch przy braku dowodów; żadnych dopisanych faktów.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny w próbie są zgodne z dowodami, fałszywe „ok.” przy Jasnorzewskiej wykryto; brak uwag."
+  },
+  {
+   "batch": "S08-AUDIT-B029",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:mieczyslawa_wrony",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1903–1961 i oba zawody oraz ich przekłady; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mikolaja_jaskra",
+     "verdict": "agree",
+     "checked": "Z W1 porównano mianownik Jaskier, rok 1504 i role; pominięcie spornego roku śmierci (1560 lub 1539) jest uczciwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mogilki",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie zdrobnienia „mogiłka” w trzech językach; W1 o Piaskach Wielkich nie dotyczy nazwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mikolaja_gerlaha",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 11.10.2000, Dzielnicę XVII i pełne nazwisko (zgodne) oraz ostrzeżenie o homonimach z zawartością dowodów (bez oparcia).",
+     "severity": "P2",
+     "problem": "Karta twierdzi: „To samo nazwisko nosiło więcej znanych osób, więc nazwa może upamiętniać kogoś innego”, a pakiet nie zawiera żadnej osoby o tym nazwisku. Nagłówek „Prawdopodobny patron (z brzmienia nazwy)” przeczy też etykiecie „Potwierdzone w źródle”. Ten sam błąd audytor B027 zgłosił jako P2 przy streets:macieja_debskiego.",
+     "evidence": "B1: „ul. Mikołaja Gerlaha /wg PESEL ul. Gerlaha/”; W1 dotyczy Kantorowic; nota: „brak biogramu w dowodach”",
+     "fix": "Usunąć flagę homonym_risk, zostawić no_biography i basis=document. Karta PL: „Patron nazwy: Mikołaj Gerlah. Nie znaleźliśmy biogramu tej osoby.”; EN: “Named after: Mikołaj Gerlah. We found no biography of this person.”; DE: „Benannt nach: Mikołaj Gerlah. Wir haben keine Biografie dieser Person gefunden.“ Teksty etymologii bez zmian."
+    },
+    {
+     "ref": "streets:mikolaja_wierzynka",
+     "verdict": "agree",
+     "checked": "Z W1 porównano istnienie starszego i młodszego Wierzynka; panel nie wybiera osoby i mówi o tym w PL, EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:michala_korpala",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 24.05.1995 i przecznicę Komuny Paryskiej, z W1 daty 1854–1915; fałszywe „ok.” audytor wykrył, ostrzeżenie o homonimie ma oparcie w ojcu rzeźbiarza.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mieczyslawa_kamberskiego",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 14.05.1997, z W1 lata 1896–1962, zawód i firmę „E.Freege”; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:miedziana",
+     "verdict": "agree",
+     "checked": "Z M1 porównano 1912 r., bezimienną drogę, dojazd do awaryjnego mostu i brak znanej motywacji; wtrącone „Mikołajska” słusznie pominięte.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:michala_zaka",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 17.07.1996, Dzielnicę XI i pełne nazwisko (zgodne) oraz ostrzeżenie o homonimach z zawartością dowodów (bez oparcia).",
+     "severity": "P2",
+     "problem": "Karta twierdzi: „To samo nazwisko nosiło więcej znanych osób, więc nazwa może upamiętniać kogoś innego”, a pakiet nie zawiera żadnej osoby o tym nazwisku. Nagłówek „Prawdopodobny patron (z brzmienia nazwy)” przeczy też etykiecie „Potwierdzone w źródle”. Ten sam błąd audytor B027 zgłosił jako P2 przy streets:macieja_debskiego.",
+     "evidence": "B1: „ul. Michała Żaka - położonej w Dzielnicy XI”; innych dowodów brak, nota: „brak biogramu w dowodach”",
+     "fix": "Usunąć flagę homonym_risk, zostawić no_biography i basis=document. Karta PL: „Patron nazwy: Michał Żak. Nie znaleźliśmy biogramu tej osoby.”; EN: “Named after: Michał Żak. We found no biography of this person.”; DE: „Benannt nach: Michał Żak. Wir haben keine Biografie dieser Person gefunden.“ Teksty etymologii bez zmian."
+    },
+    {
+     "ref": "streets:mirtowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od mirtu i literal Myrtle/Myrten przy braku dowodów; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:michala_wolodyjowskiego",
+     "verdict": "agree",
+     "checked": "Z W1 porównano postać z Trylogii i zastrzeżenie zapewne/probably/vermutlich; zgodne, brak daty pokazany.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mieczyslawa_medweckiego",
+     "verdict": "agree",
+     "checked": "Z W1 porównano datę 7 czerwca 1904, śmierć w 1939 r. i pierwszeństwo wśród poległych lotników; fałszywe „ok. 1904” audytor wykrył.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1. Przy Gerlahu i Żaku przeoczono niepoparte twierdzenie o innych znanych osobach o tym nazwisku (P2)."
+  },
+  {
+   "batch": "S08-AUDIT-B030",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:na_kozlowce",
+     "verdict": "agree",
+     "checked": "Sprawdzono mianownik „Kozłówka” i zgodność trzech wersji; przy braku dowodów nie dopisano historii.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_lotnisko",
+     "verdict": "agree",
+     "checked": "Porównano tekst z W1: portu Balice nie podano jako motywu; słowo „lotnisko” oddane poprawnie, jest ostrzeżenie o odcinku 43 m.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:muzykow",
+     "verdict": "agree",
+     "checked": "Sprawdzono dopełniacz liczby mnogiej, zbiorowy charakter i literal Musicians’/Musiker; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_budzyniu",
+     "verdict": "agree",
+     "checked": "Sprawdzono mianownik „Budzyń” i zgodność EN/DE; brak dowodów, brak dopisanych faktów.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mostowa",
+     "verdict": "agree",
+     "checked": "Z M1 porównano most z lat 1844–1846, ulicę od pl. Wolnica i nazwy mostu; lat budowy mostu nie podano jako daty nadania.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:morwowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od morwy i literal Mulberry/Maulbeer; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:myslenicka",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od Myślenic w trzech językach; W1 o Swoszowicach słusznie nieużyty.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:morawianskiego",
+     "verdict": "agree",
+     "checked": "Porównano samo nazwisko z W1 (Prachtel-Morawiański); panel nie przypisuje osoby i mówi o tym w PL, EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_blonie",
+     "verdict": "agree",
+     "checked": "Porównano W1–W3 (tylko położenie) z tekstem: odczytano rzeczownik „błonie”, bez przypisania do krakowskich Błoń; EN/DE zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mlynska",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że X1 dotyczy innej ulicy, a panel daje tylko odczyt przymiotnika „młyński”; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:mlodej_polski",
+     "verdict": "agree",
+     "checked": "Z M1 porównano cezurę 1959 r., odcinek ul. L. Rydla, rolę Bronowic i zastrzeżenie „zapewne”; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_pokusie",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie słowa „pokusa” i jawnie nieznaną motywację w PL, EN i DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny w próbie są trafne, motywów z niepowiązanych artykułów nie dopisano; brak uwag."
+  },
+  {
+   "batch": "S08-AUDIT-B031",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:nad_struga",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt słowa „struga” i odpowiedniki brook/Bach; Sudołu Dominikańskiego z W1 nie podano jako motywu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nad_jarem",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt słowa „jar”, przekłady i ostrzeżenie o odcinku 6 m przy granicy; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nawojowska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od miejscowości Nawojowa i zgodność EN/DE; brak dowodów i daty pokazane.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nad_dlubnia",
+     "verdict": "agree",
+     "checked": "Z W1 porównano znaczenia słowa Dłubnia; przyimek „nad” uzasadnia rzekę, EN/DE zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_wiankach",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „wianek” i odpowiedniki wreath/Kranz przy braku dowodów; bez dopisanego obrzędu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nadbrzezna",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i literal Riverside/Am Ufer; nie wskazano konkretnej rzeki, co jest właściwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_przejsciu",
+     "verdict": "missed",
+     "checked": "Z M1 porównano plan z 1785 r., rozebranie murów, przejście Szeroka–Dajwór i rok 1928 (zgodne) oraz naturalność EN i DE.",
+     "severity": "P2",
+     "problem": "EN „an unnamed lane ending blindly at the city wall” to kalka z „kończący się ślepo”, nienaturalna w opisie ulicy; audytor dał translations=pass, choć w tej samej partii zgłaszał inne kalki w EN.",
+     "evidence": "M1: „Jako bezimienny zaułek, kończący się ślepo przy murze miejskim, widoczna jest na P 1785”",
+     "fix": "EN, drugie zdanie: “On a plan of 1785 it was an unnamed lane, a dead end stopping at the city wall.” PL i DE bez zmian."
+    },
+    {
+     "ref": "streets:narcyza_wiatra",
+     "verdict": "agree",
+     "checked": "Z W1 porównano lata 1907–1945, ruch ludowy, BCh i AK oraz role EN/DE; zgodne, patron oznaczony jako prawdopodobny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_zagorku",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „zagórek” i odpowiedniki hillock/Hügel; W1 o Skotnikach słusznie pominięty.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_wirach",
+     "verdict": "agree",
+     "checked": "Porównano B1 (ustala tylko przebieg) z osią dziejów; ustalenie o mylącej etykiecie „Zmiana geometrii” trafne, „zapewne” zachowane w EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:na_szaniec",
+     "verdict": "agree",
+     "checked": "Z M1, B1 i B2 porównano rok 1977, Krupską, 14.06.1991, szaniec FS 16 i akt z 2000 r.; ustalenie o etykiecie „Zmiana geometrii” trafne, reszta zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nad_sudolem",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że X1 dotyczy innej drogi (dziś Rusznikarska), a panel odczytuje tylko nazwę potoku; EN/DE zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1, ustalenia o „Zmianie geometrii” trafne. Przeoczono kalkę w EN przy ul. Na Przejściu (P2)."
+  },
+  {
+   "batch": "S08-AUDIT-B032",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:nowa",
+     "verdict": "agree",
+     "checked": "Z M1 porównano związek z pl. Nowym, plany z 1785 i 1844 r., Rybną, nadanie w 1881 r. i zastrzeżenia źródła; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:obozowa",
+     "verdict": "agree",
+     "checked": "Porównano W1 (Stalag 369) z tekstem: związku nie dopisano, odczytano tylko przymiotnik; EN/DE wierne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nowohucka",
+     "verdict": "agree",
+     "checked": "Z M1 porównano rok 1965, przedłużenie ul. Powstańców Wielkopolskich i dawną Płaszowską; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:niecala",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że X1 (dziś Zamenhofa) dotyczy innej ulicy, a tekst jest samym odczytem przymiotnika; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nierowna",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie przymiotnika i literal Uneven/Uneben; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nefrytowa",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 16.10.1996, Dzielnicę XII i odczyt od nefrytu (zgodne) oraz etykietę stopnia wiedzy z listą źródeł (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Nefrytowa”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:niebyla",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 14.05.1997, Dzielnicę XVII i odczyt słowa „niebyły” (zgodne) oraz etykietę stopnia wiedzy z listą źródeł (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Niebyła”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:obozna",
+     "verdict": "agree",
+     "checked": "Z M1 porównano lata 1850–1855, szaniec FS 10, przekaz ustny o obozie, Miechowską 1912 i Oboźną 1917; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:niebieska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i literal Blue/Blau przy braku dowodów; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nowoorawska",
+     "verdict": "agree",
+     "checked": "Sprawdzono rozkład nazwy na „nowo-” i „orawska” oraz jego przekłady; poprawne, bez dopisanych faktów.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:nieszawska",
+     "verdict": "missed",
+     "checked": "Z W2 (trzy miejscowości) i flagą homonym_unresolved porównano tekst panelu; niepewności nie pokazano w żadnym języku.",
+     "severity": "P2",
+     "problem": "Panel mówi tylko „Nazwa utworzona od nazwy miejscowości Nieszawa”, choć nota i flaga homonym_unresolved stwierdzają, że nie wiadomo, o którą z trzech miejscowości chodzi. Audytor zauważył homonim, ale uznał flagę wewnętrzną za wystarczającą; użytkownik jej nie widzi. Przy ul. Lipskiej taka niewiadoma jest podana w tekście.",
+     "evidence": "W2: „3 miejscowości w Polsce: Nieszawa – miasto w woj. kujawsko-pomorskim […] Nieszawa – wieś w woj. lubelskim […] Nieszawa – wieś w woj. wielkopolskim”",
+     "fix": "PL: „Nazwa utworzona od nazwy miejscowości Nieszawa. Noszą ją m.in. miasto w województwie kujawsko-pomorskim i wieś w województwie lubelskim; nie ustalono, o którą miejscowość chodzi.” EN: “The name is derived from the place name Nieszawa. It is borne by, among others, a town in Kuyavian-Pomeranian Voivodeship and a village in Lublin Voivodeship; it has not been established which place is meant.” DE: „Der Name ist vom Ortsnamen Nieszawa abgeleitet. So heißen unter anderem eine Stadt in der Woiwodschaft Kujawien-Pommern und ein Dorf in der Woiwodschaft Lublin; es ist nicht geklärt, welcher Ort gemeint ist.“ Dodać W2 do źródeł."
+    },
+    {
+     "ref": "streets:niewielka",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt „niewielka” = mała oraz small/klein; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1. Przeoczono niepokazaną niepewność przy ul. Nieszawskiej i etykietę „bez dokumentu nadania” przy dwóch ulicach z uchwałą (P2, etykieta już poprawiona)."
+  },
+  {
+   "batch": "S08-AUDIT-B033",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:ofiar_dabia",
+     "verdict": "agree",
+     "checked": "Z M1 porównano rok 1977, egzekucję 15.01.1945 i sprawców w trzech językach; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:olchowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od olchy i odpowiedniki alder/Erle; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:orlich_gniazd",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 19.04.1995, z W1 zamki i warownie między Krakowem a Częstochową; ustalenie o etykiecie „bez dokumentu nadania” trafne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ogorkowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od ogórka i odpowiedniki cucumber/Gurke; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:okreglik",
+     "verdict": "agree",
+     "checked": "Sprawdzono brak dowodów i neutralny panel „Pochodzenie nieustalone” z kategorią „Inne”; ocena właściwa.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ogrodnicza",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i odpowiedniki horticulture/Gartenbau; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:organki",
+     "verdict": "agree",
+     "checked": "Sprawdzono dwa znaczenia słowa i jawnie nieznany powód użycia w PL, EN i DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ogrodniczek",
+     "verdict": "agree",
+     "checked": "Z M1 porównano ok. 1935 r., Urzędniczą Boczną, zmianę w 1951 r. i „prawdopodobnie” przy jurydyce Ogrodniki; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:opalowa",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 2.07.2003 i położenie w Dzielnicy XII; ustalenie o etykiecie „bez dokumentu nadania” trafne, odczyt od opalu poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:olszanicka",
+     "verdict": "agree",
+     "checked": "Porównano W1 (Olszanica w Dzielnicy VII) z odczytem nazwy i kategorią miejsca w Krakowie; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:odrzanska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od Odry i egzonim Oder w EN/DE; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:odmetowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „odmęt” (wir, głęboka toń) i jego przekłady; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny i ustalenia w próbie są trafne, także te o etykiecie „bez dokumentu nadania”; brak uwag."
+  },
+  {
+   "batch": "S08-AUDIT-B034",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:parkowa",
+     "verdict": "agree",
+     "checked": "Z M1 i B1 porównano park z 1896 r., przebudowę 1849–1855, Wolską do 1917 r. i odcinek Czyżówki z 27.09.1995; zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pawla_jasienicy",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 16.07.1997, z W1 nazwisko Beynar, lata 1909–1970 i tytuły esejów; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pielegniarek",
+     "verdict": "agree",
+     "checked": "Z M1 porównano ok. 1934 r., Prądnicką Boczną I, zmianę w 1951 r., szpital i wzór nazw odzawodowych; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ostrow",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie słowa „ostrów” i przekłady Islet/Insel; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:piasta_kolodzieja",
+     "verdict": "agree",
+     "checked": "Z W1 porównano legendarnego protoplastę i Rzepichę; brak dat i oznaczenie prawdopodobnego patrona właściwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:osikowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od osiki i odpowiedniki aspen/Espe; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ostatnia",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „krańcowa, najdalsza” i jego przekłady; bez twierdzeń o położeniu ulicy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:paproci",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od paproci i odpowiedniki fern/Farn; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:orzechowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono oba znaczenia słowa „orzech” (drzewo, owoc) w PL, EN i DE; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:piaszczysta",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i odpowiedniki sandy/sandig; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:piaskowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że X1 dotyczy dawnej nazwy Karmelickiej i go nie użyto; odczyt „piaskowy” poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pamietna",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika i odpowiedniki memorable/denkwürdig; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny w próbie są zgodne z M1, B1 i W1; brak uwag."
+  },
+  {
+   "batch": "S08-AUDIT-B035",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:pod_sowincem",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 14.06.1991, dawną nazwę Leśna i granice odcinka (zgodne) oraz etykietę stopnia wiedzy z listą źródeł (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „ul. Leśna na odcinku od ul. Do Kopca do ul. Zakamycze - na ul. Pod Sowińcem”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:podbialowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od podbiału i odpowiedniki coltsfoot/Huflattich; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pod_debami",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 16.07.1997 i dotychczasowy brak nazwy (zgodne) oraz etykietę stopnia wiedzy z tekstem o uchwale (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Pod Dębami”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:pod_pomnikiem",
+     "verdict": "agree",
+     "checked": "Porównano W1 (bez wzmianki o pomniku) z tekstem, który nie wskazuje pomnika; zastrzeżenie jest w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pocztowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono, że X1 (dziś Zamkowa) dotyczy innej ulicy, a tekst odczytuje tylko przymiotnik; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podbagnie",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od „bagno” z „pod” w znaczeniu „przy” i przekłady; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pod_gajem",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od „gaj” i odpowiedniki grove/Hain; zgodne, bez dopisanego motywu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pod_szancami",
+     "verdict": "agree",
+     "checked": "Porównano W1 o forcie z tekstem: motywu nie dopisano; „szaniec” objaśniony i przełożony poprawnie.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pod_strzecha",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „strzecha” i odpowiedniki thatched roof/Strohdach; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pieciu_stawow",
+     "verdict": "agree",
+     "checked": "Porównano W1 o dolinie tatrzańskiej z tekstem: związku nie dopisano; jest ostrzeżenie o odcinku 9 m.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pod_gwiazdami",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 20.06.2001 i Dzielnicę XIII (zgodne) oraz etykietę stopnia wiedzy z tekstem o uchwale (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym […] 9/ ul. Pod gwiazdami”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:podgwiezdna",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt przymiotnika „podgwiezdny” i jego przekłady; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1. Przy trzech ulicach z uchwałą nie odnotowano mylącej etykiety „bez dokumentu nadania” (P2, już poprawiona w js/i18n.js)."
+  },
+  {
+   "batch": "S08-AUDIT-B036",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:poroninska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od Poronina w trzech językach; bez dopisanych faktów.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:popielnik",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „popielnik” i literal Ash pit/Aschengrube; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:poreba",
+     "verdict": "agree",
+     "checked": "Sprawdzono objaśnienie „poręba” i odpowiedniki clearing/Lichtung; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podmilow",
+     "verdict": "agree",
+     "checked": "Sprawdzono brak dowodów i uczciwy panel „Pochodzenie nieustalone”; ocena właściwa.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:polsad",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 24.05.1995 i położenie ronda; akt ani W1 nie objaśniają nazwy, więc pochodzenie słusznie zostaje nieustalone.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podhalnie",
+     "verdict": "agree",
+     "checked": "Z B1 porównano 18.09.1996 i zmianę brzmienia punktu 139 uchwały z 1977 r.; roku nadania słusznie nie podano.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podhalanska",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od Podhala i opis krainy w trzech językach; zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podworkowa",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt od „podwórko” i odpowiedniki courtyard/Hof; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:podlesna",
+     "verdict": "agree",
+     "checked": "Sprawdzono odczyt „podleśny” i ostrzeżenie o odcinku 7 m przy granicy; poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:porfirowa",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 16.07.1997 i Dzielnicę VIII oraz odczyt od porfiru (zgodne), a także etykietę stopnia wiedzy z listą źródeł (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 11/ ul. Porfirowa”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:podole",
+     "verdict": "missed",
+     "checked": "Z B1 porównano 23.04.2008 i oba odczytania nazwy w trzech językach (zgodne) oraz etykietę stopnia wiedzy z listą źródeł (sprzeczne).",
+     "severity": "P2",
+     "problem": "Panel w pakiecie podaje „Odczytane z nazwy – bez dokumentu nadania”, a zarazem pokazuje rok nazwy i uchwałę z relacją nadania lub zmiany nazwy. Nieudokumentowany jest motyw, nie nadanie. Audytorzy partii B030 i B033 zgłosili tę samą sprzeczność jako P2, tu jej nie odnotowano.",
+     "evidence": "B1: „Nadaje się następujące nazwy: 3/ ul. Podole /wg PESEL ul. Podole/”",
+     "fix": "Etykieta PL: „Odczytane z samej nazwy”; EN: “Read from the name alone”; DE: „Nur aus dem Namen erschlossen“. Bieżący js/i18n.js ma już te brzmienia, więc danych nie trzeba zmieniać; stopień name_only pozostaje."
+    },
+    {
+     "ref": "streets:podskale",
+     "verdict": "agree",
+     "checked": "Z M1 porównano osadę z XIII w., wytyczenie pod koniec XVIII w. i pierwszy zapis w 1900 r.; zgodne z nagłówkiem i osią.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Brak przeoczonych P0/P1. Przy Porfirowej i Podolu nie odnotowano mylącej etykiety „bez dokumentu nadania” (P2, już poprawiona w js/i18n.js)."
+  }
+ ]
+}

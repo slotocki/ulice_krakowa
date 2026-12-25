@@ -130,76 +130,6 @@
    }
   },
   {
-   "ref": "streets:marszalka_mikolaja_wolskiego",
-   "reason": "Akt podaje tylko tytuł, imię i nazwisko, a W1 wymienia kilku Mikołajów Wolskich, więc utożsamienie jest wnioskiem; tekst w trzech językach mówi teraz „najprawdopodobniej”.",
-   "fixed": {
-    "ref": "streets:marszalka_mikolaja_wolskiego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Mikołaj Wolski",
-       "birth": 1553,
-       "death": 1630,
-       "wiki": null,
-       "role": {
-        "pl": "marszałek wielki koronny",
-        "en": "Grand Marshal of the Crown of Poland",
-        "de": "Großmarschall der polnischen Krone"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Mikołaj Wolski (1553–1630) z Podhajec, h. Półkozic – marszałek wielki koronny, marszałek nadworny koronny"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "ul. Marszałka Mikołaja Wolskiego"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa odnosi się najprawdopodobniej do Mikołaja Wolskiego (1553–1630), marszałka wielkiego koronnego. Nadano ją w 2003 r. bezimiennej dotąd ulicy w Dzielnicy VII, przecznicy z ul. Orlej.",
-      "en": "The name most probably refers to Mikołaj Wolski (1553–1630), Grand Marshal of the Crown of Poland. It was assigned in 2003 to a previously unnamed street in district VII, a side street off Orla Street.",
-      "de": "Der Name bezieht sich höchstwahrscheinlich auf Mikołaj Wolski (1553–1630), Großmarschall der polnischen Krone. Er wurde 2003 einer bis dahin namenlosen Straße im Stadtbezirk VII verliehen, die von der ulica Orla abzweigt."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "ul. Marszałka Mikołaja Wolskiego /wg PESEL ul. Marszałka Wolskiego/ - położonej w Dzielnicy VII, przecznicy z ul. Orlej"
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Marszałka Mikołaja Wolskiego",
-      "precision": "day",
-      "start": "2003-03-26",
-      "end": null,
-      "original_label": "Uchwała nr IX/77/03 z dnia 2003-03-26",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr IX/77/03 z dnia 2003-03-26, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Marszałka Mikołaja Wolskiego"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Akt nie zawiera biogramu; spośród osób ze strony ujednoznaczniającej W1 tylko Mikołaj Wolski (1553–1630) był marszałkiem."
-   }
-  },
-  {
    "ref": "streets:mariana_raciborskiego",
    "reason": "Naturalny zapis dekad w wersji angielskiej. Jednolity zapis: 1935–1939 → 1930–1939.",
    "fixed": {
@@ -609,6 +539,98 @@
     ],
     "flags": [],
     "note": "Żywa pagina „Piscaria” pozostawiona w cytacie z OCR."
+   }
+  },
+  {
+   "ref": "streets:marszalka_mikolaja_wolskiego",
+   "reason": "Uchwała podaje pełne imię i nazwisko, a źródło z internetu wskazuje, o którą osobę chodzi; tekst podaje, kto to twierdzi.",
+   "fixed": {
+    "ref": "streets:marszalka_mikolaja_wolskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Mikołaj Wolski",
+       "birth": 1553,
+       "death": 1630,
+       "wiki": null,
+       "role": {
+        "pl": "marszałek wielki koronny, fundator klasztoru kamedułów na Bielanach",
+        "en": "Grand Marshal of the Crown of Poland, founder of the Camaldolese monastery in Bielany",
+        "de": "Großmarschall der polnischen Krone, Stifter des Kamaldulenserklosters in Bielany"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Mikołaj Wolski (1553–1630) z Podhajec, h. Półkozic – marszałek wielki koronny, marszałek nadworny koronny"
+        },
+        {
+         "id": "S2",
+         "quote": "Fundatorem był marszałek wielki koronny Mikołaj Wolski."
+        },
+        {
+         "id": "S2",
+         "quote": "fundacja klasztoru kamedułów na Srebrnej Górze (1603–42)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 2003 roku jego imieniem nazwano ulicę w Krakowie"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Według Wikipedii nazwa upamiętnia Mikołaja Wolskiego (1553–1630), marszałka wielkiego koronnego, fundatora klasztoru kamedułów na Bielanach. Nadano ją w 2003 r. bezimiennej dotąd ulicy w Dzielnicy VII, przecznicy ul. Orlej.",
+      "en": "According to Wikipedia, the name commemorates Mikołaj Wolski (1553–1630), Grand Marshal of the Crown of Poland and founder of the Camaldolese monastery in Bielany. It was given in 2003 to a previously unnamed street in District VII, a side street off ulica Orla.",
+      "de": "Laut Wikipedia erinnert der Name an Mikołaj Wolski (1553–1630), Großmarschall der polnischen Krone und Stifter des Kamaldulenserklosters in Bielany. Er wurde 2003 einer bis dahin namenlosen Straße im Stadtbezirk VII verliehen, die von der ulica Orla abzweigt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "W 2003 roku jego imieniem nazwano ulicę w Krakowie"
+      },
+      {
+       "id": "S2",
+       "quote": "Fundatorem był marszałek wielki koronny Mikołaj Wolski."
+      },
+      {
+       "id": "S2",
+       "quote": "fundacja klasztoru kamedułów na Srebrnej Górze (1603–42)"
+      },
+      {
+       "id": "B1",
+       "quote": "ul. Marszałka Mikołaja Wolskiego /wg PESEL ul. Marszałka Wolskiego/ - położonej w Dzielnicy VII, przecznicy z ul. Orlej"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Marszałka Mikołaja Wolskiego",
+      "precision": "day",
+      "start": "2003-03-26",
+      "end": null,
+      "original_label": "Uchwała nr IX/77/03 z dnia 2003-03-26",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr IX/77/03 z dnia 2003-03-26, § 1: Nadaje się następujące nazwy niżej wymienionym ulicom bezimiennym, opisując ich przebieg i położenie w odniesieniu do aktualnie istniejących i posiadających nazwy ulic: 2/ ul. Marszałka Mikołaja Wolskiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "O tym, kogo upamiętnia ulica, mówi tylko Wikipedia (S1), stąd name_only. Spośród osób z W1 marszałkiem był tylko Mikołaj Wolski (1553–1630)."
    }
   }
  ]

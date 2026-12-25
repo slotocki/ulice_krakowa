@@ -1,0 +1,648 @@
+{
+ "batch": "S08-AUDIT-C5-001",
+ "objects": [
+  {
+   "ref": "streets:andrzeja_michalika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "B1 i S3 potwierdzają nadanie z 18.09.1996 i nazwy Uzdrowiskowa, Czyrniańskiego, Korczyńskiego; daty 1917–1988 z tytułu S1, wody Swoszowic z S1/S2, a „najprawdopodobniej” ma podaną podstawę.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Ta sama uchwała jest na liście dwa razy: pozycja 1 „Uchwała nr LVIII/581/96 z dnia 18 września 1996 r.” i pozycja 3 „Rada Miasta Krakowa: Uchwała nr LVIII/581/96 z 18 września 1996 r.”; w EN i DE pozycja 3 jest w dodatku po polsku, choć pozycja 1 jest przetłumaczona.",
+     "evidence": "B1: „Uchwała nr LVIII/581/96 z dnia 1996-09-18”; S3: tytuł „Uchwała nr LVIII/581/96 z 18 września 1996 r.”",
+     "fix": "Usunąć pozycję 3 (S3) z listy źródeł w PL, EN i DE; pozycja 1 zostaje: PL „Uchwała nr LVIII/581/96 z dnia 18 września 1996 r.”; EN “Resolution No. LVIII/581/96 of 18 September 1996”; DE „Beschluss Nr. LVIII/581/96 vom 18. September 1996“."
+    }
+   ]
+  },
+  {
+   "ref": "streets:andrzeja_mycielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Kosów 17.03.1999 zgodna z B1, dwór przy tej ulicy z S4/W1, ostatni właściciel dóbr i profesor prawa z S2, lata 1900–1993 z W2; niepewność pokazana.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Pozycja 2 źródeł powtarza wydawcę i zawiera dopisek badacza zamiast tytułu: „Głos - Tygodnik Nowohucki: Głos - Tygodnik Nowohucki (artykuł o Łuczanowicach)”; w EN i DE polski dopisek pozostał nieprzetłumaczony.",
+     "evidence": "S2: title „Głos - Tygodnik Nowohucki (artykuł o Łuczanowicach)”, publisher „Głos - Tygodnik Nowohucki”",
+     "fix": "PL: „Głos – Tygodnik Nowohucki: artykuł o Łuczanowicach”; EN: “Głos – Tygodnik Nowohucki: article on Łuczanowice”; DE: „Głos – Tygodnik Nowohucki: Artikel über Łuczanowice“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:andrzeja_szewczyka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Pobicie w nocy 17/18.04.1982, wiek 22 lat i „pierwsza ofiara” zgodne z S1, śmierć 8.06.1982 z S3 (rok potwierdza S4), nadanie 14.06.2023 z B1; artysty z W1 nie podstawiono."
+  },
+  {
+   "ref": "streets:andrzeja_waligorskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Satyryk (1926–1992) i antropolog (1908–1974) zgodni z W2; żadne źródło nie mówi o ulicy, więc brak rozstrzygnięcia jest uczciwy."
+  },
+  {
+   "ref": "streets:anny_jagiellonki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Królowa 1523–1596 z W1, inne Anny z W2, sąsiednia ul. Królowej Bony z 18.06.1997 (S1), nadanie 14.05.1997 z B1; podstawa przypuszczenia podana.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W EN i DE pozycja 2 źródeł jest po polsku: „Uchwała nr LXXXV/801/97 Rady Miasta Krakowa z 18 czerwca 1997 r. w sprawie nazw ulic”, choć uchwała w pozycji 1 jest przetłumaczona (“Resolution No. LXXXI/770/97”, „Beschluss Nr. LXXXI/770/97“).",
+     "evidence": "S1: tytuł „Uchwała nr LXXXV/801/97 Rady Miasta Krakowa z 18 czerwca 1997 r. w sprawie nazw ulic”",
+     "fix": "PL: „Uchwała nr LXXXV/801/97 z dnia 18 czerwca 1997 r.”; EN: “Resolution No. LXXXV/801/97 of 18 June 1997”; DE: „Beschluss Nr. LXXXV/801/97 vom 18. Juni 1997“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:beera_meiselsa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Miedzuch (1878, oficjalnie 1881), Nowa do 1881, Rabina Meiselsa 1912 i Paulińska 1917 zgodne z M1, rola rabina z W1; nieznany moment przyjęcia formy „Beera” powiedziano wprost."
+  },
+  {
+   "ref": "streets:benedykta_cesarza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S1 (miejski wykaz patronów) wskazuje Józefa Benedykta Cesarza, 1914–1987, listonosza i prezesa KS „Borek”; rok 1998 i bezimienność ulicy zgodne z B1."
+  },
+  {
+   "ref": "streets:brzeska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Związek z miastem Brzesko (W1) podano z „zapewne”, “probably”, „wohl“; W3 nie podaje pochodzenia nazwy i nie został przytoczony."
+  },
+  {
+   "ref": "streets:chocholowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst ogranicza się do nazwy miejscowości Chochołów (W1), bez twierdzeń o motywie i dacie; EN i DE zgodne."
+  },
+  {
+   "ref": "streets:chorzowska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Podano samą nazwę miejscowości Chorzów; panel nie rozstrzyga między miastem a wsią z W2, co odpowiada stanowi dowodów."
+  },
+  {
+   "ref": "streets:cisowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Cis” jako drzewo iglaste zgodny z W1; Yew i Eibe są właściwymi odpowiednikami."
+  },
+  {
+   "ref": "streets:cypriana_godebskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia pisarza (1765–1809) i rzeźbiarza (1835–1909), brak aktu nadania; panel nie wybiera osoby."
+  },
+  {
+   "ref": "streets:czajna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "fail",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Zmiana nazwy odcinka od ul. Mokrej na ul. Tyranowskiego 14.03.2007 zgodna z B1, ale opis formy gramatycznej nazwy nie ma oparcia w akcie.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zdanie „Nazwa ma formę przymiotnika w rodzaju żeńskim” podano jako pewne, choć dowód go nie wspiera: w akcie nazwa stoi w dopełniaczu nieodmieniona („odcinka ul. Czajna”), a przymiotnikowa ul. Mokra w tym samym zdaniu jest odmieniona („od ul. Mokrej”). Przymiotnik miałby formę „ul. Czajnej”.",
+     "evidence": "B1: „nazwę końcowego odcinka ul. Czajna - /biegnącego od ul. Mokrej w kierunku północno-zachodnim”",
+     "fix": "Pierwsze zdanie. PL: „Znaczenia i pochodzenia nazwy nie ustalono.” EN: “The meaning and origin of the name have not been established.” DE: „Bedeutung und Herkunft des Namens sind nicht geklärt.“"
+    },
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Drugie zdanie EN jest nieczytelne: “renamed the final section of the street, running north-west from ulica Mokra, ulica Jana Leopolda Tyranowskiego” – nowa nazwa wygląda jak kolejny element wyliczenia.",
+     "evidence": "Tekst PL: „przemianowała końcowy odcinek ulicy, biegnący od ul. Mokrej na północny zachód, na ul. Jana Leopolda Tyranowskiego”",
+     "fix": "PL i DE bez zmian w drugim zdaniu. EN: “By a City Council resolution of 14 March 2007 the final section of the street, running north-west from ulica Mokra, was renamed ulica Jana Leopolda Tyranowskiego.”"
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeremchowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Czeremcha jako drzewo lub krzew z rodziny różowatych zgodna z W1; Bird cherry i Traubenkirsche odpowiadają Prunus padus."
+  },
+  {
+   "ref": "streets:czerwonego_kapturka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Postać baśniowa zgodna z W1, oznaczona jako fikcyjna; Little Red Riding Hood i Rotkäppchen to ustalone odpowiedniki."
+  },
+  {
+   "ref": "streets:do_fortu",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Odczytanie słowa „fort” poprawne i nie wskazano konkretnego fortu, lecz lista źródeł podsuwa Fort 48 „Batowice”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Jedynym źródłem pod opisem jest „Wikipedia: Fort 48 „Batowice””, choć nie ustalono, o który fort chodzi; artykuł nie mówi o ulicy ani nie objaśnia słowa „fort”, a czytelnikowi sugeruje nieudowodniony związek.",
+     "evidence": "W1 opisuje tylko Fort 48 „Batowice”; nota recenzenta: „Nie ustalono, który fort; hasło W o Forcie 48 nie dowodzi tego”",
+     "fix": "Usunąć W1 z listy źródeł w PL, EN i DE (sekcja źródeł pusta, jak przy streets:do_zamku i streets:dolnomlynska); teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:do_zamku",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Opis „droga prowadząca do zamku” to samo odczytanie nazwy; W1 o Wawelu nie podano jako źródła, a uwaga o 1 m geometrii jest rzeczowa."
+  },
+  {
+   "ref": "streets:dobieslawa_kurozweckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dziedzic Mydlnik 1464–1485 z S1, rok 1496 z S3, przedział 1494–1496 i urząd wojewody lubelskiego z W2; starszego Dobiesława (zm. 1397) uczciwie nie wykluczono."
+  },
+  {
+   "ref": "streets:dolnomlynska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Bez dowodów; wywód od „dolny młyn” wynika z budowy przymiotnika, a Lower Mill i Untere Mühle są poprawne."
+  },
+  {
+   "ref": "streets:dorozkarzy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 19.03.2026 (B1) i zniesienie 22.04.2026 (B2) pokazane w tekście, na osi i w ostrzeżeniu; znaczenie „dorożkarz” zgodne z W1."
+  },
+  {
+   "ref": "streets:dozynkowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dożynki jako święto dziękczynne po żniwach zgodne z W1; Harvest Festival i Erntedankfest właściwe."
+  },
+  {
+   "ref": "streets:dukatow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Dawna złota lub srebrna moneta” zgodna z W1; liczba mnoga w literal (Ducats, Dukaten) odpowiada nazwie."
+  },
+  {
+   "ref": "streets:dworcowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Odczytanie od „dworzec” i tłumaczenia poprawne, tekst nie wskazuje stacji, lecz robi to pozycja źródeł „Kraków Płaszów”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Jedynym źródłem jest „Wikipedia: Kraków Płaszów”, choć tekst objaśnia tylko słowo „dworzec”; artykuł o konkretnej stacji nie mówi o ulicy i sugeruje nieustalony związek nazwy z tą stacją.",
+     "evidence": "W1: „Kraków Płaszów – stacja kolejowa w Krakowie, w dzielnicy XIII Podgórze, w Płaszowie” – bez wzmianki o ul. Dworcowej",
+     "fix": "Usunąć W1 z listy źródeł w PL, EN i DE; teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:dymarek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Dymarka jako dawny piec hutniczy do otrzymywania żelaza zgodna z W1; Bloomeries i Rennöfen to właściwe terminy."
+  },
+  {
+   "ref": "streets:dabrowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "„Las z przewagą dębów” zgodny z W1; tekst nie twierdzi, że las rósł przy ulicy."
+  },
+  {
+   "ref": "streets:edmunda_biernackiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Artura Grottgera Boczna od 1938, Henryka Biernackiego 1952–1991 i dzisiejsza nazwa z 1991 zgodne z M1 i B1; biogram dotyczy Edmunda (1866–1911), nie Henryka."
+  },
+  {
+   "ref": "streets:edwarda_szymanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia pięciu Edwardów Szymańskich i brak aktu wskazującego właściwego; panel mówi to wprost w trzech językach."
+  },
+  {
+   "ref": "streets:emila_godlewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia botanika (1847–1930) i embriologa (1875–1944); panel nie wybiera żadnego z nich."
+  },
+  {
+   "ref": "streets:estonska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od państwa Estonia (W1), bez motywu i daty; Estonian i Estnisch poprawne."
+  },
+  {
+   "ref": "streets:falecka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik odniesiony do Borku Fałęckiego (W1); panel nie dodaje daty ani motywu, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:falecki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rynek Fałęcki leży w Dzielnicy IX, tak jak Borek Fałęcki z W1; forma męska przymiotnika podana prawidłowo."
+  },
+  {
+   "ref": "streets:franciszka_bujaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia sędziego i radnego, historyka oraz narciarza; brak dokumentu, więc nierozstrzygnięcie jest prawidłowe."
+  },
+  {
+   "ref": "streets:fryderyka_zolla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "S1 wprost wskazuje Zolla st. jako patrona ulicy w Prokocimiu-Bieżanowie, daty 1834–1917 z W1; roku 1867 słusznie nie podano jako daty nadania.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "Na karcie patrona w EN i DE pozostało polskie słowo „starszy” („Fryderyk Zoll starszy”), choć tekst niżej ma “Fryderyk Zoll the Elder” i „Fryderyk Zoll den Älteren“.",
+     "evidence": "Panel EN: „NAMED AFTER / Fryderyk Zoll starszy”; panel DE: „BENANNT NACH / Fryderyk Zoll starszy”",
+     "fix": "Nazwa na karcie: PL „Fryderyk Zoll starszy” (bez zmian); EN “Fryderyk Zoll the Elder”; DE „Fryderyk Zoll der Ältere“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:grodzisko",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Znaczenie słowa „grodzisko” poprawne; W1 mówi o wzgórzu ze śladami grodziska w Tyńcu, a panel nie twierdzi, że od niego pochodzi nazwa."
+  },
+  {
+   "ref": "streets:harcerzy_krakowskich",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Odniesienie zbiorowe wynika z samej nazwy; W1 o krakowskiej chorągwi ZHP potwierdza tylko pojęcie, a tekst nie wskazuje konkretnej organizacji."
+  },
+  {
+   "ref": "streets:henryka_kulakowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "fail"
+   },
+   "note": "Inżynier górniczy 1881–1945 z S3, dyrektor Solvay z S1, ulica Solvaya w dzielnicy z S4, nadanie 3.06.1998 z B1; lekarza z W1 słusznie nie przyjęto.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "translations",
+     "problem": "W EN i DE opisy źródeł 2 i 4 mają polskie dopiski: „(za PSB t. 16 s. 172)” i „(kopia w Internet Archive)”; to objaśnienia, a nie tytuły.",
+     "evidence": "S3: publisher „M.J. Minakowska, Wielka genealogia (za PSB t. 16 s. 172)”; S4: publisher „Rada Dzielnicy IX (kopia w Internet Archive)”",
+     "fix": "PL bez zmian; EN: “(after PSB vol. 16, p. 172)” i “(copy in the Internet Archive)”; DE: „(nach PSB Bd. 16, S. 172)“ i „(Kopie im Internet Archive)“"
+    }
+   ]
+  },
+  {
+   "ref": "streets:horodelska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zniesienie 8.05.1996 (B2), ponowne nadanie 8.05.2019 (B1) i wniosek Rady Dzielnicy XV (J1) oddane poprawnie; unii horodelskiej z W1 nie podano jako motywu."
+  },
+  {
+   "ref": "streets:inwalidow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1937, inwalidzi I wojny światowej i plac Wolności od 1955 zgodne z M1; datę przywrócenia wzięto z uchwały z 8.09.1990 (B1) zamiast 1991 z M1."
+  },
+  {
+   "ref": "streets:inzyniera_adama_bielanskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S1 wskazuje inżyniera (1881–1964) i ulicę z 1995 r.; sprzeczny biogram syna ze strony miasta (S2) pokazano w tekście, a B2 z 2003 r. jest w źródłach."
+  },
+  {
+   "ref": "streets:ireny_kosmowskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Posłanka 1879–1945 i jej matka o tym samym imieniu zgodne z W1; panel nie wskazuje patronki, bo brak dokumentu."
+  },
+  {
+   "ref": "streets:jacka_jezierskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "W2 wymienia czterech Jacków Jezierskich, żaden dokument nie wskazuje właściwego; EN i DE mówią to samo."
+  },
+  {
+   "ref": "streets:jana_janowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Błędne „ok. 1928” zniknęło razem z kartą patrona; Jan Nepomucen (1803–1888) i rektor AGH (1928–1998) zgodni z W2, wybór pozostawiono otwarty."
+  },
+  {
+   "ref": "streets:jana_pawla_ii",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "B1 poz. 88 potwierdza zmianę obu alei (Planu 6-letniego i Rewolucji Kubańskiej) 14.06.1991; lata 1920–2005 z W1."
+  },
+  {
+   "ref": "streets:jana_pietrusinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje już „1864 – 1886” bez „ok.”; Harcerska 1926, obecna nazwa 1951 i stracenie w Cytadeli z M1, odcinek Presleya 2003 z B1."
+  },
+  {
+   "ref": "streets:jerzego_dobrzyckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S1 (strona miasta o tej ulicy) wskazuje historyka sztuki 1900–1972, dyrektora muzeum 1946–1964; nadanie 20.03.1996 z B1, astronoma z W2 wykluczono zasadnie."
+  },
+  {
+   "ref": "streets:jerzego_szablowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zmiana z ul. Złotej Kielni 14.06.1991 z B1 poz. 123, osoba (1906–1989) z S1 z zaznaczeniem „Według Wikipedii”, inżyniera z W1 nie podstawiono."
+  },
+  {
+   "ref": "streets:jerzego_turowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S1 i S2 potwierdzają redaktora „Tygodnika Powszechnego” jako patrona, lata 1912–1999 z W1, nadanie projektowanej ulicy 26.06.2002 z B1."
+  }
+ ]
+}

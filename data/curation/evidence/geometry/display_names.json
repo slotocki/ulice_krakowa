@@ -1084,7 +1084,7 @@
    "legacy_ref": "streets:inwalidow",
    "name": {
     "pl": "Inwalidów",
-    "en": "Invalids",
+    "en": "Disabled Veterans",
     "de": "Invaliden"
    },
    "prefix": {
@@ -1094,10 +1094,10 @@
    },
    "full_name": {
     "pl": "Plac Inwalidów",
-    "en": "Invalids Square",
+    "en": "Disabled Veterans Square",
     "de": "Invalidenplatz"
    },
-   "reason": "Zły typ w nazwie (EN, DE): było „Plac Inwalidów” / „Inwalidów Street” / „Inwalidów-Straße”. Podstawa: wykaz ulic MSIP: „Plac Inwalidów”.",
+   "reason": "Zły typ w nazwie (EN, DE): było „Plac Inwalidów” / „Inwalidów Street” / „Inwalidów-Straße”. Podstawa: wykaz ulic MSIP: „Plac Inwalidów”. Poprawka tłumaczenia tytułu po recenzji raportów audytu (2026-12-25).",
    "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Plac+Inwalid%C3%B3w%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
   },
   {
@@ -1765,7 +1765,7 @@
    "name": {
     "pl": "Kocmyrzowskie Księdza Józefa Gorzelanego",
     "en": "Kocmyrzowskie (Father Józef Gorzelany)",
-    "de": "Kocmyrzowskie (Pfarrer Józef Gorzelany)"
+    "de": "Kocmyrzowskie (Priester Józef Gorzelany)"
    },
    "prefix": {
     "pl": "rondo",
@@ -1775,9 +1775,9 @@
    "full_name": {
     "pl": "Rondo Kocmyrzowskie Księdza Józefa Gorzelanego",
     "en": "Kocmyrzowskie Roundabout (Father Józef Gorzelany)",
-    "de": "Kocmyrzowskie-Kreisverkehr (Pfarrer Józef Gorzelany)"
+    "de": "Kocmyrzowskie-Kreisverkehr (Priester Józef Gorzelany)"
    },
-   "reason": "Zły typ w nazwie (EN, DE): było „Rondo Kocmyrzowskie Księdza Józefa Gorzelanego” / „Kocmyrzowskie Księdza Józefa Gorzelanego Street” / „Kocmyrzowskie Księdza Józefa Gorzelanego-Straße”. Podstawa: wykaz ulic MSIP: „Rondo Kocmyrzowskie Księdza Józefa Gorzelanego”.",
+   "reason": "Zły typ w nazwie (EN, DE): było „Rondo Kocmyrzowskie Księdza Józefa Gorzelanego” / „Kocmyrzowskie Księdza Józefa Gorzelanego Street” / „Kocmyrzowskie Księdza Józefa Gorzelanego-Straße”. Podstawa: wykaz ulic MSIP: „Rondo Kocmyrzowskie Księdza Józefa Gorzelanego”. Poprawka tłumaczenia tytułu po recenzji raportów audytu (2026-12-25).",
    "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Rondo+Kocmyrzowskie+Ksi%C4%99dza+J%C3%B3zefa+Gorzelanego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
   },
   {
@@ -1805,7 +1805,7 @@
    "name": {
     "pl": "Księdza Grzegorza Gerwazego Gorczyckiego",
     "en": "Father Grzegorz Gerwazy Gorczycki",
-    "de": "Pfarrer Grzegorz Gerwazy Gorczycki"
+    "de": "Priester Grzegorz Gerwazy Gorczycki"
    },
    "prefix": {
     "pl": "rondo",
@@ -1815,9 +1815,9 @@
    "full_name": {
     "pl": "Rondo Księdza Grzegorza Gerwazego Gorczyckiego",
     "en": "Father Grzegorz Gerwazy Gorczycki Roundabout",
-    "de": "Pfarrer-Grzegorz-Gerwazy-Gorczycki-Kreisverkehr"
+    "de": "Priester-Grzegorz-Gerwazy-Gorczycki-Kreisverkehr"
    },
-   "reason": "Zły typ w nazwie (EN, DE): było „Rondo Księdza Grzegorza Gerwazego Gorczyckiego” / „Księdza Grzegorza Gerwazego Gorczyckiego Street” / „Księdza Grzegorza Gerwazego Gorczyckiego-Straße”. Podstawa: wykaz ulic MSIP: „Rondo Księdza Grzegorza Gerwazego Gorczyckiego”.",
+   "reason": "Zły typ w nazwie (EN, DE): było „Rondo Księdza Grzegorza Gerwazego Gorczyckiego” / „Księdza Grzegorza Gerwazego Gorczyckiego Street” / „Księdza Grzegorza Gerwazego Gorczyckiego-Straße”. Podstawa: wykaz ulic MSIP: „Rondo Księdza Grzegorza Gerwazego Gorczyckiego”. Poprawka tłumaczenia tytułu po recenzji raportów audytu (2026-12-25).",
    "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Rondo+Ksi%C4%99dza+Grzegorza+Gerwazego+Gorczyckiego%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
   },
   {
@@ -2228,17 +2228,57 @@
     "de": "Marii Turzymy"
    },
    "prefix": {
-    "pl": "ulica",
-    "en": "street",
-    "de": "Straße"
+    "pl": "plac",
+    "en": "square",
+    "de": "Platz"
    },
    "full_name": {
-    "pl": "ulica Marii Turzymy",
-    "en": "Marii Turzymy Street",
-    "de": "Marii Turzymy-Straße"
+    "pl": "Plac Marii Turzymy",
+    "en": "Maria Turzyma Square",
+    "de": "Maria-Turzyma-Platz"
    },
-   "reason": "Odwrócony szyk nazwisko–imię (audyt S08-AUDIT-B047). Nieustalone: MSIP zna tylko „Plac Marii Turzymy”, 136 m od tej geometrii; typu obiektu nie zmieniamy.",
-   "evidence_url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query?where=ulica%3D%27Plac+Marii+Turzymy%27&outFields=ulica%2Cul_id&returnGeometry=false&f=pjson"
+   "reason": "W rejestrach GUGiK i MSIP, w OSM i w uchwale XCIX/650/93 obiekt jest placem.",
+   "evidence_url": "https://services.gugik.gov.pl/uug/?request=GetAddress&address=Krak%C3%B3w%2C+Plac+Marii+Turzymy"
+  },
+  {
+   "legacy_ref": "landmarks:bulwar_lotnikow_wislanych",
+   "name": {
+    "pl": "Bulwar Lotników Alianckich",
+    "en": "Allied Airmen Boulevard",
+    "de": "Boulevard der alliierten Flieger"
+   },
+   "prefix": {
+    "pl": "bulwar",
+    "en": "boulevard",
+    "de": "Boulevard"
+   },
+   "full_name": {
+    "pl": "Bulwar Lotników Alianckich",
+    "en": "Allied Airmen Boulevard",
+    "de": "Boulevard der alliierten Flieger"
+   },
+   "reason": "Nazwa z uchwały nr CXII/1742/14 z 9 lipca 2014 r.; dawnej nazwy rekordu nie zna żadne źródło.",
+   "evidence_url": "https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=73653"
+  },
+  {
+   "legacy_ref": "landmarks:wiadukt_29_listopada",
+   "name": {
+    "pl": "Wiadukt kolejowy nad al. 29 Listopada",
+    "en": "Railway Viaduct over al. 29 Listopada",
+    "de": "Eisenbahnviadukt über die al. 29 Listopada"
+   },
+   "prefix": {
+    "pl": "wiadukt",
+    "en": "viaduct",
+    "de": "Viadukt"
+   },
+   "full_name": {
+    "pl": "Wiadukt kolejowy nad al. 29 Listopada",
+    "en": "Railway Viaduct over al. 29 Listopada",
+    "de": "Eisenbahnviadukt über die al. 29 Listopada"
+   },
+   "reason": "Nazwa opisowa używana w prasie; nazwy urzędowej nie ma.",
+   "evidence_url": "https://www.openstreetmap.org/way/22690958"
   }
  ]
 }

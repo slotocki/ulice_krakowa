@@ -45,6 +45,140 @@
     "flags": [],
     "note": "Data urodzenia w W podana w dwóch kalendarzach (1847/1848); przyjęto 1848."
    }
+  },
+  {
+   "ref": "streets:chocholowska",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:chocholowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowości Chochołów.",
+      "en": "The name is formed from the name of the place Chochołów.",
+      "de": "Der Name ist vom Ortsnamen Chochołów abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Chochołów – wieś w Polsce położona w województwie małopolskim"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chochołów",
+     "de": "Chochołów"
+    },
+    "events": [],
+    "flags": [],
+    "note": "W1 opisuje wieś Chochołów w powiecie nowotarskim; związek z tą ulicą nie wynika z pakietu."
+   }
+  },
+  {
+   "ref": "streets:chorzowska",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:chorzowska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy miejscowości Chorzów.",
+      "en": "The name is formed from the name of the place Chorzów.",
+      "de": "Der Name ist vom Ortsnamen Chorzów abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "miasto na prawach powiatu w południowej Polsce"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Chorzów",
+     "de": "Chorzów"
+    },
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Nazwa Chorzów ma kilka miejscowości (W2); pakiet nie wskazuje, która z nich."
+   }
+  },
+  {
+   "ref": "streets:blazeja_czepca",
+   "reason": "Audyt cyklu 5: źródło z tego samego wydania łączy nazwę z „Weselem” Wyspiańskiego.",
+   "fixed": {
+    "ref": "streets:blazeja_czepca",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Błażej Czepiec",
+       "birth": 1857,
+       "death": 1934,
+       "wiki": "W1",
+       "role": {
+        "pl": "bronowicki pisarz gminny",
+        "en": "Bronowice commune scribe",
+        "de": "Gemeindeschreiber aus Bronowice"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Błażej Czepiec (ur. 30 stycznia 1857 w Bronowicach Małych, zm. 15 listopada 1934 tamże) – bronowicki pisarz gminny, pierwowzór postaci Czepca w Weselu Wyspiańskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      },
+      {
+       "id": "S2",
+       "quote": "mieszkańcy Bronowic nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Błażeja Czepca (1857–1934), bronowickiego pisarza gminnego, pierwowzoru postaci Czepca w „Weselu” Wyspiańskiego. Z „Weselem” Stanisława Wyspiańskiego związane są też nazwy okolicznych ulic.",
+      "en": "The name refers to Błażej Czepiec (1857–1934), a commune scribe of Bronowice and the prototype of the character Czepiec in Wyspiański’s “The Wedding”. The names of nearby streets are also connected with Stanisław Wyspiański’s play “Wesele” (“The Wedding”).",
+      "de": "Der Name bezieht sich auf Błażej Czepiec (1857–1934), Gemeindeschreiber aus Bronowice und Vorbild der Figur Czepiec in Wyspiańskis „Hochzeit“. Auch die Namen umliegender Straßen sind mit Stanisław Wyspiańskis Drama „Wesele“ („Die Hochzeit“) verbunden."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      },
+      {
+       "id": "S2",
+       "quote": "mieszkańcy Bronowic nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
   }
  ]
 }

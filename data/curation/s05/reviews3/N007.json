@@ -199,6 +199,178 @@
     "events": [],
     "flags": []
    }
+  },
+  {
+   "ref": "streets:czeremchowa",
+   "reason": "Opis rośliny pochodzi z W1, więc dodano cytat, aby panel pokazał źródło.",
+   "fixed": {
+    "ref": "streets:czeremchowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „czeremcha” (drzewo lub krzew z rodziny różowatych).",
+      "en": "The name is formed from the noun “czeremcha” (bird cherry, a tree or shrub of the rose family).",
+      "de": "Der Name ist vom Substantiv „czeremcha“ (Traubenkirsche, ein Baum oder Strauch aus der Familie der Rosengewächse) abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "gatunek drzewa lub dużego krzewu z rodziny różowatych"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Bird cherry",
+     "de": "Traubenkirsche"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:cisowa",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:cisowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od rzeczownika „cis” (cis pospolity, drzewo iglaste).",
+      "en": "The name is formed from the noun “cis” (yew, a coniferous tree).",
+      "de": "Der Name ist vom Substantiv „cis“ (Eibe, ein Nadelbaum) abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "gatunek wiecznie zielonego iglastego drzewa"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Yew",
+     "de": "Eibe"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:cypriana_godebskiego",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:cypriana_godebskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Cyprian Godebski; nie ustalono, o którą osobę chodzi.",
+      "en": "The name refers to a person named Cyprian Godebski; it has not been established which person of that name is meant.",
+      "de": "Der Name bezieht sich auf eine Person namens Cyprian Godebski; es ist nicht geklärt, welche Person dieses Namens gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Cyprian Godebski (pisarz) (1765-1809)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "W2 wymienia dwie osoby o tym imieniu i nazwisku (1765–1809 i 1835–1909); brak dokumentu wskazującego właściwą."
+   }
+  },
+  {
+   "ref": "streets:czerwonego_kapturka",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:czerwonego_kapturka",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "fictional",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się do postaci z baśni o Czerwonym Kapturku.",
+      "en": "The name refers to the character from the fairy tale of Little Red Riding Hood.",
+      "de": "Der Name bezieht sich auf die Figur aus dem Märchen vom Rotkäppchen."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "baśniowa postać, mała dziewczynka nosząca czerwone nakrycie głowy"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Little Red Riding Hood",
+     "de": "Rotkäppchen"
+    },
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:czajna",
+   "reason": "Audyt cyklu 6: pochodzenie nieustalone, więc status „nieustalone”.",
+   "fixed": {
+    "ref": "streets:czajna",
+    "category": "other",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "none",
+     "text": {},
+     "ev": []
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "geometry_changed",
+      "label": "Czajna",
+      "precision": "day",
+      "start": "2007-03-14",
+      "end": null,
+      "original_label": "z dnia 2007-03-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr VIII/122/07 z dnia 2007-03-14, § 1: 2. Zmienia się, w Dzielnicy XI Podgórze Duchackie nazwę końcowego odcinka ul. Czajna"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Brak dowodu na pochodzenie nazwy; zmiana przebiegu z 2007 r. jest na osi czasu."
+   }
   }
  ]
 }

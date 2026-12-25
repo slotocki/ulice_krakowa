@@ -374,6 +374,62 @@
     "flags": [],
     "note": "J1 wiąże teren parku z Towarzystwem Strzeleckim „Bractwo Kurkowe” (umowa użyczenia), ale nie podaje wprost powodu nazwy, dlatego tekst nie wyprowadza nazwy od Towarzystwa."
    }
+  },
+  {
+   "ref": "landmarks:park_zeromskiego",
+   "reason": "S1 i S4 łączą park ze szpitalem, którego patronem jest pisarz, ale o patronie parku nie mówią wprost.",
+   "fixed": {
+    "ref": "landmarks:park_zeromskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Stefan Żeromski",
+       "birth": 1864,
+       "death": 1925,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski prozaik, publicysta, dramaturg",
+        "en": "Polish prose writer, journalist and playwright",
+        "de": "polnischer Prosaiker, Publizist und Dramatiker"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Stefan Żeromski (ur. 14 października 1864 w Strawczynie, zm. 20 listopada 1925 w Warszawie) – polski prozaik, publicysta, dramaturg"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Stefana Żeromskiego (1864–1925), polskiego prozaika, publicysty i dramaturga. Przypuszczenie opiera się na tym, że park leży przy Szpitalu im. Stefana Żeromskiego, którego patronem jest pisarz.",
+      "en": "The name most probably refers to Stefan Żeromski (1864–1925), a Polish prose writer, journalist and playwright. This assumption is based on the park’s location next to the Stefan Żeromski Hospital, which is named after the writer.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Stefan Żeromski (1864–1925), einen polnischen Prosaiker, Publizisten und Dramatiker. Die Annahme stützt sich darauf, dass der Park neben dem Stefan-Żeromski-Krankenhaus liegt, das nach dem Schriftsteller benannt ist."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Na patrona szpitala wybrano pisarza o lewicowych poglądach. | Ustalenie ze strony: Patronem szpitala, przy którym leży park, jest pisarz."
+      },
+      {
+       "id": "S4",
+       "quote": "park położony w rejonie os. Na Skarpie i szpitala Żeromskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Patronem sąsiedniego szpitala jest pisarz (S1); o patronie samego parku żadne źródło nie mówi wprost. W2 wymienia też żużlowca (1954–2004)."
+   }
   }
  ]
 }

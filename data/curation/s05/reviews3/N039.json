@@ -1,0 +1,112 @@
+{
+ "batch": "N039",
+ "items": [
+  {
+   "ref": "streets:pollanki",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:pollanki",
+    "category": "other",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa pochodzi od słowa „półłanek”, czyli pół łanu (łan to dawna miara powierzchni gruntów).",
+      "en": "The name comes from the word “półłanek”, meaning half a łan (an old unit of land area).",
+      "de": "Der Name stammt vom Wort „półłanek“, das einen halben „łan“ (ein altes Flächenmaß für Grundstücke) bezeichnet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Nazwa ulicy pochodzi od słów półłanek, łan."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:pulkownika_barty",
+   "reason": "S1 i S2 przypisują ulicę Przemysławowi Barthelowi de Weydenthal, a B1 z 14 czerwca 1991 r. zmienia nazwę ul. J. Fučika (z literówką „Sarty”).",
+   "fixed": {
+    "ref": "streets:pulkownika_barty",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Przemysław Barthel de Weydenthal",
+       "birth": 1893,
+       "death": 1919,
+       "wiki": "W1",
+       "role": {
+        "pl": "pułkownik artylerii Wojska Polskiego, działacz niepodległościowy",
+        "en": "artillery colonel of the Polish Army, independence activist",
+        "de": "Oberst der Artillerie der Polnischen Armee, Unabhängigkeitsaktivist"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Przemysław Marian Antoni Barthel de Weydenthal pseud. „Borucki”, „Barta”, „Wolski” (ur. 13 czerwca 1893 w Bądkowie, zm. 7 kwietnia 1919) – pułkownik artylerii Wojska Polskiego, działacz niepodległościowy"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Przemysław Marian Antoni Barthel de Weydenthal (1893–1919) – pułkownik artylerii Wojska Polskiego | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę tej osobie"
+      },
+      {
+       "id": "S2",
+       "quote": "właściwie Przemysław Marian Antoni Barthel de Weydenthal | Ustalenie ze strony: To samo utożsamienie; nazwa od 1991 r., wcześniej ul. Juliana Fucika"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia pułkownika Przemysława Barthela de Weydenthala (1893–1919), pseudonim „Barta”, oficera artylerii Wojska Polskiego i działacza niepodległościowego. Nadano ją uchwałą Rady Miasta z 14 czerwca 1991 r. w miejsce nazwy ul. J. Fučika; w uchwale omyłkowo zapisano „Sarty” zamiast „Barty”.",
+      "en": "The name commemorates Colonel Przemysław Barthel de Weydenthal (1893–1919), pseudonym “Barta”, an artillery officer of the Polish Army and independence activist. It was given by a City Council resolution of 14 June 1991, replacing the name ul. J. Fučika; the resolution mistakenly reads “Sarty” instead of “Barty”.",
+      "de": "Der Name erinnert an Oberst Przemysław Barthel de Weydenthal (1893–1919), Deckname „Barta“, einen Artillerieoffizier der Polnischen Armee und Unabhängigkeitsaktivisten. Er wurde durch Beschluss des Stadtrats vom 14. Juni 1991 anstelle des Namens ul. J. Fučika vergeben; im Beschluss steht irrtümlich „Sarty“ statt „Barty“."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Przemysław Marian Antoni Barthel de Weydenthal (1893–1919) – pułkownik artylerii Wojska Polskiego | Ustalenie ze strony: Miejski serwis patronów przypisuje ulicę tej osobie"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: Dokonuje się następujących zmian ulic, placów, parków i osiedli: 32/ J. Fučika - na ul. Płk „Sarty”"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_changed",
+      "label": "Pułkownika Barty",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: Dokonuje się następujących zmian ulic, placów, parków i osiedli: 32/ J. Fučika - na ul. Płk „Sarty”"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Patrona wskazuje miejski serwis patronów (S1), zgodnie S2. W akcie B1 literówka „Sarty”."
+   }
+  }
+ ]
+}

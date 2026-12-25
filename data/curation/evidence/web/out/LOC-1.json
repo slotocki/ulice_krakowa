@@ -1,0 +1,317 @@
+{
+ "pack": "LOC-1",
+ "items": [
+  {
+   "ref": "landmarks:most_sw_kingi",
+   "result": "no_such_name",
+   "person": null,
+   "coordinates": null,
+   "same_as": null,
+   "correct_name": null,
+   "sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "kind": "institution",
+     "accessed": "2026-12-25",
+     "quote": "brakuje mostu, któremu dziś patronowałaby osoba wyniesiona na ołtarze",
+     "supports": "W 2020 r. żaden krakowski most nie nosił imienia świętego; ta sama praca wymienia ul. św. Kingi, lecz nie most."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "kind": "encyclopedia",
+     "accessed": "2026-12-25",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Wśród mostów nad dopływami Wisły urzędowe nazwy mają tylko Retmański i Sióstr Norbertanek; mostu św. Kingi nie ma."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera mosty z nazwą urzędową, bez mostu św. Kingi. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/733404169",
+     "title": "Most w ciągu ul. Marii Konopnickiej nad Wilgą",
+     "publisher": "OpenStreetMap",
+     "kind": "map",
+     "accessed": "2026-12-25",
+     "quote": "man_made=bridge",
+     "supports": "Opisany most istnieje, ale w OSM nie ma nazwy."
+    }
+   ],
+   "queries": [
+    "\"most św. Kingi\" Kraków Wilga Konopnickiej",
+    "Kraków most imienia świętej Kingi nazwa mostu Rada Miasta Krakowa uchwała 2002 Podgórze Dębniki",
+    "most na Wildze ul. Konopnickiej Kraków przebudowa 2002 Mateczny most nad Wilgą nazwa",
+    "Kraków lista oficjalnych nazw mostów dopływy Wisły Wilga Białucha Rudawa \"most Retmański\" \"jedyny\" nazwa most Norbertanek uzasadnienie",
+    "zapytanie do API pl.wikipedia: \"most św. Kingi\" Kraków",
+    "Overpass (granice Krakowa): nazwy pasujące do „Ludwinowski”, „Most … Kingi”, „Most Niepodległości”, „Most Dąbski”, „Wiadukt”",
+    "przeszukanie tekstów uchwał w data/curation/evidence/bip/ pod kątem nazw mostów"
+   ],
+   "reason": "Nazwa wygląda na zmyśloną: opracowanie nazw krakowskich mostów z 2020 r. stwierdza, że żaden nie ma świętego patrona, a nad dopływami Wisły nazwę miał wtedy tylko most Retmański. Nie ma jej w MSIP, OSM, Wikipedii ani w zebranych uchwałach; uchwały „z 2002 r.”, na którą powołuje się stary opis, nie znaleziono. Opisany most istnieje, ale jako bezimienny: to przeprawa ul. Konopnickiej nad Wilgą, ok. [19.93592, 50.04126] (OSM way/733404169). Dotychczasowy punkt leży natomiast nad Wisłą, przy moście kolejowym na Zabłociu."
+  },
+  {
+   "ref": "landmarks:most_ludwinowski",
+   "result": "no_such_name",
+   "person": null,
+   "coordinates": null,
+   "same_as": null,
+   "correct_name": null,
+   "sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "kind": "institution",
+     "accessed": "2026-12-25",
+     "quote": "jedyny spośród nie-wiślanych został wyróżniony nazwą – Retmański",
+     "supports": "Na Wildze nazwę własną miał w 2020 r. tylko most Retmański; aneks nie podaje nazwy „Ludwinowski”."
+    },
+    {
+     "url": "https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=3515",
+     "title": "Uchwała nr XXV/170/91 Rady Miasta Krakowa z 14 czerwca 1991 r.",
+     "publisher": "BIP Kraków",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Most na Wildze na przedłużeniu ul. J. Długosza: most Retmański",
+     "supports": "Most na Ludwinowie dostał w 1991 r. nazwę Retmański, w paragrafie o obiektach „nie posiadających dotąd nazw”. Odczyt z kopii tekstu w data/curation/evidence/bip/text/11330.txt."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "kind": "encyclopedia",
+     "accessed": "2026-12-25",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Na Wildze jedyną urzędową nazwą jest most Retmański."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera Most Retmański, bez Mostu Ludwinowskiego. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    }
+   ],
+   "queries": [
+    "\"most Ludwinowski\" Kraków Wilga",
+    "\"mostu Ludwinowskiego\" OR \"moście Ludwinowskim\" OR \"most na Ludwinowie\" Kraków Podgórze",
+    "most na Wildze ul. Rydlówka Zielińskiego Kobierzyńska Ludwinów Kraków remont mostu ZDMK nazwa",
+    "uchwała Rady Miasta Krakowa w sprawie nazwy mostu Most Retmański Wilga ulica Ludwinowska 2016",
+    "zapytanie do API pl.wikipedia: \"most Ludwinowski\"",
+    "zapytanie do API pl.wikipedia: \"mostu Ludwinowskiego\"",
+    "Overpass (granice Krakowa): nazwy pasujące do „Ludwinowski”, „Most … Kingi”, „Most Niepodległości”, „Most Dąbski”, „Wiadukt”",
+    "przeszukanie tekstów uchwał w data/curation/evidence/bip/ pod kątem nazw mostów"
+   ],
+   "reason": "Żadne sprawdzone źródło nie zna Mostu Ludwinowskiego, także wśród nazw dawnych i potocznych zebranych w opracowaniu z 2020 r. Jedyny nazwany most na Ludwinowie to most Retmański w ciągu ul. Ludwinowskiej (osobny rekord), nazwany w 1991 r. jako obiekt dotąd bez nazwy. Nie uznano go za ten sam obiekt, bo stary opis mówi o moście z 1968 r. między ul. Krasickiego i Rydlówką. Obie te ulice leżą w OSM po wschodniej stronie Wilgi i żadna nie ma na niej mostu, więc sam opis też jest błędny."
+  },
+  {
+   "ref": "landmarks:most_niepodleglosci",
+   "result": "no_such_name",
+   "person": null,
+   "coordinates": null,
+   "same_as": null,
+   "correct_name": null,
+   "sources": [
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "kind": "encyclopedia",
+     "accessed": "2026-12-25",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Mostu Niepodległości nie ma wśród nazwanych mostów, choć hasło uwzględnia zmiany z lat 2025–2026."
+    },
+    {
+     "url": "https://edziennik.malopolska.uw.gov.pl/WDU_K/2025/6857/akt.pdf",
+     "title": "Uchwała nr XLI/852/25 Rady Miasta Krakowa z 19 listopada 2025 r. w sprawie nazwy mostu",
+     "publisher": "Dziennik Urzędowy Województwa Małopolskiego",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Nadaje się nazwę Most Sióstr Norbertanek dla mostu położonego w Dzielnicy VII Zwierzyniec",
+     "supports": "Najnowszy znaleziony akt o nazwie mostu dotyczy innego obiektu."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera Plac i Osiedle Niepodległości, bez mostu. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/965408973",
+     "title": "Most w ciągu ul. Henryka Pachońskiego",
+     "publisher": "OpenStreetMap",
+     "kind": "map",
+     "accessed": "2026-12-25",
+     "quote": "Henryka Pachońskiego",
+     "supports": "Opisany most drogowy istnieje, ale nosi w OSM tylko nazwę ulicy."
+    }
+   ],
+   "queries": [
+    "\"most Niepodległości\" Kraków tramwaj Górka Narodowa Prądnik nazwa uchwała",
+    "nadanie nazwy mostowi Kraków propozycja \"Niepodległości\" most Prądnik Biały Białucha tramwaj Pachońskiego interpelacja nazwa mostu",
+    "\"Most Niepodległości\" Kraków",
+    "tramwaj Krowodrza Górka Górka Narodowa obiekty inżynierskie most na Białusze ul. Pachońskiego most drogowy tramwajowy Prądnik wiadukt nazwa",
+    "zapytanie do API pl.wikipedia: \"most Niepodległości\" Kraków",
+    "Overpass (granice Krakowa): nazwy pasujące do „Ludwinowski”, „Most … Kingi”, „Most Niepodległości”, „Most Dąbski”, „Wiadukt”",
+    "przeszukanie tekstów uchwał w data/curation/evidence/bip/ pod kątem nazw mostów"
+   ],
+   "reason": "Nie znaleziono mostu o tej nazwie ani uchwały, która by ją nadawała; w Krakowie są plac i osiedle Niepodległości. Zestawienie zaktualizowane w 2026 r. wymienia nad dopływami Wisły tylko dwa mosty z nazwą urzędową: Retmański i Sióstr Norbertanek. Opisana konstrukcja drogowo-tramwajowa istnieje jako bezimienny most w ciągu ul. Pachońskiego, ok. [19.93963, 50.09540], ale leży nad Prądnikiem, a nie nad Sudołem. Nie można wykluczyć niezrealizowanej propozycji nazwy, lecz nie ma po niej śladu."
+  },
+  {
+   "ref": "landmarks:wiadukt_29_listopada",
+   "result": "confirmed",
+   "person": null,
+   "coordinates": [
+    19.96098,
+    50.09362
+   ],
+   "same_as": null,
+   "correct_name": "Wiadukt kolejowy nad al. 29 Listopada (linia nr 8)",
+   "sources": [
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/rozpoczyna-sie-przebudowa-al-29-listopada-za-95-mln-zl",
+     "title": "Rozpoczyna się przebudowa al. 29 Listopada za 95 mln zł (22.11.2020)",
+     "publisher": "Radio Kraków",
+     "kind": "press",
+     "accessed": "2026-12-25",
+     "quote": "umowę z PKP PLK dotyczącą prac przy magistrali kolejowej nr 8",
+     "supports": "Pierwszy przebudowywany wiadukt nad aleją leży na linii nr 8; objazd ul. Siewną, rozbiórka planowana na grudzień 2020 r."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/ruszaja-prace-rozbiorkowe-przy-starym-wiadukcie-na-alei-29-listopada/",
+     "title": "Ruszają prace rozbiórkowe przy starym wiadukcie na alei 29 Listopada (15.12.2020)",
+     "publisher": "Radio Kraków",
+     "kind": "press",
+     "accessed": "2026-12-25",
+     "quote": "Chodzi o most kolejowy w rejonie ulicy Siewnej.",
+     "supports": "Rozbiórka starego wiaduktu w grudniu 2020 r. i jego położenie przy ul. Siewnej."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/nocne-utrudnienia-na-al29-listopada-rozbiorka-wiaduktu-kolejowego",
+     "title": "Także w nocy z poniedziałku na wtorek utrudnienia na al. 29-Listopada. Rozbiórka wiaduktu kolejowego (23.01.2022)",
+     "publisher": "Radio Kraków",
+     "kind": "press",
+     "accessed": "2026-12-25",
+     "quote": "rozbiórką drugiego z przęseł wiaduktu kolejowego w rejonie ulicy Siewnej",
+     "supports": "Prace przy tym wiadukcie trwały jeszcze w styczniu 2022 r."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/konczy-sie-rozbudowa-al-29-listopada-otwarcie-przez-bozym-narodzeniem",
+     "title": "Kończy się rozbudowa al. 29 listopada – otwarcie przed Bożym Narodzeniem (15.12.2023)",
+     "publisher": "Radio Kraków",
+     "kind": "press",
+     "accessed": "2026-12-25",
+     "quote": "Przebudowane zostały dwa wiadukty kolejowe, a także infrastruktura techniczna.",
+     "supports": "Są dwa wiadukty kolejowe nad aleją; koniec inwestycji w grudniu 2023 r."
+    },
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "kind": "institution",
+     "accessed": "2026-12-25",
+     "quote": "Bezimienne wydają się też wiadukty kolejowe",
+     "supports": "Krakowskie wiadukty kolejowe nie mają nazw własnych i określa się je nazwami ulic."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/22690958",
+     "title": "Wiadukt linii kolejowej nr 8 nad al. 29 Listopada",
+     "publisher": "OpenStreetMap",
+     "kind": "map",
+     "accessed": "2026-12-25",
+     "quote": "bridge=viaduct; railway=rail; ref=8",
+     "supports": "Źródło współrzędnych: punkt między dwoma przęsłami (way/1122655245 i way/1534067914)."
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/12921680761",
+     "title": "Przystanek Aleja 29 Listopada Wiadukt 02",
+     "publisher": "OpenStreetMap",
+     "kind": "map",
+     "accessed": "2026-12-25",
+     "quote": "Aleja 29 Listopada Wiadukt 02",
+     "supports": "Przystanek ok. 100 m od wiaduktu linii nr 8 nosi nazwę od wiaduktu."
+    }
+   ],
+   "queries": [
+    "wiadukt kolejowy nad aleją 29 Listopada Kraków przebudowa linia nr 8 wiadukt",
+    "rozbudowa al. 29 Listopada Kraków wiadukty kolejowe linia nr 8 linia nr 95 Strabag ZIM wiadukt Siewna rozbiórka nowy wiadukt",
+    "przystanek \"29 Listopada Wiadukt\" Kraków komunikacja miejska",
+    "wiadukt kolejowy linia nr 8 nad al. 29 Listopada w Krakowie km budowa nowego wiaduktu PKP PLK Zastów Kraków Batowice Kraków Główny",
+    "\"Aleja 29 Listopada Wiadukt\" przystanek MPK Kraków linia",
+    "\"wiadukt\" \"29 Listopada\" Kraków kolejowy magistrala nr 8 wyburzenie grudzień 2020 PKP PLK nowy wiadukt ZIM Siewna przęsło",
+    "Overpass (granice Krakowa): nazwy pasujące do „Ludwinowski”, „Most … Kingi”, „Most Niepodległości”, „Most Dąbski”, „Wiadukt”"
+   ],
+   "reason": "Obiekt istnieje, ale nazwa jest opisowa, nie urzędowa: prasa pisze o „wiadukcie kolejowym na alei 29 Listopada”. Nad aleją są dwa takie wiadukty (linie nr 8 i 95), oba przebudowane przy rozbudowie alei. Wybór linii nr 8 to wniosek z opisu: linia do Warszawy i rozbiórka w 2020 r. pasują do wiaduktu przy ul. Siewnej, a Siewna dochodzi w OSM do alei właśnie pod linią nr 8. Stary opis myli się co do dzielnicy (to północ miasta, nie Stare Miasto) i końca prac (drugie przęsło rozbierano w styczniu 2022 r.); daty 1899 nie potwierdzono."
+  },
+  {
+   "ref": "landmarks:most_dabski",
+   "result": "no_such_name",
+   "person": null,
+   "coordinates": null,
+   "same_as": null,
+   "correct_name": null,
+   "sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "kind": "institution",
+     "accessed": "2026-12-25",
+     "quote": "most na stopniu wodnym Dąbie (1966)",
+     "supports": "Wykaz współczesnych mostów podaje na Dąbiu tę nazwę i most kolejowy; „Mostu Dąbskiego” nie ma."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "kind": "encyclopedia",
+     "accessed": "2026-12-25",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Na Białusze (Prądniku) żaden istniejący most nie ma nazwy urzędowej."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "kind": "official",
+     "accessed": "2026-12-25",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw nie zawiera Mostu Dąbskiego. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/216657968",
+     "title": "Most w ciągu ul. Ofiar Dąbia",
+     "publisher": "OpenStreetMap",
+     "kind": "map",
+     "accessed": "2026-12-25",
+     "quote": "Ofiar Dąbia",
+     "supports": "Most na tej ulicy leży przy stopniu wodnym Dąbie, nad Wisłą i kanałem śluzy, a nie nad Białuchą."
+    }
+   ],
+   "queries": [
+    "\"most Dąbski\" OR \"mostu Dąbskiego\" Kraków Białucha ulica Ofiar Dąbia most",
+    "most na Białusze ul. Ofiar Dąbia Kraków stary most Dąbie ujście Prądnika al. Pokoju remont mostu ZDMK",
+    "most Dąbie Białucha Kraków historia \"most\" osiedle Dąbie drewniany most 1965 ujście Białuchy \"Dąbski most\"",
+    "Kraków lista oficjalnych nazw mostów dopływy Wisły Wilga Białucha Rudawa \"most Retmański\" \"jedyny\" nazwa most Norbertanek uzasadnienie",
+    "zapytanie do API pl.wikipedia: \"most Dąbski\"",
+    "zapytanie do API pl.wikipedia: \"mostu Dąbskiego\"",
+    "Overpass (granice Krakowa): nazwy pasujące do „Ludwinowski”, „Most … Kingi”, „Most Niepodległości”, „Most Dąbski”, „Wiadukt”",
+    "przeszukanie tekstów uchwał w data/curation/evidence/bip/ pod kątem nazw mostów"
+   ],
+   "reason": "Nazwy „Most Dąbski” nie zna żadne sprawdzone źródło: ani opracowanie nazw mostów z 2020 r. (z nazwami dawnymi i potocznymi), ani MSIP, OSM, Wikipedia czy uchwały. Opis także się nie zgadza: most w ciągu ul. Ofiar Dąbia przechodzi w OSM nad Wisłą i kanałem śluzy przy stopniu wodnym Dąbie (ok. [19.97714, 50.05352]), a nie nad Białuchą. Możliwe, że rekord zniekształca most na stopniu wodnym Dąbie z 1966 r., ale to domysł. Ostatni most drogowy na Białusze przed ujściem to bezimienna przeprawa al. Pokoju, ok. [19.98237, 50.06229]."
+  }
+ ]
+}

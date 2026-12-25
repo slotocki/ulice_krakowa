@@ -1,0 +1,925 @@
+{
+ "pack": "ARV-02",
+ "batches": [
+  {
+   "batch": "S08-AUDIT-B010",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:filtrowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: odczytanie filtrowa–filtr i literal Filter porównane w PL/EN/DE; niczego nie dopisano.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:eugenii_uminskiej",
+     "verdict": "agree",
+     "checked": "Lata 1910–1980 i „polska skrzypaczka” z W1 zgodne z kartą, tekstem i przekładami; stopień name_only uczciwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:erazma_jerzmanowskiego",
+     "verdict": "agree",
+     "checked": "B1 poz. 118 (K. Winiarskiego, 14.06.1991) i W1 (ur. 2 czerwca 1844) wobec panelu: „ok. 1844” jest błędne, ustalenie P2 trafne, reszta zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:florianska",
+     "verdict": "agree",
+     "checked": "Kościół 1185, wzmianka bezimienna 1284, formy 1308, 1313, 1564, 1599 i 1634 z M1/N1 zgodne z tekstem i osią; W2 (nazwa od Bramy) słusznie nieużyta.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:flisacka",
+     "verdict": "agree",
+     "checked": "Rok 1912, znaczenie „flisak” z SW, położenie nad Wisłą i zastrzeżenie „według niektórych historyków” z M1 zachowane w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:fiolkowa",
+     "verdict": "agree",
+     "checked": "Roślina z rodzaju Viola według W1; Violet/Veilchen poprawne, brak daty nadania pokazany.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:falowa",
+     "verdict": "agree",
+     "checked": "Tekst odczytuje tylko przymiotnik „falowy”; W1 o Łagiewnikach nie użyto, Wave/Welle poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:eugeniusza_eibischa",
+     "verdict": "agree",
+     "checked": "W1 (zm. 7 marca 1987) wobec karty „ok. 1987”: ustalenie P2 trafne; rola i teksty zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:pasaz_fi",
+     "verdict": "agree",
+     "checked": "Bez dowodów: odczytanie jako greckiej litery oznaczone jako odczytane z nazwy, phi/Phi poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:feliksa_konecznego",
+     "verdict": "agree",
+     "checked": "B1 (24.05.1995, Dz. IV, ulica bez nazwy) i W1 (1862–1949, pluralizm cywilizacyjny) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:filipa_pokutynskiego",
+     "verdict": "agree",
+     "checked": "B1 (11.10.2000, Dz. VIII, ulica bezimienna) i W1 (1829–1879, architekt) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:falecki",
+     "verdict": "agree",
+     "checked": "Dzielnica IX i przymiotnik od Borku Fałęckiego zgodne z W1; tekst nie podaje niczego o nadaniu.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Oceny w próbie trafne: fałszywe „ok.” przy Jerzmanowskim i Eibischu to prawdziwe P2, w pozostałych dziesięciu obiektach nie znaleziono błędu."
+  },
+  {
+   "batch": "S08-AUDIT-B011",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:gdanska",
+     "verdict": "agree",
+     "checked": "Miasto Gdańsk w północnej Polsce z W1; hasło ujednoznaczniające nie zmienia odczytania, egzonim Danzig poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:franciszka_hynka",
+     "verdict": "agree",
+     "checked": "Daty 1.12.1897 i 8.09.1958, stopień majora i dwa Puchary Gordona Bennetta z W1 zgodne z kartą i trzema tekstami; ten sam rok śmierci ma pełny zapis partii N011.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:generala_juliana_filipowicza",
+     "verdict": "missed",
+     "checked": "B1 (7.07.1999, Dz. XI, przecznica Bujaka) i W1 (1895–1945, generał brygady) zgodne z tekstami; błędny jest podpis ilustracji.",
+     "severity": "P2",
+     "problem": "W polskim panelu angielski podpis: „Ilustracja: Unknown author · Public domain”. Audytor go nie odnotował, choć w partii B014 (streets:henryka_uziembly) ta sama usterka jest P2.",
+     "evidence": "Panel PL: „Ilustracja: Unknown author · Public domain · plik w Wikimedia Commons”",
+     "fix": "Podpis autora tłumaczony (w js/drawer.js jest już zapasowy tekst author_unknown; sprawdzić, że dane nie zawierają „Unknown author”): PL „Ilustracja: autor nieznany”; EN “Image: unknown author”; DE „Abbildung: Urheber unbekannt“."
+    },
+    {
+     "ref": "streets:franciszka_karpinskiego",
+     "verdict": "agree",
+     "checked": "Poeta 1741–1825 z W1 oraz trzej inni z W2: ostrzeżenie o homonimach i „najprawdopodobniej” są w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:franciszka_niepokolczyckiego",
+     "verdict": "agree",
+     "checked": "B1 poz. 78 (S. Martensa) i W1 (zm. 11 czerwca 1974) wobec karty „ok. 1974”: ustalenie P2 trafne, reszta zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:generala_bohdana_zielinskiego",
+     "verdict": "agree",
+     "checked": "B1 (28.12.2001, Dz. VIII, ulica zrealizowana) i W1 (1906–2001, szef wywiadu i kontrwywiadu AK) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:franciszka_kleeberga",
+     "verdict": "agree",
+     "checked": "Lata 1888–1941 i stopień generała brygady z W1 zgodne; brak aktu pokazany jako name_only.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:franciszka_bohomolca",
+     "verdict": "agree",
+     "checked": "Lata 1720–1784, jezuita, komediopisarz i współtwórca oświecenia z W1 zgodne z tekstem; W2 potwierdza dzielnicę XV.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gdynska",
+     "verdict": "agree",
+     "checked": "Miasto Gdynia w północnej Polsce z W1, egzonim Gdingen podany w tym samym dowodzie.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:franciszka_hypty",
+     "verdict": "agree",
+     "checked": "B1 (8.05.1996, Dz. X, ulica bez nazwy) zgodny z panelem; brak biogramu zaznaczony wprost.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gabriela_slonskiego",
+     "verdict": "agree",
+     "checked": "W1 (ur. ok. 1520, zm. między 6 stycznia a 22 marca 1598) wobec karty: „ok.” słuszne przy 1520, błędne przy 1598; ustalenie P2 trafne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gajowka",
+     "verdict": "agree",
+     "checked": "Bez dowodów: gajówka jako dom gajowego poprawnie objaśniona w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Ustalenia o „ok.” przy Niepokólczyckim i Słońskim trafne; przeoczono tylko angielski podpis ilustracji (P2), bez P0/P1."
+  },
+  {
+   "batch": "S08-AUDIT-B012",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:goplana",
+     "verdict": "agree",
+     "checked": "W1/W2 dotyczą „Balladyny” i nie wymieniają Goplany; wynik „pochodzenie nieustalone” i brak tekstów EN/DE prawidłowe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:generala_stanislawa_maczka",
+     "verdict": "agree",
+     "checked": "B1 (17.07.1996, rondo Broniewskiego/Dąbrowskiej/Andersa) i W1 (ur. 31 marca 1892) wobec karty „ok. 1892”: ustalenie P2 trafne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:grenadierow",
+     "verdict": "missed",
+     "checked": "B1 (20.03.1996, § 3 pkt 2) wobec nagłówka, etykiety wiedzy i źródeł; data i odczytanie słowa zgodne, etykieta przeczy aktowi.",
+     "severity": "P2",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a obok ma „Nazwa z 1996 r.” i w źródle 1 uchwałę „nadaje nazwę”. Brakuje tylko dokumentu wyjaśniającego powód nazwy, nie nadania. Audytor dał sources = pass bez uwagi, choć w partiach B010, B011 i B014 tę samą usterkę zgłaszano jako P2.",
+     "evidence": "B1: uchwała nr XLIV/413/96 z 1996-03-20, § 3: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2/ ul. Grenadierów”",
+     "fix": "Stan etykiet już poprawiony w js/i18n.js (po zmianie nic więcej nie trzeba): PL „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    },
+    {
+     "ref": "streets:geodetow",
+     "verdict": "agree",
+     "checked": "Dopełniacz l. mn. od „geodeta” i objaśnienie zawodu poprawne; W1 o geodezji nie podano jako dowodu nadania.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:generala_jozefa_olszyny_wilczynskiego",
+     "verdict": "agree",
+     "checked": "B1 (27.09.1995, łącznik Chełmońskiego i Kasznicy) i W1 (1890–1939, generał brygady) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:generala_wladyslawa_sikorskiego",
+     "verdict": "agree",
+     "checked": "M1 (koniec XIX w., Wielopole, plac Jabłonowskich 1926, zmiana 1948) zgodny z tekstem i osią; „ok. 1943” wobec 4 lipca 1943 z W1 to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:grabowa",
+     "verdict": "agree",
+     "checked": "Grab pospolity z W1 zgodny z tekstem; hornbeam i Hainbuche poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:grazyny",
+     "verdict": "agree",
+     "checked": "Imię i bohaterka poematu z W1 podane z zastrzeżeniem, że związku nie ustalono, także w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:goryczkowa",
+     "verdict": "agree",
+     "checked": "Roślina z rodzaju Gentiana z W1; inne znaczenia z W2 nie dają podstaw do zmiany odczytania, Gentian/Enzian poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gozdzikowa",
+     "verdict": "agree",
+     "checked": "Roślina Dianthus z W1; homonimy z W2 nieistotne dla przymiotnika, Carnation/Nelke poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gospodarska",
+     "verdict": "agree",
+     "checked": "Bez dowodów: znaczenie „gospodarski” oddane zgodnie w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:geologow",
+     "verdict": "agree",
+     "checked": "Bez dowodów: dopełniacz l. mn. od „geolog” i definicja zgodne w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Ustalenia o „ok.” przy Maczku i Sikorskim trafne; przeoczono tylko P2: etykietę „bez dokumentu nadania” przy ulicy nazwanej cytowaną uchwałą."
+  },
+  {
+   "batch": "S08-AUDIT-B013",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:gustawa_pokrzywki",
+     "verdict": "agree",
+     "checked": "B1 (18.06.1997, Dz. XVI) i W1 (zm. 11 czerwca 1987) wobec karty „ok. 1987”: ustalenie P2 trafne, rola mechanika lotniczego zgodna.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:hanny_mortkowicz_olczakowej",
+     "verdict": "agree",
+     "checked": "Lata 1905–1968 oraz „poetka i pisarka” z W1 zgodne z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:harcmistrza_stanislawa_orszy_broniewskiego",
+     "verdict": "missed",
+     "checked": "B1 (20.06.2001, Dz. VIII, ulica bezimienna) i W1 (1915–2000, naczelnik Szarych Szeregów) zgodne z tekstami; błędny jest podpis ilustracji.",
+     "severity": "P2",
+     "problem": "W polskim panelu angielski podpis: „Ilustracja: Unknown author · Public domain”. Audytor go nie odnotował, choć w partii B014 (streets:henryka_uziembly) ta sama usterka jest P2.",
+     "evidence": "Panel PL: „Ilustracja: Unknown author · Public domain · plik w Wikimedia Commons”",
+     "fix": "Podpis autora tłumaczony (w js/drawer.js jest już zapasowy tekst author_unknown; sprawdzić, że dane nie zawierają „Unknown author”): PL „Ilustracja: autor nieznany”; EN “Image: unknown author”; DE „Abbildung: Urheber unbekannt“."
+    },
+    {
+     "ref": "streets:harcerska",
+     "verdict": "agree",
+     "checked": "X1 odsyła do ul. Pietrusińskiego i słusznie nie wszedł do tekstu; odczytanie od harcerstwa poprawne w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gornikow",
+     "verdict": "agree",
+     "checked": "Bez dowodów: dopełniacz l. mn. od „górnik”, Miners/Bergleute poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:graby",
+     "verdict": "agree",
+     "checked": "W1 opisuje tylko Mogiłę; „pochodzenie nieustalone” dla nazwy Grąby jest uczciwe.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:groszkowa",
+     "verdict": "agree",
+     "checked": "Groszek jako zdrobnienie od „groch” zgodnie w PL/EN/DE; W1 o Bronowicach Wielkich nieużyta.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gustawa_morcinka",
+     "verdict": "agree",
+     "checked": "Lata 1891–1963, pisarz związany ze Śląskiem i nauczyciel z W1 zgodne; W2 potwierdza patrona i obie dzielnice.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gronostajowa",
+     "verdict": "agree",
+     "checked": "Gronostaj jako zwierzę, Ermine/Hermelin poprawne; W1 o kampusie UJ nic nie mówi o nazwie.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gronowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: ciąg gronowy–grono i znaczenie „kiść owoców” zgodne w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:grzegorza_z_sanoka",
+     "verdict": "agree",
+     "checked": "W1 (ur. ok. 1407, zm. 29 stycznia 1477, arcybiskup lwowski) zgodny z kartą; „ok.” ma tu oparcie w źródle.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:gwarna",
+     "verdict": "agree",
+     "checked": "Przymiotnik „gwarny” oddany jako noisy, bustling / laut, lebhaft; W1 o Kurdwanowie nieużyta.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Ustalenie o „ok. 1987” przy Pokrzywce trafne, pozostałe oceny zgodne z dowodami; przeoczono tylko angielski podpis ilustracji (P2)."
+  },
+  {
+   "batch": "S08-AUDIT-B014",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:hipokratesa",
+     "verdict": "agree",
+     "checked": "B1 (16.07.1997, rondo w Dz. XVI) i daty p.n.e. z W1 zgodne z tekstem; brak lat na karcie nie wprowadza w błąd, bo podaje je opis.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:heligundy",
+     "verdict": "agree",
+     "checked": "Postać z legendy o Walgierzu Wdałym według W1, oznaczona jako fikcyjna; przekłady zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_reymana",
+     "verdict": "agree",
+     "checked": "M1 (1973, część ul. Miechowskiej) zgodny z tekstem i osią; „ok. 1897” wobec 28 lipca 1897 z W1 to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:heleny_modrzejewskiej",
+     "verdict": "agree",
+     "checked": "Lata 1840–1909 i role szekspirowskie oraz tragiczne z W1 zgodne z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_barycza",
+     "verdict": "agree",
+     "checked": "B1 (7.01.2004, Dz. VIII) zgodny; W1 podaje 26 czerwca 1901 i 9 marca 1994, więc oba „ok.” to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_hoyera",
+     "verdict": "agree",
+     "checked": "W1 (13 lipca 1864, rektor UJ) wobec karty „ok. 1864”: ustalenie P2 trafne; funkcje i przekłady zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:hetmanska",
+     "verdict": "agree",
+     "checked": "M1/N1: wytyczenie w końcu XIX w., Sobieskiego do 1917 r., związek z godnością hetmana zgodne; błąd OCR „Retmanskiej” nie przeszedł.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_rodakowskiego",
+     "verdict": "agree",
+     "checked": "W1 (9 lipca 1823, malarz realistyczny, portrecista) wobec karty „ok. 1823”: ustalenie P2 trafne, przekłady zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_flame",
+     "verdict": "agree",
+     "checked": "B1 (20.03.1996, Dz. XVIII) i W1 (1918–1947, kapitan NSZ) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:hubalczykow",
+     "verdict": "agree",
+     "checked": "Bez dowodów: tekst poprzestaje na przydomku „Hubal” i zbiorowości żołnierzy, bez niepopartych szczegółów.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:henryka_kulakowskiego",
+     "verdict": "agree",
+     "checked": "B1 (3.06.1998, Dz. IX) zgodny; lekarza z W1 nie przypisano, a niepewność tożsamości jest pokazana.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:hufcowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: oba znaczenia słowa „hufiec” oddane zgodnie w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Cztery ustalenia o „ok.” w próbie (Reyman, Barycz, Hoyer, Rodakowski) trafne; innych błędów w próbie nie znaleziono."
+  },
+  {
+   "batch": "S08-AUDIT-B015",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:inicjatywy_lokalnej",
+     "verdict": "agree",
+     "checked": "B1 (27.03.1996, Opatkowice) zgodny z datą i nazwą; audytor zauważył sprzeczną etykietę i uzasadnił, że jest już poprawiona w js/i18n.js, co się potwierdza.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:imienia_ojca_adama_studzinskiego",
+     "verdict": "agree",
+     "checked": "B1 (23.09.2009, plac przed kościołem św. Idziego) zgodny; „ok. 1911” wobec 2 czerwca 1911 z W1 to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ignacego_moscickiego",
+     "verdict": "agree",
+     "checked": "B1 poz. 21 (M. P. Demakowa, 14.06.1991) i W1 (1867–1946, prezydent 1926–1939) zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jakuba",
+     "verdict": "agree",
+     "checked": "M1/N1: Mały Plac 1785, Kierków w XIX w., dwie możliwe motywacje, przedłużenie i 1881 r. zgodne; pominięta opinia Świszczowskiego o Kierkowie w XVII w. to skrót, nie fałsz.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jakuba_zachemskiego",
+     "verdict": "agree",
+     "checked": "B1 poz. 82 (M. Nowotki, 1991) i W1 (1870–1958, nauczyciel) zgodne z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:izydora_stella_sawickiego",
+     "verdict": "agree",
+     "checked": "Lata 1881–1957 i pierwszy rektor PK z W1 zgodne; budowy ulicy z W2 nie podano jako nadania nazwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ilowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: „ił” jako osad gliniasty oddany poprawnie w EN i DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:ignacego_jana_paderewskiego",
+     "verdict": "agree",
+     "checked": "M1: Targowisko 1880, Asnyka 1903, obecna 1912 zgodne z osią; sprzeczny rok urodzenia (1866 wobec 1860/1859) pominięto, zostało „zm. 1941”.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:izaaka",
+     "verdict": "agree",
+     "checked": "M1/N1: bóżnica 1638–1644, plac Izaaka 1880, ulica Izaaka 1881, koniec XVI w. jako opinia historyków zgodne; patronat pośredni właściwy.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jacka_augustyna_lopackiego",
+     "verdict": "agree",
+     "checked": "B1 (22.04.1998, Dz. XVI) zgodny; „ok. 1761” wobec 12 lipca 1761 z W1 to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:igrcow",
+     "verdict": "agree",
+     "checked": "M1/N1: aluzja do sztuki Polewki, znaczenie „igrzec” i rok 1965 zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jagielka",
+     "verdict": "agree",
+     "checked": "Bez dowodów: „pochodzenie nieustalone” uczciwe, nie zgadywano związku z Jagiełłą.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Ustalenia o „ok.” przy Studzińskim i Łopackim trafne, a hasła z monografii (Jakuba, Paderewskiego, Izaaka, Igrców) zgodne z dowodami; brak przeoczeń."
+  },
+  {
+   "batch": "S08-AUDIT-B016",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:jana_palacha",
+     "verdict": "agree",
+     "checked": "B1 poz. 104 (L. Swobody, 14.06.1991) i W1 (1948–1969, samospalenie w proteście) zgodne z trzema tekstami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_krzysztofa_kluka",
+     "verdict": "agree",
+     "checked": "W1 (zm. 2 lipca 1796) wobec karty „ok. 1796”: ustalenie P2 trafne; przyrodnik, rysownik i ksiądz zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_gutenberga",
+     "verdict": "agree",
+     "checked": "B1 (14.05.1997, Dz. VIII) i W1 (ur. ok. 1400, zm. 1468) zgodne; „ok.” ma tu oparcie w źródle.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_olbrachta",
+     "verdict": "agree",
+     "checked": "W1 (zm. 17 czerwca 1501) wobec karty „ok. 1501”: ustalenie P2 trafne; panowanie 1492–1501 zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_kozietulskiego",
+     "verdict": "agree",
+     "checked": "W1 daje dwa lata urodzenia (1778 lub 1781), a karta tylko pewne „zm. 1821”; stopień pułkownika zgodny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_brozka",
+     "verdict": "agree",
+     "checked": "Lata 1585–1652, matematyk, astronom i rektor Akademii Krakowskiej z W1 zgodne z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_kazimierza",
+     "verdict": "agree",
+     "checked": "W1 (ur. 22 marca 1609) wobec karty „ok. 1609”: ustalenie P2 trafne; panowanie 1648–1668 zgodne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_ostroroga",
+     "verdict": "agree",
+     "checked": "W2 wymienia czterech Janów Ostrorogów; tekst w PL/EN/DE uczciwie mówi, że nie ustalono, o którego chodzi.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_gajocha",
+     "verdict": "agree",
+     "checked": "B1 poz. 125 (Związku Młodzieży Polskiej, 1991) i W1 (1900–1968, współorganizator BCh) zgodne z tekstami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_janowskiego",
+     "verdict": "agree",
+     "checked": "W1 (ur. 20 czerwca 1928, rektor AGH) wobec karty „ok. 1928”: ustalenie P2 trafne; ryzyko homonimu z W2 pokazane.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_sobieskiego",
+     "verdict": "agree",
+     "checked": "M1 (wytyczenie 1887, nazwa 1890, gimnazjum 1883) zgodny z tekstem i osią; „ok. 1696” wobec 17 czerwca 1696 z W1 to trafne P2.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jana_stanislawa_bystronia",
+     "verdict": "agree",
+     "checked": "Lata 1892–1964, etnograf i socjolog z W1 zgodne z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Pięć ustaleń o „ok.” w próbie sprawdzono z datami dziennymi z W1 i wszystkie są trafne; w pozostałych obiektach nie znaleziono błędu."
+  },
+  {
+   "batch": "S08-AUDIT-B017",
+   "decision": "accepted",
+   "objects": [
+    {
+     "ref": "streets:jaskrowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: jaskier jako Buttercup/Hahnenfuß poprawny.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jar",
+     "verdict": "missed",
+     "checked": "B1 (18.09.1996, § 1 pkt 9) wobec nagłówka, etykiety i źródeł; data i znaczenie słowa zgodne, etykieta przeczy aktowi.",
+     "severity": "P2",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a obok ma „Nazwa z 1996 r.” i w źródle 1 uchwałę „nadaje nazwę”. Brakuje tylko dokumentu wyjaśniającego powód nazwy, nie nadania. Audytor dał sources = pass bez uwagi, choć w partiach B010, B011 i B014 tę samą usterkę zgłaszano jako P2.",
+     "evidence": "B1: uchwała nr LVIII/581/96 z 1996-09-18, § 1: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 9/ ul. Jar”",
+     "fix": "Stan etykiet już poprawiony w js/i18n.js (po zmianie nic więcej nie trzeba): PL „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    },
+    {
+     "ref": "streets:jarzebinowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: jarzębina jako Rowan/Eberesche poprawna; ostrzeżenie o dwumetrowym odcinku przy granicy obecne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jazowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: jaz jako budowla piętrząca wodę, Weir/Wehr poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jaskolcza",
+     "verdict": "agree",
+     "checked": "M1/N1: Królowej Jadwigi, zmiana w 1912 r., nieoficjalne Nadwiśle (P 1921) i „prawdopodobnie pod koniec XIX w.” zgodne w trzech językach.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jaselkowa",
+     "verdict": "missed",
+     "checked": "B1 (17.07.1996, § 3 pkt 14) wobec nagłówka, etykiety i źródeł; data i znaczenie słowa zgodne, etykieta przeczy aktowi.",
+     "severity": "P2",
+     "problem": "Panel twierdzi „Odczytane z nazwy – bez dokumentu nadania”, a obok ma „Nazwa z 1996 r.” i w źródle 1 uchwałę „nadaje nazwę”. Brakuje tylko dokumentu wyjaśniającego powód nazwy, nie nadania. Audytor dał sources = pass bez uwagi, choć w partiach B010, B011 i B014 tę samą usterkę zgłaszano jako P2.",
+     "evidence": "B1: uchwała nr LVI/531/96 z 1996-07-17, § 3: „Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 14/ ul. Jasełkowa”",
+     "fix": "Stan etykiet już poprawiony w js/i18n.js (po zmianie nic więcej nie trzeba): PL „Odczytane z samej nazwy” / „Wyjaśnienie wynika z samego brzmienia nazwy. Nie znaleźliśmy źródła, które podawałoby powód nadania nazwy.”; EN “Read from the name alone” / “The explanation follows from the wording of the name alone. We found no source that states why the name was given.”; DE „Nur aus dem Namen erschlossen“ / „Die Erklärung ergibt sich allein aus dem Wortlaut des Namens. Eine Quelle, die den Grund der Benennung nennt, haben wir nicht gefunden.“"
+    },
+    {
+     "ref": "streets:jana_surzyckiego",
+     "verdict": "agree",
+     "checked": "W2 wymienia dwóch działaczy o tym nazwisku, a W3 nie wskazuje patrona; „nie ustalono, o którą osobę chodzi” uczciwe w PL/EN/DE.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jeremiego_wisniowieckiego",
+     "verdict": "agree",
+     "checked": "B1 (16.07.1997, Dz. XVIII) i W1 (1612–1651, wojewoda ruski, dowódca wojsk koronnych) zgodne z panelem i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jasminowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: jaśmin jako ozdobny krzew, Jasmine/Jasmin poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jaroslawa_dolinskiego",
+     "verdict": "agree",
+     "checked": "W1 (ur. 1881, zm. 25.11.1971, inżynier, doktor nauk technicznych) zgodny z kartą i przekładami.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jantarowa",
+     "verdict": "agree",
+     "checked": "Bez dowodów: jantar jako bursztyn, Amber/Bernstein poprawne.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    },
+    {
+     "ref": "streets:jarzebiny",
+     "verdict": "agree",
+     "checked": "Bez dowodów: dopełniacz od „jarzębina”, Rowan/Eberesche poprawne; obiekt odrębny od Jarzębinowej.",
+     "severity": null,
+     "problem": null,
+     "evidence": null,
+     "fix": null
+    }
+   ],
+   "summary": "Treść wszystkich 12 obiektów zgodna z dowodami; przeoczono tylko P2: etykietę „bez dokumentu nadania” przy dwóch ulicach nazwanych cytowanymi uchwałami."
+  }
+ ]
+}

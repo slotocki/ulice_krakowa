@@ -155,95 +155,6 @@
    }
   },
   {
-   "ref": "streets:kotlarska",
-   "reason": "Rok 1931 był rocznikiem źródła, a nie przybliżoną datą powstania ulicy, więc zdarzenie ma teraz zakres 1930–1931; poprawiono też zapis dekady w EN. Jednolity zapis: 1930–1931 → 1930–1939. Zakres przycięty do pewnego roku: 1930–1939 → 1930–1937.",
-   "fixed": {
-    "ref": "streets:kotlarska",
-    "category": "craft_trade",
-    "patronage": {
-     "kind": "none",
-     "basis": "document",
-     "people": [],
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwę nadano w 1937 r. dla uczczenia 100-lecia istnienia znajdującej się w sąsiedztwie fabryki L. Zieleniewskiego (późniejszych Zakładów im. S. Szadkowskiego), której początkiem był warsztat kotlarsko-kowalski przy ul. św. Marka. Trasę wytyczono w latach 1880–1890 jako część strategicznej drogi rokadowej; ulicą stała się dopiero na początku lat trzydziestych XX w.",
-      "en": "The name was given in 1937 to mark the 100th anniversary of the nearby L. Zieleniewski factory (later the S. Szadkowski Works), which had begun as a boilermaking and blacksmithing workshop on ulica św. Marka. The route was laid out in 1880–1890 as part of a strategic ring road; it became a street only in the early 1930s.",
-      "de": "Der Name wurde 1937 zum 100-jährigen Bestehen der benachbarten Fabrik L. Zieleniewski (später S.-Szadkowski-Werke) vergeben, die aus einer Kesselschmiede- und Schmiedewerkstatt an der ulica św. Marka hervorgegangen war. Die Trasse wurde 1880–1890 als Teil einer strategischen Ringstraße angelegt; zur Straße wurde sie erst Anfang der 1930er-Jahre."
-     },
-     "ev": [
-      {
-       "id": "M1",
-       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)"
-      },
-      {
-       "id": "M1",
-       "quote": "Początkiem działalności fabryki był warsztat kotlarsko-kowalski, mieszczący się przy ul. św. Marka."
-      },
-      {
-       "id": "M1",
-       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
-      },
-      {
-       "id": "M1",
-       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym, ulicą stała się dopiero na początku lat trzydziestych XX w."
-      }
-     ]
-    },
-    "literal": {
-     "en": "Boilermakers’",
-     "de": "Kesselschmiede"
-    },
-    "events": [
-     {
-      "type": "object_created",
-      "label": "Kotlarska",
-      "precision": "range",
-      "start": 1880,
-      "end": 1890,
-      "original_label": "w l. 1880-1890",
-      "ev": {
-       "id": "M1",
-       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym"
-      }
-     },
-     {
-      "type": "object_created",
-      "label": "Kotlarska",
-      "precision": "range",
-      "start": 1930,
-      "end": 1937,
-      "original_label": "na początku lat trzydziestych XX w.",
-      "ev": {
-       "id": "M1",
-       "quote": "ulicą stała się dopiero na początku lat trzydziestych XX w. (DRK 1931: Otwarcie ulicy w przedłużeniu wylotu ul. Żółkiewskiego)"
-      }
-     },
-     {
-      "type": "name_assigned",
-      "label": "Kotlarska",
-      "precision": "year",
-      "start": 1937,
-      "end": null,
-      "original_label": "w r. 1937",
-      "ev": {
-       "id": "M1",
-       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)."
-      }
-     }
-    ],
-    "flags": [],
-    "note": "Nazwa dla uczczenia rocznicy fabryki, nie osoby. Dwa zdarzenia object_created: wytyczenie drogi rokadowej i otwarcie ulicy. Otwarcie ulicy: początek lat trzydziestych, najpóźniej 1931 (rocznik źródła z wiadomością o otwarciu)."
-   }
-  },
-  {
    "ref": "streets:kolowa",
    "reason": "Hasło nie podaje roku nadania, ale przywołuje wykaz ulic z 1966 r.; dodano to poświadczenie i poprawiono zapis dekady w EN.",
    "fixed": {
@@ -322,6 +233,95 @@
     ],
     "flags": [],
     "note": "Hasło z nagłówkiem „Łobzów” dotyczy tego obiektu: ulica leży tuż przy ul. Armii Krajowej, wskazanej w haśle. Rok nadania nazwy nie jest w haśle podany wprost; zmianę kształtu hasło datuje na około połowę lat siedemdziesiątych (zakres: cała dekada). „W 1966” to wykaz ulic przywołany w haśle, przyjęty jako najstarsze poświadczenie nazwy."
+   }
+  },
+  {
+   "ref": "streets:kotlarska",
+   "reason": "M1 przytacza wiadomość o otwarciu ulicy z 1931 r., więc zakres kończy się na tym roku.",
+   "fixed": {
+    "ref": "streets:kotlarska",
+    "category": "craft_trade",
+    "patronage": {
+     "kind": "none",
+     "basis": "document",
+     "people": [],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwę nadano w 1937 r. dla uczczenia 100-lecia istnienia znajdującej się w sąsiedztwie fabryki L. Zieleniewskiego (późniejszych Zakładów im. S. Szadkowskiego), której początkiem był warsztat kotlarsko-kowalski przy ul. św. Marka. Trasę wytyczono w latach 1880–1890 jako część strategicznej drogi rokadowej; ulicą stała się dopiero na początku lat trzydziestych XX w.",
+      "en": "The name was given in 1937 to mark the 100th anniversary of the nearby L. Zieleniewski factory (later the S. Szadkowski Works), which had begun as a boilermaking and blacksmithing workshop on ulica św. Marka. The route was laid out in 1880–1890 as part of a strategic ring road; it became a street only in the early 1930s.",
+      "de": "Der Name wurde 1937 zum 100-jährigen Bestehen der benachbarten Fabrik L. Zieleniewski (später S.-Szadkowski-Werke) vergeben, die aus einer Kesselschmiede- und Schmiedewerkstatt an der ulica św. Marka hervorgegangen war. Die Trasse wurde 1880–1890 als Teil einer strategischen Ringstraße angelegt; zur Straße wurde sie erst Anfang der 1930er-Jahre."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)"
+      },
+      {
+       "id": "M1",
+       "quote": "Początkiem działalności fabryki był warsztat kotlarsko-kowalski, mieszczący się przy ul. św. Marka."
+      },
+      {
+       "id": "M1",
+       "quote": "uczczenia 100-1ecia istnienia fabryki L. Zieleniewskiego (późniejsze Zakłady im. S. Szadkowskiego), znajdującej się w sąsiedztwie."
+      },
+      {
+       "id": "M1",
+       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym, ulicą stała się dopiero na początku lat trzydziestych XX w."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Boilermakers’",
+     "de": "Kesselschmiede"
+    },
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Kotlarska",
+      "precision": "range",
+      "start": 1880,
+      "end": 1890,
+      "original_label": "w l. 1880-1890",
+      "ev": {
+       "id": "M1",
+       "quote": "Wytyczona w l. 1880-1890 jako część tzw. drogi rokadowej - obwodnicy o znaczeniu strategicznym"
+      }
+     },
+     {
+      "type": "object_created",
+      "label": "Kotlarska",
+      "precision": "range",
+      "start": 1930,
+      "end": 1931,
+      "original_label": "na początku lat trzydziestych XX w. (DRK 1931",
+      "ev": {
+       "id": "M1",
+       "quote": "ulicą stała się dopiero na początku lat trzydziestych XX w. (DRK 1931: Otwarcie ulicy w przedłużeniu wylotu ul. Żółkiewskiego)"
+      }
+     },
+     {
+      "type": "name_assigned",
+      "label": "Kotlarska",
+      "precision": "year",
+      "start": 1937,
+      "end": null,
+      "original_label": "w r. 1937",
+      "ev": {
+       "id": "M1",
+       "quote": "zaś nazwę otrzymała w r. 1937 (DRK 1937)."
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwa dla uczczenia rocznicy fabryki, nie osoby. Dwa zdarzenia object_created: wytyczenie drogi rokadowej i otwarcie ulicy. Otwarcie ulicy: początek lat trzydziestych, najpóźniej 1931 (rocznik źródła z wiadomością o otwarciu)."
    }
   }
  ]

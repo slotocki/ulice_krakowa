@@ -13,7 +13,7 @@ Prace przerwano 2026-10-29 o 19:59 na etapie S04. Ten zapis opisuje, co zrobiono
 
 ## Odstępstwa od planu
 
-- Zamiast osobnych paczek S05–S07 powstał jeden pakiet S05-B001. Opisy przygotowywał Claude Haiku, a recenzował i audytował Claude Opus, nie GPT-6 Luna.
+- Zamiast osobnych paczek S05–S07 powstał jeden pakiet S05-S08-FINAL. Opisy przygotowywał Claude Haiku, a recenzował i audytował Claude Opus, nie GPT-6 Luna.
 - Raportów z partii audytu nikt osobno nie recenzował. Poprawione obiekty sprawdzał za to kolejny, niezależny przebieg modelu.
 - Wyniki audytu mają uproszczony format, więc `scripts/validate_curation.py audit` ich nie sprawdza.
 - Karty w `data/curation/tasks.json` zostają w dotychczasowym stanie (133 niegotowe, 24 do poprawy, 7 zablokowanych, 44 przyjęte). Ich formalnych warunków nie spełniono, dlatego nie oznaczono ich jako przyjęte.

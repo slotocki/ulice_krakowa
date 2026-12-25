@@ -1,0 +1,70 @@
+{
+ "pack": "R42",
+ "items": [
+  {
+   "ref": "streets:swietego_andrzeja_boboli",
+   "decision": "fixed",
+   "reason": "S1 (artykuł naukowy) wymienia św. Andrzeja Bobolę (1591–1657) w tabeli patronów ulic Krakowa, więc patron ma dowód: basis document w obu polach.",
+   "findings": [
+    {
+     "i": 0,
+     "result": "fixed",
+     "note": "Zastosowano regułę direct + web: basis document, cytat S1, „upamiętnia” w PL/EN/DE."
+    }
+   ],
+   "header": null,
+   "needs_evidence": [],
+   "fixed": {
+    "ref": "streets:swietego_andrzeja_boboli",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Andrzej Bobola",
+       "birth": 1591,
+       "death": 1657,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski jezuita, misjonarz i męczennik, święty Kościoła katolickiego",
+        "en": "Polish Jesuit, missionary and martyr, saint of the Catholic Church",
+        "de": "polnischer Jesuit, Missionar und Märtyrer, Heiliger der katholischen Kirche"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 30 listopada 1591 w Strachocinie, zm. 16 maja 1657 w Janowie Poleskim) – polski duchowny katolicki, jezuita, misjonarz, kaznodzieja, męczennik, superior klasztoru jezuitów w Bobrujsku, święty Kościoła katolickiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Tabela 1.2 „Święci i błogosławieni kapłani, zakonnicy i zakonnice, będący patronami ulic Krakowa” wymienia św. Andrzeja Bobolę z tymi datami"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia świętego Andrzeja Bobolę (1591–1657), polskiego jezuitę, misjonarza i męczennika.",
+      "en": "The name commemorates Saint Andrzej Bobola (1591–1657), a Polish Jesuit, missionary and martyr.",
+      "de": "Der Name erinnert an den heiligen Andrzej Bobola (1591–1657), einen polnischen Jesuiten, Missionar und Märtyrer."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Tabela 1.2 „Święci i błogosławieni kapłani, zakonnicy i zakonnice, będący patronami ulic Krakowa” wymienia św. Andrzeja Bobolę z tymi datami"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona ulicy wskazuje artykuł naukowy o patronach ulic Krakowa (S1). Daty nadania nazwy nie znaleziono."
+   }
+  }
+ ]
+}

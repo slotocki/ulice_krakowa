@@ -250,76 +250,6 @@
    }
   },
   {
-   "ref": "streets:ksiedza_ferdynanda_machaya",
-   "reason": "Akt nie podaje dat ani roli, a tytuł W1 z latami życia wskazuje na istnienie innej osoby o tym nazwisku; flaga zostaje, a tekst wyraża teraz to samo zastrzeżenie.",
-   "fixed": {
-    "ref": "streets:ksiedza_ferdynanda_machaya",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "document",
-     "people": [
-      {
-       "name": "Ferdynand Machay",
-       "birth": 1889,
-       "death": 1967,
-       "wiki": "W1",
-       "role": {
-        "pl": "polski duchowny katolicki, infułat, teolog i polityk okresu II RP",
-        "en": "Polish Catholic priest, prelate, theologian and politician of the Second Polish Republic",
-        "de": "polnischer katholischer Geistlicher, Infulat, Theologe und Politiker der Zweiten Polnischen Republik"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Ferdynand Machay (ur. 4 maja 1889 w Jabłonce na Orawie, zm. 31 lipca 1967 w Krakowie) – polski duchowny katolicki, infułat, teolog i polityk okresu II RP"
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "document",
-     "text": {
-      "pl": "Nazwa upamiętnia ks. Ferdynanda Machaya, najprawdopodobniej duchownego katolickiego, infułata, teologa i polityka okresu II RP żyjącego w latach 1889–1967. W 1991 r. zastąpiła dotychczasową nazwę ul. Róży Luksemburg.",
-      "en": "The name commemorates Father Ferdynand Machay, most probably the Catholic priest, prelate, theologian and politician of the Second Polish Republic who lived from 1889 to 1967. In 1991 it replaced the previous name, ul. Róży Luksemburg.",
-      "de": "Der Name erinnert an den Priester Ferdynand Machay, höchstwahrscheinlich den katholischen Geistlichen, Infulaten, Theologen und Politiker der Zweiten Polnischen Republik, der von 1889 bis 1967 lebte. 1991 ersetzte er den bisherigen Namen ul. Róży Luksemburg."
-     },
-     "ev": [
-      {
-       "id": "B1",
-       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
-      }
-     ]
-    },
-    "literal": null,
-    "events": [
-     {
-      "type": "act_adopted",
-      "label": "Ks. Ferdynanda Machaya",
-      "precision": "day",
-      "start": "1991-06-14",
-      "end": null,
-      "original_label": "1991-06-14",
-      "ev": {
-       "id": "B1",
-       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
-      }
-     }
-    ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "Tytuł artykułu W1 zawiera daty życia, co sugeruje istnienie innej osoby o tym imieniu i nazwisku; przyjęto jedynego kandydata z dowodów."
-   }
-  },
-  {
    "ref": "streets:ksiedza_franciszka_blachnickiego",
    "reason": "Poprawiono nienaturalny zapis dekady w EN i DE; treść zgodna z M1 i B1. Jednolity zapis: 1947–1949 → 1940–1949.",
    "fixed": {
@@ -416,6 +346,163 @@
      }
     ],
     "flags": []
+   }
+  },
+  {
+   "ref": "streets:ksiedza_ferdynanda_machaya",
+   "reason": "Uchwała B1 podaje patrona z imienia, nazwiska i tytułu, S1 utożsamia go wprost, a dowody nie wymieniają innej osoby o tym nazwisku.",
+   "fixed": {
+    "ref": "streets:ksiedza_ferdynanda_machaya",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ferdynand Machay",
+       "birth": 1889,
+       "death": 1967,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny katolicki, infułat, teolog i polityk okresu II RP",
+        "en": "Polish Catholic priest, prelate, theologian and politician of the Second Polish Republic",
+        "de": "polnischer katholischer Geistlicher, Infulat, Theologe und Politiker der Zweiten Polnischen Republik"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ferdynand Machay (ur. 4 maja 1889 w Jabłonce na Orawie, zm. 31 lipca 1967 w Krakowie) – polski duchowny katolicki, infułat, teolog i polityk okresu II RP"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      },
+      {
+       "id": "S1",
+       "quote": "uczczono w Krakowie przez nazwanie jego imieniem ulicy w Bronowicach Małych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia ks. Ferdynanda Machaya; według Wikipedii jest to duchowny katolicki, infułat, teolog i polityk okresu II RP żyjący w latach 1889–1967. Na jego wniosek erygowano parafię św. Wojciecha w Bronowicach Małych. W 1991 r. nazwa ta zastąpiła dotychczasową: ul. Róży Luksemburg.",
+      "en": "The name commemorates Father Ferdynand Machay; according to Wikipedia, this is the Catholic priest, prelate, theologian and politician of the Second Polish Republic who lived from 1889 to 1967. The parish of St Adalbert (św. Wojciecha) in Bronowice Małe was established at his request. In 1991 the name replaced the previous one, ul. Róży Luksemburg.",
+      "de": "Der Name erinnert an den Priester Ferdynand Machay; laut Wikipedia ist es der katholische Geistliche, Infulat, Theologe und Politiker der Zweiten Polnischen Republik, der von 1889 bis 1967 lebte. Auf seinen Antrag wurde die Pfarrei St. Adalbert (św. Wojciecha) in Bronowice Małe errichtet. 1991 ersetzte der Name den bisherigen Namen ul. Róży Luksemburg."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      },
+      {
+       "id": "S1",
+       "quote": "uczczono w Krakowie przez nazwanie jego imieniem ulicy w Bronowicach Małych"
+      },
+      {
+       "id": "S2",
+       "quote": "została erygowana na wniosek ks. infułata Ferdynanda Machaya"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Ks. Ferdynanda Machaya",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 69/ ul. Róży Luksemburg - na ul. Ks. Ferdynanda Machaya"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Imię, nazwisko i „Ks.” podaje uchwała (B1); że chodzi o ks. Machaya z lat 1889–1967, mówi Wikipedia (S1), a związek z okolicą potwierdza parafia (S2)."
+   }
+  },
+  {
+   "ref": "streets:krolowej_jadwigi",
+   "reason": "Audyt cyklu 5: poprawione brzmienie.",
+   "fixed": {
+    "ref": "streets:krolowej_jadwigi",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jadwiga Andegaweńska",
+       "birth": 1374,
+       "death": 1399,
+       "wiki": "W1",
+       "role": {
+        "pl": "królowa Polski, żona Władysława Jagiełły",
+        "en": "Queen of Poland, wife of Władysław Jagiełło",
+        "de": "Königin von Polen, Ehefrau von Władysław Jagiełło"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384, żona Władysława Jagiełły, współfundatorka i odnowicielka uniwersytetu krakowskiego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Jest to nazwa pamiątkowa. JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pamiątkowa, od królowej Jadwigi Andegaweńskiej (ok. 1374–1399), żony Władysława Jagiełły, współfundatorki i odnowicielki uniwersytetu krakowskiego. W XVIII w., a zapewne i dużo wcześniej, była to główna ulica wsi Zwierzyniec. Do początków XX w. bezimienna droga do Woli Justowskiej otrzymała obecną nazwę w 1912 r.; w latach 1933–1948 jej część nosiła nazwę Wolska.",
+      "en": "A commemorative name after Queen Jadwiga of Anjou (c. 1374–1399), wife of Władysław Jagiełło and co-founder and restorer of the University of Kraków. In the 18th century, and probably long before, this was the main street of the village of Zwierzyniec. The road to Wola Justowska, nameless until the early 20th century, received its present name in 1912; from 1933 to 1948 part of it was called Wolska.",
+      "de": "Ein Gedenkname nach Königin Hedwig von Anjou (um 1374–1399), der Ehefrau von Władysław Jagiełło, Mitstifterin und Erneuerin der Krakauer Universität. Im 18. Jahrhundert und wohl schon viel früher war dies die Hauptstraße des Dorfes Zwierzyniec. Der bis Anfang des 20. Jahrhunderts namenlose Weg nach Wola Justowska erhielt seinen heutigen Namen 1912; von 1933 bis 1948 hieß ein Teil davon Wolska."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "JADWIGA ANDEGAWEŃSKA, d'Anjou (1374-1399), królowa Polski od r 1384, żona Władysława Jagiełły, współfundatorka i odnowicielka uniwersytetu krakowskiego."
+      },
+      {
+       "id": "M1",
+       "quote": "W XVIII w. (P 1785), a zapewne i dużo wcześniej, była to główna ulica wsi Zwierzyniec. Bezimienna do początków XX w. droga do Woli Justowskiej otrzymała obecną Ilazwę w r. 1912 (DRK 1912)."
+      },
+      {
+       "id": "M1",
+       "quote": "W r. 1933 część jej (od Królowej Jadwigi ul. Piastowskiej w kierunku Woli Justowskiej) przemianowano na ul. Wolską. Poprzednią nazwę przywrócono w r. 1948."
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Królowej Jadwigi",
+      "precision": "year",
+      "start": 1912,
+      "end": null,
+      "original_label": "w r. 1912",
+      "ev": {
+       "id": "M1",
+       "quote": "Bezimienna do początków XX w. droga do Woli Justowskiej otrzymała obecną Ilazwę w r. 1912 (DRK 1912)"
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ]
    }
   }
  ]

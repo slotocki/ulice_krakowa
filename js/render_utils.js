@@ -20,7 +20,12 @@
       parafiabronowice.pl plaszow.scj.pl krakowianie1939-56.mhk.pl www.centrumjp2.pl
       www.slownik.ihpan.edu.pl katyn.muzeumwp.pl archimemory.pl eteryt.stat.gov.pl radiokrakow.pl
       krakow.geoportal2.pl nazaretanki.pl mogila.cystersi.pl encysol.pl katynpromemoria.pl
-      sp56.krakow.pl muzhp.pl uj.edu.pl zoo-krakow.pl`.split(/\s+/)]),
+      sp56.krakow.pl muzhp.pl uj.edu.pl zoo-krakow.pl
+      rep.up.krakow.pl glos-tn.krakow.pl www.rmf24.pl www.sejm-wielki.pl dzielnica9.krakow.pl
+      web.archive.org www.tygodnikpowszechny.pl www.przeglepidemiol.pzh.gov.pl journals.akademicka.pl services.gugik.gov.pl
+      swwojciech.com bazhum.muzhp.pl listawykletych.pl dawnemapykrakowa.pl ejournals.eu
+      dziennikpolski24.pl www.kwiatek.krakow.pl kody.miastoliteratury.pl gazetakrakowska.pl www.radiokrakow.pl
+      studialinguistica.uken.krakow.pl dzieje.pl www.dzielnica18.krakow.pl`.split(/\s+/)]),
     image: new Set(['commons.wikimedia.org', 'upload.wikimedia.org']),
     wiki: new Set(WIKI_HOSTS)
   };

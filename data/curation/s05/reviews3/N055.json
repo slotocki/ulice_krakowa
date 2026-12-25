@@ -69,6 +69,56 @@
     "flags": [],
     "note": "Kategoria zmieniona z nature na building, bo nazwa pochodzi od magazynów."
    }
+  },
+  {
+   "ref": "streets:zaleze",
+   "reason": "B1 zniósł nazwę 20 marca 1996 r. i podał powód; aktu przywracającego w dowodach nie ma.",
+   "fixed": {
+    "ref": "streets:zaleze",
+    "category": "local_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od wyrażenia „za łęgiem” (łęg to podmokła łąka lub las nad rzeką). Rada Miasta zniosła ją uchwałą z 20 marca 1996 r.; jako powód podano likwidację tej przecznicy ul. Franciszka Wężyka w wyniku przebudowy terenu.",
+      "en": "The name is formed from the phrase “za łęgiem” (beyond the “łęg”, a wet riverside meadow or wood). The City Council abolished it by a resolution of 20 March 1996; the reason given was that this side street of ulica Franciszka Wężyka had been removed when the area was redeveloped.",
+      "de": "Der Name ist aus der Wendung „za łęgiem“ gebildet (jenseits des „łęg“, einer feuchten Wiese oder eines Auwalds am Fluss). Der Stadtrat hob ihn mit Beschluss vom 20. März 1996 auf; als Grund wurde angegeben, dass diese Seitenstraße der ulica Franciszka Wężyka bei der Umgestaltung des Geländes beseitigt worden war."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "4/ ul. Załęże - była to przecznica z ul. Franciszka Wężyka, pierwsza w lewo od Al. Jana Pawła II - zlikwidowana w wyniku przebudowy terenu."
+      }
+     ]
+    },
+    "literal": {
+     "en": "Beyond the riverside meadow",
+     "de": "Jenseits der Aue"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Załęże",
+      "precision": "day",
+      "start": "1996-03-20",
+      "end": null,
+      "original_label": "z dnia 1996-03-20",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XLIV/413/96 z dnia 1996-03-20, § 1: Znosi się nazwy w Dzielnicy XIV: 4/ ul. Załęże"
+      }
+     }
+    ],
+    "flags": [
+     "name_abolished"
+    ],
+    "note": "Odczytanie wyrazu; brak dokumentu nadania nazwy. B1 tylko znosi nazwę."
+   }
   }
  ]
 }

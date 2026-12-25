@@ -1,0 +1,110 @@
+{
+ "batch": "N016",
+ "items": [
+  {
+   "ref": "streets:jana_pawla_ii",
+   "reason": "B1 zmienia nazwy al. Planu 6-letniego i al. Rewolucji Kubańskiej na al. Jana Pawła II, więc patron i rok nadania mają dokument.",
+   "fixed": {
+    "ref": "streets:jana_pawla_ii",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jan Paweł II",
+       "birth": 1920,
+       "death": 2005,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski duchowny rzymskokatolicki, papież",
+        "en": "Polish Roman Catholic priest, pope",
+        "de": "polnischer römisch-katholischer Geistlicher, Papst"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jan Paweł II (łac. Ioannes Paulus PP. II, wł. Giovanni Paolo II, właśc. Karol Józef Wojtyła; ur. 18 maja 1920 w Wadowicach, zm. 2 kwietnia 2005 w Watykanie) – polski duchowny rzymskokatolicki, 264. papież"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "88/ Al. Planu 6-letniego i Al. Rewolucji Kubańskiej - na Al. Jana Pawła II"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jana Pawła II (1920–2005), polskiego duchownego i papieża. Rada Miasta nadała ją uchwałą z 14 czerwca 1991 r. dwóm dotychczasowym alejom: Planu 6-letniego i Rewolucji Kubańskiej.",
+      "en": "The name commemorates John Paul II (1920–2005), a Polish clergyman and pope. By a resolution of 14 June 1991 the City Council gave it to two existing avenues: aleja Planu 6-letniego (Six-Year Plan) and aleja Rewolucji Kubańskiej (Cuban Revolution).",
+      "de": "Der Name erinnert an Johannes Paul II. (1920–2005), einen polnischen Geistlichen und Papst. Der Stadtrat gab ihn mit Beschluss vom 14. Juni 1991 zwei bestehenden Alleen: der aleja Planu 6-letniego (Sechsjahresplan) und der aleja Rewolucji Kubańskiej (Kubanische Revolution)."
+     },
+     "ev": [
+      {
+       "id": "B1",
+       "quote": "88/ Al. Planu 6-letniego i Al. Rewolucji Kubańskiej - na Al. Jana Pawła II"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Jana Pawła II",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 88/ Al. Planu 6-letniego i Al. Rewolucji Kubańskiej - na Al. Jana Pawła II"
+      }
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "ref": "streets:jana_janowskiego",
+   "reason": "Brak źródła o patronie, a według badacza czas nadania przemawia przeciw rektorowi AGH (zm. 1998), więc nie wolno wskazywać go jako najprawdopodobniejszego.",
+   "fixed": {
+    "ref": "streets:jana_janowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "unknown",
+     "basis": "none",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "W2",
+       "quote": "Jan Nepomucen Janowski (1803-1888) – polski publicysta i działacz polityczny, wolnomularz"
+      },
+      {
+       "id": "W2",
+       "quote": "Jan Stanisław Janowski (1928-1998) – polski polityk, metalurg, rektor Akademii Górniczo-Hutniczej"
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się do osoby o imieniu i nazwisku Jan Janowski; nie ustalono, o którą osobę chodzi. Tak nazywali się m.in. publicysta i działacz polityczny Jan Nepomucen Janowski (1803–1888) oraz metalurg i polityk Jan Stanisław Janowski (1928–1998), rektor Akademii Górniczo-Hutniczej.",
+      "en": "The name refers to a person named Jan Janowski; it has not been established which person is meant. People of that name include the journalist and political activist Jan Nepomucen Janowski (1803–1888) and the metallurgist and politician Jan Stanisław Janowski (1928–1998), rector of the AGH University of Science and Technology.",
+      "de": "Der Name bezieht sich auf eine Person namens Jan Janowski; es ist nicht geklärt, welche Person gemeint ist. So hießen unter anderem der Publizist und politische Aktivist Jan Nepomucen Janowski (1803–1888) sowie der Metallurge und Politiker Jan Stanisław Janowski (1928–1998), Rektor der Akademie für Bergbau und Hüttenwesen (AGH)."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_unresolved"
+    ],
+    "note": "Rektor AGH zmarł dopiero w 1998 r., a w uchwałach Rady Miasta od 1990 r. nie znaleziono nadania tej nazwy; patrona nie ustalono."
+   }
+  }
+ ]
+}

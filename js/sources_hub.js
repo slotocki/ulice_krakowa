@@ -125,6 +125,7 @@ class CracoscopeSourcesHub {
       if (data.council_debate) nameCell.append(R.node('p', 'text-xs font-normal text-amber-800 mt-1', R.t('quote_unresolved')));
       const context = R.node('td', 'p-3 align-top text-xs');
       context.append(R.node('p', 'font-semibold', [R.text(data.district_id), R.localize(data.district_name)].filter(Boolean).join(' • ')), R.node('p', 'text-slate-600 mt-1', R.localize(data.note)));
+      if (R.localize(data.note)) context.append(R.node('p', 'text-[11px] text-amber-800', R.t('archive_note_unsourced')));
       if (data.page_printed) context.append(R.node('p', 'text-slate-500', `${R.t('page_label')} ${R.text(data.page_printed)}`));
       const map = R.node('td', 'p-3 align-top text-right');
       if (data.geojson_id) map.append(R.link(R.t('map_link'), R.reader('index.html', { street: data.geojson_id }), 'reader', 'text-blue-700 font-bold text-xs'));

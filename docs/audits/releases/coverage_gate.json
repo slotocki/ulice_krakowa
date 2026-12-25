@@ -1,44 +1,46 @@
 {
  "gate": "G-AUDIT-ALL",
  "passed": true,
- "release_id": "release-2026-12-24",
- "checked_at": "2026-12-24T23:31:10+0100",
+ "release_id": "release-2026-12-25",
+ "checked_at": "2026-12-25T19:07:49+0100",
  "streets": 2763,
  "landmarks": 150,
  "audited": 2913,
  "not_audited": [],
  "text_changed_after_audit": [],
  "objects_by_last_cycle": {
-  "1": 2137,
-  "2": 513,
-  "3": 244,
-  "4": 19
+  "1": 1990,
+  "2": 489,
+  "3": 235,
+  "6": 21,
+  "5": 157,
+  "4": 17,
+  "7": 4
  },
  "aspects": {
-  "pass": 16524,
-  "not_applicable": 3324,
-  "fail": 287,
-  "unresolved": 256
+  "pass": 16604,
+  "not_applicable": 3268,
+  "fail": 275,
+  "unresolved": 244
  },
- "open_findings": {
-  "P2": 1
+ "open_findings": {},
+ "open_list": [],
+ "closed_without_reaudit": 276,
+ "coverage": "docs/audits/full/cycle_07/coverage.json",
+ "plan_conditions": "PLAN_SANITYZACJI_I_MERYTORYKI.md, sekcja 10 (wersja 3.0)",
+ "report_review": {
+  "counts": {
+   "accepted": 83,
+   "needs_reaudit": 1
+  },
+  "errors": [],
+  "sampled": 1000,
+  "objects_total": 2913,
+  "returned_batches": [
+   "S08-AUDIT-B023"
+  ]
  },
- "open_list": [
-  {
-   "ref": "streets:zaulek",
-   "severity": "P2",
-   "aspect": "events",
-   "batch": "S08-AUDIT-C4-001",
-   "state": "current",
-   "problem": "Oś podaje „1940–1949 · Powstanie obiektu”, a tekst zaczyna się od „Do 1951 r. ulica nosiła nazwę Dekerta Boczna” i nigdzie nie mówi, kiedy ulica powstała. Źródło wskazuje koniec dekady. Przyjęta reguła dopuszcza całą dekadę na osi tylko dlatego, że precyzyjne określenie jest w tekście; tu go brakuje (ten sam brak poprawiono po cyklu 3 przy ul. Mitery).",
-   "resolution": null
-  }
- ],
- "closed_without_reaudit": 287,
- "coverage": "docs/audits/full/cycle_04/coverage.json",
  "deviations_from_plan": [
-  "Audytorem był Claude Opus zamiast wskazanego w planie GPT-6 Luna.",
-  "Raporty partii nie mają osobnej recenzji (karty REV-S08-AUDIT-*); zamiast niej poprawione obiekty audytował ponownie inny przebieg modelu w kolejnych cyklach.",
-  "Wyniki partii mają uproszczony format, którego nie sprawdza zamrożony scripts/validate_curation.py audit."
+  "Partie cyklu 5 nie mają osobnej recenzji raportu; recenzja objęła 84 partie cykli 1–4."
  ]
 }

@@ -385,6 +385,114 @@
     "flags": [],
     "note": ""
    }
+  },
+  {
+   "ref": "streets:edmunda_biernackiego",
+   "reason": "W DE użyto ustalonej niemieckiej nazwy miasta, zgodnie z „Warschau” w tym samym zdaniu.",
+   "fixed": {
+    "ref": "streets:edmunda_biernackiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Edmund Biernacki",
+       "birth": 1866,
+       "death": 1911,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz, patolog i neurolog",
+        "en": "Polish physician, pathologist and neurologist",
+        "de": "polnischer Arzt, Pathologe und Neurologe"
+       },
+       "ev": [
+        {
+         "id": "M1",
+         "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+        },
+        {
+         "id": "W1",
+         "quote": "Edmund Faustyn Biernacki (ur. 19 grudnia 1866 w Opocznie, zm. 29 grudnia 1911 we Lwowie) – polski lekarz, patolog i neurolog"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Ulica wytyczona w 1938 r. pod nazwą ul. Artura Grottgera Boczna. W latach 1952–1991 nosiła nazwę ul. Henryka Biernackiego. W 1991 r. nazwę zmieniono na obecną, od Edmunda Biernackiego (1866–1911), wybitnego lekarza, działającego w Warszawie, a następnie we Lwowie.",
+      "en": "The street was laid out in 1938 under the name Artura Grottgera Boczna. From 1952 to 1991 it was called ul. Henryka Biernackiego. In 1991 the name was changed to the present one, after Edmund Biernacki (1866–1911), an outstanding physician who worked in Warsaw and later in Lwów.",
+      "de": "Die Straße wurde 1938 angelegt und trug zunächst den Namen Artura Grottgera Boczna. Von 1952 bis 1991 hieß sie ul. Henryka Biernackiego. 1991 erhielt sie die heutige Bezeichnung nach Edmund Biernacki (1866–1911), einem hervorragenden Arzt, der in Warschau und später in Lemberg tätig war."
+     },
+     "ev": [
+      {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      },
+      {
+       "id": "M1",
+       "quote": "EDMUNDBIERNACKI (1866-1911), wybitny lekarz"
+      },
+      {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "object_created",
+      "label": "Artura Grottgera Boczna",
+      "precision": "year",
+      "start": 1938,
+      "end": null,
+      "original_label": "wytyczona w r. 1938",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      }
+     },
+     {
+      "type": "name_changed",
+      "label": "Henryka Biernackiego",
+      "precision": "year",
+      "start": 1952,
+      "end": null,
+      "original_label": "zaś w l. 1952-1991 - ul. Henryka Biernackiego",
+      "ev": {
+       "id": "M1",
+       "quote": "Ulica, wytyczona w r. 1938 (DRK 1938), do r. 1952 nazywała się ul. Artura Grottgera Boczna, zaś w l. 1952-1991 - ul. Henryka Biernackiego"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Edmunda Biernackiego",
+      "precision": "day",
+      "start": "1991-06-14",
+      "end": null,
+      "original_label": "Uchwała nr XXV/170/91 z dnia 1991-06-14",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XXV/170/91 z dnia 1991-06-14, § 2: 2. Dokonuje się następujących zmian ulic, placów, parków i osiedli: 8/ ul. H. Biernackiego - na ul. Edmunda Biernackiego"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Dzielnica w haśle M to Nowa Wieś (spoza listy kontrolnej); przyjęto ten sam obiekt ze względu na tę samą nazwę, typ i akt z 1991. Osoba to Edmund (1866–1911), nie Henryk (N1)."
+   }
   }
  ]
 }

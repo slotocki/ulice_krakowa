@@ -30,3 +30,6 @@ Przyjęte reguły (nie są błędami):
 - „Pod koniec lat pięćdziesiątych” na osi czasu bywa oddane całą dekadą; precyzyjne określenie jest w tekście.
 - Długość to suma odcinków i jezdni.
 - Zakres „1930–1932” przy „początku lat trzydziestych” oznacza: ta dekada, ale nie później niż pewny rok nadania lub zapisu nazwy. „Druga połowa XIX w.” to 1851–1900, przycięte do pierwszego zapisu.
+
+## Cykl 5 (po badaniu w internecie)
+Dowód `S` typu `web` to strona urzędu, instytucji lub prasy: może dowodzić, kogo upamiętnia ulica. `S` typu `wiki_street` to encyklopedia: sama nie dowodzi, ale gdy uchwała podaje pełne imię i nazwisko, wystarcza `documented`, a tekst ma powiedzieć, kto wskazuje osobę („według Wikipedii”). W tekście dowodu część po „| Ustalenie ze strony:” to streszczenie badacza; cytaty sprawdzono na stronach mechanicznie (`data/curation/evidence/web/verification.json`). Flaga `name_abolished` = uchwała zniosła nazwę, której nie przywrócono. „Najprawdopodobniej” wymaga podanej podstawy albo wzmianki o imiennikach. Partia zawiera też niezmienione obiekty z partii B023, zwróconej przez recenzenta: oceń je w całości od nowa.

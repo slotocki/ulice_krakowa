@@ -549,7 +549,40 @@
      "detail": "Marii Konopnickiej; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Nie znaleziono mostu o tej nazwie w OSM, w miejskim rejestrze nazw (MSIP Ulice, zapytanie Most%), Wikidata ani w pl.wikipedia. Opis rekordu wskazuje most nad Wilgą w ciągu ul. M. Konopnickiej - taka konstrukcja istnieje (OSM way/25071847 i way/25071850, ok. 19.93593,50.04127), ale żadne źródło nie nadaje jej nazwy św. Kingi, a obecny punkt leży przy Wiśle na Zabłociu, z dala od Wilgi. Punkt zachowany do rozstrzygnięcia tożsamości; kandydat, jeśli nazwa zostanie potwierdzona: [19.935930, 50.041270]."
+   "reason": "Nie znaleziono mostu o tej nazwie w OSM, w miejskim rejestrze nazw (MSIP Ulice, zapytanie Most%), Wikidata ani w pl.wikipedia. Opis rekordu wskazuje most nad Wilgą w ciągu ul. M. Konopnickiej - taka konstrukcja istnieje (OSM way/25071847 i way/25071850, ok. 19.93593,50.04127), ale żadne źródło nie nadaje jej nazwy św. Kingi, a obecny punkt leży przy Wiśle na Zabłociu, z dala od Wilgi. Punkt zachowany do rozstrzygnięcia tożsamości; kandydat, jeśli nazwa zostanie potwierdzona: [19.935930, 50.041270].",
+   "web_result": "no_such_name",
+   "web_reason": "Nazwa wygląda na zmyśloną: opracowanie nazw krakowskich mostów z 2020 r. stwierdza, że żaden nie ma świętego patrona, a nad dopływami Wisły nazwę miał wtedy tylko most Retmański. Nie ma jej w MSIP, OSM, Wikipedii ani w zebranych uchwałach; uchwały „z 2002 r.”, na którą powołuje się stary opis, nie znaleziono. Opisany most istnieje, ale jako bezimienny: to przeprawa ul. Konopnickiej nad Wilgą, ok. [19.93592, 50.04126] (OSM way/733404169). Dotychczasowy punkt leży natomiast nad Wisłą, przy moście kolejowym na Zabłociu.",
+   "web_sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "quote": "brakuje mostu, któremu dziś patronowałaby osoba wyniesiona na ołtarze",
+     "supports": "W 2020 r. żaden krakowski most nie nosił imienia świętego; ta sama praca wymienia ul. św. Kingi, lecz nie most."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Wśród mostów nad dopływami Wisły urzędowe nazwy mają tylko Retmański i Sióstr Norbertanek; mostu św. Kingi nie ma."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera mosty z nazwą urzędową, bez mostu św. Kingi. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/733404169",
+     "title": "Most w ciągu ul. Marii Konopnickiej nad Wilgą",
+     "publisher": "OpenStreetMap",
+     "quote": "man_made=bridge",
+     "supports": "Opisany most istnieje, ale w OSM nie ma nazwy."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:most_ludwinowski",
@@ -574,7 +607,40 @@
      "detail": "Most Retmański; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Brak mostu o tej nazwie w OSM, MSIP Ulice, Wikidata i na liście mostów pl.wikipedia. Opis (Wilga, ciąg Krasickiego-Rydlówka) nie odpowiada żadnej przeprawie w OSM; most w ciągu ul. Ludwinowskiej to osobny rekord Most Retmański (way/237946975), a Kładka Kazimierz-Ludwinów to także osobny rekord. Punkt zachowany."
+   "reason": "Brak mostu o tej nazwie w OSM, MSIP Ulice, Wikidata i na liście mostów pl.wikipedia. Opis (Wilga, ciąg Krasickiego-Rydlówka) nie odpowiada żadnej przeprawie w OSM; most w ciągu ul. Ludwinowskiej to osobny rekord Most Retmański (way/237946975), a Kładka Kazimierz-Ludwinów to także osobny rekord. Punkt zachowany.",
+   "web_result": "no_such_name",
+   "web_reason": "Żadne sprawdzone źródło nie zna Mostu Ludwinowskiego, także wśród nazw dawnych i potocznych zebranych w opracowaniu z 2020 r. Jedyny nazwany most na Ludwinowie to most Retmański w ciągu ul. Ludwinowskiej (osobny rekord), nazwany w 1991 r. jako obiekt dotąd bez nazwy. Nie uznano go za ten sam obiekt, bo stary opis mówi o moście z 1968 r. między ul. Krasickiego i Rydlówką. Obie te ulice leżą w OSM po wschodniej stronie Wilgi i żadna nie ma na niej mostu, więc sam opis też jest błędny.",
+   "web_sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "quote": "jedyny spośród nie-wiślanych został wyróżniony nazwą – Retmański",
+     "supports": "Na Wildze nazwę własną miał w 2020 r. tylko most Retmański; aneks nie podaje nazwy „Ludwinowski”."
+    },
+    {
+     "url": "https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=3515",
+     "title": "Uchwała nr XXV/170/91 Rady Miasta Krakowa z 14 czerwca 1991 r.",
+     "publisher": "BIP Kraków",
+     "quote": "Most na Wildze na przedłużeniu ul. J. Długosza: most Retmański",
+     "supports": "Most na Ludwinowie dostał w 1991 r. nazwę Retmański, w paragrafie o obiektach „nie posiadających dotąd nazw”. Odczyt z kopii tekstu w data/curation/evidence/bip/text/11330.txt."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Na Wildze jedyną urzędową nazwą jest most Retmański."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera Most Retmański, bez Mostu Ludwinowskiego. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:most_niepodleglosci",
@@ -606,7 +672,40 @@
      "detail": "(bez nazwy); obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Obecny punkt leży przy Moście Piłsudskiego nad Wisłą, a rekord opisuje most drogowo-tramwajowy nad Prądnikiem (Białuchą) na linii Krowodrza Górka - Górka Narodowa. Konstrukcja pasująca do opisu istnieje w ciągu ul. Pachońskiego (OSM way/965408973 droga, way/965408971 i way/965408969 tramwaj, ok. 19.93962,50.09540), lecz żadne sprawdzone źródło nie potwierdza jej nazwy. Punkt zachowany; kandydat po potwierdzeniu nazwy: [19.939620, 50.095400]."
+   "reason": "Obecny punkt leży przy Moście Piłsudskiego nad Wisłą, a rekord opisuje most drogowo-tramwajowy nad Prądnikiem (Białuchą) na linii Krowodrza Górka - Górka Narodowa. Konstrukcja pasująca do opisu istnieje w ciągu ul. Pachońskiego (OSM way/965408973 droga, way/965408971 i way/965408969 tramwaj, ok. 19.93962,50.09540), lecz żadne sprawdzone źródło nie potwierdza jej nazwy. Punkt zachowany; kandydat po potwierdzeniu nazwy: [19.939620, 50.095400].",
+   "web_result": "no_such_name",
+   "web_reason": "Nie znaleziono mostu o tej nazwie ani uchwały, która by ją nadawała; w Krakowie są plac i osiedle Niepodległości. Zestawienie zaktualizowane w 2026 r. wymienia nad dopływami Wisły tylko dwa mosty z nazwą urzędową: Retmański i Sióstr Norbertanek. Opisana konstrukcja drogowo-tramwajowa istnieje jako bezimienny most w ciągu ul. Pachońskiego, ok. [19.93963, 50.09540], ale leży nad Prądnikiem, a nie nad Sudołem. Nie można wykluczyć niezrealizowanej propozycji nazwy, lecz nie ma po niej śladu.",
+   "web_sources": [
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Mostu Niepodległości nie ma wśród nazwanych mostów, choć hasło uwzględnia zmiany z lat 2025–2026."
+    },
+    {
+     "url": "https://edziennik.malopolska.uw.gov.pl/WDU_K/2025/6857/akt.pdf",
+     "title": "Uchwała nr XLI/852/25 Rady Miasta Krakowa z 19 listopada 2025 r. w sprawie nazwy mostu",
+     "publisher": "Dziennik Urzędowy Województwa Małopolskiego",
+     "quote": "Nadaje się nazwę Most Sióstr Norbertanek dla mostu położonego w Dzielnicy VII Zwierzyniec",
+     "supports": "Najnowszy znaleziony akt o nazwie mostu dotyczy innego obiektu."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw zawiera Plac i Osiedle Niepodległości, bez mostu. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/965408973",
+     "title": "Most w ciągu ul. Henryka Pachońskiego",
+     "publisher": "OpenStreetMap",
+     "quote": "Henryka Pachońskiego",
+     "supports": "Opisany most drogowy istnieje, ale nosi w OSM tylko nazwę ulicy."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:estakada_obroncow_lwowa",
@@ -882,15 +981,18 @@
    "legacy_ref": "landmarks:wiadukt_29_listopada",
    "entity_key": "krk:002913",
    "name": "Wiadukt kolejowy 29 Listopada",
-   "decision": "unresolved",
+   "decision": "move",
    "old": [
     19.9482,
     50.0784
    ],
-   "new": null,
-   "distance_m": null,
+   "new": [
+    19.96098,
+    50.09362
+   ],
+   "distance_m": 1923.4,
    "district_old": 1,
-   "district_new": 1,
+   "district_new": 4,
    "record_district_label": "I Stare Miasto",
    "evidence": [
     {
@@ -922,7 +1024,60 @@
      "detail": "Duża Obwodnica; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Wiadukty kolejowe NAD al. 29 Listopada są dwa: linia nr 8 (way/22690958, way/139571490, ok. 19.96099,50.09363) i linia nr 95 (way/25021223, way/139115503, ok. 19.96177,50.09633), ok. 300 m od siebie; potwierdza to przebieg ulicy w pl.wikipedia (km 2470 i 2780). Rekord nie rozstrzyga, który opisuje, a jego dzielnica (I / III) wskazuje rejon, gdzie to aleja biegnie nad torami. Punkt zachowany; bardziej prawdopodobny kandydat (linia 8): [19.960990, 50.093630]."
+   "reason": "Wiadukt linii kolejowej nr 8 nad al. 29 Listopada przy ul. Siewnej (OSM way/22690958). Opis rekordu mówi o linii do Warszawy i rozbiórce w 2020 r.; prasa opisuje tak właśnie ten wiadukt.",
+   "web_result": "confirmed",
+   "web_reason": "Obiekt istnieje, ale nazwa jest opisowa, nie urzędowa: prasa pisze o „wiadukcie kolejowym na alei 29 Listopada”. Nad aleją są dwa takie wiadukty (linie nr 8 i 95), oba przebudowane przy rozbudowie alei. Wybór linii nr 8 to wniosek z opisu: linia do Warszawy i rozbiórka w 2020 r. pasują do wiaduktu przy ul. Siewnej, a Siewna dochodzi w OSM do alei właśnie pod linią nr 8. Stary opis myli się co do dzielnicy (to północ miasta, nie Stare Miasto) i końca prac (drugie przęsło rozbierano w styczniu 2022 r.); daty 1899 nie potwierdzono.",
+   "web_sources": [
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/rozpoczyna-sie-przebudowa-al-29-listopada-za-95-mln-zl",
+     "title": "Rozpoczyna się przebudowa al. 29 Listopada za 95 mln zł (22.11.2020)",
+     "publisher": "Radio Kraków",
+     "quote": "umowę z PKP PLK dotyczącą prac przy magistrali kolejowej nr 8",
+     "supports": "Pierwszy przebudowywany wiadukt nad aleją leży na linii nr 8; objazd ul. Siewną, rozbiórka planowana na grudzień 2020 r."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/ruszaja-prace-rozbiorkowe-przy-starym-wiadukcie-na-alei-29-listopada/",
+     "title": "Ruszają prace rozbiórkowe przy starym wiadukcie na alei 29 Listopada (15.12.2020)",
+     "publisher": "Radio Kraków",
+     "quote": "Chodzi o most kolejowy w rejonie ulicy Siewnej.",
+     "supports": "Rozbiórka starego wiaduktu w grudniu 2020 r. i jego położenie przy ul. Siewnej."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/nocne-utrudnienia-na-al29-listopada-rozbiorka-wiaduktu-kolejowego",
+     "title": "Także w nocy z poniedziałku na wtorek utrudnienia na al. 29-Listopada. Rozbiórka wiaduktu kolejowego (23.01.2022)",
+     "publisher": "Radio Kraków",
+     "quote": "rozbiórką drugiego z przęseł wiaduktu kolejowego w rejonie ulicy Siewnej",
+     "supports": "Prace przy tym wiadukcie trwały jeszcze w styczniu 2022 r."
+    },
+    {
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakow/konczy-sie-rozbudowa-al-29-listopada-otwarcie-przez-bozym-narodzeniem",
+     "title": "Kończy się rozbudowa al. 29 listopada – otwarcie przed Bożym Narodzeniem (15.12.2023)",
+     "publisher": "Radio Kraków",
+     "quote": "Przebudowane zostały dwa wiadukty kolejowe, a także infrastruktura techniczna.",
+     "supports": "Są dwa wiadukty kolejowe nad aleją; koniec inwestycji w grudniu 2023 r."
+    },
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "quote": "Bezimienne wydają się też wiadukty kolejowe",
+     "supports": "Krakowskie wiadukty kolejowe nie mają nazw własnych i określa się je nazwami ulic."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/22690958",
+     "title": "Wiadukt linii kolejowej nr 8 nad al. 29 Listopada",
+     "publisher": "OpenStreetMap",
+     "quote": "bridge=viaduct; railway=rail; ref=8",
+     "supports": "Źródło współrzędnych: punkt między dwoma przęsłami (way/1122655245 i way/1534067914)."
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/12921680761",
+     "title": "Przystanek Aleja 29 Listopada Wiadukt 02",
+     "publisher": "OpenStreetMap",
+     "quote": "Aleja 29 Listopada Wiadukt 02",
+     "supports": "Przystanek ok. 100 m od wiaduktu linii nr 8 nosi nazwę od wiaduktu."
+    }
+   ]
   },
   {
    "legacy_ref": "landmarks:most_dabski",
@@ -947,7 +1102,40 @@
      "detail": "Aleja Pokoju; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Brak mostu o tej nazwie w OSM, MSIP Ulice, Wikidata i pl.wikipedia. Opis mówi o moście drogowym u ujścia Białuchy; najbliższa ujścia przeprawa drogowa to al. Pokoju (ok. 19.98235,50.06226), bez takiej nazwy. Punkt zachowany."
+   "reason": "Brak mostu o tej nazwie w OSM, MSIP Ulice, Wikidata i pl.wikipedia. Opis mówi o moście drogowym u ujścia Białuchy; najbliższa ujścia przeprawa drogowa to al. Pokoju (ok. 19.98235,50.06226), bez takiej nazwy. Punkt zachowany.",
+   "web_result": "no_such_name",
+   "web_reason": "Nazwy „Most Dąbski” nie zna żadne sprawdzone źródło: ani opracowanie nazw mostów z 2020 r. (z nazwami dawnymi i potocznymi), ani MSIP, OSM, Wikipedia czy uchwały. Opis także się nie zgadza: most w ciągu ul. Ofiar Dąbia przechodzi w OSM nad Wisłą i kanałem śluzy przy stopniu wodnym Dąbie (ok. [19.97714, 50.05352]), a nie nad Białuchą. Możliwe, że rekord zniekształca most na stopniu wodnym Dąbie z 1966 r., ale to domysł. Ostatni most drogowy na Białusze przed ujściem to bezimienna przeprawa al. Pokoju, ok. [19.98237, 50.06229].",
+   "web_sources": [
+    {
+     "url": "https://studialinguistica.uken.krakow.pl/article/download/7629/6948/22497",
+     "title": "K. Kowalik, Topograficzno-historyczna geneza nazw własnych krakowskich mostów… i innych budowli służących przeprawie (2020)",
+     "publisher": "Studia Linguistica, Uniwersytet Pedagogiczny w Krakowie",
+     "quote": "most na stopniu wodnym Dąbie (1966)",
+     "supports": "Wykaz współczesnych mostów podaje na Dąbiu tę nazwę i most kolejowy; „Mostu Dąbskiego” nie ma."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Mosty_w_Krakowie",
+     "title": "Mosty w Krakowie",
+     "publisher": "Wikipedia",
+     "quote": "Jedynymi oficjalnie nazwanymi mostami nieleżącym nad Wisłą są: most Retmański (na Wildze)",
+     "supports": "Na Białusze (Prądniku) żaden istniejący most nie ma nazwy urzędowej."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (nazwy)",
+     "publisher": "Miejski System Informacji Przestrzennej, Kraków",
+     "quote": "Most Retmański",
+     "supports": "Spis nazw nie zawiera Mostu Dąbskiego. Odczyt z kopii pobranej wcześniej do data/curation/evidence/landmarks/cache/msip_streets_named.json; ponowne zapytanie na żywo 2026-12-25 nie odpowiedziało."
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/216657968",
+     "title": "Most w ciągu ul. Ofiar Dąbia",
+     "publisher": "OpenStreetMap",
+     "quote": "Ofiar Dąbia",
+     "supports": "Most na tej ulicy leży przy stopniu wodnym Dąbie, nad Wisłą i kanałem śluzy, a nie nad Białuchą."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:most_tadeusza_mazowieckiego",
@@ -979,7 +1167,40 @@
      "detail": "Generała Stanisława Sosabowskiego; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Brak mostu o tej nazwie w Krakowie w OSM, MSIP Ulice, Wikidata; wyszukiwanie w pl.wikipedia zwraca most w Rzeszowie. Al. Sosabowskiego (Trasa Wolbromska) ma obiekty mostowe way/1093193714-15 (ok. 19.93080,50.09197), ale nie przecinają one Prądnika i nie noszą tej nazwy. Obecny punkt leży w Nowej Hucie, więc jest sprzeczny z opisem (IV Prądnik Biały). Punkt zachowany."
+   "reason": "Brak mostu o tej nazwie w Krakowie w OSM, MSIP Ulice, Wikidata; wyszukiwanie w pl.wikipedia zwraca most w Rzeszowie. Al. Sosabowskiego (Trasa Wolbromska) ma obiekty mostowe way/1093193714-15 (ok. 19.93080,50.09197), ale nie przecinają one Prądnika i nie noszą tej nazwy. Obecny punkt leży w Nowej Hucie, więc jest sprzeczny z opisem (IV Prądnik Biały). Punkt zachowany.",
+   "web_result": "no_such_name",
+   "web_reason": "Żadne sprawdzone źródło nie zna w Krakowie mostu im. Tadeusza Mazowieckiego: nie ma go w OSM, w MSIP ani w tytułach 16 189 uchwał RMK z lokalnego katalogu BIP (stan do grudnia 2026), choć nazwy innych mostów nadawano osobnymi uchwałami. Jedyny znaleziony most o tej nazwie stoi w Rzeszowie, więc rekord najpewniej przypisuje Krakowowi cudzą nazwę. Opis podaje uchwałę bez numeru, a punkt leży w Nowej Hucie, choć rekord mówi o Prądniku Białym. Sprawdzono tytuły uchwał, nie pełne teksty wszystkich, więc nazwa nadana pod ogólnym tytułem jest mało prawdopodobna, lecz nie całkiem wykluczona.",
+   "web_sources": [
+    {
+     "url": "https://pl.wikipedia.org/wiki/Most_im._Tadeusza_Mazowieckiego_w_Rzeszowie",
+     "title": "Most im. Tadeusza Mazowieckiego w Rzeszowie",
+     "publisher": "Wikipedia",
+     "quote": "Most im. Tadeusza Mazowieckiego w Rzeszowie Poprzednie nazwy Most Północny",
+     "supports": "Most o tej nazwie istnieje, ale w Rzeszowie, nad Wisłokiem."
+    },
+    {
+     "url": "https://inzynierbudownictwa.pl/most-im-tadeusza-mazowieckiego-w-rzeszowie-gotowy/",
+     "title": "Most im. Tadeusza Mazowieckiego w Rzeszowie gotowy",
+     "publisher": "Inżynier Budownictwa",
+     "quote": "7 października otwarto nowy most przez Wisłok w Rzeszowie.",
+     "supports": "Potwierdza niezależnie, że to obiekt rzeszowski z 2015 r."
+    },
+    {
+     "url": "https://krakow.pl/data/newsletterdp/49042.pdf",
+     "title": "Otwarcie Trasy Wolbromskiej – zaproszenie na briefing",
+     "publisher": "Urząd Miasta Krakowa",
+     "quote": "Otwarcie Trasy Wolbromskiej – zaproszenie na briefing",
+     "supports": "Komunikat z dnia otwarcia trasy (22.12.2023), do której rekord przypisuje most; nie wspomina mostu ani patrona."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (osie ulic)",
+     "publisher": "MSIP, Urząd Miasta Krakowa",
+     "quote": "Most Kotlarski",
+     "supports": "Miejski rejestr osi nazw zna mosty z nazwą własną, ale żadnego im. Mazowieckiego. Odczyt z kopii lokalnej data/curation/evidence/geometry/cache/msip_streets.json; 25.12.2026 serwer nie odpowiadał."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:os_wandy",
@@ -4533,15 +4754,18 @@
    "legacy_ref": "landmarks:bulwar_lotnikow_wislanych",
    "entity_key": "krk:002769",
    "name": "Bulwar Lotników Wiślanych",
-   "decision": "unresolved",
+   "decision": "move",
    "old": [
     19.99529,
     50.072774
    ],
-   "new": null,
-   "distance_m": null,
+   "new": [
+    19.95822,
+    50.05078
+   ],
+   "distance_m": 3606.5,
    "district_old": 14,
-   "district_new": 14,
+   "district_new": 13,
    "record_district_label": "II Grzegórzki (Dąbie)",
    "evidence": [
     {
@@ -4552,7 +4776,39 @@
      "detail": "Ścieżki biegowe Park Lotników Polskich; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Obecny punkt to oznaczenie ścieżek biegowych w Parku Lotników Polskich (OSM node/8286464942), nie bulwar. Rejestr MSIP i warstwa ZZM znają tylko Bulwar Lotników Alianckich (oś ok. 19.95822,50.05078, prawy brzeg, dzielnica XIII), a rekord podaje dzielnicę II i odcinek od Mostu Kotlarskiego ku stopniowi Dąbie. Patron rekordu (lotnicy alianccy) sugeruje ten sam obiekt, lecz nazwa i dzielnica się nie zgadzają. Punkt zachowany; kandydat po potwierdzeniu tożsamości: [19.958220, 50.050780]."
+   "reason": "Nazwy „Bulwar Lotników Wiślanych” nie zna żadne sprawdzone źródło. Opis rekordu (lotnicy alianccy, Liberator, okolice Mostu Kotlarskiego) odpowiada Bulwarowi Lotników Alianckich, nazwanemu uchwałą CXII/1742/14. Rekord poprawiono na ten obiekt; to wniosek z opisu.",
+   "web_result": "no_such_name",
+   "web_reason": "Nazwy „Bulwar Lotników Wiślanych” nie zna żadne sprawdzone źródło. Opis (lotnicy alianccy, Liberator z 1944 r., okolice Mostu Kotlarskiego) wskazuje na Bulwar Lotników Alianckich, nazwany w 2014 r.; to wniosek z podobieństwa, bo żadne źródło nie zrównuje obu nazw. Przeciw przemawiają podane w rekordzie dzielnica II, lewy brzeg i rok 1991, które do tego bulwaru nie pasują. Jeśli rekord ma zostać poprawiony na Bulwar Lotników Alianckich, właściwy punkt to ok. [19.95822, 50.05078], dzielnica XIII; osobnego rekordu tego bulwaru w danych nie znaleziono.",
+   "web_sources": [
+    {
+     "url": "https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=73653",
+     "title": "Uchwała nr CXII/1742/14 z 9 lipca 2014 r. w sprawie nazwy bulwaru",
+     "publisher": "Rada Miasta Krakowa (BIP)",
+     "quote": "bulwarowi wiślanemu położonemu pomiędzy mostem kolejowym i mostem Kotlarskim w Dzielnicy XIII Podgórze",
+     "supports": "Jedyny znaleziony krakowski bulwar lotników nosi nazwę Bulwar Lotników Alianckich i leży na prawym brzegu."
+    },
+    {
+     "url": "https://dzieje.pl/node/99539",
+     "title": "W Krakowie odsłonięto obelisk upamiętniający lotników, którzy zginęli w katastrofie Liberatora",
+     "publisher": "dzieje.pl (PAP)",
+     "quote": "Na bulwarze Lotników Alianckich nad Wisłą w Krakowie odsłonięty został",
+     "supports": "Ten sam motyw upamiętnienia (załoga Liberatora, sierpień 1944) co w opisie rekordu."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Bulwary_wi%C5%9Blane_w_Krakowie",
+     "title": "Bulwary wiślane w Krakowie",
+     "publisher": "Wikipedia",
+     "quote": "na lewym brzegu: bulwar Rodła , bulwar Czerwieński, bulwar Inflancki, bulwar Kurlandzki",
+     "supports": "Wykaz bulwarów lewego brzegu nie zawiera bulwaru lotników."
+    },
+    {
+     "url": "https://msip.um.krakow.pl/arcgis/rest/services/Obserwatorium/Adresy_Ulice/MapServer/1/query",
+     "title": "Adresy_Ulice, warstwa 1 (osie ulic)",
+     "publisher": "MSIP, Urząd Miasta Krakowa",
+     "quote": "Bulwar Lotników Alianckich",
+     "supports": "Rejestr zna tylko tę nazwę; oś ok. 19.95822, 50.05078. Odczyt z kopii lokalnej data/curation/evidence/geometry/cache/msip_streets.json; 25.12.2026 serwer nie odpowiadał."
+    }
+   ]
   },
   {
    "legacy_ref": "landmarks:bulwar_dabie",
@@ -4584,7 +4840,40 @@
      "detail": "Stopień Wodny Dąbie; obiekt sprawdzony, nie przyjęty jako dowód położenia"
     }
    ],
-   "reason": "Brak bulwaru o tej nazwie w OSM, w rejestrze MSIP (8 bulwarów), w warstwie zieleni ZZM i w pl.wikipedia. Obecny punkt to punkt nazwy miejscowej Dąbie (OSM node/2078088568), nie bulwar. Opis (bulwar przy Stopniu Wodnym Dąbie) pasuje do lewego brzegu, który dokument UMK nazywa odcinkiem Bulwaru Kurlandzkiego od Mostu Kotlarskiego do stopnia Dąbie - osobnego rekordu. Punkt zachowany."
+   "reason": "Brak bulwaru o tej nazwie w OSM, w rejestrze MSIP (8 bulwarów), w warstwie zieleni ZZM i w pl.wikipedia. Obecny punkt to punkt nazwy miejscowej Dąbie (OSM node/2078088568), nie bulwar. Opis (bulwar przy Stopniu Wodnym Dąbie) pasuje do lewego brzegu, który dokument UMK nazywa odcinkiem Bulwaru Kurlandzkiego od Mostu Kotlarskiego do stopnia Dąbie - osobnego rekordu. Punkt zachowany.",
+   "web_result": "no_such_name",
+   "web_reason": "Miejsce istnieje, ale nazwa „Bulwar Dąbie” nie: nie zna jej GUGiK, MSIP, OSM ani BIP, a podane w rekordzie hasło Wikipedii nie istnieje. Najbliższa potwierdzona nazwa to „Bulwary Dąbskie” z jednego dokumentu UMK z 2021 r., użyta opisowo; aktu jej nadania nie znaleziono. Brzeg na zachód od stopnia Dąbie to Bulwar Kurlandzki, a na wschód od niego Park Dąbie, więc opis rekordu nakłada się na oba te obiekty. Przy zmianie nazwy na „Bulwary Dąbskie” przybliżony punkt to [19.97917, 50.05639] (Park Dąbie), nie obecny punkt osiedla Dąbie.",
+   "web_sources": [
+    {
+     "url": "https://bip.krakow.pl/zalaczniki/dokumenty/n/373175",
+     "title": "Podsumowanie strategicznej oceny oddziaływania na środowisko mpzp „Dąbie”",
+     "publisher": "Urząd Miasta Krakowa (BIP)",
+     "quote": "elementami małej architektury (Bulwary Dąbskie, Park Dąbie)",
+     "supports": "Miasto używa nazwy opisowej „Bulwary Dąbskie” dla zieleni nad Wisłą i Białuchą od Stopnia „Dąbie” do al. Pokoju."
+    },
+    {
+     "url": "https://www.bip.krakow.pl/_inc/rada/uchwaly/show_pdf.php?id=84194",
+     "title": "Uchwała nr L/935/16 z 6 lipca 2016 r.",
+     "publisher": "Rada Miasta Krakowa (BIP)",
+     "quote": "miejscowego planu zagospodarowania przestrzennego Bulwary Dąbia w granicach zgodnych z załącznikiem",
+     "supports": "„Bulwary Dąbia” to robocza nazwa postulowanego planu dla całego dużego obszaru, nie nadanie nazwy bulwarowi."
+    },
+    {
+     "url": "https://zabytek.pl/en/obiekty/krakow-bulwary-wislane",
+     "title": "Vistula Boulevards in Kraków",
+     "publisher": "Narodowy Instytut Dziedzictwa (zabytek.pl)",
+     "quote": "between Józef Piłsudski Bridge and the barrage and lock in Dąbie",
+     "supports": "Lewy brzeg na zachód od stopnia Dąbie to Bulwar Kurlandzki."
+    },
+    {
+     "url": "https://pl.wikipedia.org/wiki/Park_D%C4%85bie",
+     "title": "Park Dąbie",
+     "publisher": "Wikipedia",
+     "quote": "Położony jest na lewym brzegu Wisły",
+     "supports": "Zieleń nad Wisłą w Dąbiu to Park Dąbie; hasło podaje współrzędne 50.056389, 19.979167."
+    }
+   ],
+   "name_status": "no_such_name"
   },
   {
    "legacy_ref": "landmarks:planty_krakowskie",

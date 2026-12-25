@@ -1,6 +1,6 @@
 # Plan sanityzacji i naprawy merytoryki Cracoscope
 
-**Wersja:** 2.4, aktualizacja 2026-10-08: nowe przydziały modeli, prompty wszystkich recenzji i opcjonalny automatyczny koordynator. Zachowuje pełny audyt ulic oraz parków, osiedli i pozostałych landmarków i ochronę obecnych obiektów. **Status:** specyfikacja wdrożenia; rzeczywisty stan prac i odbiorów określają data/curation/tasks.json oraz aktualne raporty. Gotowy plan nie jest odbiorem etapu.
+**Wersja:** 3.0, aktualizacja 2026-12-25: praca na Claude Haiku i Claude Opus oraz zmienione warunki formalne ([sekcja 10](#10-zmienione-warunki-formalne-wersja-30)). Tam, gdzie sekcje 3–9 mówią co innego, pierwszeństwo ma sekcja 10. **Stan prac:** [zapis zakończenia](docs/audits/coordination/zakonczenie_2026-12-24.md) i [bramki](docs/audits/releases/). Gotowy plan nie jest odbiorem etapu.
 
 Ten dokument jest specyfikacją naprawy danych, pipeline i sposobu ich prezentowania. Fakty historyczne zawarte w starszych planach, cache, tabelach audytu i opisach aplikacji są materiałem do sprawdzenia, nie dowodem. Nie wolno kopiować sugerowanych dat, biogramów, cytatów i paginacji do mastera bez weryfikacji.
 
@@ -473,3 +473,37 @@ Koordynator używa jawnego modelu i reasoning effort, świeżego kontekstu recen
 Dispatch recenzji wymaga kompletnego ready_for_review autora oraz jego zamrożonej rewizji, nie accepted ocenianej pracy — to recenzja ma dopiero umożliwić odbiór. Dispatch następnego wykonawcy wymaga rzeczywistych odbiorów i, gdzie trzeba, integracji jego zależności. Nie usuwaj tych warunków, aby rozwiązać pozorną blokadę.
 
 Niespełniona brama oznacza naprawę i ponowny niezależny odbiór aktualnej rewizji. Automat zapisuje trwałe punkty wznowienia i rzeczywiste blokady; wstrzymanie jednej karty nie zatrzymuje rozłącznych gotowych zadań. Domyślnie do 2 automatycznych rund naprawy jednej karty, następnie raport przyczyny i dalsze działanie wymagające nowego przydziału. Sesja nie jest usługą gwarantującą pracę po zamknięciu chatu; wznawianie korzysta z plików i raportów, nie pamięci streszczenia.
+
+## 10. Zmienione warunki formalne (wersja 3.0)
+
+Decyzja właściciela z 2026-12-25. Zmieniamy warunki, które dotyczyły organizacji pracy. Warunki, które chronią prawdziwość danych, zostają.
+
+### Co się zmienia
+
+| Dotychczas | Teraz | Dlaczego można |
+| --- | --- | --- |
+| Modele GPT-6 Luna i GPT-6.1 Sol | Claude Haiku (opisy, tłumaczenia) i Claude Opus (recenzje, audyt, reszta) | O odbiorze decyduje dowód i niezależny recenzent, nie marka modelu |
+| Najwyżej 3 agentów naraz | Do 30 Haiku i 12 Opus | Partie są rozłączne, każda pisze do własnego pliku |
+| Najwyżej 2 rundy poprawek | Do skutku: aż nie ma otwartych P0 i P1 | Limit zostawiał znane błędy bez naprawy |
+| Osobne paczki S05, S06 i S07 | Jeden pakiet zbiorczy z warstwami `labels` → `reviews` → `reviews2` → `reviews3` | Każda zmiana nadal ma autora, recenzenta i dowód |
+| Odbiór całych korpusów S04 przed S05 | Odbiór każdego przytoczonego dowodu osobno | Panel cytuje pojedyncze hasło lub uchwałę, nie cały korpus |
+| Brak skanów (S04-B) blokuje resztę | Niesprawdzone opracowanie nie jest dowodem w panelu i niczego nie blokuje | Fakt bez dowodu i tak nie trafia do panelu |
+| Karta `.md` dla każdego obiektu, `progress.json`, `REPORT.md` | Jeden `results.json` na partię, z oceną każdego aspektu i notą o każdym obiekcie | Ta sama treść w jednym, sprawdzanym maszynowo pliku |
+| Pełna recenzja każdego raportu z audytu | Recenzja każdej partii na próbie 12 obiektów; przeoczone P0 lub P1 oznacza ponowny audyt całej partii | Każda partia jest sprawdzona, a słaba wraca w całości |
+| `validate_curation.py audit` dla audytu | `reaudit.py collect`, `close_findings.py`, `audit_review.py collect` i `gates.py` | Stary walidator jest zamrożony i zna tylko dawny format |
+| Karta zadania zamyka się tylko dawną ścieżką | Karta zastąpiona nową ścieżką jest zamknięta w [rejestrze zastąpień](docs/orchestration/superseded_tasks.json), bez wpisywania jej „accepted” | Nie udajemy odbioru, którego nie było |
+
+### Czego nie zmieniamy
+
+- Każdy fakt w panelu ma dowód. „Nie ustalono” jest poprawnym wynikiem.
+- Zbieżność nazwiska nie dowodzi, kto jest patronem. Wikipedia opisuje osobę, ale nie dowodzi patronatu.
+- Autor nie recenzuje ani nie audytuje własnej pracy.
+- Audyt obejmuje 100% obiektów, a obiekt zmieniony po audycie sprawdza się ponownie. Próba dotyczy tylko recenzji raportów.
+- Wydanie z otwartym P0 lub P1 nie przechodzi bramki.
+- G-RETENTION: żaden obiekt nie znika bez zapisanej decyzji.
+- Instalacja ma kopię zapasową i sprawdzone cofanie.
+- Publikacja wymaga osobnej zgody właściciela.
+
+### Dowody z internetu
+
+Strona internetowa może potwierdzić patrona lub położenie, jeśli mówi to wprost i jest odpowiedzialna za treść: urząd, dzielnica, parafia, uczelnia, szkoła, muzeum, prasa. Zapisujemy adres, datę dostępu i krótki cytat. Ślad pośredni (`strong_context`) trafia do rejestru, ale patron zostaje „prawdopodobny”.

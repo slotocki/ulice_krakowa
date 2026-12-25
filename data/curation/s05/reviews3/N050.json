@@ -2,71 +2,6 @@
  "batch": "N050",
  "items": [
   {
-   "ref": "streets:wernyhory",
-   "reason": "W1 mówi, że autentyczność postaci jest nierozstrzygnięta, więc „Postać fikcyjna” było zbyt kategoryczne; poprawiono też nazwę instrumentu lirnika w EN i DE.",
-   "fixed": {
-    "ref": "streets:wernyhory",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Wernyhora",
-       "birth": null,
-       "death": null,
-       "wiki": "W1",
-       "role": {
-        "pl": "legendarny wieszcz i lirnik kozacki z XVIII w.",
-        "en": "legendary 18th-century Cossack seer and hurdy-gurdy player",
-        "de": "legendärer kosakischer Seher und Drehleierspieler des 18. Jahrhunderts"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
-        },
-        {
-         "id": "W1",
-         "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
-        }
-       ]
-      }
-     ],
-     "ev": [
-      {
-       "id": "W1",
-       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
-      }
-     ]
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Wernyhory, legendarnego wieszcza i lirnika kozackiego z XVIII w. Nie ma pewności, czy była to postać autentyczna.",
-      "en": "The name refers to Wernyhora, a legendary Cossack seer and hurdy-gurdy player of the 18th century. It is uncertain whether he really existed.",
-      "de": "Der Name bezieht sich auf Wernyhora, einen legendären kosakischen Seher und Drehleierspieler des 18. Jahrhunderts. Ob er wirklich gelebt hat, ist ungewiss."
-     },
-     "ev": [
-      {
-       "id": "W1",
-       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
-      },
-      {
-       "id": "W1",
-       "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
-      }
-     ]
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "legendary_figure"
-    ],
-    "note": "Odczytanie z brzmienia nazwy. Historyczność postaci niepewna (W1), dlatego nie „fictional”, lecz person z rolą „legendarny” i zastrzeżeniem w tekście, jak przy ul. Twardowskiego."
-   }
-  },
-  {
    "ref": "streets:wiejska",
    "reason": "Nazwa pochodzi od przymiotnika pospolitego, nie od miejsca w Krakowie.",
    "fixed": {
@@ -124,6 +59,126 @@
     "events": [],
     "flags": [],
     "note": "Znaczenie słów; motywacja nazwy nieustalona."
+   }
+  },
+  {
+   "ref": "streets:wernyhory",
+   "reason": "Audyt cyklu 6: źródło mówi to także o tej ulicy.",
+   "fixed": {
+    "ref": "streets:wernyhory",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Wernyhora",
+       "birth": null,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "legendarny wieszcz i lirnik kozacki z XVIII w.",
+        "en": "legendary 18th-century Cossack seer and hurdy-gurdy player",
+        "de": "legendärer kosakischer Seher und Drehleierspieler des 18. Jahrhunderts"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+        },
+        {
+         "id": "W1",
+         "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      },
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      },
+      {
+       "id": "S2",
+       "quote": "mieszkańcy Bronowic nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa odnosi się do Wernyhory, legendarnego wieszcza i lirnika kozackiego z XVIII w. Nie ma pewności, czy była to postać autentyczna. Nazwa ulicy, podobnie jak nazwy okolicznych ulic, jest związana z „Weselem” Stanisława Wyspiańskiego.",
+      "en": "The name refers to Wernyhora, a legendary Cossack seer and hurdy-gurdy player of the 18th century. It is uncertain whether he really existed. Like the names of nearby streets, the name of this street is connected with Stanisław Wyspiański’s play “Wesele” (“The Wedding”).",
+      "de": "Der Name bezieht sich auf Wernyhora, einen legendären kosakischen Seher und Drehleierspieler des 18. Jahrhunderts. Ob er wirklich gelebt hat, ist ungewiss. Wie die Namen umliegender Straßen ist auch der Name dieser Straße mit Stanisław Wyspiańskis Drama „Wesele“ („Die Hochzeit“) verbunden."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "wędrowny starzec, legendarny wieszcz i lirnik kozacki z XVIII wieku"
+      },
+      {
+       "id": "W1",
+       "quote": "Wśród badaczy brak pewności co do tego, czy była to postać autentyczna."
+      },
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      },
+      {
+       "id": "S2",
+       "quote": "mieszkańcy Bronowic nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "legendary_figure"
+    ],
+    "note": "Źródła z internetu wprost łączą nazwę z „Weselem”."
+   }
+  },
+  {
+   "ref": "streets:wesele",
+   "reason": "Audyt cyklu 5: źródło z tego samego wydania łączy nazwę z „Weselem” Wyspiańskiego.",
+   "fixed": {
+    "ref": "streets:wesele",
+    "category": "fiction_culture",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa pochodzi od „Wesela”, dramatu Stanisława Wyspiańskiego; związane są z nim też nazwy okolicznych ulic.",
+      "en": "The name comes from “Wesele” (“The Wedding”), a play by Stanisław Wyspiański; the names of nearby streets are also connected with it.",
+      "de": "Der Name geht auf „Wesele“ („Die Hochzeit“), ein Drama von Stanisław Wyspiański, zurück; auch die Namen umliegender Straßen sind mit diesem Werk verbunden."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "nazwy związane z “Weselem”. Są to ulice: Wesela, Rydla, Tetmajera, Czepca, Racheli, Wernyhory"
+      },
+      {
+       "id": "S2",
+       "quote": "mieszkańcy Bronowic nazwali ulice w swej dzielnicy: Złoty Róg, Wesele, Wernyhory albo Czepca"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Wedding",
+     "de": "Hochzeit"
+    },
+    "events": [],
+    "flags": [],
+    "note": "Źródło z internetu wprost łączy nazwę z „Weselem”."
    }
   }
  ]

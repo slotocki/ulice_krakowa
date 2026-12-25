@@ -630,6 +630,70 @@
     "flags": [],
     "note": "Hasło M (Nowa Wieś) zgodne z położeniem w Dzielnicy V."
    }
+  },
+  {
+   "ref": "streets:horodelska",
+   "reason": "B2 dowodzi zniesienia nazwy w 1996 r., a B1 i J1 jej przywrócenia w 2019 r.; flaga name_abolished nie ma zastosowania.",
+   "fixed": {
+    "ref": "streets:horodelska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „horodelski” (od miejscowości Horodło). Uchwałą z 8 maja 1996 r. Rada Miasta zniosła ją, zaliczając ulicę do nieistniejących, a uchwałą z 8 maja 2019 r. nadała ją ponownie; o przywrócenie nazwy wnioskowała Rada Dzielnicy XV Mistrzejowice.",
+      "en": "The name is formed from the adjective “horodelski” (from the place name Horodło). By a resolution of 8 May 1996 the City Council abolished it, listing the street among those that no longer existed, and by a resolution of 8 May 2019 it gave the name again; its restoration had been requested by the Council of District XV Mistrzejowice.",
+      "de": "Der Name ist vom Adjektiv „horodelski“ (vom Ortsnamen Horodło) abgeleitet. Mit Beschluss vom 8. Mai 1996 hob der Stadtrat ihn auf und zählte die Straße zu den nicht mehr bestehenden; mit Beschluss vom 8. Mai 2019 vergab er ihn erneut. Die Wiedereinführung hatte der Rat des Stadtbezirks XV Mistrzejowice beantragt."
+     },
+     "ev": [
+      {
+       "id": "J1",
+       "quote": "8. Z wnioskiem o przywrócenie nazwy ulica Horodelska wystąpiła Rady Dzielnicy XV Mistrzejowice"
+      },
+      {
+       "id": "B2",
+       "quote": "Znosi się następujące nazwy ulic nie istniejących: 1/ ul. Horodelska - była to ulica biegnąca od ul. Miśnieńskiej w kierunku zachodnim do granicy osiedla"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Horodło",
+     "de": "Horodło"
+    },
+    "events": [
+     {
+      "type": "act_adopted",
+      "label": "Horodelska",
+      "precision": "day",
+      "start": "1996-05-08",
+      "end": null,
+      "original_label": "z dnia 1996-05-08",
+      "ev": {
+       "id": "B2",
+       "quote": "Uchwała nr XLIX/440/96 z dnia 1996-05-08, § 1: Znosi się następujące nazwy ulic nie istniejących: 1/ ul. Horodelska"
+      }
+     },
+     {
+      "type": "act_adopted",
+      "label": "Horodelska",
+      "precision": "day",
+      "start": "2019-05-08",
+      "end": null,
+      "original_label": "z dnia 2019-05-08",
+      "ev": {
+       "id": "B1",
+       "quote": "Uchwała nr XV/291/19 z dnia 2019-05-08, § 1: Nadaje się następujące nazwy: 8) ul. Horodelska ulicy położonej w Dzielnicy XV Mistrzejowice"
+      }
+     }
+    ],
+    "flags": [],
+    "note": "Nazwę zniesiono w 1996 r. (B2) i przywrócono w 2019 r. (B1, J1), dlatego bez flagi name_abolished; data pierwszego nadania nieustalona."
+   }
   }
  ]
 }

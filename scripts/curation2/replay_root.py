@@ -4,7 +4,7 @@ import json, os, shutil, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / 'scripts'))
 from curation.core import file_hash
-FROZEN = ['data/curation/patches/S03-MIGRATION/entry/frozen_inputs', 'data/curation/patches/S03-MIGRATION/entry/frozen_inputs/data/curation/patches/S03-PILOT-REAL-R04/ui_snapshot', 'data/curation/patches/S01/r02/frozen']
+FROZEN = ['data/curation/patches/S03-MIGRATION/entry/frozen_inputs', 'data/curation/patches/S03-MIGRATION/entry/frozen_inputs/data/curation/patches/S03-PILOT-REAL-R04/ui_snapshot', 'data/curation/patches/S01/r02/frozen', 'data/curation/patches/S04-A/r02/entry/frozen_evidence', 'data/curation/backups/release-2026-12-24']
 def lp(p): return '\\\\?\\' + str(Path(p).absolute()) if os.name == 'nt' else str(p)
 def link(src, dst):
     dst.parent.mkdir(parents=True, exist_ok=True)

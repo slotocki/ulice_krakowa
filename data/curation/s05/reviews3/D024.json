@@ -186,7 +186,7 @@
   },
   {
    "ref": "streets:inzyniera_adama_bielanskiego",
-   "reason": "Zdanie o ustaleniu przebiegu w 2003 r. pochodzi z B2, którego etykieta nie cytowała, więc brakowało go na liście źródeł.",
+   "reason": "Uchwała podaje pełne imię i nazwisko, a źródło z internetu wskazuje, o którą osobę chodzi; tekst podaje, kto to twierdzi.",
    "fixed": {
     "ref": "streets:inzyniera_adama_bielanskiego",
     "category": "person",
@@ -200,9 +200,9 @@
        "death": 1964,
        "wiki": "W1",
        "role": {
-        "pl": "hydrochemik, wieloletni dyrektor Dróg Wodnych w Krakowie",
-        "en": "hydrochemist, long-time director of the Kraków waterways authority (Drogi Wodne)",
-        "de": "Hydrochemiker, langjähriger Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne)"
+        "pl": "inżynier, wieloletni dyrektor Dróg Wodnych w Krakowie",
+        "en": "engineer, long-time director of the Kraków waterways authority (Drogi Wodne)",
+        "de": "Ingenieur, langjähriger Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne)"
        },
        "ev": [
         {
@@ -216,15 +216,19 @@
       {
        "id": "B1",
        "quote": "Uchwała nr XVI/191/95 z dnia 1995-04-19, § 1: Nadaje się następujące nazwy ulicom nie posiadającym dotąd nazw: 2. Ulica inż. Adama Bielańskiego"
+      },
+      {
+       "id": "S1",
+       "quote": "Kraków uczcił jego pamięć nadając jego imieniem ulicę w VII dzielnicy Zwierzyniec"
       }
      ]
     },
     "etymology": {
      "basis": "document",
      "text": {
-      "pl": "Nazwa odnosi się najprawdopodobniej do inżyniera Adama Bielańskiego (1881–1964), hydrochemika, wieloletniego dyrektora Dróg Wodnych w Krakowie. Nadano ją w 1995 r. przecznicy ul. Księcia Józefa; w 2003 r. ustalono przebieg ulicy.",
-      "en": "The name most probably refers to the engineer Adam Bielański (1881–1964), a hydrochemist and long-time director of the Kraków waterways authority (Drogi Wodne). It was given in 1995 to a side street of ulica Księcia Józefa; the course of the street was defined in 2003.",
-      "de": "Der Name bezieht sich höchstwahrscheinlich auf den Ingenieur Adam Bielański (1881–1964), einen Hydrochemiker und langjährigen Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne). Er wurde 1995 einer Querstraße der ulica Księcia Józefa verliehen; 2003 wurde der Verlauf der Straße festgelegt."
+      "pl": "Według Encyklopedii Krakowa ulica upamiętnia inżyniera Adama Bielańskiego (1881–1964), wieloletniego dyrektora Dróg Wodnych w Krakowie. Strona miasta podaje przy tej ulicy biogram jego syna, chemika Adama Bielańskiego (1912–2016). Nazwę nadano w 1995 r. przecznicy ul. Księcia Józefa; w 2003 r. ustalono przebieg ulicy.",
+      "en": "According to the Encyklopedia Krakowa, the street commemorates the engineer Adam Bielański (1881–1964), long-time director of the Kraków waterways authority (Drogi Wodne). The city’s website gives a biography of his son, the chemist Adam Bielański (1912–2016), for this street. The name was given in 1995 to a side street of ulica Księcia Józefa; the course of the street was defined in 2003.",
+      "de": "Laut der Encyklopedia Krakowa erinnert die Straße an den Ingenieur Adam Bielański (1881–1964), den langjährigen Direktor der Krakauer Wasserstraßenverwaltung (Drogi Wodne). Die Website der Stadt führt zu dieser Straße eine Biografie seines Sohnes an, des Chemikers Adam Bielański (1912–2016). Der Name wurde 1995 einer Querstraße der ulica Księcia Józefa verliehen; 2003 wurde der Verlauf der Straße festgelegt."
      },
      "ev": [
       {
@@ -234,6 +238,14 @@
       {
        "id": "B2",
        "quote": "Uchwała nr IX/76/03 z dnia 2003-03-26, § 1: 2. Ustala się ciąg komunikacyjny: 1/ ul. inż. Adama Bielańskiego"
+      },
+      {
+       "id": "S1",
+       "quote": "Kraków uczcił jego pamięć nadając jego imieniem ulicę w VII dzielnicy Zwierzyniec"
+      },
+      {
+       "id": "S2",
+       "quote": "Adam Bielański herbu Lewart (1912–2016) – polski chemik, profesor nauk chemicznych | Ustalenie ze strony: ŹRÓDŁO SPRZECZNE: strona miasta pod nazwą tej ulicy zamieszcza biogram syna, chemika."
       }
      ]
     },
@@ -252,10 +264,8 @@
       }
      }
     ],
-    "flags": [
-     "homonym_risk"
-    ],
-    "note": "W2 wymienia dwie osoby; chemik (1912–2016) żył w 1995 r., a tytuł „inż.” i Drogi Wodne pasują do W1. Akt B2 z 2003 r. tylko ustala przebieg ulicy, dlatego bez osobnego zdarzenia."
+    "flags": [],
+    "note": "S1 to Encyklopedia Krakowa (w dowodach typ wiki_street), stąd name_only i podanie tego źródła zamiast Wikipedii. S2 jest sprzeczne; za inżynierem przemawia „inż.” w nazwie. „Hydrochemika” z W1 pominięto, bo badacz ustalił, że był hydrotechnikiem."
    }
   }
  ]

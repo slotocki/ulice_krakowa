@@ -9708,6 +9708,62 @@
      "share": 1.0
     }
    ]
+  },
+  {
+   "legacy_ref": "streets:turzymy_marii",
+   "entity_key": "krk:002419",
+   "groups": [
+    {
+     "length_m": 40,
+     "distance_m": 136,
+     "point": null,
+     "decision": "remove",
+     "reason": "Linia biegła uliczką przy ul. Kontryma, błędnie podpisaną w OSM do 2026 r. Zastąpiono ją osią Placu Marii Turzymy z MSIP (ul_id 4047); położenie zgodne z GUGiK i OSM.",
+     "evidence_url": "https://services.gugik.gov.pl/uug/?request=GetAddress&address=Krak%C3%B3w%2C+Plac+Marii+Turzymy"
+    }
+   ],
+   "new_geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       20.194307,
+       50.063789
+      ],
+      [
+       20.194624,
+       50.063753
+      ],
+      [
+       20.194633,
+       50.063724
+      ],
+      [
+       20.194536,
+       50.063595
+      ],
+      [
+       20.194212,
+       50.063736
+      ],
+      [
+       20.194265,
+       50.063769
+      ],
+      [
+       20.194307,
+       50.063789
+      ]
+     ]
+    ]
+   },
+   "new_length_m": 79.3,
+   "new_districts": [
+    {
+     "district_id": "18",
+     "share": 1.0
+    }
+   ]
   }
  ]
 }

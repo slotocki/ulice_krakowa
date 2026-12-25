@@ -1,0 +1,482 @@
+{
+ "batch": "S08-AUDIT-C5-004",
+ "objects": [
+  {
+   "ref": "streets:tarninowa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z § 2 uchwały LVII/455/00: skorowidz z 15.03.1966 daje poświadczenie, a nie nadanie; zniesienie 12.07.2000, przebieg Kępna–Żywiecka i dojazd do budynków oddane wiernie także w EN i DE."
+  },
+  {
+   "ref": "streets:tomasza_janiszewskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Rok na karcie to już 1867–1939 bez „ok.” (poprzednie ustalenie usunięte); patron podany „według Wikipedii” zgodnie z S1, uchwała LXXXV/801/97 podaje pełne imię i nazwisko; powtórzona pozycja w źródłach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Lista źródeł pokazuje dwa razy tę samą pozycję: 2. i 3. „Wikipedia: Tomasz Janiszewski”, także w EN i DE.",
+     "evidence": "W1 i S1 to to samo hasło: https://pl.wikipedia.org/wiki/Tomasz_Janiszewski",
+     "fix": "Zostawić jedną pozycję „Wikipedia: Tomasz Janiszewski” (PL/EN/DE); łączyć źródła o tym samym adresie. Teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:tomasza_zana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Rok na karcie to już 1796–1855 bez „ok.”; domysł oparty na zdaniu S1 o Podgórzu Duchackim z zaznaczeniem braku przypisu, imiennik (żołnierz AK z W2) wspomniany; powtórzona pozycja w źródłach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Lista źródeł pokazuje dwa razy tę samą pozycję: 1. i 2. „Wikipedia: Tomasz Zan”, także w EN i DE; wygląda to na dwa niezależne źródła.",
+     "evidence": "W1 i S1 to to samo hasło: https://pl.wikipedia.org/wiki/Tomasz_Zan",
+     "fix": "Zostawić jedną pozycję „Wikipedia: Tomasz Zan” (PL/EN/DE). Teksty bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:turzymy_marii",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Typ „plac” zgodny z S1 i S2; rok 1993 pokazany jako poświadczenie z uchwały XCIX/650/93 („nad pl. Marii Turzymy”), „ok. 1860” i nazwisko Wiśniewska zgodne z W1."
+  },
+  {
+   "ref": "streets:ulanow",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Słowo „ułan” objaśnione jako żołnierz lekkiej jazdy zgodnie z W1; bez daty nadania i bez twierdzeń o konkretnym oddziale; „Uhlans”/„Ulanen” poprawne."
+  },
+  {
+   "ref": "streets:walentego_florkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Uchwała XX/173/03 z 2.07.2003 podaje pełne imię i nazwisko oraz „ulicom bezimiennym”; brak biogramu pokazany otwarcie, niepotwierdzonych dat nie użyto."
+  },
+  {
+   "ref": "streets:wroblowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Wróblowice; „obszar Krakowa” i dzielnica X zgodne z W1, data uczciwie nieustalona."
+  },
+  {
+   "ref": "streets:wrozenicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Wróżenice; „część Krakowa” w dzielnicy XVIII dosłownie według W1."
+  },
+  {
+   "ref": "streets:wyciaska",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Wyciąże; „obszar” w dzielnicy XVIII według W1, bez wciągania historii wsi jako faktu o ulicy."
+  },
+  {
+   "ref": "streets:wegrzynowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Węgrzynowice; „obszar Krakowa” w dzielnicy XVII zgodny z W1 (hasło o Węgrzynowicach krakowskich, nie o innej wsi)."
+  },
+  {
+   "ref": "streets:wladyslawa_czaplickiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S1 (miejski wykaz patronów: Mistrzejowice, 2009) łączy ulicę z Ferdynandem Władysławem Czaplickim; daty 1828–1886 i rola z W1, 18.11.2009 z uchwały LXXXV/1121/09."
+  },
+  {
+   "ref": "streets:wladyslawa_mitkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "fail",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1914–1942 już bez „ok.”; podstawa domysłu (styk z ul. Twardowskiego, nr 99) zgodna z S1–S3 i z geometrią; ostrzeżenie o imiennikach nie ma pokrycia w dowodach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "patronage",
+     "problem": "Karta twierdzi: „To samo nazwisko nosiło więcej znanych osób, więc nazwa może upamiętniać kogoś innego”, choć dowody znają tylko jednego Władysława Mitkowskiego, a opis pod kartą nie wymienia żadnego imiennika.",
+     "evidence": "W1 to jedyny kandydat, brak strony ujednoznaczniającej; badanie PAT-2: malarza Władysława Mitkowskiego (1890–1965) ze starego opisu „nie potwierdziło żadne znalezione źródło”.",
+     "fix": "Usunąć flagę homonym_risk, a z nią zdanie: PL „To samo nazwisko nosiło więcej znanych osób…”, EN “Several notable people shared this surname…”, DE „Mehrere bekannte Personen trugen diesen Nachnamen…“. Nagłówek „Prawdopodobny patron” i tekst z „najprawdopodobniej” zostają bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "streets:wladyslawa_syrokomli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1: wytyczenie ok. 1911, nazwa 1918, Norbertańska tylko jako poświadczenie z 1926, okopy i bastion; Ludwik Kondratowicz 1823–1862; „lirnik” dobrze oddany w EN i DE."
+  },
+  {
+   "ref": "streets:wlodzimierza_gruszczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Architekt 1906–1973, profesor Wydziału Architektury PK według W1; domysł oznaczony, imiennik-filolog (ur. 1953) z W2 wymieniony we wszystkich językach."
+  },
+  {
+   "ref": "streets:zamek_wawel",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa odczytana wprost jako zamek na Wawelu, W1 dotyczy tego zamku; nie podano żadnej daty ani powodu bez dowodu."
+  },
+  {
+   "ref": "streets:zaradna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "21.10.2015 i „nadaje nazwę” zgodne z uchwałą XXVII/448/15; znaczenie „zaradny” oraz „Resourceful”/„Findig” poprawne."
+  },
+  {
+   "ref": "streets:zaszkolna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rok 1985 pochodzi z przywołania uchwały nr 69 z 11.12.1985 w akcie z 1996 r., który zmienił tylko opis położenia; relacja źródła „zmienia wcześniejszy akt” właściwa."
+  },
+  {
+   "ref": "streets:zaulek",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tekst mówi teraz „pod koniec lat czterdziestych XX w.” (poprzednie ustalenie usunięte), zakres dekady na osi jest dopuszczony; Dekerta Boczna do 1951 i charakter bocznej uliczki zgodne z M1."
+  },
+  {
+   "ref": "streets:zaleze",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zniesienie 20.03.1996 i powód „zlikwidowana w wyniku przebudowy terenu” zgodne z uchwałą XLIV/413/96; odczytanie „za łęgiem” oznaczone jako wzięte z samej nazwy."
+  },
+  {
+   "ref": "streets:zenona_klemensiewicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Porównano z M1 i N1: wytyczenie ok. 1970, 29 Listopada Boczna, nazwa z 1975; językoznawca 1891–1969; liczba 29 nie trafiła na oś jako data."
+  },
+  {
+   "ref": "streets:zwyciestwa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "M1: lata trzydzieste (zapis 1938), Miedziana Boczna, nazwa z 1952 „o charakterze pamiątkowym”; panel nie dopowiada, o które zwycięstwo chodzi."
+  },
+  {
+   "ref": "streets:lagiewnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Łagiewniki (W1: obszar Krakowa); położenie ulicy w sąsiedniej dzielnicy XIII nie przeczy odczytaniu, data nieustalona."
+  },
+  {
+   "ref": "streets:luczanowicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Przymiotnik od nazwy Łuczanowice, obszaru w dzielnicy XVII według W1; etymologii samej wsi nie przypisano ulicy."
+  },
+  {
+   "ref": "streets:swietlana",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nadanie 27.04.1970 (uchwała nr 43) i zniesienie 14.03.2007 rozdzielone zgodnie z B1; przebieg od ul. Sodowej na południe i dojazd do budynków wiernie w EN i DE."
+  },
+  {
+   "ref": "streets:swiatnicka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Zniesienie 19.02.1997 i włączenie terenu do działki Krakowskiej Fabryki Kabli zgodne z uchwałą LXXI/706/97; nie rozstrzyga się, o które Świątniki chodzi."
+  },
+  {
+   "ref": "streets:swietego_andrzeja_boboli",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "S1 wymienia świętego jezuitę 1591–1657 wśród patronów ulic Krakowa, więc „potwierdzone” jest uczciwe, a świeccy imiennicy z W2 odpadają; opis źródła wskazuje jednak inną tabelę niż dowód.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Źródło 1 odsyła do „tabela 1.1, s. 32”, a według dowodu święty Andrzej Bobola jest w tabeli 1.2. Opis przejęto od ul. Kaczyńskiego (D040), która cytuje ten sam artykuł.",
+     "evidence": "S1: „Tabela 1.2 „Święci i błogosławieni kapłani, zakonnicy i zakonnice, będący patronami ulic Krakowa” wymienia św. Andrzeja Bobolę z tymi datami”",
+     "fix": "PL/EN/DE: „Francesco Golinelli, Uniwersytet Gdański: Duchowni jako patroni ulic Krakowa i Bolonii, Język – Szkoła – Religia 7/2 (2012), tabela 1.2” (stronę podać dopiero po sprawdzeniu w PDF). Tabelę 1.1, s. 32 zostawić tylko przy ks. Kaczyńskim."
+    }
+   ]
+  },
+  {
+   "ref": "landmarks:bulwar_dabie",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodu na obiekt; badanie LOC-2 też nie znalazło tej nazwy, a panel mówi to wprost; tekst ogranicza się do nazwy miejscowej Dąbie."
+  },
+  {
+   "ref": "landmarks:bulwar_lotnikow_wislanych",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "fail",
+    "translations": "pass"
+   },
+   "note": "Nazwa, położenie (most kolejowy – most Kotlarski, XIII) i data 9.07.2014 zgodne z uchwałą CXII/1742/14; obelisk i katastrofa Liberatora z sierpnia 1944 z S2; uchwała powtórzona w źródłach.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "sources",
+     "problem": "Ta sama uchwała figuruje na liście dwa razy: poz. 1 „Uchwała nr CXII/1742/14 z dnia 9 lipca 2014 r.” i poz. 3 „Rada Miasta Krakowa (BIP): Uchwała nr CXII/1742/14 z 9 lipca 2014 r. w sprawie nazwy bulwaru”, także w EN i DE.",
+     "evidence": "B1 i S1 to ten sam akt: nr CXII/1742/14 z 2014-07-09",
+     "fix": "Usunąć poz. 3 (S1), zostawić poz. 1 z relacją „nadaje nazwę” i poz. 2 (dzieje.pl). Teksty PL/EN/DE bez zmian."
+    }
+   ]
+  },
+  {
+   "ref": "landmarks:most_dabski",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodu na most o tej nazwie i panel to przyznaje; objaśniono tylko budowę słowa „dąbski” od Dąbie, bez przenoszenia niepotwierdzonego starego opisu."
+  },
+  {
+   "ref": "landmarks:most_ludwinowski",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodu na most o tej nazwie i panel to przyznaje; objaśniono tylko przymiotnik „ludwinowski” od nazwy Ludwinów, tak samo w EN i DE."
+  },
+  {
+   "ref": "landmarks:most_niepodleglosci",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "M1 dotyczy placu Niepodległości, więc słusznie nie przypisano mostowi roku 1991 ani wydarzeń z 1918; zostało samo objaśnienie słowa i ostrzeżenie o niepewnym obiekcie."
+  },
+  {
+   "ref": "landmarks:most_tadeusza_mazowieckiego",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1927–2013 i funkcja ostatniego premiera PRL i pierwszego III RP zgodne z W1; niepotwierdzony most i „prawdopodobny patron” pokazane jako niepewność."
+  },
+  {
+   "ref": "landmarks:most_sw_kingi",
+   "aspects": {
+    "identity": "unresolved",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje już 1234–1292 bez „ok.” (poprzednie ustalenie usunięte); biogram zgodny z W1, faktów o ulicy (M1) i moście w Starym Sączu (W2) nie przypisano temu mostowi."
+  },
+  {
+   "ref": "landmarks:os_olsza_2",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "not_applicable",
+    "translations": "pass"
+   },
+   "note": "Brak dowodów; tekst ostrożnie mówi o nazwie Olsza „zbieżnej z rzeczownikiem” i o liczebniku II, nie podając daty ani pochodzenia samej Olszy."
+  },
+  {
+   "ref": "landmarks:park_zeromskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "S4 i S2 potwierdzają park przy szpitalu, S1 – że patronem szpitala jest pisarz; domysł ma podaną podstawę, ostrzeżenie o imienniku ma pokrycie w W2 (żużlowiec 1954–2004)."
+  },
+  {
+   "ref": "landmarks:wiadukt_29_listopada",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "not_applicable",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Nazwa oznaczona jako opisowa (S5); 1930 i setna rocznica powstania dotyczą alei zgodnie z M1, a przebudowa dwóch wiaduktów i grudzień 2023 z S4; daty alei nie przypisano wiaduktowi."
+  }
+ ]
+}

@@ -159,6 +159,137 @@
     ],
     "note": "M1 to hasło „Ciemna” (cel odsyłacza X1); nazwa Lewkowa dotyczyła środkowego odcinka i figurowała jeszcze na planach z 1977 i 1987 r. „tok. 1395” to OCR znaku śmierci i „ok. 1395” (nota N1). W cytacie o Pod Kierkowem pominięto wtręt żywej paginy „Cybulskiego Napoleona”."
    }
+  },
+  {
+   "ref": "streets:lipska",
+   "reason": "Informacje o miejscowościach pochodzą z W2, a nazwa niemiecka z W1; oba źródła zacytowano.",
+   "fixed": {
+    "ref": "streets:lipska",
+    "category": "remote_place",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od nazwy Lipsk. Noszą ją m.in. miasto w Saksonii (niem. Leipzig) i miasto w województwie podlaskim; nie ustalono, o którą miejscowość chodzi.",
+      "en": "The name is derived from the place name Lipsk. In Polish it denotes, among others, the city of Leipzig in Saxony and a town in Podlaskie Voivodeship; it has not been established which place is meant.",
+      "de": "Der Name ist vom Ortsnamen Lipsk abgeleitet. So heißen im Polnischen unter anderem Leipzig in Sachsen und eine Stadt in der Woiwodschaft Podlachien; es ist nicht geklärt, welcher Ort gemeint ist."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Lipsk (niem. Leipzig; górnołuż. Lipsk; cz. Lipsko; łac. Lipsia) – miasto na prawach powiatu"
+      },
+      {
+       "id": "W2",
+       "quote": "Lipsk – miasto na prawach powiatu w Niemczech, w kraju związkowym Saksonia Lipsk – miasto w województwie podlaskim, w powiecie augustowskim"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "toponym_ambiguous"
+    ],
+    "note": "Nazwa „Lipsk” oznacza kilka miejscowości (W1, W2); nie ustalono, o którą chodzi. Brak dokumentu o ulicy. Stary opis niepotwierdzony."
+   }
+  },
+  {
+   "ref": "streets:laskowa",
+   "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
+   "fixed": {
+    "ref": "streets:laskowa",
+    "category": "nature",
+    "patronage": {
+     "kind": "none",
+     "basis": "name_only",
+     "people": [],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "text": {
+      "pl": "Nazwa utworzona od przymiotnika „laskowa” (związanego z orzechem laskowym, czyli leszczyną).",
+      "en": "The name is derived from the adjective “laskowa” (related to the hazelnut, i.e. hazel).",
+      "de": "Der Name ist vom Adjektiv „laskowa“ (auf die Haselnuss, also die Hasel, bezogen) abgeleitet."
+     },
+     "ev": [
+      {
+       "id": "W1",
+       "quote": "Leszczyna pospolita, orzech laskowy (Corylus avellana L.)"
+      }
+     ]
+    },
+    "literal": {
+     "en": "Hazel",
+     "de": "Hasel"
+    },
+    "events": [],
+    "flags": [
+     "no_document"
+    ],
+    "note": "Znaczenie wynika z samego słowa; brak dokumentu o ulicy."
+   }
+  },
+  {
+   "ref": "streets:leszka_bialego",
+   "reason": "S2 i S3 pokazują, że pobliskie ulice noszą imiona książąt piastowskich, ale o tej ulicy żadne źródło nie mówi wprost.",
+   "fixed": {
+    "ref": "streets:leszka_bialego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "name_only",
+     "people": [
+      {
+       "name": "Leszek Biały",
+       "birth": null,
+       "death": 1227,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę zwierzchni Polski z dynastii Piastów",
+        "en": "High Duke of Poland from the Piast dynasty",
+        "de": "Seniorherzog von Polen aus dem Geschlecht der Piasten"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Leszek Biały (ur. zap. w 1184 lub 1185, zm. 24 listopada 1227 w Marcinkowie k. Gąsawy) – książę zwierzchni Polski w latach 1194–1198, 1199, 1206–1210 i 1211–1227, książę mazowiecki 1194–1200, książę kujawski 1199–1200 z dynastii Piastów"
+        }
+       ]
+      }
+     ],
+     "ev": []
+    },
+    "etymology": {
+     "basis": "name_only",
+     "ev": [
+      {
+       "id": "S2",
+       "quote": "Bolesław V Wstydliwy (1226–1279) – książę krakowski | Ustalenie ze strony: Patronem ulicy stykającej się z ul. Leszka Białego jest książę piastowski."
+      },
+      {
+       "id": "S3",
+       "quote": "Bolesław III Krzywousty (1086–1138) – książę małopolski, śląski i sandomierski | Ustalenie ze strony: Patronem kolejnej bliskiej ulicy też jest książę piastowski."
+      }
+     ],
+     "text": {
+      "pl": "Nazwa odnosi się najprawdopodobniej do Leszka Białego (zm. 1227), księcia zwierzchniego Polski z dynastii Piastów. Przypuszczenie opiera się na nazwach pobliskich ulic, które też upamiętniają książąt piastowskich: Bolesława Wstydliwego i Bolesława Krzywoustego. Tak samo jak książę nazywały się też inne osoby.",
+      "en": "The name most probably refers to Leszek Biały (d. 1227), High Duke of Poland from the Piast dynasty. This assumption is based on the names of nearby streets which also commemorate Piast dukes: Bolesława Wstydliwego and Bolesława Krzywoustego. Other people also bore the same name as the duke.",
+      "de": "Der Name bezieht sich höchstwahrscheinlich auf Leszek Biały (gest. 1227), Seniorherzog von Polen aus dem Geschlecht der Piasten. Die Annahme stützt sich auf die Namen nahe gelegener Straßen, die ebenfalls an Piastenherzöge erinnern: Bolesława Wstydliwego und Bolesława Krzywoustego. Denselben Namen wie der Herzog trugen auch andere Personen."
+     }
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "homonym_risk"
+    ],
+    "note": "Na księcia wskazują patroni pobliskich ulic (S2, S3); żadne źródło nie mówi wprost o tej ulicy."
+   }
   }
  ]
 }
