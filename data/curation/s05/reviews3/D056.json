@@ -664,6 +664,64 @@
     ],
     "note": "Źródło nie podaje motywacji nazwy obecnej. Dawna nazwa Wąska poświadczona z roku 1880 w źródle."
    }
+  },
+  {
+   "ref": "streets:piotra_bardowskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:piotra_bardowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Piotr Bardowski",
+       "birth": 1846,
+       "death": 1886,
+       "wiki": "W1",
+       "role": {
+        "pl": "rosyjski działacz ruchu rewolucyjnego, sędzia pokoju",
+        "en": "Russian revolutionary activist, justice of the peace",
+        "de": "russischer Revolutionär, Friedensrichter"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Piotr W. Bardowski, ps. „Jeż”, „Miłkowski”, „Rosjanin” (ur. 1846 w Sankt Petersburgu, zm. 28 stycznia 1886 w Warszawie) – sędzia pokoju, rosyjski działacz ruchu rewolucyjnego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Piotr W. Bardowski, ps. „Jeż”, „Miłkowski”, „Rosjanin” (1846–1886) – sędzia pokoju, rosyjski działacz ruchu rewolucyjnego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Piotra Bardowskiego (1846–1886), rosyjskiego działacza ruchu rewolucyjnego i sędziego pokoju.",
+      "en": "The name commemorates Piotr Bardowski (1846–1886), a Russian revolutionary activist and justice of the peace.",
+      "de": "Der Name erinnert an Piotr Bardowski (1846–1886), einen russischen Revolutionär und Friedensrichter."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Piotr W. Bardowski, ps. „Jeż”, „Miłkowski”, „Rosjanin” (1846–1886) – sędzia pokoju, rosyjski działacz ruchu rewolucyjnego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "monograph_other_object",
+     "xref_unrelated"
+    ],
+    "note": "Hasło M i odsyłacz X dotyczą innego obiektu (ulica Twardowskiego, Zakrzówek) i nie są użyte. Patrona wskazuje miejski wykaz patronów."
+   }
   }
  ]
 }

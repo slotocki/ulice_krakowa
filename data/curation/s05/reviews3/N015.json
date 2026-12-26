@@ -2,50 +2,6 @@
  "batch": "N015",
  "items": [
   {
-   "ref": "streets:jakuba_bojki",
-   "reason": "„Ludowy” oznacza tu ruch chłopski, co potwierdza W1 („pionierów ruchu ludowego”); poprawiono role EN i DE.",
-   "fixed": {
-    "ref": "streets:jakuba_bojki",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Jakub Bojko",
-       "birth": 1857,
-       "death": 1943,
-       "wiki": "W1",
-       "role": {
-        "pl": "polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji",
-        "en": "Polish peasant-movement activist, journalist and writer, one of the pioneers of the movement in Galicia",
-        "de": "polnischer Aktivist der Bauernbewegung, Publizist und Schriftsteller, einer der Pioniere dieser Bewegung in Galizien"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Jakub Bojko (ur. 7 lipca 1857 w Gręboszowie, zm. 7 kwietnia 1943 tamże) – polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Jakuba Bojki (1857–1943), polskiego działacza ludowego, publicysty i pisarza.",
-      "en": "The name refers to Jakub Bojko (1857–1943), a Polish peasant-movement activist, journalist and writer.",
-      "de": "Der Name bezieht sich auf Jakub Bojko (1857–1943), einen polnischen Aktivisten der Bauernbewegung, Publizisten und Schriftsteller."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": []
-   }
-  },
-  {
    "ref": "streets:jacka_jezierskiego",
    "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
    "fixed": {
@@ -115,6 +71,116 @@
      "homonym_unresolved"
     ],
     "note": "Żadne źródło nie wskazuje patronki; posłanka (W1) jest bardziej znana, ale nie da się wykluczyć jej matki."
+   }
+  },
+  {
+   "ref": "streets:ignacego_chrzanowskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:ignacego_chrzanowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ignacy Chrzanowski",
+       "birth": 1866,
+       "death": 1940,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski historyk literatury, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish literary historian, professor at the Jagiellonian University",
+        "de": "polnischer Literaturhistoriker, Professor an der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ignacy Chrzanowski (ur. 5 lutego 1866 w Stoku, zm. 19 stycznia 1940 w Sachsenhausen) – polski historyk literatury, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ignacy Chrzanowski (1866–1940) – polski historyk literatury"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Ignacego Chrzanowskiego (1866–1940), polskiego historyka literatury, profesora Uniwersytetu Jagiellońskiego.",
+      "en": "The name commemorates Ignacy Chrzanowski (1866–1940), a Polish literary historian and professor at the Jagiellonian University.",
+      "de": "Der Name erinnert an Ignacy Chrzanowski (1866–1940), einen polnischen Literaturhistoriker und Professor an der Jagiellonen-Universität."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ignacy Chrzanowski (1866–1940) – polski historyk literatury"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:jakuba_bojki",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:jakuba_bojki",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jakub Bojko",
+       "birth": 1857,
+       "death": 1943,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji",
+        "en": "Polish peasant-movement activist, journalist and writer, one of the pioneers of the movement in Galicia",
+        "de": "polnischer Aktivist der Bauernbewegung, Publizist und Schriftsteller, einer der Pioniere dieser Bewegung in Galizien"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Jakub Bojko (ur. 7 lipca 1857 w Gręboszowie, zm. 7 kwietnia 1943 tamże) – polski działacz, publicysta i pisarz ludowy, jeden z pionierów ruchu ludowego w Galicji"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jakub Bojko (1857–1943) – polski działacz, publicysta i pisarz ludowy"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jakuba Bojkę (1857–1943), polskiego działacza ludowego, publicystę i pisarza.",
+      "en": "The name commemorates Jakub Bojko (1857–1943), a Polish peasant-movement activist, journalist and writer.",
+      "de": "Der Name erinnert an Jakub Bojko (1857–1943), einen polnischen Aktivisten der Bauernbewegung, Publizisten und Schriftsteller."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jakub Bojko (1857–1943) – polski działacz, publicysta i pisarz ludowy"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
    }
   }
  ]

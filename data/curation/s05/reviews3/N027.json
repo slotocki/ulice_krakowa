@@ -2,52 +2,6 @@
  "batch": "N027",
  "items": [
   {
-   "ref": "streets:marcina_bielskiego",
-   "reason": "W1 mówi o poecie satyrycznym; DE „renaissancezeitlicher Satiriker” gubiło tę informację.",
-   "fixed": {
-    "ref": "streets:marcina_bielskiego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Marcin Bielski",
-       "birth": 1495,
-       "death": 1575,
-       "wiki": "W1",
-       "role": {
-        "pl": "żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz",
-        "en": "soldier, historian, Renaissance satirical poet, writer and translator",
-        "de": "Soldat, Historiker, satirischer Dichter der Renaissance, Schriftsteller und Übersetzer"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "ur. ok. 1495 w Białej, zm. 18 grudnia 1575 tamże) – żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Marcina Bielskiego (ok. 1495–1575), żołnierza, historyka i renesansowego poety satyrycznego.",
-      "en": "The name refers to Marcin Bielski (c. 1495–1575), a soldier, historian and Renaissance satirical poet.",
-      "de": "Der Name bezieht sich auf Marcin Bielski (um 1495–1575), einen Soldaten, Historiker und satirischen Dichter der Renaissance."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "circa_life_dates"
-    ]
-   }
-  },
-  {
    "ref": "streets:magnolii",
    "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
    "fixed": {
@@ -172,6 +126,118 @@
     "events": [],
     "flags": [],
     "note": "Patronkę wskazuje miejski serwis „Patroni krakowskich ulic” (S1); aktu i roku nadania nie ustalono."
+   }
+  },
+  {
+   "ref": "streets:marcina_bielskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:marcina_bielskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Marcin Bielski",
+       "birth": 1495,
+       "death": 1575,
+       "wiki": "W1",
+       "role": {
+        "pl": "żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz",
+        "en": "soldier, historian, Renaissance satirical poet, writer and translator",
+        "de": "Soldat, Historiker, satirischer Dichter der Renaissance, Schriftsteller und Übersetzer"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. ok. 1495 w Białej, zm. 18 grudnia 1575 tamże) – żołnierz, historyk, renesansowy poeta satyryczny, pisarz i tłumacz"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Marcin Bielski, Marcin Wolski herbu Prawdzic (1495–1575) – żołnierz, historyk, renesansowy poeta satyryczny"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Marcina Bielskiego (ok. 1495–1575), żołnierza, historyka i renesansowego poetę satyrycznego.",
+      "en": "The name commemorates Marcin Bielski (c. 1495–1575), a soldier, historian and Renaissance satirical poet.",
+      "de": "Der Name erinnert an Marcin Bielski (um 1495–1575), einen Soldaten, Historiker und satirischen Dichter der Renaissance."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Marcin Bielski, Marcin Wolski herbu Prawdzic (1495–1575) – żołnierz, historyk, renesansowy poeta satyryczny"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:marii_bobrzeckiej",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:marii_bobrzeckiej",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maria Józefa Bobrzecka",
+       "birth": 1898,
+       "death": 1957,
+       "wiki": "W1",
+       "role": {
+        "pl": "farmaceutka, członek konspiracyjnej grupy PPS",
+        "en": "pharmacist, member of a clandestine PPS group",
+        "de": "Apothekerin, Mitglied einer konspirativen PPS-Gruppe"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "ur. 4 lutego 1898 w Tarnowie, zm. 23 lipca 1957 w Krakowie) farmaceutka, członek konspiracyjnej grupy PPS"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maria Józefa Bobrzecka (1898–1957) – farmaceutka, członek konspiracyjnej grupy PPS"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Marię Bobrzecką (1898–1957), farmaceutkę i członkinię konspiracyjnej grupy PPS.",
+      "en": "The name commemorates Maria Bobrzecka (1898–1957), a pharmacist and member of a clandestine PPS group.",
+      "de": "Der Name erinnert an Maria Bobrzecka (1898–1957), eine Apothekerin und Angehörige einer konspirativen PPS-Gruppe."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maria Józefa Bobrzecka (1898–1957) – farmaceutka, członek konspiracyjnej grupy PPS"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
    }
   }
  ]

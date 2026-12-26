@@ -49,91 +49,6 @@
    }
   },
   {
-   "ref": "streets:ludomira_benedyktowicza",
-   "reason": "W1 podaje tylko granicę daty śmierci; w opisie zapisano ją dosłownie zamiast nieścisłego „ok. 1926”.",
-   "fixed": {
-    "ref": "streets:ludomira_benedyktowicza",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Ludomir Benedyktowicz",
-       "birth": 1844,
-       "death": 1926,
-       "wiki": "W1",
-       "role": {
-        "pl": "polski leśnik, malarz, uczestnik powstania styczniowego",
-        "en": "Polish forester and painter, participant in the January Uprising",
-        "de": "polnischer Förster, Maler, Teilnehmer des Januaraufstands"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Ludomir Benedyktowicz właśc. Ludwik Dominik Benedyktowicz (ur. 5 sierpnia 1844 w Świniarach, zm. przed 2 grudnia 1926 we Lwowie) – polski leśnik, malarz, uczestnik powstania styczniowego."
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Ludomira Benedyktowicza (ur. 1844, zm. przed 2 grudnia 1926 r.), polskiego leśnika i malarza, uczestnika powstania styczniowego.",
-      "en": "The name refers to Ludomir Benedyktowicz (born 1844, died before 2 December 1926), a Polish forester and painter who took part in the January Uprising.",
-      "de": "Der Name bezieht sich auf Ludomir Benedyktowicz (geb. 1844, gest. vor dem 2. Dezember 1926), einen polnischen Förster und Maler, der am Januaraufstand teilnahm."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "circa_life_dates"
-    ],
-    "note": "Data śmierci znana tylko jako „przed 2 grudnia 1926”; opis podaje ją dosłownie, karta patrona nie rozpoznaje zwrotu „przed”."
-   }
-  },
-  {
-   "ref": "streets:macieja_debskiego",
-   "reason": "Dowody nie wskazują żadnej innej osoby o tym imieniu i nazwisku, więc flaga homonym_risk była bez podstaw.",
-   "fixed": {
-    "ref": "streets:macieja_debskiego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Maciej Dębski",
-       "birth": null,
-       "death": null,
-       "wiki": null,
-       "role": null,
-       "ev": []
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Macieja Dębskiego.",
-      "en": "The name refers to Maciej Dębski.",
-      "de": "Der Name bezieht sich auf Maciej Dębski."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "no_biography"
-    ],
-    "note": "Brak dowodów w pakiecie; znane tylko imię i nazwisko z nazwy ulicy."
-   }
-  },
-  {
    "ref": "streets:maciejkowa",
    "reason": "Nazwa łacińska była tylko w EN i DE; dodano ją w PL i wskazano źródło W1.",
    "fixed": {
@@ -306,6 +221,208 @@
     "events": [],
     "flags": [],
     "note": ""
+   }
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:ludomira_benedyktowicza",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludomir Benedyktowicz",
+       "birth": 1844,
+       "death": 1926,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski leśnik, malarz, uczestnik powstania styczniowego",
+        "en": "Polish forester and painter, participant in the January Uprising",
+        "de": "polnischer Förster, Maler, Teilnehmer des Januaraufstands"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludomir Benedyktowicz właśc. Ludwik Dominik Benedyktowicz (ur. 5 sierpnia 1844 w Świniarach, zm. przed 2 grudnia 1926 we Lwowie) – polski leśnik, malarz, uczestnik powstania styczniowego."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ludomir Ludwik Dominik Benedyktowicz (1844–1926) – polski leśnik, malarz"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Ludomira Benedyktowicza (ur. 1844, zm. przed 2 grudnia 1926 r.), polskiego leśnika i malarza, uczestnika powstania styczniowego.",
+      "en": "The name commemorates Ludomir Benedyktowicz (born 1844, died before 2 December 1926), a Polish forester and painter who took part in the January Uprising.",
+      "de": "Der Name erinnert an Ludomir Benedyktowicz (geb. 1844, gest. vor dem 2. Dezember 1926), einen polnischen Förster und Maler, der am Januaraufstand teilnahm."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ludomir Ludwik Dominik Benedyktowicz (1844–1926) – polski leśnik, malarz"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Data śmierci znana tylko jako „przed 2 grudnia 1926”; opis podaje ją dosłownie, karta patrona nie rozpoznaje zwrotu „przed”. Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:ludwika_bierkowskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:ludwika_bierkowskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Ludwik Bierkowski",
+       "birth": 1801,
+       "death": 1860,
+       "wiki": "W1",
+       "role": {
+        "pl": "polski lekarz, chirurg, profesor Uniwersytetu Jagiellońskiego",
+        "en": "Polish physician and surgeon, professor at the Jagiellonian University",
+        "de": "polnischer Arzt und Chirurg, Professor der Jagiellonen-Universität"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Ludwik Józef Bierkowski (ur. 16 sierpnia 1801 w Poznaniu, zm. 27 czerwca 1860 w Krakowie)"
+        },
+        {
+         "id": "W1",
+         "quote": "polski lekarz, chirurg, profesor Uniwersytetu Jagiellońskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ludwik Józef Bierkowski (1801–1860) – polski lekarz, chirurg, profesor Uniwersytetu Jagiellońskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Ludwika Bierkowskiego (1801–1860), polskiego lekarza i chirurga, profesora Uniwersytetu Jagiellońskiego.",
+      "en": "The name commemorates Ludwik Bierkowski (1801–1860), a Polish physician and surgeon, professor at the Jagiellonian University.",
+      "de": "Der Name erinnert an Ludwik Bierkowski (1801–1860), einen polnischen Arzt und Chirurgen, Professor an der Jagiellonen-Universität."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Ludwik Józef Bierkowski (1801–1860) – polski lekarz, chirurg, profesor Uniwersytetu Jagiellońskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:macieja_debskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:macieja_debskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Maciej Dębski",
+       "birth": 1740,
+       "death": 1801,
+       "wiki": null,
+       "role": {
+        "pl": "geodeta i kartograf",
+        "en": "surveyor and cartographer",
+        "de": "Geodät und Kartograf"
+       },
+       "ev": [
+        {
+         "id": "S1",
+         "quote": "Maciej Dębski (ok. 1740 – ok. 1801) – geodeta, kartograf, grafik"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maciej Dębski (ok. 1740 – ok. 1801) – geodeta, kartograf, grafik"
+      },
+      {
+       "id": "S2",
+       "quote": "Swoją ulicę w Krakowie Maciej Dębski otrzymał w 1988 r."
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Macieja Dębskiego (ok. 1740 – ok. 1801), geodetę i kartografa, jednego z wykonawców planu Krakowa ukończonego w 1785 r. i zwanego Planem Kołłątajowskim. Ulica otrzymała ją w 1988 r.",
+      "en": "The name commemorates Maciej Dębski (c. 1740 – c. 1801), a surveyor and cartographer, one of the makers of the plan of Kraków completed in 1785 and known as the Kołłątaj Plan. The street received it in 1988.",
+      "de": "Der Name erinnert an Maciej Dębski (um 1740 – um 1801), einen Geodäten und Kartografen, einen der Bearbeiter des 1785 vollendeten Stadtplans von Krakau, der als Kołłątaj-Plan bekannt ist. Die Straße erhielt ihn 1988."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Maciej Dębski (ok. 1740 – ok. 1801) – geodeta, kartograf, grafik"
+      },
+      {
+       "id": "S2",
+       "quote": "Swoją ulicę w Krakowie Maciej Dębski otrzymał w 1988 r."
+      },
+      {
+       "id": "S3",
+       "quote": "Dębski przygotował plan miasta Krakowa"
+      },
+      {
+       "id": "S4",
+       "quote": "Plan ukończono w 1785 r. Plan, zwany „Planem Kołłątajowskim” został uznany za wybitne dzieło"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [
+     {
+      "type": "name_assigned",
+      "label": "Macieja Dębskiego",
+      "precision": "year",
+      "start": 1988,
+      "end": null,
+      "original_label": "w 1988 r.",
+      "ev": {
+       "id": "S2",
+       "quote": "Swoją ulicę w Krakowie Maciej Dębski otrzymał w 1988 r."
+      }
+     }
+    ],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Osobę i rok nadania nazwy podaje miejski wykaz patronów."
    }
   }
  ]

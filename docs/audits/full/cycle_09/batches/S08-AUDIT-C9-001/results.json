@@ -1,0 +1,722 @@
+{
+ "batch": "S08-AUDIT-C9-001",
+ "objects": [
+  {
+   "ref": "streets:adama_bochenka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta miejska „ulica Adama Bochenka” i W podają tego samego lekarza i anatoma (1875–1913); skrócenie roli w opisie jest wierne, „lekarza i anatoma” poprawne, EN/DE zgodne."
+  },
+  {
+   "ref": "streets:adama_prochnika",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta (1892-1942, działacz socjalistyczny, historyk) zgadza się z W o Adamie Feliksie Próchniku; biernik „historyka i działacza” poprawny, brak daty nadania pokazany uczciwie."
+  },
+  {
+   "ref": "streets:adolfa_aleksandrowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje rok 1811 i dzień śmierci 28 kwietnia 1875, identycznie jak W; „aptekarz” pochodzi z W, a karta mówi tylko o chemiku, co nie jest sprzeczne."
+  },
+  {
+   "ref": "streets:adriana_baranieckiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Baraniecki 1828–1891, lekarz i społecznik, jest ten sam w karcie i w W; „działacz społeczny” dobrze oddaje oba zapisy, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:aleksandra_brcknera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Osoba zgodna: karta i W podają slawistę Brücknera (1856–1939); zdanie po „upamiętnia” ma jednak dopełniacz „slawisty” zamiast biernika.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Aleksandra Brücknera (1856–1939), polskiego slawisty i historyka literatury.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „polskiego slawisty” → „polskiego slawistę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Aleksander Brückner (1856–1939) – polski slawista, historyk literatury i kultury polskiej” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Aleksandra Brücknera (1856–1939), polskiego slawistę i historyka literatury. | EN (bez zmian): The name commemorates Aleksander Brückner (1856–1939), a Polish Slavicist and literary historian. | DE (bez zmian): Der Name erinnert an Aleksander Brückner (1856–1939), einen polnischen Slawisten und Literaturhistoriker."
+    }
+   ]
+  },
+  {
+   "ref": "streets:alfreda_dauna",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W mają identyczny opis Dauna (1854–1922, rzeźbiarz i pedagog); „rzeźbiarza i pedagoga” poprawne, EN „educator” i DE „Pädagogen” zgodne."
+  },
+  {
+   "ref": "streets:andrzeja_badurskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W wskazują profesora medycyny Badurskiego; karta patrona pokazuje teraz „1740 – 1789”, więc fałszywe „ok.” z poprzedniego audytu zniknęło."
+  },
+  {
+   "ref": "streets:andrzeja_struga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta wymienia też właściwe nazwisko Tadeusz Gałecki i lata 1871–1937, jak W; błędny jest tylko przypadek słowa „publicysty” po „upamiętnia”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Andrzeja Struga (1871–1937), pisarza i publicysty, działacza ruchu socjalistycznego i niepodległościowego.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „pisarza i publicysty” → „pisarza i publicystę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Andrzej Strug, właściwie Tadeusz Gałecki (1871–1937) – pisarz, publicysta, scenarzysta” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Andrzeja Struga (1871–1937), pisarza i publicystę, działacza ruchu socjalistycznego i niepodległościowego. | EN (bez zmian): The name commemorates Andrzej Strug (1871–1937), a writer and journalist, and an activist of the socialist and independence movements. | DE (bez zmian): Der Name erinnert an Andrzej Strug (1871–1937), einen Schriftsteller und Publizisten sowie Aktivisten der sozialistischen und der Unabhängigkeitsbewegung."
+    }
+   ]
+  },
+  {
+   "ref": "streets:boleslawa_chrobrego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta wskazuje Bolesława I Chrobrego (967–1025); „ok. 967” ma podstawę w W („ani dokładna data urodzenia… nie są znane”), koronacja w 1025 r. też z W."
+  },
+  {
+   "ref": "streets:boleslawa_krzywoustego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta wymienia Bolesława III (1086–1138) z tytułem z lat 1102–1107, a tytuł „księcia Polski z dynastii Piastów” wynika z W; daty bez „ok.” słuszne."
+  },
+  {
+   "ref": "streets:boleslawa_wstydliwego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lata 1226–1279 i tytuł księcia krakowskiego i sandomierskiego zgodne w karcie i W; dawne „ok. 1226” usunięto z karty patrona."
+  },
+  {
+   "ref": "streets:boleslawa_smialego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta łączy przydomki „Szczodry (Śmiały)” i podaje zgon „1081 lub 1082”; opis zachowuje „1081/1082” i „ok. 1042” z W, więc niepewność jest pokazana w całości."
+  },
+  {
+   "ref": "streets:christo_botewa",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje „1847?/1848–1876”, W tę samą datę w dwóch kalendarzach, więc 1848 jest właściwe; W2 potwierdza ulicę w Podgórzu, błąd dotyczy formy „poety”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Christo Botewa (1848–1876), bułgarskiego poety i działacza odrodzenia narodowego.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „bułgarskiego poety” → „bułgarskiego poetę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Christo Botew, bułg. Христо Ботев, właśc. Christofor Botjow Petkow (1847?/1848–1876) – bułgarski poeta” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Christo Botewa (1848–1876), bułgarskiego poetę i działacza odrodzenia narodowego. | EN (bez zmian): The name commemorates Hristo Botev (1848–1876), a Bulgarian poet and activist of the national revival. | DE (bez zmian): Der Name erinnert an Christo Botew (1848–1876), einen bulgarischen Dichter und Aktivisten der nationalen Wiedergeburt."
+    }
+   ]
+  },
+  {
+   "ref": "streets:czeslawa_boratynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W zgodnie podają architekta Boratyńskiego (1901–1953); rok zgonu 1975 ze starego opisu nie trafił do panelu."
+  },
+  {
+   "ref": "streets:doktora_jozefa_babinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta ma tytuł „ulica Józefa Babińskiego” bez „Doktora”, ale lata 1857–1932 i zapis Joseph Babinski wskazują tego samego neurologa z W; różnica to tylko forma nazwy ulicy."
+  },
+  {
+   "ref": "streets:edwarda_wittiga",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Rzeźbiarz Wittig 1879–1941 zgodny w karcie i W; panel nie pokazuje już „ok. 1941”, więc poprzednie ustalenie usunięto."
+  },
+  {
+   "ref": "streets:franciszka_bohomolca",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta (Bohomolec SJ, 1720–1784) i W zgodne, rola współtwórcy oświecenia pochodzi z W; w opisie po „upamiętnia” stoją dopełniacze „jezuity” i „publicysty”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Franciszka Bohomolca (1720–1784), polskiego jezuity, komediopisarza i publicysty, jednego ze współtwórców polskiego oświecenia.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „polskiego jezuity, komediopisarza i publicysty” → „polskiego jezuitę, komediopisarza i publicystę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Franciszek Bohomolec SJ, herbu Bogoria (1720–1784) – polski jezuita, nauczyciel, redaktor, komediopisarz, poeta, publicysta, tłumacz” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Franciszka Bohomolca (1720–1784), polskiego jezuitę, komediopisarza i publicystę, jednego ze współtwórców polskiego oświecenia. | EN (bez zmian): The name commemorates Franciszek Bohomolec (1720–1784), a Polish Jesuit, comedy writer and journalist, one of the co-founders of the Polish Enlightenment. | DE (bez zmian): Der Name erinnert an Franciszek Bohomolec (1720–1784), einen polnischen Jesuiten, Komödiendichter und Publizisten, einen der Mitbegründer der polnischen Aufklärung."
+    }
+   ]
+  },
+  {
+   "ref": "streets:generala_jozefa_bema",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta „ulica Józefa Bema” pomija stopień, lecz dotyczy tego samego generała (1794–1850); dawne „ok. 1794” usunięto, a dowództwo artylerii w powstaniu listopadowym jest w W.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Józefa Bema (1794–1850), polskiego generała, dowódcy artylerii w czasie powstania listopadowego.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „dowódcy artylerii” → „dowódcę artylerii”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Józef Zachariasz Bem herbu Bem (1794–1850) – polski generał, strateg, pisarz, inżynier wojskowy, artylerzysta” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Józefa Bema (1794–1850), polskiego generała, dowódcę artylerii w czasie powstania listopadowego. | EN (bez zmian): The name commemorates Józef Bem (1794–1850), a Polish general and commander of artillery during the November Uprising. | DE (bez zmian): Der Name erinnert an Józef Bem (1794–1850), einen polnischen General und Artilleriekommandeur im Novemberaufstand."
+    }
+   ]
+  },
+  {
+   "ref": "streets:grazyny_bacewiczowny",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Tytuł karty ma formę „Bacewiczówny”, a treść Grażynę Bacewicz (1909–1969), jak W; biernik „Grażynę Bacewicz… kompozytorkę i skrzypaczkę” poprawny."
+  },
+  {
+   "ref": "streets:gustawa_danilowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W zgadzają się co do pseudonimu Władysław Orwid i lat 1871–1927; działalność socjalistyczna wynika z W, a usterką jest forma „publicysty”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Gustawa Daniłowskiego (1871–1927), polskiego pisarza, publicysty i działacza socjalistycznego.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „pisarza, publicysty” → „pisarza, publicystę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Gustaw Daniłowski, właściwie August Daniłowski ps. lit. Władysław Orwid (1871–1927) – polski pisarz, publicysta” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Gustawa Daniłowskiego (1871–1927), polskiego pisarza, publicystę i działacza socjalistycznego. | EN (bez zmian): The name commemorates Gustaw Daniłowski (1871–1927), a Polish writer, journalist and socialist activist. | DE (bez zmian): Der Name erinnert an Gustaw Daniłowski (1871–1927), einen polnischen Schriftsteller, Publizisten und sozialistischen Aktivisten."
+    }
+   ]
+  },
+  {
+   "ref": "streets:heleny_chanieckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Aktorka Chaniecka 1910–1971 zgodna w karcie i W; usunięto fałszywe „ok. 1910”, a biernik „Helenę Chaniecką… aktorkę” jest poprawny."
+  },
+  {
+   "ref": "streets:henryka_czeczotta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W zgodnie podają inżyniera i profesora Akademii Górniczej (1875–1928); oba fałszywe „ok.” usunięto, nazwa uczelni dobrze oddana w EN i DE."
+  },
+  {
+   "ref": "streets:ignacego_chrzanowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta potwierdza historyka literatury (1866–1940), a profesurę UJ dodaje W; przydawka „profesora Uniwersytetu Jagiellońskiego” poprawna w PL, EN i DE."
+  },
+  {
+   "ref": "streets:jakuba_bojki",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Działacz ludowy Bojko (1857–1943) zgodny w karcie i W, lecz nazwisko i „publicysty” zostawiono w dopełniaczu; mianownik „Bojko” wymaga biernika „Bojkę”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Jakuba Bojki (1857–1943), polskiego działacza ludowego, publicysty i pisarza.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „Jakuba Bojki” → „Jakuba Bojkę”, „publicysty i pisarza” → „publicystę i pisarza”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Jakub Bojko (1857–1943) – polski działacz, publicysta i pisarz ludowy” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Jakuba Bojkę (1857–1943), polskiego działacza ludowego, publicystę i pisarza. | EN (bez zmian): The name commemorates Jakub Bojko (1857–1943), a Polish peasant-movement activist, journalist and writer. | DE (bez zmian): Der Name erinnert an Jakub Bojko (1857–1943), einen polnischen Aktivisten der Bauernbewegung, Publizisten und Schriftsteller."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_brozka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje Brożka (Joannes Broscius, 1585–1652) jako matematyka i astronoma, a funkcję rektora Akademii Krakowskiej potwierdza W; formy biernika poprawne."
+  },
+  {
+   "ref": "streets:jana_brzechwy",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta (Lesman, 1898–1966, adwokat) i W dotyczą tej samej osoby, „ok. 1966” usunięto; niepoprawne pozostaje „upamiętnia Jana Brzechwy… poety”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Jana Brzechwy (1898–1966), polskiego poety i adwokata, autora bajek i wierszy dla dzieci.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „Jana Brzechwy” → „Jana Brzechwę”, „polskiego poety” → „polskiego poetę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Jan Brzechwa, właśc. Jan Wiktor Lesman, pseudonim „Szer-Szeń”, „Inspicjent Brzeszczot” (1898–1966) – polski adwokat” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Jana Brzechwę (1898–1966), polskiego poetę i adwokata, autora bajek i wierszy dla dzieci. | EN (bez zmian): The name commemorates Jan Brzechwa (1898–1966), a Polish poet and lawyer, author of fables and children's poems. | DE (bez zmian): Der Name erinnert an Jan Brzechwa (1898–1966), einen polnischen Dichter und Rechtsanwalt, Verfasser von Fabeln und Kindergedichten."
+    }
+   ]
+  },
+  {
+   "ref": "streets:jana_bulhaka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta nazywa Bułhaka (1876–1950) nestorem polskiej fotografii, jak W; niepewny jest tylko dzień urodzenia (dwa kalendarze), więc sam rok jest pewny."
+  },
+  {
+   "ref": "streets:jana_stanislawa_bystronia",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta z dwoma imionami Jan Stanisław i latami 1892–1964 odpowiada etnografowi z W; „etnografa i socjologa” oraz DE „Ethnografen und Soziologen” poprawne."
+  },
+  {
+   "ref": "streets:janusza_meissnera",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje Meissnera (1901–1978) jako kapitana i pilota WP, a pisarza i dziennikarza dodaje W; o tym samym patronie mówi też artykuł o ulicy W2."
+  },
+  {
+   "ref": "streets:jaroslawa_dolinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W mają identyczny opis inżyniera Dolińskiego (1881–1971); panel nie dopisuje gazownictwa ze starego, niepotwierdzonego opisu."
+  },
+  {
+   "ref": "streets:jozefa_bellerta",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Lekarz Bellert 1887–1970 zgodny w karcie i W, służba w I Brygadzie Legionów pochodzi z W; fałszywe „ok. 1887” usunięto."
+  },
+  {
+   "ref": "streets:jozefa_chelmonskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta (Józef Marian Chełmoński, 1849–1914, malarz) zgodna z W; „reprezentanta realizmu” to skrót zdania z W, tłumaczenia wierne."
+  },
+  {
+   "ref": "streets:karola_bogdanowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "unresolved",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta wskazuje ks. Bogdanowicza (1865–1927), a opracowanie z 2012 r. go nie wymienia; opis podaje oba fakty i nie wskazuje bez podstawy geologa Bohdanowicza (W1), więc osoba słusznie pozostaje nierozstrzygnięta."
+  },
+  {
+   "ref": "streets:karola_darwina",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta („własc. Charles Robert Darwin”, 1809–1882) i W wskazują twórcę teorii ewolucji; po „upamiętnia” powinno jednak być „twórcę”, nie „twórcy”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Karola Darwina (1809–1882), brytyjskiego przyrodnika i geologa, twórcy teorii ewolucji.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „twórcy teorii ewolucji” → „twórcę teorii ewolucji”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Karol Darwin, własc. Charles Robert Darwin (1809–1882) – brytyjski przyrodnik i geolog, twórca teorii ewolucji” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Karola Darwina (1809–1882), brytyjskiego przyrodnika i geologa, twórcę teorii ewolucji. | EN (bez zmian): The name commemorates Charles Darwin (1809–1882), a British naturalist and geologist, author of the theory of evolution. | DE (bez zmian): Der Name erinnert an Charles Darwin (1809–1882), einen britischen Naturforscher und Geologen, den Begründer der Evolutionstheorie."
+    }
+   ]
+  },
+  {
+   "ref": "streets:konstantego_brandla",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarz i grafik Brandel (1880–1970) opisany tak samo w karcie i W; ruchome „e” (Brandel – Brandla) i biernik poprawne."
+  },
+  {
+   "ref": "streets:konstantego_ciolkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W dotyczą pioniera kosmonautyki (1857–1935); karta dodaje „polskiego pochodzenia”, czego W nie podaje, a opis poprzestaje na zgodnym „rosyjskiego uczonego”."
+  },
+  {
+   "ref": "streets:krzysztofa_kamila_baczynskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje pseudonimy Jan Bugaj i Piotr Smugosz oraz lata 1921–1944, jak W; opis ma błędny przypadek „poety” po „upamiętnia”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Krzysztofa Kamila Baczyńskiego (1921–1944), polskiego poety czasu wojny.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „polskiego poety” → „polskiego poetę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Krzysztof Kamil Baczyński pseud. Jan Bugaj, Piotr Smugosz, Krzysztof (1921–1944) – poeta” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Krzysztofa Kamila Baczyńskiego (1921–1944), polskiego poetę czasu wojny. | EN (bez zmian): The name commemorates Krzysztof Kamil Baczyński (1921–1944), a Polish wartime poet. | DE (bez zmian): Der Name erinnert an Krzysztof Kamil Baczyński (1921–1944), einen polnischen Lyriker der Kriegszeit."
+    }
+   ]
+  },
+  {
+   "ref": "streets:leona_chwistka",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W nazywają Chwistka (1884–1944) polihistorem, malarstwo dodaje W; „ok. 1884” usunięto, a szereg „filozofa, matematyka i malarza” jest poprawny."
+  },
+  {
+   "ref": "streets:leona_wachholza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta wskazuje kierownika Katedry Medycyny Sądowej UJ Wachholza (1867–1942), W tego samego lekarza sądowego; „ok. 1867” usunięto."
+  },
+  {
+   "ref": "streets:ludomira_benedyktowicza",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje zgon w 1926 r., a W „przed 2 grudnia 1926”; opis zachowuje to zastrzeżenie, karta patrona ma teraz „ok. 1926”, więc poprzednią sprzeczność usunięto."
+  },
+  {
+   "ref": "streets:ludwika_bierkowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Chirurg i profesor UJ Bierkowski (1801–1860) jest ten sam w karcie i W; fałszywe „ok. 1860” (poprzednie P1) zniknęło z panelu."
+  },
+  {
+   "ref": "streets:macieja_debskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "pass",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Jedyny dowód to karta miejska: potwierdza daty „ok. 1740 – ok. 1801”, plan z 1785 r. i nadanie ulicy w 1988 r.; nagłówek, oś czasu i opis są zgodne, a „jednego z wykonawców” uwzględnia Szarkiewicza."
+  },
+  {
+   "ref": "streets:marcina_bielskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta ma rok 1495 bez zastrzeżenia, W „ok. 1495”, a panel słusznie zostawia „ok.”; w opisie błędne „renesansowego poety satyrycznego” po „upamiętnia”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Marcina Bielskiego (ok. 1495–1575), żołnierza, historyka i renesansowego poety satyrycznego.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „renesansowego poety satyrycznego” → „renesansowego poetę satyrycznego”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Marcin Bielski, Marcin Wolski herbu Prawdzic (1495–1575) – żołnierz, historyk, renesansowy poeta satyryczny” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Marcina Bielskiego (ok. 1495–1575), żołnierza, historyka i renesansowego poetę satyrycznego. | EN (bez zmian): The name commemorates Marcin Bielski (c. 1495–1575), a soldier, historian and Renaissance satirical poet. | DE (bez zmian): Der Name erinnert an Marcin Bielski (um 1495–1575), einen Soldaten, Historiker und satirischen Dichter der Renaissance."
+    }
+   ]
+  },
+  {
+   "ref": "streets:marii_bobrzeckiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W zgodnie podają farmaceutkę z konspiracyjnej grupy PPS (1898–1957); „ok. 1957” usunięto, a „Marię Bobrzecką… członkinię” to poprawny biernik."
+  },
+  {
+   "ref": "streets:mieczyslawy_cwiklinskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta (właśc. Trapszo, 1879–1972) zgodna z W; „ok. 1972” usunięto, a rok 1978 z W2 dotyczy torowiska i słusznie nie jest podany jako data nazwy."
+  },
+  {
+   "ref": "streets:olgi_boznanskiej",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Malarka Boznańska (1865–1940) zgodna w karcie i W, modernizm pochodzi z W; „Olgę Boznańską… malarkę, przedstawicielkę” oraz DE „der Moderne” poprawne."
+  },
+  {
+   "ref": "streets:piotra_bardowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W wskazują sędziego pokoju i rewolucjonistę (1846–1886); hasło M1 i odsyłacz X1 o Piotrze Twardowskim słusznie pominięto w opisie i źródłach."
+  },
+  {
+   "ref": "streets:romana_dmowskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W dotyczą polityka Dmowskiego (1864–1939), a zwrot „uznawanego za jednego z głównych ojców” ma oparcie w W; błędna jest forma „publicysty”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Romana Dmowskiego (1864–1939), polskiego polityka i publicysty, uznawanego za jednego z głównych ojców polskiej niepodległości.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „polityka i publicysty” → „polityka i publicystę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Roman Stanisław Dmowski (1864–1939) – polski polityk, publicysta polityczny, minister spraw zagranicznych” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Romana Dmowskiego (1864–1939), polskiego polityka i publicystę, uznawanego za jednego z głównych ojców polskiej niepodległości. | EN (bez zmian): The name commemorates Roman Dmowski (1864–1939), a Polish politician and political writer, regarded as one of the main fathers of Polish independence. | DE (bez zmian): Der Name erinnert an Roman Dmowski (1864–1939), einen polnischen Politiker und Publizisten, der als einer der wichtigsten Väter der polnischen Unabhängigkeit gilt."
+    }
+   ]
+  },
+  {
+   "ref": "streets:ryszarda_berwinskiego",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "fail",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta podaje poetę romantyzmu Berwińskiego (1819–1879), tłumaczenia i Wiosnę Ludów dodaje W; opis ma „poety” zamiast „poetę”.",
+   "findings": [
+    {
+     "severity": "P2",
+     "aspect": "etymology",
+     "problem": "Zły przypadek po „upamiętnia”: „Nazwa upamiętnia Ryszarda Berwińskiego (1819–1879), polskiego poety okresu romantyzmu, tłumacza i uczestnika Wiosny Ludów.”. Rzeczownik męski na -a lub nazwisko na -a/-o ma biernik na -ę; „polskiego poety” → „polskiego poetę”. Dopełniacz został po zamianie „odnosi się do” na „upamiętnia”.",
+     "evidence": "S1: „Ryszard Wincenty Berwiński (1819–1879) – polski poeta tworzący w okresie romantyzmu” (osoba bez zastrzeżeń, błąd dotyczy tylko polskiej odmiany)",
+     "fix": "PL: Nazwa upamiętnia Ryszarda Berwińskiego (1819–1879), polskiego poetę okresu romantyzmu, tłumacza i uczestnika Wiosny Ludów. | EN (bez zmian): The name commemorates Ryszard Berwiński (1819–1879), a Polish poet of the Romantic era, translator and participant in the Spring of Nations. | DE (bez zmian): Der Name erinnert an Ryszard Berwiński (1819–1879), einen polnischen Dichter der Romantik, Übersetzer und Teilnehmer des Völkerfrühlings."
+    }
+   ]
+  },
+  {
+   "ref": "streets:stefana_banacha",
+   "aspects": {
+    "identity": "pass",
+    "patronage": "pass",
+    "etymology": "pass",
+    "events": "not_applicable",
+    "sources": "pass",
+    "translations": "pass"
+   },
+   "note": "Karta i W zgodnie wskazują matematyka szkoły lwowskiej (1892–1945), analiza funkcjonalna pochodzi z W; „ok. 1892” usunięto."
+  }
+ ]
+}

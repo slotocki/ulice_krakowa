@@ -2,51 +2,6 @@
  "batch": "N006",
  "items": [
   {
-   "ref": "streets:christo_botewa",
-   "reason": "W tekście EN zastosowano przyjętą po angielsku transliterację nazwiska z bułgarskiego (Христо Ботев).",
-   "fixed": {
-    "ref": "streets:christo_botewa",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Christo Botew",
-       "birth": 1848,
-       "death": 1876,
-       "wiki": "W1",
-       "role": {
-        "pl": "bułgarski poeta i działacz odrodzenia narodowego",
-        "en": "Bulgarian poet and activist of the national revival",
-        "de": "bulgarischer Dichter und Aktivist der nationalen Wiedergeburt"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "(ur. 25 grudnia 1847?/6 stycznia 1848 w Kałoferze, zm. 20 maja?/1 czerwca 1876 w górach Starej Płaniny) – bułgarski poeta, przez wielu uznawany za wieszcza narodowego, jeden z czołowych działaczy odrodzenia narodowego Bułgarów"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Christo Botewa (1848–1876), bułgarskiego poety i działacza odrodzenia narodowego.",
-      "en": "The name refers to Hristo Botev (1848–1876), a Bulgarian poet and activist of the national revival.",
-      "de": "Der Name bezieht sich auf Christo Botew (1848–1876), einen bulgarischen Dichter und Aktivisten der nationalen Wiedergeburt."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [],
-    "note": "Data urodzenia w W podana w dwóch kalendarzach (1847/1848); przyjęto 1848."
-   }
-  },
-  {
    "ref": "streets:chocholowska",
    "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
    "fixed": {
@@ -178,6 +133,61 @@
     "literal": null,
     "events": [],
     "flags": []
+   }
+  },
+  {
+   "ref": "streets:christo_botewa",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:christo_botewa",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Christo Botew",
+       "birth": 1848,
+       "death": 1876,
+       "wiki": "W1",
+       "role": {
+        "pl": "bułgarski poeta i działacz odrodzenia narodowego",
+        "en": "Bulgarian poet and activist of the national revival",
+        "de": "bulgarischer Dichter und Aktivist der nationalen Wiedergeburt"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 25 grudnia 1847?/6 stycznia 1848 w Kałoferze, zm. 20 maja?/1 czerwca 1876 w górach Starej Płaniny) – bułgarski poeta, przez wielu uznawany za wieszcza narodowego, jeden z czołowych działaczy odrodzenia narodowego Bułgarów"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Christo Botew, bułg. Христо Ботев, właśc. Christofor Botjow Petkow (1847?/1848–1876) – bułgarski poeta"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Christo Botewa (1848–1876), bułgarskiego poetę i działacza odrodzenia narodowego.",
+      "en": "The name commemorates Hristo Botev (1848–1876), a Bulgarian poet and activist of the national revival.",
+      "de": "Der Name erinnert an Christo Botew (1848–1876), einen bulgarischen Dichter und Aktivisten der nationalen Wiedergeburt."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Christo Botew, bułg. Христо Ботев, właśc. Christofor Botjow Petkow (1847?/1848–1876) – bułgarski poeta"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Data urodzenia w W podana w dwóch kalendarzach (1847/1848); przyjęto 1848. Patrona wskazuje miejski wykaz patronów."
    }
   }
  ]

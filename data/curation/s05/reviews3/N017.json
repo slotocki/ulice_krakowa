@@ -143,51 +143,6 @@
    }
   },
   {
-   "ref": "streets:janusza_meissnera",
-   "reason": "W1 i W2 wymieniają służbę lotniczą; uzupełniono opis, rolę i cytat.",
-   "fixed": {
-    "ref": "streets:janusza_meissnera",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Janusz Meissner",
-       "birth": 1901,
-       "death": 1978,
-       "wiki": "W1",
-       "role": {
-        "pl": "pisarz i dziennikarz, kapitan pilot Wojska Polskiego",
-        "en": "writer and journalist, captain and pilot in the Polish Army",
-        "de": "Schriftsteller und Journalist, Hauptmann und Pilot der Polnischen Armee"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "(ur. 21 stycznia 1901 w Warszawie, zm. 28 lutego 1978 w Krakowie) – polski pisarz, dziennikarz, działacz niepodległościowy, kapitan pilot Wojska Polskiego"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Janusza Meissnera (1901–1978), polskiego pisarza i dziennikarza, kapitana pilota Wojska Polskiego.",
-      "en": "The name refers to Janusz Meissner (1901–1978), a Polish writer and journalist, and a captain and pilot in the Polish Army.",
-      "de": "Der Name bezieht sich auf Janusz Meissner (1901–1978), einen polnischen Schriftsteller und Journalisten, Hauptmann und Piloten der Polnischen Armee."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [],
-    "note": "Nadanie nazwy nieudokumentowane w dowodach; wzmianka W o ulicy nie dowodzi nadania."
-   }
-  },
-  {
    "ref": "streets:jaroslawska",
    "reason": "EN tworzyło nazwę od miasta zamiast od jego nazwy; poprawiono.",
    "fixed": {
@@ -345,6 +300,116 @@
      "circa_life_dates"
     ],
     "note": "Rok śmierci: M1 podaje 1176, W1 „ok. 1176”; zachowano zastrzeżenie. Pisownia w monografii: Jaksy Gryfity."
+   }
+  },
+  {
+   "ref": "streets:janusza_meissnera",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:janusza_meissnera",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Janusz Meissner",
+       "birth": 1901,
+       "death": 1978,
+       "wiki": "W1",
+       "role": {
+        "pl": "pisarz i dziennikarz, kapitan pilot Wojska Polskiego",
+        "en": "writer and journalist, captain and pilot in the Polish Army",
+        "de": "Schriftsteller und Journalist, Hauptmann und Pilot der Polnischen Armee"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 21 stycznia 1901 w Warszawie, zm. 28 lutego 1978 w Krakowie) – polski pisarz, dziennikarz, działacz niepodległościowy, kapitan pilot Wojska Polskiego"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Janusz Meissner (1901–1978), kapitan, pilot Wojska Polskiego"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Janusza Meissnera (1901–1978), polskiego pisarza i dziennikarza, kapitana pilota Wojska Polskiego.",
+      "en": "The name commemorates Janusz Meissner (1901–1978), a Polish writer and journalist, and a captain and pilot in the Polish Army.",
+      "de": "Der Name erinnert an Janusz Meissner (1901–1978), einen polnischen Schriftsteller und Journalisten, Hauptmann und Piloten der Polnischen Armee."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Janusz Meissner (1901–1978), kapitan, pilot Wojska Polskiego"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:jaroslawa_dolinskiego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:jaroslawa_dolinskiego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Jarosław Doliński",
+       "birth": 1881,
+       "death": 1971,
+       "wiki": "W1",
+       "role": {
+        "pl": "inżynier, doktor nauk technicznych",
+        "en": "engineer, doctor of technical sciences",
+        "de": "Ingenieur, Doktor der technischen Wissenschaften"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "(ur. 1881, zm. 25 listopada 1971) – inżynier, doktor nauk technicznych."
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jarosław Doliński (1881–1971) – inżynier, doktor nauk technicznych"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Jarosława Dolińskiego (1881–1971), inżyniera, doktora nauk technicznych.",
+      "en": "The name commemorates Jarosław Doliński (1881–1971), an engineer and doctor of technical sciences.",
+      "de": "Der Name erinnert an Jarosław Doliński (1881–1971), einen Ingenieur und Doktor der technischen Wissenschaften."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Jarosław Doliński (1881–1971) – inżynier, doktor nauk technicznych"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
    }
   }
  ]

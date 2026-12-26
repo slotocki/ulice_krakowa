@@ -2,53 +2,6 @@
  "batch": "N005",
  "items": [
   {
-   "ref": "streets:boleslawa_smialego",
-   "reason": "Dowody nie mówią o dynastii Piastów; usunięto to i podano lata panowania jako króla z W1.",
-   "fixed": {
-    "ref": "streets:boleslawa_smialego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Bolesław II Szczodry",
-       "birth": 1042,
-       "death": null,
-       "wiki": "W1",
-       "role": {
-        "pl": "książę, a w latach 1076–1079 król Polski",
-        "en": "Duke, and in 1076–1079 King of Poland",
-        "de": "Herzog, 1076–1079 König von Polen"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Bolesław II zwany Szczodrym, bądź Śmiałym (ur. ok. 1042, zm. 2 a. 3 kwietnia 1081 a. 1082) – książę w 1058–1076, następnie król Polski w 1076–1079"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Bolesława II Szczodrego, zwanego także Śmiałym (ok. 1042–1081/1082), księcia, a w latach 1076–1079 króla Polski.",
-      "en": "The name refers to Bolesław II the Generous, also called the Bold (c. 1042–1081/1082), duke and, in 1076–1079, King of Poland.",
-      "de": "Der Name bezieht sich auf Bolesław II. den Freigebigen, auch der Kühne genannt (um 1042–1081/1082), Herzog und 1076–1079 König von Polen."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "circa_life_dates"
-    ],
-    "note": "Zgon w W podany w dwóch wersjach (1081 lub 1082), dlatego death null."
-   }
-  },
-  {
    "ref": "streets:branicka",
    "reason": "Informacje o Branicach pochodzą z W1, a etykieta go nie cytowała; dodano cytat.",
    "fixed": {
@@ -173,53 +126,6 @@
    }
   },
   {
-   "ref": "streets:boleslawa_chrobrego",
-   "reason": "Poprawka P2 z cyklu 3 audytu.",
-   "fixed": {
-    "ref": "streets:boleslawa_chrobrego",
-    "category": "person",
-    "patronage": {
-     "kind": "person",
-     "basis": "name_only",
-     "people": [
-      {
-       "name": "Bolesław I Chrobry",
-       "birth": 967,
-       "death": 1025,
-       "wiki": "W1",
-       "role": {
-        "pl": "pierwszy koronowany król Polski z dynastii Piastów",
-        "en": "first crowned King of Poland of the Piast dynasty",
-        "de": "erster gekrönter König von Polen aus dem Geschlecht der Piasten"
-       },
-       "ev": [
-        {
-         "id": "W1",
-         "quote": "Bolesław I Chrobry (ur. 967, zm. 17 czerwca 1025) – władca Polski z dynastii Piastów w latach 992–1025, książę Polski od 992 i pierwszy koronowany król Polski (od 1025)"
-        }
-       ]
-      }
-     ],
-     "ev": []
-    },
-    "etymology": {
-     "basis": "name_only",
-     "text": {
-      "pl": "Nazwa odnosi się do Bolesława I Chrobrego (ok. 967–1025), pierwszego koronowanego króla Polski z dynastii Piastów.",
-      "en": "The name refers to Bolesław I Chrobry (c. 967–1025), the first crowned king of Poland from the Piast dynasty.",
-      "de": "Der Name bezieht sich auf Bolesław I. Chrobry (um 967–1025), den ersten gekrönten König Polens aus dem Geschlecht der Piasten."
-     },
-     "ev": []
-    },
-    "literal": null,
-    "events": [],
-    "flags": [
-     "circa_life_dates"
-    ],
-    "note": "W zaznacza, że dokładna data urodzenia nie jest znana; rok 967 podano z W."
-   }
-  },
-  {
    "ref": "streets:brzeska",
    "reason": "Dodano źródło faktu podanego w objaśnieniu (recenzja raportów audytu).",
    "fixed": {
@@ -252,6 +158,230 @@
     "events": [],
     "flags": [],
     "note": ""
+   }
+  },
+  {
+   "ref": "streets:boleslawa_chrobrego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:boleslawa_chrobrego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław I Chrobry",
+       "birth": 967,
+       "death": 1025,
+       "wiki": "W1",
+       "role": {
+        "pl": "pierwszy koronowany król Polski z dynastii Piastów",
+        "en": "first crowned King of Poland of the Piast dynasty",
+        "de": "erster gekrönter König von Polen aus dem Geschlecht der Piasten"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław I Chrobry (ur. 967, zm. 17 czerwca 1025) – władca Polski z dynastii Piastów w latach 992–1025, książę Polski od 992 i pierwszy koronowany król Polski (od 1025)"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław I Chrobry (Wielki) (967–1025) – władca Polski z dynastii Piastów w latach 992–1025"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bolesława I Chrobrego (ok. 967–1025), pierwszego koronowanego króla Polski z dynastii Piastów.",
+      "en": "The name commemorates Bolesław I Chrobry (c. 967–1025), the first crowned king of Poland from the Piast dynasty.",
+      "de": "Der Name erinnert an Bolesław I. Chrobry (um 967–1025), den ersten gekrönten König Polens aus dem Geschlecht der Piasten."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław I Chrobry (Wielki) (967–1025) – władca Polski z dynastii Piastów w latach 992–1025"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "W zaznacza, że dokładna data urodzenia nie jest znana; rok 967 podano z W. Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_krzywoustego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:boleslawa_krzywoustego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław III Krzywousty",
+       "birth": 1086,
+       "death": 1138,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę małopolski, śląski i sandomierski, później książę Polski",
+        "en": "Duke of Lesser Poland, Silesia and Sandomierz, later Duke of Poland",
+        "de": "Herzog von Kleinpolen, Schlesien und Sandomierz, später Herzog von Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław III Krzywousty (ur. 20 sierpnia 1086, zm. 28 października 1138) – książę małopolski, śląski i sandomierski w latach 1102–1107, książę Polski w latach 1107–1138"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław III Krzywousty (1086–1138) – książę małopolski, śląski i sandomierski w latach 1102–1107"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bolesława III Krzywoustego (1086–1138), księcia Polski z dynastii Piastów.",
+      "en": "The name commemorates Bolesław III Krzywousty (1086–1138), Duke of Poland from the Piast dynasty.",
+      "de": "Der Name erinnert an Bolesław III. Krzywousty (1086–1138), Herzog von Polen aus dem Geschlecht der Piasten."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław III Krzywousty (1086–1138) – książę małopolski, śląski i sandomierski w latach 1102–1107"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_smialego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:boleslawa_smialego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław II Szczodry",
+       "birth": 1042,
+       "death": null,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę, a w latach 1076–1079 król Polski",
+        "en": "Duke, and in 1076–1079 King of Poland",
+        "de": "Herzog, 1076–1079 König von Polen"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław II zwany Szczodrym, bądź Śmiałym (ur. ok. 1042, zm. 2 a. 3 kwietnia 1081 a. 1082) – książę w 1058–1076, następnie król Polski w 1076–1079"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław II Szczodry (Śmiały) (1042–1081 lub 1082) – książę Polski w latach 1058–1076"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bolesława II Szczodrego, zwanego także Śmiałym (ok. 1042–1081/1082), księcia, a w latach 1076–1079 króla Polski.",
+      "en": "The name commemorates Bolesław II the Generous, also called the Bold (c. 1042–1081/1082), duke and, in 1076–1079, King of Poland.",
+      "de": "Der Name erinnert an Bolesław II. den Freigebigen, auch der Kühne genannt (um 1042–1081/1082), Herzog und 1076–1079 König von Polen."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław II Szczodry (Śmiały) (1042–1081 lub 1082) – książę Polski w latach 1058–1076"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [
+     "circa_life_dates"
+    ],
+    "note": "Zgon w W podany w dwóch wersjach (1081 lub 1082), dlatego death null. Patrona wskazuje miejski wykaz patronów."
+   }
+  },
+  {
+   "ref": "streets:boleslawa_wstydliwego",
+   "reason": "Miejski wykaz patronów wprost wskazuje tę osobę jako patrona tej ulicy.",
+   "fixed": {
+    "ref": "streets:boleslawa_wstydliwego",
+    "category": "person",
+    "patronage": {
+     "kind": "person",
+     "basis": "document",
+     "people": [
+      {
+       "name": "Bolesław V Wstydliwy",
+       "birth": 1226,
+       "death": 1279,
+       "wiki": "W1",
+       "role": {
+        "pl": "książę krakowski i sandomierski, ostatni przedstawiciel małopolskiej linii Piastów",
+        "en": "Duke of Kraków and Sandomierz, last representative of the Lesser Poland Piast line",
+        "de": "Herzog von Krakau und Sandomierz, letzter Vertreter der kleinpolnischen Linie der Piasten"
+       },
+       "ev": [
+        {
+         "id": "W1",
+         "quote": "Bolesław V Wstydliwy (ur. 21 czerwca 1226 w Starym Korczynie, zm. 7 grudnia 1279) – książę krakowski (od 1243) i sandomierski (od 1232), ostatni przedstawiciel małopolskiej linii Piastów"
+        }
+       ]
+      }
+     ],
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław V Wstydliwy (1226–1279) – książę krakowski (od 1243 r.) i sandomierski (od 1232 r.)"
+      }
+     ]
+    },
+    "etymology": {
+     "basis": "document",
+     "text": {
+      "pl": "Nazwa upamiętnia Bolesława V Wstydliwego (1226–1279), księcia krakowskiego i sandomierskiego z dynastii Piastów.",
+      "en": "The name commemorates Bolesław V Wstydliwy (1226–1279), Duke of Kraków and Sandomierz from the Piast dynasty.",
+      "de": "Der Name erinnert an Bolesław V. Wstydliwy (1226–1279), Herzog von Krakau und Sandomierz aus dem Geschlecht der Piasten."
+     },
+     "ev": [
+      {
+       "id": "S1",
+       "quote": "Bolesław V Wstydliwy (1226–1279) – książę krakowski (od 1243 r.) i sandomierski (od 1232 r.)"
+      }
+     ]
+    },
+    "literal": null,
+    "events": [],
+    "flags": [],
+    "note": "Patrona wskazuje miejski wykaz patronów."
    }
   }
  ]
